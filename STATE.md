@@ -226,9 +226,15 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Complete the D239 symbolic investigation and adopt the v17 research reliability policy.
+Director review of the D239 structural supplier and v17 research reliability policy.
 
-## D238 scientific result
+## D239 current result
+
+The v17 research reliability policy is adopted prospectively in AGENTS.md with a durable defect register. Executed qualification is mandatory before hybrid scientific release. Bounded autonomous defect recovery applies only to a new Owner packet that explicitly authorizes it. [Policy](docs/RESEARCH_RELIABILITY.md) · [Defect register](research/RECURRING_DEFECTS.md)
+
+D239 proves all h=10 both-flank-five splits and their unilateral odd dilation, parameterized variable-hub and scale families, and every registered both-flank-five split with h≥78 and ℓ≥4. All splits are also supplied at h≡26 mod113, h≥26. The ℓ=2 stratum is supplied at h=10 and on three arithmetic progressions. Other narrow-side orders and smaller orders outside the exact union remain open. The fixed (n,1) observed signed pattern only fits h=10. One proposal only addresses a unit-step affine narrow-side construction. No scientific search, implementation of the proposal, replay or successor. [Proof](research/D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md) · [Handoff](handoffs/CODEX-20261128-d239-structural-supply-and-reliability.md)
+
+## D238 retained scientific result
 
 **PAIRED_POSITIVE.** The single authorized supervised run produced and durably recorded an audited witness for the exact 49-edge both-flank-five original and physical reversal. The auxiliary closes under τ cycle 16→8→4→7→16 and restores odd differences {15,17,21,33}. Actual endpoints and the in-driver protected original-target checks passed in both directions. Primary stopped at the first audited positive after 31,942 primary and 31,951 combined charges. Neither traversal exhausted and the independent exhaustion branch did not start. Actual combined CPU 1.390625 s and foreground wall 1.016 s, two Job members drained. All 14 raw records and all 21/8 frozen bindings verified. No further release authorized. [Witness](evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md) · [Handoff](handoffs/CODEX-20261128-d238-scientific-execution.md)
 

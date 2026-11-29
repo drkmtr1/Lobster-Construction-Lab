@@ -1333,3 +1333,7 @@ One 49-edge both-flank-five original remains unresolved for the D237 exact paire
 The D238 operational binding has qualified within the two admitted inert outcomes. Future explicit Owner scientific authority and fresh exact D238 admission remain prerequisites. All scientific paths remain vacant and no evidence determines the paired-closure question. [Readiness](../evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json).
 
 D238's one registered existence obligation is discharged by its first audited positive on the exact 49-edge original and reversal. No traversal exhaustion was needed or claimed. Arbitrary odd paired supply, independent unbounded supply, and the six deferred D235 types retain their existing statuses. [Exact result](../evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md).
+
+## D239 residual both-flank-five family
+
+The exact union in the D239 proof leaves other ℓ=2 orders, and smaller ℓ≥4 orders outside the supplied subfamilies. The proposed order-stable affine core question specifically tests a reusable mechanism from h=11 for the narrow stratum. A scoped affine exclusion would not settle other paired or ordinary constructions. The proposal has no release or recovery authority. [Exact proved union](D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md) · [Proposal only](../evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/DISCRIMINATOR_PROPOSAL.md).

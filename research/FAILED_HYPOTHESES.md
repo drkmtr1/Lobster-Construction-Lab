@@ -1042,3 +1042,7 @@ A graceful auxiliary alone does not ensure that restoration of the four original
 Successful two-host completion alone does not certify paired closure. The retained 49-edge graceful auxiliary with wrong τ already has a valid completion of its actual 2/15 residual, since its complete named auxiliary is graceful. Check τ on the fixed flank core before using R226. The rejected fixed assignment does not exclude other cores. [Preparation and exact control](../evidence/validation/D238_EXACT_PAIRED_CLOSURE/PREPARATION.md).
 
 The D238 paired-positive witness settles the exact both-flank-five comparison in the unrestricted D237 paired representation. The earlier nonclosing fixed core and the two auxiliary α exclusions retain their exact scopes. Neither excludes this non-α witness. [Finite D238 witness](../evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md).
+
+## D239 fixed auxiliary scope limitations
+
+Retaining hubs (n,1) with the observed zero-parent direct/direct/direct/reflected cycle can only produce the h=10 case, as shown by an exact reflection-orbit invariant. This includes both signs of t in that cycle. The wide-core realization has an exact lower quota three at its nonzero hub. It cannot handle the narrow ℓ=2 split by swapping the two actual allocations either. These are exact failures in specific retained architectures, not exclusions of ℓ=2 generally. Three other arithmetic families do supply narrow-side examples. [Proof](D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md).

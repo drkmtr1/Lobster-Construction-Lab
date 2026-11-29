@@ -1205,3 +1205,9 @@ Fresh live admission passed after separate readiness acceptance and exact Owner 
 ## D238 scientific Director acceptance
 
 At `72ce68a376bfb3b22257aab0f6d1edc0f4e7dcab`, accept the finite paired witness and exact observed natural release and custody. Retain the first-positive stop, one invocation, 31,942 primary and 31,951 combined charges and the measurements in the immutable archive. Neither traversal exhausted. No D238 replay. Apply Project instructions v17 to new records. [Acceptance](../evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/D238_ACCEPTANCE.json).
+
+## D239 v17 reliability and bounded symbolic disposition
+
+Adopt the mandatory research reliability policy and recurring defect register prospectively. Distinguish symbolic, static-only and hybrid-release scope. Future hybrid release requires executed known-behavior fixtures, actual runtime/admission testing and independent mathematical and implementation reviews. Freeze exact inputs and bounded per-attempt and aggregate recovery. Explicit new Owner recovery authorization permits autonomous routine correction with at most two repair cycles and one rerun by default. Diagnose genuine resource exhaustion separately. Preserve all historical bytes and statuses. [Policy](../docs/RESEARCH_RELIABILITY.md) · [Defect register](research/RECURRING_DEFECTS.md).
+
+Close D239 as a symbolic partial solution with the exact constructed union, exact fixed-template obstructions, independent mathematical checks, and one proposal only for the narrow-side structural gap. No scientific search, implementation, installation, replay, new authorization or automatic successor. [Proof](D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md) · [Handoff](../handoffs/CODEX-20261128-d239-structural-supply-and-reliability.md).
