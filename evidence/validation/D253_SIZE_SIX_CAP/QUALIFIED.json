@@ -1,0 +1,42 @@
+{
+  "schema": "lcl.d253.qualification.v1",
+  "status": "QUALIFIED",
+  "preparation_checkout": "ea08f2da379954b2336127abf11d232bc0986dc2",
+  "manifest_sha256": "4aaff57861508026288b27dfb666bb4e5217eb7a5946586e227c1c9a178ea005",
+  "normal_inventory_sha256": "e954e28ced4c93bb5a8e14110c6cebb13ea5d4bd1b4fb1215b55fba53e6e1a37",
+  "interruption_inventory_sha256": "dfbfc91c48edb050c5c72441e6fbb94cfe568ca4568c4e8976f0499450fb1197",
+  "normal": {
+    "symbolic_hard_and_unit_controls": 28,
+    "worker_events": 105386,
+    "primary_discovery_events": 0,
+    "protected_checks": 12,
+    "archive_records": 20,
+    "archive_raw_bytes": 637322,
+    "measured_cpu_seconds": 5.9375,
+    "conservative_cpu_seconds": 8.765125,
+    "wall_seconds": 9.047,
+    "peak_process_and_job_commit_bytes": [19607552, 20463616]
+  },
+  "interruption": {
+    "stop": "INNER_WALL",
+    "pending_only_custody": true,
+    "archive_records": 11,
+    "archive_raw_bytes": 14253,
+    "measured_cpu_seconds": 11.015625,
+    "conservative_cpu_seconds": 12.85925,
+    "additional_member_sample_reserve_cpu_seconds": 0.03125,
+    "wall_seconds": 14.468,
+    "peak_process_and_job_commit_bytes": [13099008, 13955072]
+  },
+  "independent_review": {
+    "agent": "/root/d253_sparse",
+    "status": "PASS",
+    "scope": "All 28 exact source bindings, all 31 original/archive byte pairs and both inventory sets, four actual runtime files, 14 project import sources and 21 shadow checks, receipt chain, independent native Job lifecycle, accounting and observed fixtures only.",
+    "measured_audit_input_bytes": 8997866,
+    "measured_powershell_cpu_seconds": 0.90625,
+    "measured_audit_wall_seconds": 1.0762431,
+    "reserved_cpu_seconds": 10,
+    "reserved_wall_seconds": 30,
+    "reserved_input_mib": 16
+  }
+}

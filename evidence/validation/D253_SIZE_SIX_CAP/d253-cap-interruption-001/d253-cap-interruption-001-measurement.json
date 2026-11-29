@@ -1,0 +1,43 @@
+{
+  "receipt": "runs/d253-cap-interruption-001-admission.json",
+  "receipt_sha256": "7f549f8a1e84f09c7a9cda87d65c1428fb39835f4b8ffb677d4079fd42c90315",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d253_size_six_cap\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d253-cap-interruption-001-admission.json\"",
+    "7f549f8a1e84f09c7a9cda87d65c1428fb39835f4b8ffb677d4079fd42c90315",
+    "328992234"
+  ],
+  "start_utc": "2026-11-29T22:33:56.4084607+00:00",
+  "end_utc": "2026-11-29T22:34:02.5233606+00:00",
+  "start_tick": 328982234,
+  "absolute_stop_tick": 328992234,
+  "hard_deadline_tick": 328994234,
+  "foreground_seconds": 6.109,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.34375,
+  "observer_exit": 1,
+  "outer_monitor_cpu_seconds": 4.25,
+  "combined_cpu_seconds": 4.765625,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 18540,
+      "signaled": true,
+      "cpu_seconds": 0.046875
+    },
+    "worker": {
+      "pid": 19832,
+      "signaled": true,
+      "cpu_seconds": 0.15625
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "668fcbc2398a3f6a5e26b4d48c2e69b82954c8ee1f797234d5f451f2e91c4b39",
+  "final_foreground_seconds": 6.125,
+  "final_outer_monitor_cpu_seconds": 4.265625,
+  "final_combined_cpu_seconds": 4.78125
+}
