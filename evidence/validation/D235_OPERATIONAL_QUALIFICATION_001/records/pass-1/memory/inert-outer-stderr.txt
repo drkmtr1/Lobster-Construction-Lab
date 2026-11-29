@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d235_operations\observe_v1.py", line 291, in <module>
+    sys.exit(supervise(Path(sys.argv[1]).resolve(), sys.argv[2], int(sys.argv[3])))
+             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d235_operations\observe_v1.py", line 158, in supervise
+    n.check(n.SetJob(job, n.EXTENDED_LIMIT, n.OUT(limits), n.ct.sizeof(limits)))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d204_readiness_v9\native.py", line 109, in check
+    raise ct.WinError(ct.get_last_error())
+OSError: [WinError 1314] A required privilege is not held by the client.

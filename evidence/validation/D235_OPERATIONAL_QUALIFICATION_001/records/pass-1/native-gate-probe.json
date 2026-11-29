@@ -1,0 +1,71 @@
+{
+  "method": "empty disposable Jobs only; read-only token listing; no process created in any Job",
+  "rows": [
+    {
+      "case": "retained extended limit",
+      "class": 9,
+      "flags": 8204,
+      "minimum": 0,
+      "maximum": 0,
+      "accepted": true,
+      "winerror": 0,
+      "accounting": {
+        "user": 0,
+        "kernel": 0,
+        "period_user": 0,
+        "period_kernel": 0,
+        "faults": 0,
+        "lifetime": 0,
+        "active": 0,
+        "terminated": 0
+      }
+    },
+    {
+      "case": "extended working-set only at minimum 20 pages",
+      "class": 9,
+      "flags": 1,
+      "minimum": 81920,
+      "maximum": 268435456,
+      "accepted": false,
+      "winerror": 1314,
+      "accounting": {
+        "user": 0,
+        "kernel": 0,
+        "period_user": 0,
+        "period_kernel": 0,
+        "faults": 0,
+        "lifetime": 0,
+        "active": 0,
+        "terminated": 0
+      }
+    },
+    {
+      "case": "basic working-set only at minimum 20 pages",
+      "class": 2,
+      "flags": 1,
+      "minimum": 81920,
+      "maximum": 268435456,
+      "accepted": false,
+      "winerror": 1314,
+      "accounting": {
+        "user": 0,
+        "kernel": 0,
+        "period_user": 0,
+        "period_kernel": 0,
+        "faults": 0,
+        "lifetime": 0,
+        "active": 0,
+        "terminated": 0
+      }
+    }
+  ],
+  "token_privileges_csv": [
+    "\"Privilege Name\",\"Description\",\"State\"",
+    "\"SeShutdownPrivilege\",\"Shut down the system\",\"Disabled\"",
+    "\"SeChangeNotifyPrivilege\",\"Bypass traverse checking\",\"Enabled\"",
+    "\"SeUndockPrivilege\",\"Remove computer from docking station\",\"Disabled\"",
+    "\"SeIncreaseWorkingSetPrivilege\",\"Increase a process working set\",\"Disabled\"",
+    "\"SeTimeZonePrivilege\",\"Change the time zone\",\"Disabled\""
+  ],
+  "scientific_modules_imported": []
+}

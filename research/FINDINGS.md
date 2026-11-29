@@ -2181,3 +2181,7 @@ The Director accepted D235 at `b33ee51272a319399fb4ad41883e69f7ba728372` within 
 ## D235 mathematical discharge of D233 unit-partner supply
 
 Independent review confirms the D235 CCCC theorem supplies the 46 historically unresolved nonbinary-only t=4 profiles. Together with the exact D233 thresholds and audited positives, this supplies every four positive odd unit-partner pair collection except singleton-three in returning S2. The minimal-padding physical consequence holds with actual same-side unit partners and side capacities, binary flanks, p=−M mod 4 available unit padding, and a compatible binary D229 remainder h−M−p≥10. The exact h=14 comparison with right nonbinary quotas 5,7,9,11 needs zero padding. [Reviewed mathematical closure](D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md).
+
+## D235 execution disposition
+
+The reviewed D235 mathematical closure is independent of the frozen residual diagnostic. The 67 accepted whole-type constructions remain valid. D235 V1 is blocked before scientific release by WinError 1314 when setting the exact hard working-set limit for the at-creation Job. All 30 residual types remain unresolved, with 2,136 unvisited placements, zero scientific records and no architecture exclusion. [Independent closure](D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md) · [Blocker](../evidence/validation/D235_OPERATIONAL_QUALIFICATION_001/QUALIFICATION_BLOCKER.md).
