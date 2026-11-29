@@ -1,15 +1,15 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** Director review of the source-linked mathematical discovery and knowledge lifecycle checkpoint. The research objective remains independent graceful constructions and usable transitions on the actual named lobster.
+**Current objective:** D251 independent challenge of adaptive bank supply for the registered arbitrary-odd h*=10 kernel.
 
 ## Checkpoints and authority
 
 - **Accepted science:** D250 — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY at `756c74bff48d1212e14835337e849149b9c918e4`. Separate synchronized Director acceptance and maintenance authorization at `61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7`. [Acceptance](evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json) · [D250 handoff](handoffs/CODEX-20261129-d250-independent-pair-pattern.md)
 - **Accepted maintenance:** LCL-CONTEXT-OPT-001 corrective closeout at `7243953f5d3e54a7ec8d924c8dbe346efa17db85`. Separate synchronized Director acceptance at `c2e418c998f2649a5332179b0d8157cd98466951`. [Acceptance](evidence/validation/LCL_KNOWLEDGE_001/CONTEXT_ACCEPTANCE.json) · [Corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) · [Original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md)
-- **Pending maintenance review:** LCL-KNOWLEDGE-001. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) and [knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md). The checkpoint identity is the commit containing that handoff.
-- **Instructions:** Director v22 as recorded for D250, repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Historical v19/v21 and the v0.1.0 upload pack keep their recorded scope. No adoption of a separate proposed Director baseline is recorded here.
-- **Authority:** The Director closed the corrective task with exhausted recovery allowance. LCL-KNOWLEDGE-001 is bounded to this infrastructure closeout and LCL synchronization. Scientific and successor authority remains absent.
+- **Accepted knowledge checkpoint:** LCL-KNOWLEDGE-001 at `6a6a5ba83df75049937d07415ee7715ce21459c7`. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) · [Acceptance record](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md) · [Knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md).
+- **Instructions:** Director v22 and Owner adoption of Director Policy Baseline rev1 by the [recorded identity](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md), repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Historical instructions keep their recorded scope.
+- **Authority:** One D251 symbolic investigation and conditional bounded fixed verification. Scientific release and successor authority remain absent.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -26,4 +26,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of LCL-KNOWLEDGE-001.**
+**Independently challenge D251 adaptive bank supply.**
