@@ -1,0 +1,42 @@
+{
+  "run_id": "D235_V2_OPERATIONAL_QUALIFICATION_001-pass-1-outer",
+  "receipt": "runs\\D235_V2_OPERATIONAL_QUALIFICATION_001\\pass-1\\outer\\admission.json",
+  "receipt_sha256": "fa1d489c713511fbdb6e285ba4f4576a92c79fa444c29cad1721e8643d2cb39a",
+  "start_utc": "2026-11-29T03:21:35.2966790+00:00",
+  "end_utc": "2026-11-29T03:21:37.8216936+00:00",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d235_operations_v2\\observe_v2.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\D235_V2_OPERATIONAL_QUALIFICATION_001\\pass-1\\outer\\admission.json\"",
+    "fa1d489c713511fbdb6e285ba4f4576a92c79fa444c29cad1721e8643d2cb39a",
+    "259835796"
+  ],
+  "observer_pid": 27972,
+  "observer_signaled": true,
+  "observer_exit": -1,
+  "outer_status": "OUTER_WALL",
+  "error": null,
+  "outer_stop_seconds": 2.5,
+  "hard_seconds": 3.5,
+  "foreground_seconds": 2.5250676,
+  "observer_cpu_seconds": 0.171875,
+  "outer_monitor_cpu_seconds": 0.328125,
+  "combined_cpu_seconds": 0.515625,
+  "cpu_ceiling_seconds": 6.0,
+  "member_exit": {
+    "suspended": {
+      "pid": 29876,
+      "signaled": true,
+      "cpu_seconds": 0.0
+    },
+    "worker": {
+      "pid": 32928,
+      "signaled": true,
+      "cpu_seconds": 0.015625
+    }
+  },
+  "released": true,
+  "inner_sha256": null
+}

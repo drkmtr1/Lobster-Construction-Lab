@@ -1,0 +1,142 @@
+{
+  "run_id": "D235_V2_OPERATIONAL_QUALIFICATION_001-pass-1-inner",
+  "admission_sha256": "3ea914db35882f400a8cb5e260f6691c014e9da318a42ebff7636c0652f4059b",
+  "arguments": [
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-S",
+    "-B",
+    "-c",
+    "import sys,time; print('D235 inert stdout',flush=True); print('D235 inert stderr',file=sys.stderr,flush=True); time.sleep(float(sys.argv[1]))",
+    "10"
+  ],
+  "native_sha256": "a5f0448841bdc639a5ed1d278fe4c416c524f190bcf09babb1dce4a7c0cfff16",
+  "start_utc": "2026-11-29T03:21:33.010210+00:00",
+  "scientific": false,
+  "resume_attempted": true,
+  "stop_reason": "INNER_WALL",
+  "worker": {
+    "pid": 21456,
+    "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "times": {
+      "born": 134403960930444242,
+      "end": 0,
+      "user": 0,
+      "kernel": 156250
+    },
+    "in_job": true,
+    "job_memory": {
+      "flags": 8972,
+      "active_limit": 2,
+      "native_user_ticks": 40000000,
+      "process_commit_limit_bytes": 268435456,
+      "job_commit_limit_bytes": 536870912,
+      "peak_process_commit_bytes": 860160,
+      "peak_job_commit_bytes": 1310720
+    }
+  },
+  "console_cp": 437,
+  "job_creation_flags": 525316,
+  "job_events": [
+    {
+      "message": 6,
+      "parameter": 24272,
+      "tick": 259831046
+    },
+    {
+      "message": 6,
+      "parameter": 21456,
+      "tick": 259831046
+    },
+    {
+      "message": 4,
+      "parameter": null,
+      "tick": 259832578
+    }
+  ],
+  "memory_contract": {
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "active_limit": 2
+  },
+  "job_limits": {
+    "native_user_ticks": 40000000,
+    "flags": 8972,
+    "active_limit": 2,
+    "end_action": 0,
+    "job_handle_inheritable": false,
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "peak_process_commit_bytes": 0,
+    "peak_job_commit_bytes": 0
+  },
+  "suspended": {
+    "pid": 24272,
+    "image": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+    "in_job": true,
+    "times": {
+      "born": 134403960930141793,
+      "end": 0,
+      "user": 0,
+      "kernel": 0
+    },
+    "job": {
+      "user": 0,
+      "kernel": 0,
+      "period_user": 0,
+      "period_kernel": 0,
+      "faults": 528,
+      "lifetime": 1,
+      "active": 1,
+      "terminated": 0
+    },
+    "job_memory": {
+      "flags": 8972,
+      "active_limit": 2,
+      "native_user_ticks": 40000000,
+      "process_commit_limit_bytes": 268435456,
+      "job_commit_limit_bytes": 536870912,
+      "peak_process_commit_bytes": 397312,
+      "peak_job_commit_bytes": 397312
+    }
+  },
+  "resume_previous_count": 1,
+  "termination_errors": [],
+  "job_final": {
+    "user": 0,
+    "kernel": 468750,
+    "period_user": 0,
+    "period_kernel": 468750,
+    "faults": 3679,
+    "lifetime": 2,
+    "active": 0,
+    "terminated": 0
+  },
+  "launcher_signaled": true,
+  "launcher_exit_code": 3791912961,
+  "launcher_times": {
+    "born": 134403960930141793,
+    "end": 134403960945792779,
+    "user": 0,
+    "kernel": 156250
+  },
+  "worker_signaled": true,
+  "worker_times": {
+    "born": 134403960930444242,
+    "end": 134403960945793204,
+    "user": 0,
+    "kernel": 312500
+  },
+  "job_memory_final": {
+    "flags": 8972,
+    "active_limit": 2,
+    "native_user_ticks": 40000000,
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "peak_process_commit_bytes": 5263360,
+    "peak_job_commit_bytes": 6123520
+  },
+  "foreground_seconds": 1.6196387999807484,
+  "observer_python_cpu_seconds": 0.046875,
+  "end_utc": "2026-11-29T03:21:34.589737+00:00"
+}
