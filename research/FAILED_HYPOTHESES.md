@@ -1107,13 +1107,14 @@ A single width-nine auxiliary with one row at each interior has an odd high mome
   "investigations": [
     "D252"
   ],
-  "status": "pending",
+  "status": "accepted",
   "primary": [
     "research/D252_SIZE_FIVE_TERMINAL_CAP.md",
     "evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md"
   ],
   "disposition": [
-    "research/DECISIONS.md::## D252 complete physical size-five cap"
+    "research/DECISIONS.md::## D252 complete physical size-five cap",
+    "research/DECISIONS.md::## D252 Director acceptance at the separate checkpoint"
   ],
   "navigation": [],
   "supersedes": [],
@@ -1137,5 +1138,28 @@ A single width-nine auxiliary with one row at each interior has an odd high mome
     "K-D252-WIDENED-CAP"
   ],
   "compatibility": []
+}
+```
+## D253 restricted tagged unit mark and local resource obstructions
+
+The size-six all-unit cap at n=6 is feasible without a uniform growth mark. No Σ state is available in the matching-low/opposite-high tagged model at its only legal boundary. The isolated H1-five numerical placement at n=8 lacks four consecutive lower outputs for Σ4. A positive Σ_s additionally requires at least 6+2s high rows. These are exact local restrictions, pending Director review. At F=11 the locally lawful cross-tag L1 equation is retained as a separation exception; the complete all-odd packet parity argument is separate. The 53 placement caps and shared ceiling establish no new exclusion. [Proof](D253_SIZE_SIX_TERMINAL_CAP.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D253-LOCAL-MARK-ADVERSE", "investigations": ["D253"],
+  "kind": "obstruction", "status": "pending", "title": "Restricted size-six unit and isolated H1-five mark obstructions",
+  "aliases": ["missing consecutive lower outputs", "no uniform mark", "six high cross balance"],
+  "mechanism": "Forced prefix and suffix moment, exact tagged scheduled-resource availability and even high balance.",
+  "input": "Size-six restricted tagged cap at the stated numerical demands or a proposed positive uniform cut.",
+  "topology": "Terminal cap whose replacements occupy L9 and L10.",
+  "domain": "Exact restricted unit and isolated H1-five placements, plus a necessary high count at positive states.",
+  "ports": "Actual uniform splice boundary and tagged slots.",
+  "resources": "Both palettes, exact low shifts and high crossing counts.",
+  "output": "No marked unit allocation, no required Σ4 at isolated H1-five, and necessary high-count bound.",
+  "exclusion": "Does not exclude an unmarked cap, alternate physical placement or original gracefulness.",
+  "dependencies": ["D252"], "compatibility": [],
+  "primary": ["research/D253_SIZE_SIX_TERMINAL_CAP.md::## Tagged palettes and restricted model"],
+  "disposition": ["research/FAILED_HYPOTHESES.md::## D253 restricted tagged unit mark and local resource obstructions"],
+  "navigation": [], "supersedes": []
 }
 ```
