@@ -1032,3 +1032,7 @@ The previously registered marked diagnosis stopped at the 26,000,000 shared char
 ## D236 precise compatible-cap limitations
 
 The attempt to use the standard D229 S1 or S2 terminal cap for all arbitrary odd originals is false. At L1 odd Q≥5 with all seven other new quotas unit, both lower weights 0,1 exist, four highs are LU, and the LL low displacement deficit is three. Both possible host-count patterns contradict those lower weights. The 45-edge one-flank-five original has both an ordinary D222 positive and a separate one-extra carry marked positive. The both-flank-five adverse works in either physical orientation within the stated cap geometry. The exact n=6 two-UL-donor Σ₂ attempt also fails, while its unmarked allocation is positive. These are architecture limitations only. [Proof](ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md).
+
+## D237 auxiliary gracefulness without odd closure
+
+A graceful auxiliary alone does not ensure that restoration of the four original sibling attachments preserves the odd inventory. The exact 49-edge both-five original has a fixed graceful auxiliary with the correct even palette and a wrong odd palette. Contiguous auxiliary bipartition labels fail closure in both orientations for this exact target. Other auxiliary graceful labelings and ordinary original constructions are not excluded. The pinned-zero same-order one-host orbit failure likewise applies only to that pin and four extras. [Proof](PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md).

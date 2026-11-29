@@ -226,11 +226,17 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Independently verify the D236 supplemental cap and prove the exact D237 paired-matching supply scope.
+Director review of D237 paired-matching odd-inventory closure and its exact supplier scope.
 
-## D236 current result
+## D237 current result
 
-Adjacent same-side pairing proves the K_s physical theorem at its exact binary remainder and side capacities. Even the arbitrary-odd original with arbitrary odd flanks reduces in steps of four to h=10..13. The retained standard terminal cap already fails for a distinguished flank Q≥5 with all seven other new quotas unit, in both S1 and S2. The stored exact reflected equations and component growth give a narrower compatible supplier. The named 45-edge target and arbitrary-size quota-five P3 consumer have symbolic carry repairs. The width-six growth-mark attempt is excluded in its exact two-release scope. One reviewed 81-edge proposal tests a higher marked P3 base. General alternative compatible kernel supply remains open. Defer the six D235 numerical types, which are unnecessary here. [Proof](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [Review](evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/SEPARATE_REVIEWS.md) · [Proposal](evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/DISCRIMINATOR_PROPOSAL.md) · [Handoff](handoffs/CODEX-20261128-d236-arbitrary-odd-physical-kernel.md).
+D236 is separately Director accepted at `5a8ad259625bd61d88a1e6bd4aa3b6d5a06f8ff0`. The supplemental named 81-edge cap and its marked growth operation are independently verified. The exact final-P3/H7,H8 donor premise with seven other unit cap quotas supplies every odd flank quota at least nine. The old proposal is symbolically superseded, never implemented or executed. Quota seven and general compatible kernel supply remain open. [Supplement](evidence/validation/D236_P3_FLANK_GROWTH_SUPPLEMENT/SUPPLEMENT.md)
+
+D237 proves the exact paired-matching auxiliary and closure equivalence, two unbounded single-host domains, and two restricted two-flank families. The fixed 49-edge bilateral-flank target has a graceful auxiliary whose ordinary lift fails odd closure, and both auxiliary α orientations are excluded. Non-α paired supply for that target and universal arbitrary-odd supply remain open. There is one proposal only, with no diagnostic implementation or execution. [Proof](research/PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md) · [Controls](evidence/validation/D237_PAIRED_MATCHING_ODD_INVENTORY/CONTROLS.md) · [Handoff](handoffs/CODEX-20261128-d237-paired-matching-closure.md)
+
+## D236 retained result
+
+Adjacent same-side pairing proves the K_s physical theorem at its exact binary remainder and side capacities. Even the arbitrary-odd original with arbitrary odd flanks reduces in steps of four to h=10..13. The retained standard terminal cap already fails for a distinguished flank Q≥5 with all seven other new quotas unit, in both S1 and S2. The stored exact reflected equations and component growth give a narrower compatible supplier. The named 45-edge target and arbitrary-size quota-five P3 consumer have symbolic carry repairs. The width-six growth-mark attempt is excluded in its exact two-release scope. The archived 81-edge proposal was superseded by the supplemental marked P3 base above. General alternative compatible kernel supply remains open. Defer the six D235 numerical types, which are unnecessary here. [Proof](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [Review](evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/SEPARATE_REVIEWS.md) · [Proposal](evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/DISCRIMINATOR_PROPOSAL.md) · [Handoff](handoffs/CODEX-20261128-d236-arbitrary-odd-physical-kernel.md).
 
 ## D235 current result
 
