@@ -1,0 +1,60 @@
+{
+  "version": "D235-operations-v2",
+  "run_id": "d235-growth-marked-pair-kernel-002",
+  "science": {
+    "output": "runs/d235-growth-marked-pair-kernel-002",
+    "archive": "evidence/runs/d235-growth-marked-pair-kernel-002",
+    "preparation": "b33ee51272a319399fb4ad41883e69f7ba728372",
+    "manifest_path": "research/d235_growth_marked_pair_kernel_v2/source_manifest.json",
+    "registration_path": "research/d235_growth_marked_pair_kernel_v2/registration.json",
+    "registration_sha256": "c5e954e247798a0768658ec30d4434b8e92db844bf451b875600818db5cfc654",
+    "authority_checkpoint": "ed2b8a7f5cf000e837668d85063b414fbf5898e6",
+    "history": [
+      "ed2b8a7f5cf000e837668d85063b414fbf5898e6",
+      "fc199f952e8caec6513fa73d7a9c4a9691a6d344",
+      "14866f94c57b569e18267392fa3c197a828fb6ed",
+      "42006295fb3f02e9825ea6643bf3e559c8d2c7bb",
+      "b33ee51272a319399fb4ad41883e69f7ba728372"
+    ],
+    "binding_count": 26,
+    "module": "research.d235_growth_marked_pair_kernel_v2.driver",
+    "decision": "AUTHORIZE_D235_EXECUTION",
+    "max_cpu_seconds": 600,
+    "max_wall_seconds": 780,
+    "inner_wall_seconds": 778,
+    "outer_stop_seconds": 779,
+    "job_user_seconds": 599,
+    "runtime_path": "research/d235_growth_marked_pair_kernel_v2/runtime.json",
+    "runtime_sha256": "3fd9fe7d3cac4fa6bfea406e2e8e0a2d07817a82fabba54993d97e23826b8241",
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "original_manifest_path": "research/d235_growth_marked_pair_kernel/source_manifest.json",
+    "original_manifest_sha256": "d589dfc275b866a10a188db52a8bd452b8dbc948a85497980837d28fd903bee7",
+    "original_registration_sha256": "d9cfba75f6400dd6182a0ff4c0ad8280cea57f2fc2fa552ed5c4b4e299fb5bfb",
+    "manifest_sha256": "90231bc4b6506c30fff9a96ebbd4e9880e86ee7cf060f2555e0791c5136ec723"
+  },
+  "repos": {
+    "baseline_tag": "refs/tags/lcl-v0.1.0-baseline",
+    "baseline_object": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "mdl": "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "bounded": "e48b94eec4091b4fe189e325cab2eda464409943"
+  },
+  "referents": {
+    "inventory": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/CACHE_INVENTORY.json",
+    "inventory_sha256": "54dc7dec5be15b19af582b894dc0c481428ea53b3a475258ed7f5ecc093fd679",
+    "readiness": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/READINESS_OBSERVATIONS.json",
+    "readiness_sha256": "130473809f92d736139b13f19add9b0cfaf793877e11ccce42417f50cfe4a9f8",
+    "native": "research/d204_readiness_v9/native.py",
+    "historical_wrapper": "runs/d231-unequal-pair-return-kernel-001-foreground.py",
+    "outer_template": "evidence/validation/LCL_D204_INTERRUPTION_EVIDENCE_QUALIFICATION_003/V9_LAUNCH.ps1.txt",
+    "legacy_receipt": "evidence/runs/d229-homogeneous-pair-finite-kernel-001/admission.json",
+    "v3_qualification": "evidence/validation/D231_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json",
+    "v3_qualification_sha256": "1d047630c5641a8e5b0e0d97a8c2e406e794bc862448735e2806802533a79731",
+    "observer": "research/d235_operations_v2/observe_v2.py",
+    "memory_probe": "research/d235_operations_v2/memory_probe.py",
+    "job_memory": "research/d235_operations_v2/job_memory.py"
+  },
+  "qualification_root": "runs/D235_V2_OPERATIONAL_QUALIFICATION_001",
+  "qualification_manifest": "evidence/validation/D235_V2_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json"
+}
