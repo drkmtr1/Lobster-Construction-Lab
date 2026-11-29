@@ -1,0 +1,43 @@
+{
+  "receipt": "runs/d254-donor-excursions-001-admission.json",
+  "receipt_sha256": "dcc891b5ddb41640437b414a82b390ca0a856a6e2cd92faac8513727b2fe185e",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d254-donor-excursions-001-admission.json\"",
+    "dcc891b5ddb41640437b414a82b390ca0a856a6e2cd92faac8513727b2fe185e",
+    "331713718"
+  ],
+  "start_utc": "2026-11-29T23:14:27.8961337+00:00",
+  "end_utc": "2026-11-29T23:14:34.6334319+00:00",
+  "start_tick": 331413718,
+  "absolute_stop_tick": 331713718,
+  "hard_deadline_tick": 331723718,
+  "foreground_seconds": 6.735,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.390625,
+  "observer_exit": 0,
+  "outer_monitor_cpu_seconds": 4.640625,
+  "combined_cpu_seconds": 10.921875,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 22268,
+      "signaled": true,
+      "cpu_seconds": 0.015625
+    },
+    "worker": {
+      "pid": 29364,
+      "signaled": true,
+      "cpu_seconds": 5.875
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "5613f36e059517b7b6644a372d3d3ae107a5f4eb4fa7b3653ca194cf6d829fe3",
+  "final_foreground_seconds": 6.75,
+  "final_outer_monitor_cpu_seconds": 4.640625,
+  "final_combined_cpu_seconds": 10.921875
+}

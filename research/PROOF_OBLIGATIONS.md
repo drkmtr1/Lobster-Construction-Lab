@@ -1436,3 +1436,25 @@ D252 was separately accepted at `d4944028d48093dbf7b69989ad86ed05fc38f5e7`; its 
   "supersedes": []
 }
 ```
+## D254 residual size-six supply or exact alternate terminal construction
+
+D254 reduces the live residual to keys 220, 617, 1115, 1150, 1626, 1641 and 1933, while preserving D253's historical 30-key residual. The one authorized 24-key excursion release is INCOMPLETE. No cap or geometry exclusion follows from its three type limits and four bounded schedule stops. The homogeneous ten-left/eleven-right family with v≥u+4 forces four of those keys in the current bridge, so a complete theorem needs more cap supply or a proven different terminal construction. Preserve the exact positive common-minimum and four-left/seventeen-right bypasses. [Closeout and exact residual](../evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D254-RESIDUAL-SEVEN", "investigations": ["D254"],
+  "kind": "obligation", "status": "incomplete", "title": "Complete seven residual cap types or bypass their forced selection gap",
+  "aliases": ["pure side magnitudes", "forced missing cap", "unresolved h star twelve"],
+  "mechanism": "Independent supplier or alternate exact physical terminal interface beyond the bounded inherited-mark grammar.",
+  "input": "Seven normalized physical keys left after D254's direct, excursion and incremental closure.",
+  "topology": "Movable size-six terminal interface or independent construction of the registered reduced odd kernel.",
+  "domain": "Current registered h*=12 kernel and admitted residue only.",
+  "ports": "Both actual anchors and named cap/exterior restoration.",
+  "resources": "D253 accepted 1972 and D254 added 23, known independent returning cores and exact D236 restoration.",
+  "output": "A compatible cap or different proved reconstruction for every remaining original profile.",
+  "exclusion": "Unresolved result grants no new execution authority; no physical exclusion or other residue claim.",
+  "dependencies": ["K-D254-DONOR-EXTENSION","K-D254-ADAPTIVE-BYPASS","K-D254-SELECTION-MENU-GAP"], "compatibility": [],
+  "primary": ["evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"],
+  "disposition": ["research/PROOF_OBLIGATIONS.md::## D254 residual size-six supply or exact alternate terminal construction"], "navigation": [], "supersedes": []
+}
+```

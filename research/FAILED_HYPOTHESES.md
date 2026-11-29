@@ -1182,3 +1182,25 @@ The size-six all-unit cap at n=6 is feasible without a uniform growth mark. No �
   "supersedes": []
 }
 ```
+## D254 current cap menu cannot be bypassed by all core reselections
+
+Consider ten actual left quota-u interiors and eleven actual right quota-v interiors with odd v≥u+4. The present bridge uses one left single and from zero to three whole left core pairs. Its cap must normalize to one of 220, 617, 1150 and 1641, all outside the supplied 1,995-key menu. Thus changing the core selection alone cannot make this particular original geometry land within the current supplied cap set. The four cap types may admit further constructions, and there is no physical infeasibility or ordinary nongracefulness claim. [Exact count and scope](../evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D254-SELECTION-MENU-GAP", "investigations": ["D254"],
+  "kind": "obstruction", "status": "pending", "title": "Exact adaptive selection gap for the supplied size-six menu",
+  "aliases": ["ten left eleven right two magnitudes", "four forced residual keys"],
+  "mechanism": "Exact count of left cap interiors after one actual left single and at most three left core pairs.",
+  "input": "Ten equal left quotas u, eleven equal right quotas v≥u+4, both odd, and the current ten-interior core/eleven-interior cap architecture.",
+  "topology": "Reduced registered h*=12 four-section original.",
+  "domain": "Obstruction to a coverage proof by reselection using this exact existing cap menu.",
+  "ports": "Physical side names, one left single and whole same-side pairs.",
+  "resources": "Exact seven-key residual and normalization.",
+  "output": "Every core allocation within the current role geometry needs one of four unsupported cap keys.",
+  "exclusion": "No cap-infeasibility, nongracefulness or alternate construction claim.",
+  "dependencies": ["K-D253-ADAPTIVE-BRIDGE","K-D254-DONOR-EXTENSION"], "compatibility": [],
+  "primary": ["evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"],
+  "disposition": ["research/FAILED_HYPOTHESES.md::## D254 current cap menu cannot be bypassed by all core reselections"], "navigation": [], "supersedes": []
+}
+```

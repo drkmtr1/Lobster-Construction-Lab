@@ -2659,3 +2659,51 @@ Pending Director review, D253 supplies arbitrary positive odd magnitudes for 1,9
   "supersedes": []
 }
 ```
+## D254 constructive donor closure and bounded excursion positives
+
+Pending Director review, exact inherited-mark matching across 389 archived allocations and all 32 whole-pair masks supplies six former residual keys. A qualified bounded uniform-column excursion run supplied another 17. All 23 are verified named original/reversal witnesses and lift to independent arbitrary odd magnitudes by their exact marks and the common D253 shell. A complete scoped constructive pass over the 17 new return states added none. Combined supply is 1,995 of 2,002 physical cap keys. D253's 1,972-type INCOMPLETE disposition remains historical. [Proof](D254_ARCHIVED_DONOR_CLOSURE.md) · [Closeout](../evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D254-DONOR-EXTENSION", "investigations": ["D254"],
+  "kind": "extension-supplier", "status": "pending",
+  "title": "Inherited-mark donor matching and verified size-six closed excursions",
+  "aliases": ["within-side quota dominance", "archived donor closure", "1995 size-six cap keys"],
+  "mechanism": "Recover exact marked frontiers, fix unmarked quotas, match residual physical categories in sorted order and apply exact pumps. A verified uniform-column closed excursion can expose additional marks.",
+  "input": "An independently certified size-six cap donor, a compatible mask, actual marked cuts or an exact returned block, and registered target demands.",
+  "topology": "Five whole cap pairs and one actual left single on eleven cap interiors.",
+  "domain": "Complete inherited-mark relation for fixed donors and masks. Twenty-three certified new physical types from the exact D253 residual, with arbitrary positive odd lifts.",
+  "ports": "Two exact inherited cap replacements L9 terminal zero and L10 terminal zero, both tagged frontiers and arbitrary final left exterior.",
+  "resources": "Both original tagged palettes, exact host quotas, independent returned marks and common shell.",
+  "output": "Exact independent cap supplier on the combined 1995-key domain, with exact reconstruction under compatible core selection.",
+  "exclusion": "Seven unresolved cap keys; bounded excursion output gives zero physical exclusions and leaves universal h*=12 open.",
+  "dependencies": ["K-D253-SIZE-SIX-CAP","K-D253-ADAPTIVE-BRIDGE"], "compatibility": [],
+  "primary": ["research/D254_ARCHIVED_DONOR_CLOSURE.md","evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md"],
+  "disposition": ["research/FINDINGS.md::## D254 constructive donor closure and bounded excursion positives"],
+  "navigation": ["evidence/validation/D254_ARCHIVED_DONOR/DIRECT_CROSSWALK.json"], "supersedes": []
+}
+```
+
+## D254 exact physical bypass families
+
+Two new D249 anchor-relocation shells lift two free pairs in common even increments while preserving the other free pair, compulsory demands and both literal S2 anchors. This supplies the Director's homogeneous four-left/seventeen-right adverse family for arbitrary odd quota levels u≤v and arbitrary odd flanks. The cap selects an already supplied hard key at gaps at least four. Every registered reduced original with the global minimum present on both sides also has an exact bypass using lawful whole-pair withholding, suitable singles and an already supplied cap. D236 restoration then applies in these exact domains. [Proof](D254_ARCHIVED_DONOR_CLOSURE.md) · [Exact domains](../evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D254-ADAPTIVE-BYPASS", "investigations": ["D254"],
+  "kind": "reconstruction", "status": "pending",
+  "title": "Size-six bypass with a common minimum or two homogeneous hot pairs",
+  "aliases": ["key 220 adverse original", "width eight twelve shell", "shared physical minimum"],
+  "mechanism": "Preserve simultaneous side minima in cap, or use returning equal-tag and opposite-tag anchor shells to enlarge two designated whole free pairs together.",
+  "input": "Registered h*=12 original with the interior minimum on both sides, or the exact homogeneous four-left/seventeen-right family with left quota weakly below the right quota.",
+  "topology": "Exact named four-section geometry with compatible ten-interior core and eleven-interior cap.",
+  "domain": "The two proved physical families and their admitted D236 restorations, ordinary graceful including physical reversal.",
+  "ports": "Both original S2 anchor indices, all actual side pairs and singles, both flanks.",
+  "resources": "D248 unit-free source, D249 return and common shells, D251 selection, a supplied D253 cap.",
+  "output": "Exact physical named reconstruction despite a restricted old selector using a missing cap key.",
+  "exclusion": "Bypass does not supply cap key 220 or every two-level original. Other cap architectures remain separate.",
+  "dependencies": ["D248","D249","K-D251-ODD-H10","K-D253-SIZE-SIX-CAP"], "compatibility": [],
+  "primary": ["research/D254_ARCHIVED_DONOR_CLOSURE.md::## Gap compression and the adverse physical family","evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"],
+  "disposition": ["research/FINDINGS.md::## D254 exact physical bypass families"], "navigation": [], "supersedes": []
+}
+```

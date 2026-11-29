@@ -24,4 +24,6 @@ An Owner packet may combine preparation, validation, scientific execution and bo
 
 Genuine computational resource exhaustion is not automatically a software defect. Diagnose the bottleneck and consider independently reviewed mathematical or algorithmic improvements under applicable scope. Avoid blind retries and limit escalation. STOP on exhausted authority or budgets, unresolved contradiction, unsafe recovery, or needed out-of-scope changes. Preserve partial evidence and classify incomplete work precisely.
 
+For exact named restoration audits, keep geometric counters distinct from role identifiers. Bind cap replacements by actual host and designated terminal index. Exercise the normal restoration-to-exterior path at both unit and higher inherited host quotas, including literal reversal, and reject a missing or duplicated designation. [D253 and D254 recurring controls](../research/RECURRING_DEFECTS.md#d253-named-audit-defects-addressed-in-d254)
+
 [Recurring defect register](../research/RECURRING_DEFECTS.md) · [Operational reference](OPERATIONS.md) · [Repository continuity](REPOSITORY_CONTINUITY.md).
