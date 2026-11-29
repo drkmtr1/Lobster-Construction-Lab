@@ -226,9 +226,13 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D247.
+Execute the bounded D248 balanced reservoir and unit-free core investigation.
 
-## D247 current result
+## D247 Director acceptance
+
+D247 is Director accepted in its exact mathematical and fixed-verification scopes. [Separate acceptance](evidence/validation/D248_BALANCED_RESERVOIR/D247_ACCEPTANCE.json). KEEP Project instructions v19 and repository reliability v17.
+
+## D247 result
 
 **PROVED — SHARED RESERVOIR, COMPLETE SELECTED THREE-VARIABLE SUPPLY AND BOUNDED UNIT-FREE MAGNITUDE REDUCTION.** Exact gap exchanges supply the right singles independently after lawful assignment of the maximum to H5. The closed midpoint and calibrated or adjacent-row constructions give arbitrary odd L2,H5,L5 with every other host unit, including all seven residual pairs and the gate (9,5). For unit-free cases still outside the exact suppliers, L2≤65 and each right single≤9 suffice as a residual magnitude bound; the exterior remains arbitrary odd. The corresponding named D244 joins and admitted D236 restorations follow. General bounded-free supply remains open and D245's historical counts are unchanged. Fixed verification only; no diagnostic prepared or released. KEEP Project instructions v19 and repository reliability v17. [Proof](research/D247_SHARED_HIGH_RESERVOIR.md) · [Reviews](evidence/validation/D247_SHARED_HIGH_RESERVOIR/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d247-shared-high-reservoir.md)
 

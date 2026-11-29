@@ -1267,3 +1267,7 @@ The Director accepts D246 at `dda77059359786deaed57e748267abd6ce4887ff` within i
 ## D247 symbolic closure and fixed verification
 
 Classify **PROVED — SHARED RESERVOIR, COMPLETE SELECTED THREE-VARIABLE SUPPLY AND BOUNDED UNIT-FREE MAGNITUDE REDUCTION**. The (9,5) gate and all seven rays were solved by construction. Stop after the independent proof and 27 fixed named controls. The conditional residual diagnostic was not prepared or executed. Preserve historical authority and evidence, KEEP project instructions v19 and reliability v17, and select no successor. [Proof](D247_SHARED_HIGH_RESERVOIR.md) · [Handoff](../handoffs/CODEX-20261129-d247-shared-high-reservoir.md).
+
+## D247 Director acceptance
+
+The Director accepts D247 at `ab1ab0f05deb750a212e38df51fffb13c46b4f0f` within its exact mathematical and fixed-verification scopes. The superseded diagnostic, previous coverage and historical restrictions remain in custody. [Separate acceptance](../evidence/validation/D248_BALANCED_RESERVOIR/D247_ACCEPTANCE.json).
