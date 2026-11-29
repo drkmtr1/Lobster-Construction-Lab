@@ -1,0 +1,37 @@
+{
+  "schema": "lcl.d252.qualification.v1",
+  "status": "QUALIFIED",
+  "preparation_checkout": "9b211d1a6de31969513dc363065c36340546aa5a",
+  "manifest_sha256": "416a9a19d92daed2b542890bed732b3a1f968b5d1c96ace176a00b8a6e80eaa3",
+  "normal_inventory_sha256": "b716e48b198b0b1117f35df2db062519d852d8e73f25c2358c31417c7db59f4d",
+  "interruption_inventory_sha256": "30d5bc34dd5b3423b67145698296af014b8a63f24856fba1d9bdcbe8e013ebe9",
+  "normal": {
+    "all_18_hard_and_five_unit_controls": true,
+    "protected_checks": 12,
+    "worker_events": 67585,
+    "primary_discovery_events": 0,
+    "archive_records": 20,
+    "archive_raw_bytes": 183714,
+    "conservative_cpu_seconds": 10.10975,
+    "wall_seconds": 10.422,
+    "peak_process_and_job_commit_bytes": [14897152, 15749120]
+  },
+  "interruption": {
+    "stop": "INNER_WALL",
+    "pending_only_custody": true,
+    "archive_records": 11,
+    "archive_raw_bytes": 14264,
+    "conservative_cpu_seconds": 13.749375,
+    "additional_member_sample_reserve_cpu_seconds": 0.03125,
+    "wall_seconds": 14.406,
+    "peak_process_and_job_commit_bytes": [12734464, 13586432]
+  },
+  "independent_review": {
+    "agent": "/root/d252_policy",
+    "status": "PASS",
+    "scope": "All 26 source bytes and 31 archived/raw pairs, actual receipt and task closure, native members and limits, single resume, drain, accounting and exact fixture dispositions.",
+    "input_bytes": 1151416,
+    "reserved_cpu_seconds": 1,
+    "reserved_wall_seconds": 3
+  }
+}
