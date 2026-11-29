@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D253 closeout for Director review. Partial independent size-six cap supply, **INCOMPLETE** at the registered primary-charge ceiling.
+**Current objective:** D254 archived-donor closure or exact adaptive bypass for the 30 unresolved size-six cap keys.
 
 ## Checkpoints and authority
 
@@ -9,10 +9,10 @@
 - **Accepted maintenance:** LCL-CONTEXT-OPT-001 corrective closeout at `7243953f5d3e54a7ec8d924c8dbe346efa17db85`. Separate synchronized Director acceptance at `c2e418c998f2649a5332179b0d8157cd98466951`. [Acceptance](evidence/validation/LCL_KNOWLEDGE_001/CONTEXT_ACCEPTANCE.json) · [Corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) · [Original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md)
 - **Accepted knowledge checkpoint:** LCL-KNOWLEDGE-001 at `6a6a5ba83df75049937d07415ee7715ce21459c7`. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) · [Acceptance record](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md) · [Knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md).
 - **Accepted science:** D251 at `a5cf1eacf9847b222d56e2239d7ab3aeb5f831a7`, accepted separately at `48c94986b77a065fe81abe2d3e23930d7b42e08e`. [Director acceptance](evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md) · [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md).
-- **Latest accepted science:** D252 at `ea54c874ca6a658f435aca39f7d0540726d69ef5`, with complete cap and exact odd h*=11 residue supply, accepted separately at `d4944028d48093dbf7b69989ad86ed05fc38f5e7`. [Separate acceptance](evidence/validation/D253_SIZE_SIX_CAP/D252_ACCEPTANCE.md) · [D252 theorem](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).
-- **Pending D253:** preparation `ea08f2da379954b2336127abf11d232bc0986dc2`, qualified execution checkout `19110c15f401bfeb78a3dec37a9ef2b15bcb163b`. [Proof](research/D253_SIZE_SIX_TERMINAL_CAP.md) · [Closeout](evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d253-size-six-cap.md).
+- **Accepted science:** D252 at `ea54c874ca6a658f435aca39f7d0540726d69ef5`, complete cap and exact odd h*=11 residue supply. [Separate acceptance](evidence/validation/D253_SIZE_SIX_CAP/D252_ACCEPTANCE.md) · [D252 theorem](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).
+- **Latest accepted science:** D253 at `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f` in the exact partial 1,972-type domain. Historical science remains INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [D253 proof](research/D253_SIZE_SIX_TERMINAL_CAP.md) · [Closeout](evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d253-size-six-cap.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
-- **Authority:** D253 scientific release used once and stopped cooperatively at exactly 64 million primary charges. The one post-attempt audit repair was used. Further attempts, broader residues and policy release have no authority under this packet.
+- **Authority:** D254 exact donor/mask closure, physical bypass challenge and gated bounded excursion discovery on the registered residual only. D253 replay, other reduced sizes and policy release are outside the packet.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -31,4 +31,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D253.**
+**D254 archived-donor closure and exact adaptive bypass challenge.**

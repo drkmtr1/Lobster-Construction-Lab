@@ -1146,9 +1146,19 @@ The size-six all-unit cap at n=6 is feasible without a uniform growth mark. No Î
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D253-LOCAL-MARK-ADVERSE", "investigations": ["D253"],
-  "kind": "obstruction", "status": "pending", "title": "Restricted size-six unit and isolated H1-five mark obstructions",
-  "aliases": ["missing consecutive lower outputs", "no uniform mark", "six high cross balance"],
+  "schema": 1,
+  "id": "K-D253-LOCAL-MARK-ADVERSE",
+  "investigations": [
+    "D253"
+  ],
+  "kind": "obstruction",
+  "status": "accepted",
+  "title": "Restricted size-six unit and isolated H1-five mark obstructions",
+  "aliases": [
+    "missing consecutive lower outputs",
+    "no uniform mark",
+    "six high cross balance"
+  ],
   "mechanism": "Forced prefix and suffix moment, exact tagged scheduled-resource availability and even high balance.",
   "input": "Size-six restricted tagged cap at the stated numerical demands or a proposed positive uniform cut.",
   "topology": "Terminal cap whose replacements occupy L9 and L10.",
@@ -1157,9 +1167,18 @@ The size-six all-unit cap at n=6 is feasible without a uniform growth mark. No Î
   "resources": "Both palettes, exact low shifts and high crossing counts.",
   "output": "No marked unit allocation, no required Î£4 at isolated H1-five, and necessary high-count bound.",
   "exclusion": "Does not exclude an unmarked cap, alternate physical placement or original gracefulness.",
-  "dependencies": ["D252"], "compatibility": [],
-  "primary": ["research/D253_SIZE_SIX_TERMINAL_CAP.md::## Tagged palettes and restricted model"],
-  "disposition": ["research/FAILED_HYPOTHESES.md::## D253 restricted tagged unit mark and local resource obstructions"],
-  "navigation": [], "supersedes": []
+  "dependencies": [
+    "D252"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D253_SIZE_SIX_TERMINAL_CAP.md::## Tagged palettes and restricted model"
+  ],
+  "disposition": [
+    "research/FAILED_HYPOTHESES.md::## D253 restricted tagged unit mark and local resource obstructions",
+    "research/DECISIONS.md::## D253 Director acceptance of partial size-six supply"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```

@@ -2576,10 +2576,19 @@ Pending Director review, D253 supplies arbitrary positive odd magnitudes for 1,9
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D253-SIZE-SIX-CAP", "investigations": ["D253"],
-  "kind": "standalone-supplier", "status": "pending",
+  "schema": 1,
+  "id": "K-D253-SIZE-SIX-CAP",
+  "investigations": [
+    "D253"
+  ],
+  "kind": "standalone-supplier",
+  "status": "accepted",
   "title": "Partial movable size-six cap supply and exact unbounded magnitude lift",
-  "aliases": ["eleven interiors", "wider pending excursions", "1972 physical keys"],
+  "aliases": [
+    "eleven interiors",
+    "wider pending excursions",
+    "1972 physical keys"
+  ],
   "mechanism": "Exact tagged row cover and symbolic state excursions, independent marked quota insertion and eleven-wide common augmentation.",
   "input": "Actual odd-left and even-right eleven-interior type whose minimum-one clamped key is in the certified partition.",
   "topology": "Four-section lobster, five actual whole cap pairs and one left single.",
@@ -2588,19 +2597,41 @@ Pending Director review, D253 supplies arbitrary positive odd magnitudes for 1,9
   "resources": "Both exact endpoint palettes, independent required Sigma marks, common exterior-neutral shell.",
   "output": "Complete arbitrary-odd cap allocation for each admitted type, independent of core width.",
   "exclusion": "Thirty unresolved types; no complete registered physical domain or architecture exclusion.",
-  "dependencies": ["D241","D252"], "compatibility": [],
-  "primary": ["research/D253_SIZE_SIX_TERMINAL_CAP.md", "evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md"],
-  "disposition": ["research/FINDINGS.md::## D253 partial movable size-six cap supply"],
-  "navigation": ["evidence/runs/d253-size-six-cap-001/terminal.json"], "supersedes": []
+  "dependencies": [
+    "D241",
+    "D252"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D253_SIZE_SIX_TERMINAL_CAP.md",
+    "evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D253 partial movable size-six cap supply",
+    "research/DECISIONS.md::## D253 Director acceptance of partial size-six supply"
+  ],
+  "navigation": [
+    "evidence/runs/d253-size-six-cap-001/terminal.json"
+  ],
+  "supersedes": []
 }
 ```
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D253-ADAPTIVE-BRIDGE", "investigations": ["D253"],
-  "kind": "reconstruction", "status": "conditional",
+  "schema": 1,
+  "id": "K-D253-ADAPTIVE-BRIDGE",
+  "investigations": [
+    "D253"
+  ],
+  "kind": "reconstruction",
+  "status": "conditional",
   "title": "Exact adaptive D251 bridge to movable size-six cap",
-  "aliases": ["two withheld pairs", "h equals twelve", "restoration before terminal cap"],
+  "aliases": [
+    "two withheld pairs",
+    "h equals twelve",
+    "restoration before terminal cap"
+  ],
   "mechanism": "Withhold two lawful actual whole pairs, use the temporary h=10 geometry for D251 selection, attach the exact widened cap and grow the actual exterior.",
   "input": "Registered reduced odd h=12 original admitting an independently supplied compatible cap after actual core selection, or an admitted D236 deletion log to it.",
   "topology": "Four sections, even left count at least two, odd right count at least three, interior sum 2h minus three.",
@@ -2609,8 +2640,22 @@ Pending Director review, D253 supplies arbitrary positive odd magnitudes for 1,9
   "resources": "D251 returning core, D236 restored returning packets and compatible terminal cap.",
   "output": "Complete named original graceful labeling and physical reversal.",
   "exclusion": "No universal h=12 kernel supply from incomplete cap coverage; other residues, imposed placements and arbitrary parity remain separate.",
-  "dependencies": ["D236","D241","K-D251-ODD-H10","K-D253-SIZE-SIX-CAP"], "compatibility": [],
-  "primary": ["research/D253_SIZE_SIX_TERMINAL_CAP.md::## Physical bridge", "evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md::## Exact partial magnitude and physical theorem"],
-  "disposition": ["research/FINDINGS.md::## D253 partial movable size-six cap supply"], "navigation": [], "supersedes": []
+  "dependencies": [
+    "D236",
+    "D241",
+    "K-D251-ODD-H10",
+    "K-D253-SIZE-SIX-CAP"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D253_SIZE_SIX_TERMINAL_CAP.md::## Physical bridge",
+    "evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md::## Exact partial magnitude and physical theorem"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D253 partial movable size-six cap supply",
+    "research/DECISIONS.md::## D253 Director acceptance of partial size-six supply"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```

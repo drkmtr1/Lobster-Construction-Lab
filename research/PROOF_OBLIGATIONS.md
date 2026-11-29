@@ -1397,9 +1397,19 @@ D252 was separately accepted at `d4944028d48093dbf7b69989ad86ed05fc38f5e7`; its 
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D253-RESIDUAL-CAP", "investigations": ["D253"],
-  "kind": "obligation", "status": "incomplete", "title": "Complete size-six physical cap or exact adaptive bypass",
-  "aliases": ["thirty remaining side count patterns", "primary charge ceiling", "h star twelve"],
+  "schema": 1,
+  "id": "K-D253-RESIDUAL-CAP",
+  "investigations": [
+    "D253"
+  ],
+  "kind": "obligation",
+  "status": "incomplete",
+  "title": "Complete size-six physical cap or exact adaptive bypass",
+  "aliases": [
+    "thirty remaining side count patterns",
+    "primary charge ceiling",
+    "h star twelve"
+  ],
   "mechanism": "Independent supply of normalized marked keys, alternate whole-type rays or exact physical adaptive bypass.",
   "input": "Thirty registered normalized physical side keys lacking published certificates, or all registered h=12 originals for a bypass.",
   "topology": "Eleven cap interiors with five whole pairs and one left single, compatible with the movable D251 core bridge.",
@@ -1408,9 +1418,21 @@ D252 was separately accepted at `d4944028d48093dbf7b69989ad86ed05fc38f5e7`; its 
   "resources": "Frozen census, archived positive and limited traversal evidence, compatible incoming returning source.",
   "output": "A remaining supplier or exact alternative ensuring a compatible cap on each original.",
   "exclusion": "Effort stop and omitted orientations prove no marked architecture or ordinary exclusion.",
-  "dependencies": ["K-D253-SIZE-SIX-CAP","K-D253-ADAPTIVE-BRIDGE"], "compatibility": [],
-  "primary": ["evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md"],
-  "disposition": ["research/PROOF_OBLIGATIONS.md::## D252 Director-disposed size-five result and D253 residual width-six obligation"],
-  "navigation": ["evidence/runs/d253-size-six-cap-001/terminal.json"], "supersedes": []
+  "dependencies": [
+    "K-D253-SIZE-SIX-CAP",
+    "K-D253-ADAPTIVE-BRIDGE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/PROOF_OBLIGATIONS.md::## D252 Director-disposed size-five result and D253 residual width-six obligation",
+    "research/DECISIONS.md::## D253 Director acceptance of partial size-six supply"
+  ],
+  "navigation": [
+    "evidence/runs/d253-size-six-cap-001/terminal.json"
+  ],
+  "supersedes": []
 }
 ```
