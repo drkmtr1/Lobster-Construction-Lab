@@ -1046,3 +1046,7 @@ The D238 paired-positive witness settles the exact both-flank-five comparison in
 ## D239 fixed auxiliary scope limitations
 
 Retaining hubs (n,1) with the observed zero-parent direct/direct/direct/reflected cycle can only produce the h=10 case, as shown by an exact reflection-orbit invariant. This includes both signs of t in that cycle. The wide-core realization has an exact lower quota three at its nonzero hub. It cannot handle the narrow ℓ=2 split by swapping the two actual allocations either. These are exact failures in specific retained architectures, not exclusions of ℓ=2 generally. Three other arithmetic families do supply narrow-side examples. [Proof](D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md).
+
+## D240 exact D239 unit-step affine hypothesis
+
+A common order-stable integer affine hub-zero core with constant extra/parent parity, the registered fixed incidences and all three even-side attachments strictly below the nonzero hub cannot cover every \(k\ge0\). Both exact spectrum and actual closure are enforced. The initial signed slope constraints and subsequent cycles already force a collision. The historical D239 proposal is symbolically resolved and superseded with no implementation or execution. Other step sizes, residue-dependent constructions, other hubs and ordinary representations remain outside the exclusion. [Proof](D240_UNIT_STEP_AFFINE_OBSTRUCTION.md).

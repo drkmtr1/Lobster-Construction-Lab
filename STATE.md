@@ -226,9 +226,13 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Independently resolve the D240 symbolic challenge to the registered D239 affine model.
+Director review of D240.
 
-## D239 current result
+## D240 current result
+
+**SYMBOLICALLY PROVED.** The exact D239 order-stable, constant-parity, integer unit-step affine hub-zero model for \(h=11+k,\ell=2,j=17+2k\) cannot supply the whole ray. The independent mathematical and strategic reviews passed. The D239 proposal is symbolically resolved and superseded, never implemented or executed, with its original bytes retained. No finite-order or ordinary gracefulness exclusion follows. D236's general compatible-kernel and reconstruction obligations, D237/D239's exact paired subfamilies, and all historical statuses remain in their stated scopes. KEEP v17. [Proof](research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md) · [Review](evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/SEPARATE_MATHEMATICAL_REVIEW.md) · [Handoff](handoffs/CODEX-20261128-d240-unit-step-affine-obstruction.md)
+
+## D239 retained result
 
 The v17 research reliability policy is adopted prospectively in AGENTS.md with a durable defect register. Executed qualification is mandatory before hybrid scientific release. Bounded autonomous defect recovery applies only to a new Owner packet that explicitly authorizes it. [Policy](docs/RESEARCH_RELIABILITY.md) · [Defect register](research/RECURRING_DEFECTS.md)
 
