@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D238 task-specific operational readiness qualification.
+Establish fresh D238 admission and release the one authorized scientific invocation only if admission passes.
 
 ## D238 operational readiness result
 
@@ -482,3 +482,7 @@ Director accepts the exact D236 log and supplemental growth, D237 complementary-
 ## D238 static Director disposition
 
 Director accepts D238 at `d54ffd15b27f39b4a754b5ab641ea3236adcdfcb` within its exact mathematical and static scopes. The conditional R226 theorem, primary and independent traversal, endpoint and reversal audit, frozen single target, and registered effort ceilings are accepted. Paired closure remains unresolved. New authority is limited to task-specific readiness qualification under Project instructions v16.
+
+## D238 Director readiness disposition
+
+The Director accepts the two exact observed inert cases at `85d8edf4706e29fc19daf2bdea6c4e1aa4bf5df2`. This records no observed scientific runtime result. The paired-closure question remains unresolved at acceptance. [Readiness acceptance](evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/READINESS_ACCEPTANCE.json).

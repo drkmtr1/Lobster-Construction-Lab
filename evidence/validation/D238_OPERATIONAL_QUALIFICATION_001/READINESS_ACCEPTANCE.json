@@ -1,0 +1,22 @@
+{
+  "schema": "lcl.d238.director-readiness-acceptance.v1",
+  "decision": "ACCEPT_EXACT_TWO_INERT_CASES",
+  "accepted_readiness_checkpoint": "85d8edf4706e29fc19daf2bdea6c4e1aa4bf5df2",
+  "preparation_checkpoint": "d54ffd15b27f39b4a754b5ab641ea3236adcdfcb",
+  "static_acceptance_checkpoint": "6b48a3ecce1606cc9f891837fae45e70a14f5acb",
+  "operational_candidate_checkpoint": "bf1e045a5e9295c537a54b1d4cf5a2f8762128e6",
+  "readiness_sha256": "653f5e3cea1e414f5de9beb289ca5dff316c6c10e3fac16f832d978d4fc37d84",
+  "scope": "observed normal and controlled inner Job-wall inert outcomes only",
+  "direct_checks": {
+    "qualification_artifacts": 10,
+    "operational_bindings": 8,
+    "scientific_bindings_unchanged": 21,
+    "raw_archive_records": 22,
+    "raw_archive_bytes": 29325,
+    "git_ancestry_upstream_pins_and_baseline": true
+  },
+  "measured_combined_cpu_seconds": 2.4375,
+  "measured_foreground_wall_seconds": 4.078,
+  "measurement_boundary": "through outer record publication, before measurement sidecar",
+  "scientific_status": "UNRESOLVED_AT_ACCEPTANCE"
+}
