@@ -1361,3 +1361,7 @@ At independently supplied S2 and any compatible old size F≥11, every seven arb
 ## D245 residual adaptive h=10 core obligation
 
 The recorded constructive crosswalk leaves 12,080 of 36,575 global types without a whole-type supplier, including 39 with the proved clamp-five marked-architecture exclusion. Exact guarded larger-magnitude families and particular ordinary compatible allocations can hold within this residual. To close the h=10 residue one still needs an adaptive core supplier for every remaining magnitude realization, or another exact return and reconstruction proving the same covering relation. The gate does not exclude unmarked S2 supply. Do not infer results for g=7,8,9 or reinterpret D244, D235 or earlier evidence. [Proof](D245_ADAPTIVE_ARBITRARY_ODD_CORE.md) · [Crosswalk](../evidence/validation/D245_ADAPTIVE_ODD_CORE/CROSSWALK.json).
+
+## D246 exact residual bounded-free interface
+
+The selected arbitrary-odd L2 and L5 unit-other-host supplier is discharged. For the broader h=10 kernel, the large-free case is supplied and an exact lawful bounded-free remainder can always be selected otherwise. Universal compatible core supply at independently bounded six free values ≤39 and independently arbitrary actual L2,H5,L6,L7,L5 remains open. This is a reduced sufficient obligation, not a requirement to supply every possible partition. D245's historical 24,495 crosswalk, 12,080 residual count, and 39 marked-architecture exclusions retain their exact meaning; they were not rescanned. [Proof](D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md).

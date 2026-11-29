@@ -1070,3 +1070,7 @@ The unit cap admits no growth mark even under alternative allocations at its sol
 ## D245 clamp-five core growth gate
 
 A legal uniform Σ₂ requires three LL and three UU rows at L1, so the required mark is impossible at clamped quota five. This proves exclusion of the extreme and 39 global types in the registered marked architecture because every placement forces L1=5. Ordinary compatible S2 supply at a particular demand need not satisfy that mark. The fixed H5 positive rejects the competing suggestion that Σ₋₅ requires ten H5 rows; same-tag low rows can contribute to its frontier. No scientific traversal or original-target checker was invoked. [Proof](D245_ADAPTIVE_ARBITRARY_ODD_CORE.md#4-exact-obstruction-to-the-clamped-extreme).
+
+## D246 exact marked and raw-cut limits
+
+For the unit-other-host L2/L5 profile, a single raw L2 skew cut violates the four-high parity. The anchored lower prefix requires a high LU row, strengthening the exact crossing budget: simultaneous uniform Σ1 and Σ₋₂ are impossible at any q,t, and uniform Σ1 is impossible at (9,1). An anchored width-six auxiliary at unit demands on just the free hosts is likewise impossible, while its unanchored operand and anchored width-twelve successor are positive. These restricted negatives coexist with full S2 supply for the selected profile by the closed midpoint construction. [Proof](D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md).

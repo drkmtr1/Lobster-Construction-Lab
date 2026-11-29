@@ -226,7 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Execute the bounded D246 free-pair reduction and compulsory-single investigation.
+Director review of D246.
+
+## D246 current result
+
+**PROVED — BOUNDED-FREE REDUCTION AND COMPLETE SELECTED COMPULSORY-SINGLE S2 SUPPLY.** The width-six and anchored width-twelve operands and guarded same-side selection bound the six free values by 39 in the unresolved case. The closed midpoint, two skew rays and exact (4,2) insertion supply independent arbitrary positive odd L2 and L5 with the other core hosts unit. Exact compatible named cap reconstruction and admitted D236 restoration follow within the stated family. The two proposed marked gates fail only within their mark predicates and the target supply is settled constructively. No diagnostic was prepared or released. General bounded-free supply with the remaining arbitrary singles is open. KEEP Project instructions v19 and repository reliability v17. [Proof](research/D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md) · [Independent reviews](evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d246-free-pair-and-compulsory-single.md)
 
 ## D245 Director acceptance
 
