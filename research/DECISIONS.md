@@ -1271,3 +1271,7 @@ Classify **PROVED — SHARED RESERVOIR, COMPLETE SELECTED THREE-VARIABLE SUPPLY 
 ## D247 Director acceptance
 
 The Director accepts D247 at `ab1ab0f05deb750a212e38df51fffb13c46b4f0f` within its exact mathematical and fixed-verification scopes. The superseded diagnostic, previous coverage and historical restrictions remain in custody. [Separate acceptance](../evidence/validation/D248_BALANCED_RESERVOIR/D247_ACCEPTANCE.json).
+
+## D248 complete unit-free symbolic supply and fixed verification
+
+Classify **PROVED — COMPLETE UNIT-FREE CORE SUPPLY**. After exact verification of the proposed arithmetic menu, the 81 whole-type residuals were discharged by explicit reservoir and raw-band formulas. Freeze only predetermined fixed checks and use no scientific search, operational qualification or release. Preserve D245 and prior historical scopes. KEEP Project instructions v19 and repository reliability v17. [Proof](D248_COMPLETE_UNIT_FREE_CORE.md) · [Handoff](../handoffs/CODEX-20261129-d248-complete-unit-free-core.md).

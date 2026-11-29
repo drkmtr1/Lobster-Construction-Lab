@@ -226,7 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Execute the bounded D248 balanced reservoir and unit-free core investigation.
+Director review of D248.
+
+## D248 current result
+
+**PROVED — COMPLETE UNIT-FREE CORE SUPPLY.** The exact arithmetic crosswalk verified 733+240+101 constructive types out of 1,155; explicit odd-reservoir and raw-band formulas prove all 81 remaining whole exterior rays from t=1. This supplies arbitrary positive odd L2,H5,L6,L7,L5 with the six free hosts unit, both S2 anchors and the lawful canonical orientation of actual right singles. The named three-unit-pair capacity rule, D244 cap and admitted restorations follow, including the two-left/three-right exceptional subfamily and the exact common-free and common-interior extensions. General bounded-free supply remains open. Fixed checks only; the conditional diagnostic was never prepared or executed. Historical coverage is unchanged. KEEP Project instructions v19 and repository reliability v17. [Proof](research/D248_COMPLETE_UNIT_FREE_CORE.md) · [Reviews](evidence/validation/D248_BALANCED_RESERVOIR/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d248-complete-unit-free-core.md)
 
 ## D247 Director acceptance
 

@@ -1369,3 +1369,7 @@ The selected arbitrary-odd L2 and L5 unit-other-host supplier is discharged. For
 ## D247 reduced unit-free compulsory-single interface
 
 Complete supply holds for independent right singles with unit L2 and for the selected L2/H5/L5 triple with unit L6,L7. With the six free hosts unit and the largest actual right singleton sent to H5, the remaining four-single obligation reduces to L2≤65 and right singles≤9, with right exterior still independently arbitrary. The support-dependent reservoir and dominant-L2 guards give further positives. General bounded-free supply and universal supply of all remaining unit-free bounded-single cases remain open. D245's exact historical crosswalk and marked exclusions were not revisited. [Proof](D247_SHARED_HIGH_RESERVOIR.md).
+
+## D248 unit-free obligation discharged
+
+Arbitrary positive odd compulsory core demands and right exterior are supplied with six unit free hosts by D248, assigning actual right singletons to the canonical decreasing orientation. A physical h=10 kernel can use this whenever the stated actual unit-pair capacity reaches three. The common free and interior extensions are exact; general bounded-free supply and residual h=10 kernels with no admitted assignment still require work. This does not revise D245's historical crosswalk or earlier reports. [Proof](D248_COMPLETE_UNIT_FREE_CORE.md) · [Arithmetic crosswalk](../evidence/validation/D248_BALANCED_RESERVOIR/CROSSWALK.json).

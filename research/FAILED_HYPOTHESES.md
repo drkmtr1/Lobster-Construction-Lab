@@ -1078,3 +1078,7 @@ For the unit-other-host L2/L5 profile, a single raw L2 skew cut violates the fou
 ## D247 limits of the initial exchange and bounded reduction
 
 The explicit two-half reservoir guard is sufficient for its matching. The adjacent old H5 row gives a separate construction below the initial guard in the L2/L5/H5 residuals. This does not amend D246's two marked obstructions. The seven residual pairs are positive for every odd exterior by direct formulas, so the proposed fourteen-vector traversal was unnecessary and no negative or incomplete computational result is inferred. [Proof](D247_SHARED_HIGH_RESERVOIR.md#3-symbolic-closure-of-the-seven-residual-pairs).
+
+## D248 finite menu complement and exact ray disposition
+
+The original sufficient menu leaves 81 canonical positive-odd unit-free types. It is not a feasibility characterization. The two gate types and every other menu residual have explicit anchored t=1 rays, so the conditional ray diagnostic is superseded before preparation or execution. No search-negative, cap, or ordinary infeasibility follows. Retain the distinct earlier D246 marked obstructions. [Proof](D248_COMPLETE_UNIT_FREE_CORE.md).
