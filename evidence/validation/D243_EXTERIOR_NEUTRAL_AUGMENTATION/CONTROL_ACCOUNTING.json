@@ -1,0 +1,75 @@
+{
+  "schema": "lcl.d243.fixed-control-verification.v1",
+  "checkout": "70a424d03b2ea842f9428ae8a73893d2c593133d",
+  "command": ".venv/Scripts/python.exe -I -B -S evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/VERIFY_FIXED_CONTROLS.py",
+  "scope": "deterministic construction checks for four frozen controls; no scientific release",
+  "checker_calls": 8,
+  "endpoint_differences": 1432,
+  "fixture_events": 13774,
+  "additional_bounded_probe_and_copy_event_reserve": 2048,
+  "process_cpu_through_check_seconds": 0.015625,
+  "outer_cpu_through_copy_seconds": 0.15625,
+  "foreground_seconds_through_copy_and_digest": 0.4982224,
+  "conservative_cpu_reserve_seconds": 0.9964448,
+  "final_accounting_publication_reserved_cpu_seconds": 1,
+  "final_accounting_publication_reserved_wall_seconds": 1,
+  "raw_path": "runs/d243-fixed-controls-001.json",
+  "archive_bytes": 48395,
+  "archive_sha256": "04bdbb0903dd3ddb9e581b37b4971d583a816c0f8e807ae3e9364f451385020b",
+  "interpreter_hashes": {
+    "launcher": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+    "base": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+    "dll": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+    "venv_cfg": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b"
+  },
+  "current_loaded_project_sources": {
+    "lcl": "lcl/__init__.py",
+    "lcl.verify": "lcl/verify.py"
+  },
+  "controls": [
+    {
+      "id": "h10-left-five",
+      "edges": 77,
+      "core": 31,
+      "cut": [
+        15,
+        13
+      ],
+      "cap_n": 12,
+      "terminals": 55
+    },
+    {
+      "id": "h11-minimum-right",
+      "edges": 85,
+      "core": 39,
+      "cut": [
+        19,
+        16
+      ],
+      "cap_n": 11,
+      "terminals": 61
+    },
+    {
+      "id": "h12-two-fives",
+      "edges": 95,
+      "core": 45,
+      "cut": [
+        22,
+        18
+      ],
+      "cap_n": 12,
+      "terminals": 69
+    },
+    {
+      "id": "h13-last-right-five",
+      "edges": 101,
+      "core": 51,
+      "cut": [
+        25,
+        20
+      ],
+      "cap_n": 11,
+      "terminals": 73
+    }
+  ]
+}
