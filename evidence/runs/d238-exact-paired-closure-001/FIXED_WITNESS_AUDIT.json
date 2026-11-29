@@ -1,0 +1,61 @@
+{
+  "schema": "lcl.d238.scientific-readonly-audit.v1",
+  "status": "PASS_FIXED_POSITIVE",
+  "scope": "read-only arithmetic on the one archived witness; no traversal or checker invocation by this audit",
+  "tau": [
+    {
+      "extra": "e:0:0:0",
+      "parent": "b:0:0",
+      "index": 16,
+      "parent_index": 0,
+      "tau": 8
+    },
+    {
+      "extra": "e:0:0:1",
+      "parent": "b:0:0",
+      "index": 8,
+      "parent_index": 0,
+      "tau": 4
+    },
+    {
+      "extra": "e:3:0:0",
+      "parent": "b:3:0",
+      "index": 4,
+      "parent_index": 10,
+      "tau": 7
+    },
+    {
+      "extra": "e:3:0:1",
+      "parent": "b:3:0",
+      "index": 7,
+      "parent_index": 10,
+      "tau": 16
+    }
+  ],
+  "missing_odd_after_matching": [
+    15,
+    17,
+    21,
+    33
+  ],
+  "auxiliary_edge_differences": 24,
+  "actual_original_and_reversal_differences": 98,
+  "directions": {
+    "original": {
+      "graph_sha256": "c6bd6dcb7ce5d2de9fa00dc1f17bc49a5e329a3ff9a83ea48d0f75bd40294a5b",
+      "graph_and_label_sha256": "e784b48084e790b4b5924a39147102b28854abca5993e4827a2026b6f3778114",
+      "edge_count": 49,
+      "protected_checker_record_valid": true
+    },
+    "reversal": {
+      "graph_sha256": "d86349aa64e008b2e3d680ea8428edb03745f4961c0cc4b2e1bbcc04ee25ddbb",
+      "graph_and_label_sha256": "f79d7d634121212410956740791846578972ba3cd881b5f27e4d4c5f2aa9fa80",
+      "edge_count": 49,
+      "protected_checker_record_valid": true
+    }
+  },
+  "total_endpoint_differences_checked": 122,
+  "primary_exhausted": false,
+  "independent_exhaustion_started": false,
+  "charges_reconciled": true
+}

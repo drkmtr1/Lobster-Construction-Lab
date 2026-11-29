@@ -1,0 +1,40 @@
+{
+  "receipt": "runs/d238-exact-paired-closure-001-admission.json",
+  "receipt_sha256": "06f84efb0e84668a0eaac2c105f76031eb2f82757ce5810ea26b9a89a202c726",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d238_operations\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d238-exact-paired-closure-001-admission.json\"",
+    "06f84efb0e84668a0eaac2c105f76031eb2f82757ce5810ea26b9a89a202c726",
+    "272447546"
+  ],
+  "start_utc": "2026-11-29T06:47:48.9792369+00:00",
+  "end_utc": "2026-11-29T06:47:49.9869373+00:00",
+  "start_tick": 272208546,
+  "absolute_stop_tick": 272447546,
+  "hard_deadline_tick": 272448546,
+  "foreground_seconds": 1,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.0625,
+  "observer_exit": 0,
+  "outer_monitor_cpu_seconds": 0.5625,
+  "combined_cpu_seconds": 1.375,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 31752,
+      "signaled": true,
+      "cpu_seconds": 0.0
+    },
+    "worker": {
+      "pid": 31788,
+      "signaled": true,
+      "cpu_seconds": 0.75
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "7ea56f13ec7d110c86cb689a3d8193a7143caa17252b2890f94467fc87ad0038"
+}

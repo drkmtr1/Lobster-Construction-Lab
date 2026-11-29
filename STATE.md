@@ -226,9 +226,13 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Establish fresh D238 admission and release the one authorized scientific invocation only if admission passes.
+Director review of the D238 one-shot scientific outcome and exact evidence.
 
-## D238 operational readiness result
+## D238 scientific result
+
+**PAIRED_POSITIVE.** The single authorized supervised run produced and durably recorded an audited witness for the exact 49-edge both-flank-five original and physical reversal. The auxiliary closes under τ cycle 16→8→4→7→16 and restores odd differences {15,17,21,33}. Actual endpoints and the in-driver protected original-target checks passed in both directions. Primary stopped at the first audited positive after 31,942 primary and 31,951 combined charges. Neither traversal exhausted and the independent exhaustion branch did not start. Actual combined CPU 1.390625 s and foreground wall 1.016 s, two Job members drained. All 14 raw records and all 21/8 frozen bindings verified. No further release authorized. [Witness](evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md) · [Handoff](handoffs/CODEX-20261128-d238-scientific-execution.md)
+
+## D238 retained operational readiness result
 
 **QUALIFIED_INERT_READINESS.** The separately frozen D238 V9/V2 binding passed the two authorized inert controls, with one natural completion and one controlled inner Job-wall stop preserving its temporary record. Both Jobs drained after one resume with the exact 256/512 MiB committed-memory limits. Total observed foreground use was 2.4375 CPU and 4.078 wall seconds. The allocation cache's exact 16,710 bytes are reversibly quarantined and all eight unrelated D238 cache files remain at source. Project import closure was bytecode-free. All 21 scientific bindings and protected refs remain unchanged. Scientific destinations and authority are vacant. The paired-closure question remains unresolved, and any scientific execution needs explicit Owner authority and fresh admission. [Qualification](evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json) · [Handoff](handoffs/CODEX-20261128-d238-operational-qualification.md)
 

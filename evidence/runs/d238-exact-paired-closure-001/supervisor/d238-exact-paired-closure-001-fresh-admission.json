@@ -1,0 +1,89 @@
+{
+  "schema": "lcl.d238.fresh-admission.v1",
+  "run_id": "d238-exact-paired-closure-001",
+  "status": "PASSED_WITHOUT_SCIENCE_RELEASE",
+  "execution_checkout": "1803222cef36e94dd3e3af91bd184ab1e8bac2d8",
+  "readiness_acceptance_checkpoint": "8a4b7f8c88815d4bb6ae4e6d3dc7c538adf2a68c",
+  "readiness_acceptance_sha256": "8cffe701e4d47f4852569c08c0be001c6e891db546e007566e6fb31098bc4239",
+  "owner_authority_sha256": "3e8a674568f5b6fbe4532e053d6cbf2abb645d98f108fa06a29384915d8f4b7e",
+  "readiness_sha256": "653f5e3cea1e414f5de9beb289ca5dff316c6c10e3fac16f832d978d4fc37d84",
+  "target": {
+    "original_graph_sha256": "c6bd6dcb7ce5d2de9fa00dc1f17bc49a5e329a3ff9a83ea48d0f75bd40294a5b",
+    "reversal_graph_sha256": "d86349aa64e008b2e3d680ea8428edb03745f4961c0cc4b2e1bbcc04ee25ddbb",
+    "original_vertices": 50,
+    "original_edges": 49,
+    "auxiliary_vertices": 25,
+    "auxiliary_edges": 24,
+    "extras": 4,
+    "unit_quotas": [
+      2,
+      15
+    ],
+    "target_file_sha256": "ff7b17a19f5d9fe6a4b904f3bb54a066663b8f87f8d988bd7c2da2502e49c2ab"
+  },
+  "live": {
+    "checkout": "1803222cef36e94dd3e3af91bd184ab1e8bac2d8",
+    "checked_utc": "2026-11-28T20:47:27.2477977-10:00",
+    "probe": {
+      "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+      "artifacts": {
+        "launcher": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+        "base": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "dll": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll",
+        "venv_cfg": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\pyvenv.cfg"
+      },
+      "sha256": {
+        "launcher": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+        "base": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+        "dll": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+        "venv_cfg": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b"
+      },
+      "bytecode_generation_disabled": true,
+      "scientific_modules_imported": [],
+      "source_paths": [
+        "lcl/__init__.py",
+        "lcl/allocation.py",
+        "lcl/model.py",
+        "lcl/verify.py",
+        "research/d204_readiness_v9/native.py",
+        "research/d235_operations_v2/job_memory.py",
+        "research/d235_operations_v2/observe_v2.py",
+        "research/d238_operations/inert.py",
+        "research/d238_operations/observe.py",
+        "research/d238_operations/probe.py",
+        "research/d238_paired_closure/driver.py",
+        "research/d238_paired_closure/independent.py",
+        "research/d238_paired_closure/primary.py"
+      ],
+      "startup_paths": [
+        "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab",
+        "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip",
+        "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\DLLs",
+        "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\Lib",
+        "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313",
+        "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv",
+        "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Lib\\site-packages"
+      ],
+      "stdlib_shadow_checks": 21,
+      "closure_cache_objects": 0,
+      "manifest_bindings": 21
+    },
+    "protected": {
+      "baseline_tag": "refs/tags/lcl-v0.1.0-baseline",
+      "tag_object": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+      "tag_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+      "mdl": "858a8c1fcfda87ba40bb1adee498a6131504a803",
+      "bounded": "e48b94eec4091b4fe189e325cab2eda464409943"
+    },
+    "scientific_source_bindings": 21,
+    "rectified_cache": {
+      "creation_utc": "2026-11-29T05:52:07.2184412Z",
+      "sha256": "401d5e915fbe0a3c147daa895f1777e6f58c41e72564201d04d5ac3142ec42e3",
+      "attributes": "Archive",
+      "bytes": 16710,
+      "last_write_utc": "2026-11-21T06:25:50.0790105Z"
+    }
+  },
+  "scientific_sidecars_vacant": true,
+  "operational_bindings_verified": 8
+}

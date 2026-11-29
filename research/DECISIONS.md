@@ -1197,3 +1197,7 @@ The Director accepts the observed normal completion and controlled inner Job-wal
 ## D238 one-shot Owner execution authority
 
 The Owner separately authorizes at most one scientific invocation for `d238-exact-paired-closure-001` on the exact frozen 49-edge target. Readiness acceptance is `8a4b7f8c88815d4bb6ae4e6d3dc7c538adf2a68c`. Use only the frozen Science supervisor route after fresh admission on a synchronized checkout. An uncertain release consumes this authority. No retry, budget escalation, new target, diagnostic change, replay or successor. [Owner authority](../evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/SCIENCE_AUTHORITY.json).
+
+## D238 one-shot scientific closeout
+
+Fresh live admission passed after separate readiness acceptance and exact Owner authority. Release the frozen Science route once. It finished naturally with the first audited paired-positive witness. Preserve 14 exact raw records, including receipt and terminal Job accounting. Separate science and operations reviews passed. No retry, cap escalation, replay, downstream selection or successor. Preserve Project instructions v16 and all protected evidence. [Handoff](../handoffs/CODEX-20261128-d238-scientific-execution.md).
