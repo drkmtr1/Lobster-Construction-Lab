@@ -1028,3 +1028,7 @@ The retained Windows Job setup with the added per-process working-set setting co
 ## D235 V2 bounded stop
 
 The previously registered marked diagnosis stopped at the 26,000,000 shared charge ceiling. Six aggregate types have no audited-positive observation. There was no corroborated exhaustion, contradiction, pending audit or architecture exclusion. Placement and shared limits leave an incomplete search and do not exclude marked seeds, other S2 geometry or ordinary gracefulness. The V1 native privilege blocker remains historical. The V2 committed-memory setting passed the separately approved native gate. [Actual V2 result](../evidence/runs/d235-growth-marked-pair-kernel-002/EXECUTION_REPORT.md).
+
+## D236 precise compatible-cap limitations
+
+The attempt to use the standard D229 S1 or S2 terminal cap for all arbitrary odd originals is false. At L1 odd Q≥5 with all seven other new quotas unit, both lower weights 0,1 exist, four highs are LU, and the LL low displacement deficit is three. Both possible host-count patterns contradict those lower weights. The 45-edge one-flank-five original has both an ordinary D222 positive and a separate one-extra carry marked positive. The both-flank-five adverse works in either physical orientation within the stated cap geometry. The exact n=6 two-UL-donor Σ₂ attempt also fails, while its unmarked allocation is positive. These are architecture limitations only. [Proof](ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md).
