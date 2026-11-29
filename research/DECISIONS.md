@@ -1259,3 +1259,7 @@ The Director accepts D245 at `8033f07aaca11a88642bf0eb6d3a122eddd1c0ec` within i
 ## D246 symbolic closure and fixed verification
 
 Classify the magnitude reduction and the selected L2/L5 S2 supplier **PROVED**. Adopt the closed midpoint route in the exact stated domain. It supplies both marked challenge originals and the entire unbounded objective directly, so decline the 15-key hybrid and verify only frozen controls. The validation did not perform candidate discovery, operational qualification, recovery, or a scientific release. Retain mandatory repository reliability v17 and Owner Project instructions v19. Preserve all historical dispositions and choose no successor. [Proof](D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md) · [Handoff](../handoffs/CODEX-20261129-d246-free-pair-and-compulsory-single.md).
+
+## D246 Director acceptance
+
+The Director accepts D246 at `dda77059359786deaed57e748267abd6ce4887ff` within its exact mathematical and fixed-verification scopes. The marked obstructions and the superseded, never prepared or executed diagnostic remain in custody. [Separate acceptance](../evidence/validation/D247_SHARED_HIGH_RESERVOIR/D246_ACCEPTANCE.json).

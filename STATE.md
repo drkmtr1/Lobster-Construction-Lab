@@ -226,9 +226,13 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D246.
+Execute the bounded D247 shared high reservoir and compulsory-single magnitude reduction.
 
-## D246 current result
+## D246 Director acceptance
+
+D246 is Director accepted in its full proved mathematical and fixed-verification scopes. Preserve the marked obstructions and historical diagnostic disposition. [Separate acceptance](evidence/validation/D247_SHARED_HIGH_RESERVOIR/D246_ACCEPTANCE.json). KEEP Project instructions v19 and repository reliability v17.
+
+## D246 result
 
 **PROVED — BOUNDED-FREE REDUCTION AND COMPLETE SELECTED COMPULSORY-SINGLE S2 SUPPLY.** The width-six and anchored width-twelve operands and guarded same-side selection bound the six free values by 39 in the unresolved case. The closed midpoint, two skew rays and exact (4,2) insertion supply independent arbitrary positive odd L2 and L5 with the other core hosts unit. Exact compatible named cap reconstruction and admitted D236 restoration follow within the stated family. The two proposed marked gates fail only within their mark predicates and the target supply is settled constructively. No diagnostic was prepared or released. General bounded-free supply with the remaining arbitrary singles is open. KEEP Project instructions v19 and repository reliability v17. [Proof](research/D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md) · [Independent reviews](evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d246-free-pair-and-compulsory-single.md)
 
