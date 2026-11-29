@@ -6,7 +6,7 @@ GitHub is a distribution channel, not automatic agent memory or scientific revie
 
 ## Intake
 
-1. Stop concurrent writers in the same working tree. Read `AGENTS.md`, `STATE.md`, this protocol, relevant authoritative research files and latest applicable handoff. OpenChamber also follows `docs/OPENCHAMBER_HANDOFF.md`; Codex follows `docs/CODEX_RETURN_PROMPT.md` when returning from OpenChamber.
+1. Stop concurrent writers in the same working tree. Follow [compact intake](CONTEXT_PROTOCOL.md), read this protocol and the actual task-dependent sources and latest applicable handoff. OpenChamber also follows `docs/OPENCHAMBER_HANDOFF.md`; Codex follows `docs/CODEX_RETURN_PROMPT.md` when returning from OpenChamber.
 2. Inspect `git status --short --branch`, `git rev-parse HEAD`, branch, tags and `git remote -v`. Fetch the intended remote and compare local and remote refs, the handoff and the last accepted research checkpoint. Inspect both committed and uncommitted changes. Reconcile divergence deliberately without losing either history or evidence. Never reset, overwrite or force-push as a routine synchronization step.
 3. Each agent uses a verified commit and the real files, not another agent's chat memory. A separate checkout must fetch and verify the stated SHA before resuming. Uncommitted, ignored or local-only files are not presumed available elsewhere.
 

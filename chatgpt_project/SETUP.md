@@ -3,16 +3,13 @@
 **Name:** Lobster Construction Lab  
 **Description:** Research independently supplied graceful constructions and repeatable transitions for lobster trees, with a separate Codex workspace for exact algorithms and reproducible evidence.
 
-The native ChatGPT Project was not created by this delivery: no callable capability to create that particular object was available. The pack is complete for manual setup. Creating a Space or a website would be a different object.
+This folder preserves the original v0.1.0 manual setup pack. That delivery did not create a native Project. The snapshot files did not synchronize with later repository changes.
 
-## Create the project
+## Historical snapshots and current intake
 
-1. In ChatGPT, choose **New project** in the sidebar and enter the name above.
-2. Open the project's **more options (•••) → Project settings** and paste the entire contents of `PROJECT_INSTRUCTIONS.md` into its instructions.
-3. Upload `UPLOAD_CONTEXT.md`. Also upload the source-linked audit from `references/MDL_General_Construction_Review_2026-11-20.md`, `docs/RESEARCH_PLAN.md`, `docs/METHOD_SELECTION.md` and `docs/LITERATURE_UPDATE.md` if space permits. These five files form the suggested initial context set. Upload a current generated handoff instead of stale context when work advances.
-4. Paste the contents of `KICKOFF.md` as the first message.
+[`PROJECT_INSTRUCTIONS.md`](PROJECT_INSTRUCTIONS.md), [`UPLOAD_CONTEXT.md`](UPLOAD_CONTEXT.md) and [`KICKOFF.md`](KICKOFF.md) are historical starter snapshots. Their task directions and synchronization language belong to that release. Preserve them as records. [`PACK_METADATA.json`](PACK_METADATA.json) describes the historical 8,000-character design budget; it makes no claim about a product limit.
 
-These steps follow the official [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) guidance inspected for this build. Product UI and account limits can change; the materials remain plain Markdown. The instructions use an **8,000-character design budget**; `PACK_METADATA.json` records the measured Unicode character count. That is a project design choice, not a claim about a universal product limit.
+Use the current [context protocol](../docs/CONTEXT_PROTOCOL.md) and a fresh repository-generated handoff for research work. Bring the relevant actual sources and evidence with it. Only the Owner's actual adoption establishes external Project instructions. This repository maintenance neither adopts a proposed Director baseline nor changes Project settings. Repository synchronization follows [repository continuity](../docs/REPOSITORY_CONTINUITY.md).
 
 ## ChatGPT and Codex responsibilities
 

@@ -1,6 +1,6 @@
 # Codex return — audit OpenChamber changes first
 
-Before starting any new research, read `AGENTS.md`, `STATE.md`, `docs/OPENCHAMBER_HANDOFF.md`, latest `handoffs/OC-*.md`, relevant findings/failures/proof obligations, and the **actual** code and evidence.
+Before starting new research, follow [compact intake](CONTEXT_PROTOCOL.md). Read `AGENTS.md`, `STATE.md`, `docs/OPENCHAMBER_HANDOFF.md`, the applicable `handoffs/OC-*.md`, task-dependent ledger passages, and the **actual** code, proofs and evidence.
 
 Locate the last accepted review commit, or use `lcl-v0.1.0-baseline` if none later has been accepted. Review *all* intervening committed changes and any uncommitted/untracked material. Do not infer no changes from a clean working tree. Check altered source/configuration/checker identities, topology fidelity, physical ports and branch identities, integer-range and distinct-difference mathematics, restricted-vs-unrestricted claims, alpha assumptions, formula domains, solver pruning/symmetry/completeness, independent verifier behavior, experiment provenance and exact count claims. Re-run the relevant bounded checks and any independent small oracle comparisons justified by risk. Read primary arguments rather than depending on OpenChamber summaries.
 

@@ -1,10 +1,10 @@
 # Research plan: supply a reusable two-section boundary
 
-**Purpose:** turn retained constructions into a precise next mathematical question. This document specifies the investigation and its comparison baselines; measured run results belong in the experiment artifacts. `STATE.md` is the authoritative current task/status record, and the findings and failed-hypothesis records own actual results. Method and source IDs are in [METHOD_SELECTION.md](METHOD_SELECTION.md) and [SOURCES.md](SOURCES.md).
+**Historical B2 roadmap and later strategic references.** The task selections, milestones and commands below record their own checkpoints. Use [live STATE.md](../STATE.md) and [context intake](CONTEXT_PROTOCOL.md) for current work. Measured results belong in experiment artifacts and the research ledgers. Method and source IDs are in [METHOD_SELECTION.md](METHOD_SELECTION.md) and [SOURCES.md](SOURCES.md).
 
-## Current universal-proof strategy
+## Retained strategic assessment
 
-Use the [D207 strategic assessment](../research/D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md) and its [supplier and domain inventory](../research/D207_SUPPLIER_INVENTORY.md) for the dependency map, compatibility conditions and research roadmap. The immediate mathematical priority is independently compatible ordinary suppliers, with initial state, actual ports, resource allocation and structural coverage developed together. The detailed two-section plan below remains the historical baseline for those specific constructions. STATE.md owns the single current action.
+The [D207 strategic assessment](../research/D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md) and [supplier and domain inventory](../research/D207_SUPPLIER_INVENTORY.md) record the dependency map and compatibility conditions at that checkpoint. The strategy prioritizes independently compatible ordinary suppliers with actual ports, resource allocation and structural coverage. The two-section plan below gives the historical baseline for those specific constructions.
 
 D208 develops the separately authorized reverse traversal of admitted boundary-root blocks from an independent ordinary component. D207's fixed-order monotone continuation proposal remains deferred under the Director revision. [D208 theorem](../research/ORDINARY_SPINE_REVERSE_BLOCK_COMPOSITION.md)
 
@@ -16,7 +16,7 @@ The target need not be a closed-form equation. An explicit terminating construct
 
 The immediate family is deliberately small enough to expose the compatibility issue. There is no claim that its ordinary gracefulness or any eventual returned interface would be historically new. The starter profiles lie within the degree-three scope of the newly inspected primary certificate archive E10; its statement does not prescribe the B2 return interface. Review its actual construction before claiming a new finite-rule method. See the literature checkpoint in [METHOD_SELECTION.md](METHOD_SELECTION.md).
 
-During assembly, the independent-supplier objective was reached for the balanced zero-padding domain described below. The next selected work is the smallest unequal seed task in `research/NEXT_TASK.md`; the first four-pair diagnostic is completed release evidence. Do not restart it as an unperformed campaign.
+During assembly, the independent-supplier objective was reached for the balanced zero-padding domain described below. The then-selected unequal seed and its superseded follow-up are documented in [the historical task record](../research/NEXT_TASK.md). The first four-pair diagnostic is completed release evidence.
 
 ## 2. B2-P1: exact input, prefix and output
 
@@ -84,7 +84,7 @@ This baseline consumes substantial direct-leaf budgets. The first useful compari
 
 The project subsequently derived and separately reviewed an explicit rule for `q=r=t>=1,z0=z1=0`, all `K>=1`. It leaves labels `[t+2,K+t+1]`, differences `1..K` and actual active label `s:2=K+t+2`. The formula and complete actual-edge partition proof are in [B2_BALANCED_SUPPLIER.md](../research/B2_BALANCED_SUPPLIER.md), with the accepted disposition in `research/FINDINGS.md`. `two_section_balanced(t,K)` and its unit wrapper implement it.
 
-This removes the padded baseline's direct-leaf requirement on a specified infinite balanced domain. It does not settle unequal branch sizes or arbitrary repeated branched sections, and no historical novelty is asserted. The selected next objective is `q=1,r=2`, no direct leaves, all positive K, approached through one fixed auxiliary alpha/physical-port seed. [NEXT_TASK.md](../research/NEXT_TASK.md) owns its precise inputs, conditional transport argument, limits and outcomes.
+This removes the padded baseline's direct-leaf requirement on a specified infinite balanced domain. It does not settle unequal branch sizes or arbitrary repeated branched sections, and no historical novelty is asserted. The historical next objective was `q=1,r=2`, no direct leaves, all positive K, approached through one fixed auxiliary alpha/physical-port seed. [NEXT_TASK.md](../research/NEXT_TASK.md) records its precise inputs, conditional transport argument, limits and corrected disposition.
 
 ## 4. First bounded diagnostic: four explicit target/interface pairs
 
@@ -125,7 +125,7 @@ These IDs define work items, not live assertions of truth. Their dispositions be
 | B2-P1-PAIR4 | What is the feasible/infeasible/unknown disposition of each of the four explicit target/interface pairs? | Preserve checked witnesses and scoped exhaustive negatives; retain the same-target shifted positive control; incomplete results remain open |
 | B2-SUPPLY-D | Can an explicit rule supply a boundary for every parameter tuple in a stated infinite domain `D` beyond an applicable retained baseline? | Independent construction, quantified proof, adversarial boundary checks and coverage comparison |
 | B2-BALANCED-SUPPLY | Completed in the stated equal-branch, zero-padding domain | Preserve the explicit partition proof, independent reviews and implementation checks; no unequal or novelty extrapolation |
-| B2-UNEQUAL-SEED-001 | Does the one selected unequal prefix admit the designated alpha/port seed? | Follow `NEXT_TASK.md`; a positive seed needs reviewed all-K transport, a negative remains restricted |
+| B2-UNEQUAL-SEED-001 | Did the selected unequal prefix admit the designated alpha/port seed? | Historical restricted result and precise scope in `NEXT_TASK.md`; all-K transport would require a reviewed applicable seed |
 | B2-RELAX | Which specific prescription can be relaxed when a pair in B2-P1-PAIR4 or a candidate rule fails? | One bounded discriminating comparison and an explanation of why the changed state addresses the failure |
 | B2-REPEAT | Can the supplied return state enter another genuine branched section without assuming a pre-existing full solution? | A precise transition theorem with independently available inputs and a termination/coverage argument |
 

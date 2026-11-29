@@ -4,6 +4,8 @@
 
 Run from the project root, using its environment's Python. Below `python` means `.\.venv\Scripts\python.exe` on Windows or `.venv/bin/python` on Linux.
 
+For read-only intake use the [context protocol](CONTEXT_PROTOCOL.md). The construction, demo, solver and pilot examples below describe capabilities. Execute them only as applicable under the current task's authority and limits.
+
 ```text
 python -m lcl doctor
 python -m lcl demo
@@ -18,6 +20,9 @@ python -m lcl solve examples/p4.json --engine z3
 python -m lcl solve examples/p4.json --pins examples/p4_bad_core_pins.json --count
 python -m lcl pilot configs/b2_pilot.json
 python -m lcl status
+python -m lcl context
+python -m lcl context --task D250
+python -m lcl lookup "reserved names" --source
 python -m lcl context --out handoff_001.md
 ```
 
@@ -54,7 +59,7 @@ Case IDs hash exact parameters, including physical ordering and the chosen inter
 
 ## Cancellation and resume
 
-Resume at **case boundaries**. The starter does not serialize an unfinished DFS stack, DP layer or SMT solver. Completed attempts remain valid evidence; an unfinished case can be retried under the same limits, retaining both attempts.
+Resume at **case boundaries**. The starter does not serialize an unfinished DFS stack, DP layer or SMT solver. Completed attempts remain valid evidence. Any retry or resume needs current packet authority, a matching manifest and the applicable [v17 reliability](RESEARCH_RELIABILITY.md) and recovery controls. Retain both attempts under their exact identities.
 
 ```text
 python -m lcl pilot configs/b2_pilot.json --resume runs/b2-EXACT-DIRECTORY

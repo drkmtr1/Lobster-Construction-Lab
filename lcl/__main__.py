@@ -24,6 +24,16 @@ def emit(value):
     print(json.dumps(value, indent=2, sort_keys=True, ensure_ascii=False, allow_nan=False))
 
 
+def emit_context(text, out=None):
+    if out:
+        with Path(out).open("xb") as stream:
+            stream.write(text.encode("utf-8"))
+    elif hasattr(sys.stdout, "buffer"):
+        sys.stdout.buffer.write(text.encode("utf-8"))
+    else:
+        sys.stdout.write(text)
+
+
 def construct_declared(spec):
     return construction_input(spec)
 
@@ -65,7 +75,16 @@ def parser():
     t = sub.add_parser("status", help="Read durable project state, optionally a pilot checkpoint")
     t.add_argument("--run")
     h = sub.add_parser("context", help="Print a compact handoff assembled from authoritative state")
+    view = h.add_mutually_exclusive_group()
+    view.add_argument("--task", metavar="ID", help="Add exact indexed references for a task")
+    view.add_argument("--full", action="store_true", help="Read the historical state and all four ledgers")
     h.add_argument("--out")
+    q = sub.add_parser("lookup", help="Find research source passages by identifier or keyword")
+    q.add_argument("query")
+    q.add_argument("--source", action="store_true", help="Bypass the generated index and scan live sources")
+    q.add_argument("--out")
+    i = sub.add_parser("research-index", help="Generate the deterministic research navigation index")
+    i.add_argument("--out", required=True, help="Vacant destination for the generated JSON")
     sub.add_parser("diagnostics", help="Run optional NetworkX/SymPy checks on a declared example")
     return p
 
@@ -139,19 +158,23 @@ def main(argv=None):
             emit(checkpoint)
             return 2 if checkpoint["stop_reason"] in ("QUARANTINED", "QUARANTINED_REVIEW_REQUIRED", "INVALID_INPUT", "UNAVAILABLE") else 0
         if args.command == "status":
-            print((PROJECT / "STATE.md").read_text(encoding="utf-8"))
+            emit_context((PROJECT / "STATE.md").read_text(encoding="utf-8") + "\n")
             if args.run:
-                emit(read_json(Path(args.run) / "checkpoint.json"))
+                checkpoint = read_json(Path(args.run) / "checkpoint.json")
+                emit_context(json.dumps(checkpoint, indent=2, sort_keys=True,
+                                        ensure_ascii=False, allow_nan=False) + "\n")
             return 0
         if args.command == "context":
-            context = "# Current handoff\n\n" + (PROJECT / "STATE.md").read_text(encoding="utf-8")
-            context += "\n\n## Open obligations\n\n" + (PROJECT / "research" / "PROOF_OBLIGATIONS.md").read_text(encoding="utf-8")
-            context += "\n\nRead AGENTS.md and the source-linked FINDINGS.md before changes. Include exact run IDs when reporting evidence.\n"
-            if args.out:
-                with Path(args.out).open("x", encoding="utf-8") as stream:
-                    stream.write(context)
-            else:
-                print(context)
+            from .research_context import context
+            emit_context(context(PROJECT, task=args.task, full=args.full), args.out)
+            return 0
+        if args.command == "lookup":
+            from .research_context import lookup
+            emit_context(lookup(PROJECT, args.query, direct=args.source), args.out)
+            return 0
+        if args.command == "research-index":
+            from .research_context import index_document
+            emit_context(index_document(PROJECT), args.out)
             return 0
         if args.command == "diagnostics":
             emit({"graph": networkx_diagnostics(graph_input(PROJECT / "examples" / "p4.json")),

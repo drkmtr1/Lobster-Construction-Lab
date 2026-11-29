@@ -9,7 +9,7 @@ This protocol applies to every OpenChamber task that changes LCL mathematics, co
 ## Before OpenChamber begins
 
 1. Ensure no Codex/OpenChamber worker is writing the same working tree.
-2. Read `AGENTS.md`, `STATE.md`, the exact next task, and relevant primary sources/proofs.
+2. Follow [compact intake](CONTEXT_PROTOCOL.md), using `AGENTS.md`, live `STATE.md`, the authorized task and actual relevant primary sources and proofs.
 3. Capture `git status --short`, `git rev-parse HEAD`, last reviewed commit or baseline tag, and any existing uncommitted work. Do not hide pre-existing changes or blend unrelated edits into a review request.
 4. Declare: exact hypothesis, input domain/restrictions, target physical topology, proof obligation, case/compute budgets, output and stop criteria.
 5. Use a separate local branch/worktree for risky exploratory algorithms when justified. Never change upstream repositories; Git and GitHub actions for this project are authorized under `docs/REPOSITORY_CONTINUITY.md`.

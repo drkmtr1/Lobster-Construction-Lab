@@ -14,5 +14,5 @@ if target.exists() and not executable.is_file():
 if not target.exists():
     venv.EnvBuilder(with_pip=True).create(target)
 subprocess.run([str(executable), "-m", "lcl", "doctor"], cwd=root, check=True)
-print("Core ready. Next: 01_DEMO.cmd on Windows, or .venv/bin/python -m lcl demo on Linux.")
+print("Core ready. Read STATE.md or run the project-local Python with -m lcl context for live intake.")
 print("Optional libraries are installed separately; core work needs none.")

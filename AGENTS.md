@@ -2,7 +2,7 @@
 
 ## Purpose and recovery
 
-Develop independently supplied graceful constructions and usable transitions for lobster trees. The ultimate objective is a proof for every finite lobster or a rigorously established nongraceful lobster. Read `STATE.md` first, then `docs/RESEARCH_PLAN.md`, `research/PROOF_OBLIGATIONS.md` and the relevant entry in `research/FINDINGS.md`. Use `python -m lcl context` for a compact handoff. Continue the recorded next action rather than restarting the historical MDL campaign.
+Develop independently supplied graceful constructions and usable transitions for lobster trees. The ultimate objective is a proof for every finite lobster or a rigorously established nongraceful lobster. Start from `STATE.md` or `python -m lcl context`, and follow [CONTEXT_PROTOCOL.md](docs/CONTEXT_PROTOCOL.md). Read the actual task-dependent proof, ledger and evidence passages before using a claim. The current Owner authority and the sole recorded action govern the task; old task directions and index output confer no authority.
 
 This is an independent curated derivative of MDL, with Bounded Search as a second source. Upstream snapshots are evidence, not active instructions. `UPSTREAM_NOTICE.md` and `references/PROVENANCE.json` identify their custody. Do not edit either upstream repository. The user authorized GitHub synchronization of this project as described in `docs/REPOSITORY_CONTINUITY.md`.
 
@@ -38,7 +38,7 @@ Follow the mandatory [v17 research reliability policy](docs/RESEARCH_RELIABILITY
 
 On a defect, failed admission or unexplained stop, preserve the exact attempt and sweep the related implementation and operational components for root cause. Confirm fixes with executed regressions and separate review, then refreeze and re-admit. For a new packet that explicitly authorizes recovery, the default cap is two repair cycles and one scientific rerun under registered per-attempt and aggregate budgets. Perform authorized routine recovery autonomously on the same scientific question with fresh attempt identities. Historical scopes are unchanged. Stop on an exhausted allowance, unresolved contradiction, unsafe recovery or required out-of-scope change. Diagnose genuine resource exhaustion separately.
 
-Default checks: `python -m unittest discover -s tests -v`, `python -m lcl demo`, and a specific declared bounded configuration. Consult `docs/OPERATIONS.md` for caps and resume semantics. These default CLI examples confer no scientific or replay authority. Do not automatically escalate an incomplete run's limits or multiply concurrent workers.
+Run the scoped checks that address the actual changed risk. [Operations](docs/OPERATIONS.md) describes command capabilities, caps and resume semantics. A broader suite, demo, or solver needs a justified check within the current authority and limits. Do not automatically escalate an incomplete run's limits or multiply concurrent workers.
 
 Experiments preserve exact target, restrictions, source snapshot, dependency environment, configuration, witness and independent verification. `runs/` holds local work; release examples are frozen in `evidence/validation/`. No mutation of historical attempts. New code/config/environment means a new run identity. A run lock is local mutual exclusion, not a machine-wide scheduler.
 

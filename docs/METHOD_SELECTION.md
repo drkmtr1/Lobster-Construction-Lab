@@ -1,7 +1,7 @@
 # Mathematical method selection
 
 **Decision date:** 2026-11-21 UTC / 2026-11-20 Pacific/Honolulu.  
-**Purpose:** choose methods that can improve independent compatible-state supply and repeated branched-section continuation. This is a research plan, not a new theorem or an assessment of historical novelty. Source identifiers below resolve in [SOURCES.md](SOURCES.md).
+**Historical method analysis.** These starter comparisons address independent compatible-state supply and repeated branched-section continuation. Source identifiers resolve in [SOURCES.md](SOURCES.md). Current task selection follows [STATE.md](../STATE.md) and the [context protocol](CONTEXT_PROTOCOL.md).
 
 ## 1. The actual gap
 
@@ -9,11 +9,11 @@ The retained projects already contain formulas for infinite families, exact comp
 
 A supplier must construct its partial labeling from the declared tree parameters, without first obtaining a complete successful labeling of that target and deleting its suffix. A finite solver can discover promising states, and a verified full witness proves that particular tree graceful. Neither is an independent supplier theorem.
 
-**Build outcome:** the direct approach produced the reviewed balanced zero-padding supplier in `research/B2_BALANCED_SUPPLIER.md`. Its all-parameter label/edge partition gives the independent input guarantee. The next bounded task asks for one unequal alpha/physical-port seed and a conditional high-side shift proof; see `research/NEXT_TASK.md`. This concrete outcome strengthens the case for structural formulas and exact verification before adding another solver framework.
+**Build outcome:** the direct approach produced the reviewed balanced zero-padding supplier in `research/B2_BALANCED_SUPPLIER.md`. Its all-parameter label/edge partition gives the independent input guarantee. The then-selected unequal alpha/physical-port seed and conditional high-side shift have a [retained disposition](../research/NEXT_TASK.md). This comparison supports structural formulas and exact verification before adding another solver framework.
 
 For a tree with final edge count `m`, keep both inventories: unused labels from `0..m` and unused differences from `1..m`. Keep the actual boundary vertices, their labels, and the exact remaining incidences. Equal inventory sizes, equal inventory sets, separate feasibility, and support for each individual difference are each weaker than joint completion. The retained P4 example and C007–C009 records explain why. [U02, U04, U08]
 
-## 2. First scientific task: B2-P1
+## 2. Historical first scientific task: B2-P1
 
 Use the named profile
 

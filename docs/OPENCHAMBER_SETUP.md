@@ -2,11 +2,13 @@
 
 Scope: project-local OpenChamber/OpenCode workflow alongside Codex. This does not install OpenChamber, change model/provider credentials, change operating-system security settings, connect GitHub, modify upstream repositories or start research.
 
+The app and provider settings below are reference material for the Owner. Repository intake confers no authority to change those settings.
+
 ## Prerequisites
 
-- Verify the extracted LCL project at `C:\Users\Will\Projects\Lobster_Construction_Lab` contains `AGENTS.md`, `STATE.md`, `research/NEXT_TASK.md` and the `.git` directory.
+- Verify the LCL checkout at `C:\Users\Will\Projects\Lobster_Construction_Lab` contains `AGENTS.md`, `STATE.md`, `docs/CONTEXT_PROTOCOL.md` and the `.git` directory.
 - Confirm `git --no-pager log -1 --oneline`, `git status`, and `git tag --list` show the local baseline `lcl-v0.1.0-baseline` at commit `36ea160` (unless a later reviewed LCL baseline is separately recorded).
-- Run `00_SETUP.cmd` and `02_VALIDATE.cmd` if local Python setup/validation has not been performed. The release executed on Linux; Windows validation is a local task.
+- Check the existing project-local Python first. Any setup or tests require applicable authority, and verification follows the scope of the actual change. The historical release used Linux. Later Windows evidence has its own execution records.
 
 ## OpenChamber project
 
@@ -50,7 +52,7 @@ References: https://docs.openchamber.dev/permissions/ , https://docs.openchamber
 
 ## Safe first session (no research changes)
 
-Paste `docs/OPENCHAMBER_FIRST_PROMPT.md`. Review the output: the project path, Git baseline, project state, Python availability, tool-call execution and no unintended changes. Finish or stop this session before beginning `B2-UNEQUAL-SEED-001`.
+Use [the read-only orientation prompt](OPENCHAMBER_FIRST_PROMPT.md). Review the project path, Git baseline, live state, Python availability, tool-call execution and absence of unintended changes. Any later task needs its own authority and current scope.
 
 ## Workflow and review
 

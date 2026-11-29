@@ -8,7 +8,7 @@ Extract the ZIP so that `AGENTS.md` and `00_SETUP.cmd` are directly inside:
 C:\Users\Will\Projects\Lobster_Construction_Lab
 ```
 
-Your existing MDL folders can remain where they are. This package is a curated derivative with its own instructions, mathematics, code and state. It has no remote repository configured.
+Your existing MDL folders can remain where they are. The original ZIP had no remote configured. A synchronized LCL checkout uses the canonical remote in [repository continuity](docs/REPOSITORY_CONTINUITY.md). An existing checkout starts with [live intake](docs/CONTEXT_PROTOCOL.md). The setup, demo and pilot sections below describe capabilities and require applicable authority before execution.
 
 ## 2. Use an existing compatible Python
 
@@ -45,14 +45,14 @@ Double-click `01_DEMO.cmd`, or run:
 
 It reads `examples/h010.json`, expands the declared original graph, computes an H010 labeling, checks it independently, then writes `record.json`, the exact input and a source snapshot under a new `runs/demo-...` directory. A successful summary says `independently_verified: true`. The JSON includes every original edge, every label, graph/config/source identities and versions.
 
-## 5. Validate the core and inspect state
+## 5. Inspect state and choose scoped validation
 
 ```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe -m lcl status
+.\.venv\Scripts\python.exe -m lcl context
 ```
 
-The corresponding launchers are `02_VALIDATE.cmd` and `03_STATUS.cmd`. Missing optional libraries produce skipped optional tests or an explicit unavailable status, while core checks remain usable. Test counts depend on which optional dependencies are installed; see the release validation report for the executed environment.
+`03_STATUS.cmd` is the state launcher. Select tests from the actual task's changed risk. `02_VALIDATE.cmd` is the optional full release suite when specifically relevant and authorized. Missing optional libraries can produce skipped optional tests or an explicit unavailable status. See the release validation report for its executed environment.
 
 ## 6. Add optional engines only when useful
 
@@ -81,7 +81,7 @@ In the desktop app choose Codex and open the extracted local folder. The officia
 
 Give Codex this first message:
 
-> Read AGENTS.md and STATE.md. Inspect the release validation record and current project files. Continue the one next action in STATE.md using the declared bounded scope. Preserve the original target, distinguish restricted failures from nongracefulness, and report any changed assumptions with the evidence paths. Do not push, publish or start an indefinite campaign.
+> Read AGENTS.md and the compact live state. Follow docs/CONTEXT_PROTOCOL.md and inspect the actual task-dependent sources. Apply the declared bounded scope, preserve the original target, distinguish restricted failures from nongracefulness, and report changed assumptions with evidence paths. Synchronize only LCL under docs/REPOSITORY_CONTINUITY.md, and stop at the task boundary.
 
 Codex uses the actual local files. The ChatGPT Project provides the research conversation and uploaded context; exchanging a message alone does not synchronize its uploads with this directory. Follow `chatgpt_project/SETUP.md`.
 
@@ -93,7 +93,7 @@ Codex uses the actual local files. The ChatGPT Project provides the research con
 .\.venv\Scripts\python.exe -m lcl pilot configs\b2_pilot.json
 ```
 
-It creates a new run each time unless `--resume` is supplied. The release already includes one validation run, so reproducing it is optional unless your local setup or a change needs checking. Read its interpretation before treating results as new research. See `docs/OPERATIONS.md` for exact resume/retry commands.
+It creates a new run each time unless `--resume` is supplied. The initial four-pair comparison is historical validation. Any replay, resume or retry needs the actual current task's authority and applicable manifest and reliability controls. See [operations](docs/OPERATIONS.md).
 
 ## Troubleshooting and recovery
 

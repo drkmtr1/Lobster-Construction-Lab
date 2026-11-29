@@ -14,9 +14,9 @@ On Will's Windows 11 computer, extract this folder to:
 C:\Users\Will\Projects\Lobster_Construction_Lab
 ```
 
-Double-click **`00_SETUP.cmd`**, then **`01_DEMO.cmd`**. The first creates only a project-local virtual environment; the second constructs a declared H010 example, checks every original edge independently and saves its evidence. Read `START_HERE.md` for exact PowerShell commands, optional libraries and the ChatGPT setup pack.
+For an existing checkout, start with [AGENTS.md](AGENTS.md), [STATE.md](STATE.md) and the [compact context protocol](docs/CONTEXT_PROTOCOL.md). [START_HERE.md](START_HERE.md) separates optional first-time setup and the H010 demonstration from active task authority.
 
-The core needs no third-party Python packages. Use 64-bit CPython 3.12 or 3.13. Linux/Python 3.12 was executed for release validation; Windows instructions and launchers have been reviewed but were not executed on Will's machine.
+The core needs no third-party Python packages. Use 64-bit CPython 3.12 or 3.13. The original release validation used Linux/Python 3.12. Later Windows execution evidence has its own recorded scopes.
 
 ## What works now
 
@@ -35,9 +35,9 @@ The core needs no third-party Python packages. Use 64-bit CPython 3.12 or 3.13. 
 
 The padded baseline is a newly written implementation and reviewed corollary of retained L010 formulas. A second, independently derived formula now removes the direct-leaf padding for the balanced family: equal positive terminal counts at the two branched sections, with arbitrary positive path length. Its proof is `research/B2_BALANCED_SUPPLIER.md`. Neither result is a universal lobster construction or a historical novelty claim. All construction domains and returned states appear in `docs/CONSTRUCTION_IMPLEMENTATION.md`.
 
-## First scientific direction
+## Historical starter comparison
 
-Study two consecutive branched sections followed by a path. The padded retained composition and the new zero-padding balanced supplier give explicit comparison baselines. The next target is the smallest unequal pair of branch sizes, using a bounded fixed-prefix seed question and a proved label-shift template. See `research/NEXT_TASK.md` for the exact single task and `STATE.md` for its current disposition.
+The initial two-section balanced and unequal-seed work supplies comparison baselines. The [former next-task document](research/NEXT_TASK.md) preserves a superseded proposal and its corrected disposition. The live research objective and single action are in [STATE.md](STATE.md).
 
 The four-pair diagnostic in `configs/b2_pilot.json` is intentionally small. Its two first cases use the same tree and different return intervals, exposing the distinction between a failed boundary prescription and a nongraceful tree. A solver-produced prefix stays finite exploratory evidence until an independent construction and quantified proof exist.
 
@@ -46,7 +46,8 @@ The four-pair diagnostic in `configs/b2_pilot.json` is intentionally small. Its 
 | Need | Authoritative file |
 |---|---|
 | Current objective and one next action | `STATE.md` |
-| Precise research target, milestones and stop criteria | `docs/RESEARCH_PLAN.md` |
+| Session intake, source retrieval and transitions | `docs/CONTEXT_PROTOCOL.md` |
+| Historical B2 research plan and milestones | `docs/RESEARCH_PLAN.md` |
 | Definitions, profiles, interfaces, counting convention | `docs/MATHEMATICS.md` |
 | Accepted retained/project findings | `research/FINDINGS.md` |
 | Failed hypotheses and adverse controls | `research/FAILED_HYPOTHESES.md` |
@@ -58,6 +59,6 @@ The four-pair diagnostic in `configs/b2_pilot.json` is intentionally small. Its 
 | Agent work and algorithm-change rules | `AGENTS.md`, `research/DECISIONS.md` |
 | Source copies and pinned provenance | `references/`, `UPSTREAM_NOTICE.md` |
 | Executed validation and limitations | `evidence/validation/VALIDATION_REPORT.md` |
-| ChatGPT Project instructions/context/kickoff | `chatgpt_project/` |
+| Historical ChatGPT Project snapshot and handoff guidance | `chatgpt_project/SETUP.md` |
 
-Run `python -m lcl --help` for the command list. The software does not schedule itself or run an indefinite campaign. A new ChatGPT Project must be created manually from the supplied pack; GitHub synchronization and cross-agent handoff are described in `docs/REPOSITORY_CONTINUITY.md`.
+Run `python -m lcl --help` for the command list. The software does not schedule itself or run an indefinite campaign. GitHub synchronization and cross-agent handoff follow [repository continuity](docs/REPOSITORY_CONTINUITY.md).
