@@ -1,0 +1,77 @@
+{
+  "schema": "lcl.d242.registration.v1",
+  "numerical": {
+    "core_aggregates": 352,
+    "placements": 1920,
+    "placement_cuts": 45696,
+    "cap_keys": 16,
+    "max_core_size": 49,
+    "max_cap_rows": 24
+  },
+  "physical": {
+    "sizes": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "counts": [
+      518,
+      712,
+      948,
+      1230
+    ],
+    "total": 3408,
+    "flanks": [
+      1,
+      1
+    ],
+    "ordering": "triples first in each actual section; retain indices on reversal"
+  },
+  "limits": {
+    "workers": 1,
+    "events": 40000000,
+    "placement_cut": 200000,
+    "aggregate_core": 1000000,
+    "independent_aggregate": 2000000,
+    "cap_primary": 100000,
+    "cpu_seconds": 600,
+    "wall_seconds": 900,
+    "frames": 64,
+    "model_rows": 4096,
+    "memo": 0,
+    "records": 1024,
+    "individual_bytes": 262144,
+    "total_bytes": 67108864,
+    "checker_calls": 6816
+  },
+  "recovery": {
+    "passes": 3,
+    "cycles": 2,
+    "scientific_releases": 2,
+    "aggregate_events": 80900000,
+    "aggregate_cpu": 1380,
+    "aggregate_wall": 2160,
+    "aggregate_bytes": 159383552,
+    "science_checker_calls": 13632,
+    "fixture_checker_calls": 96
+  },
+  "qualification": {
+    "attempt": "d242-known-qualification-001",
+    "receipt": "runs/d242-known-qualification-001-admission.json",
+    "output": "runs/d242-known-qualification-001",
+    "archive": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/d242-known-qualification-001"
+  },
+  "interruption": {
+    "attempt": "d242-interruption-qualification-001",
+    "receipt": "runs/d242-interruption-qualification-001-admission.json",
+    "output": "runs/d242-interruption-qualification-001",
+    "archive": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/d242-interruption-qualification-001"
+  },
+  "scientific": {
+    "attempt": "d242-binary-interior-kernel-001",
+    "receipt": "runs/d242-binary-interior-kernel-001-admission.json",
+    "output": "runs/d242-binary-interior-kernel-001",
+    "archive": "evidence/runs/d242-binary-interior-kernel-001"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "lcl.d242.operations.v1",
+  "d241_acceptance": "eb2a743737697829ba5bfc0e6787446bd9422638",
+  "authority": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/OWNER_AUTHORITY.json",
+  "runtime": "research/d235_growth_marked_pair_kernel_v2/runtime.json",
+  "qualification_record": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/QUALIFIED.json",
+  "memory_contract": {
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "active_limit": 2
+  },
+  "references": {
+    "readiness": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/READINESS_OBSERVATIONS.json",
+    "d231_cache": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/CACHE_INVENTORY.json",
+    "d238_cache": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/CACHE_RECOVERY.json",
+    "native": "research/d204_readiness_v9/native.py",
+    "job_memory": "research/d235_operations_v2/job_memory.py"
+  },
+  "science": {
+    "decision": "AUTHORIZE_D242_EXECUTION",
+    "record_bytes": 262144
+  },
+  "scientific": {
+    "wall_seconds": 886,
+    "outer_stop_seconds": 883,
+    "inner_stop_seconds": 881,
+    "cpu_tripwire": 592
+  },
+  "qualification": {
+    "wall_seconds": 65,
+    "outer_stop_seconds": 62,
+    "inner_stop_seconds": 59,
+    "cpu_tripwire": 40
+  },
+  "interruption": {
+    "wall_seconds": 12,
+    "outer_stop_seconds": 10,
+    "inner_stop_seconds": 6,
+    "cpu_tripwire": 8
+  }
+}
