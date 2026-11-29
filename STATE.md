@@ -226,11 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D241.
+D242 independent compatible binary-interior kernel investigation.
 
-## D241 current result
+## D241 Director-accepted result
 
-**PROVED WITHIN REGISTERED SCOPES.** The alternate marks, independent S2 cores, full homogeneous-interior theorem and restoration through every admitted homogeneous-remainder D236 deletion log passed separate reviews. For h≥10 in the registered parity and split geometry, the flanks p,t are independently positive odd with p,t≥q for any positive odd common interior quota q. This supplies every ordinary D239 both-flank-five original. The paired and affine restrictions and the D236 standard-cap obstruction retain their exact scopes. General nonhomogeneous arbitrary-odd kernels remain open. No scientific execution, checker, hybrid preparation or successor. KEEP v17. [Proof](research/D241_MOVABLE_EXTERIOR_MARKS.md) · [Named controls](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/HAND_CONTROLS.md) · [Reviews](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/SEPARATE_REVIEWS.md) · [Handoff](handoffs/CODEX-20261128-d241-movable-exterior-marks.md)
+**DIRECTOR ACCEPTED — PROVED WITHIN REGISTERED SCOPES.** The alternate marks, independent S2 cores, full homogeneous-interior theorem and restoration through every admitted homogeneous-remainder D236 deletion log passed separate reviews. For h≥10 in the registered parity and split geometry, the flanks p,t are independently positive odd with p,t≥q for any positive odd common interior quota q. This supplies every ordinary D239 both-flank-five original. The paired and affine restrictions and the D236 standard-cap obstruction retain their exact scopes. General nonhomogeneous arbitrary-odd kernels remain open. No scientific execution, checker, hybrid preparation or successor. KEEP v17. [Proof](research/D241_MOVABLE_EXTERIOR_MARKS.md) · [Named controls](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/HAND_CONTROLS.md) · [Reviews](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/SEPARATE_REVIEWS.md) · [Handoff](handoffs/CODEX-20261128-d241-movable-exterior-marks.md)
 
 ## D240 Director-accepted result
 
@@ -514,3 +514,5 @@ The Director accepts the exact finite paired positive and observed natural execu
 The Director accepts D239 at `562b167f344640af5de85b8ed7dcd41ce3a43de5` within its exact mathematical, historical evidence and prospective v17 reliability-policy scopes. Preserve the supplied domains, unresolved complement and original proposal. D240 is bounded symbolic work only. [Acceptance](evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/D239_ACCEPTANCE.json).
 
 D240 is Director accepted at `7a14bcc034e43cdd492158dee2a6832d5876972c` within its exact symbolic affine obstruction, separate review and historical custody scopes. The original D239 proposal is symbolically resolved and superseded; it was never implemented or executed. The Director directly checked ten artifact hashes and byte lengths, proof, reviews, ledgers, live ancestry, both remote upstream pins and v17 continuity. Local cleanliness, local protected refs and baseline custody are Codex-verified. [Acceptance](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/D240_ACCEPTANCE.json).
+
+D241 is Director accepted at `07fff1e094691b9bacee62017f71f91fbdbcb7b0` in exact levels A–D. The Director checked the five declared hashes and byte counts, the 5,858-byte handoff and its SHA-256, mathematical and review records, live remote ancestry and path scope, and both protected remote main refs. Local cleanliness, protected local refs and baseline custody are Codex-reported and were rechecked at intake. KEEP v17. [Acceptance](evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/D241_ACCEPTANCE.json).
