@@ -1304,3 +1304,12 @@ The Director accepts D250 at 756c74bff48d1212e14835337e849149b9c918e4 within its
 Record **PROVED — ADAPTIVE ARBITRARY-ODD h*=10 COMPATIBLE SUPPLY**, pending Director review, and its exact D236 reconstruction for h≡10 mod 4. D251 relies only on the stated movable geometry and independently supplied operands. The Owner-authorized branch is symbolic proof and fixed verification. Search nodes, states and releases are zero. The frozen 18 originals and 18 reversals include both capacity-two alternatives and the P1/P3 restorations. Preserve accepted earlier scopes and all archived evidence. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [Handoff](../handoffs/CODEX-20261129-d251-adaptive-movable-banks.md).
 
 LCL-KNOWLEDGE-001 was accepted separately at b73590ef47cac6cd15d9976125c2ccfa6006b325. Director Policy Baseline rev1 accompanying v22 was adopted by the Owner with the exact stated identity; original bytes were unavailable to verify locally. No v23 bundle review, policy rewrite, Project settings change or additional republication authority was recorded. Reliability v17 remains operative. [Intake](../evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md).
+
+
+## D251 Director acceptance
+
+The Director accepts D251 at a5cf1eacf9847b222d56e2239d7ab3aeb5f831a7 within its exact h*=10, D236 restoration and fixed-verification scopes. The separate synchronized acceptance is 48c94986b77a065fe81abe2d3e23930d7b42e08e. Historical pending language describes the earlier checkpoint. [Acceptance](../evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md).
+
+## D252 complete physical size-five cap
+
+**COMPLETE**, pending Director review. Execute one gated bounded attempt after symbolic hard coverage and independent executed readiness; all 891 physical cap types are supplied and independently audited. Use the exact D252 magnitude lift, D251 withheld pair and admitted D236 log to instantiate the registered positive-odd h≡11 mod 4 result. Other residues and historical failures remain separate. Rev1 bytes matched the Owner-adopted identity on separate read-only review. Supplied v23 clause mapping passed, and v22/reliability v17 remain operative. [Handoff](../handoffs/CODEX-20261129-d252-size-five-cap.md) · [v23 review](../evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md).

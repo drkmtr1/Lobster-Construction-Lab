@@ -2295,7 +2295,7 @@ Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrat
   "investigations": [
     "D251"
   ],
-  "status": "pending",
+  "status": "accepted",
   "id": "K-D251-BANK-RETURN",
   "kind": "extension-supplier",
   "title": "Guarded movable free-host banks with restored S2 anchors",
@@ -2329,7 +2329,7 @@ Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrat
     "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md"
   ],
   "disposition": [
-    "research/DECISIONS.md::## D251 mathematical closeout"
+    "research/DECISIONS.md::## D251 Director acceptance"
   ],
   "navigation": [],
   "supersedes": []
@@ -2342,7 +2342,7 @@ Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrat
   "investigations": [
     "D251"
   ],
-  "status": "pending",
+  "status": "accepted",
   "id": "K-D251-ODD-H10",
   "kind": "standalone-supplier",
   "title": "Complete adaptive movable-core and cap supply at h*=10",
@@ -2378,7 +2378,7 @@ Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrat
     "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md"
   ],
   "disposition": [
-    "research/DECISIONS.md::## D251 mathematical closeout"
+    "research/DECISIONS.md::## D251 Director acceptance"
   ],
   "navigation": [],
   "supersedes": []
@@ -2391,7 +2391,7 @@ Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrat
   "investigations": [
     "D251"
   ],
-  "status": "pending",
+  "status": "accepted",
   "id": "K-D251-ODD-RESIDUE",
   "kind": "reconstruction",
   "title": "Arbitrary-odd h congruent to 10 mod 4 reconstruction",
@@ -2419,9 +2419,151 @@ Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrat
     "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md"
   ],
   "disposition": [
-    "research/DECISIONS.md::## D251 mathematical closeout"
+    "research/DECISIONS.md::## D251 Director acceptance"
   ],
   "navigation": [],
   "supersedes": []
+}
+```
+
+
+## D252 complete widened cap and odd residue supply
+
+The size-five cap's exact width-independent interface has a joint even common shell and independent marked pumps. All 18 hard physical types have whole-type symbolic rays. The constructive prepass supplies 837 and the 18 marked search positives supply the other 54, exhausting all 891 physical keys by independently audited positives. This proves arbitrary odd cap supply, and the D251 core and D236 reconstruction give every registered h≥11 with h≡11 mod 4 in the independently positive odd domain. Physical reversals and both exterior reconstructions are exact. [Proof](D252_SIZE_FIVE_TERMINAL_CAP.md) · [Instantiation](../evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D252"
+  ],
+  "status": "pending",
+  "primary": [
+    "research/D252_SIZE_FIVE_TERMINAL_CAP.md",
+    "evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D252 complete physical size-five cap"
+  ],
+  "navigation": [],
+  "supersedes": [],
+  "id": "K-D252-JOINT-CAP-SHELL",
+  "kind": "extension-supplier",
+  "title": "Size-five cap common two-row growth through a joint two-layer shell",
+  "aliases": [
+    "common even shift",
+    "joint nine-wide outer shell",
+    "odd single-copy moment"
+  ],
+  "mechanism": "Translate both tagged raw alphabets by nine and fill four admitted outer blocs with two-lane row matching.",
+  "input": "Any exact size-five D252 terminal allocation with unit L3 and both one-row inherited replacements.",
+  "topology": "Widened movable terminal cap with five offsets and nine interior roles.",
+  "domain": "Supplied positive odd demands; ordinary labels; even common interior additions.",
+  "ports": "Fixed L3, L8 and L9; compatible incoming S2.",
+  "resources": "Two exact tagged palettes and four output and input blocks.",
+  "output": "Adds two to all nine cap interiors and preserves the flank and both replacements.",
+  "exclusion": "Single-copy width-nine moment is impossible, but the joint shell is exact. Other widths are separate.",
+  "dependencies": [
+    "D227",
+    "D241"
+  ],
+  "compatibility": [
+    {
+      "mode": "verified",
+      "target": "K-D252-WIDENED-CAP",
+      "basis": "After marked lift apply a common even translation without growing L3."
+    }
+  ]
+}
+```
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D252"
+  ],
+  "status": "pending",
+  "primary": [
+    "research/D252_SIZE_FIVE_TERMINAL_CAP.md",
+    "evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D252 complete physical size-five cap"
+  ],
+  "navigation": [],
+  "supersedes": [],
+  "id": "K-D252-WIDENED-CAP",
+  "kind": "standalone-supplier",
+  "title": "Complete arbitrary-positive-odd nine-interior terminal-cap supply",
+  "aliases": [
+    "size-five cap",
+    "891 physical types",
+    "four free cap pairs",
+    "dominant marked hard gate"
+  ],
+  "mechanism": "Exact reflected cuts and independent pumps plus the joint common shell, using 891 audited marked bases.",
+  "input": "Nine positive odd actual interiors with odd number on left, even right; compatible incoming S2 with F≥11.",
+  "topology": "Movable terminal widening by five, with H3 left and four whole free pairs.",
+  "domain": "All independently positive odd cap interiors and lawful side counts, existential placement.",
+  "ports": "Both exact inherited replacements L8,L9, unit L3 for optional final left growth.",
+  "resources": "Separate raw input/weight complements, exact endpoint checked coefficients and required marks.",
+  "output": "An exact independent widened cap for each physical type and all its odd lifts.",
+  "exclusion": "Individual fixed placements and outgoing returns are not a covered obligation. Other cap sizes are separate.",
+  "dependencies": [
+    "D227",
+    "D241",
+    "D244",
+    "K-D252-JOINT-CAP-SHELL"
+  ],
+  "compatibility": [
+    {
+      "mode": "verified",
+      "target": "K-D251-ODD-H10",
+      "basis": "One withheld actual pair is added to the seven residual cap names, while the independently supplied returning core remains valid."
+    }
+  ]
+}
+```
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D252"
+  ],
+  "status": "pending",
+  "primary": [
+    "research/D252_SIZE_FIVE_TERMINAL_CAP.md",
+    "evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D252 complete physical size-five cap"
+  ],
+  "navigation": [],
+  "supersedes": [],
+  "id": "K-D252-ODD-RESIDUE",
+  "kind": "reconstruction",
+  "title": "Exact arbitrary-odd h*=11 and residue reconstruction",
+  "aliases": [
+    "one withheld pair",
+    "D236 reverse log",
+    "h≡11 mod 4"
+  ],
+  "mechanism": "Reduce via D236, use D251 after withholding one pair, restore admitted logs before the size-five cap and grow the left flank.",
+  "input": "Actual registered four-section original with all quotas positive odd and h≥11, h≡11 mod 4.",
+  "topology": "Even left degree count at least two and odd right at least three; two actual exterior branches.",
+  "domain": "Ordinary graceful original and physical reversal in the exact registered residue.",
+  "ports": "Exact original names, both inherited S2 rows, reserved spine slots, actual cap pair orientations and exterior ties.",
+  "resources": "D251 returning g=6 core, D236 returning packets and the widened cap's full allocations.",
+  "output": "Full named original and reversal graceful certificate for arbitrary quotas and admitted multiplicity.",
+  "exclusion": "Other reduced residues, general parity and prescribed unsupplied external layouts remain separate.",
+  "dependencies": [
+    "D236",
+    "D241",
+    "K-D251-ODD-H10",
+    "K-D252-WIDENED-CAP"
+  ],
+  "compatibility": []
 }
 ```

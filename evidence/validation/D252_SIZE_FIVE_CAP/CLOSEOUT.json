@@ -1,0 +1,127 @@
+{
+  "parent": "d7193ce3a92e506bcadc93c8ffa61a89be097436",
+  "acceptance": "48c94986b77a065fe81abe2d3e23930d7b42e08e",
+  "preparation": "9b211d1a6de31969513dc363065c36340546aa5a",
+  "publication": "Resolve the containing commit and deployed remote main externally after publication.",
+  "baseline": {
+    "peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "object": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d"
+  },
+  "protected_refs": {
+    "MDL": "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "Bounded": "e48b94eec4091b4fe189e325cab2eda464409943"
+  },
+  "protected_working_paths": [
+    "AGENTS.md",
+    "docs/RESEARCH_RELIABILITY.md",
+    "research/RECURRING_DEFECTS.md",
+    "lcl/verify.py",
+    "references",
+    "evidence/validation/D251_ADAPTIVE_BANKS",
+    "evidence/validation/LCL_KNOWLEDGE_001",
+    "evidence/validation/LCL_CONTEXT_OPT_001",
+    "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP",
+    "evidence/runs/d244-terminal-cap-kernel-001",
+    "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md",
+    "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md",
+    "research/d252_size_five_cap",
+    "research/D252_SIZE_FIVE_TERMINAL_CAP.md"
+  ],
+  "local_links_checked": 52,
+  "aggregate": {
+    "placements": 18,
+    "scientific_releases": 1,
+    "scientific_reruns": 0,
+    "reviewed_defect_recovery": 0,
+    "primary_events": 473469,
+    "charged_total_events": 13129512,
+    "named_evaluations_including_separate_audit": 7156,
+    "explicit_input_charge_bytes": 503656633,
+    "conservative_cpu_seconds": 225.93675,
+    "conservative_executable_wall_seconds": 708.000563,
+    "all_stages_conservative_output_bytes": 26456972
+  },
+  "accounting_boundary": "Includes a 112 MiB auxiliary input reserve separately per supervised wrapper plus 3x archived raw bytes, 64 MiB ancillary and exact read-only audit and navigation bytes. CPU/wall combine wrapper debits, independent audit, navigation and conservative 120 CPU s/600 wall s ancillary reserve. Named evaluations include science, comprehensive independent audit and normal qualification.",
+  "science_archive": {
+    "raw_bytes": 8836204,
+    "path": "evidence/runs/d252-widened-cap-001",
+    "raw_records": 1149,
+    "accounting_sha256": "297f903b616593058009e27b38995e703fe654d40e47aa25b76aa71bc70b7c83",
+    "inventory_sha256": "09b272cda184adf129fb39275918319fa4f6b7b5642e91b33dd9116602da323e"
+  },
+  "intake_note": "A pre-execution Git diff check caught one EOF blank line, corrected and manifest refreshed before preparation commit and qualification. Both actual qualification runs and science passed on their first attempts.",
+  "artifacts": [
+    {
+      "path": "evidence/validation/D252_SIZE_FIVE_CAP/NAVIGATION.json",
+      "bytes": 306,
+      "sha256": "bcbaab8d6d8e59ee7291bc2522676b98bd0e93309e266d85390e6129a6d27fe7",
+      "blob": "84b7289c42c77e95597cba69362e4b40b647bd8f"
+    },
+    {
+      "path": "evidence/validation/D252_SIZE_FIVE_CAP/SCIENCE_AUDIT.json",
+      "bytes": 416,
+      "sha256": "07a68756c8c14fea038fbda27cb485b89d9e90d82e8f306cdaf7de6053ddf56f",
+      "blob": "5264186714d00f9bc2b4f4d2de51e0121cc25d6d"
+    },
+    {
+      "path": "evidence/validation/D252_SIZE_FIVE_CAP/SCIENCE_REVIEWS.md",
+      "bytes": 2225,
+      "sha256": "acdadfcad93eb6b04a20c2e217d138ce648101ca2186a9f1a8f4c41068311ac3",
+      "blob": "39727bc751b5a61fd0ff31dc51d68a7ba76215c7"
+    },
+    {
+      "path": "evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md",
+      "bytes": 6857,
+      "sha256": "0aa5db8c36e9f85b35ad64a2576962791696fe6c0fead0455c96e6718211bbb8",
+      "blob": "c0196686a9326686c2d75e4ff61003728715f572"
+    },
+    {
+      "path": "handoffs/CODEX-20261129-d252-size-five-cap.md",
+      "bytes": 4159,
+      "sha256": "4d39815bf59267b8aeaab342c73964fd7859c5122c896f3ffd4f11b99efce34f",
+      "blob": "e8a9f8bb3806c69e18049748f88c8dd347b696ed"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 128665,
+      "sha256": "dd97ffcdbe85b768e7086b27692c4ce110768d2096be53c55114d04ebb4c2084",
+      "blob": "7acf79b3d82339bc4a2dd1d016b6fec8ccb2684d"
+    },
+    {
+      "path": "research/DECISIONS.md",
+      "bytes": 322652,
+      "sha256": "2710463f0d184288a138e3e3eb7be6e719211485a21c8b3c771dbd7a3c717c97",
+      "blob": "93dde6ddd8017cccf286ed6e8b20324fd7f6359b"
+    },
+    {
+      "path": "research/FAILED_HYPOTHESES.md",
+      "bytes": 140413,
+      "sha256": "4ce0766d4be968e66c60fa7352225413cdedeba873ed69a53035b2fe04185650",
+      "blob": "f61226c58352cc379ef860abf51316bf73f58a1b"
+    },
+    {
+      "path": "research/FINDINGS.md",
+      "bytes": 312844,
+      "sha256": "f35fbd67d3653f787a174492712b5ec308409266e458599775f514e777dc0211",
+      "blob": "d12fe541c03f8c1fa57a74b432322f17a0e8764b"
+    },
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1042156,
+      "sha256": "93f0f80343d968fcb55f900fdd57ee1714cc1e7265eb3c115fa0c81a0e653f5f",
+      "blob": "911b311844c1a4e3e8d2b5627dbba9c5fb398fb9"
+    },
+    {
+      "path": "research/PROOF_OBLIGATIONS.md",
+      "bytes": 183276,
+      "sha256": "be1ffb1f2d50c0d31bf4519afe9471404cb647b761cf2524e1754501dc0573f0",
+      "blob": "62dcca3da2794120d2ba953a48325df8827d4f63"
+    },
+    {
+      "path": "STATE.md",
+      "bytes": 5764,
+      "sha256": "0fe249780c7be1142437a0b7a729052d6e84925d88dd4d872145bf67ec32b000",
+      "blob": "f21bf1f376bf7b9fb1881d5787b5fb8bf02f051c"
+    }
+  ]
+}

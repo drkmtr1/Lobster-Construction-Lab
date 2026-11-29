@@ -1095,3 +1095,47 @@ The 55 historical D249 rigid exclusions retain their registered transport scope.
 ## D251 boundaries of the bank construction
 
 The guarded transport does not use a lower anchor invariant during its intermediate growth. Restoring an extreme coordinate alone would fail to establish preservation of the designated physical index; the final same-parent swaps restore both. The 7/9/5, 9/7/5 and 9/9/3 fixed guard refusals concern this sufficient bank recipe alone, not allocation infeasibility. D245's 39 marked exclusions and D249's 55 rigid exclusions retain scope even though adaptive compatible physical h=10 supply is now proved pending Director review. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [Fixed outcomes](../evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json).
+
+
+## D252 scoped widening and mark restrictions
+
+A single width-nine auxiliary with one row at each interior has an odd high moment and cannot furnish the common change. The joint two-layer shell is independently valid. At n=5 with unit cap, no optional splice mark is possible, even though an exact unmarked cap is supplied. At n=7 with H1 five and every other fresh host unit, the desired Σ3 has no available three consecutive claimed lower slots. The corresponding physical type has an exact alternate marked placement. None of these scoped restrictions became a physical exclusion. [Proof](D252_SIZE_FIVE_TERMINAL_CAP.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D252"
+  ],
+  "status": "pending",
+  "primary": [
+    "research/D252_SIZE_FIVE_TERMINAL_CAP.md",
+    "evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D252 complete physical size-five cap"
+  ],
+  "navigation": [],
+  "supersedes": [],
+  "id": "K-D252-MARK-ADVERSE",
+  "kind": "obstruction",
+  "title": "Exact mark restrictions for widened unit and isolated H1-five placements",
+  "aliases": [
+    "unit cap unmarked",
+    "three consecutive lower outputs missing",
+    "scoped placement failure"
+  ],
+  "mechanism": "Zero-moment forced negative prefix at the unit boundary and missing output run at H1=5.",
+  "input": "Ordinary size-five cap at n=5 with unit demands or n=7 with only H1=5.",
+  "topology": "Widened movable cap tagged resources.",
+  "domain": "Optional marks only in the two exact numerical placements.",
+  "ports": "Legal uniform cuts and actual tagged output slots.",
+  "resources": "Lower and upper palette counts, distinct low shifts and high slot moment.",
+  "output": "Unit cap admits no mark; isolated H1-five lacks its needed Σ3.",
+  "exclusion": "Physical types can be supplied by different placements; neither restriction implies nongracefulness.",
+  "dependencies": [
+    "K-D252-WIDENED-CAP"
+  ],
+  "compatibility": []
+}
+```

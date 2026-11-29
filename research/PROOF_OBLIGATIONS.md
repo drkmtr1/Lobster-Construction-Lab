@@ -1386,3 +1386,8 @@ With arbitrary positive odd compulsory and exterior demands and lawful actual si
 ## D251 adaptive h=10 physical obligation discharged constructively
 
 D251 closes the adaptive compatible physical h=10 obligation and its admitted D236 restorations for h≡10 mod 4, pending Director review. This later theorem discharges the physical obligation left after D245 and D250. Their exact historical crosswalks, partial domains and scoped negatives retain custody. Arbitrary fixed free-host numerical supply is a different assertion. Reduced h*=11,12,13 compatibility, mixed parity, zero quotas, direct leaves, empty sections and arbitrary spine words remain open. No successor is selected. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md).
+
+
+## D252 arbitrary-odd h*=11 obligation discharged constructively
+
+All 891 normalized size-five cap keys are supplied, and exact pumps and joint shell restore arbitrary independent positive odd cap demands. D251 plus the lawful withheld pair gives the exact incoming g=6 core. Admitted D236 logs restore before the cap, proving the registered h≡11 mod 4 residue pending Director review. Other reduced residues, arbitrary parity, zero quotas, direct leaves, empty sections and general spine words remain open. The task does not select a successor. [Proof](D252_SIZE_FIVE_TERMINAL_CAP.md) · [Closeout](../evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).

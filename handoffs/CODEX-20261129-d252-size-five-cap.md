@@ -1,0 +1,20 @@
+# Director handoff — D252 size-five movable cap
+
+**COMPLETE — all 891 physical types and arbitrary-odd h*=11 supply**, pending Director review. In the registered four-section geometry all positive odd interior and exterior demands are supplied for h≥11, h≡11 mod 4, with exact names, both anchor identities, literal exterior reconstruction and physical reversal. At h=11, withhold a lawful actual pair to access the complete D251 returning core, then place the withheld pair among nine cap interiors. The verified marked operand lifts independently at each host and by the nine-wide common shell. At larger h, restore D236 logs in reverse before the widened terminal cap. [Primary proof](../research/D252_SIZE_FIVE_TERMINAL_CAP.md) · [Instantiated theorem and exact counts](../evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md)
+
+The 18 hard keys were discharged by literal symbolic seeds, exact adjacent-state excursions and independent loops. The five unit controls and both fixed h=15 P1/P3 controls passed. Constructive prepass supplied 837 keys, and 18 scientific placements supplied the remaining 54, all marked positive. The unchanged checker accepted 3,572 originals/reversals. Comprehensive independent arithmetic and custody rechecked 7,144 spectra, 562,328 actual endpoint differences, 97,686 full numerical rows and 1,149 raw/archived records with exact incoming anchor indices. Separate independent mathematical, implementation, readiness and operational reviews passed within their stated scopes. [Review](../evidence/validation/D252_SIZE_FIVE_CAP/SCIENCE_REVIEWS.md) · [Endpoint audit](../evidence/validation/D252_SIZE_FIVE_CAP/SCIENCE_AUDIT.json)
+
+One qualified science invocation, one resume and natural Job drain. Exact primary and worker events were 473,469 and 9,060,427. The full wrapper observed 54.953 foreground seconds, 32.4375 combined measured CPU seconds and a conservative CPU debit of 58.2495 seconds, with 31,227,904 process and 32,088,064 Job peak committed bytes. Both qualification paths occupied separate identities and archives. No recovery or scientific replay was needed. No physical type remains unresolved in the registered widened-cap relation. Unit-cap and H1-five blocking of specific marks remain scoped. Other kernel residues, arbitrary parity, fixed prespecified role assignments and other topologies remain separate.
+
+## Exact continuity and custody
+
+- D251 Director acceptance was separately synchronized at `48c94986b77a065fe81abe2d3e23930d7b42e08e`. [Acceptance](../evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md)
+- D252 preparation `9b211d1a6de31969513dc363065c36340546aa5a`, normal qualification `4ea260168347a49654c55908415c6bf335fdeaa4`, reviewed execution checkout `d7193ce3a92e506bcadc93c8ffa61a89be097436`. Manifest SHA-256 `416a9a19d92daed2b542890bed732b3a1f968b5d1c96ace176a00b8a6e80eaa3`. [Bound qualification](../evidence/validation/D252_SIZE_FIVE_CAP/QUALIFIED.json)
+- Scientific receipt SHA-256 `cd3e01f6413a8243e2a6b938ca18ee47cf78f69bc453fe7f47ce830e64128571`. Byte inventory SHA-256 `09b272cda184adf129fb39275918319fa4f6b7b5642e91b33dd9116602da323e`. [Archive inventory](../evidence/runs/d252-widened-cap-001/INVENTORY.json) · [Terminal scope](../evidence/runs/d252-widened-cap-001/terminal.json) · [Resource accounting](../evidence/runs/d252-widened-cap-001/ACCOUNTING.json)
+- Protected refs, tag and peel, existing artifacts and runtime/checker custody were checked. The commit containing this handoff identifies D252 closeout. The two generated navigation views were checked after this handoff and authoritative ledgers were finalized. [Final custody and aggregate resource record](../evidence/validation/D252_SIZE_FIVE_CAP/CLOSEOUT.json)
+
+The Owner-adopted rev1 bytes supplied in the archive match their stated SHA-256. The exact v23 clause mapping passed separate review within the supplied texts; deployed settings were outside observation. v22 and repository reliability v17 remain operative. The draft remains unreleased. [Separate clause review](../evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md)
+
+## Sole next action
+
+Director review of D252.

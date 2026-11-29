@@ -1,0 +1,43 @@
+{
+  "receipt": "runs/d252-widened-cap-001-admission.json",
+  "receipt_sha256": "cd3e01f6413a8243e2a6b938ca18ee47cf78f69bc453fe7f47ce830e64128571",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d252_size_five_cap\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d252-widened-cap-001-admission.json\"",
+    "cd3e01f6413a8243e2a6b938ca18ee47cf78f69bc453fe7f47ce830e64128571",
+    "327232656"
+  ],
+  "start_utc": "2026-11-29T21:59:23.3962553+00:00",
+  "end_utc": "2026-11-29T21:59:40.1697393+00:00",
+  "start_tick": 326907656,
+  "absolute_stop_tick": 327232656,
+  "hard_deadline_tick": 327237656,
+  "foreground_seconds": 16.765,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.40625,
+  "observer_exit": 0,
+  "outer_monitor_cpu_seconds": 5.140625,
+  "combined_cpu_seconds": 20.1875,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 30592,
+      "signaled": true,
+      "cpu_seconds": 0.03125
+    },
+    "worker": {
+      "pid": 8332,
+      "signaled": true,
+      "cpu_seconds": 14.609375
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "7bd9b0199f022e8fa975881c4f86ec817cbd350cd5e7e07e23f017d5ca365508",
+  "final_foreground_seconds": 16.781,
+  "final_outer_monitor_cpu_seconds": 5.140625,
+  "final_combined_cpu_seconds": 20.1875
+}
