@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of the D239 structural supplier and v17 research reliability policy.
+Independently resolve the D240 symbolic challenge to the registered D239 affine model.
 
 ## D239 current result
 
@@ -500,3 +500,7 @@ The Director accepts the two exact observed inert cases at `85d8edf4706e29fc19da
 ## D238 scientific Director disposition
 
 The Director accepts the exact finite paired positive and observed natural execution at `72ce68a376bfb3b22257aab0f6d1edc0f4e7dcab`. This preserves the single invocation, exact 31,942 primary and 31,951 combined charges, observed resources and the scope of the first positive. No exhaustive traversal was completed or claimed. D239 is symbolic only. [Acceptance](evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/D238_ACCEPTANCE.json).
+
+## D239 Director disposition
+
+The Director accepts D239 at `562b167f344640af5de85b8ed7dcd41ce3a43de5` within its exact mathematical, historical evidence and prospective v17 reliability-policy scopes. Preserve the supplied domains, unresolved complement and original proposal. D240 is bounded symbolic work only. [Acceptance](evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/D239_ACCEPTANCE.json).
