@@ -1,0 +1,155 @@
+{
+  "run_id": "d252-cap-qualification-001",
+  "admission_sha256": "6112fe4867ab52be186938db2f014f22adc75e39d354f80941a461652b39373f",
+  "arguments": [
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "research.d252_size_five_cap.driver",
+    "--admission",
+    "runs\\d252-cap-qualification-001-admission.json",
+    "--admission-sha256",
+    "6112fe4867ab52be186938db2f014f22adc75e39d354f80941a461652b39373f"
+  ],
+  "native_sha256": "a5f0448841bdc639a5ed1d278fe4c416c524f190bcf09babb1dce4a7c0cfff16",
+  "start_utc": "2026-11-29T21:55:49.692941+00:00",
+  "scientific": false,
+  "resume_attempted": true,
+  "stop_reason": null,
+  "worker": {
+    "pid": 34516,
+    "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "times": {
+      "born": 134404629497453342,
+      "end": 0,
+      "user": 0,
+      "kernel": 0
+    },
+    "in_job": true,
+    "job_memory": {
+      "flags": 8972,
+      "active_limit": 2,
+      "native_user_ticks": 300000000,
+      "process_commit_limit_bytes": 268435456,
+      "job_commit_limit_bytes": 536870912,
+      "peak_process_commit_bytes": 851968,
+      "peak_job_commit_bytes": 1306624
+    }
+  },
+  "outer_stop_tick": 326755484,
+  "stream_overflow": false,
+  "console_cp": 437,
+  "job_creation_flags": 525316,
+  "job_events": [
+    {
+      "message": 6,
+      "parameter": 32764,
+      "tick": 326694015
+    },
+    {
+      "message": 6,
+      "parameter": 34516,
+      "tick": 326694015
+    },
+    {
+      "message": 7,
+      "parameter": 34516,
+      "tick": 326694359
+    },
+    {
+      "message": 7,
+      "parameter": 32764,
+      "tick": 326694359
+    },
+    {
+      "message": 4,
+      "parameter": null,
+      "tick": 326694359
+    }
+  ],
+  "memory_contract": {
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "active_limit": 2
+  },
+  "job_limits": {
+    "native_user_ticks": 300000000,
+    "flags": 8972,
+    "active_limit": 2,
+    "end_action": 0,
+    "job_handle_inheritable": false,
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "peak_process_commit_bytes": 0,
+    "peak_job_commit_bytes": 0
+  },
+  "suspended": {
+    "pid": 32764,
+    "image": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+    "in_job": true,
+    "times": {
+      "born": 134404629496957843,
+      "end": 0,
+      "user": 0,
+      "kernel": 0
+    },
+    "job": {
+      "user": 0,
+      "kernel": 0,
+      "period_user": 0,
+      "period_kernel": 0,
+      "faults": 527,
+      "lifetime": 1,
+      "active": 1,
+      "terminated": 0
+    },
+    "job_memory": {
+      "flags": 8972,
+      "active_limit": 2,
+      "native_user_ticks": 300000000,
+      "process_commit_limit_bytes": 268435456,
+      "job_commit_limit_bytes": 536870912,
+      "peak_process_commit_bytes": 389120,
+      "peak_job_commit_bytes": 389120
+    }
+  },
+  "resume_previous_count": 1,
+  "stream_bytes": 31,
+  "job_final": {
+    "user": 2343750,
+    "kernel": 781250,
+    "period_user": 2343750,
+    "period_kernel": 781250,
+    "faults": 7894,
+    "lifetime": 2,
+    "active": 0,
+    "terminated": 0
+  },
+  "launcher_signaled": true,
+  "launcher_exit_code": 0,
+  "launcher_times": {
+    "born": 134404629496957843,
+    "end": 134404629501057345,
+    "user": 0,
+    "kernel": 156250
+  },
+  "worker_signaled": true,
+  "worker_times": {
+    "born": 134404629497453342,
+    "end": 134404629500984784,
+    "user": 2343750,
+    "kernel": 625000
+  },
+  "job_memory_final": {
+    "flags": 8972,
+    "active_limit": 2,
+    "native_user_ticks": 300000000,
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "peak_process_commit_bytes": 14897152,
+    "peak_job_commit_bytes": 15749120
+  },
+  "foreground_seconds": 0.47305169998435304,
+  "observer_python_cpu_seconds": 0.09375,
+  "end_utc": "2026-11-29T21:55:50.107822+00:00"
+}
