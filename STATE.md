@@ -1,16 +1,16 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** Director review of D251 complete adaptive arbitrary-odd supply at h*=10 and the exact D236 restoration.
+**Current objective:** D252 independent size-five terminal-cap supply for the arbitrary-odd h*=11 kernel.
 
 ## Checkpoints and authority
 
 - **Accepted science:** D250 — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY at `756c74bff48d1212e14835337e849149b9c918e4`. Separate synchronized Director acceptance and maintenance authorization at `61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7`. [Acceptance](evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json) · [D250 handoff](handoffs/CODEX-20261129-d250-independent-pair-pattern.md)
 - **Accepted maintenance:** LCL-CONTEXT-OPT-001 corrective closeout at `7243953f5d3e54a7ec8d924c8dbe346efa17db85`. Separate synchronized Director acceptance at `c2e418c998f2649a5332179b0d8157cd98466951`. [Acceptance](evidence/validation/LCL_KNOWLEDGE_001/CONTEXT_ACCEPTANCE.json) · [Corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) · [Original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md)
 - **Accepted knowledge checkpoint:** LCL-KNOWLEDGE-001 at `6a6a5ba83df75049937d07415ee7715ce21459c7`. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) · [Acceptance record](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md) · [Knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md).
-- **Pending science disposition:** D251 proved constructively with separate reviews and 18 fixed originals plus their reversals. [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [D251 handoff](handoffs/CODEX-20261129-d251-adaptive-movable-banks.md). The containing commit identifies the pending checkpoint.
+- **Latest accepted science:** D251 at `a5cf1eacf9847b222d56e2239d7ab3aeb5f831a7`. [Director acceptance](evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md) · [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [D251 handoff](handoffs/CODEX-20261129-d251-adaptive-movable-banks.md).
 - **Instructions:** Director v22 and Owner adoption of Director Policy Baseline rev1 by the [recorded identity](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md), repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Historical instructions keep their recorded scope.
-- **Authority:** D251's symbolic and fixed-verification assignment is closed for Director review. Scientific releases used zero. A new investigation requires separate authority.
+- **Authority:** D252 symbolic investigation and bounded fixed verification. Any hybrid release requires the Owner's mathematical gate and all applicable executed readiness and fresh admission. v23 remains separate review material.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -27,4 +27,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D251.**
+**Independently challenge D252 size-five cap supply.**
