@@ -226,9 +226,13 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D244.
+Execute the bounded D245 adaptive arbitrary-odd h=10 core investigation.
 
-## D244 current result
+## D244 Director acceptance
+
+D244 is Director accepted at `3fab1aa5b2ab575e8bbbf21e27bb9af421e8640a` in the complete physical cap and exact observed execution scopes. [Separate acceptance](evidence/validation/D245_ADAPTIVE_ODD_CORE/D244_ACCEPTANCE.json)
+
+## D244 result
 
 **COMPLETE — FULL PHYSICAL CAP COVERAGE.** The qualified one-worker attempt covered all 336 normalized physical types, 233 from the constructive prepass and 103 newly supplied. The actual arbitrary-positive-odd cap theorem holds for some lawful pairing and ordering of every eligible physical distribution. The exact S2 terminal cap is independent of old source size and keeps both replacements and exterior L3 at one until final growth. Eligible adjacent-odd core remainders and admitted D236 restorations follow. All 672 frozen base and lifted variants and their reversals passed 1,344 protected checks, with separate independent reconstruction of all 2,688 named spectra. Three local caps give no negatives. Arbitrary-odd core supply and the six deferred D235 types remain separate. KEEP Project instructions v18 and repository reliability policy v17. [Proof](research/D244_ARBITRARY_ODD_TERMINAL_CAP.md) · [Closeout](evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_CLOSEOUT.md) · [Reviews](evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d244-arbitrary-odd-terminal-cap.md)
 

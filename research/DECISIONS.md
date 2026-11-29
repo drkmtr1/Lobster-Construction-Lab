@@ -1243,3 +1243,7 @@ D243 is Director accepted at `f0d9f4cc06b89a634a7791ca7198ccd8598f8a75` in its f
 ## D244 complete physical cap closeout
 
 Classify **COMPLETE — FULL PHYSICAL CAP COVERAGE**. Accept the exact resource/mark proof and finite cap normalization as the basis of the new conditional compatible-core theorem. Preserve the exact task-current closure receipt, separate CPU boundaries and recorded qualification. One scientific release, no repair cycle or replay. Stop at all 336 covered and preserve the three local capped vectors as inconclusive. General arbitrary-odd core supply remains a separate mathematical dependency. KEEP Project instructions v18 and repository reliability policy v17. No successor selected. [Closeout](../evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_CLOSEOUT.md) · [Handoff](../handoffs/CODEX-20261129-d244-arbitrary-odd-terminal-cap.md).
+
+## D244 Director acceptance
+
+The Director accepts the complete 336-type physical cap result and its constructive lifting and compatible reconstruction at `3fab1aa5b2ab575e8bbbf21e27bb9af421e8640a`. Observed scientific and reliability scope, three capped numerical vectors and review accounting boundaries are retained. [Separate acceptance](../evidence/validation/D245_ADAPTIVE_ODD_CORE/D244_ACCEPTANCE.json)
