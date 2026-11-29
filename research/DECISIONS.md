@@ -1279,3 +1279,7 @@ Classify **PROVED — COMPLETE UNIT-FREE CORE SUPPLY**. After exact verification
 ## D248 Director acceptance
 
 The Director accepts D248 at `582723d8b39d5b48b0e163b7a726359b1ecc3f8c` within the exact complete unit-free theorem, physical extensions and fixed-verification scopes. Preserve superseded diagnostic and prior evidence. [Separate acceptance](../evidence/validation/D249_ANCHOR_RELOCATION/D248_ACCEPTANCE.json).
+
+## D249 symbolic classification and fixed verification
+
+Classify **PROVED — COMPLETE RIGID BINARY SHELL RELATION AND INDEPENDENT ONE-TRIPLE SUPPLY**. D249 closes the rigid 64-mask question by exact palettes and finite hand cases. The combined constructive physical relation covers 34 of 44 keys. Use only fixed verification of frozen originals and specified operands. No hybrid preparation, scientific release, fallback traversal or successor was needed. Keep project instructions v19, repository reliability v17 and all historical scopes. [Proof](D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [Handoff](../handoffs/CODEX-20261129-d249-independent-anchor-relocation.md).

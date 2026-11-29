@@ -226,7 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Execute the bounded D249 independent anchor-relocation and binary-free investigation.
+Director review of D249.
+
+## D249 result
+
+**PROVED — COMPLETE RIGID BINARY SHELL RELATION AND INDEPENDENT ONE-TRIPLE SUPPLY.** Independent anchor relocation gives nine positive numerical masks, including zero and the all-three free vector, and 55 exact rigid exclusions. The rigid crosswalk supplies 28 of 44 physical binary free keys; independent one-triple supply raises the combined proved relation to 34 with arbitrary positive odd compulsory and exterior quotas. Eight total-two keys and two total-four keys remain without whole-type coverage from this work. Exact named cap join and admitted D236 restoration hold on the supplied relation. Fixed verification only, with zero scientific releases. Historical D245 counts and prior accepted scopes are preserved. KEEP Project instructions v19 and repository reliability v17. [Proof](research/D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [One-triple proof](research/D249_ONE_TRIPLE_SUPPLY.md) · [Reviews](evidence/validation/D249_ANCHOR_RELOCATION/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d249-independent-anchor-relocation.md)
 
 ## D248 Director acceptance
 

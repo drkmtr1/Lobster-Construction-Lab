@@ -1373,3 +1373,7 @@ Complete supply holds for independent right singles with unit L2 and for the sel
 ## D248 unit-free obligation discharged
 
 Arbitrary positive odd compulsory core demands and right exterior are supplied with six unit free hosts by D248, assigning actual right singletons to the canonical decreasing orientation. A physical h=10 kernel can use this whenever the stated actual unit-pair capacity reaches three. The common free and interior extensions are exact; general bounded-free supply and residual h=10 kernels with no admitted assignment still require work. This does not revise D245's historical crosswalk or earlier reports. [Proof](D248_COMPLETE_UNIT_FREE_CORE.md) · [Arithmetic crosswalk](../evidence/validation/D248_BALANCED_RESERVOIR/CROSSWALK.json).
+
+## D249 residual binary free-host obligation
+
+The rigid binary shell relation is completely decided. With arbitrary actual compulsory singles and exterior, D249 supplies 34 of 44 physical binary free keys by combining rigid shells and an independent one-triple theorem. Eight total-two keys and two total-four keys remain outside this crosswalk. The binary-pair capacity condition alone would suffice under full binary free supply; the current theorem additionally requires a supplied key. General bounded-free supply, the remaining adaptive h=10 kernel obligation and the other kernel residues remain open. No D245 count is revised. [Proof](D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [One-triple supplement](D249_ONE_TRIPLE_SUPPLY.md).

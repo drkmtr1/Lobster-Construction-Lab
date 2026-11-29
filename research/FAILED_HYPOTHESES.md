@@ -1082,3 +1082,7 @@ The explicit two-half reservoir guard is sufficient for its matching. The adjace
 ## D248 finite menu complement and exact ray disposition
 
 The original sufficient menu leaves 81 canonical positive-odd unit-free types. It is not a feasibility characterization. The two gate types and every other menu residual have explicit anchored t=1 rays, so the conditional ray diagnostic is superseded before preparation or execution. No search-negative, cap, or ordinary infeasibility follows. Retain the distinct earlier D246 marked obstructions. [Proof](D248_COMPLETE_UNIT_FREE_CORE.md).
+
+## D249 exact rigid relocation limits
+
+Width-one and width-two rigid relocation collide at the new L4 anchor. At higher widths the exceptional input forces an L4 row, and width three has no H4 row. Exact tagged arithmetic excludes the other 14 masks outside the positive table after these tests, for 55 rigid exclusions total. An all-three shell exists despite the distinct D246 width-six anchored-auxiliary obstruction. The complete one-triple supplier works outside this rigid interface. The ten keys outside the combined supply crosswalk have no feasibility classification here. [Proof](D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [One-triple supplement](D249_ONE_TRIPLE_SUPPLY.md).
