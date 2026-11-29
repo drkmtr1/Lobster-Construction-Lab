@@ -1283,3 +1283,8 @@ The Director accepts D248 at `582723d8b39d5b48b0e163b7a726359b1ecc3f8c` within t
 ## D249 symbolic classification and fixed verification
 
 Classify **PROVED — COMPLETE RIGID BINARY SHELL RELATION AND INDEPENDENT ONE-TRIPLE SUPPLY**. D249 closes the rigid 64-mask question by exact palettes and finite hand cases. The combined constructive physical relation covers 34 of 44 keys. Use only fixed verification of frozen originals and specified operands. No hybrid preparation, scientific release, fallback traversal or successor was needed. Keep project instructions v19, repository reliability v17 and all historical scopes. [Proof](D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [Handoff](../handoffs/CODEX-20261129-d249-independent-anchor-relocation.md).
+
+
+## D249 Director acceptance
+
+The Director accepts D249 at c97e514711daf3d7c55f1806e357b33d97540b57 within its exact proved and fixed-verification scopes. The new assignment uses Director instructions v22 and repository reliability v17. Historical metadata and dispositions retain their recorded scope. [Separate acceptance](../evidence/validation/D250_PAIR_PATTERN/D249_ACCEPTANCE.json).

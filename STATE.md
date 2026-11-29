@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D249.
+Conduct the bounded D250 pair-pattern investigation under Director instructions v22.
 
 ## D249 result
 
