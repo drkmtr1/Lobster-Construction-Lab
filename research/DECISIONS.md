@@ -1183,3 +1183,7 @@ Close D238 at one exact discriminator preparation. Retain the full unrestricted 
 ## D238 Director static acceptance and readiness authority
 
 Record Director acceptance of mathematical and static preparation at `d54ffd15b27f39b4a754b5ab641ea3236adcdfcb`. Preserve the entire frozen package and all 21 source bindings. The Owner authorizes only reversible relocation of import-closure bytecode and one D238-specific V9/V2 binding, with static review before at most two inert launches (normal and interruption). No D238 science, execution receipt, checker, readmission for science, retry, escalation or successor. Project instructions v16.
+
+## D238 operational binding choice
+
+Use the actual frozen D238 limits and identities in a separate launcher contract. Reuse V9 suspended Job-at-creation and V2 committed-memory readback, preserving their bytes and prior evidence. Replace D235-specific receipt/paths/timers with D238 bindings. Qualify only the ordinary completion path and a deliberate inner Job termination during a raw staged write; retained outer watchdog mechanisms remain subject to the absolute deadline and terminal proofs. Preserve a verified reversible copy of the one applicable allocation cache, with the other local caches unchanged. No mathematical change or run.

@@ -1,0 +1,36 @@
+{
+  "status": "PARSE_ONLY_PASS",
+  "frozen_source_sha256": "8756a5318d465edf9b823716eeb46af55954d4b77ccab58e48d70203f174db9e",
+  "science_bindings": 21,
+  "operational_bindings": 8,
+  "python_definitions": {
+    "inert.py": [
+      "write_new",
+      "publish",
+      "main"
+    ],
+    "observe.py": [
+      "utc",
+      "write_new",
+      "digest",
+      "read_record",
+      "strict_object",
+      "validate_receipt",
+      "supervise"
+    ],
+    "probe.py": [
+      "digest",
+      "closure",
+      "main"
+    ]
+  },
+  "science_receipt_run_archive_vacant": true,
+  "qualification_root_vacant": true,
+  "scientific_modules_imported": [],
+  "bytecode_generated": [],
+  "powershell_functions": [
+    "Test-D238Live",
+    "Invoke-D238Observer"
+  ],
+  "dotnet": "10.0.14"
+}

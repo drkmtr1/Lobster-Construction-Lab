@@ -1,0 +1,72 @@
+{
+  "schema": "lcl.d238.operational.binding.v1",
+  "operational_id": "D238-operations-v1",
+  "science": {
+    "run_id": "d238-exact-paired-closure-001",
+    "module": "research.d238_paired_closure.driver",
+    "receipt_schema": "lcl.d238.admission.v1",
+    "decision": "AUTHORIZE_D238_EXECUTION",
+    "preparation_checkpoint": "d54ffd15b27f39b4a754b5ab641ea3236adcdfcb",
+    "director_acceptance_checkpoint": "6b48a3ecce1606cc9f891837fae45e70a14f5acb",
+    "d237_acceptance": "e0f741a677bfb6529e3187118f4dec2528474a0c",
+    "manifest_path": "research/d238_paired_closure/source_manifest.json",
+    "manifest_sha256": "1062f1d30f51ceeb26d0f05ad7cc0d93988f65c18d1b8e17f7aa11b1e8a81cd9",
+    "registration_path": "research/d238_paired_closure/registration.json",
+    "registration_sha256": "afcc51db6194a0dd53cc4f407d23853047498cd23ef8719c010db1da31bcc850",
+    "runtime_path": "research/d235_growth_marked_pair_kernel_v2/runtime.json",
+    "runtime_sha256": "3fd9fe7d3cac4fa6bfea406e2e8e0a2d07817a82fabba54993d97e23826b8241",
+    "owner_authority": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/SCIENCE_AUTHORITY.json",
+    "qualification": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json",
+    "wall_seconds": 240,
+    "outer_stop_seconds": 239,
+    "inner_stop_seconds": 237,
+    "cpu_seconds": 180,
+    "cpu_tripwire": 177,
+    "records": 32,
+    "record_bytes": 65536,
+    "total_bytes": 2097152,
+    "driver_records": 6
+  },
+  "qualification": {
+    "root": "runs/D238_OPERATIONAL_QUALIFICATION_001",
+    "receipt_schema": "lcl.d238.inert.v1",
+    "decision": "QUALIFY_D238_INERT",
+    "wall_seconds": 15,
+    "outer_stop_seconds": 14,
+    "cpu_seconds": 10,
+    "cpu_tripwire": 8,
+    "aggregate_cpu_seconds": 30,
+    "aggregate_wall_seconds": 90,
+    "cases": {
+      "normal": {
+        "inner_stop_seconds": 7,
+        "delay_seconds": 0.65
+      },
+      "interruption": {
+        "inner_stop_seconds": 3,
+        "delay_seconds": 20
+      }
+    }
+  },
+  "memory_contract": {
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "active_limit": 2
+  },
+  "references": {
+    "readiness": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/READINESS_OBSERVATIONS.json",
+    "readiness_sha256": "130473809f92d736139b13f19add9b0cfaf793877e11ccce42417f50cfe4a9f8",
+    "d231_cache": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/CACHE_INVENTORY.json",
+    "native": "research/d204_readiness_v9/native.py",
+    "job_memory": "research/d235_operations_v2/job_memory.py",
+    "retained_powershell": "research/d235_operations_v2/admission.ps1",
+    "v2_qualification": "evidence/validation/D235_V2_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json"
+  },
+  "protected": {
+    "baseline_tag": "refs/tags/lcl-v0.1.0-baseline",
+    "tag_object": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "tag_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "mdl": "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "bounded": "e48b94eec4091b4fe189e325cab2eda464409943"
+  }
+}
