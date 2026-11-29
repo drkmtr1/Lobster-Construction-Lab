@@ -2283,3 +2283,145 @@ Rigid relocation preserves the two actual S2 anchor identities and independently
 ## D250 complete adjacent-odd free-host supply
 
 Exact nine-corner, closed-prefix and raw three-band transports, with 12 calibrated bases, supply the three missing pair patterns for arbitrary positive odd compulsory and right exterior demands. The complete 44-key binary relation and its common even free-only lifts support every physical choice of three same-side pairs within a common adjacent-odd alphabet. The capacity implication holds at h=10 and h≡10 mod 4 via six reserved actual names, an admitted D236 deletion log and D244 cap reconstruction. This remains a sufficient kernel domain. [Proof](D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md) · [Crosswalk](../evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json).
+
+
+## D251 compatible arbitrary-odd kernel and residue supply
+
+**PROVED CONSTRUCTIVELY, PENDING DIRECTOR REVIEW.** D226's raw banks may act on D248's independently supplied source, reserving eight exact outer rows to restore the original L3 and L4 S2 identities. For the fixed free roles the sufficient gates are H1 and L3 at least nine and L4 at least five. The actual side capacity split gives either a bank placement or D250 common-adjacent-odd supply for every physical h=10 kernel, without fixing the cap's H3 name prematurely. D244 chooses and supplies the exact cap, and D241 restores the original and physical reversal. D236's admitted removal can then reach this kernel at every registered h≥10 with h≡10 mod 4. Select the six names after reaching it and restore in reverse before the cap. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [Fixed evidence](../evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json).
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D251"
+  ],
+  "status": "pending",
+  "id": "K-D251-BANK-RETURN",
+  "kind": "extension-supplier",
+  "title": "Guarded movable free-host banks with restored S2 anchors",
+  "aliases": [
+    "anchor restoration",
+    "extreme reflection bank",
+    "independent free quotas",
+    "width-four outer addition"
+  ],
+  "mechanism": "Grow L3 identities, manufacture successive H1 banks, exchange arithmetic coordinates for positive growth and finish with an independent D227 outer packet.",
+  "input": "D248 unit-free g=6 allocation with arbitrary odd compulsory and right exterior demands; Q(H1) and Q(L3) at least nine, Q(L4) at least five.",
+  "topology": "Movable-mark g=6 numerical core for named four-section originals.",
+  "domain": "Arbitrary positive odd free quotas satisfying the three sufficient guards at their fixed numerical roles; canonical right-single orientation; ordinary.",
+  "ports": "Both exact original S2 anchor indices at L3 and L4; six actual free roles; unchanged four compulsory roles and right exterior.",
+  "resources": "Two exact palettes, top identity bank, two freshly manufactured H1 orientations, eight reserved outer rows.",
+  "output": "Independent complete heterogeneous fixed-placement allocation with both exact S2 anchors.",
+  "exclusion": "Failure of a guard leaves this construction inapplicable; no classification of that fixed vector follows.",
+  "dependencies": [
+    "D226",
+    "D227",
+    "D248"
+  ],
+  "compatibility": [
+    {
+      "mode": "verified",
+      "target": "D241 S2 insertion",
+      "basis": "The exact S2 anchor coordinates and indices return and size remains at least eleven."
+    }
+  ],
+  "primary": [
+    "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D251 mathematical closeout"
+  ],
+  "navigation": [],
+  "supersedes": []
+}
+```
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D251"
+  ],
+  "status": "pending",
+  "id": "K-D251-ODD-H10",
+  "kind": "standalone-supplier",
+  "title": "Complete adaptive movable-core and cap supply at h*=10",
+  "aliases": [
+    "arbitrary odd kernel",
+    "same-side pair capacity",
+    "large-bearing pairs",
+    "adjacent odd alphabet"
+  ],
+  "mechanism": "Classify actual selected pair capacities in three quota bins, use restored bank supply or common adjacent-odd free supply, then attach independent arbitrary cap.",
+  "input": "Actual named original with even left at least two, odd right at least three, seventeen interiors, and every quota positive odd.",
+  "topology": "Named four-section lobster with two actual exterior branches and h=10.",
+  "domain": "All positive odd interior and exterior magnitudes, with adaptive physical pair placement and orientations; ordinary original and reversal.",
+  "ports": "Three same-side core pairs, four actual core singles, right exterior, seven cap interiors with odd left count, both S2 anchors.",
+  "resources": "Actual names and full terminal palettes, D248 seed, D250 common alphabet or D251 bank, D244 compatible cap.",
+  "output": "A complete compatible core and cap for every registered h=10 kernel with exact reconstructions and reversal.",
+  "exclusion": "No assertion that any prescribed partition or fixed numerical role assignment works. Other reduced residues remain open.",
+  "dependencies": [
+    "D241",
+    "D244",
+    "D248",
+    "D250",
+    "K-D251-BANK-RETURN"
+  ],
+  "compatibility": [
+    {
+      "mode": "verified",
+      "target": "D236 arbitrary-odd deletion log",
+      "basis": "Choose free names after reaching h*=10; returning packets attach to the supplied core before its compatible cap."
+    }
+  ],
+  "primary": [
+    "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D251 mathematical closeout"
+  ],
+  "navigation": [],
+  "supersedes": []
+}
+```
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D251"
+  ],
+  "status": "pending",
+  "id": "K-D251-ODD-RESIDUE",
+  "kind": "reconstruction",
+  "title": "Arbitrary-odd h congruent to 10 mod 4 reconstruction",
+  "aliases": [
+    "reverse deletion log",
+    "unbounded multiplicity",
+    "no reserve six condition"
+  ],
+  "mechanism": "Use the D236 removable same-side group rule to reach h=10, supply that kernel adaptively, and restore in reverse before D244 cap and left growth.",
+  "input": "Actual named all-positive-odd four-section original, h at least ten and congruent to ten mod four, with the registered side minima and parity.",
+  "topology": "Four-section movable marked lobster and its physical reverse.",
+  "domain": "Ordinary gracefulness and compatible reconstruction on exactly the stated residue and physical geometry.",
+  "ports": "Both literal exteriors, original side and names of every restored pair, exact S2 returning core and final cap.",
+  "resources": "Admitted D236 packet operands and full terminal and skeleton difference partitions.",
+  "output": "Independently supplied graceful original and reversal at every admitted multiplicity.",
+  "exclusion": "Other h residues, mixed parity, zero quotas, direct leaves, empty sections and general spine words remain separate.",
+  "dependencies": [
+    "D236",
+    "D241",
+    "D244",
+    "K-D251-ODD-H10"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md"
+  ],
+  "disposition": [
+    "research/DECISIONS.md::## D251 mathematical closeout"
+  ],
+  "navigation": [],
+  "supersedes": []
+}
+```

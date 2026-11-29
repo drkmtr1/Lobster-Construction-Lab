@@ -1,0 +1,76 @@
+{
+  "schema": "lcl.d251.fixed-scope.v1",
+  "attempt": "D251-FIXED-001",
+  "base": "b73590ef47cac6cd15d9976125c2ccfa6006b325",
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "command": ".venv/Scripts/python.exe -B -X utf8 -m evidence.validation.D251_ADAPTIVE_BANKS.fixed",
+  "sources": {
+    "evidence/validation/D251_ADAPTIVE_BANKS/fixed.py": "d471c83ff38e5aba4640fc3b9936e4239412bb14f91f3fd41258e5ebc4cec84c",
+    "evidence/validation/D251_ADAPTIVE_BANKS/targets.py": "ca0f2067d64a412602f2ba8f4336f8a3b5a2f395da8e669baa70492b89ce83ea",
+    "evidence/validation/D251_ADAPTIVE_BANKS/ORIGINAL_FREEZE.json": "51758b14c3c30dc03e79e4ffc35e2c631b8069d54c136177f1418f37f4b3b8aa",
+    "evidence/validation/D251_ADAPTIVE_BANKS/ORIGINALS.json": "ca5d9c315e102e04ccc373b35f3ed26b21323619532b8f547c10cdfcaeaa4356",
+    "research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md": "0a6603773c75c8ef1da49215ea292ffbf11e2716d8407630ad1e5f84e0562c15",
+    "research/d242_binary_interior_kernel/originals.py": "2e14c95c024ccb7ce03de05c4b8efb14bbab2b717e3f0ce8acd6ce352b896e4d",
+    "research/d244_terminal_cap/audit.py": "73fb52bdd7fc7381b464309f53673d88af0f12ad638d5508d9d8100c915cfdfa",
+    "research/d244_terminal_cap/model.py": "6ef3ce2deeb2af747ddd0b77f3be9b52075525bfeb5fae69057d09222a2ee822",
+    "evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/fixed_check.py": "e6119fdd55a09c8d11f4939827f9970748a39520581d8ae655cd64bf7d3423b9",
+    "evidence/validation/D248_BALANCED_RESERVOIR/fixed_check.py": "f948f86efea070eec199c0ee03b4d2cdb6f2de435e1be7ae8542aeded763576f",
+    "evidence/validation/D249_ANCHOR_RELOCATION/fixed_check.py": "209f6a07fcfc35898dbf80d49aedfcf55e20d72dc3182563449373508be20f12",
+    "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/ORIGINALS.json": "dafe4e9f21f15baf167f3dba205a88fc481786f4fdc62f1ff0dbc639d9eb3704",
+    "evidence/runs/d244-terminal-cap-kernel-001/INVENTORY.json": "46f04a3aa59881f139c516406f4d3fcca1665d79c07098cee235412d9f0bccfc",
+    "lcl/verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    ".venv/pyvenv.cfg": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b",
+    ".venv/Scripts/python.exe": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664"
+  },
+  "base_runtime": [
+    {
+      "object": "python.exe",
+      "sha256": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203"
+    },
+    {
+      "object": "python313.dll",
+      "sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb"
+    }
+  ],
+  "scientific_nodes": 0,
+  "scientific_states": 0,
+  "scientific_releases": 0,
+  "cpu_only": true,
+  "workers": 1,
+  "output": "evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json",
+  "fixtures": [
+    "H1=7",
+    "L3=7",
+    "L4=3",
+    "missing top identities",
+    "missing designated anchor",
+    "zero width identities"
+  ],
+  "fixed_limits": {
+    "row_check_events": 1000000,
+    "evidence_bytes": 10000000,
+    "wall_seconds": 300,
+    "cpu_seconds": 90,
+    "cases": 36,
+    "input_bytes": 8000000,
+    "vertex_order": 512
+  },
+  "aggregate_limits": {
+    "cpu_seconds": 180,
+    "wall_seconds": 900,
+    "row_check_events": 2000000,
+    "case_evaluations": 72,
+    "output_bytes": 20000000,
+    "affected_fixed_reruns": 1,
+    "input_bytes": 128000000,
+    "defect_repairs": 1
+  },
+  "reserved_unmetered": {
+    "output_bytes": 500000,
+    "input_bytes": 45000000,
+    "cpu_seconds": 90,
+    "wall_seconds": 540,
+    "row_check_events": 50000
+  },
+  "notes": "One foreground worker, no hybrid release or Job qualification. Fixed source, closure, vacant destination, known adverse fixtures and immutable record gate. Protected checker only on frozen named originals and reversals. Scope and selected inventory reads charged. Ordinary Git, manual source review and publication conservatively reserved."
+}

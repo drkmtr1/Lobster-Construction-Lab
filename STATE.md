@@ -1,22 +1,23 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D251 independent challenge of adaptive bank supply for the registered arbitrary-odd h*=10 kernel.
+**Current objective:** Director review of D251 complete adaptive arbitrary-odd supply at h*=10 and the exact D236 restoration.
 
 ## Checkpoints and authority
 
 - **Accepted science:** D250 — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY at `756c74bff48d1212e14835337e849149b9c918e4`. Separate synchronized Director acceptance and maintenance authorization at `61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7`. [Acceptance](evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json) · [D250 handoff](handoffs/CODEX-20261129-d250-independent-pair-pattern.md)
 - **Accepted maintenance:** LCL-CONTEXT-OPT-001 corrective closeout at `7243953f5d3e54a7ec8d924c8dbe346efa17db85`. Separate synchronized Director acceptance at `c2e418c998f2649a5332179b0d8157cd98466951`. [Acceptance](evidence/validation/LCL_KNOWLEDGE_001/CONTEXT_ACCEPTANCE.json) · [Corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) · [Original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md)
 - **Accepted knowledge checkpoint:** LCL-KNOWLEDGE-001 at `6a6a5ba83df75049937d07415ee7715ce21459c7`. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) · [Acceptance record](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md) · [Knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md).
+- **Pending science disposition:** D251 proved constructively with separate reviews and 18 fixed originals plus their reversals. [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [D251 handoff](handoffs/CODEX-20261129-d251-adaptive-movable-banks.md). The containing commit identifies the pending checkpoint.
 - **Instructions:** Director v22 and Owner adoption of Director Policy Baseline rev1 by the [recorded identity](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md), repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Historical instructions keep their recorded scope.
-- **Authority:** One D251 symbolic investigation and conditional bounded fixed verification. Scientific release and successor authority remain absent.
+- **Authority:** D251's symbolic and fixed-verification assignment is closed for Director review. Scientific releases used zero. A new investigation requires separate authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
 
-- D250 supplies all 44 physical binary free-pair keys at movable core size g=6, with independently arbitrary positive odd compulsory and exterior quotas in the canonical right-single orientation and both exact S2 anchors. D249's all-host shell shifts the six free quotas to one common adjacent-odd alphabet `{2r+1,2r+3}`. D249's rigid transport exclusions remain scoped. [D250 proof](research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md) · [Crosswalk](evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json)
-- Physical entry requires `Σ_s min(C_s,⌊B_s/2⌋)≥3`, where B_s counts actual branches in the chosen alphabet on side s, `C_L=(ℓ−2)/2`, and `C_R=(j−3)/2` under the proved side geometry. Choose three actual whole same-side pairs. At h=10 use D244's independent cap on the remaining names. At h≥10 with h≡10 mod 4, the proved reserved-name D236 reduction protects those six names, and the admitted packets restore before the cap. Both flanks are independently positive odd under the stated premises. [D236](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [D244](research/D244_ARBITRARY_ODD_TERMINAL_CAP.md)
-- General heterogeneous bounded-free supply, other reduced core sizes, and originals outside the stated capacity premise remain open. The older D245 and D249 crosswalks, D235 deferred numerical keys, and all scoped historical negatives and incomplete investigations keep their recorded meaning. [Proof obligations](research/PROOF_OBLIGATIONS.md) · [Failures and corrections](research/FAILED_HYPOTHESES.md)
+- D251 supplies every arbitrary-positive-odd movable h=10 kernel with even left at least two, odd right at least three, and ℓ+j=2h−3. Guarded free-host banks restore both exact S2 identities; the complementary physical case uses D250's common adjacent-odd alphabet. Both flanks, cap roles, same-side pairs, original and reversal follow through D241/D244. [D251 fixed evidence](evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json)
+- D236 selects actual removable names and permits kernel selection after reducing to h=10. Reverse restoration before the cap supplies every registered h≥10 with h≡10 mod 4. D250's separate reserved-name theorem retains its own alphabet and side-capacity premises. [D236](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [D244](research/D244_ARBITRARY_ODD_TERMINAL_CAP.md) · [D250 proof](research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md)
+- Fixed heterogeneous role assignments, other reduced core sizes h*=11,12,13 and broader parity and spine geometries remain separate. The older D245 and D249 crosswalks, six D235 deferred types and historical exclusions and incomplete investigations retain their exact scopes. [Proof obligations](research/PROOF_OBLIGATIONS.md) · [Failures and corrections](research/FAILED_HYPOTHESES.md)
 
 ## Retrieval and historical custody
 
@@ -26,4 +27,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independently challenge D251 adaptive bank supply.**
+**Director review of D251.**

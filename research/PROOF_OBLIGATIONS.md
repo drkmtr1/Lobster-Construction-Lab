@@ -1381,3 +1381,8 @@ The rigid binary shell relation is completely decided. With arbitrary actual com
 ## D250 adjacent-odd free-host obligation discharged
 
 With arbitrary positive odd compulsory and exterior demands and lawful actual sides, every three-free-pair profile in one common adjacent-odd alphabet is supplied. At h≡10 mod 4 the physical capacity criterion implies a compatible kernel by reserving eligible names through removal. General heterogeneous bounded-free supply beyond a common pair of adjacent odd values and cores of other reduced sizes remain separate. Preserve the older D245 and D249 crosswalks as originally observed, including their scoped exclusions, and retain the six deferred D235 types. [Proof](D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md).
+
+
+## D251 adaptive h=10 physical obligation discharged constructively
+
+D251 closes the adaptive compatible physical h=10 obligation and its admitted D236 restorations for h≡10 mod 4, pending Director review. This later theorem discharges the physical obligation left after D245 and D250. Their exact historical crosswalks, partial domains and scoped negatives retain custody. Arbitrary fixed free-host numerical supply is a different assertion. Reduced h*=11,12,13 compatibility, mixed parity, zero quotas, direct leaves, empty sections and arbitrary spine words remain open. No successor is selected. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md).

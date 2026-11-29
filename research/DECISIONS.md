@@ -1297,3 +1297,10 @@ Classify **PROVED — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY** under active Dire
 ## D250 Director acceptance
 
 The Director accepts D250 at 756c74bff48d1212e14835337e849149b9c918e4 within its exact proved mathematical, physical reconstruction and fixed-verification scopes. Preserve the common-adjacent-odd alphabet, physical capacity and reserved-name premises, historical exclusions and unresolved heterogeneous complement. [Separate acceptance](../evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json).
+
+
+## D251 mathematical closeout
+
+Record **PROVED — ADAPTIVE ARBITRARY-ODD h*=10 COMPATIBLE SUPPLY**, pending Director review, and its exact D236 reconstruction for h≡10 mod 4. D251 relies only on the stated movable geometry and independently supplied operands. The Owner-authorized branch is symbolic proof and fixed verification. Search nodes, states and releases are zero. The frozen 18 originals and 18 reversals include both capacity-two alternatives and the P1/P3 restorations. Preserve accepted earlier scopes and all archived evidence. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [Handoff](../handoffs/CODEX-20261129-d251-adaptive-movable-banks.md).
+
+LCL-KNOWLEDGE-001 was accepted separately at b73590ef47cac6cd15d9976125c2ccfa6006b325. Director Policy Baseline rev1 accompanying v22 was adopted by the Owner with the exact stated identity; original bytes were unavailable to verify locally. No v23 bundle review, policy rewrite, Project settings change or additional republication authority was recorded. Reliability v17 remains operative. [Intake](../evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md).

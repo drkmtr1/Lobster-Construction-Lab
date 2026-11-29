@@ -1090,3 +1090,8 @@ Width-one and width-two rigid relocation collide at the new L4 anchor. At higher
 ## D250 distinct supplier interfaces and fixed preparation refusal
 
 The 55 historical D249 rigid exclusions retain their registered transport scope. D250 supplies the ten missing physical keys by other exact transports. Those sources require the applicable nine corners, closed prefix or raw three-band identity, and calibrated bases address the remaining dispatch. The 74-vertex fixed control was correctly rejected before labeling against the fixed 72-vertex limit. The 70-vertex replacement tests the same two-copy shift under the order guard. No scientific failure, infeasibility or exhaustion was inferred. [Reviews and refusal](../evidence/validation/D250_PAIR_PATTERN/REVIEWS.md).
+
+
+## D251 boundaries of the bank construction
+
+The guarded transport does not use a lower anchor invariant during its intermediate growth. Restoring an extreme coordinate alone would fail to establish preservation of the designated physical index; the final same-parent swaps restore both. The 7/9/5, 9/7/5 and 9/9/3 fixed guard refusals concern this sufficient bank recipe alone, not allocation infeasibility. D245's 39 marked exclusions and D249's 55 rigid exclusions retain scope even though adaptive compatible physical h=10 supply is now proved pending Director review. [Proof](D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [Fixed outcomes](../evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json).
