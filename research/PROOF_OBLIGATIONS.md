@@ -1365,3 +1365,7 @@ The recorded constructive crosswalk leaves 12,080 of 36,575 global types without
 ## D246 exact residual bounded-free interface
 
 The selected arbitrary-odd L2 and L5 unit-other-host supplier is discharged. For the broader h=10 kernel, the large-free case is supplied and an exact lawful bounded-free remainder can always be selected otherwise. Universal compatible core supply at independently bounded six free values ≤39 and independently arbitrary actual L2,H5,L6,L7,L5 remains open. This is a reduced sufficient obligation, not a requirement to supply every possible partition. D245's historical 24,495 crosswalk, 12,080 residual count, and 39 marked-architecture exclusions retain their exact meaning; they were not rescanned. [Proof](D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md).
+
+## D247 reduced unit-free compulsory-single interface
+
+Complete supply holds for independent right singles with unit L2 and for the selected L2/H5/L5 triple with unit L6,L7. With the six free hosts unit and the largest actual right singleton sent to H5, the remaining four-single obligation reduces to L2≤65 and right singles≤9, with right exterior still independently arbitrary. The support-dependent reservoir and dominant-L2 guards give further positives. General bounded-free supply and universal supply of all remaining unit-free bounded-single cases remain open. D245's exact historical crosswalk and marked exclusions were not revisited. [Proof](D247_SHARED_HIGH_RESERVOIR.md).

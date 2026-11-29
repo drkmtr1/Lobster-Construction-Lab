@@ -1074,3 +1074,7 @@ A legal uniform Σ₂ requires three LL and three UU rows at L1, so the required
 ## D246 exact marked and raw-cut limits
 
 For the unit-other-host L2/L5 profile, a single raw L2 skew cut violates the four-high parity. The anchored lower prefix requires a high LU row, strengthening the exact crossing budget: simultaneous uniform Σ1 and Σ₋₂ are impossible at any q,t, and uniform Σ1 is impossible at (9,1). An anchored width-six auxiliary at unit demands on just the free hosts is likewise impossible, while its unanchored operand and anchored width-twelve successor are positive. These restricted negatives coexist with full S2 supply for the selected profile by the closed midpoint construction. [Proof](D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md).
+
+## D247 limits of the initial exchange and bounded reduction
+
+The explicit two-half reservoir guard is sufficient for its matching. The adjacent old H5 row gives a separate construction below the initial guard in the L2/L5/H5 residuals. This does not amend D246's two marked obstructions. The seven residual pairs are positive for every odd exterior by direct formulas, so the proposed fourteen-vector traversal was unnecessary and no negative or incomplete computational result is inferred. [Proof](D247_SHARED_HIGH_RESERVOIR.md#3-symbolic-closure-of-the-seven-residual-pairs).

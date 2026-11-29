@@ -1263,3 +1263,7 @@ Classify the magnitude reduction and the selected L2/L5 S2 supplier **PROVED**. 
 ## D246 Director acceptance
 
 The Director accepts D246 at `dda77059359786deaed57e748267abd6ce4887ff` within its exact mathematical and fixed-verification scopes. The marked obstructions and the superseded, never prepared or executed diagnostic remain in custody. [Separate acceptance](../evidence/validation/D247_SHARED_HIGH_RESERVOIR/D246_ACCEPTANCE.json).
+
+## D247 symbolic closure and fixed verification
+
+Classify **PROVED — SHARED RESERVOIR, COMPLETE SELECTED THREE-VARIABLE SUPPLY AND BOUNDED UNIT-FREE MAGNITUDE REDUCTION**. The (9,5) gate and all seven rays were solved by construction. Stop after the independent proof and 27 fixed named controls. The conditional residual diagnostic was not prepared or executed. Preserve historical authority and evidence, KEEP project instructions v19 and reliability v17, and select no successor. [Proof](D247_SHARED_HIGH_RESERVOIR.md) · [Handoff](../handoffs/CODEX-20261129-d247-shared-high-reservoir.md).
