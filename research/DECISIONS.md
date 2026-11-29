@@ -1292,3 +1292,8 @@ The Director accepts D249 at c97e514711daf3d7c55f1806e357b33d97540b57 within its
 ## D250 symbolic closure and fixed verification
 
 Classify **PROVED — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY** under active Director instructions v22 and research reliability v17. The calibrated exceptions were resolved by hand, so the gated hybrid branch was neither prepared nor released. Keep both fixed preparation dispositions and use the verified 65-case roster, unchanged checker, independent reviews and combined arithmetic crosswalk. Preserve historical v19/v21 metadata and older mathematical and scientific scopes. No successor. [Proof](D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md) · [Handoff](../handoffs/CODEX-20261129-d250-independent-pair-pattern.md).
+
+
+## D250 Director acceptance
+
+The Director accepts D250 at 756c74bff48d1212e14835337e849149b9c918e4 within its exact proved mathematical, physical reconstruction and fixed-verification scopes. Preserve the common-adjacent-odd alphabet, physical capacity and reserved-name premises, historical exclusions and unresolved heterogeneous complement. [Separate acceptance](../evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json).

@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D250.
+Complete the bounded repository maintenance task LCL-CONTEXT-OPT-001.
 
 ## D250 result
 
