@@ -3,13 +3,17 @@
 from collections import Counter
 from hashlib import sha256
 import json
-from pathlib import Path, PurePosixPath
+from pathlib import PurePosixPath
 import posixpath
 import re
+import subprocess
 from urllib.parse import unquote, urlsplit
 
 
 ARCHIVE = "evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md"
+ARCHIVE_SOURCE = "STATE.md"
+ARCHIVE_CHECKPOINT = "61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7"
+ARCHIVE_SOURCE_BLOB = "529140f706e5138e2bbfedadc06aca0d81f0da5e"
 INDEX = "research/INDEX.json"
 LEDGERS = tuple(f"research/{name}.md" for name in
                 ("FINDINGS", "FAILED_HYPOTHESES", "PROOF_OBLIGATIONS", "DECISIONS"))
@@ -103,8 +107,9 @@ def index_document(project):
 
 
 def checked_index(project, sources, missing, direct):
+    live = build_index(sources, missing)
     if direct:
-        return build_index(sources, missing), ["Direct source scan. Stored index bypassed."]
+        return live, ["Direct source scan. Stored index bypassed."]
     try:
         saved = json.loads(read_text(project / INDEX))
         if not isinstance(saved, dict) or saved.get("schema") != SCHEMA:
@@ -113,33 +118,41 @@ def checked_index(project, sources, missing, direct):
             raise ValueError("source coverage changed")
         if set(saved["entries"]) != sources.keys():
             raise ValueError("missing or extra source entries")
-        for path, text in sources.items():
-            records = saved["entries"][path]
-            if saved["sources"][path] != identity(text) | {"entries": len(records)}:
+        for path, expected in live["entries"].items():
+            stored = saved["entries"][path]
+            if saved["sources"][path] != live["sources"][path] | {"entries": len(stored)}:
                 raise ValueError(f"source identity or entry count changed: {path}")
-            previous = 0
-            lines = text.splitlines()
-            for entry in records:
-                start, end = entry["start"], entry["end"]
-                if (type(start) is not int or type(end) is not int
-                        or not start == previous + 1 <= end <= len(lines)
-                        or not isinstance(entry["heading"], str)
-                        or any(not isinstance(entry[key], list)
-                               or any(not isinstance(item, str) for item in entry[key])
-                               for key in ("identifiers", "mentions"))):
-                    raise ValueError(f"invalid source range: {path}")
-                previous = end
-            if previous != len(lines):
-                raise ValueError(f"incomplete source coverage: {path}")
-        return saved, []
+            # Serialize both so JSON types also agree (e.g. true and 1).
+            if json.dumps(stored, sort_keys=True) != json.dumps(expected, sort_keys=True):
+                raise ValueError(f"invalid source range or inconsistent source-derived metadata: {path}")
+        return live, []
     except (OSError, ValueError, TypeError, KeyError) as exc:
-        return build_index(sources, missing), [
+        return live, [
             f"Index unavailable or stale ({exc}). Scanned current sources; stored ranges were bypassed."
         ]
 
 
-def local_references(project, path, body):
+def archive_origin():
+    return (f"Original source: {ARCHIVE_SOURCE} at {ARCHIVE_CHECKPOINT} (Git blob {ARCHIVE_SOURCE_BLOB}). "
+            "Relative archive links use the original repository root. Historical destinations refer to "
+            "that checkpoint's tree, and current destinations refer to the checkout.")
+
+
+def historical_tree(project):
+    try:
+        result = subprocess.run(
+            ["git", "ls-tree", "--full-tree", "-r", "-t", "-z", "--name-only", ARCHIVE_CHECKPOINT],
+            cwd=project, check=True, capture_output=True, timeout=10,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return set(result.stdout.decode("utf-8", errors="surrogateescape").rstrip("\0").split("\0"))
+
+
+def local_references(project, path, body, *, checkpoint_paths=None):
     references = {}
+    archived = path == ARCHIVE
+    origin = ARCHIVE_SOURCE if archived else path
     for literal, inline in [*((value, False) for value in LINK.findall(body)),
                             *((value, True) for value in INLINE_PATH.findall(body))]:
         try:
@@ -150,13 +163,29 @@ def local_references(project, path, body):
         value = unquote(url.path)
         if url.scheme or url.netloc or not value or value.startswith(("/", "\\")):
             continue
-        relative = posixpath.normpath(posixpath.join(posixpath.dirname(path), value))
+        relative = posixpath.normpath(posixpath.join(posixpath.dirname(origin), value))
         candidates = list(dict.fromkeys((posixpath.normpath(value), relative) if inline else (relative,)))
-        candidates = [candidate for candidate in candidates
-                      if (project / candidate).resolve().is_relative_to(project)]
-        existing = [candidate for candidate in candidates if (project / candidate).exists()]
+        current = [candidate for candidate in candidates
+                   if (project / candidate).resolve().is_relative_to(project)
+                   and (project / candidate).exists()]
+        historical = [candidate for candidate in candidates
+                      if checkpoint_paths is not None and candidate in checkpoint_paths] if archived else []
+        existing = list(dict.fromkeys([*historical, *current]))
         if len(existing) > 1:
             references[literal] = "ambiguous local reference: " + " or ".join(existing)
+        elif archived:
+            target = (existing or candidates)[0] + (f"#{url.fragment}" if url.fragment else "")
+            if checkpoint_paths is None:
+                label = "current, historical tree unavailable" if current else "historical tree unavailable"
+            elif current and historical:
+                label = "historical + current"
+            elif historical:
+                label = "historical only"
+            elif current:
+                label = "current only"
+            else:
+                label = "missing from checkpoint and current"
+            references[literal] = f"{label}: {target}"
         elif not existing:
             references[literal] = "missing or outside repository: " + literal
         else:
@@ -186,7 +215,7 @@ def match_entries(index, sources, query, task):
     return sorted(matches, key=lambda row: (row[0], row[1] not in LEDGERS, row[1], row[2]["start"]))
 
 
-def render_match(project, path, entry, body):
+def render_match(project, path, entry, body, checkpoint_paths):
     range_ = f'{path}:{entry["start"]}-{entry["end"]}'
     block = f'- {range_} — {entry["heading"]}\n'
     lines = body.splitlines()
@@ -195,7 +224,7 @@ def render_match(project, path, entry, body):
     found = next((line.strip() for line in lines if DISPOSITION.search(line)), "")
     if found:
         block += f"  Source excerpt: {found}\n"
-    refs = local_references(project, path, body)
+    refs = local_references(project, path, body, checkpoint_paths=checkpoint_paths)
     if refs:
         block += "  References: " + "; ".join(refs[:6]) + "\n"
         if len(refs) > 6:
@@ -211,9 +240,9 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     index, notes = checked_index(project, sources, missing, direct)
     matches = match_entries(index, sources, query, task)
     if not matches and not direct and not notes:
-        live = build_index(sources, missing)
-        matches = match_entries(live, sources, query, task)
         notes.append("No stored index match. Checked the live source corpus directly.")
+    archived = any(path == ARCHIVE for _, path, _, _ in matches)
+    checkpoint_paths = historical_tree(project) if archived else None
     if missing:
         notes.append("Missing expected sources: " + ", ".join(missing))
     size = Counter("declaration" if rank == 0 else "mention or keyword" for rank, *_ in matches)
@@ -221,6 +250,8 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     heading += ("Locators are repository-relative, including when this output is exported. "
                 "Excerpts require checking the complete cited passage and any later correction.\n")
     heading += "".join(f"- {note}\n" for note in notes)
+    if archived:
+        heading += archive_origin() + "\n"
     if len(matches) > 1:
         heading += (f"{len(matches)} matches ({size['declaration']} identifier headings/files and "
                     f"{size['mention or keyword']} other references). Multiple records may be historical "
@@ -238,7 +269,7 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     shown = omitted_details = 0
     blocks = []
     for _, path, entry, body in matches:
-        block, locator = render_match(project, path, entry, body)
+        block, locator = render_match(project, path, entry, body, checkpoint_paths)
         if len(block.encode("utf-8")) > budget:
             block = locator
             if len(block.encode("utf-8")) > budget:
@@ -260,7 +291,9 @@ def context(project, *, task=None, full=False):
     if full:
         paths = (ARCHIVE, *LEDGERS)
         return "# Live and historical research context\n\n" + current + "".join(
-            f"\n\n# Source: {path}\n\n{read_text(project / path)}" for path in paths
+            f"\n\n# Source: {path}\n\n"
+            + (archive_origin() + " The archived text follows verbatim as read.\n\n" if path == ARCHIVE else "")
+            + read_text(project / path) for path in paths
         )
     current = ("# Current handoff\n\n" + current.rstrip() +
                "\n\nUse docs/CONTEXT_PROTOCOL.md for intake and primary-source retrieval. "

@@ -1,14 +1,14 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** Integrate and review LCL-CONTEXT-OPT-001, a bounded repository context and instruction maintenance task. The research objective remains independent graceful constructions and usable transitions on the actual named lobster.
+**Current objective:** Review the bounded LCL-CONTEXT-OPT-001 correction to archive reference resolution and index integrity. The research objective remains independent graceful constructions and usable transitions on the actual named lobster.
 
 ## Checkpoints and authority
 
 - **Accepted science:** D250 — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY at `756c74bff48d1212e14835337e849149b9c918e4`. Separate synchronized Director acceptance and maintenance authorization at `61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7`. [Acceptance](evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json) · [D250 handoff](handoffs/CODEX-20261129-d250-independent-pair-pattern.md)
-- **Pending review:** LCL-CONTEXT-OPT-001, the maintenance checkpoint containing this state and its [handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md). Resolve its exact commit from Git. No new scientific finding is pending from this task.
+- **Maintenance review:** At `9e10537b557df3d8472123f7a101de25cc3c405c` the Director accepted the architecture, context reduction, state refactor, instruction reconciliation and custody. Historical-reference resolution and index integrity required revision. The [corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) binds the pending closeout. The [original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md) remains in custody.
 - **Instructions:** Director v22 as recorded for D250, repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Historical v19/v21 and the v0.1.0 upload pack keep their recorded scope. No adoption of a separate proposed Director baseline is recorded here.
-- **Authority:** LCL-only maintenance, scoped validation and reviewed synchronization. No new science, solver/replay, dependency installation, security change, upstream write or automatic successor. A later research task needs its own explicit authority and limits.
+- **Authority:** One bounded correction under the original maintenance limits, with scoped validation and reviewed LCL synchronization. No further repair cycle, science, solver/replay, dependency installation, settings change, upstream write or successor. A later task needs its own explicit authority and limits.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -25,4 +25,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-Director review of LCL-CONTEXT-OPT-001.
+Director review of LCL-CONTEXT-OPT-001 corrective closeout.

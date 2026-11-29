@@ -1,0 +1,2821 @@
+{
+  "schema": "lcl.context.corrective_validation.v1",
+  "parent": "9e10537b557df3d8472123f7a101de25cc3c405c",
+  "accepted_science": "756c74bff48d1212e14835337e849149b9c918e4",
+  "source_origin": {
+    "path": "STATE.md",
+    "checkpoint": "61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7",
+    "blob": "529140f706e5138e2bbfedadc06aca0d81f0da5e",
+    "archive": {
+      "utf8_bytes": 198516,
+      "characters": 197647,
+      "sha256": "38845e947807954e94d5e00424239317e95e62c3ad474bf4d5f46262c854aea2"
+    }
+  },
+  "archive_references": {
+    "distinct_markdown_links": 453,
+    "distinct_origin_paths": 441,
+    "affected_current_paths": 441,
+    "link_status_counts": {
+      "historical + current": 453
+    },
+    "destinations": [
+      {
+        "destination": "docs/RESEARCH_RELIABILITY.md",
+        "root_path": "docs/RESEARCH_RELIABILITY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d148-matched-exterior-001/README.md",
+        "root_path": "evidence/runs/d148-matched-exterior-001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d172-exceptional-alternate-exterior-001/README.md",
+        "root_path": "evidence/runs/d172-exceptional-alternate-exterior-001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d174-exceptional-five-first-direct-001/README.md",
+        "root_path": "evidence/runs/d174-exceptional-five-first-direct-001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d204-consecutive-positive-coordinated-gap-return-001/HARD_LIMIT_REVIEW.md",
+        "root_path": "evidence/runs/d204-consecutive-positive-coordinated-gap-return-001/HARD_LIMIT_REVIEW.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d204-consecutive-positive-coordinated-gap-return-001/TERMINAL.json",
+        "root_path": "evidence/runs/d204-consecutive-positive-coordinated-gap-return-001/TERMINAL.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d204-science-v9/terminal.json",
+        "root_path": "evidence/runs/d204-science-v9/terminal.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d205-independent-path-order-menu-001/terminal.json",
+        "root_path": "evidence/runs/d205-independent-path-order-menu-001/terminal.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d212-multi-center-quota-growth-001/SESSION_RECEIPT.json",
+        "root_path": "evidence/runs/d212-multi-center-quota-growth-001/SESSION_RECEIPT.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d229-homogeneous-pair-finite-kernel-001/EXECUTION_REPORT.md",
+        "root_path": "evidence/runs/d229-homogeneous-pair-finite-kernel-001/EXECUTION_REPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d231-unequal-pair-return-kernel-001/EXECUTION_REPORT.md",
+        "root_path": "evidence/runs/d231-unequal-pair-return-kernel-001/EXECUTION_REPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d233-unit-partner-return-kernel-001/EXECUTION_REPORT.md",
+        "root_path": "evidence/runs/d233-unit-partner-return-kernel-001/EXECUTION_REPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d235-growth-marked-pair-kernel-002/EXECUTION_REPORT.md",
+        "root_path": "evidence/runs/d235-growth-marked-pair-kernel-002/EXECUTION_REPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md",
+        "root_path": "evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D208_REVERSE_BLOCK_COMPOSITION/FIXED_ARITHMETIC.md",
+        "root_path": "evidence/validation/D208_REVERSE_BLOCK_COMPOSITION/FIXED_ARITHMETIC.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D209_TWO_SIDED_ORDINARY_SUPPLIER/FIXED_ARITHMETIC.md",
+        "root_path": "evidence/validation/D209_TWO_SIDED_ORDINARY_SUPPLIER/FIXED_ARITHMETIC.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D210_SIMULTANEOUS_ORDINARY_SUPPLIER/FIXED_ARITHMETIC.md",
+        "root_path": "evidence/validation/D210_SIMULTANEOUS_ORDINARY_SUPPLIER/FIXED_ARITHMETIC.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D211_COORDINATED_FOUR_HOST_SUPPLIER/FIXED_ARITHMETIC.md",
+        "root_path": "evidence/validation/D211_COORDINATED_FOUR_HOST_SUPPLIER/FIXED_ARITHMETIC.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D212_MULTI_CENTER_QUOTA_GROWTH/PREPARATION.md",
+        "root_path": "evidence/validation/D212_MULTI_CENTER_QUOTA_GROWTH/PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D213_ALL_CENTER_SAFE_GAP_LIMIT/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D213_ALL_CENTER_SAFE_GAP_LIMIT/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D214_ROOTED_CLUSTER_EXTERIOR_SHELL/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D214_ROOTED_CLUSTER_EXTERIOR_SHELL/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D215_NONNEGATIVE_EXTERIOR_SHELL/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D215_NONNEGATIVE_EXTERIOR_SHELL/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D215_NONNEGATIVE_EXTERIOR_SHELL/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D215_NONNEGATIVE_EXTERIOR_SHELL/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D216_JOINT_POOLED_CLUSTER_REFLECTION/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D216_JOINT_POOLED_CLUSTER_REFLECTION/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D216_JOINT_POOLED_CLUSTER_REFLECTION/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D216_JOINT_POOLED_CLUSTER_REFLECTION/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D217_MARKED_DIAMETER_FIVE_RECONSTRUCTION/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D217_MARKED_DIAMETER_FIVE_RECONSTRUCTION/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D217_MARKED_DIAMETER_FIVE_RECONSTRUCTION/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D217_MARKED_DIAMETER_FIVE_RECONSTRUCTION/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D218_RESERVED_MARK_TRANSFER_SUPPLIER/HAND_CONTROL.md",
+        "root_path": "evidence/validation/D218_RESERVED_MARK_TRANSFER_SUPPLIER/HAND_CONTROL.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D218_RESERVED_MARK_TRANSFER_SUPPLIER/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D218_RESERVED_MARK_TRANSFER_SUPPLIER/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D219_MARKED_PHASE_TRANSITION_SUPPLIER/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D219_MARKED_PHASE_TRANSITION_SUPPLIER/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D219_MARKED_PHASE_TRANSITION_SUPPLIER/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D219_MARKED_PHASE_TRANSITION_SUPPLIER/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D230_PARAMETERIZED_INDEPENDENT_PAIR_QUOTA_GROWTH/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D230_PARAMETERIZED_INDEPENDENT_PAIR_QUOTA_GROWTH/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D230_PARAMETERIZED_INDEPENDENT_PAIR_QUOTA_GROWTH/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D230_PARAMETERIZED_INDEPENDENT_PAIR_QUOTA_GROWTH/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_EXECUTION_ADMISSION_001/ADMISSION_BLOCKER.md",
+        "root_path": "evidence/validation/D231_EXECUTION_ADMISSION_001/ADMISSION_BLOCKER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_EXECUTION_ADMISSION_001/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D231_EXECUTION_ADMISSION_001/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/RECOVERY_AND_READINESS.md",
+        "root_path": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/RECOVERY_AND_READINESS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/SEPARATE_READINESS_REVIEW.md",
+        "root_path": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/SEPARATE_READINESS_REVIEW.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_FRESH_EXECUTION_ADMISSION_002/ADMISSION_STOP.md",
+        "root_path": "evidence/validation/D231_FRESH_EXECUTION_ADMISSION_002/ADMISSION_STOP.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_FRESH_EXECUTION_ADMISSION_002/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D231_FRESH_EXECUTION_ADMISSION_002/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_INDEPENDENT_COORDINATE_INSERTION_SUPPLIER/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D231_INDEPENDENT_COORDINATE_INSERTION_SUPPLIER/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_INDEPENDENT_COORDINATE_INSERTION_SUPPLIER/PREPARATION.md",
+        "root_path": "evidence/validation/D231_INDEPENDENT_COORDINATE_INSERTION_SUPPLIER/PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D231_OPERATIONAL_QUALIFICATION_001/SWEEP_AND_QUALIFICATION.md",
+        "root_path": "evidence/validation/D231_OPERATIONAL_QUALIFICATION_001/SWEEP_AND_QUALIFICATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D232_INDEPENDENT_HOST_CHAIN_SUPPLY/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D232_INDEPENDENT_HOST_CHAIN_SUPPLY/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D233_OPERATIONAL_QUALIFICATION_001/SWEEP_AND_QUALIFICATION.md",
+        "root_path": "evidence/validation/D233_OPERATIONAL_QUALIFICATION_001/SWEEP_AND_QUALIFICATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D234_FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY/CONTROLS.md",
+        "root_path": "evidence/validation/D234_FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY/CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D235_FINITE_GROWTH_MARKED_PAIR_COVERAGE/CROSSWALK.md",
+        "root_path": "evidence/validation/D235_FINITE_GROWTH_MARKED_PAIR_COVERAGE/CROSSWALK.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D235_FINITE_GROWTH_MARKED_PAIR_COVERAGE/PREPARATION.md",
+        "root_path": "evidence/validation/D235_FINITE_GROWTH_MARKED_PAIR_COVERAGE/PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D235_OPERATIONAL_QUALIFICATION_001/QUALIFICATION_BLOCKER.md",
+        "root_path": "evidence/validation/D235_OPERATIONAL_QUALIFICATION_001/QUALIFICATION_BLOCKER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D235_V2_OPERATIONAL_QUALIFICATION_001/QUALIFICATION.md",
+        "root_path": "evidence/validation/D235_V2_OPERATIONAL_QUALIFICATION_001/QUALIFICATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/DISCRIMINATOR_PROPOSAL.md",
+        "root_path": "evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/DISCRIMINATOR_PROPOSAL.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D236_P3_FLANK_GROWTH_SUPPLEMENT/SUPPLEMENT.md",
+        "root_path": "evidence/validation/D236_P3_FLANK_GROWTH_SUPPLEMENT/SUPPLEMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D237_PAIRED_MATCHING_ODD_INVENTORY/CONTROLS.md",
+        "root_path": "evidence/validation/D237_PAIRED_MATCHING_ODD_INVENTORY/CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D238_EXACT_PAIRED_CLOSURE/PREPARATION.md",
+        "root_path": "evidence/validation/D238_EXACT_PAIRED_CLOSURE/PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json",
+        "root_path": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/READINESS_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/READINESS_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/D238_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/D238_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/D239_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/D239_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/SEPARATE_MATHEMATICAL_REVIEW.md",
+        "root_path": "evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/SEPARATE_MATHEMATICAL_REVIEW.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/D240_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/D240_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/HAND_CONTROLS.md",
+        "root_path": "evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/HAND_CONTROLS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/SEPARATE_REVIEWS.md",
+        "root_path": "evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/SEPARATE_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/D241_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/D241_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/SCIENTIFIC_CLOSEOUT.md",
+        "root_path": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/SCIENTIFIC_CLOSEOUT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/SCIENTIFIC_REVIEWS.md",
+        "root_path": "evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/SCIENTIFIC_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/CONTROLS_AND_REVIEWS.md",
+        "root_path": "evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/CONTROLS_AND_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/D242_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/D242_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/D243_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/D243_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_CLOSEOUT.md",
+        "root_path": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_CLOSEOUT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_REVIEWS.md",
+        "root_path": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D245_ADAPTIVE_ODD_CORE/D244_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D245_ADAPTIVE_ODD_CORE/D244_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D245_ADAPTIVE_ODD_CORE/REVIEWS.md",
+        "root_path": "evidence/validation/D245_ADAPTIVE_ODD_CORE/REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/D245_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/D245_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/REVIEWS.md",
+        "root_path": "evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D247_SHARED_HIGH_RESERVOIR/D246_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D247_SHARED_HIGH_RESERVOIR/D246_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D247_SHARED_HIGH_RESERVOIR/REVIEWS.md",
+        "root_path": "evidence/validation/D247_SHARED_HIGH_RESERVOIR/REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D248_BALANCED_RESERVOIR/D247_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D248_BALANCED_RESERVOIR/D247_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D248_BALANCED_RESERVOIR/REVIEWS.md",
+        "root_path": "evidence/validation/D248_BALANCED_RESERVOIR/REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D249_ANCHOR_RELOCATION/D248_ACCEPTANCE.json",
+        "root_path": "evidence/validation/D249_ANCHOR_RELOCATION/D248_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D249_ANCHOR_RELOCATION/REVIEWS.md",
+        "root_path": "evidence/validation/D249_ANCHOR_RELOCATION/REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json",
+        "root_path": "evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/D250_PAIR_PATTERN/REVIEWS.md",
+        "root_path": "evidence/validation/D250_PAIR_PATTERN/REVIEWS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_COMPREHENSIVE_EXECUTION_READINESS_001/ASSESSMENT.md",
+        "root_path": "evidence/validation/LCL_D204_COMPREHENSIVE_EXECUTION_READINESS_001/ASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_CONSOLE_DETACHED_EXECUTION_READINESS_002/ASSESSMENT.md",
+        "root_path": "evidence/validation/LCL_D204_CONSOLE_DETACHED_EXECUTION_READINESS_002/ASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_EXECUTION_ENVIRONMENT_RECOVERY_PREP_001/ENFORCEMENT.md",
+        "root_path": "evidence/validation/LCL_D204_EXECUTION_ENVIRONMENT_RECOVERY_PREP_001/ENFORCEMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_EXECUTION_ENVIRONMENT_RECOVERY_PREP_001/WINDOWS_RECOVERY_CONTRACT.md",
+        "root_path": "evidence/validation/LCL_D204_EXECUTION_ENVIRONMENT_RECOVERY_PREP_001/WINDOWS_RECOVERY_CONTRACT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_INTERRUPTION_EVIDENCE_QUALIFICATION_003/ASSESSMENT.md",
+        "root_path": "evidence/validation/LCL_D204_INTERRUPTION_EVIDENCE_QUALIFICATION_003/ASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_INTERRUPTION_EVIDENCE_QUALIFICATION_003/V9_FINAL_QUALIFICATION.json",
+        "root_path": "evidence/validation/LCL_D204_INTERRUPTION_EVIDENCE_QUALIFICATION_003/V9_FINAL_QUALIFICATION.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_V9_SCIENTIFIC_EXECUTION_001/ASSESSMENT.md",
+        "root_path": "evidence/validation/LCL_D204_V9_SCIENTIFIC_EXECUTION_001/ASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D204_WINDOWS_SUPERVISOR_QUALIFICATION_001/RESULT.json",
+        "root_path": "evidence/validation/LCL_D204_WINDOWS_SUPERVISOR_QUALIFICATION_001/RESULT.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D205_INDEPENDENT_PATH_ORDER_EXECUTION_QUALIFICATION_001/ASSESSMENT.md",
+        "root_path": "evidence/validation/LCL_D205_INDEPENDENT_PATH_ORDER_EXECUTION_QUALIFICATION_001/ASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D205_INDEPENDENT_PATH_ORDER_EXECUTION_QUALIFICATION_001/DIRECTOR_ACCEPTANCE.json",
+        "root_path": "evidence/validation/LCL_D205_INDEPENDENT_PATH_ORDER_EXECUTION_QUALIFICATION_001/DIRECTOR_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D205_INDEPENDENT_PATH_ORDER_EXECUTION_QUALIFICATION_001/V1_FINAL_QUALIFICATION.json",
+        "root_path": "evidence/validation/LCL_D205_INDEPENDENT_PATH_ORDER_EXECUTION_QUALIFICATION_001/V1_FINAL_QUALIFICATION.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D205_V1_SCIENTIFIC_EXECUTION_001/ASSESSMENT.md",
+        "root_path": "evidence/validation/LCL_D205_V1_SCIENTIFIC_EXECUTION_001/ASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_D205_V1_SCIENTIFIC_EXECUTION_001/DIRECTOR_SCIENTIFIC_ACCEPTANCE.json",
+        "root_path": "evidence/validation/LCL_D205_V1_SCIENTIFIC_EXECUTION_001/DIRECTOR_SCIENTIFIC_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_2AC_2_MODIFIED_CORE_CLASSIFICATION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_2AC_2_MODIFIED_CORE_CLASSIFICATION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_43R_EXTREME_SPINE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_43R_EXTREME_SPINE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_43_2_EXTREME_SPINE_001/result.json",
+        "root_path": "evidence/validation/LCL_ORDINARY_43_2_EXTREME_SPINE_001/result.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_43_3_EXTREME_SPINE_001/result.json",
+        "root_path": "evidence/validation/LCL_ORDINARY_43_3_EXTREME_SPINE_001/result.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_4A4_2_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_4A4_2_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_53_2_DIRECT_SEED_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_53_2_DIRECT_SEED_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_53_2_FREE_REVERSAL_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_53_2_FREE_REVERSAL_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_53_2_MAGNITUDE_TWO_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_53_2_MAGNITUDE_TWO_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_53_2_SIGNED_SEED_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_53_2_SIGNED_SEED_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_634_2_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_634_2_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_EXTREME_SPINE_GROWTH_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_EXTREME_SPINE_GROWTH_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_Q3C_2_UNEQUAL_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_Q3C_2_UNEQUAL_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_Q3_2_EVEN_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_Q3_2_EVEN_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_Q3_2_ODD_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_Q3_2_ODD_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QACR_CONSOLIDATED_SEED_D112_GROWTH_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QACR_CONSOLIDATED_SEED_D112_GROWTH_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAC_2_EVEN_C_DISJOINT_R226_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAC_2_EVEN_C_DISJOINT_R226_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAC_2_ODD_C_DISJOINT_R226_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAC_2_ODD_C_DISJOINT_R226_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAC_2_TWO_EVEN_FIXED_CORE_CLASSIFICATION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAC_2_TWO_EVEN_FIXED_CORE_CLASSIFICATION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAC_2_TWO_EVEN_OUTER_ODD_ROLE_TRANSPORT_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAC_2_TWO_EVEN_OUTER_ODD_ROLE_TRANSPORT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAC_2_TWO_ODD_ONE_EVEN_ROLE_TRANSPORT_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAC_2_TWO_ODD_ONE_EVEN_ROLE_TRANSPORT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAC_2_UNIFIED_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAC_2_UNIFIED_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QAR_ALL_PARITY_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QAR_ALL_PARITY_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QA_2_ODD_ODD_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QA_2_ODD_ODD_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_QA_2_PARITY_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_QA_2_PARITY_COMPLEMENTARY_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_ARBITRARY_CENTER_AFFINE_OBSTRUCTION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_ARBITRARY_CENTER_AFFINE_OBSTRUCTION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_BOUNDARY_BLOCK_SPECTRAL_OBSTRUCTION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_BOUNDARY_BLOCK_SPECTRAL_OBSTRUCTION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_BOUNDARY_ROOT_JOINT_BLOCK_001/DIRECTOR_ACCEPTANCE.json",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_BOUNDARY_ROOT_JOINT_BLOCK_001/DIRECTOR_ACCEPTANCE.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_BOUNDARY_ROOT_JOINT_BLOCK_001/RESULT.json",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_BOUNDARY_ROOT_JOINT_BLOCK_001/RESULT.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_CANONICAL_PLACEMENT_RIGIDITY_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_CANONICAL_PLACEMENT_RIGIDITY_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_DEFICIT_TRANSITION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_DEFICIT_TRANSITION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_GENERAL_DISPLACEMENT_CYCLE_ALLOCATION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_GENERAL_DISPLACEMENT_CYCLE_ALLOCATION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_INDEPENDENT_PATH_ORDER_MENU_001_PREP/RESULT.json",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_INDEPENDENT_PATH_ORDER_MENU_001_PREP/RESULT.json",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_INTERLEAVED_ROTATION_PACKET_ALLOCATION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_INTERLEAVED_ROTATION_PACKET_ALLOCATION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_MIXED_MULTIPLICITY_CUT_STATE_BRIDGE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_MIXED_MULTIPLICITY_CUT_STATE_BRIDGE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_PIECEWISE_CUT_SPECTRUM_TRANSITION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_PIECEWISE_CUT_SPECTRUM_TRANSITION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_TWO_CENTER_AFFINE_TRANSITION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_TWO_CENTER_AFFINE_TRANSITION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_TWO_CUT_BOUNDARY_LEAF_BRIDGE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_TWO_CUT_BOUNDARY_LEAF_BRIDGE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_TWO_CUT_EXACT_QUOTA_CLASSIFICATION_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_TWO_CUT_EXACT_QUOTA_CLASSIFICATION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_SPINE_VARIABLE_EXTERIOR_BRIDGE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_SPINE_VARIABLE_EXTERIOR_BRIDGE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_ORDINARY_U3U_2_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "root_path": "evidence/validation/LCL_ORDINARY_U3U_2_MODIFIED_SHARED_MIDDLE_CORE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_222_OFFSET_MENU_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_222_OFFSET_MENU_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_222_STRICT_RETURN_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_222_STRICT_RETURN_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_223_AUDIT_CLOSEOUT_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_223_AUDIT_CLOSEOUT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_223_STRICT_RETURN_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_223_STRICT_RETURN_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_232_TWO_PORT_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_232_TWO_PORT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_242_PORT_34_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_242_PORT_34_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_2AR_ZERO_HOST_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_2AR_ZERO_HOST_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_2B2_3B3_JOINT_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_2B2_3B3_JOINT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_2B2_SYMBOLIC_PORT34_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_2B2_SYMBOLIC_PORT34_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_3B2_PORT44_SYMBOLIC_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_3B2_PORT44_SYMBOLIC_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_3B3_PORT45_SYMBOLIC_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_3B3_PORT45_SYMBOLIC_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_42_2_MAXIMUM_HOST_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_42_2_MAXIMUM_HOST_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_42_PORT53_RETURN_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_42_PORT53_RETURN_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_2_FIXED_EXIT3_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_2_FIXED_EXIT3_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_2_FIXED_EXIT3_AUDIT_RECOVERY_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_2_FIXED_EXIT3_AUDIT_RECOVERY_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_2_LEFT_TERMINAL_ZERO_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_2_LEFT_TERMINAL_ZERO_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_2_LOWER_BLOCK_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_2_LOWER_BLOCK_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_2_RIGHT_ZERO_HOST_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_2_RIGHT_ZERO_HOST_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_2_ZERO_ENTRANCE_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_2_ZERO_ENTRANCE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_43_PORT53_RETURN_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_43_PORT53_RETURN_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_D090_D093_JOINT_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_D090_D093_JOINT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_D090_REVERSE_BANDSWAP_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_D090_REVERSE_BANDSWAP_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_D090_REVERSE_BANDSWAP_RECOVERY_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_D090_REVERSE_BANDSWAP_RECOVERY_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_D094_BINARY_SELF_COMPOSITION_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_D094_BINARY_SELF_COMPOSITION_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_NAMED_CENTER_ROLE_TRANSPORT_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_NAMED_CENTER_ROLE_TRANSPORT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_PAIRED_BRANCHED_SPINE_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_PAIRED_BRANCHED_SPINE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_QAR_ALPHA_SUPPLIER_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_QAR_ALPHA_SUPPLIER_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_TWO_CENTER_PORT_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_TWO_CENTER_PORT_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_UNEQUAL_TWO_CENTER_RETURN_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_UNEQUAL_TWO_CENTER_RETURN_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "evidence/validation/LCL_R241_ZERO_TO_ONE_BRIDGE_001/README.md",
+        "root_path": "evidence/validation/LCL_R241_ZERO_TO_ONE_BRIDGE_001/README.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-d143-director-acceptance.md",
+        "root_path": "handoffs/CODEX-20261124-d143-director-acceptance.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-d145-director-acceptance.md",
+        "root_path": "handoffs/CODEX-20261124-d145-director-acceptance.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-d148-director-acceptance.md",
+        "root_path": "handoffs/CODEX-20261124-d148-director-acceptance.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-hybrid-pilot-closeout-symbolic-reversion.md",
+        "root_path": "handoffs/CODEX-20261124-hybrid-pilot-closeout-symbolic-reversion.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-matched-exterior-preparation.md",
+        "root_path": "handoffs/CODEX-20261124-matched-exterior-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-ordinary-spine-exterior-supply-reassessment.md",
+        "root_path": "handoffs/CODEX-20261124-ordinary-spine-exterior-supply-reassessment.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-ordinary-spine-one-direct-leaf-exterior-obstruction.md",
+        "root_path": "handoffs/CODEX-20261124-ordinary-spine-one-direct-leaf-exterior-obstruction.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-ordinary-spine-two-center-even-quota-supplier.md",
+        "root_path": "handoffs/CODEX-20261124-ordinary-spine-two-center-even-quota-supplier.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-ordinary-spine-two-section-general-gap-criterion.md",
+        "root_path": "handoffs/CODEX-20261124-ordinary-spine-two-section-general-gap-criterion.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261124-ordinary-spine-two-to-one-terminal-supplier.md",
+        "root_path": "handoffs/CODEX-20261124-ordinary-spine-two-to-one-terminal-supplier.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d172-alternate-exterior-closeout.md",
+        "root_path": "handoffs/CODEX-20261125-d172-alternate-exterior-closeout.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d174-five-first-direct-placement-closeout.md",
+        "root_path": "handoffs/CODEX-20261125-d174-five-first-direct-placement-closeout.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d175-odd-first-center-direct-placement.md",
+        "root_path": "handoffs/CODEX-20261125-d175-odd-first-center-direct-placement.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d176-odd-first-center-h1-menu.md",
+        "root_path": "handoffs/CODEX-20261125-d176-odd-first-center-h1-menu.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d177-odd-first-center-quota-expansion.md",
+        "root_path": "handoffs/CODEX-20261125-d177-odd-first-center-quota-expansion.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d178-arbitrary-even-first-quota-lift.md",
+        "root_path": "handoffs/CODEX-20261125-d178-arbitrary-even-first-quota-lift.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d179-independent-second-quota-growth.md",
+        "root_path": "handoffs/CODEX-20261125-d179-independent-second-quota-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d180-odd-second-quota-supplier.md",
+        "root_path": "handoffs/CODEX-20261125-d180-odd-second-quota-supplier.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d181-mixed-first-quota-parity.md",
+        "root_path": "handoffs/CODEX-20261125-d181-mixed-first-quota-parity.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d182-parity-neutral-packets.md",
+        "root_path": "handoffs/CODEX-20261125-d182-parity-neutral-packets.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d183-unbounded-multi-upper-host.md",
+        "root_path": "handoffs/CODEX-20261125-d183-unbounded-multi-upper-host.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d184-neutral-anchor-bank-growth.md",
+        "root_path": "handoffs/CODEX-20261125-d184-neutral-anchor-bank-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d185-baseline-quota-redistribution.md",
+        "root_path": "handoffs/CODEX-20261125-d185-baseline-quota-redistribution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d186-cumulative-imbalance-allocation.md",
+        "root_path": "handoffs/CODEX-20261125-d186-cumulative-imbalance-allocation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d187-parity-unified-multi-host.md",
+        "root_path": "handoffs/CODEX-20261125-d187-parity-unified-multi-host.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d188-direct-leaf-slot-construction.md",
+        "root_path": "handoffs/CODEX-20261125-d188-direct-leaf-slot-construction.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d189-whole-section-monotone-allocation.md",
+        "root_path": "handoffs/CODEX-20261125-d189-whole-section-monotone-allocation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d190-movable-terminal-exchange.md",
+        "root_path": "handoffs/CODEX-20261125-d190-movable-terminal-exchange.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-d191-low-capacity-strict-phase-prep.md",
+        "root_path": "handoffs/CODEX-20261125-d191-low-capacity-strict-phase-prep.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-alternate-exterior-preparation.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-alternate-exterior-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-alternate-exterior-residue-growth.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-alternate-exterior-residue-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-five-first-direct-placement-preparation.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-five-first-direct-placement-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-p-growth.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-p-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-reservation-semilinear.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-reservation-semilinear.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-role-menu-coverage.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-role-menu-coverage.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-second-role-exchange.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-second-role-exchange.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-exceptional-two-upper-host-residue-compression.md",
+        "root_path": "handoffs/CODEX-20261125-exceptional-two-upper-host-residue-compression.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-ordinary-spine-two-direct-leaf-boundary.md",
+        "root_path": "handoffs/CODEX-20261125-ordinary-spine-two-direct-leaf-boundary.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261125-ordinary-spine-two-section-topological-parity.md",
+        "root_path": "handoffs/CODEX-20261125-ordinary-spine-two-section-topological-parity.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d192-strict-signed-independent-growth.md",
+        "root_path": "handoffs/CODEX-20261126-d192-strict-signed-independent-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d193-strict-residue-two-anchor-economy.md",
+        "root_path": "handoffs/CODEX-20261126-d193-strict-residue-two-anchor-economy.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d194-bidirectional-phase-toggle.md",
+        "root_path": "handoffs/CODEX-20261126-d194-bidirectional-phase-toggle.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d195-size-independent-lift-and-original-seed.md",
+        "root_path": "handoffs/CODEX-20261126-d195-size-independent-lift-and-original-seed.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d196-generalized-one-section-cut-spectrum.md",
+        "root_path": "handoffs/CODEX-20261126-d196-generalized-one-section-cut-spectrum.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d197-odd-run-cut-repartition-preparation.md",
+        "root_path": "handoffs/CODEX-20261126-d197-odd-run-cut-repartition-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d198-nested-cut-rank-interleaving-preparation.md",
+        "root_path": "handoffs/CODEX-20261126-d198-nested-cut-rank-interleaving-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d199-partial-safe-cut-three-gap-chain.md",
+        "root_path": "handoffs/CODEX-20261126-d199-partial-safe-cut-three-gap-chain.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d200-generalized-safe-gap-shell-composition.md",
+        "root_path": "handoffs/CODEX-20261126-d200-generalized-safe-gap-shell-composition.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d201-expanded-exterior-multi-host-residue-packets.md",
+        "root_path": "handoffs/CODEX-20261126-d201-expanded-exterior-multi-host-residue-packets.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d202-zero-direct-leaf-multi-host-detour-path.md",
+        "root_path": "handoffs/CODEX-20261126-d202-zero-direct-leaf-multi-host-detour-path.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d203-consecutive-positive-safe-gap-return-preparation.md",
+        "root_path": "handoffs/CODEX-20261126-d203-consecutive-positive-safe-gap-return-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-comprehensive-execution-readiness.md",
+        "root_path": "handoffs/CODEX-20261126-d204-comprehensive-execution-readiness.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-console-detached-execution-readiness.md",
+        "root_path": "handoffs/CODEX-20261126-d204-console-detached-execution-readiness.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-coordinated-gap-return-execution.md",
+        "root_path": "handoffs/CODEX-20261126-d204-coordinated-gap-return-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-coordinated-gap-return-preparation.md",
+        "root_path": "handoffs/CODEX-20261126-d204-coordinated-gap-return-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-execution-environment-recovery-preparation.md",
+        "root_path": "handoffs/CODEX-20261126-d204-execution-environment-recovery-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-v9-interruption-evidence-qualification.md",
+        "root_path": "handoffs/CODEX-20261126-d204-v9-interruption-evidence-qualification.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-v9-scientific-execution.md",
+        "root_path": "handoffs/CODEX-20261126-d204-v9-scientific-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d204-windows-supervisor-qualification.md",
+        "root_path": "handoffs/CODEX-20261126-d204-windows-supervisor-qualification.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d205-independent-path-order-menu-preparation.md",
+        "root_path": "handoffs/CODEX-20261126-d205-independent-path-order-menu-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d205-v1-scientific-execution.md",
+        "root_path": "handoffs/CODEX-20261126-d205-v1-scientific-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d205-v9-derived-execution-qualification.md",
+        "root_path": "handoffs/CODEX-20261126-d205-v9-derived-execution-qualification.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d206-boundary-root-joint-block.md",
+        "root_path": "handoffs/CODEX-20261126-d206-boundary-root-joint-block.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d207-supplier-architecture-audit.md",
+        "root_path": "handoffs/CODEX-20261126-d207-supplier-architecture-audit.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d208-reverse-block-composition.md",
+        "root_path": "handoffs/CODEX-20261126-d208-reverse-block-composition.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d209-two-sided-ordinary-supplier.md",
+        "root_path": "handoffs/CODEX-20261126-d209-two-sided-ordinary-supplier.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d210-simultaneous-ordinary-supplier.md",
+        "root_path": "handoffs/CODEX-20261126-d210-simultaneous-ordinary-supplier.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d211-coordinated-four-host-supplier.md",
+        "root_path": "handoffs/CODEX-20261126-d211-coordinated-four-host-supplier.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d212-multi-center-quota-growth.md",
+        "root_path": "handoffs/CODEX-20261126-d212-multi-center-quota-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d212-official-diagnostic.md",
+        "root_path": "handoffs/CODEX-20261126-d212-official-diagnostic.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d213-all-center-safe-gap-limit.md",
+        "root_path": "handoffs/CODEX-20261126-d213-all-center-safe-gap-limit.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d214-rooted-cluster-exterior-shell.md",
+        "root_path": "handoffs/CODEX-20261126-d214-rooted-cluster-exterior-shell.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d215-nonnegative-exterior-shell.md",
+        "root_path": "handoffs/CODEX-20261126-d215-nonnegative-exterior-shell.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d216-joint-pooled-cluster-reflection.md",
+        "root_path": "handoffs/CODEX-20261126-d216-joint-pooled-cluster-reflection.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d217-marked-diameter-five.md",
+        "root_path": "handoffs/CODEX-20261126-d217-marked-diameter-five.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d218-reserved-mark-transfer.md",
+        "root_path": "handoffs/CODEX-20261126-d218-reserved-mark-transfer.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261126-d219-marked-phase-transition.md",
+        "root_path": "handoffs/CODEX-20261126-d219-marked-phase-transition.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d225-three-interior-odd.md",
+        "root_path": "handoffs/CODEX-20261127-d225-three-interior-odd.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d226-multi-host-anchor-banks.md",
+        "root_path": "handoffs/CODEX-20261127-d226-multi-host-anchor-banks.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d227-capacity-free-paired-packets.md",
+        "root_path": "handoffs/CODEX-20261127-d227-capacity-free-paired-packets.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d228-finite-state-multiplicity-growth.md",
+        "root_path": "handoffs/CODEX-20261127-d228-finite-state-multiplicity-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d229-homogeneous-pair-finite-kernel-execution.md",
+        "root_path": "handoffs/CODEX-20261127-d229-homogeneous-pair-finite-kernel-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d229-homogeneous-pair-finite-kernel.md",
+        "root_path": "handoffs/CODEX-20261127-d229-homogeneous-pair-finite-kernel.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d230-parameterized-pair-quota-growth.md",
+        "root_path": "handoffs/CODEX-20261127-d230-parameterized-pair-quota-growth.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d231-bytecode-recovery-and-readiness.md",
+        "root_path": "handoffs/CODEX-20261127-d231-bytecode-recovery-and-readiness.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d231-coordinate-insertion.md",
+        "root_path": "handoffs/CODEX-20261127-d231-coordinate-insertion.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d231-operational-qualification-and-execution.md",
+        "root_path": "handoffs/CODEX-20261127-d231-operational-qualification-and-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d231-unequal-pair-kernel-execution.md",
+        "root_path": "handoffs/CODEX-20261127-d231-unequal-pair-kernel-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d231-unequal-pair-kernel-scientific-closeout.md",
+        "root_path": "handoffs/CODEX-20261127-d231-unequal-pair-kernel-scientific-closeout.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d232-independent-host-chain.md",
+        "root_path": "handoffs/CODEX-20261127-d232-independent-host-chain.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d233-operational-qualification-and-execution.md",
+        "root_path": "handoffs/CODEX-20261127-d233-operational-qualification-and-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261127-d233-single-reservoir.md",
+        "root_path": "handoffs/CODEX-20261127-d233-single-reservoir.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d234-finite-band-classification.md",
+        "root_path": "handoffs/CODEX-20261128-d234-finite-band-classification.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d235-growth-marked-coverage.md",
+        "root_path": "handoffs/CODEX-20261128-d235-growth-marked-coverage.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d235-qualification-and-residual.md",
+        "root_path": "handoffs/CODEX-20261128-d235-qualification-and-residual.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d235-v2-execution.md",
+        "root_path": "handoffs/CODEX-20261128-d235-v2-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d236-arbitrary-odd-physical-kernel.md",
+        "root_path": "handoffs/CODEX-20261128-d236-arbitrary-odd-physical-kernel.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d237-paired-matching-closure.md",
+        "root_path": "handoffs/CODEX-20261128-d237-paired-matching-closure.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d238-operational-qualification.md",
+        "root_path": "handoffs/CODEX-20261128-d238-operational-qualification.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d238-paired-closure-preparation.md",
+        "root_path": "handoffs/CODEX-20261128-d238-paired-closure-preparation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d238-scientific-execution.md",
+        "root_path": "handoffs/CODEX-20261128-d238-scientific-execution.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d239-structural-supply-and-reliability.md",
+        "root_path": "handoffs/CODEX-20261128-d239-structural-supply-and-reliability.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d240-unit-step-affine-obstruction.md",
+        "root_path": "handoffs/CODEX-20261128-d240-unit-step-affine-obstruction.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d241-movable-exterior-marks.md",
+        "root_path": "handoffs/CODEX-20261128-d241-movable-exterior-marks.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d242-binary-interior-kernel-supply.md",
+        "root_path": "handoffs/CODEX-20261128-d242-binary-interior-kernel-supply.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261128-d243-exterior-neutral-augmentation.md",
+        "root_path": "handoffs/CODEX-20261128-d243-exterior-neutral-augmentation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d244-arbitrary-odd-terminal-cap.md",
+        "root_path": "handoffs/CODEX-20261129-d244-arbitrary-odd-terminal-cap.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d245-adaptive-arbitrary-odd-core.md",
+        "root_path": "handoffs/CODEX-20261129-d245-adaptive-arbitrary-odd-core.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d246-free-pair-and-compulsory-single.md",
+        "root_path": "handoffs/CODEX-20261129-d246-free-pair-and-compulsory-single.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d247-shared-high-reservoir.md",
+        "root_path": "handoffs/CODEX-20261129-d247-shared-high-reservoir.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d248-complete-unit-free-core.md",
+        "root_path": "handoffs/CODEX-20261129-d248-complete-unit-free-core.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d249-independent-anchor-relocation.md",
+        "root_path": "handoffs/CODEX-20261129-d249-independent-anchor-relocation.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "handoffs/CODEX-20261129-d250-independent-pair-pattern.md",
+        "root_path": "handoffs/CODEX-20261129-d250-independent-pair-pattern.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ALL_CENTER_SAFE_GAP_STRUCTURAL_LIMIT.md",
+        "root_path": "research/ALL_CENTER_SAFE_GAP_STRUCTURAL_LIMIT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md",
+        "root_path": "research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md",
+        "root_path": "research/D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D207_SUPPLIER_INVENTORY.md",
+        "root_path": "research/D207_SUPPLIER_INVENTORY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md",
+        "root_path": "research/D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md",
+        "root_path": "research/D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md",
+        "root_path": "research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D241_MOVABLE_EXTERIOR_MARKS.md",
+        "root_path": "research/D241_MOVABLE_EXTERIOR_MARKS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D242_BINARY_INTERIOR_KERNEL_SUPPLY.md",
+        "root_path": "research/D242_BINARY_INTERIOR_KERNEL_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D243_EXTERIOR_NEUTRAL_AUGMENTATION.md",
+        "root_path": "research/D243_EXTERIOR_NEUTRAL_AUGMENTATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D244_ARBITRARY_ODD_TERMINAL_CAP.md",
+        "root_path": "research/D244_ARBITRARY_ODD_TERMINAL_CAP.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D245_ADAPTIVE_ARBITRARY_ODD_CORE.md",
+        "root_path": "research/D245_ADAPTIVE_ARBITRARY_ODD_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md",
+        "root_path": "research/D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D247_SHARED_HIGH_RESERVOIR.md",
+        "root_path": "research/D247_SHARED_HIGH_RESERVOIR.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D248_COMPLETE_UNIT_FREE_CORE.md",
+        "root_path": "research/D248_COMPLETE_UNIT_FREE_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D249_INDEPENDENT_ANCHOR_RELOCATION.md",
+        "root_path": "research/D249_INDEPENDENT_ANCHOR_RELOCATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D249_ONE_TRIPLE_SUPPLY.md",
+        "root_path": "research/D249_ONE_TRIPLE_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md",
+        "root_path": "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d207-director-acceptance",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d208-director-acceptance-and-d209-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d209-director-acceptance-handoff-erratum-and-d210-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d210-director-acceptance-and-d211-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d211-director-acceptance-and-d212-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d212-director-acceptance-and-one-shot-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d213-director-acceptance-and-d214-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d214-director-acceptance-and-d215-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d215-director-acceptance-and-d216-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d216-director-acceptance-and-d217-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d217-director-acceptance-and-d218-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#d218-director-acceptance-and-d219-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/DECISIONS.md#official-d212-director-acceptance-and-d213-admission",
+        "root_path": "research/DECISIONS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md",
+        "root_path": "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/FINITE_GROWTH_MARKED_HETEROGENEOUS_PAIR_COVERAGE.md",
+        "root_path": "research/FINITE_GROWTH_MARKED_HETEROGENEOUS_PAIR_COVERAGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/FINITE_STATE_BINARY_MULTIPLICITY_GROWTH.md",
+        "root_path": "research/FINITE_STATE_BINARY_MULTIPLICITY_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/HOMOGENEOUS_PAIR_FINITE_KERNEL_SUPPLY.md",
+        "root_path": "research/HOMOGENEOUS_PAIR_FINITE_KERNEL_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/INDEPENDENT_CAPACITY_FREE_PAIRED_PACKET_SUPPLY.md",
+        "root_path": "research/INDEPENDENT_CAPACITY_FREE_PAIRED_PACKET_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/INDEPENDENT_COORDINATE_INSERTION_SUPPLIER.md",
+        "root_path": "research/INDEPENDENT_COORDINATE_INSERTION_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/INDEPENDENT_HOST_CHAIN_HETEROGENEOUS_PAIR_SUPPLY.md",
+        "root_path": "research/INDEPENDENT_HOST_CHAIN_HETEROGENEOUS_PAIR_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/INDEPENDENT_MARKED_PHASE_TRANSITION_SUPPLIER.md",
+        "root_path": "research/INDEPENDENT_MARKED_PHASE_TRANSITION_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/INDEPENDENT_NONNEGATIVE_EXTERIOR_SHELL.md",
+        "root_path": "research/INDEPENDENT_NONNEGATIVE_EXTERIOR_SHELL.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/INDEPENDENT_RESERVED_MARK_TRANSFER_SUPPLIER.md",
+        "root_path": "research/INDEPENDENT_RESERVED_MARK_TRANSFER_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/JOINT_POOLED_CLUSTER_REFLECTION.md",
+        "root_path": "research/JOINT_POOLED_CLUSTER_REFLECTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/MARKED_DIAMETER_FIVE_EXTERIOR_RECONSTRUCTION.md",
+        "root_path": "research/MARKED_DIAMETER_FIVE_EXTERIOR_RECONSTRUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_2AC_2_MODIFIED_CORE_CLASSIFICATION.md",
+        "root_path": "research/ORDINARY_2AC_2_MODIFIED_CORE_CLASSIFICATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_43R_EXTREME_SPINE.md",
+        "root_path": "research/ORDINARY_43R_EXTREME_SPINE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_43_2_EXTREME_SPINE.md",
+        "root_path": "research/ORDINARY_43_2_EXTREME_SPINE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_43_3_EXTREME_SPINE.md",
+        "root_path": "research/ORDINARY_43_3_EXTREME_SPINE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_4A4_2_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "root_path": "research/ORDINARY_4A4_2_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_53_2_DIRECT_SEED.md",
+        "root_path": "research/ORDINARY_53_2_DIRECT_SEED.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_53_2_FREE_REVERSAL.md",
+        "root_path": "research/ORDINARY_53_2_FREE_REVERSAL.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_53_2_MAGNITUDE_TWO.md",
+        "root_path": "research/ORDINARY_53_2_MAGNITUDE_TWO.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_53_2_SIGNED_SEED.md",
+        "root_path": "research/ORDINARY_53_2_SIGNED_SEED.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_634_2_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "root_path": "research/ORDINARY_634_2_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_EXTREME_SPINE_GROWTH.md",
+        "root_path": "research/ORDINARY_EXTREME_SPINE_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_Q3C_2_UNEQUAL_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "root_path": "research/ORDINARY_Q3C_2_UNEQUAL_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_Q3_2_EVEN_COMPLEMENTARY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_Q3_2_EVEN_COMPLEMENTARY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_Q3_2_ODD_COMPLEMENTARY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_Q3_2_ODD_COMPLEMENTARY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER.md",
+        "root_path": "research/ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QACR_CONSOLIDATED_SEED_D112_GROWTH.md",
+        "root_path": "research/ORDINARY_QACR_CONSOLIDATED_SEED_D112_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAC_2_EVEN_C_DISJOINT_R226_SUPPLIER.md",
+        "root_path": "research/ORDINARY_QAC_2_EVEN_C_DISJOINT_R226_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAC_2_ODD_C_DISJOINT_R226_SUPPLIER.md",
+        "root_path": "research/ORDINARY_QAC_2_ODD_C_DISJOINT_R226_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAC_2_TWO_EVEN_FIXED_CORE_CLASSIFICATION.md",
+        "root_path": "research/ORDINARY_QAC_2_TWO_EVEN_FIXED_CORE_CLASSIFICATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAC_2_TWO_EVEN_OUTER_ODD_ROLE_TRANSPORT.md",
+        "root_path": "research/ORDINARY_QAC_2_TWO_EVEN_OUTER_ODD_ROLE_TRANSPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAC_2_TWO_ODD_ONE_EVEN_ROLE_TRANSPORT.md",
+        "root_path": "research/ORDINARY_QAC_2_TWO_ODD_ONE_EVEN_ROLE_TRANSPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAC_2_UNIFIED_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "root_path": "research/ORDINARY_QAC_2_UNIFIED_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QAR_ALL_PARITY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_QAR_ALL_PARITY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QA_2_ODD_ODD_COMPLEMENTARY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_QA_2_ODD_ODD_COMPLEMENTARY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_QA_2_PARITY_COMPLEMENTARY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_QA_2_PARITY_COMPLEMENTARY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_ARBITRARY_CENTER_AFFINE_OBSTRUCTION.md",
+        "root_path": "research/ORDINARY_SPINE_ARBITRARY_CENTER_AFFINE_OBSTRUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_BIDIRECTIONAL_PHASE_TOGGLE_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_BIDIRECTIONAL_PHASE_TOGGLE_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_BOUNDARY_BLOCK_SPECTRAL_OBSTRUCTION.md",
+        "root_path": "research/ORDINARY_SPINE_BOUNDARY_BLOCK_SPECTRAL_OBSTRUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_BOUNDARY_ROOT_JOINT_BLOCK.md",
+        "root_path": "research/ORDINARY_SPINE_BOUNDARY_ROOT_JOINT_BLOCK.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_CANONICAL_PLACEMENT_RIGIDITY.md",
+        "root_path": "research/ORDINARY_SPINE_CANONICAL_PLACEMENT_RIGIDITY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_CONSECUTIVE_POSITIVE_COORDINATED_GAP_RETURN_PREPARATION.md",
+        "root_path": "research/ORDINARY_SPINE_CONSECUTIVE_POSITIVE_COORDINATED_GAP_RETURN_PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_CONSECUTIVE_POSITIVE_SAFE_GAP_RETURN_PREPARATION.md",
+        "root_path": "research/ORDINARY_SPINE_CONSECUTIVE_POSITIVE_SAFE_GAP_RETURN_PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_COORDINATED_FOUR_HOST_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_COORDINATED_FOUR_HOST_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_DEFICIT_TRANSITION.md",
+        "root_path": "research/ORDINARY_SPINE_DEFICIT_TRANSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ALTERNATE_EXTERIOR_RESIDUE_GROWTH.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ALTERNATE_EXTERIOR_RESIDUE_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ARBITRARY_EVEN_FIRST_QUOTA_LIFT.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ARBITRARY_EVEN_FIRST_QUOTA_LIFT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_BASELINE_QUOTA_REDISTRIBUTION.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_BASELINE_QUOTA_REDISTRIBUTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_CUMULATIVE_IMBALANCE_ALLOCATION.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_CUMULATIVE_IMBALANCE_ALLOCATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_DIRECT_LEAF_SLOT_CONSTRUCTION.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_DIRECT_LEAF_SLOT_CONSTRUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_EIGHT_DEFECT.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_EIGHT_DEFECT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_PARITY_CHAIN.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_PARITY_CHAIN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_INDEPENDENT_SECOND_QUOTA_GROWTH.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_INDEPENDENT_SECOND_QUOTA_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_MIXED_FIRST_QUOTA_PARITY.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_MIXED_FIRST_QUOTA_PARITY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_MOVABLE_TERMINAL_EXCHANGE.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_MOVABLE_TERMINAL_EXCHANGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_NEUTRAL_ANCHOR_BANK_GROWTH.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_NEUTRAL_ANCHOR_BANK_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_CENTER_DIRECT_PLACEMENT.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_CENTER_DIRECT_PLACEMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_CENTER_H1_MENU.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_CENTER_H1_MENU.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_CENTER_QUOTA_EXPANSION.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_CENTER_QUOTA_EXPANSION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_SECOND_QUOTA_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ODD_SECOND_QUOTA_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_PARITY_NEUTRAL_PACKETS.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_PARITY_NEUTRAL_PACKETS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_PARITY_UNIFIED_MULTI_HOST.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_PARITY_UNIFIED_MULTI_HOST.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_P_GROWTH.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_P_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_RESERVATION_SEMILINEAR.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_RESERVATION_SEMILINEAR.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_ROLE_MENU_COVERAGE.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_ROLE_MENU_COVERAGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_SECOND_ROLE_EXCHANGE.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_SECOND_ROLE_EXCHANGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_TWO_UPPER_HOST_RESIDUE_COMPRESSION.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_TWO_UPPER_HOST_RESIDUE_COMPRESSION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_UNBOUNDED_MULTI_UPPER_HOST.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_UNBOUNDED_MULTI_UPPER_HOST.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXCEPTIONAL_WHOLE_SECTION_MONOTONE_ALLOCATION.md",
+        "root_path": "research/ORDINARY_SPINE_EXCEPTIONAL_WHOLE_SECTION_MONOTONE_ALLOCATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXPANDED_EXTERIOR_MULTI_HOST_RESIDUE_PACKETS.md",
+        "root_path": "research/ORDINARY_SPINE_EXPANDED_EXTERIOR_MULTI_HOST_RESIDUE_PACKETS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_EXTERIOR_SUPPLY_REASSESSMENT.md",
+        "root_path": "research/ORDINARY_SPINE_EXTERIOR_SUPPLY_REASSESSMENT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_GENERALIZED_ONE_SECTION_CUT_SPECTRUM.md",
+        "root_path": "research/ORDINARY_SPINE_GENERALIZED_ONE_SECTION_CUT_SPECTRUM.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_GENERALIZED_SAFE_GAP_SHELL_COMPOSITION.md",
+        "root_path": "research/ORDINARY_SPINE_GENERALIZED_SAFE_GAP_SHELL_COMPOSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_GENERAL_DISPLACEMENT_CYCLE_ALLOCATION.md",
+        "root_path": "research/ORDINARY_SPINE_GENERAL_DISPLACEMENT_CYCLE_ALLOCATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_INDEPENDENT_PATH_ORDER_MENU_PREPARATION.md",
+        "root_path": "research/ORDINARY_SPINE_INDEPENDENT_PATH_ORDER_MENU_PREPARATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_INTERLEAVED_ROTATION_PACKET_ALLOCATION.md",
+        "root_path": "research/ORDINARY_SPINE_INTERLEAVED_ROTATION_PACKET_ALLOCATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_LOW_CAPACITY_STRICT_PHASE_MATCHED.md",
+        "root_path": "research/ORDINARY_SPINE_LOW_CAPACITY_STRICT_PHASE_MATCHED.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_MIXED_MULTIPLICITY_CUT_STATE_BRIDGE.md",
+        "root_path": "research/ORDINARY_SPINE_MIXED_MULTIPLICITY_CUT_STATE_BRIDGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_NESTED_CUT_RANK_INTERLEAVING.md",
+        "root_path": "research/ORDINARY_SPINE_NESTED_CUT_RANK_INTERLEAVING.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_ODD_RUN_CUT_REPARTITION.md",
+        "root_path": "research/ORDINARY_SPINE_ODD_RUN_CUT_REPARTITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_ONE_DIRECT_LEAF_EXTERIOR_OBSTRUCTION.md",
+        "root_path": "research/ORDINARY_SPINE_ONE_DIRECT_LEAF_EXTERIOR_OBSTRUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_PARTIAL_SAFE_CUT_THREE_GAP_CHAIN.md",
+        "root_path": "research/ORDINARY_SPINE_PARTIAL_SAFE_CUT_THREE_GAP_CHAIN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_PIECEWISE_CUT_SPECTRUM_TRANSITION.md",
+        "root_path": "research/ORDINARY_SPINE_PIECEWISE_CUT_SPECTRUM_TRANSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_PILOT_AFFINE_TWO_SECTION_REDUCTION.md",
+        "root_path": "research/ORDINARY_SPINE_PILOT_AFFINE_TWO_SECTION_REDUCTION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_REVERSE_BLOCK_COMPOSITION.md",
+        "root_path": "research/ORDINARY_SPINE_REVERSE_BLOCK_COMPOSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_SIMULTANEOUS_ORDINARY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_SIMULTANEOUS_ORDINARY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_SIZE_INDEPENDENT_LIFT_AND_ORIGINAL_SEED.md",
+        "root_path": "research/ORDINARY_SPINE_SIZE_INDEPENDENT_LIFT_AND_ORIGINAL_SEED.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_STRICT_RESIDUE_TWO_ANCHOR_ECONOMY.md",
+        "root_path": "research/ORDINARY_SPINE_STRICT_RESIDUE_TWO_ANCHOR_ECONOMY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_STRICT_SIGNED_INDEPENDENT_GROWTH.md",
+        "root_path": "research/ORDINARY_SPINE_STRICT_SIGNED_INDEPENDENT_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_CENTER_AFFINE_TRANSITION.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_CENTER_AFFINE_TRANSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_CENTER_EVEN_QUOTA_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_CENTER_EVEN_QUOTA_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_CUT_BOUNDARY_LEAF_BRIDGE.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_CUT_BOUNDARY_LEAF_BRIDGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_CUT_EXACT_QUOTA_CLASSIFICATION.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_CUT_EXACT_QUOTA_CLASSIFICATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_DIRECT_LEAF_BOUNDARY.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_DIRECT_LEAF_BOUNDARY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_SECTION_CUT_STATE.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_SECTION_CUT_STATE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_SECTION_EXACT_GAP_CRITERION.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_SECTION_EXACT_GAP_CRITERION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_SECTION_GAP_ALLOCATION.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_SECTION_GAP_ALLOCATION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_SECTION_GENERAL_GAP_CRITERION.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_SECTION_GENERAL_GAP_CRITERION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_SECTION_TOPOLOGICAL_PARITY.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_SECTION_TOPOLOGICAL_PARITY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_SIDED_ORDINARY_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_SIDED_ORDINARY_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_TWO_TO_ONE_TERMINAL_SUPPLIER.md",
+        "root_path": "research/ORDINARY_SPINE_TWO_TO_ONE_TERMINAL_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_VARIABLE_EXTERIOR_BRIDGE.md",
+        "root_path": "research/ORDINARY_SPINE_VARIABLE_EXTERIOR_BRIDGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_SPINE_ZERO_DIRECT_LEAF_MULTI_HOST_DETOUR_PATH.md",
+        "root_path": "research/ORDINARY_SPINE_ZERO_DIRECT_LEAF_MULTI_HOST_DETOUR_PATH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ORDINARY_U3U_2_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "root_path": "research/ORDINARY_U3U_2_MODIFIED_SHARED_MIDDLE_CORE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md",
+        "root_path": "research/PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/PARAMETERIZED_INDEPENDENT_PAIR_QUOTA_GROWTH.md",
+        "root_path": "research/PARAMETERIZED_INDEPENDENT_PAIR_QUOTA_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_222_OFFSET_MENU.md",
+        "root_path": "research/R241_222_OFFSET_MENU.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_222_STRICT_RETURN.md",
+        "root_path": "research/R241_222_STRICT_RETURN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_223_STRICT_RETURN.md",
+        "root_path": "research/R241_223_STRICT_RETURN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_232_TWO_PORT.md",
+        "root_path": "research/R241_232_TWO_PORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_242_PORT_34.md",
+        "root_path": "research/R241_242_PORT_34.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_2AR_ZERO_HOST.md",
+        "root_path": "research/R241_2AR_ZERO_HOST.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_2B2_3B3_JOINT.md",
+        "root_path": "research/R241_2B2_3B3_JOINT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_2B2_SYMBOLIC_PORT34.md",
+        "root_path": "research/R241_2B2_SYMBOLIC_PORT34.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_3B2_PORT44_SYMBOLIC.md",
+        "root_path": "research/R241_3B2_PORT44_SYMBOLIC.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_3B3_PORT45_SYMBOLIC.md",
+        "root_path": "research/R241_3B3_PORT45_SYMBOLIC.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_42_2_MAXIMUM_HOST.md",
+        "root_path": "research/R241_42_2_MAXIMUM_HOST.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_42_PORT53_RETURN.md",
+        "root_path": "research/R241_42_PORT53_RETURN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_43_2_FIXED_EXIT3.md",
+        "root_path": "research/R241_43_2_FIXED_EXIT3.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_43_2_LEFT_TERMINAL_ZERO.md",
+        "root_path": "research/R241_43_2_LEFT_TERMINAL_ZERO.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_43_2_LOWER_BLOCK.md",
+        "root_path": "research/R241_43_2_LOWER_BLOCK.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_43_2_RIGHT_ZERO_HOST.md",
+        "root_path": "research/R241_43_2_RIGHT_ZERO_HOST.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_43_2_ZERO_ENTRANCE.md",
+        "root_path": "research/R241_43_2_ZERO_ENTRANCE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_43_PORT53_RETURN.md",
+        "root_path": "research/R241_43_PORT53_RETURN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_D090_D093_JOINT.md",
+        "root_path": "research/R241_D090_D093_JOINT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_D090_REVERSE_BANDSWAP.md",
+        "root_path": "research/R241_D090_REVERSE_BANDSWAP.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_D094_BINARY_SELF_COMPOSITION.md",
+        "root_path": "research/R241_D094_BINARY_SELF_COMPOSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_NAMED_CENTER_ROLE_TRANSPORT.md",
+        "root_path": "research/R241_NAMED_CENTER_ROLE_TRANSPORT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_PAIRED_BRANCHED_SPINE.md",
+        "root_path": "research/R241_PAIRED_BRANCHED_SPINE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_QAR_ALPHA_SUPPLIER.md",
+        "root_path": "research/R241_QAR_ALPHA_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_TWO_CENTER_PORT_FALSIFIER.md",
+        "root_path": "research/R241_TWO_CENTER_PORT_FALSIFIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_UNEQUAL_TWO_CENTER_RETURN.md",
+        "root_path": "research/R241_UNEQUAL_TWO_CENTER_RETURN.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/R241_ZERO_TO_ONE_BRIDGE.md",
+        "root_path": "research/R241_ZERO_TO_ONE_BRIDGE.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/RECURRING_DEFECTS.md",
+        "root_path": "research/RECURRING_DEFECTS.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md",
+        "root_path": "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/SIMULTANEOUS_SAFE_GAP_QUOTA_GROWTH.md",
+        "root_path": "research/SIMULTANEOUS_SAFE_GAP_QUOTA_GROWTH.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/SINGLE_RESERVOIR_UNIT_PARTNER_SUPPLY.md",
+        "root_path": "research/SINGLE_RESERVOIR_UNIT_PARTNER_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/THREE_INTERIOR_ODD_QUOTA_SUPPLIER.md",
+        "root_path": "research/THREE_INTERIOR_ODD_QUOTA_SUPPLIER.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/UNBOUNDED_MULTI_HOST_ANCHOR_BANK_SUPPLY.md",
+        "root_path": "research/UNBOUNDED_MULTI_HOST_ANCHOR_BANK_SUPPLY.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/exceptional_alternate_exterior_001/CONTRACT.md",
+        "root_path": "research/exceptional_alternate_exterior_001/CONTRACT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/exceptional_five_first_direct_001/CONTRACT.md",
+        "root_path": "research/exceptional_five_first_direct_001/CONTRACT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      },
+      {
+        "destination": "research/matched_exterior_001/CONTRACT.md",
+        "root_path": "research/matched_exterior_001/CONTRACT.md",
+        "status": "historical + current",
+        "old_storage_relative_exists": false
+      }
+    ]
+  },
+  "views_before": {
+    "routine": {
+      "utf8_bytes": 4569,
+      "characters": 4544,
+      "sha256": "0be6ac30399a5a62782852ad6dd47be01b1f747a6e6a70694eeef0ba55c8494d"
+    },
+    "task_D250": {
+      "utf8_bytes": 16791,
+      "characters": 16691,
+      "sha256": "aac02fad45c154235c999b67b9a0549b484241ccd397fec1c8a5b21d771568ad"
+    },
+    "history": {
+      "utf8_bytes": 1142494,
+      "characters": 1137731,
+      "sha256": "c21257c5534296dd7c5f9f2e29e9de30e7f19362f165c64cba71e31f9d9d013c"
+    }
+  },
+  "views_after": {
+    "routine": {
+      "utf8_bytes": 4849,
+      "characters": 4824,
+      "sha256": "ec424bfceeba6e2b7401c357270c35a85820dfc2f9f4da35d9796fd0c21b83e5"
+    },
+    "task_D250": {
+      "utf8_bytes": 17614,
+      "characters": 17510,
+      "sha256": "d359fd8f180fd5daa9a1050804b8bf856f1f66aaa2f6bb492a53c58c038e0d70"
+    },
+    "history": {
+      "utf8_bytes": 1143104,
+      "characters": 1138341,
+      "sha256": "3e582872fd85cb0c0bf94668e6f30babd66c4adfbb3337f7ca13370e6d67d2f9"
+    }
+  },
+  "live_state": {
+    "utf8_bytes": 4697,
+    "characters": 4672,
+    "sha256": "b8ae5d4b31e3b03c8b176014cf1ffeb4ae64ae3a7883ba3bbc639cf3fd55fe55"
+  },
+  "index_source_count": 546,
+  "parent_tracked_paths": 10041,
+  "paths_registered_before_publication_records": 10048,
+  "changed_parent_paths": [
+    "STATE.md",
+    "docs/CONTEXT_PROTOCOL.md",
+    "lcl/research_context.py",
+    "research/INDEX.json",
+    "tests/test_research_context.py"
+  ],
+  "verified_d250_raw_artifacts": 13,
+  "worker_cpu": 4.765625,
+  "worker_wall": 6.30238410003949,
+  "corrective_measured_input_bytes": {
+    "earlier_test_reads": 8358774,
+    "audit_file_reads": 17571804,
+    "audit_git_outputs": 2548235,
+    "index_generation_reads": 8832934
+  },
+  "reserved_input_bytes": {
+    "prior_cycle_inclusive": 80000000,
+    "unmetered_corrective_intake_publication": 10000000
+  },
+  "remaining_input_bytes_after_reserves": 72688253,
+  "conservative_cpu_and_wall_seconds": {
+    "original_cycle_reservation": [
+      60,
+      180
+    ],
+    "corrective_cycle_inclusive_reservation": [
+      45,
+      120
+    ],
+    "remaining_after_reservations": [
+      195,
+      1500
+    ]
+  },
+  "remaining_repair_cycles": 0
+}

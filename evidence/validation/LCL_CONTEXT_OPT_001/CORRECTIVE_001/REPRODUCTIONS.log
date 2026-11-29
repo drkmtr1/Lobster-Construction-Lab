@@ -1,0 +1,38 @@
+test_relocated_archive_uses_original_root_and_distinguishes_views (test_research_context.ResearchContextTests.test_relocated_archive_uses_original_root_and_distinguishes_views) ... FAIL
+test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) ... 
+  test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) (field='identifiers') ... FAIL
+  test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) (field='mentions') ... FAIL
+
+======================================================================
+FAIL: test_relocated_archive_uses_original_root_and_distinguishes_views (test_research_context.ResearchContextTests.test_relocated_archive_uses_original_root_and_distinguishes_views)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tests\test_research_context.py", line 123, in test_relocated_archive_uses_original_root_and_distinguishes_views
+    self.assertIn("historical + current: research/D250_SAMPLE.md#premise", result)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'historical + current: research/D250_SAMPLE.md#premise' not found in '\n## Research navigation for D252\n\nLocators are repository-relative, including when this output is exported. Excerpts require checking the complete cited passage and any later correction.\n- evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md:1-3 — D252 historical references\n  References: missing or outside repository: research/D250_SAMPLE.md#premise; missing or outside repository: research/absent.md; missing or outside repository: research/added.md; missing or outside repository: research/retired.md\n\nDirect search: python -m lcl lookup "identifier or keyword" --source; git grep -ni -F -e "keyword" -- research handoffs docs. For the complete historical state and ledgers use python -m lcl context --full.\n'
+
+======================================================================
+FAIL: test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) (field='identifiers')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tests\test_research_context.py", line 149, in test_partial_identifier_or_mention_omission_with_surviving_matches
+    self.assertIn("inconsistent source-derived metadata", result)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'inconsistent source-derived metadata' not found in '\n## Research navigation for D250\n\nLocators are repository-relative, including when this output is exported. Excerpts require checking the complete cited passage and any later correction.\n5 matches (4 identifier headings/files and 1 other references). Multiple records may be historical or corrective. No automatic precedence is inferred.\n- research/DECISIONS.md:8-11 — D250 decision\n  Source excerpt: Pending at this dated checkpoint.\n- research/FINDINGS.md:3-5 — D250 proof\n  Source excerpt: Proved with a cut at Σ₂. [Proof](D250_SAMPLE.md)\n  References: research/D250_SAMPLE.md\n- handoffs/close-d250.md:1-3 — Handoff\n  Source excerpt: D250 accepted result in stated scope.\n- research/D250_SAMPLE.md:1-3 — A primary proof\n- research/late-correction.md:1-3 — A later correction\n\nDirect search: python -m lcl lookup "identifier or keyword" --source; git grep -ni -F -e "keyword" -- research handoffs docs. For the complete historical state and ledgers use python -m lcl context --full.\n'
+
+======================================================================
+FAIL: test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) (field='mentions')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tests\test_research_context.py", line 149, in test_partial_identifier_or_mention_omission_with_surviving_matches
+    self.assertIn("inconsistent source-derived metadata", result)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'inconsistent source-derived metadata' not found in '\n## Research navigation for D250\n\nLocators are repository-relative, including when this output is exported. Excerpts require checking the complete cited passage and any later correction.\n5 matches (5 identifier headings/files and 0 other references). Multiple records may be historical or corrective. No automatic precedence is inferred.\n- research/DECISIONS.md:8-11 — D250 decision\n  Source excerpt: Pending at this dated checkpoint.\n- research/DECISIONS.md:12-14 — D250 acceptance\n  Source excerpt: Accepted within its exact domain; no scope extension.\n- research/FINDINGS.md:3-5 — D250 proof\n  Source excerpt: Proved with a cut at Σ₂. [Proof](D250_SAMPLE.md)\n  References: research/D250_SAMPLE.md\n- handoffs/close-d250.md:1-3 — Handoff\n  Source excerpt: D250 accepted result in stated scope.\n- research/D250_SAMPLE.md:1-3 — A primary proof\n\nDirect search: python -m lcl lookup "identifier or keyword" --source; git grep -ni -F -e "keyword" -- research handoffs docs. For the complete historical state and ledgers use python -m lcl context --full.\n'
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.527s
+
+FAILED (failures=3)
+{"expected_rejection_tests": 2, "failures": 3, "errors": 0, "views": {"routine": {"utf8_bytes": 4569, "characters": 4544, "sha256": "0be6ac30399a5a62782852ad6dd47be01b1f747a6e6a70694eeef0ba55c8494d"}, "task_D250": {"utf8_bytes": 16791, "characters": 16691, "sha256": "aac02fad45c154235c999b67b9a0549b484241ccd397fec1c8a5b21d771568ad"}, "history": {"utf8_bytes": 1142494, "characters": 1137731, "sha256": "c21257c5534296dd7c5f9f2e29e9de30e7f19362f165c64cba71e31f9d9d013c"}}, "inspected_bytes": 7942646, "worker_cpu": 1.9375, "worker_wall": 2.1285096000065096}
+{"harness_exit":0,"caller_cpu":0.203125,"foreground_wall":3.0058087}

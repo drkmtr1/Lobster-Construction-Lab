@@ -1,0 +1,13 @@
+{"index_sha256": "a3247f2d4d062e89590903a33ec582ad291559633ec283b4fd21a52b60601760", "index_bytes": 1031862, "source_text_bytes": 5739822, "worker_cpu": 1.734375, "worker_wall": 1.8840631999773905}
+{"stage":"index-generation","exit":0,"caller_cpu":0.125,"foreground_wall":2.7508229}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\LCL_CONTEXT_OPT_001\CORRECTIVE_001\audit.py", line 175, in <module>
+    report = audit()
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\LCL_CONTEXT_OPT_001\CORRECTIVE_001\audit.py", line 59, in audit
+    with patch.object(Path, "read_bytes", lambda p: read(p, read_bytes)), +            patch.object(Path, "read_text", lambda p, *a, **k: read(p, read_text, *a, **k)), +            patch.object(subprocess, "run", metered_run):
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: bad operand type for unary +: '_patch'
+{"stage":"corrective-corpus-audit","exit":1,"caller_cpu":0.75,"foreground_wall":0.8826005}
+{"stage":"aggregate-caller","exit":0,"caller_cpu":0.984375,"foreground_wall":3.9769591}

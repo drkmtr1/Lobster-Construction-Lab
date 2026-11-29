@@ -9,6 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from lcl import __main__ as cli
+from lcl import research_context
 from lcl.research_context import ARCHIVE, GUIDES, INDEX, LEDGERS, ROUTINE_BYTES
 from lcl.research_context import context, index_document, lookup
 
@@ -109,6 +110,44 @@ class ResearchContextTests(unittest.TestCase):
         result = lookup(self.root, "D250")
         self.assertIn("invalid source range", result)
         self.assertIn("Pending at this dated checkpoint", result)
+
+    def test_relocated_archive_uses_original_root_and_distinguishes_views(self):
+        self.put(ARCHIVE, "# D252 historical references\n\n"
+                 "[Both](research/D250_SAMPLE.md#premise) [Old](research/retired.md) "
+                 "[New](research/added.md) [Missing](research/absent.md)\n")
+        self.put("research/added.md", "# Added after the checkpoint\n")
+        self.make_index()
+        checkpoint = {"research/D250_SAMPLE.md", "research/retired.md"}
+        with patch.object(research_context, "historical_tree", return_value=checkpoint, create=True):
+            result = lookup(self.root, "D252")
+        self.assertIn("historical + current: research/D250_SAMPLE.md#premise", result)
+        self.assertIn("historical only: research/retired.md", result)
+        self.assertIn("current only: research/added.md", result)
+        self.assertIn("missing from checkpoint and current: research/absent.md", result)
+        self.assertIn("Original source: STATE.md at 61a6da1", result)
+        self.assertIn("Original source: STATE.md at 61a6da1", context(self.root, full=True))
+        with patch.object(research_context, "historical_tree", return_value=None, create=True):
+            unresolved = lookup(self.root, "D252")
+        self.assertIn("historical tree unavailable", unresolved)
+        self.assertNotIn("missing from checkpoint and current:", unresolved)
+
+    def test_partial_identifier_or_mention_omission_with_surviving_matches(self):
+        self.put("research/late-correction.md", "# A later correction\n\nD250 only holds with the stated premise.\n")
+        self.make_index()
+        original = (self.root / INDEX).read_bytes()
+        for path, heading, field, passage in (
+            (LEDGERS[3], "D250 acceptance", "identifiers", "Accepted within its exact domain"),
+            ("research/late-correction.md", "A later correction", "mentions", "research/late-correction.md:1-3"),
+        ):
+            with self.subTest(field=field):
+                stored = json.loads(original)
+                entry = next(row for row in stored["entries"][path] if row["heading"] == heading)
+                entry[field].remove("D250")
+                self.put(INDEX, json.dumps(stored))
+                result = lookup(self.root, "D250")
+                self.assertIn("Pending at this dated checkpoint", result)
+                self.assertIn("inconsistent source-derived metadata", result)
+                self.assertIn(passage, result)
 
     def test_index_portable_across_line_endings(self):
         original = (self.root / INDEX).read_bytes()
