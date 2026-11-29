@@ -1,0 +1,114 @@
+{
+  "terminal_status": "COMPLETE",
+  "physical_count": 336,
+  "left_counts": {
+    "1": 70,
+    "3": 130,
+    "5": 108,
+    "7": 28
+  },
+  "symbolic_count": 233,
+  "scientific_new_count": 103,
+  "symbolic_candidate_records": 53,
+  "searched_candidate_records": 29,
+  "all_candidate_rows": 1852,
+  "examined_vectors": 32,
+  "dispositions": {
+    "INDEPENDENTLY_AUDITED_POSITIVE": 29,
+    "CAPPED": 3
+  },
+  "peak_per_vector_charges": 250000,
+  "charges": 5019120,
+  "calls": 1344,
+  "driver_cpu": 2.015625,
+  "driver_wall": 2.4278734999825247,
+  "endpoint_checks": 169008,
+  "base_edges": 18060,
+  "lifted_edges": 24192,
+  "archive_records": 432,
+  "archive_files": 434,
+  "raw_bytes": 2298483,
+  "total_retained_bytes": 4655706,
+  "max_raw_record": 7855,
+  "worker_pids": [
+    33444,
+    22276
+  ],
+  "resume": 1,
+  "job": {
+    "user": 16250000,
+    "kernel": 4531250,
+    "period_user": 16250000,
+    "period_kernel": 4531250,
+    "faults": 8305,
+    "lifetime": 2,
+    "active": 0,
+    "terminated": 0
+  },
+  "memory": {
+    "flags": 8972,
+    "active_limit": 2,
+    "native_user_ticks": 8850000000,
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "peak_process_commit_bytes": 15466496,
+    "peak_job_commit_bytes": 16318464
+  },
+  "accounting": {
+    "archive": {
+      "count": 432,
+      "raw_bytes": 2298483,
+      "inventory_sha256": "46f04a3aa59881f139c516406f4d3fcca1665d79c07098cee235412d9f0bccfc"
+    },
+    "foreground_seconds": 10.062,
+    "measured_job_observer_and_outer_cpu": 6.5625,
+    "conservative_combined_debit": 11.546375000000001,
+    "preflight_elapsed_seconds": 4.812,
+    "observer": {
+      "receipt": "runs/d244-terminal-cap-kernel-001-admission.json",
+      "receipt_sha256": "95e9a77439c92d6aeb1533410644ac3c9fc61bb19edfe818e886e6c5e3a31604",
+      "observer_argv": [
+        "-I",
+        "-S",
+        "-B",
+        "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d244_terminal_cap\\observe.py\"",
+        "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d244-terminal-cap-kernel-001-admission.json\"",
+        "95e9a77439c92d6aeb1533410644ac3c9fc61bb19edfe818e886e6c5e3a31604",
+        "297135203"
+      ],
+      "start_utc": "2026-11-29T13:23:32.5100300+00:00",
+      "end_utc": "2026-11-29T13:23:35.2127312+00:00",
+      "start_tick": 295955203,
+      "absolute_stop_tick": 297135203,
+      "hard_deadline_tick": 297138203,
+      "foreground_seconds": 2.703,
+      "observer_signaled": true,
+      "observer_cpu_seconds": 0.09375,
+      "observer_exit": 0,
+      "outer_monitor_cpu_seconds": 1.546875,
+      "combined_cpu_seconds": 3.71875,
+      "member_accounting_basis": "TERMINAL_JOB",
+      "members": {
+        "suspended": {
+          "pid": 33444,
+          "signaled": true,
+          "cpu_seconds": 0
+        },
+        "worker": {
+          "pid": 22276,
+          "signaled": true,
+          "cpu_seconds": 2.078125
+        }
+      },
+      "status": "NATURAL",
+      "error": null,
+      "observer_report_sha256": "5316068b2f0f5bba8b433c87be19ca594cab85bb71fb39cd33f30b16f50d649f",
+      "final_foreground_seconds": 2.703,
+      "final_outer_monitor_cpu_seconds": 1.5625,
+      "final_combined_cpu_seconds": 3.734375
+    }
+  },
+  "review_cpu": 0.84375,
+  "review_wall": 0.921386,
+  "review_event_reserve": 10000
+}
