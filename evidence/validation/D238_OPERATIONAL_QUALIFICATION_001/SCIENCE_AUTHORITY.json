@@ -1,0 +1,50 @@
+{
+  "schema": "lcl.d238.owner-science-authority.v1",
+  "decision": "AUTHORIZE_D238_EXECUTION",
+  "run_id": "d238-exact-paired-closure-001",
+  "preparation_checkpoint": "d54ffd15b27f39b4a754b5ab641ea3236adcdfcb",
+  "readiness_sha256": "653f5e3cea1e414f5de9beb289ca5dff316c6c10e3fac16f832d978d4fc37d84",
+  "readiness_acceptance_checkpoint": "8a4b7f8c88815d4bb6ae4e6d3dc7c538adf2a68c",
+  "readiness_acceptance_sha256": "8cffe701e4d47f4852569c08c0be001c6e891db546e007566e6fb31098bc4239",
+  "static_acceptance_checkpoint": "6b48a3ecce1606cc9f891837fae45e70a14f5acb",
+  "supervision_manifest_sha256": "8756a5318d465edf9b823716eeb46af55954d4b77ccab58e48d70203f174db9e",
+  "source": "Owner submission D238 — Authorized One-Shot Scientific Execution, section 2",
+  "maximum_scientific_invocations": 1,
+  "sole_original_profile": [
+    [
+      5
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5
+    ]
+  ],
+  "gate": "fresh admitted execution only through frozen invoke.ps1 Science; uncertain release consumes authority",
+  "disallowed": [
+    "direct driver release",
+    "second invocation",
+    "retry",
+    "escalation",
+    "successor"
+  ]
+}

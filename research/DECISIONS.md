@@ -1193,3 +1193,7 @@ Close this D238 assignment after its two successful inert outcomes and separate 
 ## D238 separate readiness acceptance
 
 The Director accepts the observed normal completion and controlled inner Job-wall interruption at `85d8edf4706e29fc19daf2bdea6c4e1aa4bf5df2`. An unobserved interruption mode or actual scientific behavior is outside this acceptance. Preserve frozen science, operations, and historic incomplete dispositions. Record the new one-shot Owner authority separately. Project instructions v16. [Readiness acceptance](../evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/READINESS_ACCEPTANCE.json).
+
+## D238 one-shot Owner execution authority
+
+The Owner separately authorizes at most one scientific invocation for `d238-exact-paired-closure-001` on the exact frozen 49-edge target. Readiness acceptance is `8a4b7f8c88815d4bb6ae4e6d3dc7c538adf2a68c`. Use only the frozen Science supervisor route after fresh admission on a synchronized checkout. An uncertain release consumes this authority. No retry, budget escalation, new target, diagnostic change, replay or successor. [Owner authority](../evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/SCIENCE_AUTHORITY.json).
