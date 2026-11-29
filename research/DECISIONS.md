@@ -1201,3 +1201,7 @@ The Owner separately authorizes at most one scientific invocation for `d238-exac
 ## D238 one-shot scientific closeout
 
 Fresh live admission passed after separate readiness acceptance and exact Owner authority. Release the frozen Science route once. It finished naturally with the first audited paired-positive witness. Preserve 14 exact raw records, including receipt and terminal Job accounting. Separate science and operations reviews passed. No retry, cap escalation, replay, downstream selection or successor. Preserve Project instructions v16 and all protected evidence. [Handoff](../handoffs/CODEX-20261128-d238-scientific-execution.md).
+
+## D238 scientific Director acceptance
+
+At `72ce68a376bfb3b22257aab0f6d1edc0f4e7dcab`, accept the finite paired witness and exact observed natural release and custody. Retain the first-positive stop, one invocation, 31,942 primary and 31,951 combined charges and the measurements in the immutable archive. Neither traversal exhausted. No D238 replay. Apply Project instructions v17 to new records. [Acceptance](../evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/D238_ACCEPTANCE.json).

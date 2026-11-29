@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of the D238 one-shot scientific outcome and exact evidence.
+Complete the D239 symbolic investigation and adopt the v17 research reliability policy.
 
 ## D238 scientific result
 
@@ -490,3 +490,7 @@ Director accepts D238 at `d54ffd15b27f39b4a754b5ab641ea3236adcdfcb` within its e
 ## D238 Director readiness disposition
 
 The Director accepts the two exact observed inert cases at `85d8edf4706e29fc19daf2bdea6c4e1aa4bf5df2`. This records no observed scientific runtime result. The paired-closure question remains unresolved at acceptance. [Readiness acceptance](evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/READINESS_ACCEPTANCE.json).
+
+## D238 scientific Director disposition
+
+The Director accepts the exact finite paired positive and observed natural execution at `72ce68a376bfb3b22257aab0f6d1edc0f4e7dcab`. This preserves the single invocation, exact 31,942 primary and 31,951 combined charges, observed resources and the scope of the first positive. No exhaustive traversal was completed or claimed. D239 is symbolic only. [Acceptance](evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/D238_ACCEPTANCE.json).
