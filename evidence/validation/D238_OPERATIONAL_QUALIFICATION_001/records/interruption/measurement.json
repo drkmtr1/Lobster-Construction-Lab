@@ -1,0 +1,42 @@
+{
+  "receipt": "runs/D238_OPERATIONAL_QUALIFICATION_001/interruption/admission.json",
+  "receipt_sha256": "c1498aa5e780e5a26157173008530e95d1f1c90aae9f813f5f89fec638d11c15",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d238_operations\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\D238_OPERATIONAL_QUALIFICATION_001\\interruption\\admission.json\"",
+    "c1498aa5e780e5a26157173008530e95d1f1c90aae9f813f5f89fec638d11c15",
+    "269355078"
+  ],
+  "start_utc": "2026-11-29T06:00:01.5261758+00:00",
+  "end_utc": "2026-11-29T06:00:04.5670204+00:00",
+  "start_tick": 269341078,
+  "absolute_stop_tick": 269355078,
+  "hard_deadline_tick": 269356078,
+  "foreground_seconds": 3.047,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.125,
+  "observer_exit": 1,
+  "outer_monitor_cpu_seconds": 1.515625,
+  "combined_cpu_seconds": 1.671875,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 19640,
+      "signaled": true,
+      "cpu_seconds": 0.0
+    },
+    "worker": {
+      "pid": 29292,
+      "signaled": true,
+      "cpu_seconds": 0.03125
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "cc6c1cd5be85c3b054f0336d8b437fa6e0cbfa0510822676c5a65aa351de7c8a",
+  "final_foreground_seconds": 3.047,
+  "final_combined_cpu_seconds": 1.6875
+}
