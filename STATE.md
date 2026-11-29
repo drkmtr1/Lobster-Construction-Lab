@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D237 paired-matching odd-inventory closure and its exact supplier scope.
+Prepare the D238 exact paired-closure discriminator for separate Director review.
 
 ## D237 current result
 
@@ -466,3 +466,7 @@ Research scope/milestones: `docs/RESEARCH_PLAN.md`. Accepted findings: `research
 ## Execution limits and delivery boundary
 
 The earlier release executed on Linux x86_64, CPython3.12.14; its Windows11/Python3.13 setup paths had not then been executed. This later task ran targeted checks on Windows with Python 3.13.17; see `evidence/validation/B2_UNPADDED_ALL_QR_001/`. The designated GitHub synchronization target is `drkmtr1/Lobster-Construction-Lab`; verify actual remote status instead of assuming synchronization. The package has no background campaign, model service or native ChatGPT Project object. Use the manual pack in `chatgpt_project/`; its project instructions occupy 6,454 Unicode characters within an 8,000-character design budget.
+
+## D237 Director disposition
+
+Director accepts the exact D236 log and supplemental growth, D237 complementary-pair equivalence, both single-host and both two-flank domains, the fixed nonclosing 49-edge control, both auxiliary α obstructions, and their evidentiary scopes at `0f7a1de166b277dcecc5c169b8a7dc27d76511ba`. D238 preparation only is authorized under Project instructions v16. The target's unrestricted paired closure is unresolved.

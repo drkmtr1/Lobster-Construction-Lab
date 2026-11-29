@@ -1167,3 +1167,9 @@ The Director supplies an exact 81-edge symbolic candidate for the D236 proposed 
 ## D236 supplement and bounded D237 closeout
 
 Independently verify the Director's 81-edge cap and prove the Σ₂ loop. Mark the earlier proposal symbolically superseded, never implemented or executed. Preserve the exact final-P3 and seven-unit premises and the open Q=7 obligation. Adopt the direct paired-matching equivalence and exact partial suppliers for Director review. Retain the scoped 49-edge α obstruction and unresolved general paired comparison. Provide only one bounded proposal, with no executable diagnostic, release, protected-checker invocation, replay, escalation, upstream write, installation or successor. KEEP v15. [Supplement](../evidence/validation/D236_P3_FLANK_GROWTH_SUPPLEMENT/SUPPLEMENT.md) · [D237 proof](PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md) · [Handoff](../handoffs/CODEX-20261128-d237-paired-matching-closure.md).
+
+## D237 Director acceptance and D238 preparation authority
+
+The Director accepts D237 and the verified D236 supplement at `0f7a1de166b277dcecc5c169b8a7dc27d76511ba`. The preceding distinct D236 acceptance, both protected upstream pins, baseline tag object and peel, all nine reviewed artifact identities and their committed evidentiary scopes were verified. Closure forces both the source index and its image to lie in their relevant two-element extra sets in the α case split. No repair to the accepted manuscript is needed.
+
+The Owner authorizes one D238 discriminator preparation for the exact 49-edge both-flank-five original under Project instructions v16. Review the conditional R226 consumer first. Scientific invocation, operational qualification, installation, replay, escalation and successor work require separate authority. Historical D233 and D235 dispositions and the six deferred D235 types are retained.
