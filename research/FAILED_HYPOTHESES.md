@@ -1036,3 +1036,7 @@ The attempt to use the standard D229 S1 or S2 terminal cap for all arbitrary odd
 ## D237 auxiliary gracefulness without odd closure
 
 A graceful auxiliary alone does not ensure that restoration of the four original sibling attachments preserves the odd inventory. The exact 49-edge both-five original has a fixed graceful auxiliary with the correct even palette and a wrong odd palette. Contiguous auxiliary bipartition labels fail closure in both orientations for this exact target. Other auxiliary graceful labelings and ordinary original constructions are not excluded. The pinned-zero same-order one-host orbit failure likewise applies only to that pin and four extras. [Proof](PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md).
+
+## D238 fixed-core closure guard
+
+Successful two-host completion alone does not certify paired closure. The retained 49-edge graceful auxiliary with wrong τ already has a valid completion of its actual 2/15 residual, since its complete named auxiliary is graceful. Check τ on the fixed flank core before using R226. The rejected fixed assignment does not exclude other cores. [Preparation and exact control](../evidence/validation/D238_EXACT_PAIRED_CLOSURE/PREPARATION.md).

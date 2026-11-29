@@ -1,0 +1,85 @@
+{
+  "definitions": {
+    "driver.py": {
+      "classes": {
+        "Budget": [
+          "__init__",
+          "poll",
+          "charge",
+          "snapshot"
+        ],
+        "Evidence": [
+          "__init__",
+          "write"
+        ],
+        "Limit": []
+      },
+      "top_level": [
+        "Limit",
+        "Budget",
+        "strict_object",
+        "decode",
+        "read_bytes",
+        "digest",
+        "hexadecimal",
+        "admitted_input",
+        "Evidence",
+        "recording_candidate",
+        "controls",
+        "execute",
+        "main"
+      ]
+    },
+    "independent.py": {
+      "classes": {},
+      "top_level": [
+        "named_original",
+        "reconstruct",
+        "direct_search",
+        "endpoints",
+        "indices_valid",
+        "label_digest",
+        "original_digest",
+        "reverse_name",
+        "audit_original",
+        "audit_pair"
+      ]
+    },
+    "primary.py": {
+      "classes": {},
+      "top_level": [
+        "signed_indices",
+        "closure",
+        "core_consumer",
+        "search"
+      ]
+    }
+  },
+  "execution": "NONE",
+  "manifest_sha256": "1062f1d30f51ceeb26d0f05ad7cc0d93988f65c18d1b8e17f7aa11b1e8a81cd9",
+  "method": "project-local -I -B -S, ast.parse",
+  "new_or_changed_bytecode": [],
+  "pre_existing_cache_count": 9,
+  "pre_existing_direct_import_cache": {
+    "lcl/__pycache__/allocation.cpython-313.pyc": "401d5e915fbe0a3c147daa895f1777e6f58c41e72564201d04d5ac3142ec42e3"
+  },
+  "raw_cardinalities": {
+    "direct_subsets": 31878000,
+    "hubs_after_flank_core": 342,
+    "parents": 600,
+    "signed_keys": 230400,
+    "unit_side_sets": 136
+  },
+  "registration_sha256": "afcc51db6194a0dd53cc4f407d23853047498cd23ef8719c010db1da31bcc850",
+  "reversal_graph_only_sha256": "d86349aa64e008b2e3d680ea8428edb03745f4961c0cc4b2e1bbcc04ee25ddbb",
+  "runtime_launcher_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+  "scientific_imports": [],
+  "source_bindings_verified": 21,
+  "status": "PASS_PARSE_ONLY",
+  "target_graph_only_sha256": "c6bd6dcb7ce5d2de9fa00dc1f17bc49a5e329a3ff9a83ea48d0f75bd40294a5b",
+  "vacant": {
+    "evidence/runs/d238-exact-paired-closure-001": true,
+    "runs/d238-exact-paired-closure-001": true,
+    "runs/d238-exact-paired-closure-001-admission.json": true
+  }
+}

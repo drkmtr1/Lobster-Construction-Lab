@@ -1,0 +1,15 @@
+# D238 — Separate read-only reviews
+
+November 28, 2026, Pacific/Honolulu. Project instructions v16. The reviewers and integration writer are distinct Codex sessions. Reviews were static. No scientific task import, checker, search, inert supervision test or operational qualification occurred.
+
+## Mathematical completeness — `/root/d235_math`
+
+**PASS.** Reconstructed the original auxiliary core independently, including the distinction between original surplus terminals and auxiliary unit branch pairs. Verified the general conditional R226 reduction and the exact two/15 residual quotas on this target. Checked the retained difference geometry, component balances, integral projection and named reconstruction, then read the actual mathematical contract and frozen source. Independently checked the signed-cycle accumulator, nonzero denominator, actual sign/divisibility guards, complete raw key counts, ordered hub coverage, both limited name quotients, and the independent spectrum check. The 17 residual weights must fill a 17-element set, so set equality in the independent unit completion cannot hide duplicates. Verified exact reversal and endpoint/odd reconstruction scope. No symbolic resolution of the 49-edge target was identified. A possible additional arithmetic extreme-label filter was deliberately omitted, leaving the full registered search unchanged.
+
+## Implementation and evidence — `/root/d235_impl`
+
+**PASS at static preparation scope.** Independently rebuilt all frozen names and incidences, including both original input directions, and matched the actual source. Read the retained R226 API, protected checker, implementation and manifest. Verified that R226 consumes only a connected auxiliary fixed core. Its exact per-core rejection is separate from invalid input or a protocol failure. Independently matched all 21 source bindings, four numeric control profiles, eight retained original/reversal digests and both documentary scopes. The 49-edge failed-closure control can complete its auxiliary residual and so requires the explicit earlier closure guard.
+
+The final driver binds the retained inputs, writes the raw candidate before audit, records both independently audited R226-completion digest pairs in the control record, and marks possible contradictions and interrupted runs conservatively. Verified final driver SHA-256 `ef2cd97bc6b4a8427775c24b3e957b36383dd853175638ad0f5e354369d04583` and source manifest SHA-256 `1062f1d30f51ceeb26d0f05ad7cc0d93988f65c18d1b8e17f7aa11b1e8a81cd9`. Reviewed exclusive publication and the six driver record maximum, including the remaining 26 sidecar slots and 1,703,936-byte outer allowance. The precise combined resource compliance and supervision bindings require future admission. V2's previous qualification is retained only for its actual run. The pre-existing allocation bytecode and vacant D238 paths were observed read-only.
+
+The separate reviews accept the exact static scope for Director review. No D238 execution approval or negative outcome was established.
