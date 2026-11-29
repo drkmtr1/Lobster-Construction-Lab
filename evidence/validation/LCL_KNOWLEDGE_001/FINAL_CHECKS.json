@@ -1,0 +1,81 @@
+{
+  "checks": [
+    "Research index matches its sources.",
+    "Capability catalog matches its sources."
+  ],
+  "old_index": {
+    "bytes": 1031862,
+    "sha256": "a3247f2d4d062e89590903a33ec582ad291559633ec283b4fd21a52b60601760"
+  },
+  "indexed_source_inventory": {
+    "sources": 547,
+    "added": [
+      "handoffs/CODEX-20261129-lcl-knowledge-001.md"
+    ],
+    "changed": [
+      "handoffs/CONTINUITY_TEMPLATE.md",
+      "handoffs/HANDOFF_TEMPLATE.md"
+    ],
+    "removed": []
+  },
+  "generated": {
+    "research/INDEX.json": {
+      "bytes": 1033270,
+      "sha256": "86d3c0cc039a1c45ac28b510b5dea44d02794a1396e141787ecd275fcf1953ff"
+    },
+    "research/CAPABILITY_CATALOG.json": {
+      "bytes": 113043,
+      "sha256": "f5207e7b514878a476de3199452f0a84426ad11d18a5b7a5010a346fbf58c6b9"
+    }
+  },
+  "final_views": {
+    "compact": {
+      "bytes": 5076,
+      "characters": 5049
+    },
+    "d250_task": {
+      "bytes": 19492,
+      "characters": 19380
+    },
+    "current_task": {
+      "bytes": 8636,
+      "characters": 8599
+    },
+    "capability_overview": {
+      "bytes": 686,
+      "characters": 686
+    },
+    "single_claim": {
+      "bytes": 1952,
+      "characters": 1942
+    },
+    "discovery_page_one": {
+      "bytes": 3292,
+      "characters": 3276
+    },
+    "discovery_page_two": {
+      "bytes": 3250,
+      "characters": 3234
+    }
+  },
+  "generation_measurement": {
+    "python_cpu_seconds": 9.515625,
+    "worker_wall_seconds": 9.882541299972218,
+    "input_bytes": 43921435
+  },
+  "acceptance_measurement": {
+    "cpu_seconds": 2.640625,
+    "wall_seconds": 10.2084151
+  },
+  "validation_invocation_measured_wall_seconds": 34.2783098,
+  "other_work_conservative_reserve": {
+    "input_bytes": 115000000,
+    "cpu_seconds": 240,
+    "wall_seconds": 720
+  },
+  "measurement_boundary": "Python Paths read, worker CPU/wall. Git child/caller/tool overhead, manual source inspection and publication covered by conservative reserve.",
+  "standard_library_only": true,
+  "recovery_cycles": 0,
+  "affected_validation_reruns": 0,
+  "notes": "Ordinary sandbox network probe could not resolve GitHub; authorized Git sync uses the established network route. No tokenizer was loaded."
+}

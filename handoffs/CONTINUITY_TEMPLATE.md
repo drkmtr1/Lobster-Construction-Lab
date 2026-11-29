@@ -22,6 +22,13 @@
 - Publication/rights and secret review; any missing artifacts:
 - Remote branch and baseline tag verification:
 
+## Knowledge lifecycle
+
+- Scoped discovery record and independently identified applicable sources:
+- Authoritative claim IDs, disposition updates and explicit corrections:
+- Final source references, generated index/catalog checks, context budgets and historical custody:
+- Unresolved coverage or missing required records:
+
 ## One next action
 
 State exactly the one next action in `STATE.md`.

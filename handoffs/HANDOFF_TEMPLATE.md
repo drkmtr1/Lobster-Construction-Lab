@@ -36,6 +36,13 @@
 - Changed algorithm, checker, pruning, symmetry, or assumptions:
 - Earlier baseline/failed evidence preserved at:
 
+## Knowledge lifecycle
+
+- Scoped discovery record and independently identified applicable sources:
+- Authoritative claim IDs, disposition updates and explicit corrections:
+- Final source references, generated index/catalog checks, context budgets and historical custody:
+- Unresolved coverage or missing required records:
+
 ## Scoped result and next action
 
 - Result and scope (not a universal claim unless actually proved):

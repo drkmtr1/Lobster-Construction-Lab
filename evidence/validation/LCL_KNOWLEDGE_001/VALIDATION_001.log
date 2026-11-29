@@ -1,0 +1,933 @@
+test_budget_reports_omission_without_prefix_truncation (test_research_context.ResearchContextTests.test_budget_reports_omission_without_prefix_truncation) ... ok
+test_compact_and_exact_task_lookup (test_research_context.ResearchContextTests.test_compact_and_exact_task_lookup) ... ok
+test_create_new_export (test_research_context.ResearchContextTests.test_create_new_export) ... ok
+test_direct_fallback_and_unknown_id (test_research_context.ResearchContextTests.test_direct_fallback_and_unknown_id) ... ok
+test_historical_view (test_research_context.ResearchContextTests.test_historical_view) ... ok
+test_index_portable_across_line_endings (test_research_context.ResearchContextTests.test_index_portable_across_line_endings) ... ok
+test_keyword_and_legacy_table_id (test_research_context.ResearchContextTests.test_keyword_and_legacy_table_id) ... ok
+test_missing_and_ambiguous_link_destinations (test_research_context.ResearchContextTests.test_missing_and_ambiguous_link_destinations) ... ok
+test_missing_and_malformed_index (test_research_context.ResearchContextTests.test_missing_and_malformed_index) ... ok
+test_missing_index_range_even_with_adjusted_count (test_research_context.ResearchContextTests.test_missing_index_range_even_with_adjusted_count) ... ok
+test_oversized_live_state_is_explicit (test_research_context.ResearchContextTests.test_oversized_live_state_is_explicit) ... ok
+test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) ... ok
+test_relocated_archive_uses_original_root_and_distinguishes_views (test_research_context.ResearchContextTests.test_relocated_archive_uses_original_root_and_distinguishes_views) ... ok
+test_stale_source_and_missing_expected_source (test_research_context.ResearchContextTests.test_stale_source_and_missing_expected_source) ... ok
+test_utf8_pipe_and_legacy_status_checkpoint (test_research_context.ResearchContextTests.test_utf8_pipe_and_legacy_status_checkpoint) ... ok
+test_deterministic_generation_and_index_check (test_knowledge.KnowledgeTests.test_deterministic_generation_and_index_check) ... ok
+test_disposition_in_same_ledger_ignores_metadata_self_mention (test_knowledge.KnowledgeTests.test_disposition_in_same_ledger_ignores_metadata_self_mention) ... ok
+test_duplicate_claim_and_malformed_record (test_knowledge.KnowledgeTests.test_duplicate_claim_and_malformed_record) ... ok
+test_generated_integrity_with_surviving_matches (test_knowledge.KnowledgeTests.test_generated_integrity_with_surviving_matches) ... ok
+test_live_registration_and_facets_without_generated_edits (test_knowledge.KnowledgeTests.test_live_registration_and_facets_without_generated_edits) ... ok
+test_missing_and_ambiguous_source_locator (test_knowledge.KnowledgeTests.test_missing_and_ambiguous_source_locator) ... ok
+test_output_budgets_paging_ties_and_exclusive_export (test_knowledge.KnowledgeTests.test_output_budgets_paging_ties_and_exclusive_export) ... ok
+test_pending_acceptance_and_explicit_supersession (test_knowledge.KnowledgeTests.test_pending_acceptance_and_explicit_supersession) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 3.873s
+
+OK
+{
+  "tests": {
+    "run": 23,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "custody": {
+    "research/FINDINGS.md": {
+      "bytes": 300528,
+      "sha256": "0fd406927943f6b2e4673868f49592df0d937ebebb6f3fa7d804f5c93867201d",
+      "working_bytes_equal_git_blob": false
+    },
+    "research/FAILED_HYPOTHESES.md": {
+      "bytes": 137700,
+      "sha256": "13860fad1fe66f8a5facb222e1fdf4b7fe2a4a2b4f0b2565b759281cd1ec4cc2",
+      "working_bytes_equal_git_blob": false
+    },
+    "research/PROOF_OBLIGATIONS.md": {
+      "bytes": 181954,
+      "sha256": "e5bfeb12e2e0dd889daa8c5c3543e828d69a6c9bf1ffc20d8f08603eadf9ea66",
+      "working_bytes_equal_git_blob": false
+    },
+    "research/DECISIONS.md": {
+      "bytes": 320387,
+      "sha256": "496dcca8aedce8fdab8e3db2082a4f7583d94e737e08d9dffdafa4ef43e7b9de",
+      "working_bytes_equal_git_blob": false
+    },
+    "evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md": {
+      "bytes": 198516,
+      "sha256": "38845e947807954e94d5e00424239317e95e62c3ad474bf4d5f46262c854aea2",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/LCL_CONTEXT_OPT_001/CORRECTIVE_001/AUDIT_001_FAILED_SOURCE.txt": {
+      "bytes": 10224,
+      "sha256": "577e3a3e58ccc97f566b9c482856ab9a962538ff6af41ebf800a49361eef6594",
+      "working_bytes_equal_git_blob": true
+    },
+    "lcl/verify.py": {
+      "bytes": 14075,
+      "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+      "working_bytes_equal_git_blob": true
+    },
+    "handoffs/CODEX-20261129-d250-independent-pair-pattern.md": {
+      "bytes": 5713,
+      "sha256": "8577cd4fe7b35d208ad6a68890a1389cd865e6cb9c67fa6f1550655468e7efe6",
+      "working_bytes_equal_git_blob": true
+    },
+    "docs/RESEARCH_RELIABILITY.md": {
+      "bytes": 6313,
+      "sha256": "ec67aaea5d3ce1ce9de3ae468a4446be276fed7a845d1de00ca5b7fa04a697d0",
+      "working_bytes_equal_git_blob": true
+    },
+    "research/RECURRING_DEFECTS.md": {
+      "bytes": 10839,
+      "sha256": "3386afa71678115bac46107f3a01d3cb5384345177fb40e0073d1bc73858a707",
+      "working_bytes_equal_git_blob": true
+    },
+    "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md": {
+      "bytes": 17645,
+      "sha256": "486779b2bb5764b708202919d4649acf9c2a14dca415d9b3485e9032ecb5013f",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/D249_ACCEPTANCE.json": {
+      "bytes": 722,
+      "sha256": "91d415773082ab4bf5ef46586ccf4419d3a652bfcb1f05ea322e234af3f9e953",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/fixed_inputs.py": {
+      "bytes": 11917,
+      "sha256": "de9d4bfcb557e5797f3f5fbe97bf851627cc6e1f57cc1dce6cd0b6936da33504",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/fixed_verify.py": {
+      "bytes": 21498,
+      "sha256": "ed27f0566592ded74adae26a0465304846a81a924bdc7adc9c43255a5e089d2d",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/TARGETS.json": {
+      "bytes": 5631,
+      "sha256": "b2fb14ddbb1a698f9bcbe9429e7020ee4b0ece718d2ba74babb9dc9619e1f2ca",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/ORIGINALS.json": {
+      "bytes": 23132,
+      "sha256": "7d95fd0dbd9ac0a8970c0c96964e2b4e5d4313b7d488eacc41ffb0a4a6c15e94",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/OPERANDS.json": {
+      "bytes": 27900,
+      "sha256": "cc43b4bd55ef0a31ac6d5a8f3d25f1ab76cf67636b6825943eebcb0bd4a21b14",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/VERIFICATION.json": {
+      "bytes": 308621,
+      "sha256": "ad4544e65af0b63067ac8da1ed7c2c3e0112bec8e128cf744caad5372504efe3",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json": {
+      "bytes": 10095,
+      "sha256": "413a49c8da522392985578267a1314168b83d92b71eb703292c30d3d8ad6fcae",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/OBSERVATIONS.json": {
+      "bytes": 3268,
+      "sha256": "3d9abc9a391d0d7e51af3a9c95548d188428fe6e7c611f10e1347c63646a194a",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/FIXED_001_REJECTED/TARGETS.json": {
+      "bytes": 5641,
+      "sha256": "550ee81133ad3a875741fcd777e1637d5598f16343e96b9ca2471c24ecfeda6b",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/FIXED_001_REJECTED/OBSERVATIONS.json": {
+      "bytes": 2272,
+      "sha256": "f2cafb08cb786f3143319fd3239334ed5af7b0c4afa72fa401c6d092b3b7bdcd",
+      "working_bytes_equal_git_blob": true
+    },
+    "evidence/validation/D250_PAIR_PATTERN/REVIEWS.md": {
+      "bytes": 6158,
+      "sha256": "cfb43021fa125f689257e0c17894efd7f19545672c49b41a88923ed9c6b4f76f",
+      "working_bytes_equal_git_blob": true
+    }
+  },
+  "retrieval": [
+    {
+      "question": "Q01",
+      "expected": [
+        "references/upstream/mdl/N226_R226_two_host_completion.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "references/upstream/mdl/N226_R226_two_host_completion.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-R226-FIXED-CORE",
+          "terms": 10,
+          "weight": 64
+        },
+        {
+          "id": "K-R232-RESERVED",
+          "terms": 4,
+          "weight": 19
+        },
+        {
+          "id": "K-D211-FOUR-HOST",
+          "terms": 4,
+          "weight": 14
+        },
+        {
+          "id": "K-B2-GENERAL",
+          "terms": 3,
+          "weight": 16
+        },
+        {
+          "id": "K-D247-SHARED",
+          "terms": 3,
+          "weight": 16
+        },
+        {
+          "id": "K-BS-C009-SUPPORT",
+          "terms": 3,
+          "weight": 8
+        },
+        {
+          "id": "K-D227-OUTER-ADDITION",
+          "terms": 3,
+          "weight": 7
+        },
+        {
+          "id": "K-D118-DISJOINT",
+          "terms": 2,
+          "weight": 16
+        }
+      ],
+      "legacy_display": {
+        "bytes": 622,
+        "characters": 622
+      },
+      "capability_display": {
+        "bytes": 3248,
+        "characters": 3232
+      }
+    },
+    {
+      "question": "Q02",
+      "expected": [
+        "references/upstream/mdl/N232_R232_joint_allocation.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "references/upstream/mdl/N232_R232_joint_allocation.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-R232-RESERVED",
+          "terms": 8,
+          "weight": 53
+        },
+        {
+          "id": "K-R226-FIXED-CORE",
+          "terms": 3,
+          "weight": 8
+        },
+        {
+          "id": "K-D118-DISJOINT",
+          "terms": 2,
+          "weight": 10
+        },
+        {
+          "id": "K-D218-RESERVED",
+          "terms": 2,
+          "weight": 10
+        },
+        {
+          "id": "K-D250-ADJACENT",
+          "terms": 2,
+          "weight": 8
+        },
+        {
+          "id": "K-N135-MIXED-LIST",
+          "terms": 2,
+          "weight": 8
+        },
+        {
+          "id": "K-D221-EVEN",
+          "terms": 2,
+          "weight": 3
+        },
+        {
+          "id": "K-R248-REFLECTION",
+          "terms": 1,
+          "weight": 12
+        }
+      ],
+      "legacy_display": {
+        "bytes": 616,
+        "characters": 616
+      },
+      "capability_display": {
+        "bytes": 3211,
+        "characters": 3195
+      }
+    },
+    {
+      "question": "Q03",
+      "expected": [
+        "references/upstream/mdl/N240_resource_algebra_counting.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "references/upstream/mdl/N240_resource_algebra_counting.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-N240-COUNTS",
+          "terms": 8,
+          "weight": 52
+        },
+        {
+          "id": "K-D118-DISJOINT",
+          "terms": 4,
+          "weight": 18
+        },
+        {
+          "id": "K-D214-ROOT-ZERO",
+          "terms": 4,
+          "weight": 16
+        },
+        {
+          "id": "K-D208-REVERSE",
+          "terms": 4,
+          "weight": 13
+        },
+        {
+          "id": "K-D221-EVEN",
+          "terms": 4,
+          "weight": 10
+        },
+        {
+          "id": "K-D229-BINARY",
+          "terms": 4,
+          "weight": 10
+        },
+        {
+          "id": "K-D237-PAIRED",
+          "terms": 3,
+          "weight": 24
+        },
+        {
+          "id": "K-N246-COUNT-CORRECTION",
+          "terms": 3,
+          "weight": 21
+        }
+      ],
+      "legacy_display": {
+        "bytes": 598,
+        "characters": 598
+      },
+      "capability_display": {
+        "bytes": 3172,
+        "characters": 3156
+      }
+    },
+    {
+      "question": "Q04",
+      "expected": [
+        "research/B2_NONADJACENT_SEED_P5.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/B2_NONADJACENT_SEED_P5.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-B2-PORT5",
+          "terms": 11,
+          "weight": 97
+        },
+        {
+          "id": "K-B2-GENERAL",
+          "terms": 6,
+          "weight": 26
+        },
+        {
+          "id": "K-D208-REVERSE",
+          "terms": 3,
+          "weight": 14
+        },
+        {
+          "id": "K-D209-FLANKS",
+          "terms": 3,
+          "weight": 10
+        },
+        {
+          "id": "K-BS-ENDPOINT-PATH",
+          "terms": 2,
+          "weight": 15
+        },
+        {
+          "id": "K-R241-RELATIONAL",
+          "terms": 2,
+          "weight": 15
+        },
+        {
+          "id": "K-R246-PORTS",
+          "terms": 2,
+          "weight": 10
+        },
+        {
+          "id": "K-D217-FOLDED",
+          "terms": 2,
+          "weight": 7
+        }
+      ],
+      "legacy_display": {
+        "bytes": 618,
+        "characters": 618
+      },
+      "capability_display": {
+        "bytes": 3065,
+        "characters": 3049
+      }
+    },
+    {
+      "question": "Q05",
+      "expected": [
+        "references/upstream/mdl/N246_reconstruction_and_count_correction.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "references/upstream/mdl/N246_reconstruction_and_count_correction.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-N246-COUNT-CORRECTION",
+          "terms": 11,
+          "weight": 89
+        },
+        {
+          "id": "K-B2-GENERAL",
+          "terms": 4,
+          "weight": 16
+        },
+        {
+          "id": "K-D250-ADJACENT",
+          "terms": 4,
+          "weight": 15
+        },
+        {
+          "id": "K-H010-PACKED",
+          "terms": 4,
+          "weight": 8
+        },
+        {
+          "id": "K-B2-PORT5",
+          "terms": 3,
+          "weight": 18
+        },
+        {
+          "id": "K-N240-COUNTS",
+          "terms": 3,
+          "weight": 18
+        },
+        {
+          "id": "K-D118-DISJOINT",
+          "terms": 3,
+          "weight": 10
+        },
+        {
+          "id": "K-D229-BINARY",
+          "terms": 3,
+          "weight": 6
+        }
+      ],
+      "legacy_display": {
+        "bytes": 613,
+        "characters": 613
+      },
+      "capability_display": {
+        "bytes": 3385,
+        "characters": 3369
+      }
+    },
+    {
+      "question": "Q06",
+      "expected": [
+        "references/upstream/bounded/research__COUNTEREXAMPLES.md.archive.md",
+        "references/upstream/bounded/research__pass_p005__PROVISIONAL_PREFIX_124.md.archive.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "references/upstream/bounded/research__COUNTEREXAMPLES.md.archive.md",
+        "references/upstream/bounded/research__pass_p005__PROVISIONAL_PREFIX_124.md.archive.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-BS-C009-SUPPORT",
+          "terms": 12,
+          "weight": 83
+        },
+        {
+          "id": "K-B2-GENERAL",
+          "terms": 4,
+          "weight": 13
+        },
+        {
+          "id": "K-H010-PACKED",
+          "terms": 4,
+          "weight": 11
+        },
+        {
+          "id": "K-D250-ADJACENT",
+          "terms": 4,
+          "weight": 10
+        },
+        {
+          "id": "K-N107-PAIRED",
+          "terms": 4,
+          "weight": 6
+        },
+        {
+          "id": "K-D214-ROOT-ZERO",
+          "terms": 3,
+          "weight": 14
+        },
+        {
+          "id": "K-B2-PORT5",
+          "terms": 3,
+          "weight": 13
+        },
+        {
+          "id": "K-D078-LIST",
+          "terms": 3,
+          "weight": 9
+        }
+      ],
+      "legacy_display": {
+        "bytes": 620,
+        "characters": 620
+      },
+      "capability_display": {
+        "bytes": 3276,
+        "characters": 3260
+      }
+    },
+    {
+      "question": "Q07",
+      "expected": [
+        "research/ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-D118-DISJOINT",
+          "terms": 13,
+          "weight": 86
+        },
+        {
+          "id": "K-R232-RESERVED",
+          "terms": 6,
+          "weight": 22
+        },
+        {
+          "id": "K-R226-FIXED-CORE",
+          "terms": 4,
+          "weight": 21
+        },
+        {
+          "id": "K-BS-C009-SUPPORT",
+          "terms": 4,
+          "weight": 14
+        },
+        {
+          "id": "K-N121-ODD-LIST",
+          "terms": 4,
+          "weight": 12
+        },
+        {
+          "id": "K-D226-ANCHOR-BANK",
+          "terms": 3,
+          "weight": 12
+        },
+        {
+          "id": "K-D244-CAP",
+          "terms": 3,
+          "weight": 12
+        },
+        {
+          "id": "K-D247-SHARED",
+          "terms": 3,
+          "weight": 10
+        }
+      ],
+      "legacy_display": {
+        "bytes": 637,
+        "characters": 637
+      },
+      "capability_display": {
+        "bytes": 3368,
+        "characters": 3352
+      }
+    },
+    {
+      "question": "Q08",
+      "expected": [
+        "research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-D236-REDUCE",
+          "terms": 10,
+          "weight": 60
+        },
+        {
+          "id": "K-D229-BINARY",
+          "terms": 7,
+          "weight": 27
+        },
+        {
+          "id": "K-D242-COMPATIBLE",
+          "terms": 6,
+          "weight": 26
+        },
+        {
+          "id": "K-D246-BOUNDED",
+          "terms": 6,
+          "weight": 25
+        },
+        {
+          "id": "K-D248-UNIT-FREE",
+          "terms": 5,
+          "weight": 20
+        },
+        {
+          "id": "K-D250-HETEROGENEOUS-GAP",
+          "terms": 5,
+          "weight": 20
+        },
+        {
+          "id": "K-D244-CAP",
+          "terms": 4,
+          "weight": 33
+        },
+        {
+          "id": "K-D250-ADJACENT",
+          "terms": 4,
+          "weight": 18
+        }
+      ],
+      "legacy_display": {
+        "bytes": 633,
+        "characters": 633
+      },
+      "capability_display": {
+        "bytes": 3417,
+        "characters": 3401
+      }
+    },
+    {
+      "question": "Q09",
+      "expected": [
+        "research/D244_ARBITRARY_ODD_TERMINAL_CAP.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/D244_ARBITRARY_ODD_TERMINAL_CAP.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-D244-CAP",
+          "terms": 11,
+          "weight": 76
+        },
+        {
+          "id": "K-D243-NEUTRAL",
+          "terms": 7,
+          "weight": 37
+        },
+        {
+          "id": "K-D218-RESERVED",
+          "terms": 5,
+          "weight": 25
+        },
+        {
+          "id": "K-D241-MOVABLE",
+          "terms": 5,
+          "weight": 23
+        },
+        {
+          "id": "K-D242-COMPATIBLE",
+          "terms": 5,
+          "weight": 23
+        },
+        {
+          "id": "K-D221-EVEN",
+          "terms": 4,
+          "weight": 23
+        },
+        {
+          "id": "K-D248-UNIT-FREE",
+          "terms": 4,
+          "weight": 20
+        },
+        {
+          "id": "K-D236-REDUCE",
+          "terms": 4,
+          "weight": 16
+        }
+      ],
+      "legacy_display": {
+        "bytes": 622,
+        "characters": 622
+      },
+      "capability_display": {
+        "bytes": 3196,
+        "characters": 3180
+      }
+    },
+    {
+      "question": "Q10",
+      "expected": [
+        "research/D249_INDEPENDENT_ANCHOR_RELOCATION.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/D249_INDEPENDENT_ANCHOR_RELOCATION.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-D249-SHELL",
+          "terms": 11,
+          "weight": 72
+        },
+        {
+          "id": "K-D249-RIGID-LIMIT",
+          "terms": 10,
+          "weight": 69
+        },
+        {
+          "id": "K-D250-ADJACENT",
+          "terms": 5,
+          "weight": 22
+        },
+        {
+          "id": "K-D242-COMPATIBLE",
+          "terms": 4,
+          "weight": 16
+        },
+        {
+          "id": "K-D245-CLAMP",
+          "terms": 4,
+          "weight": 11
+        },
+        {
+          "id": "K-D246-BOUNDED",
+          "terms": 3,
+          "weight": 11
+        },
+        {
+          "id": "K-D226-ANCHOR-BANK",
+          "terms": 3,
+          "weight": 10
+        },
+        {
+          "id": "K-D236-OLD-CAP",
+          "terms": 3,
+          "weight": 9
+        }
+      ],
+      "legacy_display": {
+        "bytes": 631,
+        "characters": 631
+      },
+      "capability_display": {
+        "bytes": 3253,
+        "characters": 3237
+      }
+    },
+    {
+      "question": "Q11",
+      "expected": [
+        "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-D250-ADJACENT",
+          "terms": 11,
+          "weight": 69
+        },
+        {
+          "id": "K-D248-UNIT-FREE",
+          "terms": 6,
+          "weight": 36
+        },
+        {
+          "id": "K-D250-HETEROGENEOUS-GAP",
+          "terms": 6,
+          "weight": 20
+        },
+        {
+          "id": "K-D236-REDUCE",
+          "terms": 5,
+          "weight": 27
+        },
+        {
+          "id": "K-D232-CHAINS",
+          "terms": 5,
+          "weight": 13
+        },
+        {
+          "id": "K-D246-BOUNDED",
+          "terms": 4,
+          "weight": 30
+        },
+        {
+          "id": "K-D244-CAP",
+          "terms": 4,
+          "weight": 20
+        },
+        {
+          "id": "K-D218-RESERVED",
+          "terms": 4,
+          "weight": 16
+        }
+      ],
+      "legacy_display": {
+        "bytes": 612,
+        "characters": 612
+      },
+      "capability_display": {
+        "bytes": 3367,
+        "characters": 3351
+      }
+    },
+    {
+      "question": "Q12",
+      "expected": [
+        "research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md"
+      ],
+      "legacy_matched": [],
+      "new_matched": [
+        "research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md"
+      ],
+      "new_missing": [],
+      "ranked": [
+        {
+          "id": "K-D240-AFFINE",
+          "terms": 11,
+          "weight": 64
+        },
+        {
+          "id": "K-D207-ORDINARY-GAP",
+          "terms": 3,
+          "weight": 10
+        },
+        {
+          "id": "K-D078-LIST",
+          "terms": 3,
+          "weight": 8
+        },
+        {
+          "id": "K-D236-OLD-CAP",
+          "terms": 2,
+          "weight": 19
+        },
+        {
+          "id": "K-D222-ODD",
+          "terms": 2,
+          "weight": 13
+        },
+        {
+          "id": "K-BS-C009-SUPPORT",
+          "terms": 2,
+          "weight": 9
+        },
+        {
+          "id": "K-D208-REVERSE",
+          "terms": 2,
+          "weight": 9
+        },
+        {
+          "id": "K-D243-NEUTRAL",
+          "terms": 2,
+          "weight": 9
+        }
+      ],
+      "legacy_display": {
+        "bytes": 617,
+        "characters": 617
+      },
+      "capability_display": {
+        "bytes": 3216,
+        "characters": 3200
+      }
+    }
+  ],
+  "coverage": {
+    "groups": 59,
+    "bound_sources": 71
+  },
+  "views": {
+    "live_state_raw": {
+      "bytes": 4925,
+      "characters": 4898
+    },
+    "routine": {
+      "bytes": 5076,
+      "characters": 5049
+    },
+    "full": {
+      "bytes": 1143331,
+      "characters": 1138566
+    },
+    "overview_direct": {
+      "bytes": 749,
+      "characters": 749
+    },
+    "example_claim_direct": {
+      "bytes": 2015,
+      "characters": 2005
+    }
+  },
+  "views_before": {
+    "live_state_git_blob": {
+      "bytes": 4647,
+      "characters": 4622
+    },
+    "routine": {
+      "bytes": 4799,
+      "characters": 4774
+    }
+  },
+  "tracked_git_paths": 10052,
+  "meters": {
+    "python_cpu_seconds": 30.3125,
+    "worker_wall_seconds": 33.44741690001683,
+    "cumulative_read_bytes": 108212807,
+    "repository_file_read_paths": 596,
+    "boundary": "Python Path reads and captured subprocess streams; caller and Git child CPU reserved separately."
+  }
+}

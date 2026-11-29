@@ -1,0 +1,239 @@
+{
+  "task": "LCL-KNOWLEDGE-001",
+  "verified_parent": "c2e418c998f2649a5332179b0d8157cd98466951",
+  "checkpoint_source": "Commit containing the handoff and this record, resolved and remotely checked after commit.",
+  "protected_paths_unchanged": [
+    "lcl/verify.py",
+    "research/FINDINGS.md",
+    "research/FAILED_HYPOTHESES.md",
+    "research/PROOF_OBLIGATIONS.md",
+    "research/DECISIONS.md",
+    "research/RECURRING_DEFECTS.md",
+    "docs/RESEARCH_RELIABILITY.md",
+    "evidence/validation/LCL_CONTEXT_OPT_001",
+    "evidence/validation/D250_PAIR_PATTERN",
+    "references",
+    "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md",
+    "handoffs/CODEX-20261129-d250-independent-pair-pattern.md"
+  ],
+  "protected_local_and_remote_main": {
+    "Bounded": "e48b94eec4091b4fe189e325cab2eda464409943",
+    "MDL": "858a8c1fcfda87ba40bb1adee498a6131504a803"
+  },
+  "baseline_local_and_remote": {
+    "peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "tag": "lcl-v0.1.0-baseline",
+    "object": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d"
+  },
+  "execution_notes": "The first local closeout snapshot stopped before publication because the restricted Git child could not access the sibling MDL checkout: fatal: cannot change to ..\\Math_Discovery_Lab: Permission denied. The permitted read-only Git verification then checked both local and remote refs. No application change or validation rerun was needed.",
+  "checked_local_markdown_links": [
+    "STATE.md -> evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json",
+    "STATE.md -> handoffs/CODEX-20261129-d250-independent-pair-pattern.md",
+    "STATE.md -> evidence/validation/LCL_KNOWLEDGE_001/CONTEXT_ACCEPTANCE.json",
+    "STATE.md -> handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md",
+    "STATE.md -> handoffs/CODEX-20261129-lcl-context-opt-001.md",
+    "STATE.md -> handoffs/CODEX-20261129-lcl-knowledge-001.md",
+    "STATE.md -> docs/KNOWLEDGE_PROTOCOL.md",
+    "STATE.md -> docs/RESEARCH_RELIABILITY.md",
+    "STATE.md -> AGENTS.md",
+    "STATE.md -> docs/REPOSITORY_CONTINUITY.md",
+    "STATE.md -> references/PROVENANCE.json",
+    "STATE.md -> research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md",
+    "STATE.md -> evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json",
+    "STATE.md -> research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md",
+    "STATE.md -> research/D244_ARBITRARY_ODD_TERMINAL_CAP.md",
+    "STATE.md -> research/PROOF_OBLIGATIONS.md",
+    "STATE.md -> research/FAILED_HYPOTHESES.md",
+    "STATE.md -> docs/CONTEXT_PROTOCOL.md",
+    "STATE.md -> evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md",
+    "STATE.md -> evidence/validation/LCL_CONTEXT_OPT_001/BASELINE.json",
+    "STATE.md -> research/FINDINGS.md",
+    "STATE.md -> research/FAILED_HYPOTHESES.md",
+    "STATE.md -> research/PROOF_OBLIGATIONS.md",
+    "STATE.md -> research/DECISIONS.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> CONTEXT_PROTOCOL.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> SOURCES.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> LOBSTER_LITERATURE_REGISTER.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> RESEARCH_RELIABILITY.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> ../STATE.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> ../research/FINDINGS.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> ../research/FAILED_HYPOTHESES.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> ../research/PROOF_OBLIGATIONS.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> ../research/DECISIONS.md",
+    "docs/KNOWLEDGE_PROTOCOL.md -> ../research/CAPABILITY_LEGACY.json",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../research/CAPABILITY_LEGACY.json",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/COVERAGE.md",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../docs/KNOWLEDGE_PROTOCOL.md",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/CLAUSE_RECONCILIATION.md",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/CLOSEOUT.json",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/SCOPE.json",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/VALIDATION_001.log",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/FINAL_CHECKS.json",
+    "handoffs/CODEX-20261129-lcl-knowledge-001.md -> ../evidence/validation/LCL_KNOWLEDGE_001/REVIEWS.md",
+    "evidence/validation/LCL_KNOWLEDGE_001/COVERAGE.md -> ../../../research/CAPABILITY_LEGACY.json",
+    "evidence/validation/LCL_KNOWLEDGE_001/COVERAGE.md -> ../../../docs/KNOWLEDGE_PROTOCOL.md",
+    "evidence/validation/LCL_KNOWLEDGE_001/COVERAGE.md -> ../../../research/D207_SUPPLIER_INVENTORY.md"
+  ],
+  "accounting": {
+    "distinct_repository_paths": 10067,
+    "cumulative_input_charged_bytes": 267134242,
+    "cpu_charged_seconds": 282.46875,
+    "executable_wall_charged_seconds": 774.3692661999722,
+    "pre_manifest_artifact_bytes": 1357316.0,
+    "artifact_ceiling_reservation_bytes": 100000,
+    "remaining_input_bytes": 32865758,
+    "remaining_cpu_seconds": 317.53125,
+    "remaining_wall_seconds": 1025.6307338000279,
+    "frozen_questions": 12,
+    "legacy_groups": 59,
+    "repairs": 0,
+    "reruns": 0
+  },
+  "artifact_identity_boundary": "Working raw bytes as measured, with expected filtered Git blob for each path. Git checkout newline policy can affect text working bytes. Historical evidence raw custody is in VALIDATION_001.log.",
+  "artifacts": [
+    {
+      "path": ".opencode/skills/lcl-bounded-research/SKILL.md",
+      "working_bytes": 1476,
+      "working_sha256": "fbabf36adf64fbe8a01065828bebfcb39e1f073cdeb54fdd1db4331040d4f231",
+      "filtered_git_blob": "ca8a1f588a229582b5635ee0bf1562c13e5e0827"
+    },
+    {
+      "path": ".opencode/skills/lcl-handoff/SKILL.md",
+      "working_bytes": 1384,
+      "working_sha256": "a03b3cd1cf39e4a3b95dd9ea88bad881d9ee7d79b8729564c7209f4bc4f8740b",
+      "filtered_git_blob": "3eba2fce0863082d30b9eee9bdb494bb8cb078ce"
+    },
+    {
+      "path": "AGENTS.md",
+      "working_bytes": 10022,
+      "working_sha256": "d894d3066ad5280c3cb361ff352bb32d35643d9dc93693d49cffcefa8a6d50b2",
+      "filtered_git_blob": "2c0c40d9641b918b98c341025bbfebbc0f3b7c08"
+    },
+    {
+      "path": "docs/CONTEXT_PROTOCOL.md",
+      "working_bytes": 6962,
+      "working_sha256": "bbb90beb8dea65a8d7964a366cd84d881a936a1e1d1180e90d9c1db98a9392b7",
+      "filtered_git_blob": "e14736dfd8b02e8f519bc7393907d844d1433ee0"
+    },
+    {
+      "path": "docs/KNOWLEDGE_PROTOCOL.md",
+      "working_bytes": 7809,
+      "working_sha256": "1b0b5fc664a1cd0a2d24f87d8175594b6473380bd03d2477ac2442d89b54edc9",
+      "filtered_git_blob": "f095b376a5b0d3b688f5d3efbdd4de8a86bb7cff"
+    },
+    {
+      "path": "docs/REPOSITORY_CONTINUITY.md",
+      "working_bytes": 5637,
+      "working_sha256": "3239566642e00621f1bbd09c6984878938593c06b06c604c37a6c9952fb1ba9f",
+      "filtered_git_blob": "81521903e8f73cf285cdb7d486ff04f0e54e4ee7"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/audit.py",
+      "working_bytes": 8501,
+      "working_sha256": "579f0f8453f81424c0ad0b1c644f88e41a6019e258cbdac146313195567fbda6",
+      "filtered_git_blob": "a5dbcaa5933181cfc6dd5322903af185e07e813e"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/CLAUSE_RECONCILIATION.md",
+      "working_bytes": 2262,
+      "working_sha256": "a05f6f45646bce4e74959342928bbaa8e83ae0a553f6a556f74ae08cb4072a9f",
+      "filtered_git_blob": "b78b8fb667bfab7ed651cd628348bd8ac8840422"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/COVERAGE.md",
+      "working_bytes": 1664,
+      "working_sha256": "a457a238219783689e70f61d5dc398321d07f7f1ef4509aedf85af5c59ead545",
+      "filtered_git_blob": "2b794a1cf14b0a0feaf8fcfe9f837d450c7125ff"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/FINAL_CHECKS.json",
+      "working_bytes": 2204,
+      "working_sha256": "481942b36b591923b43b163457bf6267207e9e9a57b355fd13ffb8ec6b4e76b5",
+      "filtered_git_blob": "c6f10a9e221f77c096aeebbe3388e8f30038a55c"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/QUESTIONS.json",
+      "working_bytes": 3123,
+      "working_sha256": "08f95d744be8c3af7c96e97a33095e096c69d88769e693602f7f0bd4f0a036fc",
+      "filtered_git_blob": "490a63ed47c26a30e4c51a45ca54ac78711de501"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/REVIEWS.md",
+      "working_bytes": 1830,
+      "working_sha256": "eaee9ad567d8a2eeb4bdcb29ab01d84c705bea59f2c6a6fe3d26eaddb12ed736",
+      "filtered_git_blob": "6375ce769f8ebd84c811c0318b38fe39dbdcf8aa"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/SCOPE.json",
+      "working_bytes": 2377,
+      "working_sha256": "b26e9c401b6dd620221239c42bbb08c6899796c41cdcce92f5312e98bfdbe17b",
+      "filtered_git_blob": "c3322a8e4821c9136983fa523ea7c1655ef6f11b"
+    },
+    {
+      "path": "evidence/validation/LCL_KNOWLEDGE_001/VALIDATION_001.log",
+      "working_bytes": 25744,
+      "working_sha256": "2a87c763bb2c1b81a2c06a764b3cfdd2ea44046cdf2a0d492df476e1cf7b1fe3",
+      "filtered_git_blob": "6a951326ae94b74a015c586ead0bf15a42861672"
+    },
+    {
+      "path": "handoffs/CODEX-20261129-lcl-knowledge-001.md",
+      "working_bytes": 4233,
+      "working_sha256": "1d83b35f0cb77076f0fb8ed63b3cf79ef65494836827813e531f451d916d0bb2",
+      "filtered_git_blob": "7c386ae7275fc5ad2d09b73b2ccd5a5ec1b0d7e3"
+    },
+    {
+      "path": "handoffs/CONTINUITY_TEMPLATE.md",
+      "working_bytes": 1483,
+      "working_sha256": "87fc2d97b52362ce3854bb79ade7a38fea73371228ace7612173d1d8ee8651ed",
+      "filtered_git_blob": "6a0483e31de72b873b6c6be88e83ec6d3a32e3b3"
+    },
+    {
+      "path": "handoffs/HANDOFF_TEMPLATE.md",
+      "working_bytes": 2167,
+      "working_sha256": "14de295a3cc25749c59f5a5710797d2a3464b4dc10a5c9eb1d8f77259f4e1042",
+      "filtered_git_blob": "2d1545e0c22b6bf8af15b21d796177c1b53cd3cf"
+    },
+    {
+      "path": "lcl/__main__.py",
+      "working_bytes": 13596,
+      "working_sha256": "e686114ee9f0729fff429dfc70a5caa35ab9e6ed90441b2da34abece67657cdb",
+      "filtered_git_blob": "d451fec69bc1e730ac1419872a86206b1988a041"
+    },
+    {
+      "path": "lcl/knowledge.py",
+      "working_bytes": 13141,
+      "working_sha256": "a3759f2c46be421b427da8a424d1e05edcdfda7d921e69ad353915d60fa0f887",
+      "filtered_git_blob": "f5b7d7cae5aae04b8762ca6a97ad90c83e8fb270"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "working_bytes": 113043,
+      "working_sha256": "f5207e7b514878a476de3199452f0a84426ad11d18a5b7a5010a346fbf58c6b9",
+      "filtered_git_blob": "bb79c6366127c08064ca549d7402e4fb1ff24108"
+    },
+    {
+      "path": "research/CAPABILITY_LEGACY.json",
+      "working_bytes": 82107,
+      "working_sha256": "f14dd4e15c643646ee34952bc76e266ef1f538adb50210cd92f27bb49e28437e",
+      "filtered_git_blob": "27e66b2b185e4aef0e84f103194b0098c4d6b277"
+    },
+    {
+      "path": "research/INDEX.json",
+      "working_bytes": 1033270,
+      "working_sha256": "86d3c0cc039a1c45ac28b510b5dea44d02794a1396e141787ecd275fcf1953ff",
+      "filtered_git_blob": "3a42bc00ea97f7470ed24c87594878594a7dfd76"
+    },
+    {
+      "path": "STATE.md",
+      "working_bytes": 4925,
+      "working_sha256": "ca12de28dddc86283ebf048438bc68a9aaafc3011f50761924b6c21cdf6d7481",
+      "filtered_git_blob": "823143300a9aab53b48837e040fc2701dde70846"
+    },
+    {
+      "path": "tests/test_knowledge.py",
+      "working_bytes": 8356,
+      "working_sha256": "f82b94f73008d2552b9af0ea3f2d2b0d81c45328241ed10115b4d6178ff74c5e",
+      "filtered_git_blob": "b17a7d41c37e803b8d9d42e25c6bf2cff133bc76"
+    }
+  ]
+}

@@ -84,7 +84,24 @@ def parser():
     q.add_argument("--source", action="store_true", help="Bypass the generated index and scan live sources")
     q.add_argument("--out")
     i = sub.add_parser("research-index", help="Generate the deterministic research navigation index")
-    i.add_argument("--out", required=True, help="Vacant destination for the generated JSON")
+    index_mode = i.add_mutually_exclusive_group(required=True)
+    index_mode.add_argument("--out", help="Vacant destination for the generated JSON")
+    index_mode.add_argument("--check", action="store_true", help="Compare the stored index with live sources")
+    catalog = sub.add_parser("research-catalog", help="Generate or check the source-derived capability catalog")
+    catalog_mode = catalog.add_mutually_exclusive_group(required=True)
+    catalog_mode.add_argument("--out", help="Vacant destination for the generated JSON")
+    catalog_mode.add_argument("--check", action="store_true")
+    capability = sub.add_parser("capabilities", help="Show capability overview or search mathematical properties")
+    capability.add_argument("terms", nargs="*")
+    for field in ("input", "output", "mechanism", "domain", "topology", "exclusion", "kind"):
+        capability.add_argument(f"--{field}", action="append", default=[])
+    capability.add_argument("--page", type=int, default=1)
+    capability.add_argument("--source", action="store_true")
+    capability.add_argument("--out")
+    exact = sub.add_parser("claim", help="Show one exact stable capability claim ID")
+    exact.add_argument("id")
+    exact.add_argument("--source", action="store_true")
+    exact.add_argument("--out")
     sub.add_parser("diagnostics", help="Run optional NetworkX/SymPy checks on a declared example")
     return p
 
@@ -173,8 +190,38 @@ def main(argv=None):
             emit_context(lookup(PROJECT, args.query, direct=args.source), args.out)
             return 0
         if args.command == "research-index":
-            from .research_context import index_document
-            emit_context(index_document(PROJECT), args.out)
+            from .research_context import INDEX, index_document, read_text
+            document = index_document(PROJECT)
+            if args.check:
+                if read_text(PROJECT / INDEX) != document:
+                    raise ValueError("research index stale or inconsistent; regenerate from sources")
+                emit_context("Research index matches its sources.\n")
+            else:
+                emit_context(document, args.out)
+            return 0
+        if args.command == "research-catalog":
+            from .knowledge import build_catalog, encode, load_catalog
+            if args.check:
+                _, note = load_catalog(PROJECT)
+                if note:
+                    raise ValueError(note)
+                emit_context("Capability catalog matches its sources.\n")
+            else:
+                emit_context(encode(build_catalog(PROJECT)), args.out)
+            return 0
+        if args.command in ("capabilities", "claim"):
+            from .knowledge import KINDS, SEARCH_FIELDS, claim, load_catalog, overview, search
+            catalog, note = load_catalog(PROJECT, direct=args.source)
+            if args.command == "claim":
+                result = claim(catalog, note, args.id)
+            else:
+                facets = {key: getattr(args, key) for key in (*SEARCH_FIELDS, "kind")}
+                if any(kind not in KINDS for kind in args.kind):
+                    raise ValueError("unknown capability kind; use capabilities for allowed values")
+                result = (search(catalog, note, args.terms, facets, args.page)
+                          if args.terms or any(facets.values()) or args.page != 1
+                          else overview(catalog, note))
+            emit_context(result, args.out)
             return 0
         if args.command == "diagnostics":
             emit({"graph": networkx_diagnostics(graph_input(PROJECT / "examples" / "p4.json")),

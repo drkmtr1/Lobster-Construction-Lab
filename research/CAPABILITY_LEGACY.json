@@ -1,0 +1,2006 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "id": "K-R226-FIXED-CORE",
+      "investigations": [
+        "R226",
+        "N226"
+      ],
+      "kind": "exact-extractor",
+      "status": "conditional",
+      "title": "Two-host leaf completion on a fixed labeled core",
+      "aliases": [
+        "balanced difference components",
+        "reflected pair",
+        "midpoint singleton",
+        "switchable pairs"
+      ],
+      "mechanism": "Forced component orientations, whole reflected pairs and optional midpoint.",
+      "input": "Independently labeled connected core with distinct weights, two distinct physical hosts and unused X,D.",
+      "topology": "Pendant leaves at two actual existing vertices.",
+      "domain": "No unused label lacks an eligible difference. Components balance, and exact first-host totals are A0+2j+ε with 0≤j≤c and optional midpoint ε. Zero quotas permitted.",
+      "ports": "Actual host labels, neither extreme nor alpha required.",
+      "resources": "Equal-sized label and difference sets consumed once by endpoint subtraction.",
+      "output": "Exact named leaf allocation at admitted host totals.",
+      "exclusion": "Supplies no core, palette partition or general joint batch feasibility.",
+      "primary": [
+        "references/upstream/mdl/N226_R226_two_host_completion.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [R226 revision 2]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": [
+        "docs/SOURCES.md::| U04 |"
+      ]
+    },
+    {
+      "id": "K-R232-RESERVED",
+      "investigations": [
+        "R232",
+        "N232"
+      ],
+      "kind": "exact-extractor",
+      "status": "conditional",
+      "title": "Simultaneous reserved-palette allocation",
+      "aliases": [
+        "singleton forest",
+        "parity capacity",
+        "pair receipts",
+        "joint allocation"
+      ],
+      "mechanism": "Singleton orientation plus integral residual pair-capacity subset inequalities.",
+      "input": "Independently labeled core, disjoint partitions of both unused palettes into two-host batches, local balances and physical quotas.",
+      "topology": "Several two-host batches on named existing vertices.",
+      "domain": "Midpoint singleton multigraph is a forest. Pair receipts satisfy total and subset inequalities.",
+      "ports": "Actual paired hosts and exact quotas.",
+      "resources": "Both palettes partitioned in advance. Forest parity choices preserve residual capacity.",
+      "output": "Joint extraction without an independently successful quota split in every batch.",
+      "exclusion": "No general palette supplier, cyclic singleton assertion, or next-state supply.",
+      "primary": [
+        "references/upstream/mdl/N232_R232_joint_allocation.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [R232 §§1–12]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": [
+        "docs/SOURCES.md::| U05 |"
+      ]
+    },
+    {
+      "id": "K-N240-COUNTS",
+      "investigations": [
+        "N240"
+      ],
+      "kind": "formulation",
+      "status": "accepted",
+      "title": "Square-zero resource algebra for exact named graceful counts",
+      "aliases": [
+        "counting coefficient",
+        "nilpotent variables",
+        "joint labels and weights"
+      ],
+      "mechanism": "Square-zero label and difference variables enforce disjointness in full monomial products.",
+      "input": "Complete named original and all indexed role factors, including connectors.",
+      "topology": "Arbitrary named lobster section words and their connectors.",
+      "domain": "Exact named counting formulation. Substantial development unselected.",
+      "ports": "Actual prescribed spine connector incidences.",
+      "resources": "Surviving terms use full label and difference alphabets.",
+      "output": "Exact count of named graceful bijections.",
+      "exclusion": "No positivity theorem or recurrence compression. Separate projections can be full while joint product is zero.",
+      "primary": [
+        "references/upstream/mdl/N240_resource_algebra_counting.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [N240 closed disposition"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": [
+        "docs/SOURCES.md::| U07 |"
+      ]
+    },
+    {
+      "id": "K-N246-COUNT-CORRECTION",
+      "investigations": [
+        "R246",
+        "N246",
+        "N229"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Corrected named counts refute count monotonicity",
+      "aliases": [
+        "spider 2 2 1",
+        "path six",
+        "split merge count correction",
+        "corrected counts"
+      ],
+      "mechanism": "Independent named counts for the retained split/merge example.",
+      "input": "Exact six-vertex split spider and merged path.",
+      "topology": "Split spider with legs 2,2,1 versus six-vertex merged path.",
+      "domain": "Corrected counts 16 versus 24 without quotient.",
+      "ports": "Actual split/merge attachments of the example.",
+      "resources": "Both exact alphabets checked as named labelings.",
+      "output": "Counterexample to count monotonicity under the stated split/merge comparison.",
+      "exclusion": "Old counts withdrawn. Positivity and structural reduction remain separate.",
+      "primary": [
+        "references/upstream/mdl/N246_reconstruction_and_count_correction.md"
+      ],
+      "disposition": [
+        "research/FAILED_HYPOTHESES.md::| F-COUNT"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-R241-RELATIONAL",
+      "investigations": [
+        "R241",
+        "N241"
+      ],
+      "kind": "continuation",
+      "status": "conditional",
+      "title": "Relational alpha gluing and exact connector singleton",
+      "aliases": [
+        "alpha ports",
+        "disjoint gluing",
+        "offset equality"
+      ],
+      "mechanism": "Translate disjoint alpha classes and separate two weight bands with the connector singleton.",
+      "input": "Two supplied alpha states with compatible actual ports.",
+      "topology": "Disjoint blocks joined by one actual edge.",
+      "domain": "Gap weight n_A iff y_B=x_A in the stated convention.",
+      "ports": "Actual low/high ports and offsets.",
+      "resources": "Disjoint complete bands separated by a singleton gap.",
+      "output": "Finite exact gluing under the port equality.",
+      "exclusion": "No arbitrary boundary supply. D206 uses a shared receiver instead.",
+      "primary": [
+        "references/upstream/mdl/N241_relational_ports.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [R241 §§1–5]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-R246-PORTS",
+      "investigations": [
+        "R246",
+        "N246"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Relational alpha low-entrance port menu",
+      "aliases": [
+        "fixed direct leaf",
+        "variable low offset",
+        "high exit selection"
+      ],
+      "mechanism": "Variable low entrance and selectable high offset.",
+      "input": "Local factor with d direct leaves and two positive quotas h,q.",
+      "topology": "R241 local tree with a designated actual direct leaf.",
+      "domain": "d≥1 and h,q≥1; use exact minimum-quota compatibility at joins.",
+      "ports": "Actual direct-leaf entrance at x∈[1,d]; high offset in {h,q}.",
+      "resources": "Full alpha spectra and exact port-offset relation.",
+      "output": "Wider menu and exact compatibility within it.",
+      "exclusion": "No such d=0 entrance; changing the entrance name changes the actual incidence.",
+      "primary": [
+        "references/upstream/mdl/N246_reconstruction_and_count_correction.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [R246.1]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-R248-REFLECTION",
+      "investigations": [
+        "R248",
+        "N248"
+      ],
+      "kind": "reconstruction",
+      "status": "conditional",
+      "title": "Component-palette reflection of supplied ordinary originals",
+      "aliases": [
+        "palette involution",
+        "move whole branches",
+        "dependency closure"
+      ],
+      "mechanism": "Reflect whole unmarked dependency components of a palette-invariant union.",
+      "input": "Complete ordinary graceful labeling and retained connected core with singly attached components.",
+      "topology": "Ordinary trees; retained actual lobster spine is a special core.",
+      "domain": "Exact dependency components; blocked by missing reflected hosts or labels outside the union.",
+      "ports": "Actual reflected parent on the retained core.",
+      "resources": "Palette invariance and preserved internal absolute differences.",
+      "output": "Admitted reflected original and commuting involutive choices.",
+      "exclusion": "Changes parent incidences and needs independent source and actual-target reachability.",
+      "primary": [
+        "references/upstream/mdl/N248_component_palette_reflection.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [R248.1"
+      ],
+      "dependencies": [],
+      "compatibility": [
+        {
+          "mode": "analogy",
+          "target": "D217 named exterior restoration",
+          "basis": "Both move actual attachments; D217 fixes the labels and needs its own marked difference equality."
+        }
+      ],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-N107-PAIRED",
+      "investigations": [
+        "N107"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Even-multiplicity quota factors and paired depth palettes",
+      "aliases": [
+        "KRT pairing",
+        "residue permutations",
+        "two arm lobster"
+      ],
+      "mechanism": "Residue permutations give common depth spectra for matching-admitted profiles.",
+      "input": "Actual root and center quotas.",
+      "topology": "Independent height-two factors and exact paired two-arm composition.",
+      "domain": "r≥4, a≥2, total ar and even multiplicities of each non-a quota.",
+      "ports": "Root zero and children (a+1)i.",
+      "resources": "Root multiples and exact complement of terminal differences.",
+      "output": "Independent factors and corresponding paired composition.",
+      "exclusion": "No arbitrary unpaired gluing.",
+      "primary": [
+        "references/upstream/mdl/N107_retained_record.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [N107 §§3–5]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-N121-ODD-LIST",
+      "investigations": [
+        "N121"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Whole-list reflection transfer for odd terminal quotas",
+      "aliases": [
+        "height two",
+        "unequal means",
+        "rebuild spine"
+      ],
+      "mechanism": "Construct translated factors and jointly rebuild the whole spine ledger.",
+      "input": "Actual list of admitted height-two factors.",
+      "topology": "First odd child count and later even child counts along the actual spine.",
+      "domain": "All terminal quotas positive odd. First child count at least three and later at least two.",
+      "ports": "Root-zero local factor and translated spine roots in the list.",
+      "resources": "Disjoint joint terminal and connector difference bands.",
+      "output": "Complete admitted list with independently varying magnitudes.",
+      "exclusion": "No append-only boundary or preservation of preexisting factor labels.",
+      "primary": [
+        "references/upstream/mdl/N121_retained_record.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [N121 §§3–4]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-N135-MIXED-LIST",
+      "investigations": [
+        "N135",
+        "N141"
+      ],
+      "kind": "exact-extractor",
+      "status": "conditional",
+      "title": "Fixed binary-loop mixed-parity factor word",
+      "aliases": [
+        "three bit automaton",
+        "four departures",
+        "coverage classes"
+      ],
+      "mechanism": "Within-factor coverage and a binary recurrence with terminal exception.",
+      "input": "Supplied actual factor list in the fixed N135/N141 model.",
+      "topology": "First odd then later even height-two factor counts along the spine.",
+      "domain": "Positive quotas with exact N141 classes and separate unconditional N135 mixed domain.",
+      "ports": "Actual spine roots with N121/N125 shifts.",
+      "resources": "Parity closure, exact within-factor inventory and capacity t_i≥c_i+1.",
+      "output": "Constructive feasibility and extraction inside canonical model.",
+      "exclusion": "No arbitrary within-factor parity, zero entries or append-only extension.",
+      "primary": [
+        "references/upstream/mdl/N135_retained_record.md",
+        "references/upstream/mdl/N141_retained_record.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [N135 §§3–4]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-N145-MIRRORED",
+      "investigations": [
+        "N145"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Independent mirrored diameter-five factor pairs",
+      "aliases": [
+        "Hrnčiar Haviar",
+        "mirrored forest",
+        "connector holes"
+      ],
+      "mechanism": "Mirrored placements consume full forest labels and alternating connectors fill holes.",
+      "input": "Admitted named factors with paired spectrum and depth agreement; identical mates suffice.",
+      "topology": "Diameter-five factors with adjacent centers and no direct leaves there.",
+      "domain": "Exact branch counts and quota parities with optional admitted middle factor.",
+      "ports": "Both actual centers at local labels 1,n.",
+      "resources": "Complete mirrored forest spectra and connector holes.",
+      "output": "Graceful admitted paired factor list.",
+      "exclusion": "No arbitrary unpaired strings or automatic nonidentical compatibility.",
+      "primary": [
+        "references/upstream/mdl/N145_retained_record.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [N145 HH inputs"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-BS-C009-SUPPORT",
+      "investigations": [
+        "C009",
+        "P005"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Individual difference support cannot jointly finish prefix 1 2 4",
+      "aliases": [
+        "through zero",
+        "prefix 1 2 4",
+        "local feasible global incompatible",
+        "C009"
+      ],
+      "mechanism": "Three largest differences demand three neighbors at zero.",
+      "input": "Fixed prefix (1,2,4) and exact registered residual incidence.",
+      "topology": "Attached one- and two-leaf branches and two-edge suffix of m=9 tree.",
+      "domain": "Only the registered fixed-prefix continuation.",
+      "ports": "Original degree-three site already has neighbor 4.",
+      "resources": "Weights 9,8,7 individually supported yet jointly incompatible.",
+      "output": "Fixed-prefix obstruction verified after the provisional P005 argument.",
+      "exclusion": "No unrestricted nongracefulness or impossibility for another prefix.",
+      "primary": [
+        "references/upstream/bounded/research__pass_p005__PROVISIONAL_PREFIX_124.md.archive.md"
+      ],
+      "disposition": [
+        "references/upstream/bounded/research__COUNTEREXAMPLES.md.archive.md::C009 (VERIFIED_REFUTATION"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-BS-ENDPOINT-PATH",
+      "investigations": [
+        "BOUNDED-ENDPOINT"
+      ],
+      "kind": "conditional-consumer",
+      "status": "conditional",
+      "title": "Adjacent-port caterpillar endpoint interval",
+      "aliases": [
+        "outside port",
+        "endpoint consumption",
+        "empty sections"
+      ],
+      "mechanism": "Consume far endpoint while maintaining adjacent exterior port.",
+      "input": "Unused interval [ℓ,r], weights [1,N] and actual port outside one end.",
+      "topology": "Actual terminal-free caterpillar suffix, including empty sections.",
+      "domain": "N=r−ℓ+1 and exact adjacent endpoint geometry.",
+      "ports": "Prescribed actual endpoint immediately outside the interval.",
+      "resources": "Far endpoint gives next largest exact difference N.",
+      "output": "Complete named suffix; root zero is an admitted starting state.",
+      "exclusion": "Nonadjacent ports need a separately proved consumer.",
+      "primary": [
+        "references/upstream/bounded/MATHEMATICS.md.archive.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [Caterpillar endpoint interval]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-H010-PACKED",
+      "investigations": [
+        "H010",
+        "L010"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Packed H010 prefix and caterpillar suffix",
+      "aliases": [
+        "reflected terminal intervals",
+        "positive quotas",
+        "direct leaves"
+      ],
+      "mechanism": "Packed interval reflection within each branch's actual terminal allocation.",
+      "input": "Named first root quotas, direct leaves and K-edge suffix parameters.",
+      "topology": "One positive section and a terminal-free suffix.",
+      "domain": "H010 Q≤K+2 and z≥max(0,K+2+Q−q_r−r); L010 has separate bound.",
+      "ports": "Root zero and actual next spine K+1.",
+      "resources": "Both residual alphabets [1,K].",
+      "output": "Independent prefix and adjacent-path completion.",
+      "exclusion": "Direct leaves must already be present. No arbitrary branched continuation.",
+      "primary": [
+        "references/upstream/bounded/research__verification__pilot_inputs__H010-proof.txt.archive.md",
+        "references/upstream/bounded/research__LEMMAS.md.archive.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [L010]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-B2-PORT5",
+      "investigations": [
+        "B2-NONADJACENT-SEED-P5-001",
+        "D020"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Unequal unpadded family from explicit nonadjacent port-five seed",
+      "aliases": [
+        "alpha seed",
+        "path tail",
+        "port five",
+        "unequal prefix"
+      ],
+      "mechanism": "Fixed eight-vertex alpha seed, high-side shift and nonadjacent path consumer.",
+      "input": "No solved full target; explicit supplied seed for q=1,r=2.",
+      "topology": "Two actual positive one-center sections followed by a path.",
+      "domain": "q=1,r=2,z0=z1=0 and K≥2. K=1 is a separate witness/interface.",
+      "ports": "Actual s:2=5 at seed and shifted nonadjacent output.",
+      "resources": "Both residual alphabets under the nonadjacent consumer contract.",
+      "output": "Graceful unpadded unequal family for admitted K.",
+      "exclusion": "First witness does not exhaust seed space or give arbitrary q,r.",
+      "primary": [
+        "research/B2_NONADJACENT_SEED_P5.md"
+      ],
+      "disposition": [
+        "research/B2_NONADJACENT_SEED_P5.md::**Disposition:**"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-B2-GENERAL",
+      "investigations": [
+        "B2"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Independent unpadded two-center prefix families",
+      "aliases": [
+        "arbitrary unequal quotas",
+        "balanced B2",
+        "nonadjacent tail"
+      ],
+      "mechanism": "Explicit independent prefixes with balanced, K≥2 and singleton routes.",
+      "input": "Named q,r and suffix length K.",
+      "topology": "Two one-center positive sections and path without direct leaves.",
+      "domain": "q,r≥1 with K≥2 in nonadjacent theorem; separate K=1 and balanced proofs.",
+      "ports": "Adjacent or nonadjacent actual s:2 according to route.",
+      "resources": "High difference band and exact residual interval.",
+      "output": "Complete matching initial section and named path supply.",
+      "exclusion": "No arbitrary branched suffix.",
+      "primary": [
+        "research/B2_UNPADDED_ALL_QR.md",
+        "research/B2_BALANCED_SUPPLIER.md",
+        "research/B2_UNPADDED_K1.md"
+      ],
+      "disposition": [
+        "research/D207_SUPPLIER_INVENTORY.md::| [B2 balanced]"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D078-LIST",
+      "investigations": [
+        "D078"
+      ],
+      "kind": "continuation",
+      "status": "accepted",
+      "title": "S/M one-center words with relational alpha ports",
+      "aliases": [
+        "one center word",
+        "odd starter",
+        "zero direct leaf"
+      ],
+      "mechanism": "Independent S/M modules concatenate by R241 offset one.",
+      "input": "Actual one-center word with its source parity domain.",
+      "topology": "Consecutive one-center sections plus allowed trailing empty sections.",
+      "domain": "Positive general word; exact nonnegative subdomains; L=0 or L≥2.",
+      "ports": "Actual S center entrance and preserved final spine exit.",
+      "resources": "Full alpha bands at L=0; shifted residuals at L≥2.",
+      "output": "Admitted arbitrary order and length within one-center words.",
+      "exclusion": "L=1 fails this shifted interface; no arbitrary multiple-center word.",
+      "primary": [
+        "research/R241_PAIRED_BRANCHED_SPINE.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::| D078 |"
+      ],
+      "dependencies": [
+        "R241"
+      ],
+      "compatibility": [
+        {
+          "mode": "verified",
+          "target": "R241 relational gluing",
+          "basis": "Each admitted join satisfies exact offset-one equality."
+        }
+      ],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D118-DISJOINT",
+      "investigations": [
+        "D118"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Three left centers from independently disjoint two-host batches",
+      "aliases": [
+        "local feasibility global palette overlap",
+        "joint resource allocation",
+        "ordinary reconstruction",
+        "R226 batches"
+      ],
+      "mechanism": "Explicit named core followed by two disjoint two-host R226 reservations.",
+      "input": "Exact ordered quotas q,a and third quota two, independently supplied named core formula.",
+      "topology": "[[q,a,2],[2]] with three left centers and named right center.",
+      "domain": "Both q and a odd, q≥5 and a≥3, under exact fixed core and pins.",
+      "ports": "s:0=0, s:1=m=q+a+9, b:1:0=1.",
+      "resources": "Disjoint label and weight batches and exact integral local quotas.",
+      "output": "Ordinary graceful original with D112 premises.",
+      "exclusion": "Local feasibility can permit global palette overlap. No arbitrary R232 supplier.",
+      "primary": [
+        "research/ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::| D118 |"
+      ],
+      "dependencies": [
+        "R226"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D207-ORDINARY-GAP",
+      "investigations": [
+        "D207"
+      ],
+      "kind": "obligation",
+      "status": "deferred",
+      "title": "Compatible ordinary monotone continuation across D104 receiver",
+      "aliases": [
+        "pure translation obstruction",
+        "D206 repetition",
+        "supplier first"
+      ],
+      "mechanism": "Order-stable increasing embedding and extreme return are the exact proposed interface.",
+      "input": "Fixed D206 minimum-oriented repeated prefix and actual receiver (4,3),(2).",
+      "topology": "Named joint block after repeated ordinary boundaries.",
+      "domain": "Historical D207 proposal later revised to unresolved/deferred.",
+      "ports": "Actual shared spine vertex and required proper cut.",
+      "resources": "Both final alphabets and exact crossing cut.",
+      "output": "Independently supplied ordinary continuation remains the obligation in this scope.",
+      "exclusion": "Pure translation and fixed alpha entry restrictions do not settle all increasing embeddings.",
+      "primary": [
+        "research/D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D207 source-linked supplier",
+        "research/DECISIONS.md::## D207 Director acceptance"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D208-REVERSE",
+      "investigations": [
+        "D208"
+      ],
+      "kind": "continuation",
+      "status": "conditional",
+      "title": "Reverse-block ordinary composition",
+      "aliases": [
+        "zero exit",
+        "reverse alpha block",
+        "ordinary seed",
+        "shared receiver"
+      ],
+      "mechanism": "Invert local order and transform surviving weights by k+2−d.",
+      "input": "Supplied pendant-entry alpha block with actual zero exit and independently supplied ordinary extreme port.",
+      "topology": "Named reversed block and actual adjoining receiver.",
+      "domain": "D208 exact D207 and D117 repeated families and their size premises.",
+      "ports": "Actual reverse entry and old first receiver as exit.",
+      "resources": "Boundary k−A, local new-entry weight one, exact two old/new bands.",
+      "output": "Finite ordinary graceful reverse composition preserving actual branch names.",
+      "exclusion": "A compatible supplied local block and extreme port are prerequisites.",
+      "primary": [
+        "research/ORDINARY_SPINE_REVERSE_BLOCK_COMPOSITION.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D208 reverse-block"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D209-FLANKS",
+      "investigations": [
+        "D209"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Independent two-sided ordinary flank supply",
+      "aliases": [
+        "unequal flanks",
+        "adjacent top",
+        "near top residual path"
+      ],
+      "mechanism": "Opposite-extreme core and two-sided flank allocation.",
+      "input": "Independent central D105 or admitted D117 core.",
+      "topology": "Exact [p],[q,a],[b],[t] original.",
+      "domain": "All positive D105 flanks and the precise D117 subdomain. Equal s≥n is a retained boundary.",
+      "ports": "Opposite actual extreme attachment ports.",
+      "resources": "Exact original spine connectors and both resource partitions.",
+      "output": "Ordinary graceful two-sided family under the stated cases.",
+      "exclusion": "Equal small flanks require a separately proved subcase.",
+      "primary": [
+        "research/ORDINARY_SPINE_TWO_SIDED_ORDINARY_SUPPLIER.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D209 independent two-sided"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D211-FOUR-HOST",
+      "investigations": [
+        "D211"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Coordinated reflection for arbitrary positive flank pair",
+      "aliases": [
+        "withheld central pair",
+        "four hosts",
+        "equal flanks"
+      ],
+      "mechanism": "Joint invariant palette operation across two donor and recipient pairs.",
+      "input": "Prescribed named four-section original and independently supplied partial tree.",
+      "topology": "[[p],[q,a],[b],[t]], q,a,b even.",
+      "domain": "q≥6,a≥4,b≥2 and arbitrary positive p,t.",
+      "ports": "Named actual terminal hosts, both flanks included.",
+      "resources": "Exact reflected label and difference multisets, with special s=2 split pair.",
+      "output": "Ordinary graceful ordered family with independent positive flanks.",
+      "exclusion": "Odd central quota cases need other sources.",
+      "primary": [
+        "research/ORDINARY_SPINE_COORDINATED_FOUR_HOST_SUPPLIER.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D211 coordinated"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D212-SAFE-GAPS",
+      "investigations": [
+        "D212"
+      ],
+      "kind": "extension-supplier",
+      "status": "conditional",
+      "title": "Independent growth at matched safe cuts",
+      "aliases": [
+        "safe gap",
+        "host-span",
+        "cut coefficients",
+        "quota growth"
+      ],
+      "mechanism": "Match host constants and cut/rank coefficient sets for independent widths.",
+      "input": "Supplied named graceful labeling, safe cuts and distinct actual receiving hosts.",
+      "topology": "Multiple inserted terminal blocks in a supplied original.",
+      "domain": "Exact matched-placement criterion; outside insertion needs its own contract.",
+      "ports": "Actual receiving hosts and cut positions.",
+      "resources": "Both exact labels and weight gaps with common rank coefficients.",
+      "output": "Independent quota increases when the matched criterion holds.",
+      "exclusion": "Frozen B2/B3/B4 diagnostic independently remains incomplete, not a structural exclusion.",
+      "primary": [
+        "research/SIMULTANEOUS_SAFE_GAP_QUOTA_GROWTH.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D212 independent matched"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D214-ROOT-ZERO",
+      "investigations": [
+        "D214"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Root-zero ordinary cluster and exterior-shell reconstruction",
+      "aliases": [
+        "canonical amalgamation",
+        "Van Bussel",
+        "shared root",
+        "diameter four"
+      ],
+      "mechanism": "Amalgamate independent center-zero cluster and alpha shell at the same actual root.",
+      "input": "Independently supplied actual cluster and marked shell.",
+      "topology": "Exact [[p],[q1,...,qℓ],[1],[t]] four-section original.",
+      "domain": "All named quotas positive and ℓ≥3.",
+      "ports": "Shared actual vertex s:1 with root-zero cluster and shell boundary.",
+      "resources": "Cluster differences [1,n], shell [n+1,n+k].",
+      "output": "Ordinary named graceful original without changing spine incidences.",
+      "exclusion": "Supplier premises cannot be replaced by arbitrary isolated gracefulness.",
+      "primary": [
+        "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D214 root-zero"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": [
+        "docs/LOBSTER_LITERATURE_REGISTER.md"
+      ]
+    },
+    {
+      "id": "K-D215-SHELL",
+      "investigations": [
+        "D215"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Independent nonnegative alpha exterior shell",
+      "aliases": [
+        "zero exterior quota",
+        "direct leaves",
+        "center-zero attachment"
+      ],
+      "mechanism": "Construct a shared-root alpha shell for independently variable exterior magnitudes.",
+      "input": "Actual exterior counts p,b,t; separate center-zero cluster if amalgamating.",
+      "topology": "[[p],[],[b],[t]] shell and stated attached clusters.",
+      "domain": "Independent nonnegative p,b,t; direct leaves and empty central section allowed on stated routes.",
+      "ports": "s:1 at maximum lower label; common root for amalgamation.",
+      "resources": "Exact full shell spectra and D214 shared-root disjoint bands.",
+      "output": "Independent alpha shell and ordinary composites where cluster supply is proved.",
+      "exclusion": "Two positive central branches alone require separate supply; scoped B2 special control only.",
+      "primary": [
+        "research/INDEPENDENT_NONNEGATIVE_EXTERIOR_SHELL.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D215 independent nonnegative"
+      ],
+      "dependencies": [
+        "D214"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D216-POOLED",
+      "investigations": [
+        "D216"
+      ],
+      "kind": "reconstruction",
+      "status": "conditional",
+      "title": "Exact pooled-cluster branch reflection",
+      "aliases": [
+        "two interiors",
+        "pool reflection",
+        "complementary receiver sets"
+      ],
+      "mechanism": "Reflect whole branch union E using two invariant multisets P(E) and S(E△R).",
+      "input": "Supplied root-zero pool and fixed final actual receiver branches R.",
+      "topology": "Two interior groups and exact exterior shell.",
+      "domain": "Exact joint reflection criterion; equal-quota supply has separate domain.",
+      "ports": "Actual receiver attachments retained through named reconstruction.",
+      "resources": "Invariance under ρ(x)=N+δ−x in both required resources.",
+      "output": "Reconstruction iff both prescribed invariances hold.",
+      "exclusion": "Requires supplied pool and actual receiver effect; no arbitrary quota assertion.",
+      "primary": [
+        "research/JOINT_POOLED_CLUSTER_REFLECTION.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D216 exact pooled"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D217-FOLDED",
+      "investigations": [
+        "D217"
+      ],
+      "kind": "reconstruction",
+      "status": "conditional",
+      "title": "Marked diameter-five folded-source reconstruction",
+      "aliases": [
+        "two swapped differences",
+        "fixed-label restoration",
+        "exterior marks"
+      ],
+      "mechanism": "Move two exterior attachments inward and undo them iff changed difference multiset is preserved.",
+      "input": "Supplied graceful labeling of exact named folded target with compatible marks.",
+      "topology": "Four-section original with folded source diameter at most five.",
+      "domain": "Exact two-edge criterion and stated hand control/independent-growth subfamily.",
+      "ports": "Fixed physical marks determine restoration; no arbitrary alpha requirement.",
+      "resources": "Compare only two changed actual differences against unchanged complete spectrum.",
+      "output": "Exact named original and preserved full graceful spectrum.",
+      "exclusion": "Unmarked source existence gives no compatible marked labeling in general.",
+      "primary": [
+        "research/MARKED_DIAMETER_FIVE_EXTERIOR_RECONSTRUCTION.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D217 marked folded-source"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D218-RESERVED",
+      "investigations": [
+        "D218"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Reserved-mark transfer for mixed parity interior quotas",
+      "aliases": [
+        "single interval",
+        "two even slots",
+        "exterior exchange"
+      ],
+      "mechanism": "Reserve marks and move complementary branches using single-interval transfer.",
+      "input": "Actual quota list and four-section fold geometry.",
+      "topology": "Odd flanks, even left multiplicity and odd right multiplicity.",
+      "domain": "One even left quota and one or two even right quotas; others positive odd and ℓ+j≥7.",
+      "ports": "Actual exterior mark exchange (2,m−3), including physical reversal.",
+      "resources": "Exact terminal slots and both difference bands after folded moves.",
+      "output": "Ordinary marked supplier in exact mixed family.",
+      "exclusion": "No arbitrary within-side parity counts.",
+      "primary": [
+        "research/INDEPENDENT_RESERVED_MARK_TRANSFER_SUPPLIER.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D218 independent reserved-mark"
+      ],
+      "dependencies": [
+        "D217"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D221-EVEN",
+      "investigations": [
+        "D221"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Independent all-even marked fold supply",
+      "aliases": [
+        "even interiors and flanks",
+        "flexible marks",
+        "fixed band seed"
+      ],
+      "mechanism": "Use flexible marks, shifted reserve and independent fixed-band growth in exact cases.",
+      "input": "Named independently positive even quotas throughout.",
+      "topology": "Four-section with even ℓ≥2 and odd j≥3, ℓ+j≥7.",
+      "domain": "All positive even quotas within registered geometry, including reversal.",
+      "ports": "Actual folded marks preserve literal exterior two-edge exchange.",
+      "resources": "Exact fixed-band residual allocation and complete endpoint spectrum.",
+      "output": "Ordinary graceful family throughout registered all-even domain.",
+      "exclusion": "No arbitrary zero or mixed parity from this result.",
+      "primary": [
+        "research/INDEPENDENT_ALL_EVEN_MARKED_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D221 independent all-even"
+      ],
+      "dependencies": [
+        "D217",
+        "D220"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D222-ODD",
+      "investigations": [
+        "D222"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Parity-compatible all-odd mark and selected branch growth",
+      "aliases": [
+        "matched double star",
+        "one branch zero",
+        "imbalance three"
+      ],
+      "mechanism": "Complementary bands and genuine matched lift give selected branch label zero.",
+      "input": "Actual registered odd four-section geometry and exact seed or matching.",
+      "topology": "Named odd interior/flank quotas in the exact selected subfamilies.",
+      "domain": "Single selected branch growth at all admitted multiplicities; extra h=5 named seed scope separate.",
+      "ports": "Actual zero branch on matched source, with physical reversal.",
+      "resources": "Exact complementary terminal slots and parity equation E≡C.",
+      "output": "Independent selected growth and distinct h=5 multi-host seed.",
+      "exclusion": "General multi-branch odd complement remains unresolved in this result.",
+      "primary": [
+        "research/PARITY_COMPATIBLE_ALL_ODD_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D222 parity-compatible"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D226-ANCHOR-BANK",
+      "investigations": [
+        "D226"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Movable anchor bank for independent many-host odd growth",
+      "aliases": [
+        "low three identity",
+        "high one reservoir",
+        "capacity guard"
+      ],
+      "mechanism": "Top identity block and two H1 installments supply individual offset growth.",
+      "input": "Lawful named pairing with actual L3 and H1 capacities.",
+      "topology": "Registered marked four-section fold h≥6, even ℓ and odd j.",
+      "domain": "Exact r+1≥K and s≥P+D; stronger uniform guards are sufficient.",
+      "ports": "Actual L3 and H1 recipients with literal exterior reconstruction.",
+      "resources": "Shared two-orientation growth and top identity retained.",
+      "output": "All independently requested odd quotas satisfying the stated guards.",
+      "exclusion": "Guard failure excludes this admission test only.",
+      "primary": [
+        "research/UNBOUNDED_MULTI_HOST_ANCHOR_BANK_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D226 movable anchor-bank"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D227-OUTER-ADDITION",
+      "investigations": [
+        "D227"
+      ],
+      "kind": "extension-supplier",
+      "status": "conditional",
+      "title": "Centered outer addition of independent paired packets",
+      "aliases": [
+        "capacity-free packets",
+        "common augmentation",
+        "block multiplication"
+      ],
+      "mechanism": "Shift supplied core to the center and place two exact auxiliary copies in outer bands.",
+      "input": "Independently supplied actual core and auxiliary allocations with required host equations.",
+      "topology": "Paired packet and marked fold geometries in the proof.",
+      "domain": "q to q+2b by outer addition, with separate indexed q to aq multiplication.",
+      "ports": "Applicable anchored roles retained or reinstalled as proved.",
+      "resources": "Disjoint centered and outer exact palettes, same/opposite track maps.",
+      "output": "Reusable homogeneous/binary extension domains plus exact pair-count checking.",
+      "exclusion": "Centered support and one duplicated packet do not capture all joint allocations.",
+      "primary": [
+        "research/INDEPENDENT_CAPACITY_FREE_PAIRED_PACKET_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D227 capacity-free"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D228-XX",
+      "investigations": [
+        "D228"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Repeated XX blocked on the four retained states",
+      "aliases": [
+        "binary repeated word",
+        "β state",
+        "size independent transition"
+      ],
+      "mechanism": "Signed row model forces every valid X departure to return β=1, with no departure from there.",
+      "input": "Exact four registered anchor states and X=(3,1,1,1;1,1,1,1).",
+      "topology": "Named size-independent four-pair packet transport.",
+      "domain": "XX impossible within that four-state subset.",
+      "ports": "Prescribed two returned anchors and shifted roles.",
+      "resources": "Exact input/weight vacancies and demands.",
+      "output": "Scoped two-step obstruction within retained transitions.",
+      "exclusion": "Other states and general marked supply not excluded.",
+      "primary": [
+        "research/FINITE_STATE_BINARY_MULTIPLICITY_GROWTH.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D228 size-independent"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D229-BINARY",
+      "investigations": [
+        "D229"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Compatible homogeneous-pair binary kernel and restoration",
+      "aliases": [
+        "binary quotas",
+        "returning S2",
+        "finite compatible core cap"
+      ],
+      "mechanism": "Finite independently verified core/cap keys plus homogeneous pair deletion and return.",
+      "input": "Named registered physical binary profile with its side geometry.",
+      "topology": "Four sections, h≥10, even ℓ≥2 and odd j≥3, ℓ+j=2h−3.",
+      "domain": "13632 covered count types for 10≤h≤13 and exact larger reduction.",
+      "ports": "Actual compatible S2 core and cap, with physical reversal.",
+      "resources": "416 audited core keys and 63 audited numerical cap keys; 16 cap keys used in 912 audited physical joins. Scoped X/S1 cap negative retained.",
+      "output": "Ordinary graceful supply throughout exact registered binary family.",
+      "exclusion": "No h<10 or arbitrary nonbinary coverage.",
+      "primary": [
+        "research/HOMOGENEOUS_PAIR_FINITE_KERNEL_SUPPLY.md",
+        "evidence/runs/d229-homogeneous-pair-finite-kernel-001/EXECUTION_REPORT.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D229 scientific execution"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D231-EQUAL-PAIRS",
+      "investigations": [
+        "D231"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "All four positive odd equal-within-pair returning quotas",
+      "aliases": [
+        "coordinate insertion",
+        "finite residual",
+        "returning S2 placement"
+      ],
+      "mechanism": "Sparse packet, independent aligned insertion and audited exact finite residual.",
+      "input": "Accepted exact S2 source and lift. Four equal-within-pair positive odd quotas.",
+      "topology": "Returning numerical four-pair packet.",
+      "domain": "Existential numerical placement for each unordered four-tuple.",
+      "ports": "Both exact S2 return anchors and lawful pair role placement.",
+      "resources": "29 finite audited aggregate positives plus 136 symbolic normalized positives and growth.",
+      "output": "Returning S2 packet supply in the exact equal-within-pair domain.",
+      "exclusion": "Broader physical, heterogeneous and independent cap claims need separate proof.",
+      "primary": [
+        "research/INDEPENDENT_COORDINATE_INSERTION_SUPPLIER.md",
+        "evidence/runs/d231-unequal-pair-return-kernel-001/EXECUTION_REPORT.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D231 complete finite-kernel"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D232-CHAINS",
+      "investigations": [
+        "D232"
+      ],
+      "kind": "extension-supplier",
+      "status": "conditional",
+      "title": "Independent host chains for heterogeneous physical pair return",
+      "aliases": [
+        "reservoir",
+        "signed displacements",
+        "disjoint chains",
+        "same-side restoration"
+      ],
+      "mechanism": "Independent chain insertion in unequal sparse S2 packet.",
+      "input": "Admitted reservoir quotas A,B and exact signed displacement sums R_L,R_H.",
+      "topology": "Returning S2 heterogeneous four-pair packet and exact physical restoration niches.",
+      "domain": "A≥9+2R_H, B≥3+2R_L, (A+B+6)/2≥12+R_L+R_H under exact construction.",
+      "ports": "Actual branches restored in whole same-side pairs at a lawful placement.",
+      "resources": "Disjoint chain reservations preserve exact named row inventories.",
+      "output": "Independent odd growth and conditional physical restoration before compatible binary cap.",
+      "exclusion": "The reservoir test is sufficient, without general heterogeneous universality.",
+      "primary": [
+        "research/INDEPENDENT_HOST_CHAIN_HETEROGENEOUS_PAIR_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D232 independent host chains"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D233-HISTORICAL",
+      "investigations": [
+        "D233"
+      ],
+      "kind": "finite-certificate",
+      "status": "incomplete",
+      "title": "Historical unit-partner one-shot finite packet evidence",
+      "aliases": [
+        "202 covered",
+        "CPU limited",
+        "46 unresolved"
+      ],
+      "mechanism": "Exact positive audit of the first placement for each covered key in the first rank round.",
+      "input": "Registered unit-partner targets and exact residual row model.",
+      "topology": "Four positive odd unit-partner pairs.",
+      "domain": "202 covered, 46 unresolved under the CPU stop; all 99 containing quota-three partner covered.",
+      "ports": "Named same-side placements in retained exact scopes.",
+      "resources": "Both inventories and independent endpoint audit for positives only.",
+      "output": "Finite positive evidence on exact covered cases.",
+      "exclusion": "No exhaustion classification; later mathematical discharge remains independent.",
+      "primary": [
+        "evidence/runs/d233-unit-partner-return-kernel-001/EXECUTION_REPORT.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D233 one-shot unit-partner"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D234-BAND",
+      "investigations": [
+        "D234"
+      ],
+      "kind": "formulation",
+      "status": "accepted",
+      "title": "Constructive finite-band feasibility and independent bridge growth",
+      "aliases": [
+        "semilinear",
+        "frontier automaton",
+        "signed bridge",
+        "exact arithmetic"
+      ],
+      "mechanism": "Bounded frontier paths give constructive arithmetic, with specific even-growth bridges.",
+      "input": "Exact S2 returning row demands, both palettes and marked source geometry.",
+      "topology": "Registered heterogeneous four-pair numerical placements.",
+      "domain": "Minimum-three small-spread theorem covers spread at most two; exact other subfamilies in proof.",
+      "ports": "Named slots and actual returned S2 anchors.",
+      "resources": "Exact per-frontier inventories and packet row counts.",
+      "output": "Decidable constructive predicate and independent increases for stated bases.",
+      "exclusion": "General min-one or arbitrary physical assembly needs separate theorem.",
+      "primary": [
+        "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D234 reduced padding"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D235-UNIT-PARTNER-CLOSURE",
+      "investigations": [
+        "D235",
+        "D233"
+      ],
+      "kind": "reconstruction",
+      "status": "accepted",
+      "title": "Unit-partner mathematical discharge and minimal padding",
+      "aliases": [
+        "singleton three exception",
+        "same side units",
+        "CCCC",
+        "binary remainder"
+      ],
+      "mechanism": "Symbolic CCCC completion plus earlier verified unit-partner families.",
+      "input": "Actual same-side unit partners and exact binary compatible remainder.",
+      "topology": "Four odd unit-partner pairs and stated physical padding family.",
+      "domain": "Every four-pair collection except singleton-three, at some placement/orientation.",
+      "ports": "Exact actual side identities and binary flanks for physical construction.",
+      "resources": "p=−M mod4 unit padding and h−M−p≥10 with exact side capacities.",
+      "output": "Returning S2 supply and minimal-padding named restoration.",
+      "exclusion": "Does not recast D233's earlier incomplete run or remove partner premises.",
+      "primary": [
+        "research/D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D235 mathematical discharge"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D235-RESIDUAL",
+      "investigations": [
+        "D235"
+      ],
+      "kind": "obligation",
+      "status": "deferred",
+      "title": "Six unresolved min-one growth-marked whole types",
+      "aliases": [
+        "shared node limit",
+        "91 of 97",
+        "BCEE BEEE CCCD CCEE CDEE CEEE"
+      ],
+      "mechanism": "Separate finite residual from constructive clamped supply and historical runs.",
+      "input": "Exact marked cut and packet demands on registered 30-key residual.",
+      "topology": "Normalized min-one heterogeneous four-pair packet types.",
+      "domain": "91 of 97 covered; six unresolved, strategically deferred.",
+      "ports": "Actual offset cut states and exact audited choices.",
+      "resources": "24 audited residual positives; no exclusion from caps or unvisited placements.",
+      "output": "Open feasibility of the six named types in their exact registered scope.",
+      "exclusion": "No exclusion and no need to resolve these for D236's selective removal theorem.",
+      "primary": [
+        "evidence/runs/d235-growth-marked-pair-kernel-002/EXECUTION_REPORT.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D235 V2 marked coverage"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D236-REDUCE",
+      "investigations": [
+        "D236"
+      ],
+      "kind": "reduction",
+      "status": "conditional",
+      "title": "Arbitrary odd physical reduction to a compatible kernel",
+      "aliases": [
+        "returning supplier for removable groups",
+        "same-side pairs",
+        "adjacent quota selection",
+        "named restoration"
+      ],
+      "mechanism": "Remove four actual lawful same-side pairs per step and restore via returning S2 packets.",
+      "input": "Exact four-section geometry, odd actual quotas, and independently compatible reduced remainder for reconstruction.",
+      "topology": "Even ℓ≥2, odd j≥3, ℓ+j=2h−3, positive odd interiors/flanks.",
+      "domain": "Reduces to h*=10..13; remove adjacent selected quotas under the stated cases.",
+      "ports": "Exact actual names and sides, both flanks, compatible S2 remainder retained.",
+      "resources": "D230 common growth and D235 91-type union avoid unresolved straddlers by selection.",
+      "output": "Exact bounded-multiplicity reduction, with ordinary reconstruction conditional on compatible supplied remainder.",
+      "exclusion": "General arbitrary odd compatible kernels remain open. Standard-cap exclusion is a separate claim.",
+      "primary": [
+        "research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D236 physical reductions"
+      ],
+      "dependencies": [
+        "D230",
+        "D234",
+        "D235"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D236-OLD-CAP",
+      "investigations": [
+        "D236"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Standard terminal cap cannot supply the exact large L1 unit-other profile",
+      "aliases": [
+        "standard cap obstruction",
+        "both anchor states",
+        "nonunit L1",
+        "seven unit demands"
+      ],
+      "mechanism": "Exact cap resource obstruction in the old D229 role geometry.",
+      "input": "Old standard cap in S1 or S2 with assigned L1 and seven other fresh unit demands.",
+      "topology": "Prescribed cap geometry, not an arbitrary terminal-cap interface.",
+      "domain": "L1 positive odd≥5 and all other fresh demands unit in the specified standard placement.",
+      "ports": "Actual old L1 role and anchor replacements.",
+      "resources": "Exact bounded resource sets for the old standard cap.",
+      "output": "Scoped architecture exclusion.",
+      "exclusion": "Does not exclude named ordinary targets or changed cap roles such as D241/D244.",
+      "primary": [
+        "research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D236 physical reductions"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D237-PAIRED",
+      "investigations": [
+        "D237"
+      ],
+      "kind": "reconstruction",
+      "status": "conditional",
+      "title": "Paired matching lift with odd-inventory closure",
+      "aliases": [
+        "odd inventory",
+        "auxiliary graceful tree",
+        "paired closure"
+      ],
+      "mechanism": "Lift the named auxiliary labels through genuine and sibling pairs, subject to exact odd inventory.",
+      "input": "Compatible auxiliary graceful labeling plus exact closure on actual paired original.",
+      "topology": "Registered paired-matching original and corresponding named auxiliary.",
+      "domain": "Exact paired closure equivalence and stated restricted suppliers.",
+      "ports": "Actual backbone and sibling parents retained by pair map.",
+      "resources": "Even differences from auxiliary edges; odd inventory must close exactly.",
+      "output": "Named ordinary graceful reconstruction in exact paired scope.",
+      "exclusion": "Ordinary gracefulness alone does not guarantee closure under this lift.",
+      "primary": [
+        "research/PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D236 verified supplement and D237"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D238-WITNESS",
+      "investigations": [
+        "D238"
+      ],
+      "kind": "finite-certificate",
+      "status": "accepted",
+      "title": "Exact 49-edge paired-closure positive witness",
+      "aliases": [
+        "first audited paired positive",
+        "two flank five",
+        "original and reversal"
+      ],
+      "mechanism": "Conditional paired auxiliary search supplied a verified first positive.",
+      "input": "Exact named registered 49-edge source and paired auxiliary.",
+      "topology": "One frozen original and its named reversal.",
+      "domain": "Single representative covered under accepted first-positive disposition.",
+      "ports": "Actual original/reversed labels and attachment identities.",
+      "resources": "122 checked endpoint differences and exact positive archive.",
+      "output": "Finite graceful paired positive at the recorded named original.",
+      "exclusion": "No enumeration claim or universal paired closure.",
+      "primary": [
+        "evidence/runs/d238-exact-paired-closure-001/PAIRED_WITNESS.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D238 first audited paired-positive"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D239-FLANK-FIVE",
+      "investigations": [
+        "D239"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Paired structural extensions with both flank quotas five",
+      "aliases": [
+        "zero hub",
+        "whole reflection pairs",
+        "fixed core scaling"
+      ],
+      "mechanism": "Transfer whole reflected pairs and use exact distinct scale families.",
+      "input": "Actual both-flank-five registered original in proved size/split subdomains.",
+      "topology": "Four-section paired original.",
+      "domain": "All h=10 splits; large h≥78 with ℓ≥4; exact narrower progressions in proof.",
+      "ports": "Actual paired auxiliary roles and reflected label assignments.",
+      "resources": "Odd-inventory closure checked within each constructed family.",
+      "output": "Ordinary supply for exact constructed union.",
+      "exclusion": "No inference for missing structural strata. D240 limits one proposed formula architecture.",
+      "primary": [
+        "research/D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D239 exact two-flank"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D240-AFFINE",
+      "investigations": [
+        "D240"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Order-stable constant-parity integer unit-step affine hub-zero obstruction",
+      "aliases": [
+        "affine model",
+        "both flank five",
+        "registered ray",
+        "paired obstruction"
+      ],
+      "mechanism": "Slope counts and odd-inventory grouped signed-cycle contradiction.",
+      "input": "Registered D239 auxiliary and proposed affine rules across the whole h=11+k ray.",
+      "topology": "T_k=[[5],[1,1],[1]^(17+2k),[5]], k≥0.",
+      "domain": "Fixed order and parity; three left attachments lie below the nonzero hub.",
+      "ports": "Physical odd-side hub zero in the prescribed model.",
+      "resources": "Exact spectrum slope and pendant-increment constraints.",
+      "output": "Excludes the single registered architecture for the entire ray.",
+      "exclusion": "No individual target or other affine/residue model excluded; D239 positives retained.",
+      "primary": [
+        "research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D240 unit-step affine"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D241-MOVABLE",
+      "investigations": [
+        "D241"
+      ],
+      "kind": "reconstruction",
+      "status": "accepted",
+      "title": "Movable exterior marks and independent odd flank growth",
+      "aliases": [
+        "movable mark",
+        "physical reversal",
+        "inherited right flank"
+      ],
+      "mechanism": "Move actual flanks to L3 and L_(h−1), then grow right cut and final left identity.",
+      "input": "Actual homogeneous positive odd interior quota q and compatible marked S2 operands.",
+      "topology": "Registered four-section geometry h≥10.",
+      "domain": "Independently odd p,t≥q; admitted D236 logs to homogeneous h*=10..13.",
+      "ports": "Shifted spine reserves and exact S2 anchors.",
+      "resources": "Named returning packets and final homogeneous cap.",
+      "output": "Ordinary homogeneous-interior supply and compatible named restoration.",
+      "exclusion": "Flank inequalities belong to this proof; later D243 removes them in its domain.",
+      "primary": [
+        "research/D241_MOVABLE_EXTERIOR_MARKS.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D241 movable exterior"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D242-COMPATIBLE",
+      "investigations": [
+        "D242"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Complete binary-interior movable compatible kernel",
+      "aliases": [
+        "core cap join",
+        "adjacent odd interiors",
+        "physical count types"
+      ],
+      "mechanism": "Independent cut-certified cores and pre-anchor caps compose with alternate marks.",
+      "input": "Registered binary interior profile and exact cap placement contract.",
+      "topology": "Reduced h=10..13 kernel; larger admitted groups restored before cap.",
+      "domain": "352 aggregate core and 16 cap keys; all 3408 registered physical count types.",
+      "ports": "Actual core right cut and final left identity growth.",
+      "resources": "Both return anchors, named pre-anchor cap and exact reconstructed spectra.",
+      "output": "Registered binary and common-adjacent-odd families under stated flank bounds.",
+      "exclusion": "Primary-only failures and caps are not exclusions; no arbitrary interior freedom.",
+      "primary": [
+        "research/D242_BINARY_INTERIOR_KERNEL_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D242 complete compatible"
+      ],
+      "dependencies": [
+        "D241"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D243-NEUTRAL",
+      "investigations": [
+        "D243"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "Exterior-neutral common augmentation and independent component growth",
+      "aliases": [
+        "zero exterior auxiliary",
+        "sandwich",
+        "two component menu"
+      ],
+      "mechanism": "Outer addition on exact zero-exterior core and terminal cap auxiliaries.",
+      "input": "Compatible supplied D242 core/cap pair and actual exterior cuts.",
+      "topology": "Registered four-section marked core/cap and exact component assignments.",
+      "domain": "Adjacent-odd interiors with independently arbitrary positive odd flanks; two-component menu has additional parity/eligibility tests.",
+      "ports": "Existing certified core cut preserved. L7/L8 replacement counts remain exact.",
+      "resources": "Four exact core auxiliaries and seven-row cap sandwich exhaust complements.",
+      "output": "Common shifts without raising exterior demands and stated independent component shifts.",
+      "exclusion": "No arbitrary unrelated interior magnitudes by a common shift.",
+      "primary": [
+        "research/D243_EXTERIOR_NEUTRAL_AUGMENTATION.md"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D243 exterior-neutral"
+      ],
+      "dependencies": [
+        "D242"
+      ],
+      "compatibility": [
+        {
+          "mode": "verified",
+          "target": "D242 core and cap",
+          "basis": "The explicit auxiliaries preserve the certified core cut and exact cap replacements."
+        }
+      ],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D244-CAP",
+      "investigations": [
+        "D244"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "Arbitrary odd terminal cap by finite normalization and sandwich",
+      "aliases": [
+        "seven odd cap interiors",
+        "exterior neutral",
+        "odd left even right",
+        "marked growth"
+      ],
+      "mechanism": "Normalize finite physical types, grow marked host quotas, apply neutral common augmentation.",
+      "input": "Supplied compatible S2 core and seven actual cap names in lawful side counts.",
+      "topology": "Terminal cap with odd left and even right multiplicity; physical reversal in complete joined theorem.",
+      "domain": "336 complete normalized physical types, 233 constructive and 103 audited marked; arbitrary positive odd interior magnitudes.",
+      "ports": "Cap chooses lawful actual H3 and same-side pairs; actual left flank grows independently.",
+      "resources": "Exact reflected pre-anchor palettes, preserved L7/L8 replacement identities.",
+      "output": "Independent compatible terminal cap supply on admissible S2 join.",
+      "exclusion": "Three numerical vectors capped/unclassified, without physical gaps. Cap placements are existential, not arbitrary imposed assignments.",
+      "primary": [
+        "research/D244_ARBITRARY_ODD_TERMINAL_CAP.md",
+        "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_CLOSEOUT.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::The Director accepts the complete 336-type physical cap result"
+      ],
+      "dependencies": [
+        "D243"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D245-PARTIAL",
+      "investigations": [
+        "D245"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "Adaptive h=10 core subset supply and guarded reservoir growth",
+      "aliases": [
+        "two reservoir",
+        "historical global coverage",
+        "adaptive subset"
+      ],
+      "mechanism": "D243 neutral auxiliaries, exact subset relation and guarded independent reservoir packets.",
+      "input": "Actual normalized core/free quotas and lawful named side selection with matched cap.",
+      "topology": "Movable g=6 core for h=10 original.",
+      "domain": "24,495 of 36,575 historical global types covered; larger sufficient H1≥25, L3≥39 within stated guards.",
+      "ports": "Both S2 anchors and permitted actual singles/placements.",
+      "resources": "Named two-reservoir budget and exact row inventories.",
+      "output": "Exact partial supply and sufficient dense-quota domain.",
+      "exclusion": "12,080 historical residual and 39 scoped marked exclusions, not recalculated by later theorem.",
+      "primary": [
+        "research/D245_ADAPTIVE_ARBITRARY_ODD_CORE.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D245 Director acceptance"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D245-CLAMP",
+      "investigations": [
+        "D245"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Extreme clamp-five marked architecture fails by six-row forcing",
+      "aliases": [
+        "clamp five",
+        "extreme gate",
+        "marked exclusion"
+      ],
+      "mechanism": "Incompatible forced rows in registered growth-mark architecture.",
+      "input": "Exact extreme normalized demands and mandated marks.",
+      "topology": "Registered D245 marked g=6 core search gate.",
+      "domain": "39 scoped marked-architecture exclusions, separate from partial coverage.",
+      "ports": "Actual mandated local marks and preserved anchors in that model.",
+      "resources": "Six-row forcing within registered exact constraints.",
+      "output": "Symbolic refusal of the extreme in the registered architecture.",
+      "exclusion": "Does not refute all realizations or guarded unbounded families.",
+      "primary": [
+        "research/D245_ADAPTIVE_ARBITRARY_ODD_CORE.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D245 marked stop"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D246-BOUNDED",
+      "investigations": [
+        "D246"
+      ],
+      "kind": "reduction",
+      "status": "accepted",
+      "title": "Arbitrary-odd h=10 reduction to bounded free pairs or large guarded reservoir",
+      "aliases": [
+        "width six",
+        "width twelve",
+        "odd L2 L5",
+        "free hosts at most 39"
+      ],
+      "mechanism": "Selective free augmentation and anchor reinstatement; lawful physical capacity split checks.",
+      "input": "Actual h=10 named profile and eligible side capacities; selected L2/L5 independent supplier has unit other hosts.",
+      "topology": "Movable g=6 with four compulsory singles and right exterior.",
+      "domain": "Bounded free ≤39 or covered large-free reservoir; L2/L5 unit-other independent domain separate.",
+      "ports": "Both exact S2 anchors, with actual core and cap slots.",
+      "resources": "D227 outer additions and exact closed-midpoint/insertions for L2,L5.",
+      "output": "Magnitude reduction and named returning supply for selected cases.",
+      "exclusion": "General heterogeneous bounded-free supply remains open; marked obstructions retain narrow scope.",
+      "primary": [
+        "research/D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D246 Director acceptance"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D247-SHARED",
+      "investigations": [
+        "D247"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "Shared H5 reservoir and complete selected three-variable supply",
+      "aliases": [
+        "reflected-output exchange",
+        "adjacent H5 absorption",
+        "closed midpoint",
+        "right singles"
+      ],
+      "mechanism": "Exchange disjoint reflected pairs in shared H5 gap or use exact calibrated alternatives.",
+      "input": "Supplied shared cut satisfying exact guard or separate midpoint construction.",
+      "topology": "Movable g=6 returning core.",
+      "domain": "Arbitrary positive odd L2,H5,L5 with other hosts unit, plus exact stated right-single and dominant-L2 domains.",
+      "ports": "Preserved actual S2 anchors and shared gap cut for applicable cases.",
+      "resources": "Exact two-half guard, both palettes and seven residual rays proved symbolically.",
+      "output": "Selected independent supply and constrained unit-free compulsory reduction.",
+      "exclusion": "Two-half guard is sufficient, not a general obstruction; generalized unit-free closed later.",
+      "primary": [
+        "research/D247_SHARED_HIGH_RESERVOIR.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D247 Director acceptance"
+      ],
+      "dependencies": [
+        "D246"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D248-UNIT-FREE",
+      "investigations": [
+        "D248"
+      ],
+      "kind": "standalone-supplier",
+      "status": "accepted",
+      "title": "Complete arbitrary-odd unit-free core with six unit free hosts",
+      "aliases": [
+        "odd adjacent reservoir",
+        "balanced displacement blocks",
+        "raw three-band"
+      ],
+      "mechanism": "Exact constructive arithmetic with tail, small maps and whole exterior rays.",
+      "input": "Actual five positive odd compulsory and exterior quotas and six unit free demands.",
+      "topology": "Movable g=6 returning core and actual compatible cap join.",
+      "domain": "All compulsory L2,H5,L6,L7,L5 demands in canonical right-single orientation.",
+      "ports": "Both S2 anchors and exact raw right-growth cuts in stated families.",
+      "resources": "733+240+101 arithmetic classes and 81 residual whole-type rays in canonical scope.",
+      "output": "Complete stated unit-free core and named partial physical extensions with D244.",
+      "exclusion": "No independent heterogeneous bounded-free result from this proof.",
+      "primary": [
+        "research/D248_COMPLETE_UNIT_FREE_CORE.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D248 Director acceptance"
+      ],
+      "dependencies": [
+        "D247",
+        "D244"
+      ],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D249-SHELL",
+      "investigations": [
+        "D249"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "Rigid anchor relocation shell and independent one-triple supply",
+      "aliases": [
+        "width-six all-host shell",
+        "binary masks",
+        "anchor relocation",
+        "common free shift"
+      ],
+      "mechanism": "Exact rigid shell row palettes plus alternate L3 single-triple corner and calibrated repairs.",
+      "input": "Supplied movable D248 g=6 core at F≥11 and actual S2 anchors.",
+      "topology": "Six free hosts at binary increments and stated repeat/alternate families.",
+      "domain": "Nine supplied masks incl zero, 28 rigid physical keys, six alternate one-triple keys, 34 combined then.",
+      "ports": "Retain actual compulsory roles and same L3/L4 anchor identities.",
+      "resources": "Width-six full shell and exact repeated augmentation; same-side whole pairs.",
+      "output": "Independent free-only augmentation and exact physical linkage in supplied domains.",
+      "exclusion": "55 rigid-mode exclusions remain scoped. Ten initially unresolved physical keys supplied later by D250.",
+      "primary": [
+        "research/D249_INDEPENDENT_ANCHOR_RELOCATION.md",
+        "research/D249_ONE_TRIPLE_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D249 Director acceptance"
+      ],
+      "dependencies": [
+        "D248"
+      ],
+      "compatibility": [
+        {
+          "mode": "verified",
+          "target": "D250 common free shift",
+          "basis": "The exact all-host shell repeats around a compatible g=6 core while retaining both actual anchors."
+        }
+      ],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D249-RIGID-LIMIT",
+      "investigations": [
+        "D249"
+      ],
+      "kind": "obstruction",
+      "status": "refuted",
+      "title": "Scoped exclusions of the rigid binary anchor relocation interface",
+      "aliases": [
+        "rigid shell binary classification",
+        "missing L4",
+        "small width collision",
+        "55 exclusions"
+      ],
+      "mechanism": "Exhaust exact tag inventories and use compulsory slot collisions in the rigid transport.",
+      "input": "Specific rigid shift/anchor relocation with binary increments.",
+      "topology": "Six free hosts across at most width six.",
+      "domain": "55 excluded ordered masks of 64 in this rigid mode.",
+      "ports": "Move only the two anchors; exact old rows translated as specified.",
+      "resources": "Exact tagged vacancies and required displacement or cross-track sum.",
+      "output": "Complete restricted rigid classification, alongside nine supplied masks.",
+      "exclusion": "Does not exclude other transports or any D250 physical type.",
+      "primary": [
+        "research/D249_INDEPENDENT_ANCHOR_RELOCATION.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D249 Director acceptance"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D250-ADJACENT",
+      "investigations": [
+        "D250"
+      ],
+      "kind": "extension-supplier",
+      "status": "accepted",
+      "title": "Complete common adjacent-odd free-pair supply with reserved-name restoration",
+      "aliases": [
+        "adjacent odd free-pair quotas",
+        "reserve six actual names",
+        "common alphabet",
+        "nine corner replacement",
+        "all 44 keys"
+      ],
+      "mechanism": "Nine-corner, closed-prefix and three-band repairs plus repeated D249 all-host shell.",
+      "input": "Actual eligible named free pairs, movable g=6 suppliers, arbitrary positive odd compulsory and exterior quotas.",
+      "topology": "h=10 kernel or h≥10 with h≡10 mod 4 under reserved-name removal.",
+      "domain": "Three same-side whole pairs in one common alphabet {2r+1,2r+3} and sum min(C_s,floor(B_s/2))≥3.",
+      "ports": "Canonical right-single orientation, actual S2 anchors and both actual named flanks.",
+      "resources": "Exact free-only +2 shifts; retain six names during D236 deletion and restore before cap.",
+      "output": "All 44 physical binary keys, their common shifts and exact named restoration.",
+      "exclusion": "No arbitrary heterogeneous bounded-free supply, other residues, or cases outside capacity premise.",
+      "primary": [
+        "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/DECISIONS.md::## D250 Director acceptance"
+      ],
+      "dependencies": [
+        "D249",
+        "D236",
+        "D244"
+      ],
+      "compatibility": [
+        {
+          "mode": "verified",
+          "target": "D244 terminal cap",
+          "basis": "After actual core selection the remaining names fit D244's lawful side counts and the two returned S2 anchors."
+        }
+      ],
+      "supersedes": [],
+      "navigation": []
+    },
+    {
+      "id": "K-D250-HETEROGENEOUS-GAP",
+      "investigations": [
+        "D250"
+      ],
+      "kind": "obligation",
+      "status": "open",
+      "title": "General heterogeneous bounded-free kernel supply",
+      "aliases": [
+        "outside one common alphabet",
+        "general bounded free",
+        "independent reduced kernel"
+      ],
+      "mechanism": "Exact named compatible core supply remains the missing input.",
+      "input": "Arbitrary actual bounded free quotas with compatible compulsory demands and cap geometry.",
+      "topology": "Movable g=6 or other reduced sizes as separate obligations.",
+      "domain": "Outside D250 common adjacent-odd premise and other separately proved source domains.",
+      "ports": "Actual names, both S2 anchors and correct cap roles must be preserved.",
+      "resources": "Needs compatible exact allocations rather than an isolated ordinary certificate.",
+      "output": "Open scope alongside D250's completed 44-key and common-shift relation.",
+      "exclusion": "Missing supplier does not refute ordinary gracefulness or authorize further investigation.",
+      "primary": [
+        "research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md"
+      ],
+      "disposition": [
+        "research/PROOF_OBLIGATIONS.md::## D250 adjacent-odd free-host obligation"
+      ],
+      "dependencies": [],
+      "compatibility": [],
+      "supersedes": [],
+      "navigation": []
+    }
+  ]
+}

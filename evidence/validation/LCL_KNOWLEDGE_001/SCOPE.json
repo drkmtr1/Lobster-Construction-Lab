@@ -1,0 +1,43 @@
+{
+  "task": "LCL-KNOWLEDGE-001",
+  "source_checkpoint": "c2e418c998f2649a5332179b0d8157cd98466951",
+  "scope": "One worker for existing context and new navigation fixture tests, 12 frozen retrieval queries, custody audit, generation and CLI checks. No scientific execution.",
+  "limits": {
+    "questions": 12,
+    "affected_reruns": 1,
+    "tracked_paths": 12000,
+    "input_bytes": 300000000,
+    "cpu_seconds": 600,
+    "new_tracked_bytes": 30000000,
+    "repairs": 1,
+    "groups": 64,
+    "executable_wall_seconds": 1800
+  },
+  "validation_limits": {
+    "metered_worker_input_bytes": 180000000,
+    "reserved_other_input_bytes": 115000000,
+    "reserved_other_cpu_seconds": 240,
+    "reserved_other_wall_seconds": 720,
+    "validation_command_timeout_seconds": 120
+  },
+  "accounting": "Path reads and captured subprocess streams are metered by the audit. Reserve balances for manual source inspection, Git child CPU and tree checks, review support, generation and publication. Existing separate acceptance operating measurement also charged.",
+  "runtime": {
+    "interpreter": ".venv/Scripts/python.exe",
+    "workers": 1,
+    "version": "CPython 3.13.17",
+    "sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+    "bytecode": "-B"
+  },
+  "frozen_input_sha256": {
+    "lcl/__main__.py": "e686114ee9f0729fff429dfc70a5caa35ab9e6ed90441b2da34abece67657cdb",
+    "lcl/knowledge.py": "a3759f2c46be421b427da8a424d1e05edcdfda7d921e69ad353915d60fa0f887",
+    "lcl/research_context.py": "5447f8f5500c83328062280a7b873b406a74d41cee6e8bba7d5ad94891fb5455",
+    "research/CAPABILITY_LEGACY.json": "f14dd4e15c643646ee34952bc76e266ef1f538adb50210cd92f27bb49e28437e",
+    "tests/test_knowledge.py": "f82b94f73008d2552b9af0ea3f2d2b0d81c45328241ed10115b4d6178ff74c5e",
+    "tests/test_research_context.py": "e06fdd291de50f26f9bf09fba14feb269d9579327c2c907a4cccae0c60d1e6a7",
+    "docs/KNOWLEDGE_PROTOCOL.md": "1b0b5fc664a1cd0a2d24f87d8175594b6473380bd03d2477ac2442d89b54edc9",
+    "STATE.md": "ca12de28dddc86283ebf048438bc68a9aaafc3011f50761924b6c21cdf6d7481",
+    "evidence/validation/LCL_KNOWLEDGE_001/QUESTIONS.json": "08f95d744be8c3af7c96e97a33095e096c69d88769e693602f7f0bd4f0a036fc",
+    "evidence/validation/LCL_KNOWLEDGE_001/audit.py": "579f0f8453f81424c0ad0b1c644f88e41a6019e258cbdac146313195567fbda6"
+  }
+}
