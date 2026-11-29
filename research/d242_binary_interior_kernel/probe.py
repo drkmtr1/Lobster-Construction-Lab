@@ -14,7 +14,6 @@ OPS = ROOT / "research/d242_binary_interior_kernel"
 CONFIG = json.loads((OPS / "binding.json").read_bytes())
 SCIENCE = CONFIG
 MANIFEST = json.loads((OPS / "source_manifest.json").read_bytes())
-FROZEN = json.loads((ROOT / "evidence/validation/D242_OPERATIONAL_QUALIFICATION_001/FROZEN_SOURCE.json").read_bytes())
 RUNTIME = json.loads((ROOT / SCIENCE["runtime"]).read_bytes())
 
 
@@ -35,8 +34,7 @@ def closure():
         assert len(locations) == 1
         assert tuple(map(Path, locations[0].submodule_search_locations)) == (ROOT / name,)
         assert locations[0].origin == (str(ROOT / "lcl/__init__.py") if name == "lcl" else None)
-    sources = sorted({p for p in MANIFEST["files"] if p.endswith(".py")}
-                     | {p for p in FROZEN["files"] if p.endswith(".py")})
+    sources = sorted(p for p in MANIFEST["files"] if p.endswith(".py"))
     stdlib = set()
     for relative in sources:
         source = ROOT / relative
@@ -79,7 +77,7 @@ def main():
     assert dll == Path(sys.base_prefix) / "python313.dll"
     artifacts = {"launcher": launcher, "base": base, "dll": dll, "venv_cfg": venv / "pyvenv.cfg"}
     assert {key: digest(path) for key, path in artifacts.items()} == RUNTIME["sha256"]
-    for relative, expected in (MANIFEST["files"] | FROZEN["files"]).items():
+    for relative, expected in MANIFEST["files"].items():
         assert digest(ROOT / relative) == expected, relative
     sources, startup, checks = closure()
     print(json.dumps({"python": sys.version, "artifacts": {k: str(v) for k, v in artifacts.items()},

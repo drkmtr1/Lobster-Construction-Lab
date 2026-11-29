@@ -1,0 +1,14 @@
+{
+  "attempt": "d242-known-qualification-001",
+  "preparation": "423207eca5e5004105fcd219662429532de1e791",
+  "status": "BLOCKED_PREBOOTSTRAP",
+  "invocation": "invoke.ps1 -Mode qualification",
+  "exit_code": 1,
+  "tool_wall_seconds": 4.3016273,
+  "program_output": "Traceback (most recent call last):\r\n  File \"<stdin>\", line 17, in <module>\r\n  File \"C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_abc.py\", line 625, in read_bytes\r\n    with self.open(mode='rb') as f:\r\n         ~~~~~~~~~^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py\", line 537, in open\r\n    return io.open(self, mode, buffering, encoding, errors, newline)\r\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nFileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\Will\\\\Projects\\\\Lobster_Construction_Lab\\\\evidence\\\\validation\\\\D242_OPERATIONAL_QUALIFICATION_001\\\\FROZEN_SOURCE.json'\r\nException: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d235_operations_v2\\admission.ps1:11\r\nLine |\r\n  11 |      if (!$Condition) { throw $Message }\r\n     |                         ~~~~~~~~~~~~~~\r\n     | Runtime and import closure probe\r\n",
+  "phase": "Runtime and import closure probe",
+  "scientific_releases": 0,
+  "observed_run_items": [],
+  "root_cause": "Obsolete D238-style separate freeze lookup in adapted probe, while D242 deliberately uses one combined source manifest.",
+  "recovery": "Remove only that duplicate registry assumption; preserve the source commit. Check complete related path and source-binding references, then rerun the workflow with fresh qualification identity."
+}
