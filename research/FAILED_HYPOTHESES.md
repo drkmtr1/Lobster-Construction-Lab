@@ -1050,3 +1050,7 @@ Retaining hubs (n,1) with the observed zero-parent direct/direct/direct/reflecte
 ## D240 exact D239 unit-step affine hypothesis
 
 A common order-stable integer affine hub-zero core with constant extra/parent parity, the registered fixed incidences and all three even-side attachments strictly below the nonzero hub cannot cover every \(k\ge0\). Both exact spectrum and actual closure are enforced. The initial signed slope constraints and subsequent cycles already force a collision. The historical D239 proposal is symbolically resolved and superseded with no implementation or execution. Other step sizes, residue-dependent constructions, other hubs and ordinary representations remain outside the exclusion. [Proof](D240_UNIT_STEP_AFFINE_OBSTRUCTION.md).
+
+## D241 control against necessity of the historical standard cap or paired affine route
+
+The exact D236 standard-cap exclusion remains valid under its original L1, state and quota premises. Its named 49-edge adverse comparison has a D241 ordinary positive through different exterior marks, with literal exchange 3↔40. The D240 restricted affine obstruction remains valid. Neither historical exclusion constrains every ordinary reconstruction. The D241 tests found no material defect in the Director's candidate within its registered domain. [Proof](D241_MOVABLE_EXTERIOR_MARKS.md) · [Named controls](../evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/HAND_CONTROLS.md).

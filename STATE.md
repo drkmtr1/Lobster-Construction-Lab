@@ -226,7 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-D241 symbolic challenge of movable exterior marks and independent arbitrary-odd flank supply.
+Director review of D241.
+
+## D241 current result
+
+**PROVED WITHIN REGISTERED SCOPES.** The alternate marks, independent S2 cores, full homogeneous-interior theorem and restoration through every admitted homogeneous-remainder D236 deletion log passed separate reviews. For h≥10 in the registered parity and split geometry, the flanks p,t are independently positive odd with p,t≥q for any positive odd common interior quota q. This supplies every ordinary D239 both-flank-five original. The paired and affine restrictions and the D236 standard-cap obstruction retain their exact scopes. General nonhomogeneous arbitrary-odd kernels remain open. No scientific execution, checker, hybrid preparation or successor. KEEP v17. [Proof](research/D241_MOVABLE_EXTERIOR_MARKS.md) · [Named controls](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/HAND_CONTROLS.md) · [Reviews](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/SEPARATE_REVIEWS.md) · [Handoff](handoffs/CODEX-20261128-d241-movable-exterior-marks.md)
 
 ## D240 Director-accepted result
 
