@@ -1,0 +1,40 @@
+{
+  "receipt": "runs/d254-donor-qualification-001-admission.json",
+  "receipt_sha256": "3ace8b100d4600cc0e6a4a36e35f897201094cf6f35c7889c3322932c30b54a6",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d254-donor-qualification-001-admission.json\"",
+    "3ace8b100d4600cc0e6a4a36e35f897201094cf6f35c7889c3322932c30b54a6",
+    "331312796"
+  ],
+  "start_utc": "2026-11-29T23:11:44.9641360+00:00",
+  "end_utc": "2026-11-29T23:11:45.8770569+00:00",
+  "start_tick": 331250796,
+  "absolute_stop_tick": 331312796,
+  "hard_deadline_tick": 331315796,
+  "foreground_seconds": 0.907,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.1875,
+  "observer_exit": 0,
+  "outer_monitor_cpu_seconds": 0.5,
+  "combined_cpu_seconds": 0.9375,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 32608,
+      "signaled": true,
+      "cpu_seconds": 0.015625
+    },
+    "worker": {
+      "pid": 26916,
+      "signaled": true,
+      "cpu_seconds": 0.234375
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "66dcde0f02ebdfccbadd40eedaf5da3ae22a89f94e73f7d995e569d05d7bbc82"
+}
