@@ -1,0 +1,74 @@
+{
+  "schema": "d250.fixed.observations.v1",
+  "scientific_releases": 0,
+  "records": [
+    {
+      "stage": "runtime",
+      "exit_code": 0,
+      "stdout": [
+        "Python 3.13.17"
+      ],
+      "caller_cpu": 0.0625,
+      "foreground_wall": 0.0786448
+    },
+    {
+      "stage": "parse",
+      "exit_code": 0,
+      "stdout": [],
+      "caller_cpu": 0.0625,
+      "foreground_wall": 0.2559124
+    },
+    {
+      "stage": "targets",
+      "exit_code": 0,
+      "stdout": [
+        "{\"bytes\": 5631, \"sha256\": \"b2fb14ddbb1a698f9bcbe9429e7020ee4b0ece718d2ba74babb9dc9619e1f2ca\", \"cases\": 65, \"events\": 176, \"cpu\": 0.015625, \"wall\": 0.002790900005493313}"
+      ],
+      "caller_cpu": 0.09375,
+      "foreground_wall": 0.2766966
+    },
+    {
+      "stage": "order-regression",
+      "exit_code": 0,
+      "stdout": [
+        "{\"rejected_old\": 74, \"accepted_replacement\": 70, \"checked_roster\": 65, \"worker_cpu\": 0.0625, \"worker_wall\": 0.0706658000126481}"
+      ],
+      "boundary": "Included in aggregate caller wall"
+    },
+    {
+      "stage": "freeze-originals",
+      "exit_code": 0,
+      "stdout": [
+        "{\"bytes\":23132,\"cases\":65,\"events\":24600,\"sha256\":\"7d95fd0dbd9ac0a8970c0c96964e2b4e5d4313b7d488eacc41ffb0a4a6c15e94\",\"worker_cpu\":0.078125,\"worker_wall\":0.0742346000042744}"
+      ],
+      "caller_cpu": 0.140625,
+      "foreground_wall": 0.3142577
+    },
+    {
+      "stage": "literal-operands",
+      "exit_code": 0,
+      "stdout": [
+        "{\"sources\": {\"evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/fixed_check.py\": \"e6119fdd55a09c8d11f4939827f9970748a39520581d8ae655cd64bf7d3423b9\", \"evidence/validation/D247_SHARED_HIGH_RESERVOIR/fixed_check.py\": \"77e96f481906236dc5cfa29ff2f64c6cf2b3c94a90a2bc45bc0e1635c1d53481\", \"evidence/validation/D248_BALANCED_RESERVOIR/fixed_check.py\": \"f948f86efea070eec199c0ee03b4d2cdb6f2de435e1be7ae8542aeded763576f\"}, \"route_counts\": {\"A\": 17, \"B\": 12, \"C\": 12, \"literal\": 24}}",
+        "{\"bytes\": 27900, \"sha256\": \"cc43b4bd55ef0a31ac6d5a8f3d25f1ab76cf67636b6825943eebcb0bd4a21b14\", \"cases\": 65, \"events\": 6666, \"cpu\": 0.046875, \"wall\": 0.051621199992951006}"
+      ],
+      "caller_cpu": 0.046875,
+      "foreground_wall": 0.2472894
+    },
+    {
+      "stage": "fixed-verification",
+      "exit_code": 0,
+      "stdout": [
+        "{\"bytes\":308621,\"cases\":65,\"differences\":14732,\"events\":158777,\"named_spectra\":260,\"protected_calls\":130,\"sha256\":\"ad4544e65af0b63067ac8da1ed7c2c3e0112bec8e128cf744caad5372504efe3\",\"worker_cpu\":0.21875,\"worker_wall\":0.24651770002674311}"
+      ],
+      "caller_cpu": 0.34375,
+      "foreground_wall": 0.4876598
+    }
+  ],
+  "runtime_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+  "venv_config_sha256": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b",
+  "preparer_sha256": "de9d4bfcb557e5797f3f5fbe97bf851627cc6e1f57cc1dce6cd0b6936da33504",
+  "verifier_sha256": "ed27f0566592ded74adae26a0465304846a81a924bdc7adc9c43255a5e089d2d",
+  "authoritative_worktree": "81b2810bca4852b97a04c9a7db5cd4a69b16c3eb",
+  "caller_cpu": 1.0,
+  "foreground_wall": 2.2053
+}

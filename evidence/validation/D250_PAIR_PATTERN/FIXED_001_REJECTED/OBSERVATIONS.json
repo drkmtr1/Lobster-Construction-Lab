@@ -1,0 +1,56 @@
+{
+  "schema": "d250.fixed.observations.v1",
+  "scientific_releases": 0,
+  "records": [
+    {
+      "stage": "runtime",
+      "exit_code": 0,
+      "stdout": [
+        "Python 3.13.17"
+      ],
+      "caller_cpu": 0.03125,
+      "foreground_wall": 0.1201631
+    },
+    {
+      "stage": "parse",
+      "exit_code": 0,
+      "stdout": [],
+      "caller_cpu": 0.015625,
+      "foreground_wall": 0.1973463
+    },
+    {
+      "stage": "targets",
+      "exit_code": 0,
+      "stdout": [
+        "{\"bytes\": 5641, \"sha256\": \"550ee81133ad3a875741fcd777e1637d5598f16343e96b9ca2471c24ecfeda6b\", \"cases\": 65, \"events\": 177, \"cpu\": 0.015625, \"wall\": 0.002354900003410876}"
+      ],
+      "caller_cpu": 0.09375,
+      "foreground_wall": 0.2647969
+    },
+    {
+      "stage": "freeze-originals",
+      "exit_code": 1,
+      "stdout": [
+        "Traceback (most recent call last):",
+        "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D250_PAIR_PATTERN\\fixed_verify.py\", line 489, in <module>",
+        "    main()",
+        "    ~~~~^^",
+        "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D250_PAIR_PATTERN\\fixed_verify.py\", line 481, in main",
+        "    result = freeze(args.targets, args.output)",
+        "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D250_PAIR_PATTERN\\fixed_verify.py\", line 151, in freeze",
+        "    comp, side, counts, shift = case_spec(case)",
+        "                                ~~~~~~~~~^^^^^^",
+        "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D250_PAIR_PATTERN\\fixed_verify.py\", line 137, in case_spec",
+        "    raise ValueError(\"frozen named order limit\")",
+        "ValueError: frozen named order limit"
+      ],
+      "caller_cpu": 0.125,
+      "foreground_wall": 0.3644694
+    }
+  ],
+  "runtime_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+  "venv_config_sha256": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b",
+  "authoritative_worktree": "81b2810bca4852b97a04c9a7db5cd4a69b16c3eb",
+  "caller_cpu": 0.421875,
+  "foreground_wall": 1.1099779
+}

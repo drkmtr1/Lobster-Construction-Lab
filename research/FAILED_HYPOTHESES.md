@@ -1086,3 +1086,7 @@ The original sufficient menu leaves 81 canonical positive-odd unit-free types. I
 ## D249 exact rigid relocation limits
 
 Width-one and width-two rigid relocation collide at the new L4 anchor. At higher widths the exceptional input forces an L4 row, and width three has no H4 row. Exact tagged arithmetic excludes the other 14 masks outside the positive table after these tests, for 55 rigid exclusions total. An all-three shell exists despite the distinct D246 width-six anchored-auxiliary obstruction. The complete one-triple supplier works outside this rigid interface. The ten keys outside the combined supply crosswalk have no feasibility classification here. [Proof](D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [One-triple supplement](D249_ONE_TRIPLE_SUPPLY.md).
+
+## D250 distinct supplier interfaces and fixed preparation refusal
+
+The 55 historical D249 rigid exclusions retain their registered transport scope. D250 supplies the ten missing physical keys by other exact transports. Those sources require the applicable nine corners, closed prefix or raw three-band identity, and calibrated bases address the remaining dispatch. The 74-vertex fixed control was correctly rejected before labeling against the fixed 72-vertex limit. The 70-vertex replacement tests the same two-copy shift under the order guard. No scientific failure, infeasibility or exhaustion was inferred. [Reviews and refusal](../evidence/validation/D250_PAIR_PATTERN/REVIEWS.md).

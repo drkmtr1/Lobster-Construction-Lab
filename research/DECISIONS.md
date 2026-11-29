@@ -1288,3 +1288,7 @@ Classify **PROVED — COMPLETE RIGID BINARY SHELL RELATION AND INDEPENDENT ONE-T
 ## D249 Director acceptance
 
 The Director accepts D249 at c97e514711daf3d7c55f1806e357b33d97540b57 within its exact proved and fixed-verification scopes. The new assignment uses Director instructions v22 and repository reliability v17. Historical metadata and dispositions retain their recorded scope. [Separate acceptance](../evidence/validation/D250_PAIR_PATTERN/D249_ACCEPTANCE.json).
+
+## D250 symbolic closure and fixed verification
+
+Classify **PROVED — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY** under active Director instructions v22 and research reliability v17. The calibrated exceptions were resolved by hand, so the gated hybrid branch was neither prepared nor released. Keep both fixed preparation dispositions and use the verified 65-case roster, unchanged checker, independent reviews and combined arithmetic crosswalk. Preserve historical v19/v21 metadata and older mathematical and scientific scopes. No successor. [Proof](D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md) · [Handoff](../handoffs/CODEX-20261129-d250-independent-pair-pattern.md).

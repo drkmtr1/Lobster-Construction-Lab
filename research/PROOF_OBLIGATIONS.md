@@ -1377,3 +1377,7 @@ Arbitrary positive odd compulsory core demands and right exterior are supplied w
 ## D249 residual binary free-host obligation
 
 The rigid binary shell relation is completely decided. With arbitrary actual compulsory singles and exterior, D249 supplies 34 of 44 physical binary free keys by combining rigid shells and an independent one-triple theorem. Eight total-two keys and two total-four keys remain outside this crosswalk. The binary-pair capacity condition alone would suffice under full binary free supply; the current theorem additionally requires a supplied key. General bounded-free supply, the remaining adaptive h=10 kernel obligation and the other kernel residues remain open. No D245 count is revised. [Proof](D249_INDEPENDENT_ANCHOR_RELOCATION.md) · [One-triple supplement](D249_ONE_TRIPLE_SUPPLY.md).
+
+## D250 adjacent-odd free-host obligation discharged
+
+With arbitrary positive odd compulsory and exterior demands and lawful actual sides, every three-free-pair profile in one common adjacent-odd alphabet is supplied. At h≡10 mod 4 the physical capacity criterion implies a compatible kernel by reserving eligible names through removal. General heterogeneous bounded-free supply beyond a common pair of adjacent odd values and cores of other reduced sizes remain separate. Preserve the older D245 and D249 crosswalks as originally observed, including their scoped exclusions, and retain the six deferred D235 types. [Proof](D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md).

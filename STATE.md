@@ -226,7 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Conduct the bounded D250 pair-pattern investigation under Director instructions v22.
+Director review of D250.
+
+## D250 result
+
+**PROVED — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY.** D250 supplies the three remaining pair patterns with arbitrary positive odd compulsory and exterior quotas at g=6. Together with D249, all 44 physical binary keys and every common shift {2r+1,2r+3} are supplied. Three actual same-side eligible pairs within the capacity bound suffice at h=10 and at h≡10 mod 4 by reserved-name D236 deletion and D244 cap reconstruction. General heterogeneous bounded-free supply and other residues remain open. The 65 named controls passed, including all ten formerly missing physical keys. The fixed preparation refusal is preserved. Zero scientific releases. Active Director v22 and repository reliability v17. [Proof](research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md) · [Crosswalk](evidence/validation/D250_PAIR_PATTERN/CROSSWALK.json) · [Reviews](evidence/validation/D250_PAIR_PATTERN/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d250-independent-pair-pattern.md)
 
 ## D249 result
 
