@@ -226,7 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-D242 independent compatible binary-interior kernel investigation.
+Director review of D242.
+
+## D242 current result
+
+**COMPLETE — FULL REGISTERED COMPATIBLE COVERAGE.** The bounded probe recovery qualified the actual runtime and supervision with separately reviewed normal, interrupted and known model fixtures. One scientific release covered all 352 core aggregates, 16 caps and 3,408 named physical keys, with zero unresolved or architecture excluded. The single run made 6,816 protected original/reversal checker calls, with independently verified endpoint spectra for originals, folds and both reversals. The complete relation proves unbounded registered binary interiors with independently arbitrary positive odd exteriors and the adjacent-odd extension to interiors in {q,q+2}, p,t≥q for odd q. Admitted D236 logs ending in these domains restore exactly. General arbitrary-odd kernel supply and six deferred D235 types retain their scopes. KEEP v17. [Proof](research/D242_BINARY_INTERIOR_KERNEL_SUPPLY.md) · [Actual run](evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/SCIENTIFIC_CLOSEOUT.md) · [Separate reviews](evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/SCIENTIFIC_REVIEWS.md) · [Handoff](handoffs/CODEX-20261128-d242-binary-interior-kernel-supply.md)
 
 ## D241 Director-accepted result
 

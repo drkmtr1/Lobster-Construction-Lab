@@ -1,0 +1,42 @@
+{
+  "receipt": "runs/d242-binary-interior-kernel-001-admission.json",
+  "receipt_sha256": "ebc7983afc6e54949529169f3a90ecbff2b5a5f43a4a866d3321283db3f1e659",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d242_binary_interior_kernel\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d242-binary-interior-kernel-001-admission.json\"",
+    "ebc7983afc6e54949529169f3a90ecbff2b5a5f43a4a866d3321283db3f1e659",
+    "282846031"
+  ],
+  "start_utc": "2026-11-29T09:30:21.8981959+00:00",
+  "end_utc": "2026-11-29T09:30:30.7962955+00:00",
+  "start_tick": 281963031,
+  "absolute_stop_tick": 282846031,
+  "hard_deadline_tick": 282849031,
+  "foreground_seconds": 8.89,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.15625,
+  "observer_exit": 0,
+  "outer_monitor_cpu_seconds": 1.703125,
+  "combined_cpu_seconds": 9.59375,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 31400,
+      "signaled": true,
+      "cpu_seconds": 0.015625
+    },
+    "worker": {
+      "pid": 30348,
+      "signaled": true,
+      "cpu_seconds": 7.71875
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "b70eebefcb9800b1d463afbdae40ae5a7bcbadb6259a74af67c15444685000e9",
+  "final_foreground_seconds": 8.89,
+  "final_combined_cpu_seconds": 9.609375
+}

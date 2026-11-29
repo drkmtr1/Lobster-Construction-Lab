@@ -1,0 +1,68 @@
+{
+  "archive_members": 465,
+  "raw_bytes": 3124409,
+  "max_member": 182126,
+  "total_bytes": 6313602,
+  "archive_files": 467,
+  "core_positives": 352,
+  "cap_positives": 16,
+  "retained": 17,
+  "primary": 351,
+  "core_visited_placements": 344,
+  "core_solver_placements": 344,
+  "placement_witness": 344,
+  "placement_with_caps": 2,
+  "placement_without_witness_or_cap": 0,
+  "core_cut_statuses": {
+    "WITNESS": 344,
+    "PRIMARY_EXHAUSTED": 3,
+    "CAPPED": 2
+  },
+  "cap_attempt_statuses": {
+    "WITNESS": 7
+  },
+  "covered_by_h": {
+    "10": 518,
+    "11": 712,
+    "12": 948,
+    "13": 1230
+  },
+  "terminal": {
+    "status": "COMPLETE",
+    "tallies": {
+      "COVERED": 3408,
+      "UNRESOLVED": 0,
+      "ARCHITECTURE_EXCLUDED": 0
+    },
+    "charges": 11929746,
+    "checker_calls": 6816,
+    "process_cpu_seconds": 7.640625,
+    "wall_seconds": 8.606711799977347
+  },
+  "operational": {
+    "execution_commit": "d3db69849bd84511bcc70051fc3f02bdd9a7e508",
+    "preparation": "bafee10a07383594ee6defa38df5c39c7aa35a6e",
+    "specific_receipt_sha256": "ebc7983afc6e54949529169f3a90ecbff2b5a5f43a4a866d3321283db3f1e659",
+    "scientific_invocations": 1,
+    "qualification_and_recovery_attempts": 2,
+    "job_cpu": 7.734375,
+    "observer_cpu": 0.15625,
+    "outer_cpu": 1.71875,
+    "supervised_combined_cpu": 9.609375,
+    "corrected_broad_sample_cpu": 12.546875,
+    "conservative_whole_wrapper_cpu_debit": 16.906375,
+    "foreground_sample_seconds": 15.828,
+    "peak_process_commit_bytes": 18440192,
+    "peak_job_commit_bytes": 19288064,
+    "raw_inventory_sha256": "8a81b78ccc912655ba5283b80ade7be55f2d0d826745bbcc05fb8128d00f0b39"
+  },
+  "separate_arithmetic": {
+    "cap_rows": 272,
+    "core_rows": 9824,
+    "physical_spectra": 13632,
+    "endpoint_checks": 941808,
+    "independent_protected_checker_calls": 0,
+    "distinct_core_sources_used": 140,
+    "distinct_caps_used": 8
+  }
+}
