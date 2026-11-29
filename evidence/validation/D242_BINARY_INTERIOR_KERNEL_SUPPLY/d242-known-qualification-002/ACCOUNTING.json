@@ -1,0 +1,53 @@
+{
+  "archive": {
+    "count": 14,
+    "raw_bytes": 19239,
+    "inventory_sha256": "ef706366a34dfe1ef2f2db0fa88d4b56e5a085294e50684543a07ad861dd69a1"
+  },
+  "foreground_seconds": 4.75,
+  "measured_job_observer_and_outer_cpu": 1.75,
+  "conservative_combined_debit": 4.656125,
+  "preflight_elapsed_seconds": 4.328,
+  "observer": {
+    "receipt": "runs/d242-known-qualification-002-admission.json",
+    "receipt_sha256": "360d221aca114224975f6d10948eaaaa89bcd1ab72df5c8cd8f8c96089ba9427",
+    "observer_argv": [
+      "-I",
+      "-S",
+      "-B",
+      "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d242_binary_interior_kernel\\observe.py\"",
+      "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d242-known-qualification-002-admission.json\"",
+      "360d221aca114224975f6d10948eaaaa89bcd1ab72df5c8cd8f8c96089ba9427",
+      "281781906"
+    ],
+    "start_utc": "2026-11-29T09:26:18.7825547+00:00",
+    "end_utc": "2026-11-29T09:26:19.0782253+00:00",
+    "start_tick": 281719906,
+    "absolute_stop_tick": 281781906,
+    "hard_deadline_tick": 281784906,
+    "foreground_seconds": 0.297,
+    "observer_signaled": true,
+    "observer_cpu_seconds": 0.09375,
+    "observer_exit": 0,
+    "outer_monitor_cpu_seconds": 0.109375,
+    "combined_cpu_seconds": 0.3125,
+    "member_accounting_basis": "TERMINAL_JOB",
+    "members": {
+      "suspended": {
+        "pid": 30340,
+        "signaled": true,
+        "cpu_seconds": 0.0
+      },
+      "worker": {
+        "pid": 15552,
+        "signaled": true,
+        "cpu_seconds": 0.109375
+      }
+    },
+    "status": "NATURAL",
+    "error": null,
+    "observer_report_sha256": "1fa30f69986458a9e7ee6853ea1d7be004bc2be77651f73530de08d25fd6654e",
+    "final_foreground_seconds": 0.297,
+    "final_combined_cpu_seconds": 0.328125
+  }
+}
