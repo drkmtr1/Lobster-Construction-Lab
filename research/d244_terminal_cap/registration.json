@@ -1,0 +1,57 @@
+{
+  "schema": "lcl.d244.registration.v1",
+  "originals": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/ORIGINALS.json",
+  "auxiliary": "evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/AUXILIARIES.json",
+  "scope": {
+    "physical": 336,
+    "numerical": 2059,
+    "side_occurrences": 16472,
+    "marked_boundary": "exact pre-anchor c=0..n-4",
+    "largest_n": 16,
+    "rows": 34
+  },
+  "limits": {
+    "workers": 1,
+    "combined_events": 60000000,
+    "per_vector_primary": 250000,
+    "per_vector_independent": 1000000,
+    "cpu_seconds": 900,
+    "wall_seconds": 1200,
+    "frames": 64,
+    "model_rows": 4096,
+    "memoized_states": 0,
+    "records": 4096,
+    "record_bytes": 262144,
+    "total_bytes": 100663296,
+    "checker_calls": 1344
+  },
+  "aggregate": {
+    "qual_passes": 3,
+    "repairs": 2,
+    "scientific_releases": 2,
+    "max_events": 120900000,
+    "max_cpu": 1980,
+    "max_wall": 2760,
+    "max_bytes": 226492416,
+    "checker_calls": 2688,
+    "fixture_calls": 96
+  },
+  "qualification": {
+    "attempt": "d244-known-qualification-001",
+    "receipt": "runs/d244-known-qualification-001-admission.json",
+    "output": "runs/d244-known-qualification-001",
+    "archive": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/d244-known-qualification-001"
+  },
+  "interruption": {
+    "attempt": "d244-interruption-qualification-001",
+    "receipt": "runs/d244-interruption-qualification-001-admission.json",
+    "output": "runs/d244-interruption-qualification-001",
+    "archive": "evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/d244-interruption-qualification-001"
+  },
+  "scientific": {
+    "attempt": "d244-terminal-cap-kernel-001",
+    "receipt": "runs/d244-terminal-cap-kernel-001-admission.json",
+    "output": "runs/d244-terminal-cap-kernel-001",
+    "archive": "evidence/runs/d244-terminal-cap-kernel-001"
+  }
+}
