@@ -1,0 +1,41 @@
+{
+  "schema": "lcl.d254.qualification.v1",
+  "status": "QUALIFIED",
+  "preparation_checkout": "7ba9f36b284b7a6c176e76a47b935a39c766ea30",
+  "manifest_sha256": "1524ce532600837437a87569258a134ffc7c758ae6568eacb34c4ddf05736d12",
+  "normal": {
+    "inventory_sha256": "d803b38e9a788ab475e938ec3e82a7ac906bde562b3731ca80258e27a3c79e75",
+    "raw_records": 19,
+    "raw_bytes": 629501,
+    "worker_events": 38253,
+    "primary_discovery_charges": 0,
+    "protected_checks": 8,
+    "process_and_job_commit_peaks_bytes": [12644352, 13500416],
+    "measured_cpu_seconds": 8.84375,
+    "conservative_cpu_seconds": 10.969125,
+    "wall_seconds": 11.328
+  },
+  "inner_interruption": {
+    "inventory_sha256": "2be338aee6417e733615bdee7f841055dce9c343a86173fabcc2d33c326745f5",
+    "raw_records": 11,
+    "raw_bytes": 14389,
+    "stop": "INNER_WALL",
+    "pending_only_retained": true,
+    "process_and_job_commit_peaks_bytes": [12967936, 13828096],
+    "measured_cpu_seconds": 12.421875,
+    "conservative_cpu_seconds": 14.43725,
+    "additional_cpu_reserve_seconds": 0.078125,
+    "wall_seconds": 15.297
+  },
+  "independent_review": {
+    "agent": "/root/d253_sparse",
+    "status": "PASS",
+    "scope": "Exact all 30 archive/raw pairs and filename census, 31 frozen bindings, 16 current import paths, four runtime hashes, native limits, both terminal drains and actual fixtures, natural and controlled inner-wall paths only.",
+    "observed_review_cpu_seconds": 1.21875,
+    "observed_review_wall_seconds": 1.5008774,
+    "observed_review_input_bytes": 8750354,
+    "reserve_cpu_seconds": 8,
+    "reserve_wall_seconds": 20,
+    "reserve_input_mib": 12
+  }
+}
