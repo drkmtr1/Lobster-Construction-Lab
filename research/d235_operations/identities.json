@@ -1,0 +1,54 @@
+{
+  "version": "D235-operations-v1",
+  "run_id": "d235-growth-marked-pair-kernel-001",
+  "science": {
+    "output": "runs/d235-growth-marked-pair-kernel-001",
+    "archive": "evidence/runs/d235-growth-marked-pair-kernel-001",
+    "preparation": "b33ee51272a319399fb4ad41883e69f7ba728372",
+    "manifest_path": "research/d235_growth_marked_pair_kernel/source_manifest.json",
+    "manifest_sha256": "d589dfc275b866a10a188db52a8bd452b8dbc948a85497980837d28fd903bee7",
+    "registration_path": "research/d235_growth_marked_pair_kernel/registration.json",
+    "registration_sha256": "d9cfba75f6400dd6182a0ff4c0ad8280cea57f2fc2fa552ed5c4b4e299fb5bfb",
+    "authority_checkpoint": "42006295fb3f02e9825ea6643bf3e559c8d2c7bb",
+    "history": [
+      "42006295fb3f02e9825ea6643bf3e559c8d2c7bb",
+      "b33ee51272a319399fb4ad41883e69f7ba728372",
+      "74fcd18a4131e7f7f0e5d6114340344b298085fd",
+      "58f46f6ae2470cb50391bb7d071e01ee5fb011d3"
+    ],
+    "binding_count": 22,
+    "module": "research.d235_growth_marked_pair_kernel.driver",
+    "decision": "AUTHORIZE_D235_EXECUTION",
+    "max_cpu_seconds": 600,
+    "max_wall_seconds": 780,
+    "inner_wall_seconds": 778,
+    "outer_stop_seconds": 779,
+    "job_user_seconds": 599,
+    "runtime_path": "research/d235_growth_marked_pair_kernel/runtime.json",
+    "runtime_sha256": "3fd9fe7d3cac4fa6bfea406e2e8e0a2d07817a82fabba54993d97e23826b8241",
+    "max_process_working_set_bytes": 268435456
+  },
+  "repos": {
+    "baseline_tag": "refs/tags/lcl-v0.1.0-baseline",
+    "baseline_object": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "mdl": "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "bounded": "e48b94eec4091b4fe189e325cab2eda464409943"
+  },
+  "referents": {
+    "inventory": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/CACHE_INVENTORY.json",
+    "inventory_sha256": "54dc7dec5be15b19af582b894dc0c481428ea53b3a475258ed7f5ecc093fd679",
+    "readiness": "evidence/validation/D231_EXECUTION_ADMISSION_RECOVERY_001/READINESS_OBSERVATIONS.json",
+    "readiness_sha256": "130473809f92d736139b13f19add9b0cfaf793877e11ccce42417f50cfe4a9f8",
+    "native": "research/d204_readiness_v9/native.py",
+    "historical_wrapper": "runs/d231-unequal-pair-return-kernel-001-foreground.py",
+    "outer_template": "evidence/validation/LCL_D204_INTERRUPTION_EVIDENCE_QUALIFICATION_003/V9_LAUNCH.ps1.txt",
+    "legacy_receipt": "evidence/runs/d229-homogeneous-pair-finite-kernel-001/admission.json",
+    "v3_qualification": "evidence/validation/D231_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json",
+    "v3_qualification_sha256": "1d047630c5641a8e5b0e0d97a8c2e406e794bc862448735e2806802533a79731",
+    "observer": "research/d235_operations/observe_v1.py",
+    "memory_probe": "research/d235_operations/memory_probe.py"
+  },
+  "qualification_root": "runs/D235_OPERATIONAL_QUALIFICATION_001",
+  "qualification_manifest": "evidence/validation/D235_OPERATIONAL_QUALIFICATION_001/QUALIFIED.json"
+}
