@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** Director review of D252 complete size-five terminal-cap supply and the arbitrary-odd h*=11 reconstruction.
+**Current objective:** D253 independent size-six cap supply for the arbitrary-odd h*=12 kernel.
 
 ## Checkpoints and authority
 
@@ -9,9 +9,9 @@
 - **Accepted maintenance:** LCL-CONTEXT-OPT-001 corrective closeout at `7243953f5d3e54a7ec8d924c8dbe346efa17db85`. Separate synchronized Director acceptance at `c2e418c998f2649a5332179b0d8157cd98466951`. [Acceptance](evidence/validation/LCL_KNOWLEDGE_001/CONTEXT_ACCEPTANCE.json) · [Corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) · [Original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md)
 - **Accepted knowledge checkpoint:** LCL-KNOWLEDGE-001 at `6a6a5ba83df75049937d07415ee7715ce21459c7`. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) · [Acceptance record](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md) · [Knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md).
 - **Latest accepted science:** D251 at `a5cf1eacf9847b222d56e2239d7ab3aeb5f831a7`, accepted separately at `48c94986b77a065fe81abe2d3e23930d7b42e08e`. [Director acceptance](evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md) · [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md) · [D251 handoff](handoffs/CODEX-20261129-d251-adaptive-movable-banks.md).
-- **Pending science disposition:** D252 complete across all 891 registered physical types after one qualified invocation. [D252 theorem and exact counts](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md) · [D252 handoff](handoffs/CODEX-20261129-d252-size-five-cap.md). The containing commit identifies closeout.
+- **Latest accepted science:** D252 at `ea54c874ca6a658f435aca39f7d0540726d69ef5`, with complete physical cap and exact odd h*=11 residue supply. [Separate acceptance](evidence/validation/D253_SIZE_SIX_CAP/D252_ACCEPTANCE.md) · [D252 theorem](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md) · [D252 handoff](handoffs/CODEX-20261129-d252-size-five-cap.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
-- **Authority:** D252 is closed for Director review after one science invocation and no recovery rerun. Any further investigation requires separate authority.
+- **Authority:** D253 symbolic and fixed work and one bounded hybrid investigation if the mathematical and executed-readiness gates admit it. Review of any successor is outside this packet.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -29,4 +29,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D252.**
+**Independently challenge D253 size-six cap supply.**
