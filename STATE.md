@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D238 exact paired-closure discriminator preparation.
+Qualify the D238 task-specific supervisor binding with the two authorized inert controls.
 
 ## D238 current result
 
@@ -474,3 +474,7 @@ The earlier release executed on Linux x86_64, CPython3.12.14; its Windows11/Pyth
 ## D237 Director disposition
 
 Director accepts the exact D236 log and supplemental growth, D237 complementary-pair equivalence, both single-host and both two-flank domains, the fixed nonclosing 49-edge control, both auxiliary α obstructions, and their evidentiary scopes at `0f7a1de166b277dcecc5c169b8a7dc27d76511ba`. D238 preparation only is authorized under Project instructions v16. The target's unrestricted paired closure is unresolved.
+
+## D238 static Director disposition
+
+Director accepts D238 at `d54ffd15b27f39b4a754b5ab641ea3236adcdfcb` within its exact mathematical and static scopes. The conditional R226 theorem, primary and independent traversal, endpoint and reversal audit, frozen single target, and registered effort ceilings are accepted. Paired closure remains unresolved. New authority is limited to task-specific readiness qualification under Project instructions v16.
