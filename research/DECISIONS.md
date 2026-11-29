@@ -1251,3 +1251,7 @@ The Director accepts the complete 336-type physical cap result and its construct
 ## D245 marked stop and partial symbolic closure
 
 Classify **PARTIAL CONSTRUCTIVE SUPPLY — EXTREME EXCLUDED IN THE REGISTERED MARKED ARCHITECTURE**. The exact six-row forcing resolves the special clamp-five gate symbolically. The D243 and new D227 alternatives supply particular realizations and guarded unbounded families; they do not supply the complete extreme type. Stop before broad traversal, forego scientific preparation, and retain all verified constructive types and the full unresolved complement. No historical authority or record changes. Repository reliability v17 and the existing prospective Project instruction scope apply. [Proof](D245_ADAPTIVE_ARBITRARY_ODD_CORE.md) · [Reviews](../evidence/validation/D245_ADAPTIVE_ODD_CORE/REVIEWS.md).
+
+## D245 Director acceptance
+
+The Director accepts D245 at `8033f07aaca11a88642bf0eb6d3a122eddd1c0ec` within its exact scopes. Preserve all 24,495 covered types, 12,080 residual types, 39 marked-architecture exclusions, preparation limitations and historical evidence. [Separate acceptance](../evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/D245_ACCEPTANCE.json).

@@ -226,9 +226,13 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D245.
+Execute the bounded D246 free-pair reduction and compulsory-single investigation.
 
-## D245 current result
+## D245 Director acceptance
+
+D245 is Director accepted in its exact partial constructive, adaptive coverage, marked-obstruction and reservoir scopes. [Separate acceptance](evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/D245_ACCEPTANCE.json). KEEP Project instructions v19 and repository reliability v17.
+
+## D245 result
 
 **PARTIAL CONSTRUCTIVE SUPPLY — EXTREME EXCLUDED IN THE REGISTERED MARKED ARCHITECTURE.** Exact core normalization and adaptive selection give 24,495 of 36,575 whole types in the verified crosswalk. A uniform Σ₂ forces at least six L1 rows, excluding the clamp-five marked extreme and the 39 types forcing L1=5 in every lawful placement. Of 12,080 residual whole types, no ordinary or unmarked S2 impossibility is shown. D227 guarded outer packets and D243 anchoring supply a separate arbitrary-spread domain, including all 17 interiors independently odd and at least 39 with arbitrary flanks. The full extreme remains open beyond the registered marks. The gate stopped before scientific preparation and release. No solver or protected checker ran. [Proof](research/D245_ADAPTIVE_ARBITRARY_ODD_CORE.md) · [Reviews](evidence/validation/D245_ADAPTIVE_ODD_CORE/REVIEWS.md) · [Handoff](handoffs/CODEX-20261129-d245-adaptive-arbitrary-odd-core.md)
 
