@@ -1066,3 +1066,7 @@ The flank floors arising from D236's standard all-host shifts and D242's all-hos
 ## D244 exact marked scope and three capped numerical vectors
 
 The unit cap admits no growth mark even under alternative allocations at its sole width-four splice boundary; its unmarked completion stays positive. The D236 exact L1-high singleton adverse retained its numerical restrictions, and alternative placements supply that physical type. The D244 primary traversal completed 29 independently audited positives and three effort-capped placements. The capped placements have no classified feasibility, and every associated physical type is supplied elsewhere. No physical or marked-architecture exclusion was obtained. [Proof](D244_ARBITRARY_ODD_TERMINAL_CAP.md) · [Closeout](../evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/SCIENTIFIC_CLOSEOUT.md).
+
+## D245 clamp-five core growth gate
+
+A legal uniform Σ₂ requires three LL and three UU rows at L1, so the required mark is impossible at clamped quota five. This proves exclusion of the extreme and 39 global types in the registered marked architecture because every placement forces L1=5. Ordinary compatible S2 supply at a particular demand need not satisfy that mark. The fixed H5 positive rejects the competing suggestion that Σ₋₅ requires ten H5 rows; same-tag low rows can contribute to its frontier. No scientific traversal or original-target checker was invoked. [Proof](D245_ADAPTIVE_ARBITRARY_ODD_CORE.md#4-exact-obstruction-to-the-clamped-extreme).

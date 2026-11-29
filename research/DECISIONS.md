@@ -1247,3 +1247,7 @@ Classify **COMPLETE — FULL PHYSICAL CAP COVERAGE**. Accept the exact resource/
 ## D244 Director acceptance
 
 The Director accepts the complete 336-type physical cap result and its constructive lifting and compatible reconstruction at `3fab1aa5b2ab575e8bbbf21e27bb9af421e8640a`. Observed scientific and reliability scope, three capped numerical vectors and review accounting boundaries are retained. [Separate acceptance](../evidence/validation/D245_ADAPTIVE_ODD_CORE/D244_ACCEPTANCE.json)
+
+## D245 marked stop and partial symbolic closure
+
+Classify **PARTIAL CONSTRUCTIVE SUPPLY — EXTREME EXCLUDED IN THE REGISTERED MARKED ARCHITECTURE**. The exact six-row forcing resolves the special clamp-five gate symbolically. The D243 and new D227 alternatives supply particular realizations and guarded unbounded families; they do not supply the complete extreme type. Stop before broad traversal, forego scientific preparation, and retain all verified constructive types and the full unresolved complement. No historical authority or record changes. Repository reliability v17 and the existing prospective Project instruction scope apply. [Proof](D245_ADAPTIVE_ARBITRARY_ODD_CORE.md) · [Reviews](../evidence/validation/D245_ADAPTIVE_ODD_CORE/REVIEWS.md).
