@@ -2665,10 +2665,19 @@ Pending Director review, exact inherited-mark matching across 389 archived alloc
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D254-DONOR-EXTENSION", "investigations": ["D254"],
-  "kind": "extension-supplier", "status": "pending",
+  "schema": 1,
+  "id": "K-D254-DONOR-EXTENSION",
+  "investigations": [
+    "D254"
+  ],
+  "kind": "extension-supplier",
+  "status": "accepted",
   "title": "Inherited-mark donor matching and verified size-six closed excursions",
-  "aliases": ["within-side quota dominance", "archived donor closure", "1995 size-six cap keys"],
+  "aliases": [
+    "within-side quota dominance",
+    "archived donor closure",
+    "1995 size-six cap keys"
+  ],
   "mechanism": "Recover exact marked frontiers, fix unmarked quotas, match residual physical categories in sorted order and apply exact pumps. A verified uniform-column closed excursion can expose additional marks.",
   "input": "An independently certified size-six cap donor, a compatible mask, actual marked cuts or an exact returned block, and registered target demands.",
   "topology": "Five whole cap pairs and one actual left single on eleven cap interiors.",
@@ -2677,10 +2686,23 @@ Pending Director review, exact inherited-mark matching across 389 archived alloc
   "resources": "Both original tagged palettes, exact host quotas, independent returned marks and common shell.",
   "output": "Exact independent cap supplier on the combined 1995-key domain, with exact reconstruction under compatible core selection.",
   "exclusion": "Seven unresolved cap keys; bounded excursion output gives zero physical exclusions and leaves universal h*=12 open.",
-  "dependencies": ["K-D253-SIZE-SIX-CAP","K-D253-ADAPTIVE-BRIDGE"], "compatibility": [],
-  "primary": ["research/D254_ARCHIVED_DONOR_CLOSURE.md","evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md"],
-  "disposition": ["research/FINDINGS.md::## D254 constructive donor closure and bounded excursion positives"],
-  "navigation": ["evidence/validation/D254_ARCHIVED_DONOR/DIRECT_CROSSWALK.json"], "supersedes": []
+  "dependencies": [
+    "K-D253-SIZE-SIX-CAP",
+    "K-D253-ADAPTIVE-BRIDGE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D254_ARCHIVED_DONOR_CLOSURE.md",
+    "evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D254 constructive donor closure and bounded excursion positives",
+    "research/DECISIONS.md::## D254 Director acceptance of partial donor and bypass results"
+  ],
+  "navigation": [
+    "evidence/validation/D254_ARCHIVED_DONOR/DIRECT_CROSSWALK.json"
+  ],
+  "supersedes": []
 }
 ```
 
@@ -2690,10 +2712,19 @@ Two new D249 anchor-relocation shells lift two free pairs in common even increme
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D254-ADAPTIVE-BYPASS", "investigations": ["D254"],
-  "kind": "reconstruction", "status": "pending",
+  "schema": 1,
+  "id": "K-D254-ADAPTIVE-BYPASS",
+  "investigations": [
+    "D254"
+  ],
+  "kind": "reconstruction",
+  "status": "accepted",
   "title": "Size-six bypass with a common minimum or two homogeneous hot pairs",
-  "aliases": ["key 220 adverse original", "width eight twelve shell", "shared physical minimum"],
+  "aliases": [
+    "key 220 adverse original",
+    "width eight twelve shell",
+    "shared physical minimum"
+  ],
   "mechanism": "Preserve simultaneous side minima in cap, or use returning equal-tag and opposite-tag anchor shells to enlarge two designated whole free pairs together.",
   "input": "Registered h*=12 original with the interior minimum on both sides, or the exact homogeneous four-left/seventeen-right family with left quota weakly below the right quota.",
   "topology": "Exact named four-section geometry with compatible ten-interior core and eleven-interior cap.",
@@ -2702,8 +2733,22 @@ Two new D249 anchor-relocation shells lift two free pairs in common even increme
   "resources": "D248 unit-free source, D249 return and common shells, D251 selection, a supplied D253 cap.",
   "output": "Exact physical named reconstruction despite a restricted old selector using a missing cap key.",
   "exclusion": "Bypass does not supply cap key 220 or every two-level original. Other cap architectures remain separate.",
-  "dependencies": ["D248","D249","K-D251-ODD-H10","K-D253-SIZE-SIX-CAP"], "compatibility": [],
-  "primary": ["research/D254_ARCHIVED_DONOR_CLOSURE.md::## Gap compression and the adverse physical family","evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"],
-  "disposition": ["research/FINDINGS.md::## D254 exact physical bypass families"], "navigation": [], "supersedes": []
+  "dependencies": [
+    "D248",
+    "D249",
+    "K-D251-ODD-H10",
+    "K-D253-SIZE-SIX-CAP"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D254_ARCHIVED_DONOR_CLOSURE.md::## Gap compression and the adverse physical family",
+    "evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D254 exact physical bypass families",
+    "research/DECISIONS.md::## D254 Director acceptance of partial donor and bypass results"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```

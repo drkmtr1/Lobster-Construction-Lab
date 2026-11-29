@@ -1442,9 +1442,19 @@ D254 reduces the live residual to keys 220, 617, 1115, 1150, 1626, 1641 and 1933
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D254-RESIDUAL-SEVEN", "investigations": ["D254"],
-  "kind": "obligation", "status": "incomplete", "title": "Complete seven residual cap types or bypass their forced selection gap",
-  "aliases": ["pure side magnitudes", "forced missing cap", "unresolved h star twelve"],
+  "schema": 1,
+  "id": "K-D254-RESIDUAL-SEVEN",
+  "investigations": [
+    "D254"
+  ],
+  "kind": "obligation",
+  "status": "incomplete",
+  "title": "Complete seven residual cap types or bypass their forced selection gap",
+  "aliases": [
+    "pure side magnitudes",
+    "forced missing cap",
+    "unresolved h star twelve"
+  ],
   "mechanism": "Independent supplier or alternate exact physical terminal interface beyond the bounded inherited-mark grammar.",
   "input": "Seven normalized physical keys left after D254's direct, excursion and incremental closure.",
   "topology": "Movable size-six terminal interface or independent construction of the registered reduced odd kernel.",
@@ -1453,8 +1463,20 @@ D254 reduces the live residual to keys 220, 617, 1115, 1150, 1626, 1641 and 1933
   "resources": "D253 accepted 1972 and D254 added 23, known independent returning cores and exact D236 restoration.",
   "output": "A compatible cap or different proved reconstruction for every remaining original profile.",
   "exclusion": "Unresolved result grants no new execution authority; no physical exclusion or other residue claim.",
-  "dependencies": ["K-D254-DONOR-EXTENSION","K-D254-ADAPTIVE-BYPASS","K-D254-SELECTION-MENU-GAP"], "compatibility": [],
-  "primary": ["evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"],
-  "disposition": ["research/PROOF_OBLIGATIONS.md::## D254 residual size-six supply or exact alternate terminal construction"], "navigation": [], "supersedes": []
+  "dependencies": [
+    "K-D254-DONOR-EXTENSION",
+    "K-D254-ADAPTIVE-BYPASS",
+    "K-D254-SELECTION-MENU-GAP"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"
+  ],
+  "disposition": [
+    "research/PROOF_OBLIGATIONS.md::## D254 residual size-six supply or exact alternate terminal construction",
+    "research/DECISIONS.md::## D254 Director acceptance of partial donor and bypass results"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```

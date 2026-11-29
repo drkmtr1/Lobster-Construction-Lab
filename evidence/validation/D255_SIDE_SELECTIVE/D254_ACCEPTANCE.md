@@ -1,0 +1,7 @@
+# Director acceptance of D254 and D255 authority
+
+The Director accepts `0a9baa8683f88e8c19021513125ac7ee7cc5795b` for the 23 new whole-type suppliers, exact inherited-mark relation, bounded excursion positives and named reconstruction, both relocation shells, gap compression and the scoped physical bypasses. D254 remains INCOMPLETE at 1,995 of 2,002 supplied physical cap keys, seven unresolved and zero exclusions. D253 remains historically incomplete and its two failed audits retain custody.
+
+The Director independently checked all 23 new normalized certificates with 888 rows and 142 marks, 24 named labelings, 48 spectra and 4,624 actual differences, 40 relocation-shell rows, the exact registry partition and six critical artifact SHA-256 identities. Intake confirmed the clean published checkpoint, both read-only upstream pins, baseline tag and peel, unchanged checker blob and exact handoff and artifact-register digests.
+
+D255 authorizes symbolic side-selective growth and adaptive h*=12 supply, deterministic matching in the exact 158-key relative registry, and one gated targeted investigation of independent selective-shell supports using widths K, 2K and 3K. Only the stated bounded defect recovery applies. No replay of full-cap campaigns, clamp expansion, other kernel residue, escalation, successor or policy release. Adopted rev1, Director v22 and reliability v17 remain operative.

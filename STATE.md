@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D254 closeout for Director review. Combined size-six cap supply of 1,995 of 2,002 physical types, with an exact remaining selection gap.
+**Current objective:** D255 side-selective quota supply and exact adaptive bypass of the remaining h*=12 cap gap.
 
 ## Checkpoints and authority
 
@@ -11,9 +11,9 @@
 - **Accepted science:** D251 at `a5cf1eacf9847b222d56e2239d7ab3aeb5f831a7`, accepted separately at `48c94986b77a065fe81abe2d3e23930d7b42e08e`. [Director acceptance](evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md) · [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md).
 - **Accepted science:** D252 at `ea54c874ca6a658f435aca39f7d0540726d69ef5`, complete cap and exact odd h*=11 residue supply. [Separate acceptance](evidence/validation/D253_SIZE_SIX_CAP/D252_ACCEPTANCE.md) · [D252 theorem](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).
 - **Latest accepted science:** D253 at `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f` in the exact partial 1,972-type domain. Historical science remains INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [D253 proof](research/D253_SIZE_SIX_TERMINAL_CAP.md) · [Closeout](evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d253-size-six-cap.md).
-- **Pending D254:** preparation `7ba9f36b284b7a6c176e76a47b935a39c766ea30`, qualified execution `2587a8c2fdcd41fe55bdece47db9c2c27e5138e7`. [Proof](research/D254_ARCHIVED_DONOR_CLOSURE.md) · [Exact closeout](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d254-archived-donor.md).
+- **Latest accepted science:** D254 at `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, in its exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Proof](research/D254_ARCHIVED_DONOR_CLOSURE.md) · [Exact closeout](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d254-archived-donor.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
-- **Authority:** The D254 bounded investigation is closed after one scientific invocation. No replay, further attempt, other reduced-size investigation or policy release is authorized.
+- **Authority:** D255 admits symbolic supply, exact deterministic relative matching and a gated bounded shell-support investigation only. No full-cap replay, clamp expansion, other reduced-size investigation or policy release is authorized.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -33,4 +33,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D254.**
+**D255 side-selective supply and exact adaptive bypass.**

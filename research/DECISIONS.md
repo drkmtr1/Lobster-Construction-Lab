@@ -1327,3 +1327,7 @@ The Director accepted D253 at `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f` for its
 ## D254 reuse actual marks before bounded excursion discovery
 
 Bind all archived donors to the accepted inventory, independently recover all tagged cuts and exhaust the exact inherited-mark relation first. The six positives narrow the one qualified excursion investigation to 24 physical keys and avoid any D253 campaign replay. Bounded excursions add 17, and the final constructive closure from newly exposed marks adds zero. Separate P1/P3 regression addresses both historical audit defects without reclassifying their archived failures. Retain the exact physical shell bypass, the common-minimum selection and the four-key forced gap. No resource retry, additional release, other residue or policy release follows. [Closeout](../evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md)
+
+## D254 Director acceptance of partial donor and bypass results
+
+The Director accepted D254 at `0a9baa8683f88e8c19021513125ac7ee7cc5795b` within the exact combined 1,995-key scope, including all 23 new whole-type suppliers, growth and reconstruction, relocation, compression and scoped bypasses. D254 remains INCOMPLETE with seven unresolved and zero exclusions. D253's historical incomplete result and both failed audits remain unchanged. [Acceptance record](../evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md).

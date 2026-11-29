@@ -1188,9 +1188,18 @@ Consider ten actual left quota-u interiors and eleven actual right quota-v inter
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D254-SELECTION-MENU-GAP", "investigations": ["D254"],
-  "kind": "obstruction", "status": "pending", "title": "Exact adaptive selection gap for the supplied size-six menu",
-  "aliases": ["ten left eleven right two magnitudes", "four forced residual keys"],
+  "schema": 1,
+  "id": "K-D254-SELECTION-MENU-GAP",
+  "investigations": [
+    "D254"
+  ],
+  "kind": "obstruction",
+  "status": "accepted",
+  "title": "Exact adaptive selection gap for the supplied size-six menu",
+  "aliases": [
+    "ten left eleven right two magnitudes",
+    "four forced residual keys"
+  ],
   "mechanism": "Exact count of left cap interiors after one actual left single and at most three left core pairs.",
   "input": "Ten equal left quotas u, eleven equal right quotas v≥u+4, both odd, and the current ten-interior core/eleven-interior cap architecture.",
   "topology": "Reduced registered h*=12 four-section original.",
@@ -1199,8 +1208,19 @@ Consider ten actual left quota-u interiors and eleven actual right quota-v inter
   "resources": "Exact seven-key residual and normalization.",
   "output": "Every core allocation within the current role geometry needs one of four unsupported cap keys.",
   "exclusion": "No cap-infeasibility, nongracefulness or alternate construction claim.",
-  "dependencies": ["K-D253-ADAPTIVE-BRIDGE","K-D254-DONOR-EXTENSION"], "compatibility": [],
-  "primary": ["evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"],
-  "disposition": ["research/FAILED_HYPOTHESES.md::## D254 current cap menu cannot be bypassed by all core reselections"], "navigation": [], "supersedes": []
+  "dependencies": [
+    "K-D253-ADAPTIVE-BRIDGE",
+    "K-D254-DONOR-EXTENSION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md::## Exact residual and bypass domains"
+  ],
+  "disposition": [
+    "research/FAILED_HYPOTHESES.md::## D254 current cap menu cannot be bypassed by all core reselections",
+    "research/DECISIONS.md::## D254 Director acceptance of partial donor and bypass results"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```
