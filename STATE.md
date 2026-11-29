@@ -6,9 +6,9 @@
 ## Checkpoints and authority
 
 - **Accepted science:** D250 — COMPLETE ADJACENT-ODD FREE-HOST SUPPLY at `756c74bff48d1212e14835337e849149b9c918e4`. Separate synchronized Director acceptance and maintenance authorization at `61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7`. [Acceptance](evidence/validation/LCL_CONTEXT_OPT_001/D250_ACCEPTANCE.json) · [D250 handoff](handoffs/CODEX-20261129-d250-independent-pair-pattern.md)
-- **Maintenance review:** At `9e10537b557df3d8472123f7a101de25cc3c405c` the Director accepted the architecture, context reduction, state refactor, instruction reconciliation and custody. Historical-reference resolution and index integrity required revision. The [corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) binds the pending closeout. The [original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md) remains in custody.
+- **Maintenance review:** At `9e10537b557df3d8472123f7a101de25cc3c405c` the Director accepted the architecture, context reduction, state refactor, instruction reconciliation and custody. Historical-reference resolution and index integrity required revision. The [corrective handoff](handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md) records the scope accepted at 7243953f5d3e54a7ec8d924c8dbe346efa17db85. The [original handoff](handoffs/CODEX-20261129-lcl-context-opt-001.md) remains in custody.
 - **Instructions:** Director v22 as recorded for D250, repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Historical v19/v21 and the v0.1.0 upload pack keep their recorded scope. No adoption of a separate proposed Director baseline is recorded here.
-- **Authority:** One bounded correction under the original maintenance limits, with scoped validation and reviewed LCL synchronization. No further repair cycle, science, solver/replay, dependency installation, settings change, upstream write or successor. A later task needs its own explicit authority and limits.
+- **Authority:** The Director closed the corrective task with exhausted recovery allowance. LCL-KNOWLEDGE-001 is newly authorized for bounded infrastructure and reviewed LCL synchronization. No new science or successor.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -25,4 +25,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-Director review of LCL-CONTEXT-OPT-001 corrective closeout.
+Complete the bounded LCL-KNOWLEDGE-001 infrastructure task.
