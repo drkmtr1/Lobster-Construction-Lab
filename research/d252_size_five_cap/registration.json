@@ -1,0 +1,59 @@
+{
+  "schema": "lcl.d252.registration.v1",
+  "originals": "evidence/validation/D252_SIZE_FIVE_CAP/ORIGINALS.json",
+  "scope": {
+    "physical": 891,
+    "numerical": 19171,
+    "side_occurrences": 306736,
+    "hard": 18,
+    "max_n": 21,
+    "max_rows": 44,
+    "legal_uniform_boundary": "0..n-5",
+    "fixed_additional_base_controls": 2
+  },
+  "limits": {
+    "attempts": 256,
+    "per_placement_events": 500000,
+    "primary_events": 32000000,
+    "all_worker_events": 32500000,
+    "live_states": 44,
+    "live_frames": 45,
+    "worker_cpu_seconds": 82,
+    "combined_cpu_seconds": 120,
+    "foreground_wall_seconds": 360,
+    "input_mib": 256,
+    "retained_output_mib": 96,
+    "vertex_order": 192,
+    "original_evaluations": 3600
+  },
+  "aggregate": {
+    "attempts": 512,
+    "primary_events": 64000000,
+    "events": 100000000,
+    "original_evaluations": 16000,
+    "cpu_seconds": 600,
+    "wall_seconds": 2400,
+    "input_mib": 512,
+    "output_mib": 192,
+    "repairs": 1,
+    "affected_science_reruns": 1
+  },
+  "qualification": {
+    "attempt": "d252-cap-qualification-001",
+    "receipt": "runs/d252-cap-qualification-001-admission.json",
+    "output": "runs/d252-cap-qualification-001",
+    "archive": "evidence/validation/D252_SIZE_FIVE_CAP/d252-cap-qualification-001"
+  },
+  "interruption": {
+    "attempt": "d252-cap-interruption-001",
+    "receipt": "runs/d252-cap-interruption-001-admission.json",
+    "output": "runs/d252-cap-interruption-001",
+    "archive": "evidence/validation/D252_SIZE_FIVE_CAP/d252-cap-interruption-001"
+  },
+  "scientific": {
+    "attempt": "d252-widened-cap-001",
+    "receipt": "runs/d252-widened-cap-001-admission.json",
+    "output": "runs/d252-widened-cap-001",
+    "archive": "evidence/runs/d252-widened-cap-001"
+  }
+}
