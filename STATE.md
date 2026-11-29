@@ -226,7 +226,7 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D235 operational qualification, scientific residual execution and justified theorem instantiation.
+Qualify the D235 V2 committed-memory recovery and make the single authorized release if every gate passes.
 
 ## D235 current result
 
