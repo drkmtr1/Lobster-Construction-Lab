@@ -2191,3 +2191,5 @@ The Director accepted the D233 mathematical closure and the exact D235 V1 pre-re
 ## D235 V2 marked coverage after one bounded invocation
 
 V2 qualified the new exact native committed-memory contract and released once. Independent arithmetic reconstructed 24 audited positives in the 30-key residual. The exact accepted marked-cut loop theorem extends each to its whole parameter type. Adding these to the 67 proved types gives 91 of 97 normalized min-one types in this evidence. D234's minimum-three supply remains retained. The corresponding exact named D229-compatible reconstruction applies where every actual removed group is supplied. The broader universal returning S2 and general K_s consequences remain conditional. [Scientific report and reviews](../evidence/runs/d235-growth-marked-pair-kernel-002/EXECUTION_REPORT.md).
+
+The Director accepted the D235 V2 result at `bb2dd610c453c523430abdee6c827ae59f4991e0` within its exact qualification, witnessed supply and shared-node-limited scopes. Preserve the 91-type union and the six unresolved types with no exclusion.
