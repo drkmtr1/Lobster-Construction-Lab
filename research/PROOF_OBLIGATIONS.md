@@ -1313,3 +1313,7 @@ Sixty-seven whole parameter types of the 97 initial min-one registry have symbol
 ## D235 mathematical discharge and historical execution boundary
 
 The D233 unit-partner-supply premises stated above are mathematically discharged by D235 CCCC together with D233's retained exact thresholds and audited positives. The 46 unresolved scientific keys remain unresolved in their historical run records, with no additional audited or exhausted observation. Apply the minimal-padding physical theorem under its exact same-side capacity, unit padding and compatible binary remainder conditions. [Reviewed closure](D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md).
+
+## D235 V2 exact outstanding marked obligation
+
+The 30-key frozen residual yielded 24 growth-ready whole types. The 24 audits are complete with exact graph and cut checks. Six normalized types remain unresolved: BCEE, BEEE, CCCD, CCEE, CDEE and CEEE. They have no exclusions. The universal heterogeneous S2 supply and corresponding K_s reconstruction under its existing premises require additional supply for those types or an alternative valid theorem. The old D233 historical record and independent mathematical discharge remain distinct. [Per-key verification](../evidence/runs/d235-growth-marked-pair-kernel-002/VERIFICATION.json).

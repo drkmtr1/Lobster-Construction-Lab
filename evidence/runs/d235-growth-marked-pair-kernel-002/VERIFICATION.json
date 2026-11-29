@@ -1,0 +1,1154 @@
+{
+  "aggregate_counts": {
+    "COVERED": 24,
+    "UNRESOLVED": 6
+  },
+  "arithmetic_totals": {
+    "edge_differences": 5384,
+    "full_rows": 818,
+    "marked_cuts": 38,
+    "residual_rows": 554
+  },
+  "driver_summary": {
+    "complete_positive_coverage": false,
+    "completed_by_disposition": {
+      "COVERED": 24
+    },
+    "counters_before_summary": {
+      "cpu_seconds": 138.328125,
+      "nodes": {
+        "primary": 26000000
+      },
+      "row_attempts": {},
+      "wall_seconds": 141.12214940000558
+    },
+    "evidence_before_summary": {
+      "bytes": 145675,
+      "records": 225
+    },
+    "stop_reason": "SHARED_NODES",
+    "unfinished_aggregates": 6
+  },
+  "first_absent_scheduled_placement": [
+    20,
+    14
+  ],
+  "interrupted_without_durable_placement_record": {
+    "inferred_primary_charges": 59735,
+    "intervening_durable_primary_caps": 32,
+    "key": "CCCD",
+    "key_index": 20,
+    "last_positive_cumulative_primary": 20820265,
+    "placement": [
+      [
+        3,
+        1,
+        5,
+        1
+      ],
+      [
+        3,
+        5,
+        1,
+        5
+      ]
+    ],
+    "placement_index": 14
+  },
+  "per_key": [
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "AACD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 23,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 24
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "ABCD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 95,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "ABDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 95,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "ACCD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 42,
+        "PRIMARY_INCOMPLETE": 5,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 48
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "ACDD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 23,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 24
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "ACDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 94,
+        "PRIMARY_INCOMPLETE": 1,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "ADDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 23,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 24
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BBCD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 94,
+        "PRIMARY_INCOMPLETE": 1,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BBDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 94,
+        "PRIMARY_INCOMPLETE": 1,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BBDF",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 46,
+        "PRIMARY_INCOMPLETE": 1,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 48
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BBEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 89,
+        "PRIMARY_INCOMPLETE": 6,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BCCD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 90,
+        "PRIMARY_INCOMPLETE": 5,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BCDD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 47,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 48
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BCDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 185,
+        "PRIMARY_INCOMPLETE": 6,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 192
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BCDF",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 86,
+        "PRIMARY_INCOMPLETE": 9,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "UNRESOLVED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE"
+      ],
+      "key": "BCEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 177,
+        "PRIMARY_INCOMPLETE": 15
+      },
+      "recorded_aggregate_summary": false,
+      "registered": 192
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BDDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 47,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 48
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BDDF",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 22,
+        "PRIMARY_INCOMPLETE": 1,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 24
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "BDEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 93,
+        "PRIMARY_INCOMPLETE": 2,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "UNRESOLVED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE"
+      ],
+      "key": "BEEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 49,
+        "PRIMARY_INCOMPLETE": 15
+      },
+      "recorded_aggregate_summary": false,
+      "registered": 64
+    },
+    {
+      "disposition": "UNRESOLVED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE"
+      ],
+      "key": "CCCD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 18,
+        "PRIMARY_INCOMPLETE": 14
+      },
+      "recorded_aggregate_summary": false,
+      "registered": 32
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "CCDD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 18,
+        "PRIMARY_INCOMPLETE": 5,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 24
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "CCDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 90,
+        "PRIMARY_INCOMPLETE": 5,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "CCDF",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 41,
+        "PRIMARY_INCOMPLETE": 6,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 48
+    },
+    {
+      "disposition": "UNRESOLVED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE"
+      ],
+      "key": "CCEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 82,
+        "PRIMARY_INCOMPLETE": 14
+      },
+      "recorded_aggregate_summary": false,
+      "registered": 96
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "CDDD",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 6,
+        "PRIMARY_INCOMPLETE": 1,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 8
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "CDDE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 40,
+        "PRIMARY_INCOMPLETE": 7,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 48
+    },
+    {
+      "disposition": "COVERED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "VERIFIED_POSITIVE"
+      ],
+      "key": "CDDF",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 19,
+        "PRIMARY_INCOMPLETE": 4,
+        "VERIFIED_POSITIVE": 1
+      },
+      "recorded_aggregate_summary": true,
+      "registered": 24
+    },
+    {
+      "disposition": "UNRESOLVED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE"
+      ],
+      "key": "CDEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 82,
+        "PRIMARY_INCOMPLETE": 14
+      },
+      "recorded_aggregate_summary": false,
+      "registered": 96
+    },
+    {
+      "disposition": "UNRESOLVED",
+      "durable_placement_statuses": [
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE",
+        "PRIMARY_INCOMPLETE"
+      ],
+      "key": "CEEE",
+      "placement_status_counts": {
+        "NO_DURABLE_OBSERVATION": 50,
+        "PRIMARY_INCOMPLETE": 14
+      },
+      "recorded_aggregate_summary": false,
+      "registered": 64
+    }
+  ],
+  "placement_counts": {
+    "NO_DURABLE_OBSERVATION": 1960,
+    "PRIMARY_INCOMPLETE": 152,
+    "VERIFIED_POSITIVE": 24
+  },
+  "positives": {
+    "AACD": {
+      "edge_differences": 196,
+      "full_rows": 27,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 16,
+      "whole_type_growth_ready": true
+    },
+    "ABCD": {
+      "edge_differences": 204,
+      "full_rows": 29,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 18,
+      "whole_type_growth_ready": true
+    },
+    "ABDE": {
+      "edge_differences": 212,
+      "full_rows": 31,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          5
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 20,
+      "whole_type_growth_ready": true
+    },
+    "ACCD": {
+      "edge_differences": 212,
+      "full_rows": 31,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          3,
+          1
+        ]
+      ],
+      "placement_index": 5,
+      "residual_rows": 20,
+      "whole_type_growth_ready": true
+    },
+    "ACDD": {
+      "edge_differences": 212,
+      "full_rows": 31,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          5,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 20,
+      "whole_type_growth_ready": true
+    },
+    "ACDE": {
+      "edge_differences": 220,
+      "full_rows": 33,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 1,
+      "residual_rows": 22,
+      "whole_type_growth_ready": true
+    },
+    "ADDE": {
+      "edge_differences": 220,
+      "full_rows": 33,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          5
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 22,
+      "whole_type_growth_ready": true
+    },
+    "BBCD": {
+      "edge_differences": 212,
+      "full_rows": 31,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          5,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 1,
+      "residual_rows": 20,
+      "whole_type_growth_ready": true
+    },
+    "BBDE": {
+      "edge_differences": 220,
+      "full_rows": 33,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 1,
+      "residual_rows": 22,
+      "whole_type_growth_ready": true
+    },
+    "BBDF": {
+      "edge_differences": 228,
+      "full_rows": 35,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          5,
+          3
+        ],
+        [
+          3,
+          3,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 1,
+      "residual_rows": 24,
+      "whole_type_growth_ready": true
+    },
+    "BBEE": {
+      "edge_differences": 228,
+      "full_rows": 35,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 6,
+      "residual_rows": 24,
+      "whole_type_growth_ready": true
+    },
+    "BCCD": {
+      "edge_differences": 220,
+      "full_rows": 33,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          1
+        ],
+        [
+          5,
+          5,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 5,
+      "residual_rows": 22,
+      "whole_type_growth_ready": true
+    },
+    "BCDD": {
+      "edge_differences": 220,
+      "full_rows": 33,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          5,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 22,
+      "whole_type_growth_ready": true
+    },
+    "BCDE": {
+      "edge_differences": 228,
+      "full_rows": 35,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          1,
+          5,
+          3
+        ],
+        [
+          3,
+          5,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 6,
+      "residual_rows": 24,
+      "whole_type_growth_ready": true
+    },
+    "BCDF": {
+      "edge_differences": 236,
+      "full_rows": 37,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          3,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 9,
+      "residual_rows": 26,
+      "whole_type_growth_ready": true
+    },
+    "BDDE": {
+      "edge_differences": 228,
+      "full_rows": 35,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          5
+        ]
+      ],
+      "placement_index": 0,
+      "residual_rows": 24,
+      "whole_type_growth_ready": true
+    },
+    "BDDF": {
+      "edge_differences": 236,
+      "full_rows": 37,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          1,
+          3,
+          5,
+          3
+        ],
+        [
+          3,
+          3,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 1,
+      "residual_rows": 26,
+      "whole_type_growth_ready": true
+    },
+    "BDEE": {
+      "edge_differences": 236,
+      "full_rows": 37,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 2,
+      "residual_rows": 26,
+      "whole_type_growth_ready": true
+    },
+    "CCDD": {
+      "edge_differences": 228,
+      "full_rows": 35,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          1,
+          5,
+          3,
+          3
+        ],
+        [
+          5,
+          1,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 5,
+      "residual_rows": 24,
+      "whole_type_growth_ready": true
+    },
+    "CCDE": {
+      "edge_differences": 236,
+      "full_rows": 37,
+      "marked_cuts": 3,
+      "placement": [
+        [
+          1,
+          3,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 5,
+      "residual_rows": 26,
+      "whole_type_growth_ready": true
+    },
+    "CCDF": {
+      "edge_differences": 244,
+      "full_rows": 39,
+      "marked_cuts": 3,
+      "placement": [
+        [
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 6,
+      "residual_rows": 28,
+      "whole_type_growth_ready": true
+    },
+    "CDDD": {
+      "edge_differences": 228,
+      "full_rows": 35,
+      "marked_cuts": 1,
+      "placement": [
+        [
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          5,
+          3,
+          3
+        ]
+      ],
+      "placement_index": 1,
+      "residual_rows": 24,
+      "whole_type_growth_ready": true
+    },
+    "CDDE": {
+      "edge_differences": 236,
+      "full_rows": 37,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 7,
+      "residual_rows": 26,
+      "whole_type_growth_ready": true
+    },
+    "CDDF": {
+      "edge_differences": 244,
+      "full_rows": 39,
+      "marked_cuts": 2,
+      "placement": [
+        [
+          3,
+          1,
+          5,
+          3
+        ],
+        [
+          3,
+          5,
+          5,
+          3
+        ]
+      ],
+      "placement_index": 4,
+      "residual_rows": 28,
+      "whole_type_growth_ready": true
+    }
+  },
+  "primary_incomplete_reasons": {
+    "PRIMARY_PLACEMENT_NODES": 152
+  },
+  "run_id": "d235-growth-marked-pair-kernel-002",
+  "run_record_count": 226,
+  "unvisited_after_charge_reconciliation": 1959
+}

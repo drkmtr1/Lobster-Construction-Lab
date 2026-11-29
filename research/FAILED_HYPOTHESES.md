@@ -1024,3 +1024,7 @@ The D234 obstruction for two disjoint reservoir exchanges remains valid at its e
 ## D235 working-set qualification stop
 
 The retained Windows Job setup with the added per-process working-set setting could not be qualified under the admitted local token. The native API returned 1314 before child creation in the inert observer. Empty Jobs with the working-set flag reproduced the error in Basic and Extended forms, while the retained limit configuration passed without that flag. This is solely an operational gate and leaves every residual placement unvisited. No mathematical marked-architecture exclusion follows. [Qualification evidence](../evidence/validation/D235_OPERATIONAL_QUALIFICATION_001/QUALIFICATION_BLOCKER.md).
+
+## D235 V2 bounded stop
+
+The previously registered marked diagnosis stopped at the 26,000,000 shared charge ceiling. Six aggregate types have no audited-positive observation. There was no corroborated exhaustion, contradiction, pending audit or architecture exclusion. Placement and shared limits leave an incomplete search and do not exclude marked seeds, other S2 geometry or ordinary gracefulness. The V1 native privilege blocker remains historical. The V2 committed-memory setting passed the separately approved native gate. [Actual V2 result](../evidence/runs/d235-growth-marked-pair-kernel-002/EXECUTION_REPORT.md).

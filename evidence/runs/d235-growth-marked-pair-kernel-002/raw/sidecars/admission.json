@@ -1,0 +1,83 @@
+{
+  "decision": "AUTHORIZE_D235_EXECUTION",
+  "operational_version": "D235-operations-v2",
+  "run_id": "d235-growth-marked-pair-kernel-002",
+  "test_case": "",
+  "verified_checkpoint": "b33ee51272a319399fb4ad41883e69f7ba728372",
+  "execution_checkout": "0df256972d4ecfd65fe52c0de598fcc458184324",
+  "authority_checkpoint": "ed2b8a7f5cf000e837668d85063b414fbf5898e6",
+  "source_manifest_sha256": "90231bc4b6506c30fff9a96ebbd4e9880e86ee7cf060f2555e0791c5136ec723",
+  "registration_sha256": "c5e954e247798a0768658ec30d4434b8e92db844bf451b875600818db5cfc654",
+  "runtime_sha256": "3fd9fe7d3cac4fa6bfea406e2e8e0a2d07817a82fabba54993d97e23826b8241",
+  "job_memory_sha256": "72ef95f1b9cb26ea8a1e7664544920eb72f4d37e80113e887d97fc79c50e6b04",
+  "memory_contract": {
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "active_limit": 2
+  },
+  "memory_probe_sha256": "29178723cee6f3fb7a326d508b92935158598882e71873f20d239ec46c08f58b",
+  "qualification_manifest_sha256": "2bf54e17b75d11d1d42af3b35ec3c57825888bc6baf37089c45b5db7b6c8e11c",
+  "qualified_supervision": "2bf54e17b75d11d1d42af3b35ec3c57825888bc6baf37089c45b5db7b6c8e11c",
+  "director_review": "Director accepts exact D235 preparation b33ee51272a319399fb4ad41883e69f7ba728372 and its execution ceilings; recorded at ed2b8a7f5cf000e837668d85063b414fbf5898e6.",
+  "owner_authorization": "Owner directive 'D235 V2 — Director Acceptance, Versioned Memory-Contract Recovery and One-Shot Scientific Execution', one release after committed-memory qualification; recorded at ed2b8a7f5cf000e837668d85063b414fbf5898e6.",
+  "verified_utc": "2026-11-29T03:24:41.8148203+00:00",
+  "runtime": {
+    "implementation": "cpython",
+    "version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "machine": "AMD64",
+    "executable": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+    "base_executable": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "prefix": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv",
+    "base_prefix": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313",
+    "dont_write_bytecode": true,
+    "applicable_module_files": [
+      "lcl/__init__.py",
+      "lcl/budget.py",
+      "lcl/engines.py",
+      "lcl/model.py",
+      "lcl/records.py",
+      "lcl/search.py",
+      "lcl/verify.py",
+      "research/d229_homogeneous_pair_kernel/audit.py",
+      "research/d229_homogeneous_pair_kernel/coverage.py",
+      "research/d229_homogeneous_pair_kernel/model.py",
+      "research/d229_homogeneous_pair_kernel/retained.py",
+      "research/d229_homogeneous_pair_kernel/search.py",
+      "research/d231_unequal_pair_kernel/audit.py",
+      "research/d231_unequal_pair_kernel/driver.py",
+      "research/d231_unequal_pair_kernel/model.py",
+      "research/d204_readiness_v9/native.py"
+    ],
+    "startup_paths": [
+      "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\DLLs",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\Lib",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313",
+      "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv",
+      "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Lib\\site-packages"
+    ],
+    "standard_library_shadow_checks": 22,
+    "uninvoked_optional_adapters": [
+      "networkx",
+      "sympy",
+      "z3"
+    ],
+    "lookup": "PathFinder only, no project or task modules imported",
+    "probe_cpu_seconds": 0.25,
+    "launcher_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+    "base_sha256": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+    "dll_sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+    "venv_config_sha256": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b",
+    "native_api_probe": {
+      "executable": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "kernel_exports_resolved": 10,
+      "source_modules_imported": 0,
+      "processes_or_jobs_created_by_probe": 0
+    }
+  },
+  "native_sha256": "a5f0448841bdc639a5ed1d278fe4c416c524f190bcf09babb1dce4a7c0cfff16",
+  "observer_sha256": "879562dd1b2350ebfb8a6912857acec7dc183d88d5f686f0378780f16577d67c",
+  "outer_adapter_sha256": "c9fe864270f8539581bf00b37720cc6e2363300e83bbc9ae0c2986d203706f8e",
+  "inner_wall_seconds": 778
+}

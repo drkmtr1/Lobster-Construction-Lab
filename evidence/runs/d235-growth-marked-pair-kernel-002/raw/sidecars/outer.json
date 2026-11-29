@@ -1,0 +1,42 @@
+{
+  "run_id": "d235-growth-marked-pair-kernel-002",
+  "receipt": "runs/d235-growth-marked-pair-kernel-002-admission.json",
+  "receipt_sha256": "5adaea6dbeb7c2a2979160806a3ce5025afa9fac84dde9d65ceb2f03c66698c6",
+  "start_utc": "2026-11-29T03:24:42.1564902+00:00",
+  "end_utc": "2026-11-29T03:27:03.7834624+00:00",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d235_operations_v2\\observe_v2.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d235-growth-marked-pair-kernel-002-admission.json\"",
+    "5adaea6dbeb7c2a2979160806a3ce5025afa9fac84dde9d65ceb2f03c66698c6",
+    "260799156"
+  ],
+  "observer_pid": 12120,
+  "observer_signaled": true,
+  "observer_exit": 1,
+  "outer_status": "NATURAL",
+  "error": null,
+  "outer_stop_seconds": 779.0,
+  "hard_seconds": 780.0,
+  "foreground_seconds": 141.6262483,
+  "observer_cpu_seconds": 1.140625,
+  "outer_monitor_cpu_seconds": 3.15625,
+  "combined_cpu_seconds": 142.75,
+  "cpu_ceiling_seconds": 600.0,
+  "member_exit": {
+    "suspended": {
+      "pid": 15196,
+      "signaled": true,
+      "cpu_seconds": 0.0
+    },
+    "worker": {
+      "pid": 16776,
+      "signaled": true,
+      "cpu_seconds": 138.453125
+    }
+  },
+  "released": true,
+  "inner_sha256": "945edfdf77aac7b47eef44646d2710de9e5632908c09ddfff74e4979a00d572e"
+}
