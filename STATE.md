@@ -226,11 +226,11 @@ D234 proves D233's reduced-padding corollary using independently supplied groups
 
 ## One next action
 
-Director review of D240.
+D241 symbolic challenge of movable exterior marks and independent arbitrary-odd flank supply.
 
-## D240 current result
+## D240 Director-accepted result
 
-**SYMBOLICALLY PROVED.** The exact D239 order-stable, constant-parity, integer unit-step affine hub-zero model for \(h=11+k,\ell=2,j=17+2k\) cannot supply the whole ray. The independent mathematical and strategic reviews passed. The D239 proposal is symbolically resolved and superseded, never implemented or executed, with its original bytes retained. No finite-order or ordinary gracefulness exclusion follows. D236's general compatible-kernel and reconstruction obligations, D237/D239's exact paired subfamilies, and all historical statuses remain in their stated scopes. KEEP v17. [Proof](research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md) · [Review](evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/SEPARATE_MATHEMATICAL_REVIEW.md) · [Handoff](handoffs/CODEX-20261128-d240-unit-step-affine-obstruction.md)
+**DIRECTOR ACCEPTED — SYMBOLICALLY PROVED.** The exact D239 order-stable, constant-parity, integer unit-step affine hub-zero model for \(h=11+k,\ell=2,j=17+2k\) cannot supply the whole ray. The independent mathematical and strategic reviews passed. The D239 proposal is symbolically resolved and superseded, never implemented or executed, with its original bytes retained. No finite-order or ordinary gracefulness exclusion follows. D236's general compatible-kernel and reconstruction obligations, D237/D239's exact paired subfamilies, and all historical statuses remain in their stated scopes. KEEP v17. [Proof](research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md) · [Review](evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/SEPARATE_MATHEMATICAL_REVIEW.md) · [Handoff](handoffs/CODEX-20261128-d240-unit-step-affine-obstruction.md)
 
 ## D239 retained result
 
@@ -508,3 +508,5 @@ The Director accepts the exact finite paired positive and observed natural execu
 ## D239 Director disposition
 
 The Director accepts D239 at `562b167f344640af5de85b8ed7dcd41ce3a43de5` within its exact mathematical, historical evidence and prospective v17 reliability-policy scopes. Preserve the supplied domains, unresolved complement and original proposal. D240 is bounded symbolic work only. [Acceptance](evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/D239_ACCEPTANCE.json).
+
+D240 is Director accepted at `7a14bcc034e43cdd492158dee2a6832d5876972c` within its exact symbolic affine obstruction, separate review and historical custody scopes. The original D239 proposal is symbolically resolved and superseded; it was never implemented or executed. The Director directly checked ten artifact hashes and byte lengths, proof, reviews, ledgers, live ancestry, both remote upstream pins and v17 continuity. Local cleanliness, local protected refs and baseline custody are Codex-verified. [Acceptance](evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/D240_ACCEPTANCE.json).
