@@ -1,0 +1,5 @@
+# D266 Director acceptance
+
+The Director accepts D266 at `6f873de791e63d84d01745feb083d54e2f979ff5` for every registered arbitrary-positive-odd four-section original at h≥10, exact reconstruction, independent flanks and literal reversal, the selective L1 pump and FREE4, seven analytical restricted shared-skew negatives and the physical bypass of the remaining numerical cells. Direct review checked all 190 dispositions, 6,735 positive rows, 78 marks, 168 pump-control rows, 24 named labelings and 6,360 original/folded differences. Twenty of 33 manifest files, the manifest and separate handoff were hashed by the Director; no discrepancies were observed.
+
+Receiving intake checked all 33 artifacts by bytes, SHA-256 and Git blob, 40 frozen inputs, manifest `903c4af21a1f088cc8c2cf3dd174edfbdc1cc9cfab5dcaeb0b4293dc83c3ea2b` and handoff `be8a52a5ab358593a9ab10122bc65b8b3e1e2624a87ef7aed1f0ca35473d90fc`. Local and live LCL and upstream heads, protected checker, AGENTS, reliability v17, baseline tag/peel and adopted rev1 matched. Historical dispositions and unrelated capture refs are preserved. D267 proceeds under the separate v22/rev1 bounded authority.

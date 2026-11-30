@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D266 complete registered h*=13 and all four odd-quota residues, awaiting Director review.
+**Current objective:** D267 independent even returning packets and mixed-parity reduction.
 
 ## Checkpoints and authority
 
@@ -24,7 +24,7 @@
 - **Latest accepted:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separate acceptance `54fb73033b5f7b49eee97d975a2e94f744b16170`. [Acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
 - **Latest accepted:** D264 at `d474b3c7e2524bcf0337dcf4f53cff83a3cfab08`, separate acceptance `ccc4797492c52df6f52ac70cc32a15148091b77e`. [Acceptance](evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
 - **Latest accepted:** D265 at `95a5b20a1348cbfe7109a4bdd5c5abc761e6dd0d`, separately synchronized at `65003b4f38d07e555929b4367e7ab4854f8a063c`. [Acceptance](evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
-- **Authority:** D266 completed by symbolic proof and fixed verification. No science release or successor authority.
+- **Authority:** D267 only. Symbolic donor crosswalk before a targeted gate; three reviewed repair reserves, no broad allocation census.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -56,4 +56,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D266.**
+**Execute the D267 symbolic donor and hard-key gate.**
