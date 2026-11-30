@@ -1451,3 +1451,7 @@ D268 was accepted separately at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. Use 
 ## D269 Director acceptance
 
 Accepted at `f303db2b86d8304cbe6d4791662cd236de0883a2` at exact scope. D270 independently matched 79 artifacts, 28 source/config identities, 93 runtime identities and all frozen roster copies. B2 remains finite and ordinary. [Acceptance](../evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md).
+
+## D270 pivot to complete reflected allocation
+
+D269's separate acceptance was synchronized at `71a38b8a2b97b8be70a0ff3afb2b4dc7425d4b16`. Replace mandatory alternating transfers by the exact folded row language, retaining every tag and central row. A constructive finite magnitude basis, single-host cutoff, explicit anchored and cap shells, and inherited sparse growth discharge the structural gate without discovery. Freeze exact named fixed targets and retain the one audit endpoint repair under fresh identity. [Registration](../evidence/validation/D270_REFLECTED_ALLOCATION/REGISTRATION.md) · [Proof](D270_GENERAL_REFLECTED_ALLOCATION.md).

@@ -1461,3 +1461,27 @@ With the imbalance-three exchange band, the two same-side homogeneous exceptions
   "navigation":["evidence/validation/D269_TRANSFER_ORDERS/repair-003/science-001/B2-raw.json"],"supersedes":[]
 }
 ```
+
+## D270 fixed-role moment and uniform transport obstructions
+
+**Exact restricted findings pending Director review.** The necessary distinct-high-input moment bounds A2 at its specified L14 placement by u≤4; lawful placement ordering removes that particular moment violation. The all-unit preservation role roster likewise fails the bound, and an active extreme exchange low cannot always grow alone. Odd cap total is incompatible with the uniform old-row translation, and the direct preservation offset shift does not carry doubled marks. No ordinary exclusion follows.
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D270-MOMENT-TRANSPORT-OBSTRUCTIONS","investigations":["D270"],"kind":"obstruction","status":"refuted",
+  "title":"Moment obstructions to fixed-role rays and uniform cap transport",
+  "aliases":["A2 L14 moment","odd cap total","doubled preservation marks","extreme exchange low"],
+  "mechanism":"Exact high-input first moment and rank bound; low difference and high sum force a fixed translation.",
+  "input":"Actual numerical role assignment or the stated uniform translation.",
+  "topology":"Fixed D268/D269 preservation or exchange bands and prescribed cap geometry.",
+  "domain":"Specific role rays, all-unit preservation and odd fresh totals for uniform carry.",
+  "ports":"No changes to actual quotas, placement or designated anchors within each asserted obstruction.",
+  "resources":"Both input and weight palettes and the exact high sum.",
+  "output":"Discriminating necessary bounds and scoped transport failures.",
+  "exclusion":"The named original may use a different allocation or reconstruction.",
+  "dependencies":["K-D270-REFLECTED-MAGNITUDE-BASES"],"compatibility":[],
+  "primary":["research/D270_GENERAL_REFLECTED_ALLOCATION.md::## 4. Moment bounds and actual adaptive selection","research/D270_GENERAL_REFLECTED_ALLOCATION.md::## 5. Exact compatible predicates and reconstruction"],
+  "disposition":["research/FAILED_HYPOTHESES.md::## D270 fixed-role moment and uniform transport obstructions"],
+  "navigation":[],"supersedes":[]
+}
+```
