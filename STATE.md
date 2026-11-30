@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D270 reflected allocation language and independent magnitude shells.
+**Current objective:** D271 parity-complete local shells and uniform dense-quota supply.
 
 ## Checkpoints and authority
 
@@ -29,8 +29,8 @@
 - **Latest accepted:** D267 at `b2089c4558828ede8a4100ae400fc157fbe3a5b2`, separately synchronized at `d8856216801933934f6b676734d41fa24e2534ee`. [Acceptance and baseline reconciliation](evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
 - **Latest accepted:** D268 at `d87b13bf923f9e616653983981e540dee2fd802a`; separate synchronized acceptance at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. [Acceptance and policy reconciliation](evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).
 - **Latest accepted:** D269 at `f303db2b86d8304cbe6d4791662cd236de0883a2`. [Director acceptance](evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md) · [D269 handoff](handoffs/CODEX-20261130-d269-transfer-orders.md).
-- **Pending Director review:** D270 exact reflected allocation and finite magnitude bases, independent shells, new sparse B2 lift and anchored exchange reconstruction. [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
-- **Authority:** D270 execution closed. Retain v24/S07, adopted rev1 and repository v17. Rev2 remains proposed. No policy release or successor authority.
+- **Latest accepted:** D270 at `c6c65d84e35243ceb5edc8c135f97c0905d7686c`. [Director acceptance](evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
+- **Authority:** D271 only. Retain v24/S07, adopted rev1 and repository v17. Rev2 remains proposed. No policy release or successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -63,4 +63,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D270.**
+**Execute authorized D271 parity shells and dense-quota verification.**

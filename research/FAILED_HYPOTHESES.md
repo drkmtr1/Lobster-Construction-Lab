@@ -1464,7 +1464,7 @@ With the imbalance-three exchange band, the two same-side homogeneous exceptions
 
 ## D270 fixed-role moment and uniform transport obstructions
 
-**Exact restricted findings pending Director review.** The necessary distinct-high-input moment bounds A2 at its specified L14 placement by u≤4; lawful placement ordering removes that particular moment violation. The all-unit preservation role roster likewise fails the bound, and an active extreme exchange low cannot always grow alone. Odd cap total is incompatible with the uniform old-row translation, and the direct preservation offset shift does not carry doubled marks. No ordinary exclusion follows.
+**Director-accepted restricted findings.** The necessary distinct-high-input moment bounds A2 at its specified L14 placement by u≤4; lawful placement ordering removes that particular moment violation. The all-unit preservation role roster likewise fails the bound, and an active extreme exchange low cannot always grow alone. Odd cap total is incompatible with the uniform old-row translation, and the direct preservation offset shift does not carry doubled marks. No ordinary exclusion follows.
 
 ```lcl-capability
 {

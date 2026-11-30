@@ -3764,11 +3764,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D270 complete reflected row language and magnitude bases
 
-**Pending Director review.** Exact finite-band feasibility for a fixed bounded-offset roster, including both width parities, all central exceptions and exact host counts. Connected Euler extraction gives bounded bases with simple-cycle generators, including a finite reduction on each sparse stratum. A pure-run argument gives a linear-in-fixed-demand cutoff and one marked representative for a single growing host in each width parity. Neither reduction asserts general seed positivity.
+**Director-accepted at exact scope.** Exact finite-band feasibility for a fixed bounded-offset roster, including both width parities, all central exceptions and exact host counts. Connected Euler extraction gives bounded bases with simple-cycle generators, including a finite reduction on each sparse stratum. A pure-run argument gives a linear-in-fixed-demand cutoff and one marked representative for a single growing host in each width parity. Neither reduction asserts general seed positivity.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D270-REFLECTED-MAGNITUDE-BASES","investigations":["D270"],"kind":"formulation","status":"pending",
+  "schema":1,"id":"K-D270-REFLECTED-MAGNITUDE-BASES","investigations":["D270"],"kind":"formulation","status":"accepted",
   "title":"Exact reflected allocation language with finite and single-host magnitude bases",
   "aliases":["width parity","central exceptions","Euler support","pure-run compression","finite parity tail"],
   "mechanism":"Folded bandwidth, free and scheduled tagged outputs, boundary masks, exact weighted Euler extraction, connected-support cycle removal and single-host self-loop cutoff.",
@@ -3788,11 +3788,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D270 independent shells, sparse B2 lifts and exact compatible predicates
 
-**Pending Director review.** Outer shells visit every active shift of both skeletons with independent even increments above bridge costs. An explicit prefix restores both S2 designations for the exchange incoming cores. A separate cap shell preserves both inherited replacements for the even-total uniform carry. B2 grows independently at six specified hosts without a full bridge. All four D268 topologies have the displayed conditional named preparation, not general compatible mixed-kernel positivity.
+**Director-accepted at exact scope.** Outer shells visit every active shift of both skeletons with independent even increments above bridge costs. An explicit prefix restores both S2 designations for the exchange incoming cores. A separate cap shell preserves both inherited replacements for the even-total uniform carry. B2 grows independently at six specified hosts without a full bridge. All four D268 topologies have the displayed conditional named preparation, not general compatible mixed-kernel positivity.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D270-INDEPENDENT-SHELLS","investigations":["D270"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D270-INDEPENDENT-SHELLS","investigations":["D270"],"kind":"extension-supplier","status":"accepted",
   "title":"Independent even outer shells and anchored exchange growth",
   "aliases":["sparse B2","return-compatible shell","S2 reanchor","two output lanes","cap bridge"],
   "mechanism":"Reflected returning excursions, host-specific self-loops, raw middle translation, and an exact three-column S2 reanchor.",

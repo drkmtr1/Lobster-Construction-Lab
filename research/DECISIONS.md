@@ -1455,3 +1455,7 @@ Accepted at `f303db2b86d8304cbe6d4791662cd236de0883a2` at exact scope. D270 inde
 ## D270 pivot to complete reflected allocation
 
 D269's separate acceptance was synchronized at `71a38b8a2b97b8be70a0ff3afb2b4dc7425d4b16`. Replace mandatory alternating transfers by the exact folded row language, retaining every tag and central row. A constructive finite magnitude basis, single-host cutoff, explicit anchored and cap shells, and inherited sparse growth discharge the structural gate without discovery. Freeze exact named fixed targets and retain the one audit endpoint repair under fresh identity. [Registration](../evidence/validation/D270_REFLECTED_ALLOCATION/REGISTRATION.md) · [Proof](D270_GENERAL_REFLECTED_ALLOCATION.md).
+
+## D270 Director acceptance
+
+Accepted at `c6c65d84e35243ceb5edc8c135f97c0905d7686c` at exact scope. D271 intake matched all 33 artifacts, 34 bindings and 93 runtime files before the new task. Preserve the remaining compatible mixed-kernel obligation. [Acceptance](../evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md).
