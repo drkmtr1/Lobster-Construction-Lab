@@ -1587,3 +1587,7 @@ The 28 registered common-five keys and all larger odd common values are symbolic
 ## D265 small-right physical obligation discharged
 
 All registered arbitrary-positive-odd profiles at (18,5) and (20,3) now have exact compatible supply, independent flanks and admitted restoration. The equal-core criterion is a separate conditional domain at all other registered splits. General heterogeneous coverage outside the union of proved domains remains open, including other finite representative cases. D256's historical incomplete placements and thirteen standalone obligations retain their scope. [D265 proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).
+
+## D266 registered arbitrary-positive-odd physical obligation discharged
+
+D266 supplies all registered odd-quota profiles at h*=13 across every split. Together with D251, D252 and D255 this discharges the four reduced odd-quota kernel obligations for D236 at h≥10. D266's 26 bypassed numerical keys and seven restricted negatives do not carry physical exclusions or open physical duties in that geometry. The earlier D256 standalone investigations, mixed parity, other geometries and smaller or unregistered cases retain their previous dispositions. [D266 theorem](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).

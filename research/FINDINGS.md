@@ -3467,11 +3467,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D265 adjacent-five arbitrary-right supplier
 
+**Director disposition — ACCEPTED** at exact scope. [Separate acceptance](../evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
+
 **Pending Director review.** Every common odd quota and every mixed adjacent-five base u≡1 mod 4 admits independent arbitrary positive odd right demands and exterior. Four exact shared H4 skew seeds, closed blocks, and a terminal width-six completion handle all 32 registered keys and the u=9 lift. [Proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","investigations":["D265"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","investigations":["D265"],"kind":"standalone-supplier","status":"accepted",
   "title":"Adjacent-five returning core with unrestricted right singles",
   "aliases":["arbitrary right-singleton extension","mixed five seeds","terminal width-six 333","closed-prefix plus four"],
   "mechanism":"Shared H4 reservoir with distinct positive shift conversions, closed projected lifts and terminal binary completion.",
@@ -3484,18 +3486,20 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No arbitrary prescribed orientation or mixed base u≡3 mod 4 is asserted. The terminal 333 block need not keep a skew.",
   "dependencies":["K-D264-COMMON-FIVE-SUPPLY","K-D259-SMALL-RETURN-SKEW","D260"],"compatibility":[],
   "primary":["research/D265_ADJACENT_FIVE_SMALL_RIGHT.md::## Exact right-singleton continuation","research/D265_ADJACENT_FIVE_SMALL_RIGHT.md::## Unit-right mixed-five literals and adjacent lift"],
-  "disposition":["research/FINDINGS.md::## D265 adjacent-five arbitrary-right supplier"],
+  "disposition":["research/FINDINGS.md::## D265 adjacent-five arbitrary-right supplier","research/DECISIONS.md::## D265 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d265-adjacent-five.md"],"supersedes":[]
 }
 ```
 
 ## D265 complete small-right physical supply
 
+**Director disposition — ACCEPTED** at exact scope. [Separate acceptance](../evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
+
 **Pending Director review.** Every registered arbitrary-positive-odd profile at (18,5) and (20,3) is supplied, with independent odd flanks, both named designations and literal reversal. The quota-u single and two same-side common-pair multiplicity criterion is sufficient more generally. [Proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D265-COMPLETE-SMALL-RIGHT-PHYSICAL","investigations":["D265"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D265-COMPLETE-SMALL-RIGHT-PHYSICAL","investigations":["D265"],"kind":"standalone-supplier","status":"accepted",
   "title":"Complete registered small-right odd physical supply",
   "aliases":["eighteen left five right","twenty left three right","packet before singles","common-five multiplicity criterion"],
   "mechanism":"D260 large-bank split or five names in one four-bin left alphabet; packet selected before right singles.",
@@ -3508,7 +3512,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No universal heterogeneous claim at other splits, and no change to historical dense cap obligations.",
   "dependencies":["K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","K-D260-GUARDED-H13-PHYSICAL","D236","D244"],"compatibility":[],
   "primary":["research/D265_ADJACENT_FIVE_SMALL_RIGHT.md::## Complete physical selector and reconstruction"],
-  "disposition":["research/FINDINGS.md::## D265 complete small-right physical supply"],
+  "disposition":["research/FINDINGS.md::## D265 complete small-right physical supply","research/DECISIONS.md::## D265 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d265-adjacent-five.md"],"supersedes":[]
+}
+```
+
+## D266 exact shared L1 pump and bounded-free symbolic menu
+
+**Pending Director review.** The witnessed shared mark permits independent L1+2 growth and transports through FREE4. All 130 upper-bin keys and 27 binary-bin keys have exact shared-skew suppliers. Seven pure unit-free cells are restricted shared-skew negatives and 26 remain bypassed. [Proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D266-SELECTIVE-L1-BOUNDED-FREE","investigations":["D266"],"kind":"extension-supplier","status":"pending",
+  "title":"Selective L1 pump and independent bounded-free shared cores",
+  "aliases":["shared H4 skew","selective L1 pump","FREE4","closed marked block","157 shared positives"],
+  "mechanism":"Actual tagged frontier permutation pump, marked closed block, pure seeds, identity weight exchanges and independent projected free rise.",
+  "input":"Exact witnessed shared skew mark for the pump, or one of the exact literal and constructive seeds.",
+  "topology":"g5 S2 returning core with both actual designations.",
+  "domain":"All upper bins at q odd, exact lower binary subdomains. Width-75 register of 190 shapes.",
+  "ports":"L1 and two complete free pairs, independent right/exterior continuation via D265.",
+  "resources":"Both exact permutations, genuine mark, old and fresh terminal index sets.",
+  "output":"Repeated selective L1 growth or an independently supplied exact bounded-free unit-right core.",
+  "exclusion":"Seven scoped shared negatives and 26 bypassed cells remain distinct. No necessary physical cut or mark.",
+  "dependencies":["K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","K-D264-LOCAL-EXTERIOR-PUMP","D259","D260"],"compatibility":[],
+  "primary":["research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Selective L1 pump","research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Closed insertions and exact symbolic menu"],
+  "disposition":["research/FINDINGS.md::## D266 exact shared L1 pump and bounded-free symbolic menu"],
+  "navigation":["evidence/validation/D266_BOUNDED_FREE/fixed-001/CROSSWALK.json"],"supersedes":[]
+}
+```
+
+## D266 complete registered odd physical supply in all four residues
+
+**Pending Director review.** All registered positive-odd h*=13 splits have compatible S2 core/cap supply and literal named reconstruction. Together with D251, D252, D255 and D236 this supplies every h≥10 in the registered geometry. [Proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D266-COMPLETE-REGISTERED-ODD-RESIDUES","investigations":["D266"],"kind":"standalone-supplier","status":"pending",
+  "title":"Complete registered positive-odd physical supply for h at least ten",
+  "aliases":["all h*=13 splits","four reduced residues","adaptive binary bypass","named exact restoration"],
+  "mechanism":"Bounded-bin same-side pair selection, exact upper-bin or binary supplier, common-seven exception, compatible D236 reverse restoration.",
+  "input":"Registered four-section geometry with even left at least two, odd right at least three, sum 2h−3, and independently odd interior and flank quotas.",
+  "topology":"Registered named four-section lobster family and literal reversal.",
+  "domain":"All h≥10 in the registered geometry, using the four reduced residues.",
+  "ports":"Actual named whole pairs, both inherited anchors, independent terminal cap and two exterior incidences.",
+  "resources":"Exact finite D236 packet log, shared or alternate compatible core, and D241 reconstruction.",
+  "output":"Independent compatible S2 supply and graceful named original/reversal in scope.",
+  "exclusion":"No general lobster theorem, no parity or smaller-geometry extension, and no change to standalone D256 dispositions.",
+  "dependencies":["K-D266-SELECTIVE-L1-BOUNDED-FREE","K-D265-COMPLETE-SMALL-RIGHT-PHYSICAL","D251","D252","D255","D236"],"compatibility":[],
+  "primary":["research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Adaptive physical selection, including the binary branch","research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Names, restoration and all four residues"],
+  "disposition":["research/FINDINGS.md::## D266 complete registered odd physical supply in all four residues"],
+  "navigation":["handoffs/CODEX-20261129-d266-bounded-free.md"],"supersedes":[]
 }
 ```

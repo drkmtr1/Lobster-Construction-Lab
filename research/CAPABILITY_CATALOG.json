@@ -4297,10 +4297,12 @@
         "D260"
       ],
       "disposition": [
-        "research/FINDINGS.md::## D265 adjacent-five arbitrary-right supplier"
+        "research/FINDINGS.md::## D265 adjacent-five arbitrary-right supplier",
+        "research/DECISIONS.md::## D265 Director acceptance"
       ],
       "disposition_locators": [
-        "research/FINDINGS.md:3468"
+        "research/FINDINGS.md:3468",
+        "research/DECISIONS.md:1418"
       ],
       "domain": "All positive odd common quotas. Mixed bases u≡1 mod 4, with free assignments among the five roles.",
       "exclusion": "No arbitrary prescribed orientation or mixed base u≡3 mod 4 is asserted. The terminal 333 block need not keep a skew.",
@@ -4317,7 +4319,7 @@
       "navigation_locators": [
         "handoffs/CODEX-20261129-d265-adjacent-five.md"
       ],
-      "origin": "research/FINDINGS.md:3472",
+      "origin": "research/FINDINGS.md:3474",
       "output": "Exact S2 source ready for the independent D259 return; all 32 base keys and u=9 lifts.",
       "ports": "L1,L2,H2,L3,H3 in the supplied orientation; H4,L5,L6 independently odd; L4 exterior; both anchors.",
       "primary": [
@@ -4329,7 +4331,7 @@
         "research/D265_ADJACENT_FIVE_SMALL_RIGHT.md:19"
       ],
       "resources": "Two raw permutations, H4 shared cut before growth and exact terminal index sets.",
-      "status": "pending",
+      "status": "accepted",
       "supersedes": [],
       "title": "Adjacent-five returning core with unrestricted right singles",
       "topology": "g5 exact S2 core with three independent right singleton demands and independent exterior."
@@ -4349,10 +4351,12 @@
         "D244"
       ],
       "disposition": [
-        "research/FINDINGS.md::## D265 complete small-right physical supply"
+        "research/FINDINGS.md::## D265 complete small-right physical supply",
+        "research/DECISIONS.md::## D265 Director acceptance"
       ],
       "disposition_locators": [
-        "research/FINDINGS.md:3492"
+        "research/FINDINGS.md:3494",
+        "research/DECISIONS.md:1418"
       ],
       "domain": "All odd quotas in (18,5),(20,3); conditional common-five other splits.",
       "exclusion": "No universal heterogeneous claim at other splits, and no change to historical dense cap obligations.",
@@ -4369,7 +4373,7 @@
       "navigation_locators": [
         "handoffs/CODEX-20261129-d265-adjacent-five.md"
       ],
-      "origin": "research/FINDINGS.md:3496",
+      "origin": "research/FINDINGS.md:3500",
       "output": "Complete physical supply in scope, exact original and reversal, with both independent flanks.",
       "ports": "Actual pairs, both L7/L8 replacements, independent cap and both original flanks.",
       "primary": [
@@ -4379,10 +4383,117 @@
         "research/D265_ADJACENT_FIVE_SMALL_RIGHT.md:40"
       ],
       "resources": "Capped homogeneous binary pairs or a sorted same-side nonbinary packet; D244 cap from the residual names.",
-      "status": "pending",
+      "status": "accepted",
       "supersedes": [],
       "title": "Complete registered small-right odd physical supply",
       "topology": "Named h*=13 kernel and admitted greater D236 restorations."
+    },
+    "K-D266-COMPLETE-REGISTERED-ODD-RESIDUES": {
+      "aliases": [
+        "all h*=13 splits",
+        "four reduced residues",
+        "adaptive binary bypass",
+        "named exact restoration"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D266-SELECTIVE-L1-BOUNDED-FREE",
+        "K-D265-COMPLETE-SMALL-RIGHT-PHYSICAL",
+        "D251",
+        "D252",
+        "D255",
+        "D236"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D266 complete registered odd physical supply in all four residues"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3544"
+      ],
+      "domain": "All h≥10 in the registered geometry, using the four reduced residues.",
+      "exclusion": "No general lobster theorem, no parity or smaller-geometry extension, and no change to standalone D256 dispositions.",
+      "id": "K-D266-COMPLETE-REGISTERED-ODD-RESIDUES",
+      "input": "Registered four-section geometry with even left at least two, odd right at least three, sum 2h−3, and independently odd interior and flank quotas.",
+      "investigations": [
+        "D266"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Bounded-bin same-side pair selection, exact upper-bin or binary supplier, common-seven exception, compatible D236 reverse restoration.",
+      "navigation": [
+        "handoffs/CODEX-20261129-d266-bounded-free.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261129-d266-bounded-free.md"
+      ],
+      "origin": "research/FINDINGS.md:3548",
+      "output": "Independent compatible S2 supply and graceful named original/reversal in scope.",
+      "ports": "Actual named whole pairs, both inherited anchors, independent terminal cap and two exterior incidences.",
+      "primary": [
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Adaptive physical selection, including the binary branch",
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Names, restoration and all four residues"
+      ],
+      "primary_locators": [
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md:45",
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md:57"
+      ],
+      "resources": "Exact finite D236 packet log, shared or alternate compatible core, and D241 reconstruction.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Complete registered positive-odd physical supply for h at least ten",
+      "topology": "Registered named four-section lobster family and literal reversal."
+    },
+    "K-D266-SELECTIVE-L1-BOUNDED-FREE": {
+      "aliases": [
+        "shared H4 skew",
+        "selective L1 pump",
+        "FREE4",
+        "closed marked block",
+        "157 shared positives"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT",
+        "K-D264-LOCAL-EXTERIOR-PUMP",
+        "D259",
+        "D260"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D266 exact shared L1 pump and bounded-free symbolic menu"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3520"
+      ],
+      "domain": "All upper bins at q odd, exact lower binary subdomains. Width-75 register of 190 shapes.",
+      "exclusion": "Seven scoped shared negatives and 26 bypassed cells remain distinct. No necessary physical cut or mark.",
+      "id": "K-D266-SELECTIVE-L1-BOUNDED-FREE",
+      "input": "Exact witnessed shared skew mark for the pump, or one of the exact literal and constructive seeds.",
+      "investigations": [
+        "D266"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Actual tagged frontier permutation pump, marked closed block, pure seeds, identity weight exchanges and independent projected free rise.",
+      "navigation": [
+        "evidence/validation/D266_BOUNDED_FREE/fixed-001/CROSSWALK.json"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D266_BOUNDED_FREE/fixed-001/CROSSWALK.json"
+      ],
+      "origin": "research/FINDINGS.md:3524",
+      "output": "Repeated selective L1 growth or an independently supplied exact bounded-free unit-right core.",
+      "ports": "L1 and two complete free pairs, independent right/exterior continuation via D265.",
+      "primary": [
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Selective L1 pump",
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Closed insertions and exact symbolic menu"
+      ],
+      "primary_locators": [
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md:15",
+        "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md:23"
+      ],
+      "resources": "Both exact permutations, genuine mark, old and fresh terminal index sets.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Selective L1 pump and independent bounded-free shared cores",
+      "topology": "g5 S2 returning core with both actual designations."
     },
     "K-H010-PACKED": {
       "aliases": [
@@ -4994,6 +5105,10 @@
       "sha256_lf": "334308576d2ef0c029f4e829e583a0aee0b619d46a0f83d48adc5acd8601e78d",
       "utf8_lf_bytes": 38376
     },
+    "evidence/validation/D266_BOUNDED_FREE/fixed-001/CROSSWALK.json": {
+      "sha256_lf": "4a9b880744a197f8e886540b035cf6ddceef79b61867afa5cb634163e9d569a5",
+      "utf8_lf_bytes": 111905
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -5029,6 +5144,10 @@
     "handoffs/CODEX-20261129-d265-adjacent-five.md": {
       "sha256_lf": "c4044dca5dfe068b3a90b8dad0caedd6bcd84897760bc4bcb0a9c20348740095",
       "utf8_lf_bytes": 4862
+    },
+    "handoffs/CODEX-20261129-d266-bounded-free.md": {
+      "sha256_lf": "be8a52a5ab358593a9ab10122bc65b8b3e1e2624a87ef7aed1f0ca35473d90fc",
+      "utf8_lf_bytes": 4812
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -5246,17 +5365,21 @@
       "sha256_lf": "aff11652ce046ea97ecda29f7992f6c406d6a46719e8ef11e7d048a55fcced93",
       "utf8_lf_bytes": 11540
     },
+    "research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md": {
+      "sha256_lf": "1e4822e127ed68ae05de5327059db4c2f95630b72ba06f70b505debdf994bf4e",
+      "utf8_lf_bytes": 18545
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "bcb53505c71d810a68b3b734421f506a293e251d8289808b44cd0ceb4fcb655d",
-      "utf8_lf_bytes": 336656
+      "sha256_lf": "a3f0c1d5f27aab6743f64f515d3b1d3015572eace4ab3a93b2aca9624a93f79a",
+      "utf8_lf_bytes": 337680
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "ce8372f880aeb0c6ab43bac7cf13d02b49bc82e1654c8125a52fff6c6b250ab6",
-      "utf8_lf_bytes": 157777
+      "sha256_lf": "437fa1e1a67d32db67dee67a16668a191fead2a70e02a6e8fdd60c22179812bc",
+      "utf8_lf_bytes": 158295
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "3bc4b637688c6869e13ff405e99a2e8c827bd5460c553956746aa11c83b52f55",
-      "utf8_lf_bytes": 383950
+      "sha256_lf": "643c86f81c2067da7a15eb8f9afe3c922132b92cb6c462c66e3d8b2413e2e1e2",
+      "utf8_lf_bytes": 388611
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -5327,8 +5450,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "57144d11e90ed9c6f4c34e8ca10417c7a4b644955736dbd31573f55a6f723675",
-      "utf8_lf_bytes": 199581
+      "sha256_lf": "a5341514f413d2def6c1af68acdcc7dabd13c7bf72324471fe7702166d648803",
+      "utf8_lf_bytes": 200189
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

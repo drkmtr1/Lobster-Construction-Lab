@@ -1384,3 +1384,7 @@ At (18,5), a fixed choice of three right singles can leave a mixed binary right 
 ## D265 closed-prefix and terminal-cut restrictions
 
 The F11 mixed seed has a valid shared skew but its outer three columns cross into the middle, so it cannot directly accept the closed-prefix lift. The e=1 supplier at u≥5 uses a different, closed common seed and a single L3 identity column. The width-six terminal 333 completion is used only after finishing the exterior; its exact rows need not renew a skew. These are scoped interface limits with positive alternate suppliers. [Proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).
+
+## D266 restricted shared-skew negatives and selective mark guard
+
+For unit free/right/exterior, shared H4 skews fail at q=3 and the six q≥9 values in the 190-key registry. Exact proofs use lower-lane moment and resource collisions. D262 supplies these unit-right exterior demands by another route. A selective L1 mark requires eight L1 rows and at least five high rows; unit free/right quotas cannot meet the latter condition. There are no physical exclusions. [D266 proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).

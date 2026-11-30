@@ -1,0 +1,7 @@
+# Independent audit harness stops
+
+The first read-only PowerShell review completed the source-hash binding, the 190-key census and the supplied row/mark checks. At the first named packet carry it used `$host=$h.Substring(0,1)+([int]$h.Substring(1)+4)`. The shell emitted `WriteError` and `Cannot overwrite variable Host because it is read-only or constant.` PowerShell variable names are case-insensitive, so the local name aliased the built-in read-only variable. The first tool wall boundary was approximately 4.25 seconds. CPU was not separately measured. A fresh read-only invocation used `$shifted` for the local carry calculation.
+
+The second invocation reported `independent audit: independent actual named graph digest` after an incorrect canonical edge sort in the independent translation. Sorting a joined edge with `|` after its first vertex does not reproduce tuple ordering for names such as `b:2:1` and `b:2:10`. The separator sorts above a digit, unlike the end of the first component in tuple ordering. The second tool wall was 3.568609 seconds, with CPU unmeasured. The next invocation used an ordinal space, which sorts below every valid name character, before splitting the result into endpoints. It retained the name components exactly. The full fresh audit passed.
+
+These are isolated audit-harness errors. Neither invocation wrote workspace files, used Python, invoked a protected checker or changed a certificate or source. Both are accounted conservatively with fixed review support. No frozen producer repair or science rerun follows from these stops.

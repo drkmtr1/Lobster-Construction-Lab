@@ -1414,3 +1414,11 @@ Accepted at `d474b3c7e2524bcf0337dcf4f53cff83a3cfab08` and synchronized separate
 ## D265 shared choices and fixed-only closeout
 
 Four explicit mixed-five unit-right seeds suffice. Apply the larger odd right demands through the shared reservoir, but in the binary 333 case finish exterior growth first and use the exact terminal width-six block. Keep the terminal block separate from a skew-preserving supplier. Complete the whole small-right selector using packet-before-singles. All hard and remaining base keys closed symbolically, so no science qualification or release occurred. One wrapper-only repair corrected false outer failure after expected stale child rejection, with the first attempt retained and an independent refreeze. [Registration](../evidence/validation/D265_ADJACENT_FIVE/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d265-adjacent-five.md).
+
+## D265 Director acceptance
+
+Accepted at `95a5b20a1348cbfe7109a4bdd5c5abc761e6dd0d` and separately synchronized at `65003b4f38d07e555929b4367e7ab4854f8a063c`. D266 intake verified all 58 manifest entries and 35 frozen bindings without replay. [Acceptance](../evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
+
+## D266 adaptive selection over the symbolic crosswalk
+
+Keep the physical theorem separate from the sufficient width-75 register. Complete all upper-bin pair shapes independently, use exact binary mixed/unit or pure-three selectors, and reserve a right-unit common-seven core only in its proved homogeneous residual binary route. Both proposed hard originals have alternate retained bank supplies and exact new named reconstructions. The full symbolic physical argument closes the gate, so no search, fallback release or actual native science qualification is needed. [Registration](../evidence/validation/D266_BOUNDED_FREE/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d266-bounded-free.md).

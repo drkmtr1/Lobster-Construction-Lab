@@ -1,0 +1,22 @@
+{
+  "attempt": "fixed-adverse-stale-001",
+  "trace": [
+    "Traceback (most recent call last):",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d266_bounded_free\\fixed.py\", line 170, in <module>",
+    "    main()",
+    "    ~~~~^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d266_bounded_free\\fixed.py\", line 135, in main",
+    "    frozen,_,_ = meter.read(OUT/\"FREEZE.json\",sys.argv[2])",
+    "                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read",
+    "    require(expected is None or digest == expected, f\"source identity: {path}\")",
+    "    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require",
+    "    raise ValueError(explanation)",
+    "ValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D266_BOUNDED_FREE\\FREEZE.json"
+  ],
+  "wall_seconds": 0.5300055,
+  "corrected_parser_pass": true,
+  "parser_fixture": "1 | ForEach-Object {$_ .ToString()}",
+  "stale_exit": 1
+}
