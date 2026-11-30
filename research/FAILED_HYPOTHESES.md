@@ -1360,3 +1360,7 @@ For the exact D255 nine-corner prescription on the unit-free source at F=q+10, w
 ## D259 exact skew-gap limitations
 
 A pure free-host g=5 skew gap lacks any possible lowest lower output because every lower-target shift is +1 or +2. The particular even unit-reservoir A attempt would need two distinct shifts −3 at half-width four, which has only one such endpoint pair. Neither mechanism obstruction excludes the core demands: A has an exact different cut and B an independent high-hole construction. The three explicit g=5 seed families do not cover, for example, twenty-three quotas separated by at least four, because there is no equal or difference-two high pair for the stated menu. This is a selector boundary, not a physical exclusion. [Proof](D259_SMALL_RETURN_BYPASS.md).
+
+## D260 guarded-menu limits
+
+The high block needs the stated spare positions for its explicit offsets. The sorted H2 exchange at reserve D=4 rejects a support containing both −3 and +2, under its particular sufficient rule. The alternate hole minimum is H4+4 before any low conversions. None is a necessity statement about an arbitrary returning core. The uniform free-13 example with right singles 13 and left single one lies outside these bank guards and the retained G8 baseline route. No physical exclusion was proved. [Proof](D260_INDEPENDENT_H2_BANK.md).

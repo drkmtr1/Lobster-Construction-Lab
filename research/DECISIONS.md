@@ -1366,3 +1366,11 @@ The Director accepted D258 at 87d5aee9040a0f4679a10875c6eddb53d4233152 within it
 ## D259 smaller-core fixed-only closeout
 
 D258 Director acceptance was synchronized separately at `ca3020fde25794d82aa12ba119bbc920b27c8110`. Use the exact unit/A/B, balanced-block and G8/G16 palette proofs, retain the width-nine low-cross parity analysis, and apply only actually supplied returning packets and D244 physical cap masks. Both discriminators closed symbolically, so no discovery system was released. Verify only the frozen roster and named carries, retain all historical incomplete evidence and stop at Director review of D259. [Handoff](../handoffs/CODEX-20261129-d259-small-return.md).
+
+## D259 Director acceptance
+
+The Director accepts D259 at `fddc38226a41426f970347b939b2392755ea4ff6` in its exact sufficient domain. Recorded separately at synchronized `e477d3c5e502be258c9fdda7beb1ee3c9e118a29`. Preserve all limitations and Direct Director versus locally reported distinctions. [Acceptance](../evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
+
+## D260 fixed-only independent H2 supply
+
+Use the exact closed-prefix H2 block and its independent high-hole alternative, then select the four-pair packet before assigning singles. Register the physical theorem and open bounded-free interface separately. Verify the frozen named roster with the unchanged checker and a separate audit, with zero search. D256’s historical incomplete placements and thirteen dense standalone obligations remain open in scope. [Registration](../evidence/validation/D260_H2_BANK/REGISTRATION.json) · [Handoff](../handoffs/CODEX-20261129-d260-h2-bank.md).

@@ -1525,3 +1525,28 @@ The crosswalk and returning diagonal proof supply every registered two-level ker
 ## D259 remaining smaller-core and heterogeneous duties
 
 Both fixed discriminator targets have exact symbolic returning rays. The independent G8 lift, first-return boundary and D244 terminal interface close the stated sufficient physical domain, pending Director review. General g=5 demand supply and a core/packet selection for every heterogeneous h*=13 list remain open. A reduction to nine without an independently supplied remaining source is not a labeling theorem. Historical D256 incomplete placements and thirteen dense standalone obligations retain their scope. [Proof](D259_SMALL_RETURN_BYPASS.md).
+
+## D260 remaining bounded-free g=5 supply
+
+Open. The U≥2 large-bank domain is supplied, with distinct 15/11 nominees sufficient. When U≤1, two whole same-side free pairs can be selected in one common alphabet {1,3}, {5,7}, {9,11} or {13}, then a width-four packet is still available from the remaining seven slots. Independent g=5 supply for these selected free demands with arbitrary actual singles/exterior, or an exact physical bypass, would close the remaining universal h*=13 obligation. No release or successor is authorized. [Proof](D260_INDEPENDENT_H2_BANK.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D260-BOUNDED-FREE-OBLIGATION","investigations":["D260"],
+  "kind":"obligation","status":"open",
+  "title":"Remaining g5 bounded common free alphabet with unbounded compulsory demands",
+  "aliases":["U at most one","four bounded bins","5/7 free pair","9/11 free pair","uniform free thirteen"],
+  "mechanism":"Two lawful same-side free pairs by capped floor counts followed by an independently supplied packet and cap.",
+  "input":"Both g=5 free pairs in one common alphabet 1/3, 5/7, 9/11 or 13; arbitrary actual odd compulsory quotas.",
+  "topology":"g=5 with offsets 2 and 3 and independent right exterior.",
+  "domain":"Sufficient interface for the universal h*=13 remainder; the orientations and the skew are not necessary architectures.",
+  "ports":"Named S2 or an exact alternative reconstruction of the same actual originals.",
+  "resources":"Exact raw inventories and designated terminal indices, without magnitude limits on the singles and exterior.",
+  "output":"Returning supplier or exact physical bypass still required.",
+  "exclusion":"No proved failure of returning feasibility or ordinary gracefulness.",
+  "dependencies":["K-D260-GUARDED-H13-PHYSICAL","K-D259-PHYSICAL-SMALL-RETURN"],"compatibility":[],
+  "primary":["research/D260_INDEPENDENT_H2_BANK.md::## Exact adaptive selection and bounded-free reduction"],
+  "disposition":["research/PROOF_OBLIGATIONS.md::## D260 remaining bounded-free g=5 supply"],
+  "navigation":[],"supersedes":[]
+}
+```

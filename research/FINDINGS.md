@@ -3039,12 +3039,14 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D259 exact smaller returning skew and independent reservoir menu
 
+**Director disposition — ACCEPTED**, within the exact mathematical and fixed-verification scope of D259. The pending text below is the original submission. [Separate acceptance](../evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
+
 **Pending Director review.** The g=5 unit source and both A/B discriminators have exact returning skew rays, preserving actual L4 exterior index zero and the L3 maximum. The guarded H4 gap gives independent low gains; literal balanced rotation blocks reduce its needed reserve. B admits unequal H2=3,H3=5 before any common rise. Every seed supports arbitrary positive odd exterior growth. [Proof](D259_SMALL_RETURN_BYPASS.md) · [Fixed evidence](../evidence/validation/D259_SMALL_RETURN/FIXED_CERTIFICATES.json).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D259-SMALL-RETURN-SKEW","investigations":["D259"],
-  "kind":"standalone-supplier","status":"pending",
+  "kind":"standalone-supplier","status":"accepted",
   "title":"g5 returning skew seeds and H4 reservoir",
   "aliases":["independent right exterior","balanced hole permutation","unequal free high partners","A B literal cuts"],
   "mechanism":"Exact skew-lane cores, disjoint reflection exchanges and balanced index rotations.",
@@ -3057,19 +3059,21 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No universal g5 numerical supply or pure free-host gap augmentation.",
   "dependencies":["D241","D247","D248"],"compatibility":[],
   "primary":["research/D259_SMALL_RETURN_BYPASS.md::## Skew seed, exchanges and independent exterior","research/D259_SMALL_RETURN_BYPASS.md::## Balanced blocks and exact small alternatives"],
-  "disposition":["research/FINDINGS.md::## D259 exact smaller returning skew and independent reservoir menu"],
+  "disposition":["research/FINDINGS.md::## D259 exact smaller returning skew and independent reservoir menu","research/DECISIONS.md::## D259 Director acceptance"],
   "navigation":["evidence/validation/D259_SMALL_RETURN/FIXED_CERTIFICATES.json"],"supersedes":[]
 }
 ```
 
 ## D259 g=5 exterior-neutral common rise
 
+**Director disposition — ACCEPTED** in the same exact scope. The pending text below is the original submission. [Separate acceptance](../evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
+
 **Pending Director review.** An exact G=8 relocation shell adds two at each of eight actual g=5 interior hosts, preserves the right exterior at L4 and both defining terminal indices, and carries an existing skew and shared sum under the stated bounds. Thus the actual core baseline is independent of the first returning packet's magnitude floor. [Proof](D259_SMALL_RETURN_BYPASS.md#independent-common-baseline-already-at-g5).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D259-G5-NEUTRAL-RELOCATION","investigations":["D259"],
-  "kind":"extension-supplier","status":"pending",
+  "kind":"extension-supplier","status":"accepted",
   "title":"g5 exterior-neutral G8 exact anchor relocation",
   "aliases":["common interior +2 shell","independent packet and core floors","skew-preserving relocation"],
   "mechanism":"Sixteen literal shell rows consume exact vacant endpoints after both old zero-index anchors relocate.",
@@ -3082,18 +3086,20 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"Can shift a supplied demand menu but does not supply every heterogeneous core.",
   "dependencies":["D227","D249","K-D259-SMALL-RETURN-SKEW"],"compatibility":[],
   "primary":["research/D259_SMALL_RETURN_BYPASS.md::## Independent common baseline already at g=5"],
-  "disposition":["research/FINDINGS.md::## D259 g=5 exterior-neutral common rise"],"navigation":[],"supersedes":[]
+  "disposition":["research/FINDINGS.md::## D259 g=5 exterior-neutral common rise","research/DECISIONS.md::## D259 Director acceptance"],"navigation":[],"supersedes":[]
 }
 ```
 
 ## D259 conditional h=13→9 smaller-core physical bypass
+
+**Director disposition — ACCEPTED**, with all selector and packet conditions retained. The pending text below is the original submission. [Separate acceptance](../evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
 
 **Pending Director review.** Select eight actual core interiors in the g=5 menu, four admissible independently supplied packet pairs and seven compatible D244 cap names. The first width-four return works at F=9 and carries exactly the exterior's inherited index zero at L8. Either postpone common interior growth to g=9 or use the new early G8 lift and an independently lower or higher packet floor. Both supply stated new multi-level families outside the compared prior domains. D241 literal naming and reversal and admitted larger D236 restorations apply. The generalized deletion rule gives no universal g=5 supplier. [Proof](D259_SMALL_RETURN_BYPASS.md) · [Handoff](../handoffs/CODEX-20261129-d259-small-return.md).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D259-PHYSICAL-SMALL-RETURN","investigations":["D259"],
-  "kind":"conditional-consumer","status":"pending",
+  "kind":"conditional-consumer","status":"accepted",
   "title":"h13 smaller-core bypass through a named width-four return",
   "aliases":["h=13 to 9 reducer","independent lower packet floor","exterior L4 L8 carry","D244 terminal reuse"],
   "mechanism":"Actual physical partition into supplied smaller core, exact width-four return and arbitrary D244 cap.",
@@ -3106,7 +3112,57 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"General heterogeneous h*=13 and thirteen dense standalone cap duties remain unresolved.",
   "dependencies":["D230","D236","D241","D243","D244","K-D259-SMALL-RETURN-SKEW","K-D259-G5-NEUTRAL-RELOCATION"],"compatibility":[],
   "primary":["research/D259_SMALL_RETURN_BYPASS.md::## A genuine width-four return from F=9","research/D259_SMALL_RETURN_BYPASS.md::## Exact physical selection and new sufficient domain"],
-  "disposition":["research/FINDINGS.md::## D259 conditional h=13→9 smaller-core physical bypass"],
+  "disposition":["research/FINDINGS.md::## D259 conditional h=13→9 smaller-core physical bypass","research/DECISIONS.md::## D259 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d259-small-return.md"],"supersedes":[]
+}
+```
+
+## D260 independent g=5 H2 bank
+
+**Pending Director review.** Exact S2 supply with H2≥15, L3≥11 and every other active quota independently positive odd follows from a closed prefix and midpoint, independent H3/H4 blocks and an H2 skew reservoir. The high-hole variant supplies arbitrary H3/H4 with L3≥3 and H2≥H4+4+2(c+p) under its exact support guard. Both defining indices and the arbitrary odd exterior persist. Two small unit-free rays give separate literal positives. [Proof](D260_INDEPENDENT_H2_BANK.md) · [Fixed certificates](../evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D260-INDEPENDENT-H2-BANK","investigations":["D260"],
+  "kind":"standalone-supplier","status":"pending",
+  "title":"Independent g5 H2 bank and high-hole skew supplier",
+  "aliases":["H2 reservoir","closed prefix","high-hole moves","independent H3 H4","arbitrary right exterior"],
+  "mechanism":"Closed reflected prefix and exact midpoint, offset block insertion, disjoint H2 reflection exchanges or decreasing high holes.",
+  "input":"Actual odd role demands with H2/L3 absolute or actual support-dependent guard.",
+  "topology":"g=5, free offsets 2 and 3, right exterior L4.",
+  "domain":"H2 at least 15 and L3 at least 11, or L3 at least 3 with H2 at least H4+4+2(c+p) in the high-hole menu.",
+  "ports":"Designated L4(2,1) and L3 maximum, exact skew W=I−1, independent right exterior.",
+  "resources":"Both complete raw palettes, physical indices and disjoint matching reserve.",
+  "output":"Independent named S2 returning core for each guarded demand vector.",
+  "exclusion":"No universal bounded-free core supplier and no physical negatives.",
+  "dependencies":["K-D259-SMALL-RETURN-SKEW","K-D259-PHYSICAL-SMALL-RETURN"],"compatibility":[],
+  "primary":["research/D260_INDEPENDENT_H2_BANK.md::## Closed high growth and the H2 reservoir","research/D260_INDEPENDENT_H2_BANK.md::## Complementary high-hole supplier"],
+  "disposition":["research/FINDINGS.md::## D260 independent g=5 H2 bank"],
+  "navigation":["evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json"],"supersedes":[]
+}
+```
+
+## D260 guarded physical h*=13 supply
+
+**Pending Director review.** A lawful pair slot for an actual quota≥15 nominee and another for a distinct quota≥11 nominee suffice. In particular U≥2 and every all-distinct list are supplied. Select the D236 packet before compulsory singles, then consume the seven-name D244 cap. The exact exterior transport, admitted further D236 restoration and literal named reversal follow. [Proof](D260_INDEPENDENT_H2_BANK.md) · [Handoff](../handoffs/CODEX-20261129-d260-h2-bank.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D260-GUARDED-H13-PHYSICAL","investigations":["D260"],
+  "kind":"standalone-supplier","status":"pending",
+  "title":"Adaptive h13 large nominees with independent returning packet",
+  "aliases":["large same-side nominees","15/11 quota threshold","all distinct interiors","h13 smaller-core reduction"],
+  "mechanism":"Reserve two feasible bank pairs, use the remaining seven slots to select one exact D236 packet, then choose singles and a D244 cap.",
+  "input":"Registered actual odd h*=13 list with two lawful distinct nominees of quota at least 15 and 11, and arbitrary odd flanks.",
+  "topology":"Two smaller core pairs and four packet pairs, with a seven-interior terminal cap.",
+  "domain":"U at least two is sufficient; wider domains follow from the exact smaller-core guards. Applies after admitted D236 reduction.",
+  "ports":"Exact S2 and actual designated exterior and replacement indices.",
+  "resources":"Same-side capacities, adjacent nonbinary packet or homogeneous binary pump, and separate cap palettes.",
+  "output":"Graceful named original and literal reversal in the supplied register.",
+  "exclusion":"Universal heterogeneous h*=13 supply and dense standalone cap duties remain open.",
+  "dependencies":["D236","D241","D244","K-D259-PHYSICAL-SMALL-RETURN","K-D260-INDEPENDENT-H2-BANK"],"compatibility":[],
+  "primary":["research/D260_INDEPENDENT_H2_BANK.md::## Exact adaptive selection and bounded-free reduction","research/D260_INDEPENDENT_H2_BANK.md::## Reconstruction, overlap and termination"],
+  "disposition":["research/FINDINGS.md::## D260 guarded physical h*=13 supply"],
+  "navigation":["handoffs/CODEX-20261129-d260-h2-bank.md"],"supersedes":[]
 }
 ```

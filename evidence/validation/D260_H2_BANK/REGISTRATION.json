@@ -1,0 +1,20 @@
+{
+  "schema": "lcl.d260.fixed-registration.v1",
+  "acceptance": "e477d3c5e502be258c9fdda7beb1ee3c9e118a29",
+  "authority": "Symbolic derivation and fixed named verification only",
+  "worker": 1,
+  "runtime": "Project-local Python 3.12 or 3.13, CPU, no installs",
+  "profile_cap": 16,
+  "order_cap": 256,
+  "phase_reservations": {
+    "intake_and_acceptance": {"cpu_s": 18, "executable_wall_s": 85, "events": 50000, "input_mib": 14, "output_mib": 1, "checker_calls": 0},
+    "proof_source_and_freeze": {"cpu_s": 37, "executable_wall_s": 145, "events": 450000, "input_mib": 26, "output_mib": 3, "checker_calls": 0},
+    "fixed_preflight_and_verification": {"cpu_s": 35, "executable_wall_s": 85, "events": 1500000, "input_mib": 20, "output_mib": 9, "checker_calls": 32},
+    "review_audit_and_publication": {"cpu_s": 55, "executable_wall_s": 200, "events": 1400000, "input_mib": 46, "output_mib": 10, "checker_calls": 0},
+    "one_reviewed_fixed_repair_reserve": {"cpu_s": 35, "executable_wall_s": 85, "events": 1600000, "input_mib": 22, "output_mib": 9, "checker_calls": 32}
+  },
+  "aggregate": {"cpu_s": 180, "executable_wall_s": 600, "events": 5000000, "input_mib": 128, "output_mib": 32, "checker_calls": 64},
+  "scientific_search_nodes": 0,
+  "scientific_releases": 0,
+  "stop": "Stop at any unexplained identity, scope, quota, index or resource discrepancy. Preserve failed bytes. Only one reviewed minimal fixed repair with fresh evidence identity is authorized."
+}

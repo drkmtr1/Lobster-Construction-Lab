@@ -1,0 +1,102 @@
+{
+  "schema": "lcl.d260.g5-h2-artifacts.v1",
+  "acceptance": "e477d3c5e502be258c9fdda7beb1ee3c9e118a29",
+  "artifacts": {
+    "evidence/validation/D260_H2_BANK/ACCOUNTING.md": {
+      "bytes": 2566,
+      "sha256": "db405304d2c9f615dbeb795f69a500235454612bb3027d60ea0b0328ae4c5c4e"
+    },
+    "evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md": {
+      "bytes": 1093,
+      "sha256": "274df405423d6828562c87859ac83ce529dd1932df68e91cf60902682c8b248d"
+    },
+    "evidence/validation/D260_H2_BANK/DISCOVERY.md": {
+      "bytes": 2708,
+      "sha256": "022abda9a706915400db21aa452581581c02c49dc1cf0ce9a50227c148e02913"
+    },
+    "evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json": {
+      "bytes": 100615,
+      "sha256": "f3fad9dd3442749363491c9ca466e7d8884769311430ebbfb487920acadc9ce7"
+    },
+    "evidence/validation/D260_H2_BANK/FIXED_MEASUREMENTS.json": {
+      "bytes": 138,
+      "sha256": "3cf38f535cdfef1e3a50baaa8ac943e8a823cf64f90fb54059472c284087a5fa"
+    },
+    "evidence/validation/D260_H2_BANK/FIXED_PREFLIGHT.json": {
+      "bytes": 2862,
+      "sha256": "69caae170ae5dda346f7e9b8958a3100e9045fe7d38eaef888dbef93968587ee"
+    },
+    "evidence/validation/D260_H2_BANK/ORIGINALS.json": {
+      "bytes": 8697,
+      "sha256": "bda347cef57899370f3531b3bad5cb79288f83702a882461ba6ad60385cc921d"
+    },
+    "evidence/validation/D260_H2_BANK/REGISTRATION.json": {
+      "bytes": 1470,
+      "sha256": "ea5d30b37061acb3d6c792ab95abc6e382c424ad637f55a35e850203e8d0d73c"
+    },
+    "evidence/validation/D260_H2_BANK/REVIEWS.md": {
+      "bytes": 2940,
+      "sha256": "c3a0bf094e60d3e5e919db4fdb0bf739c36a58a5690a5ca125cb20a5663c7f09"
+    },
+    "research/D260_INDEPENDENT_H2_BANK.md": {
+      "bytes": 17932,
+      "sha256": "d6e2dff97f69b994845edea9a8b5bb182b7f234825c55608faf9592877083298"
+    },
+    "research/d260_h2_bank/bank.py": {
+      "bytes": 6095,
+      "sha256": "c105ad3aec10a2cc445f59546a4474e74c742734add6c0077a23bda1520da5d3"
+    },
+    "research/d260_h2_bank/fixed.py": {
+      "bytes": 5721,
+      "sha256": "89dbb08f7e22bddc5184f1c87c553f217d427e4a61f890d92139f3ec2c39c4b9"
+    },
+    "research/d260_h2_bank/preflight.py": {
+      "bytes": 4224,
+      "sha256": "ad358e0227633b1fc1454d2a0376868738d5208157bd14c5f0a654ed62b8f20d"
+    },
+    "research/d260_h2_bank/targets.py": {
+      "bytes": 2505,
+      "sha256": "d8a84782c7c71ed004c7f1642b568a0996d6e02a3f98dcccef0404ab88c97835"
+    }
+  },
+  "executed_sources": {
+    "lcl/__init__.py": "134055506d3e9cd4fa538177844d28a44d5ab567ec220cf54048e63d1a8a7374",
+    "lcl/verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "research/d242_binary_interior_kernel/originals.py": "2e14c95c024ccb7ce03de05c4b8efb14bbab2b717e3f0ce8acd6ce352b896e4d",
+    "research/d244_terminal_cap/model.py": "6ef3ce2deeb2af747ddd0b77f3be9b52075525bfeb5fae69057d09222a2ee822",
+    "research/d253_size_six_cap/audit.py": "91272b648e0224c9029862a0fd86d1acd5885d64b26f38e91cce08d6691ad24f",
+    "research/d253_size_six_cap/model.py": "581b5c5f7177a537104eafa1e051aa5bca84d93d503c10e427de189e8d5f9a1c",
+    "research/d253_size_six_cap/named.py": "7f87d44f6447d9e15e7897bfdce143745469e0de0f8e64963bfe781911fb0f85",
+    "research/d254_archived_donor/crosswalk.py": "2c215578bfca596d41e8c0f82818a092cefe5e4a1e6cb56628bd68be3ba742fd",
+    "research/d259_small_return/core.py": "9eb0a7f6e663ee86f459a969534a636d0bd2d3559bb364a6555a1c9d0b08f9f3",
+    "research/d259_small_return/fixed.py": "500e796317e46967070bc4502ffc70b82ba81fdb9351eb2427c2511af9bed18c",
+    "research/d259_small_return/packets.py": "490766f2a64076d87d1d95db50fc47bf80704ef87c6ed4408ae74c2583b9f31c",
+    "research/d259_small_return/targets.py": "5c3f076381d1aaebd9a9bd36e044e0b16ef698481e4bd33d9318658188dfee89",
+    "research/d260_h2_bank/bank.py": "c105ad3aec10a2cc445f59546a4474e74c742734add6c0077a23bda1520da5d3",
+    "research/d260_h2_bank/fixed.py": "89dbb08f7e22bddc5184f1c87c553f217d427e4a61f890d92139f3ec2c39c4b9",
+    "research/d260_h2_bank/preflight.py": "ad358e0227633b1fc1454d2a0376868738d5208157bd14c5f0a654ed62b8f20d",
+    "research/d260_h2_bank/targets.py": "d8a84782c7c71ed004c7f1642b568a0996d6e02a3f98dcccef0404ab88c97835"
+  },
+  "runtime": {
+    "executable": {
+      "file": "python.exe",
+      "bytes": 255200,
+      "sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664"
+    },
+    "base": {
+      "file": "python.exe",
+      "bytes": 105696,
+      "sha256": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203"
+    },
+    "loaded_dll": {
+      "file": "python313.dll",
+      "bytes": 6142688,
+      "sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb"
+    },
+    "venv_cfg": {
+      "file": "pyvenv.cfg",
+      "bytes": 363,
+      "sha256": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b"
+    }
+  }
+}
