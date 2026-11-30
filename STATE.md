@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D267 independent even returning packets and mixed-parity reduction.
+**Current objective:** D268 general parity-adaptive skeleton and compatible reconstruction.
 
 ## Checkpoints and authority
 
@@ -25,8 +25,8 @@
 - **Latest accepted:** D264 at `d474b3c7e2524bcf0337dcf4f53cff83a3cfab08`, separate acceptance `ccc4797492c52df6f52ac70cc32a15148091b77e`. [Acceptance](evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
 - **Latest accepted:** D265 at `95a5b20a1348cbfe7109a4bdd5c5abc761e6dd0d`, separately synchronized at `65003b4f38d07e555929b4367e7ab4854f8a063c`. [Acceptance](evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
 - **Latest accepted:** D266 at `6f873de791e63d84d01745feb083d54e2f979ff5`, separately synchronized at `0fc622d582f93ab2cfd7f52bf810176bd3182265`. [Acceptance](evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
-- **Pending checkpoint:** D267 complete adaptive even packet supply and bounded mixed-parity reduction, fixed verification only. [Proof](research/D267_EVEN_RETURNING_PACKETS.md) · [Handoff](handoffs/CODEX-20261129-d267-even-packets.md).
-- **Authority:** D267 work closed for review. No discovery release, successor or policy change.
+- **Latest accepted:** D267 at `b2089c4558828ede8a4100ae400fc157fbe3a5b2`, complete adaptive even packets and bounded mixed-parity reduction. [Acceptance and baseline reconciliation](evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
+- **Authority:** D268 only, symbolic first and bounded qualified hybrid at a genuine bottleneck. Rev2 and the separate S07/v24 package remain proposals; use v22, adopted rev1 and v17.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -47,7 +47,7 @@
 - D261 supplies the complementary H4 bank, joint L1/L4 growth and exact finite reduction at width 1,135. D262 supplies every positive odd common-seven core and the T(q,u,p,t) family, including the former F=49 case. General representative positivity remains open. [D261 proof](research/D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Preserved failure](evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [D262 proof](research/D262_COMMON_SEVEN_CORE.md).
 - Retained odd constructions include [D263 balanced pairs and large-left thresholds](research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md), [D264 weighted exterior bounds and common-five supply](research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md) and [D265 complete small-right supply](research/D265_ADJACENT_FIVE_SMALL_RIGHT.md). Standalone omitted interfaces remain scoped in their proofs and the ledgers.
 - D266 supplies every registered odd h*=13 profile and, with D251/D252/D255/D236, registered h≥10 in all four residues. Its 190-key sufficient menu records 157 shared positives, seven restricted shared negatives and 26 bypassed cells. All D256 historical standalone duties retain scope. [Proof](research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md) · [Handoff](handoffs/CODEX-20261129-d266-bounded-free.md).
-- D267 proposes complete independently positive-even packets in the adaptive adjacent-sorted four-pair geometry, all 104 normalized keys, and exact odd-flank reconstruction where removal leaves a registered all-odd remainder. The structural selector reduces h≥14 to compatible kernels at heights 10–13. General mixed-parity kernels and even flanks remain open. [Proof](research/D267_EVEN_RETURNING_PACKETS.md) · [Fixed receipt](evidence/validation/D267_EVEN_PACKETS/fixed-002/receipt.json).
+- D267 supplies all 104 adaptive even returning packet keys. It reconstructs the stated odd-remainder families and reduces h≥14 to compatible kernels at heights 10–13. General mixed-parity kernels and even flanks remain open. [Proof](research/D267_EVEN_RETURNING_PACKETS.md).
 
 ## Retrieval and historical custody
 
@@ -57,4 +57,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D267.**
+**Execute the authorized D268 parity-adaptive skeleton and compatible reconstruction task.**

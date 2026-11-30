@@ -3571,11 +3571,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D267 independent adaptive even returning packets
 
+**Director disposition — ACCEPTED** at the exact D267 scope. [Separate acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
+
 **Pending Director review.** Every selected group of eight positive-even names in four same-side slots has compatible S2 supply by adjacent sorting within each side and assigning the pairs to exact numerical offsets. The table resolves all 104 normalized physical pair words with independent magnitude lift. S0 and S1 parity blocks, a repaired P2 corner and exact wide compositions close the gate symbolically. [Proof](D267_EVEN_RETURNING_PACKETS.md) · [Crosswalk](../evidence/validation/D267_EVEN_PACKETS/fixed-002/crosswalk.json).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D267-ADAPTIVE-EVEN-RETURN","investigations":["D267"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D267-ADAPTIVE-EVEN-RETURN","investigations":["D267"],"kind":"standalone-supplier","status":"accepted",
   "title":"Independent adaptive four-pair even returning S2 packets",
   "aliases":["positive-even restoring packet","threshold straddling pairs","adjacent sorted even packet","empty frontier parity block","S1 parity change","P2 corner"],
   "mechanism":"Exact reflected insertions at S0/S1, a literal P2 replacement move, marked quota loops and parity-neutral common growth.",
@@ -3595,11 +3597,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D267 mixed-parity structural reduction and odd-remainder supply
 
+**Director disposition — ACCEPTED** for the structural reduction and stated unconditional families. [Separate acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
+
 **Pending Director review.** At h≥14 the capped parity and binary homogeneous pair counts give an admissible removable packet. Every reduction stops at a compatible-kernel obligation of height 10–13. Independently, every registered odd-flank original with even counts separately even, total divisible by eight and registered odd remainder is supplied. One exact selectable mixed packet with two even names and six odd names gives an additional named domain. [Proof](D267_EVEN_RETURNING_PACKETS.md#4-name-transport-physical-selector-and-termination).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D267-MIXED-PARITY-REDUCTION","investigations":["D267"],"kind":"reduction","status":"pending",
+  "schema":1,"id":"K-D267-MIXED-PARITY-REDUCTION","investigations":["D267"],"kind":"reduction","status":"accepted",
   "title":"Mixed parity reduction to compatible kernels at heights ten through thirteen",
   "aliases":["bounded mixed multiplicity","parity floor count","four pair deletion","odd remainder supply","odd flank even removal"],
   "mechanism":"Capped pair counts split by parity and odd homogeneous levels, followed by exact reverse restoration before the independent cap.",

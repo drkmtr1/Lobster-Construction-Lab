@@ -1596,6 +1596,8 @@ The Director's separate D266 acceptance retires that physical obligation. Earlie
 
 ## D267 compatible mixed-parity kernels at heights 10–13
 
+**Director-accepted dependency:** D267 completely supplies the adaptive even packet subproblem. The compatible mixed-parity kernels remain open. [Acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
+
 Open: independently supply compatible returning cores and caps, or prove exact alternate original reconstruction under the recorded removal log, for the mixed-parity reduced profiles not covered by the supplied selectors. Include both flank parities where the compatible interface is claimed. Ordinary gracefulness of a reduced original alone does not recover the recorded packets. All-odd kernels with odd flanks are discharged by D266. D267's complete even-packet supplier is pending review and discharges the adaptive packet subproblem, not the reduced kernel. This record grants no successor authority. [Reduction and limits](D267_EVEN_RETURNING_PACKETS.md#4-name-transport-physical-selector-and-termination).
 
 ```lcl-capability

@@ -1430,3 +1430,7 @@ Accepted at `6f873de791e63d84d01745feb083d54e2f979ff5`, separately recorded and 
 ## D267 adaptive parity splice and fixed-only gate
 
 Use adjacent same-side quota sorting, a direct even P2 relocation for AAAB, and a complete constructive/retained-mark crosswalk for the remainder. This resolves both physical challenges and every sufficient even key, so no numerical allocation solver or unused science-path qualifier was released. The mixed reduction uses three class floor counts per eligible side and reaches heights 10–13. Pending remains pending after synchronization. The one fixed admission repair preserves original graphs, previous freeze/failure and native lock semantics. [Registration](../evidence/validation/D267_EVEN_PACKETS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d267-even-packets.md).
+
+## D267 Director acceptance
+
+Accepted at `b2089c4558828ede8a4100ae400fc157fbe3a5b2` within the exact packet, reconstruction, reduction and restricted-negative scopes. D268 intake independently checked 34 artifact and 82 frozen source identities. Proposed new policy material gives no replacement authority. [Acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
