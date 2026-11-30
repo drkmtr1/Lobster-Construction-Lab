@@ -1,0 +1,23 @@
+{
+  "schema": "lcl.d255.qualification.v1",
+  "status": "QUALIFIED",
+  "preparation_checkout": "bd576c0d2f098618483280aa359c9fc5a61d0156",
+  "manifest_sha256": "695256122165f2949e2a3bb7c46d12595d414717f97fa79bf0dc194faa5748e5",
+  "normal_002": {
+    "inventory_sha256": "2c15c45208fc66aa1859f93edfebf8ad3f35bbfc518df19ac5c38d91e4102f83",
+    "receipt_sha256": "b744eaa009f1538054f1296e0d62fb02964dba90e9193213a8ba5b593dd6d6d4",
+    "raw_records": 21, "raw_bytes": 645495, "known_fixture_events": 53894,
+    "primary_discovery_charges": 0, "protected_checks": 12,
+    "cpu_seconds": 8.859375, "conservative_cpu_seconds": 11.438375, "wall_seconds": 11.672,
+    "process_and_job_peaks_bytes": [14872576, 15724544], "observed": "NATURAL"
+  },
+  "interruption_002": {
+    "inventory_sha256": "8d67ab5a34c9b8637bc8d12106db4178b9b553d7fbe72bce29d55aa14eb53972",
+    "receipt_sha256": "cdf11f5bb1d7013ed1e69483f2860758b85f1b7abb05d760b4c481502a6a359c",
+    "raw_records": 11, "raw_bytes": 14645, "pending_only_retained": true,
+    "cpu_seconds": 11.890625, "conservative_cpu_seconds": 14.453625, "wall_seconds": 15.906,
+    "additional_held_sample_reserve_cpu_seconds": 0.015625,
+    "process_and_job_peaks_bytes": [13225984, 14077952], "observed": "INNER_WALL"
+  },
+  "reviewed_observations": "Normal complete projected and joint fixture, affected admission-reserve regression, P1/P3 and unequal original checks and literal current controlled interruption. Only the two actual native lifecycle modes are covered. Preservation and source-bound limits are detailed in the separate closeout reviews."
+}
