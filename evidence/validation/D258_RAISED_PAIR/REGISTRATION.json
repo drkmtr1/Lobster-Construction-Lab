@@ -1,0 +1,17 @@
+{
+  "schema":"lcl.d258.fixed-registration.v1",
+  "d257_acceptance":"8c2d3efec8854336f60e8619bc20f80f92fe98b2",
+  "kind":"symbolic, arithmetic supplier crosswalk, and fixed verification",
+  "fixed_profiles":16,
+  "max_order":224,
+  "worker":1,
+  "fixed":{"events":2000000,"cpu_seconds":60,"wall_seconds":100,"input_mib":20,"output_mib":10,"named_evaluations":32},
+  "phase_reserves":{
+    "receiving_and_acceptance":{"cpu_seconds":45,"wall_seconds":160,"events":3000000,"input_mib":96,"output_mib":5},
+    "proof_preparation_freeze_and_margin":{"cpu_seconds":75,"wall_seconds":190,"events":8000000,"input_mib":100,"output_mib":15},
+    "fixed_verification":{"cpu_seconds":60,"wall_seconds":100,"events":2000000,"input_mib":20,"output_mib":10},
+    "separate_reviews_custody_and_publication":{"cpu_seconds":130,"wall_seconds":470,"events":15000000,"input_mib":240,"output_mib":35}
+  },
+  "scientific_executions":0,
+  "primary_charges":0
+}

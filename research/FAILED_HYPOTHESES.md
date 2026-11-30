@@ -1326,3 +1326,33 @@ The new width-2 through width-8 shell supports all contain at least one mixed ba
   "supersedes": []
 }
 ```
+
+## D258 restricted nine-corner source failure with unit right singles and exterior
+
+For the exact D255 nine-corner prescription on the unit-free source at F=q+10, with q≥3 odd and all right singles and exterior unit, input q+4 forces the sole L5 row at weight q+2. Then the two largest remaining inputs q+1 and q+2 cannot use L2 because the remaining weights stop at q+1. Only one H5 remains. This disproves this specific incoming-corner claim; the independent D250 calibration patch and D247 closed-prefix solution supply the needed returning cores. No ordinary or physical negative follows. [Proof](D258_RAISED_PAIR_TWO_LEVEL.md#calibrated-small-raised-pair-rays).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D258-NINE-CORNERS-UNIT-LIMIT",
+  "investigations":["D258"],
+  "kind":"obstruction",
+  "status":"refuted",
+  "title":"Exact nine-corner source with unit right singles and exterior",
+  "aliases":["nine-corner premise","unit right side","forced residual endpoints"],
+  "mechanism":"The nine fixed rows leave a constrained maximum input and too few feasible hosts at the next two inputs.",
+  "input":"Exact D255 source prescription and unit free/right single/right exterior demands.",
+  "topology":"Returning g=6 two-palette core, q at L2.",
+  "domain":"This particular set of nine prescribed rows with q≥3, t=1 and the three right singles unit.",
+  "ports":"The fixed two S2 anchors and seven other prescribed corners.",
+  "resources":"Remaining literal raw input and weight slots and one L5 and H5 row.",
+  "output":"Exact prescription fails; independent calibrated and closed-prefix suppliers cover the necessary diagonal domain.",
+  "exclusion":"No physical exclusion or failure of arbitrary returning cores.",
+  "dependencies":["D255","K-D258-INDEPENDENT-RAISED-PAIR"],
+  "compatibility":[],
+  "primary":["research/D258_RAISED_PAIR_TWO_LEVEL.md::## Calibrated small raised-pair rays"],
+  "disposition":["research/FAILED_HYPOTHESES.md::## D258 restricted nine-corner source failure with unit right singles and exterior"],
+  "navigation":[],
+  "supersedes":[]
+}
+```

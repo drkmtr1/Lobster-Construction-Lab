@@ -2976,3 +2976,63 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D258 independent calibrated and closed raised-pair core
+
+**Pending Director review.** With unit right singles, the q=L2=5 or 7 calibrated D250 skew yields independently arbitrary odd L3=P≥3, H3=Q≥3 and actual odd right exterior. Two moved nonfocus tagged rows expose disjoint four-resource components. Diagonal q=P=Q=5 or 7 is supplied by exact small rays F=23 or 29 at t=1. On the D247 closed-prefix q≥11 domain and the exact q=9 midpoint, a closed band gives independent P≥7,Q≥1, and any P when Q=1, with both named S2 anchors. This supplies the normalized diagonal for all odd R≥5. The D243 width-ten common interior rise needs no incoming cut for the exact palette and anchor conclusion. [Proof](D258_RAISED_PAIR_TWO_LEVEL.md) · [Fixed evidence](../evidence/validation/D258_RAISED_PAIR/FIXED_CERTIFICATES.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D258-INDEPENDENT-RAISED-PAIR",
+  "investigations":["D258"],
+  "kind":"extension-supplier",
+  "status":"pending",
+  "title":"Independent raised L3/H3 pair with both returning anchors",
+  "aliases":["calibrated L5 H5 skew patch","closed reflected raised pair","diagonal R5 R7 R9"],
+  "mechanism":"Exact two-slot components in released skew palettes or an independently closed reflected band before D247's midpoint.",
+  "input":"D250 calibrated q5/q7 source or D247 closed-prefix source with unit right singles.",
+  "topology":"Returning g=6 core at its actual L2, L3, H3 and right exterior roles.",
+  "domain":"Independent odd P,Q≥3 at q5/7; independent P≥7,Q≥1 at odd q≥9, or all positive odd P when Q=1; actual odd exterior.",
+  "ports":"Actual terminal-zero S2 L4 and L3 anchors and raw skew exterior growth for the calibrated variants.",
+  "resources":"Complete raw input and weight permutations; two skew relocated rows or a two-lane closed band.",
+  "output":"Returning named core with the supplied independent quotas, including every diagonal R≥5.",
+  "exclusion":"No general heterogeneous returning-core claim.",
+  "dependencies":["D243","D247","D250","D255"],
+  "compatibility":[],
+  "primary":["research/D258_RAISED_PAIR_TWO_LEVEL.md::## Independent closed raised-pair blocks","research/D258_RAISED_PAIR_TWO_LEVEL.md::## Calibrated small raised-pair rays"],
+  "disposition":["research/FINDINGS.md::## D258 independent calibrated and closed raised-pair core"],
+  "navigation":["evidence/validation/D258_RAISED_PAIR/FIXED_CERTIFICATES.json"],
+  "supersedes":[]
+}
+```
+
+## D258 complete registered two-level h*=13 physical supply
+
+**Pending Director review.** Every registered original with the interiors in any two positive odd levels and independently arbitrary odd flanks has a compatible construction at h*=13. At positive gap at least four the exact arithmetic crosswalk supplies 1,174+42+5+6+3=1,230 physical count patterns, with canonical actual roles; D243/D257 cover equality and adjacency. The final three patterns use the independent D258 diagonal source. Exact admitted D236 restoration before the terminal cap supplies the larger registered h≡13 mod 4 two-level originals, with actual named terminal carries and literal reversal. D243 already supplies ordinary gracefulness in the adjacent domain. [Proof](D258_RAISED_PAIR_TWO_LEVEL.md) · [Named count crosswalk](../evidence/validation/D258_RAISED_PAIR/CROSSWALK.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D258-ALL-TWO-LEVEL-H13",
+  "investigations":["D258"],
+  "kind":"standalone-supplier",
+  "status":"pending",
+  "title":"All two-level registered physical profiles in the h*=13 residue",
+  "aliases":["two odd levels","all physical splits","1,230 count crosswalk","arbitrary flanks"],
+  "mechanism":"Side-respecting actual quota/count selection with independent cap and returning-core suppliers.",
+  "input":"Registered arbitrary positive odd flanks and one or two positive odd levels on all 23 kernel interiors.",
+  "topology":"Four-section h*=13 geometry and accepted D236 restoration to h≡13 mod 4.",
+  "domain":"All registered splits at any two levels, with no magnitude gap bound.",
+  "ports":"Two actual S2 designations restored before the terminal size-seven cap, exact L10/L11 index carries.",
+  "resources":"Six actual cap pairs, three actual core pairs, exact quotas, named singletons and two complete palettes.",
+  "output":"Ordinary graceful literal original and reversal, with independent lift and admitted restoration.",
+  "exclusion":"No all-heterogeneous h*=13 or dense standalone cap-family claim. Adjacent ordinary existence overlaps D243.",
+  "dependencies":["D236","D241","D243","D248","D249","D254","D255","K-D257-RELATIVE-SIZE-SEVEN","K-D258-INDEPENDENT-RAISED-PAIR"],
+  "compatibility":[],
+  "primary":["research/D258_RAISED_PAIR_TWO_LEVEL.md::## Complete physical count crosswalk","research/D258_RAISED_PAIR_TWO_LEVEL.md::## Three remaining physical profiles and exact restoration"],
+  "disposition":["research/FINDINGS.md::## D258 complete registered two-level h*=13 physical supply"],
+  "navigation":["handoffs/CODEX-20261129-d258-raised-pair.md"],
+  "supersedes":[]
+}
+```

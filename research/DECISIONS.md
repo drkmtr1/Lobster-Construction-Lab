@@ -1354,3 +1354,7 @@ Record and synchronize D256 acceptance separately at `136dcd49b86ca91d7fa42c79e4
 ## D257 Director acceptance
 
 The Director accepted D257 at 1816efd00e30b956ff0cc005030488e6412e8975 in its exact compatible-supply domains. D243 already supplies ordinary gracefulness in the registered adjacent-odd domain. D257 provides a separate compatible interface and broader stated domains. Earlier incomplete placements and the thirteen dense standalone duties remain exact. [Acceptance and custody](../evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
+
+## D258 complete symbolic closure and fixed-only verification
+
+D257 Director acceptance was recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. Regenerate the physical crosswalk by integer supplier matching and validate all 1,230 assignments. The two normalized literal patched rays close the conditional hybrid gate before release. Keep D243 adjacent ordinary overlap explicit, use no D256 replay, and preserve both capped placements and their thirteen dense standalone obligations. Verify only frozen originals and separately audited exact operands, with zero scientific systems and zero repair cycles. [Handoff](../handoffs/CODEX-20261129-d258-raised-pair.md).

@@ -1517,3 +1517,7 @@ The forced exceptional-left family, all thirteen sparse hard cap types and the e
 ## D257 residual compatible size-seven obligation
 
 The seven adjacent systems are discharged by literal projected operands, without a discovery release. The D257 all-splits adjacent-odd family and the exact two-left-name two-level, sparse and spaced families extend the accepted D256 partial domain, pending Director review. General heterogeneous h*=13 supply outside these predicates and the thirteen D256 dense standalone whole types remain unresolved. Neither the restricted side-matching obstruction nor a missing exact operand excludes a physical original. The existing universal physical and alternative returning-core duties stay open. [Proof](D257_RELATIVE_CAP_GROWTH.md) · [D256 residual](../evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md).
+
+## D258 two-level h*=13 obligation closed in scope
+
+The crosswalk and returning diagonal proof supply every registered two-level kernel, pending Director review, including larger originals in the residue by exact D236 restoration. All earlier positive subdomains and capped runs stand. General heterogeneous profiles outside the stated suppliers and the thirteen D256 dense standalone whole types remain open, with zero physical exclusions. Other parity or Project policy work lies outside this packet. [Proof](D258_RAISED_PAIR_TWO_LEVEL.md).
