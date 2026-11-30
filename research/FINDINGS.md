@@ -3692,3 +3692,72 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "navigation":["handoffs/CODEX-20261130-d268-parity-skeleton.md"],"supersedes":[]
 }
 ```
+
+
+## D269 exact transfer admission and unbounded parity families
+
+**Pending Director review.** The individually preserving marks give exact terminal palettes, and an odd x+y passes both D268 exception classes. Single and even equal-interval phases have exact signed trim, magnitude and final-retention rules. An eight-state criterion decides fixed-mark parity order admission under the nonfinal magnitude guard. The append operates at an exact endpoint in its phase, and explicit mixed-block, guarded A and guarded B orders supply actual ordinary originals at unbounded heights and independent magnitudes within their domains. [Proof](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D269-TRANSFER-ORDERS","investigations":["D269"],"kind":"standalone-supplier","status":"pending",
+  "title":"Exact alternating transfer admission and mixed-parity multiplicity closure",
+  "aliases":["preservation skeleton","signed end counts","equal intervals","Euler trail","parity order","append lemma"],
+  "mechanism":"Exact opposite-host reflection, single or equal-interval trims, an eight-state parity test under a magnitude guard, and explicit offset orders.",
+  "input":"Positive actual branch quotas, lawful same-side whole-pair assignment and preservation marks; actual ordered demand minima or an independently proved order formula.",
+  "topology":"Registered positive four-section original with even left and odd right interior counts, h at least ten; ordinary labeling with no alpha constraint.",
+  "domain":"Single or even-suffix orders passing exact signed counts, with an eight-state single-phase criterion when nonfinal quotas are at least h. Explicit unbounded guarded mixed-parity domains.",
+  "ports":"Individually preserved exterior edges and actual named singleton; same-phase append requires the order to end at the last high and unpaired low.",
+  "resources":"Exact two terminal alphabets and nonempty moving reflection palette; equal disjoint intervals in the split phase.",
+  "output":"Independent ordinary graceful construction with literal reversal and independent same-parity magnitude lift on admitted orders.",
+  "exclusion":"B exception with three right interiors defeats the order at all magnitudes. No general S2, mixed-kernel or arbitrary lobster theorem.",
+  "dependencies":["D217","D218","D219","K-D268-ADAPTIVE-PARITY-SKELETON"],"compatibility":[],
+  "primary":["research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md::## 2. Exact alternating-order criterion","research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md::## 3. Multiplicity closure and explicit domains"],
+  "disposition":["research/FINDINGS.md::## D269 exact transfer admission and unbounded parity families"],
+  "navigation":["handoffs/CODEX-20261130-d269-transfer-orders.md"],"supersedes":[]
+}
+```
+
+## D269 hard originals and ordinary complementary bypasses
+
+**Pending Director review.** Three exact symbolic operands cover A1, A2 and B1. A2's minimum-demand family lifts in height; a zero-pinned left branch in the B1 family lifts independently in quota and the formula holds for all even h≥10. One order-free 42-row B2 allocation at mark (1,4) supplies its exact frozen ordinary original and reversal. It is a finite witness, with no inferred lift or return. [Ordinary proofs](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md#5-independently-supplied-ordinary-bypasses) · [B2 rows](../evidence/validation/D269_TRANSFER_ORDERS/repair-003/science-001/B2-raw.json).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D269-COMPLEMENTARY-BYPASS","investigations":["D269"],"kind":"standalone-supplier","status":"pending",
+  "title":"Complementary-pair bypasses for mixed-parity hard originals",
+  "aliases":["ordinary mixed parity","auxiliary double-star","omitted complementary labels","zero-pinned growth"],
+  "mechanism":"Complementary indexed labels, flipped branch orientation, exact unused even and odd weight replacement, and zero-host augmentation.",
+  "input":"A1 exact minima, the A2 minimum-quota pattern, or B1's fixed other quotas and one arbitrary left quota, under each proof's height and side guard.",
+  "topology":"Registered four-section originals and literal reversals, ordinary without alpha pins.",
+  "domain":"A1 fixed minima, A2 at every stated height, B1 for all even h at least ten with independently arbitrary first left quota.",
+  "ports":"Actual spine ends, flanks and named extra terminals; B1 first left branch at zero.",
+  "resources":"Complete matched-index spectrum and disjoint unmatched terminal labels and differences.",
+  "output":"Independent gracefulness of the actual named originals.",
+  "exclusion":"Does not supply a D267 returning interface. B2 is a separate finite witness.",
+  "dependencies":["D222","D237","K-D268-TWO-EVEN-FLANK-ORDINARY"],"compatibility":[],
+  "primary":["research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md::## 5. Independently supplied ordinary bypasses"],
+  "disposition":["research/FINDINGS.md::## D269 hard originals and ordinary complementary bypasses"],
+  "navigation":["handoffs/CODEX-20261130-d269-transfer-orders.md"],"supersedes":[]
+}
+```
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D269-B2-EXACT-CERTIFICATE","investigations":["D269"],"kind":"finite-certificate","status":"pending",
+  "title":"Order-free exact preservation-band allocation for B2",
+  "aliases":["three odd right interiors","B2","42 tagged rows","even left quotas"],
+  "mechanism":"Two-inventory host-quota matching with all legal tagged rows in one fixed preservation marking.",
+  "input":"Frozen B2 minimum-quota profile, left count eighteen and right count three at height twelve.",
+  "topology":"Actual four-section original and reversal, with verified individually preserving fold.",
+  "domain":"One named minimum-quota original and its literal reversal.",
+  "ports":"Mark (1,4), all eight free pairs on the actual left, literal exterior incidences.",
+  "resources":"F=42 with each exact input and weight used once and exact per-host demands.",
+  "output":"Named ordinary certificate outside the strict transfer grammar.",
+  "exclusion":"No height or independent magnitude lift, no returning compatibility.",
+  "dependencies":["K-D268-ADAPTIVE-PARITY-SKELETON","K-D269-TRANSFER-ORDERS"],"compatibility":[],
+  "primary":["research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md::## 6. Exact order-free B2 allocation"],
+  "disposition":["research/FINDINGS.md::## D269 hard originals and ordinary complementary bypasses"],
+  "navigation":["evidence/validation/D269_TRANSFER_ORDERS/repair-003/science-001/B2-raw.json"],"supersedes":[]
+}
+```

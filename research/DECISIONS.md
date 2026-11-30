@@ -1442,3 +1442,8 @@ Separate D267 acceptance was synchronized at `d8856216801933934f6b676734d41fa24e
 ## D268 Director acceptance
 
 Accepted at `d87b13bf923f9e616653983981e540dee2fd802a` for the two-skeleton admission, exact restricted exceptions, conditional transports, scoped independent suppliers and ordinary hard positives. D269 intake checked 31 artifact and 26 frozen source identities. Receiving-chat v24/S07 direction and repository rev1 continuity are reconciled without treating the proposed rev2 as adopted. [Acceptance](../evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).
+
+
+## D269 use guarded transfer closure and one order-free B2 comparison
+
+D268 was accepted separately at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. Use signed local transfer and exact actual side matching, with ordinary complementary bypasses where the transfer grammar fails. The all-magnitude B obstruction rules out indefinite family-by-family refinement of that grammar. A1, A2 and B1 discharged symbolically. Only B2 at its exact registered marking was released, producing an audited positive after 104 nodes. No further key, negative adoption, rerun or successor. All three pre-release repairs preserve the exact problem, failed evidence and unchanged native limits at admission. [Registration](../evidence/validation/D269_TRANSFER_ORDERS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261130-d269-transfer-orders.md).

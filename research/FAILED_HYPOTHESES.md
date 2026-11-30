@@ -1436,3 +1436,28 @@ With the imbalance-three exchange band, the two same-side homogeneous exceptions
   "navigation":[],"supersedes":[]
 }
 ```
+
+
+## D269 parity admission does not imply alternating order supply
+
+**Exact restricted refutation pending Director review.** In the B exception at j=3, all high departures in a single interval have even jumps. Low offsets therefore stay odd starting from L1, and compulsory odd-demand L_(2y) at an even offset cannot appear in either phase. This applies to every permitted preservation mark and all magnitudes of the stated parity. A2 and B1 also fail the order grammar at their minima for the separate proved step constraints. D269's ordinary alternatives include the exact B2 positive, so these failures are restricted to the grammar. [Proof](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md#4-consequential-restricted-obstruction).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D269-ALTERNATING-ORDER-OBSTRUCTION","investigations":["D269"],"kind":"obstruction","status":"refuted",
+  "title":"All-magnitude obstruction to a once-only alternating order",
+  "aliases":["offset parity invariant","odd final singleton","B exception","order obstruction"],
+  "mechanism":"All even highs preserve low-offset parity before a split; an odd compulsory even-offset low is then inaccessible.",
+  "input":"Any legal preservation marking for the B exception at right count three.",
+  "topology":"Once-only alternating low/high order from L1, with optional equal-interval even suffix.",
+  "domain":"Every positive magnitude of the prescribed parity, at every eligible even height; additional scoped minimum cases in the proof.",
+  "ports":"L_(2y) is an actual right singleton and has odd quota.",
+  "resources":"Signed cross-sums and independent terminal label/difference inventories.",
+  "output":"Refutes order admission as a universal consequence of skeleton parity admission.",
+  "exclusion":"No ordinary nongracefulness, arbitrary allocation exclusion or returning infeasibility follows.",
+  "dependencies":["K-D269-TRANSFER-ORDERS"],"compatibility":[],
+  "primary":["research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md::## 4. Consequential restricted obstruction"],
+  "disposition":["research/FAILED_HYPOTHESES.md::## D269 parity admission does not imply alternating order supply"],
+  "navigation":["evidence/validation/D269_TRANSFER_ORDERS/repair-003/science-001/B2-raw.json"],"supersedes":[]
+}
+```
