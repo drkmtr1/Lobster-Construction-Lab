@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D260 closeout awaiting Director review. Exact independent H2 bank, guarded physical supply and bounded-free reduction.
+**Current objective:** D261 joint low augmentation and finite exceptional-coordinate basis.
 
 ## Checkpoints and authority
 
@@ -18,7 +18,8 @@
 - **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains, recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
 - **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
 - **Latest accepted science:** D259 at `fddc38226a41426f970347b939b2392755ea4ff6` in its exact smaller-core and physical bypass domain, separately synchronized at `e477d3c5e502be258c9fdda7beb1ee3c9e118a29`. [Director acceptance](evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
-- **Authority:** D260 completed symbolic work and fixed verification only. No discovery release, historical replay, successor or policy change.
+- **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
+- **Authority:** D261 symbolic work and fixed verification only. No discovery release, historical replay, successor or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -44,4 +45,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D260.**
+**Execute the bounded D261 symbolic and fixed-verification task.**

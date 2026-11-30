@@ -1,0 +1,5 @@
+# D260 Director acceptance
+
+The Director accepts D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains. Direct verification reconstructed 20 named labelings, 40 spectra, 4,024 actual differences, six recorded allocation stages, 186 returning rows, 122 cap rows, 44 designated entries, 510 ordinary first/additional-return carries and 46 final exterior indices. All 14 artifact SHA-256 and byte lengths matched, including manifest SHA-256 `f57b0eeaba2fe522dfd7bb494ac1432bd70322448c016970f1a1cdc484e46b00`. Published ancestry and both upstream main pins matched.
+
+Receiving intake verified worktree artifact bytes and Git blobs, sixteen executed source hashes, the clean sole checkout and live main, both local and published upstream pins, baseline object/peel and protected checker. D256's incomplete placements and thirteen dense standalone obligations retain their historical scopes. D261 is authorized for symbolic work and fixed verification only under Director v22, Owner-adopted rev1 and reliability v17.
