@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D256 closeout awaiting Director review. The required exceptional-left family is supplied. Universal compatible h*=13 supply remains open.
+**Current objective:** D257 relative-cap growth and adaptive physical supply at h*=13, prioritizing ℓ=2, j=21.
 
 ## Checkpoints and authority
 
@@ -14,7 +14,8 @@
 - **Latest accepted science:** D254 at `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, in its exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Proof](research/D254_ARCHIVED_DONOR_CLOSURE.md) · [Exact closeout](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d254-archived-donor.md).
 - **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. Separate synchronized acceptance `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
-- **Authority:** D256 finished its single qualified two-placement investigation and scoped proof. No remaining release, successor, prior residual replay, other parity or policy release is authorized.
+- **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
+- **Authority:** D257 bounded proof, fixed verification and conditional hybrid work on the seven adjacent-level systems only. No D256 replay, broad registry or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -36,4 +37,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D256.**
+**Develop and verify D257 relative growth and adaptive physical supply.**

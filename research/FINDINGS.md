@@ -2897,7 +2897,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id": "K-D256-SIZE-SEVEN-EXCEPTION",
   "investigations": ["D256"],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Size-seven cap exceptional-left ray and sparse supply",
   "aliases": ["size-seven terminal", "H3 downstep", "H4 mark", "joint common shell", "selective pair shell"],
   "mechanism": "Reflection-tagged terminal vacancies, exact two-row growth and its literal H3 inverse, plus joint and projected outer strips.",
@@ -2911,7 +2911,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies": ["D236", "D241", "D248", "D249", "D251", "D253"],
   "compatibility": [],
   "primary": ["research/D256_SIZE_SEVEN_CAP.md::## Exceptional-left arbitrary odd ray and right-type supply"],
-  "disposition": ["research/FINDINGS.md::## D256 independent size-seven cap, exceptional-left ray and sparse hard supply"],
+  "disposition": ["research/FINDINGS.md::## D256 independent size-seven cap, exceptional-left ray and sparse hard supply", "research/DECISIONS.md::## D256 Director acceptance"],
   "navigation": ["evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md"],
   "supersedes": []
 }
