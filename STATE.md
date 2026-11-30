@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D271 parity-complete local shells and uniform dense-quota supply.
+**Current objective:** D272 support-separated sparse allocation and physical coverage.
 
 ## Checkpoints and authority
 
@@ -14,7 +14,7 @@
 - **Accepted D253:** `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f`, 1,972 supplied types, historically INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d253-size-six-cap.md).
 - **Accepted D254:** `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d254-archived-donor.md).
 - **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. Separate synchronized acceptance `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
-- **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
+- **Instructions:** v24/S07 and Owner-adopted baseline revision 2, with repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). The v23 and prior baseline records are historical. v25 application is unverified.
 - **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope, with separate published acceptance `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
 - **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains, recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
 - **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
@@ -30,8 +30,8 @@
 - **Latest accepted:** D268 at `d87b13bf923f9e616653983981e540dee2fd802a`; separate synchronized acceptance at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. [Acceptance and policy reconciliation](evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).
 - **Latest accepted:** D269 at `f303db2b86d8304cbe6d4791662cd236de0883a2`. [Director acceptance](evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md) · [D269 handoff](handoffs/CODEX-20261130-d269-transfer-orders.md).
 - **Latest accepted:** D270 at `c6c65d84e35243ceb5edc8c135f97c0905d7686c`. [Director acceptance](evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
-- **Pending Director review:** D271 uniform dense-quota supply and compatible parity selector. [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
-- **Authority:** D271 execution closed. Retain v24/S07, adopted rev1 and repository v17. Rev2 remains proposed. No policy release or successor authority.
+- **Latest accepted:** D271 at `9db93dd7132082fd4ae3cca748e59026c0bf037a`. [Acceptance and authority](evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
+- **Authority:** D272 only. No policy/settings changes or successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -65,4 +65,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D271.**
+**Execute authorized D272 support-separated sparse-allocation verification.**

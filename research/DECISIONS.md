@@ -1463,3 +1463,7 @@ Accepted at `c6c65d84e35243ceb5edc8c135f97c0905d7686c` at exact scope. D271 inta
 ## D271 replace dense feasibility by constructive parity correction
 
 Separate D270 acceptance synchronized at `78b41d475b961b9bb271fab06778fb4135886bf4`. Use exact local cycles and independent moment seeds, the D268 lawful parity selector and D270 outer bridges. Height-independent per-role costing improves the 362 request to 57; cap parity correction needs only 34. The symbolic derivation discharges the discovery gate. Verify eight preset named profiles and both reversals, with one admitted D267 return. [Registration](../evidence/validation/D271_PARITY_SHELLS/REGISTRATION.md) · [Proof](D271_PARITY_COMPLETE_LOCAL_SHELLS.md).
+
+## D271 Director acceptance and D272 authority
+
+D271 was accepted at `9db93dd7132082fd4ae3cca748e59026c0bf037a` at exact scope. D272 matched 27 artifacts, 33 source bindings, 93 runtime identities and the frozen roster. Owner-adopted baseline revision 2 supersedes its pending status; v24 and repository v17 remain recorded. [Acceptance](../evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md).

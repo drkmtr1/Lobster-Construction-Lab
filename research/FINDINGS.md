@@ -3812,11 +3812,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D271 parity-complete local shells and uniform dense supply
 
-**Pending Director review.** Every registered four-section original at h≥10 is graceful with literal reversal when all actual quotas are at least 57, with arbitrary parity and physical split. A basis of local returning parity blocks and explicit numerical seeds independently supplies every moment-admitted dense complete roster; the two D268 skeletons jointly supply actual parity admission. The result needs no height reduction or deletion log.
+**Director-accepted at exact scope.** Every registered four-section original at h≥10 is graceful with literal reversal when all actual quotas are at least 57, with arbitrary parity and physical split. A basis of local returning parity blocks and explicit numerical seeds independently supplies every moment-admitted dense complete roster; the two D268 skeletons jointly supply actual parity admission. The result needs no height reduction or deletion log.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D271-DENSE-QUOTA-SUPPLY","investigations":["D271"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D271-DENSE-QUOTA-SUPPLY","investigations":["D271"],"kind":"standalone-supplier","status":"accepted",
   "title":"All-height all-parity ordinary dense-quota supply at 57",
   "aliases":["parity-complete local shells","binary kernel","diagonal seed","uniform dense quota","skeleton fallback"],
   "mechanism":"Two low parity chains, one high chain, weighted returning splices, independent bridge and residual +2 growth.",
@@ -3836,11 +3836,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D271 compatible dense exchange core and cap
 
-**Pending Director review.** Across the four exchange source rosters, demands at least 57 and the exact source moment suffice, with both actual index-zero anchors. A canonical cap at widths 4–7 with fresh demands at least 34 is supplied exactly when the even fresh total and two stated cap parities hold. The finite actual-side selector with independent D267 return operands gives exact conditional compatible reconstruction.
+**Director-accepted at exact scope.** Across the four exchange source rosters, demands at least 57 and the exact source moment suffice, with both actual index-zero anchors. A canonical cap at widths 4–7 with fresh demands at least 34 is supplied exactly when the even fresh total and two stated cap parities hold. The finite actual-side selector with independent D267 return operands gives exact conditional compatible reconstruction.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D271-DENSE-COMPATIBLE-SELECTOR","investigations":["D271"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D271-DENSE-COMPATIBLE-SELECTOR","investigations":["D271"],"kind":"extension-supplier","status":"accepted",
   "title":"Dense anchored source and cap parity selector",
   "aliases":["canonical cap parity","S2","dense compatible reconstruction","actual restoration names"],
   "mechanism":"Parity basis in the exact source and cap bridges, independent diagonal seed and literal D267 carry.",

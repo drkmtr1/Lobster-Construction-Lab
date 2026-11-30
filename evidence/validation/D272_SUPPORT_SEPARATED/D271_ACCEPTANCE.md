@@ -1,0 +1,7 @@
+# Director acceptance of D271 and authority reconciliation
+
+Accepted D271 at `9db93dd7132082fd4ae3cca748e59026c0bf037a` for exact splices and binary basis, direct ordinary dense supply at 57, anchored moment-admitted supply at 57, canonical cap supply at 34, and conditional D267 reconstruction. Director verification passed all 27 artifacts, 16 named certificates, 35,052 original and 35,052 folded differences, 3,462 ordinary carries and ten designated replacements.
+
+D272 independently matched every artifact length, SHA-256 and committed blob, 33 frozen source/config/evidence records, 93 runtime identities and the exact original roster. Manifest `f33dda49c51854009205c1bf8722fdcf03ab42da47d7675270ffaa1584eefd69`, proof `e6a151440c0a7011d83164a9ce4e6cffe525400675a9359817f3279d03130f31` and handoff `eb0800995267c27ddc1cd1db27fce5da1a08df142feac660cb2762cba3c0e1ef` match.
+
+The Owner-adopted revision 2 is operative, superseding the old proposed-status records prospectively. The readable local `LCL_DIRECTOR_POLICY_BASELINE.md` names the Owner adoption correction in section K and identifies v24; optional custody digest `0fb676ae90d30fcb635d81d8a362ec11c87f9bcc193e3e2e2bcfd7b7631d7cd0`. H01–H05 and protected S07 were read. Repository reliability is still v17. There is no established v25 adoption or settings application. No policy file, settings or historical scope changed. The forwarded D272 task is the sole execution authority.
