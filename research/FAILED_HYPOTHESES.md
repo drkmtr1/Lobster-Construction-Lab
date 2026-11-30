@@ -1266,3 +1266,33 @@ In the translated terminal shell, the greatest projected coordinate in each lane
   "supersedes": []
 }
 ```
+
+## D256 universal marked-five cap normalization fails
+
+In the exact size-seven cap every complete allocation has global LU−UL=7. Σ3 needs at least three UL rows, excluding the sole-left H3=5 mark with all other interiors unit. Actual unmarked quota five and the odd H3 ray follow by the independent width-ten operand. More strongly, Σ5 needs six distinct H1 rows across both cuts, hence H1≥7 at positive odd demands. Any dense marked-five case with H1=5 is impossible in this grammar, including the forced H3-unit orientation of the sole-left depressed case. This excludes a particular sufficient growth interface and gives zero physical exclusions. Both separately frozen alternatives reached their individual effort caps without producing a witness. [Proof](D256_SIZE_SEVEN_CAP.md#dense-hard-shapes-and-the-exact-clamping-obstruction) · [Terminal](../evidence/runs/d256-size-seven-cap-001/terminal.json).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D256-MARKED-FIVE-OBSTRUCTION",
+  "investigations": ["D256"],
+  "kind": "obstruction",
+  "status": "refuted",
+  "title": "Universal size-seven marked-five normalization",
+  "aliases": ["Sigma3 parity tally", "Sigma5 crossing bound", "dense left unit", "forced H3"],
+  "mechanism": "Exact tagged lane imbalance and six forced crossing endpoints at a large uniform mark.",
+  "input": "Actual size-seven cap reflected resources and uniform marked-cut semantics.",
+  "topology": "Four-section terminal cap with six movable pairs and one left H3 singleton.",
+  "domain": "H3 at five with all other interior demands unit; dense obligations requiring Sigma5 at H1=5.",
+  "ports": "The retained S2 replacements remain in the endpoint palettes.",
+  "resources": "LU/UL counts and lower/upper tagged pending resources at the proposed cut.",
+  "output": "Scoped impossibility of the stated marked cuts.",
+  "exclusion": "The ordinary H3-five witness is supplied. No negative conclusion on actual physical originals.",
+  "dependencies": ["K-D256-SIZE-SEVEN-EXCEPTION"],
+  "compatibility": [],
+  "primary": ["research/D256_SIZE_SEVEN_CAP.md::## Dense hard shapes and the exact clamping obstruction"],
+  "disposition": ["research/FAILED_HYPOTHESES.md::## D256 universal marked-five cap normalization fails"],
+  "navigation": ["evidence/runs/d256-size-seven-cap-001/terminal.json"],
+  "supersedes": []
+}
+```

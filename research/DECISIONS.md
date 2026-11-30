@@ -1338,3 +1338,7 @@ Match all 477,920 registered combinations before targeted shell work. Retain onl
 ## D255 Director acceptance of complete h*=12 physical supply
 
 The Director accepted D255 within its exact registered arbitrary-positive-odd physical theorem, restoration and reversal. The 146/158 historical shell attempt remains INCOMPLETE. Later standalone coverage is 147/158 with eleven unresolved standalone keys and zero physical exclusions. [Acceptance and byte custody](../evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md).
+
+## D256 bounded gate and scoped closeout
+
+Record D255 acceptance separately at `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. Preserve D255's historical 146/158 shell terminal, later 147/158 standalone scope and independent complete h*=12 physical theorem. D256 used two literal dense systems after all 13 sparse hard types and the forced left ray were supplied symbolically. Both placements capped in one qualified attempt. Preserve the exact scoped mathematical obstructions, seven equal-elevated slices and zero exclusions. No history replay, scope expansion, blind retry, policy change or successor action. [D255 acceptance](../evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [D256 handoff](../handoffs/CODEX-20261129-d256-size-seven-cap.md).

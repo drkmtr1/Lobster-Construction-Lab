@@ -1483,3 +1483,33 @@ D254 reduces the live residual to keys 220, 617, 1115, 1150, 1626, 1641 and 1933
 ## D255 registered h*=12 physical obligation discharged
 
 D255 completes the registered positive-odd physical h*=12 theorem and its D236 residue reconstruction, pending Director review. Preserve D254's historical 1,995/2,002 and D255's historical bounded 146/158 relative terminal separately. Key 81 raises the exact standalone relative supplier set to 147. The remaining eleven standalone relative keys 52,53,67,68,69,78,79,80,110,111,112 are avoided by proved exact physical choices, with no physical exclusion. Universal standalone relative supply is separate and is not needed for this physical theorem. Other residues and other arbitrary-odd role geometries remain outside D255. [Proof](D255_ADAPTIVE_CLOSURE.md) · [Closeout](../evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md)
+
+## D256 residual size-seven cap and exact adaptive physical bypass
+
+The forced exceptional-left family, all thirteen sparse hard cap types and the exact common-quota exception domain are discharged by the scoped D256 construction, pending Director review. All 13 dense one-unit hard whole-type obligations remain unresolved. Equal-elevated slices in seven physical assignments retain explicit suppliers. The provisional 4,004-count registry is not a sufficient marked basis and was not searched. The two sharper dense systems were capped. A compatible size-seven supplier outside the present domains, a sufficient g=7 returning-core bypass or another exact ordinary construction remains open. Universal registered h*=13, its residue and complete positive-odd four-section supply are not established. [Scope](../evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D256-RESIDUAL-SIZE-SEVEN",
+  "investigations": ["D256"],
+  "kind": "obligation",
+  "status": "open",
+  "title": "Universal compatible h*=13 reconstruction",
+  "aliases": ["size-seven dense residual", "g=7 returning source", "adaptive physical bypass"],
+  "mechanism": "Independent cap supply or exact reassignment or ordinary bypass.",
+  "input": "Registered arbitrary-odd h*=13 originals outside supplied domains and both exact inherited designations if using the S2 consumer.",
+  "topology": "Named four-section geometry, even left and odd right.",
+  "domain": "General compatible positive-odd h*=13; thirteen dense whole-type hard keys explicitly unresolved.",
+  "ports": "Any alternative exact returning contract must independently supply its physical premises.",
+  "resources": "Actual same-side names, both terminal palettes and exact mark feasibility where used.",
+  "output": "Exact named positive supply or a more precise remaining mathematical obstacle.",
+  "exclusion": "No physical exclusion, broad registry sweep or successor authority follows.",
+  "dependencies": ["K-D256-SIZE-SEVEN-EXCEPTION", "K-D256-MARKED-FIVE-OBSTRUCTION"],
+  "compatibility": [],
+  "primary": ["research/D256_SIZE_SEVEN_CAP.md::## Exact physical bridge and alternative interfaces"],
+  "disposition": ["research/PROOF_OBLIGATIONS.md::## D256 residual size-seven cap and exact adaptive physical bypass"],
+  "navigation": ["evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md"],
+  "supersedes": []
+}
+```

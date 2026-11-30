@@ -2886,3 +2886,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D256 independent size-seven cap, exceptional-left ray and sparse hard supply
+
+**Pending Director review.** The exact size-seven terminal consumer returns the two actual inherited terminal identities at L10/L11 and preserves the D251/D236 named interface. Independent G=13 common and G=12 selective shells preserve marked cuts, the unit L3 exterior and both inherited replacements. The H3 ray supplies every odd quota with all other interiors unit, including exact lower unmarked seeds. The marked H4 operand supplies one arbitrary elevated right interior. These supply all 13 one-exception-five hard physical types after relative and common magnitude lift. Independently, every registered h*=13 original with common odd interior quota outside at most two left and three right exceptions is supplied, with both arbitrary positive odd flanks. This includes the forced exceptional-left family and independently arbitrary two left quotas at ℓ=2 with uniform right interiors. D236 reverse restoration extends those exact domains to registered larger h≡13 mod 4 whose reductions land in them. [Proof](D256_SIZE_SEVEN_CAP.md) · [Closeout](../evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D256-SIZE-SEVEN-EXCEPTION",
+  "investigations": ["D256"],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Size-seven cap exceptional-left ray and sparse supply",
+  "aliases": ["size-seven terminal", "H3 downstep", "H4 mark", "joint common shell", "selective pair shell"],
+  "mechanism": "Reflection-tagged terminal vacancies, exact two-row growth and its literal H3 inverse, plus joint and projected outer strips.",
+  "input": "Independent named D251 returning g=6 S2 core, possibly after admitted D236 restoration. Widen cap by three physically withheld pairs.",
+  "topology": "Registered four-section positive-odd lobsters, h*=13, six cap pairs and H3 left singleton.",
+  "domain": "All 13 sparse hard cap types and common interior quota outside up to two left and three right exceptions, with arbitrary flanks.",
+  "ports": "Incoming S2 designated terminal indices move to L10/L11, no outgoing anchor contract.",
+  "resources": "Two actual tagged palettes, signed host equations, exact projected shell rows and preserved terminal names.",
+  "output": "Compatible named original and reversal in the stated domains and their admitted D236 restoration families.",
+  "exclusion": "Universal size-seven cap and h*=13 physical supply open. The 13 dense independent growth hard types are not established.",
+  "dependencies": ["D236", "D241", "D248", "D249", "D251", "D253"],
+  "compatibility": [],
+  "primary": ["research/D256_SIZE_SEVEN_CAP.md::## Exceptional-left arbitrary odd ray and right-type supply"],
+  "disposition": ["research/FINDINGS.md::## D256 independent size-seven cap, exceptional-left ray and sparse hard supply"],
+  "navigation": ["evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md"],
+  "supersedes": []
+}
+```
