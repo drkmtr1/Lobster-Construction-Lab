@@ -1,0 +1,13 @@
+# D264 independent reviews
+
+## Mathematical challenge
+
+`d264_math` independently derived the weighted offset/packing inequality, its exact lower and marked tail boundaries and all reflected splice equations. The review established that the anchored lower output at A+1 cannot exist because its successor would be at A+2, and verified A≥1 and the actual uniform cut bounds. It challenged the binary packet fallback and caught the optional mixed right pair; the full menu permits a genuinely adaptive triple leaving an equal right pair. It independently identified the retained size-seven bypass of the frozen hard originals.
+
+`d264_symbolic` independently constructed and manually checked the literal F=15,19,29 rays, the width-six, seven and ten projected permutations, the full arbitrary common-level dispatch and the local-pump witness. It independently cross-checked the implemented literal rows, tag transforms, residue dispatch and closed prefix. Both mathematical reviewers worked read-only and ran no discovery. The final argument uses the F=19 H4-shared source and the minimal residue dispatch and does not require the unused width-twelve alternate construction.
+
+## Implementation and independent artifacts
+
+`d264_impl` reviewed the frozen fixed-only code and actual dependent mathematical and verifier paths. Pre-freeze it identified the distinct 113 orientation on the selective-block residue, complete same-side validation and strict integer coordinate checks. These were corrected before the run. It reviewed actual closure, cache rejection, path/identity locks, exclusive publication, metering, one-worker Job observation and checker custody. It made no protected checker calls and used no Python worker. Executed sources and runtime are bound by the exact freeze `72b23bdd6ba8035d2d6ee3e59b20fec93554e8b7454bcc6a30e4264f9b230cc3`.
+
+Its independent read-only PowerShell checks rederived the exact graph controls from their frozen roster (SHA-256 `4fe1e21130d82c247955e511db385e4038b4e70406ae3353ac58a830d784b75b`). It checked all 32 originals, 64 labelings, literal reversal, 128 spectra, 10,228 actual original differences and 10,228 folded differences, 1,310 g5 rows, 2,759 restored stage rows, 4,210 final rows, 3,939 ordinary inherited carries and 130 designated carries. Maximum named order was 238. It independently checked 2,074 rows over five weighted patterns, 11 free cycles, 12 literal marks, and 88 direct mark/pump rows. It recovered every exception map and retained pump index. The packed fixtures exercised no fixed-sign cycle, which was covered by source and mathematical review. The independent checks were inline tool invocations, with no separately tracked second verifier.

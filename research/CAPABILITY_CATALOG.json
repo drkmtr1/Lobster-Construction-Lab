@@ -4036,10 +4036,12 @@
         "K-D262-FOUR-SHIFT-BLOCK"
       ],
       "disposition": [
-        "research/FINDINGS.md::## D263 balanced paired increments at fixed reserve"
+        "research/FINDINGS.md::## D263 balanced paired increments at fixed reserve",
+        "research/DECISIONS.md::## D263 Director acceptance"
       ],
       "disposition_locators": [
-        "research/FINDINGS.md:3336"
+        "research/FINDINGS.md:3336",
+        "research/DECISIONS.md:1402"
       ],
       "domain": "q,x,y at least u; v at least u+6; a even or b at least one.",
       "exclusion": "No inference for unbalanced demands or an unavailable mixed block.",
@@ -4052,7 +4054,7 @@
       "mechanism": "Disjoint four- and two-position matchings cancel opposite increments before a sorted one-sign tail.",
       "navigation": [],
       "navigation_locators": [],
-      "origin": "research/FINDINGS.md:3340",
+      "origin": "research/FINDINGS.md:3342",
       "output": "Independent g5 allocation in the stated balanced domain.",
       "ports": "Exact L4 and L3 designated indices, returned H4 skew and exterior ray.",
       "primary": [
@@ -4062,7 +4064,7 @@
         "research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md:5"
       ],
       "resources": "Both exact inventories and disjoint two-half conversion slots.",
-      "status": "pending",
+      "status": "accepted",
       "supersedes": [],
       "title": "Balanced equal low pairs with fixed H4 reserve",
       "topology": "g=5 exact returning core with independent right exterior."
@@ -4084,10 +4086,12 @@
         "D244"
       ],
       "disposition": [
-        "research/FINDINGS.md::## D263 large-left physical supply and narrower finite reduction"
+        "research/FINDINGS.md::## D263 large-left physical supply and narrower finite reduction",
+        "research/DECISIONS.md::## D263 Director acceptance"
       ],
       "disposition_locators": [
-        "research/FINDINGS.md:3361"
+        "research/FINDINGS.md:3363",
+        "research/DECISIONS.md:1402"
       ],
       "domain": "Left at least seven or twenty-one respectively; remaining sufficient numerical width 703.",
       "exclusion": "Remaining representative positivity and dense D256 cap duties stay open.",
@@ -4104,7 +4108,7 @@
       "navigation_locators": [
         "handoffs/CODEX-20261129-d263-balanced-pair.md"
       ],
-      "origin": "research/FINDINGS.md:3365",
+      "origin": "research/FINDINGS.md:3369",
       "output": "Named positivity on the large-left domains and a narrower sufficient finite obligation.",
       "ports": "Exact actual returning indices and independent D244 cap.",
       "primary": [
@@ -4118,10 +4122,160 @@
         "research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md:43"
       ],
       "resources": "Exact packet and cap names, threshold counts and D261 exterior transport.",
-      "status": "pending",
+      "status": "accepted",
       "supersedes": [],
       "title": "Large-left physical supply eliminates unbounded L1",
       "topology": "(2,21) and (4,19) large-left kernels, then D261 selector on their complement."
+    },
+    "K-D264-COMMON-FIVE-SUPPLY": {
+      "aliases": [
+        "small right",
+        "binary right multiset",
+        "closed prefix",
+        "28 keys",
+        "common-five plus four"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D259-SMALL-RETURN-SKEW",
+        "D260",
+        "D236",
+        "D244"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D264 independent small-right common-five supplier"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3438"
+      ],
+      "domain": "All odd u and t. Physical scope (18,5) or (20,3) and admitted continuations.",
+      "exclusion": "No coverage assertion for a required arbitrary orientation or general heterogeneous h*=13 positivity.",
+      "id": "K-D264-COMMON-FIVE-SUPPLY",
+      "input": "Positive odd common quota u, any binary right multiset and positive odd exterior",
+      "investigations": [
+        "D264"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Literal skew operands, H4 exchange, closed reflected permutation blocks and exterior-neutral G8 lift.",
+      "navigation": [
+        "handoffs/CODEX-20261129-d264-small-right.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261129-d264-small-right.md"
+      ],
+      "origin": "research/FINDINGS.md:3442",
+      "output": "All 28 registered keys and arbitrary common magnitude, with compatible named ordinary labelings.",
+      "ports": "L1,L2,L3,H2,H3 common. Actual H4,L5,L6 orientation selected by the construction. Both fixed S2 designations.",
+      "primary": [
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## Independent common-five supply at every odd level",
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## Physical use"
+      ],
+      "primary_locators": [
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md:33",
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md:23"
+      ],
+      "resources": "Exact skew and independent returning packet, same-side name capacities and terminal D244 cap.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Common-five independent returning core with binary right singles",
+      "topology": "g5 or named h*=13 small-right geometries with five actual equal left quotas."
+    },
+    "K-D264-LOCAL-EXTERIOR-PUMP": {
+      "aliases": [
+        "Sigma minus one",
+        "pending output mark",
+        "independent t plus two"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "D236",
+        "K-D259-SMALL-RETURN-SKEW"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D264 local exterior pump"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3414"
+      ],
+      "domain": "Any witnessed local cut, arbitrary repetition.",
+      "exclusion": "A missing sufficient mark does not exclude unrestricted S2 supply.",
+      "id": "K-D264-LOCAL-EXTERIOR-PUMP",
+      "input": "Exact g5 source with 3≤c≤N−4 and the stated tagged output frontier.",
+      "investigations": [
+        "D264"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Retain earlier inputs and claimed outputs, translate the entire suffix and add two L4 rows.",
+      "navigation": [
+        "evidence/validation/D264_SMALL_RIGHT/fixed-001/arithmetic.json"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D264_SMALL_RIGHT/fixed-001/arithmetic.json"
+      ],
+      "origin": "research/FINDINGS.md:3418",
+      "output": "Exact arbitrary odd exterior ray above the witnessed seed.",
+      "ports": "Preserves both physical designations and every old index.",
+      "primary": [
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## A marked tail and exact local pump"
+      ],
+      "primary_locators": [
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md:15"
+      ],
+      "resources": "Both tagged palettes and exact mark equality.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Local reflected exterior pump without global skew",
+      "topology": "Returning g5 core with legal central exceptional sum rows."
+    },
+    "K-D264-WEIGHTED-EXTERIOR": {
+      "aliases": [
+        "width 329",
+        "width 335 marked tail",
+        "signed paths and cycles",
+        "weighted exception compression"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D261-EXCEPTIONAL-FINITE-BASIS",
+        "K-D263-LARGE-LEFT-REDUCTION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D264 weighted exterior stabilization"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3390"
+      ],
+      "domain": "N at least ceil(S/2)+K/2+3; +6 margin for a genuine exterior mark.",
+      "exclusion": "No assertion of unsolved representative positivity or analogous bound for other dominant hosts.",
+      "id": "K-D264-WEIGHTED-EXTERIOR",
+      "input": "Exact D261 signed exceptional pattern, feasible at an admitted tail width, with dominant L4.",
+      "investigations": [
+        "D264"
+      ],
+      "kind": "reduction",
+      "mechanism": "Pack signed fixed and free cycles in the center and bound the anchored path by half its constant weight.",
+      "navigation": [
+        "handoffs/CODEX-20261129-d264-small-right.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261129-d264-small-right.md"
+      ],
+      "origin": "research/FINDINGS.md:3394",
+      "output": "Equivalent tail feasibility with narrower finite representatives and optional marked tail.",
+      "ports": "Literal boundary input, terminal L3 and dominant L4 index zero.",
+      "primary": [
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## Weighted exterior stabilization",
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## A marked tail and exact local pump"
+      ],
+      "primary_locators": [
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md:3",
+        "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md:15"
+      ],
+      "resources": "Both permutations, integral centered coordinates, exact identity pattern.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Weighted stabilization of an exterior-dominant g5 pattern",
+      "topology": "g5 returning S2 rows with literal maximum and exterior index-zero anchors."
     },
     "K-H010-PACKED": {
       "aliases": [
@@ -4729,6 +4883,10 @@
       "sha256_lf": "2728ccd2b0157ccf0dd13bf7b6c0b8c9cde3cdd09fcfaf8f2979e7e8e4ddd00b",
       "utf8_lf_bytes": 95034
     },
+    "evidence/validation/D264_SMALL_RIGHT/fixed-001/arithmetic.json": {
+      "sha256_lf": "334308576d2ef0c029f4e829e583a0aee0b619d46a0f83d48adc5acd8601e78d",
+      "utf8_lf_bytes": 38376
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -4756,6 +4914,10 @@
     "handoffs/CODEX-20261129-d263-balanced-pair.md": {
       "sha256_lf": "149497e712377f787b18f613bc53014718a5128ae151fb376b83b16ae0f11f23",
       "utf8_lf_bytes": 4718
+    },
+    "handoffs/CODEX-20261129-d264-small-right.md": {
+      "sha256_lf": "8e5f1ceb8fc2e97110daa850c268d2908936ab09c3fb055385b247ca0a591c80",
+      "utf8_lf_bytes": 4801
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -4965,17 +5127,21 @@
       "sha256_lf": "d6f3e562cd5d58db4c2c9ebb811aebadda54681a9f2f88e354881aea2a004115",
       "utf8_lf_bytes": 13367
     },
+    "research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md": {
+      "sha256_lf": "b740438717740087c008cee2b51c984e2d8aeb1d0017f5b13af6e2b09e2c0538",
+      "utf8_lf_bytes": 15104
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "e9dc4811faa894f5f008a0fa8e5a0136f999a7b4c3e4b9b57d74256d74216955",
-      "utf8_lf_bytes": 334381
+      "sha256_lf": "ab8d41b6be89564cdbd2007997a1bc32c3abe1360e470e70f9cea8df3ca5fabc",
+      "utf8_lf_bytes": 335513
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "1ecea0407ffea76cb213ffd4495edd5b471da177364d080daea73513b02a957e",
-      "utf8_lf_bytes": 156665
+      "sha256_lf": "5912c75cc8d221e41b45c3d1ac35002600f4e860c670b62316cfd6c46abfe332",
+      "utf8_lf_bytes": 157248
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "4b8990c4e6fb31a890f83e7a708bb099927d75ac77e13c4dc1b333dbe648cb43",
-      "utf8_lf_bytes": 373040
+      "sha256_lf": "b7accbd0c9742805edf00540f1207661216a5e337cb463c0b59be12f70fe6d2c",
+      "utf8_lf_bytes": 379239
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -5046,8 +5212,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "69c5b46c3155f55a8fba83853a3b26b1f426604629718f4539dbe337739e77b8",
-      "utf8_lf_bytes": 198249
+      "sha256_lf": "a57903e688e70c27927a7a0d9c865629e7c84971b2d3a5e14858bc585f061221",
+      "utf8_lf_bytes": 199020
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

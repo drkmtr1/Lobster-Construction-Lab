@@ -1376,3 +1376,7 @@ The t=1 formula collides at N=5,6,7. The modified t=3 formula collides at N=6,7,
 ## D263 exact balanced packing boundaries
 
 An odd number of opposite ±2 requests with no ±1 requests cannot use the mixed four-shift block. An insufficient half-reserve rejects the sorted −3 suffix under the stated interface. Both are predicate controls and carry no exclusion for a returning core or named original. [Proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md).
+
+## D264 fixed right-reservation limitation
+
+At (18,5), a fixed choice of three right singles can leave a mixed binary right pair. If the thirteen left residual names have binary counts 6 and 7, each level then supplies only three homogeneous pairs. The homogeneous four-pair fallback requires adapting the actual names: with all five rights binary, first set aside an equal pair, then use the remaining supplied multiset as singles. This failure of a fixed placement supplies no physical exclusion. [D264 physical selection](D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md#physical-use).

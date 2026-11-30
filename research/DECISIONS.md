@@ -1398,3 +1398,11 @@ Accepted D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` and recorded separat
 ## D263 physical selector and fixed-only closeout
 
 Use the balanced shared gap and exact dense H2 alternatives, preserving the common-seven and packet selections and their actual names. Adopt the proved sharper sufficient 7/21 thresholds in this pending result and keep width 703 and unsupplied positivity separate. The full-support H2=27 port assignment was independently corrected and refrozen before the first labeling, with all original graph identities unchanged. The single fixed run uses the exact archived and constructive packet/cap components, three registered but unused repair reserves, and no search or historical replay. [Proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md) · [Handoff](../handoffs/CODEX-20261129-d263-balanced-pair.md).
+
+## D263 Director acceptance
+
+Accepted at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separately synchronized at `54fb73033b5f7b49eee97d975a2e94f744b16170`. The full artifact and retained-operand byte verification during intake was additional to the Director's eight-artifact verification. [Separate acceptance](../evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
+
+## D264 scoped registration and fixed-only closeout
+
+The independent skew rays, closed blocks and G8 transfer solve all eight hard keys and then the entire 28-key menu symbolically. The exact-domain allocation design was considered and left unreleased. No science worker, negative traversal or expansion was needed. The fixed roster includes four controls beyond the 28 registered keys. One exercises a local mark and pump without imposing it on the other suppliers. Use adaptive binary right-single selection when two right packet names must remain homogeneous. Preserve the corrected premise and all previous limitations. [Registration](../evidence/validation/D264_SMALL_RIGHT/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d264-small-right.md).

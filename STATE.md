@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D264 weighted exterior compression and the targeted small-right gate.
+**Current objective:** D264 weighted exterior compression and complete common-five supply, awaiting Director review.
 
 ## Checkpoints and authority
 
@@ -10,8 +10,8 @@
 - **Accepted knowledge checkpoint:** LCL-KNOWLEDGE-001 at `6a6a5ba83df75049937d07415ee7715ce21459c7`. [Handoff](handoffs/CODEX-20261129-lcl-knowledge-001.md) · [Acceptance record](evidence/validation/D251_ADAPTIVE_BANKS/OWNER_AND_DIRECTOR_INTAKE.md) · [Knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md).
 - **Accepted science:** D251 at `a5cf1eacf9847b222d56e2239d7ab3aeb5f831a7`, accepted separately at `48c94986b77a065fe81abe2d3e23930d7b42e08e`. [Director acceptance](evidence/validation/D252_SIZE_FIVE_CAP/D251_ACCEPTANCE.md) · [D251 proof](research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md).
 - **Accepted science:** D252 at `ea54c874ca6a658f435aca39f7d0540726d69ef5`, complete cap and exact odd h*=11 residue supply. [Separate acceptance](evidence/validation/D253_SIZE_SIX_CAP/D252_ACCEPTANCE.md) · [D252 theorem](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).
-- **Latest accepted science:** D253 at `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f` in the exact partial 1,972-type domain. Historical science remains INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [D253 proof](research/D253_SIZE_SIX_TERMINAL_CAP.md) · [Closeout](evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d253-size-six-cap.md).
-- **Latest accepted science:** D254 at `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, in its exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Proof](research/D254_ARCHIVED_DONOR_CLOSURE.md) · [Exact closeout](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d254-archived-donor.md).
+- **Accepted D253:** `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f`, 1,972 supplied types, historically INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d253-size-six-cap.md).
+- **Accepted D254:** `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d254-archived-donor.md).
 - **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. Separate synchronized acceptance `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
 - **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope, with separate published acceptance `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
@@ -21,8 +21,8 @@
 - **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains, separately synchronized at `08cbf217791500a2dcb3df1ceb6760e13310a634`. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
 - **Latest accepted science:** D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e` in its exact scope, separately synchronized at `f2398a423e07f19e7cb21020e00a3523b543858c`. [Acceptance and H4 erratum](evidence/validation/D262_COMMON_SEVEN/D261_ACCEPTANCE.md).
 - **Latest accepted science:** D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` in its common-seven domains, separately synchronized at `91031c48a5346061a2768e40b8bf542925d7faf9`. [Acceptance](evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
-- **Accepted science:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a` in its exact balanced-pair and finite-reduction domains. [Separate acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
-- **Authority:** D264 only, with an eight-key prerequisite for the other twenty keys, three reviewed repairs, and at most one science rerun for a defect. No broad registry or historical replay.
+- **Latest accepted:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separate acceptance `54fb73033b5f7b49eee97d975a2e94f744b16170`. [Acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
+- **Authority:** D264 completed with fixed verification only. The hybrid gate was unnecessary. No successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -42,6 +42,7 @@
 
 - D261 supplies the complementary H4 bank, joint L1/L4 growth and exact finite reduction at width 1,135. D262 supplies every positive odd common-seven core and the T(q,u,p,t) family, including the former F=49 case. General representative positivity remains open. [D261 proof](research/D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Preserved failure](evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [D262 proof](research/D262_COMMON_SEVEN_CORE.md).
 - D263 supplies large-left kernels at (2,21) from quota 7 and (4,19) from quota 21, with independent flanks and admitted restorations. Balanced cancellations and exact dense H2 assignments eliminate the unbounded L1 branch. The remaining sufficient numerical width is 703; its general positivity is open. [Proof](research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md) · [Handoff](handoffs/CODEX-20261129-d263-balanced-pair.md).
+- D264 supplies all 28 registered common-five keys and all positive odd common levels with binary right singles and arbitrary odd exterior. It supplies the selected small-right physical domains with both flanks and narrows the sufficient exterior basis to width 329 (335 with a mark). General residual positivity remains open. [Proof](research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md) · [Handoff](handoffs/CODEX-20261129-d264-small-right.md).
 
 ## Retrieval and historical custody
 
@@ -51,4 +52,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Execute the authorized D264 hard gate.**
+**Director review of D264.**
