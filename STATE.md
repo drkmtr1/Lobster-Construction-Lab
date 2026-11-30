@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D259 smaller returning-core and compatible h=13→9 physical bypass.
+**Current objective:** D259 closeout awaiting Director review. Exact smaller returning-core and new sufficient h*=13 domains.
 
 ## Checkpoints and authority
 
@@ -16,8 +16,8 @@
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
 - **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope, with separate published acceptance `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
 - **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains, recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
-- **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
-- **Authority:** D259 bounded mathematical challenge and fixed verification, with conditional discovery restricted to the Owner's discriminators and matched controls. Preserve historical incomplete evidence and the protected checker.
+- **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
+- **Authority:** D259 completed symbolic proof and fixed verification. Both discriminators were supplied before discovery. No science release, replay, successor or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -31,14 +31,15 @@
 - D256 supplies the forced exceptional-left family at all odd quotas, all 13 sparse hard types with magnitude lift, and the physical family with a common interior quota outside up to two left and three right exceptions. It preserves exact inherited identities and extends by D236 on those reduced domains. The 13 dense one-unit whole-type cap obligations remain unresolved; seven equal-elevated slices have independent exact suppliers. The two registered dense placements both reached their caps after 499,985 total primary charges. Zero physical exclusions. [Proof](research/D256_SIZE_SEVEN_CAP.md) · [Closeout](evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d256-size-seven-cap.md).
 - D257 supplies exact paired relative growth, sparse and threshold menus, and all seven unmarked adjacent systems by literal shells. Every h*=13 physical split is supplied in one common adjacent-odd interior alphabet with arbitrary odd flanks. For ℓ=2,j=21, both left quotas are arbitrary and the rights may take any two odd levels, have a common baseline outside at most eight independent elevations of at least four, or have pairwise gaps at least four. Exact D236 reverse restoration and reversal extend the supplied reduced domains. General heterogeneous h*=13 and the D256 dense standalone types remain open. [Proof](research/D257_RELATIVE_CAP_GROWTH.md) · [Fixed evidence](evidence/validation/D257_RELATIVE_CAP/FIXED_CERTIFICATES.json) · [Handoff](handoffs/CODEX-20261129-d257-relative-cap.md).
 - D258 independently supplies every registered h*=13 two-level physical original at any odd magnitudes and with arbitrary odd flanks. The exact wider-gap count crosswalk closes 1,230/1,230, and D243/D257 supply equality and adjacency. Calibrated small raised-pair rays at R=5,7 and closed-prefix rays from R=9 supply the last three physical profiles. Exact D236 reverse restoration before the cap and literal reversal extend the two-level result to larger registered h≡13 mod 4. General heterogeneous supply and the earlier dense standalone cap obligations remain open, with zero physical exclusions. [Proof](research/D258_RAISED_PAIR_TWO_LEVEL.md) · [Crosswalk](evidence/validation/D258_RAISED_PAIR/CROSSWALK.json) · [Handoff](handoffs/CODEX-20261129-d258-raised-pair.md).
+- D259 supplies the g=5 unit and both discriminator skew rays, the stated H4 reservoir and balanced blocks, and a G=8 exterior-neutral common rise. The F=9 first width-four return carries the actual right-exterior anchor at L8. The h*=13 eight/eight/seven name partition is supplied when its smaller core and returning packet meet the stated conditions, with D244 terminal cap, independent odd flanks and literal reversal. The early G8 route removes the common packet-floor premise; the postponed route uses D243 at g=9. The proof includes new multi-level sufficient families, without a universal heterogeneous claim. [Proof](research/D259_SMALL_RETURN_BYPASS.md) · [Fixed evidence](evidence/validation/D259_SMALL_RETURN/FIXED_CERTIFICATES.json) · [Handoff](handoffs/CODEX-20261129-d259-small-return.md).
 - Fixed role assignments, other unsupplied geometries and broader parity and spine families remain separate. D245 and D249 historical crosswalks, six D235 deferred types and other scoped dispositions retain custody. [Proof obligations](research/PROOF_OBLIGATIONS.md) · [Failures and corrections](research/FAILED_HYPOTHESES.md).
 
 ## Retrieval and historical custody
 
-Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D258` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
+Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D259` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
 
 [Pre-refactor STATE.md bytes](evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md) preserve all prior state dispositions as recorded at the separate acceptance checkpoint. [Raw SHA-256 and byte count](evidence/validation/LCL_CONTEXT_OPT_001/BASELINE.json). The archive is historical. The four authoritative ledgers remain [findings](research/FINDINGS.md), [failed hypotheses](research/FAILED_HYPOTHESES.md), [proof obligations](research/PROOF_OBLIGATIONS.md) and [decisions](research/DECISIONS.md).
 
 ## One next action
 
-**Develop and verify D259 smaller-core compatible supply.**
+**Director review of D259.**

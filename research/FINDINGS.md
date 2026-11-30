@@ -3036,3 +3036,77 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D259 exact smaller returning skew and independent reservoir menu
+
+**Pending Director review.** The g=5 unit source and both A/B discriminators have exact returning skew rays, preserving actual L4 exterior index zero and the L3 maximum. The guarded H4 gap gives independent low gains; literal balanced rotation blocks reduce its needed reserve. B admits unequal H2=3,H3=5 before any common rise. Every seed supports arbitrary positive odd exterior growth. [Proof](D259_SMALL_RETURN_BYPASS.md) · [Fixed evidence](../evidence/validation/D259_SMALL_RETURN/FIXED_CERTIFICATES.json).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D259-SMALL-RETURN-SKEW","investigations":["D259"],
+  "kind":"standalone-supplier","status":"pending",
+  "title":"g5 returning skew seeds and H4 reservoir",
+  "aliases":["independent right exterior","balanced hole permutation","unequal free high partners","A B literal cuts"],
+  "mechanism":"Exact skew-lane cores, disjoint reflection exchanges and balanced index rotations.",
+  "input":"Positive odd desired roles in the explicit unit/A/B seed and guard menu.",
+  "topology":"g=5 small returning core with L4 itself the right exterior and lower defining anchor.",
+  "domain":"Equal normalized high partners one or the stated 3,5 branch; low gains under the exact reserve or packed guard.",
+  "ports":"L4(2,1,index zero), L3(max,max,index zero), arbitrary actual right exterior.",
+  "resources":"Both complete raw alphabets and exact shared/skew-cut inequalities.",
+  "output":"Independently supplied named S2 core under the exact demand conditions.",
+  "exclusion":"No universal g5 numerical supply or pure free-host gap augmentation.",
+  "dependencies":["D241","D247","D248"],"compatibility":[],
+  "primary":["research/D259_SMALL_RETURN_BYPASS.md::## Skew seed, exchanges and independent exterior","research/D259_SMALL_RETURN_BYPASS.md::## Balanced blocks and exact small alternatives"],
+  "disposition":["research/FINDINGS.md::## D259 exact smaller returning skew and independent reservoir menu"],
+  "navigation":["evidence/validation/D259_SMALL_RETURN/FIXED_CERTIFICATES.json"],"supersedes":[]
+}
+```
+
+## D259 g=5 exterior-neutral common rise
+
+**Pending Director review.** An exact G=8 relocation shell adds two at each of eight actual g=5 interior hosts, preserves the right exterior at L4 and both defining terminal indices, and carries an existing skew and shared sum under the stated bounds. Thus the actual core baseline is independent of the first returning packet's magnitude floor. [Proof](D259_SMALL_RETURN_BYPASS.md#independent-common-baseline-already-at-g5).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D259-G5-NEUTRAL-RELOCATION","investigations":["D259"],
+  "kind":"extension-supplier","status":"pending",
+  "title":"g5 exterior-neutral G8 exact anchor relocation",
+  "aliases":["common interior +2 shell","independent packet and core floors","skew-preserving relocation"],
+  "mechanism":"Sixteen literal shell rows consume exact vacant endpoints after both old zero-index anchors relocate.",
+  "input":"An exact g=5 S2 core at F≥9; existing cut optional for the palette theorem.",
+  "topology":"Eight interior roles of the g=5 core and inherited L4 right exterior.",
+  "domain":"Any number of common two-row interior rises with actual right exterior fixed.",
+  "ports":"Two defining anchors stay at their actual parents and index zero; skew persists with the exact threshold bounds.",
+  "resources":"Disjoint raw lower/upper vacancy sets and complete host equations.",
+  "output":"Same named returning core with independently raised common baseline and no exterior change.",
+  "exclusion":"Can shift a supplied demand menu but does not supply every heterogeneous core.",
+  "dependencies":["D227","D249","K-D259-SMALL-RETURN-SKEW"],"compatibility":[],
+  "primary":["research/D259_SMALL_RETURN_BYPASS.md::## Independent common baseline already at g=5"],
+  "disposition":["research/FINDINGS.md::## D259 g=5 exterior-neutral common rise"],"navigation":[],"supersedes":[]
+}
+```
+
+## D259 conditional h=13→9 smaller-core physical bypass
+
+**Pending Director review.** Select eight actual core interiors in the g=5 menu, four admissible independently supplied packet pairs and seven compatible D244 cap names. The first width-four return works at F=9 and carries exactly the exterior's inherited index zero at L8. Either postpone common interior growth to g=9 or use the new early G8 lift and an independently lower or higher packet floor. Both supply stated new multi-level families outside the compared prior domains. D241 literal naming and reversal and admitted larger D236 restorations apply. The generalized deletion rule gives no universal g=5 supplier. [Proof](D259_SMALL_RETURN_BYPASS.md) · [Handoff](../handoffs/CODEX-20261129-d259-small-return.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D259-PHYSICAL-SMALL-RETURN","investigations":["D259"],
+  "kind":"conditional-consumer","status":"pending",
+  "title":"h13 smaller-core bypass through a named width-four return",
+  "aliases":["h=13 to 9 reducer","independent lower packet floor","exterior L4 L8 carry","D244 terminal reuse"],
+  "mechanism":"Actual physical partition into supplied smaller core, exact width-four return and arbitrary D244 cap.",
+  "input":"Legal named eight/eight/seven interior partition and independent core and packet witnesses; actual odd flanks.",
+  "topology":"Registered four-section h*=13 original and its admitted larger D236 log.",
+  "domain":"Early neutral or postponed common-rise sufficient domains, with actual same-side whole pairs.",
+  "ports":"Exact outgoing S2 return followed by D244 cap; old exterior zero index remains at its inherited parent.",
+  "resources":"Both reflected tagged complements, independent quotas and exact name/terminal assignments.",
+  "output":"Literal original and reversal with all graceful labels/differences and named restoration.",
+  "exclusion":"General heterogeneous h*=13 and thirteen dense standalone cap duties remain unresolved.",
+  "dependencies":["D230","D236","D241","D243","D244","K-D259-SMALL-RETURN-SKEW","K-D259-G5-NEUTRAL-RELOCATION"],"compatibility":[],
+  "primary":["research/D259_SMALL_RETURN_BYPASS.md::## A genuine width-four return from F=9","research/D259_SMALL_RETURN_BYPASS.md::## Exact physical selection and new sufficient domain"],
+  "disposition":["research/FINDINGS.md::## D259 conditional h=13→9 smaller-core physical bypass"],
+  "navigation":["handoffs/CODEX-20261129-d259-small-return.md"],"supersedes":[]
+}
+```

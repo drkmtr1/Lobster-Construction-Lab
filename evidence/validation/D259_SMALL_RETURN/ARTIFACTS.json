@@ -1,0 +1,82 @@
+{
+  "schema": "lcl.d259.artifacts.v1",
+  "acceptance_base": "ca3020fde25794d82aa12ba119bbc920b27c8110",
+  "artifacts": {
+    "evidence/validation/D259_SMALL_RETURN/ACCOUNTING.md": {
+      "bytes": 1987,
+      "sha256": "441338a13ed97b49cad08105cd907e28bd8cdca2cde4a26252eac919f8c856dc"
+    },
+    "evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md": {
+      "bytes": 1023,
+      "sha256": "4e10a3e57122a849f6556fe23abfa68c2f9a6e7afb5219ddb16fc89c40df3a7c"
+    },
+    "evidence/validation/D259_SMALL_RETURN/DISCOVERY.md": {
+      "bytes": 2380,
+      "sha256": "7a2f07224e4a09fc81d2e93361c0cb9dda6e237c1ff69f8b554194a3689cd4a3"
+    },
+    "evidence/validation/D259_SMALL_RETURN/FIXED_CERTIFICATES.json": {
+      "bytes": 130707,
+      "sha256": "3064668751db56f0f3f9ec2634f3615e789350fe1428fa1b9a33403ee16d1b99"
+    },
+    "evidence/validation/D259_SMALL_RETURN/FIXED_MEASUREMENTS.json": {
+      "bytes": 138,
+      "sha256": "f7ce4d115b4b4f27807536c535ebf0ca4c675c68deea4c4da45686960d2f175b"
+    },
+    "evidence/validation/D259_SMALL_RETURN/FIXED_PREFLIGHT.json": {
+      "bytes": 2457,
+      "sha256": "eead0be6c52773349c69903d1374e8f8c4693f2f5698db3d0d824049735cde94"
+    },
+    "evidence/validation/D259_SMALL_RETURN/ORIGINALS.json": {
+      "bytes": 11643,
+      "sha256": "1ff3d115cb246cf5ba45216b25e4bc751ec99db18ca55ce0d0ebf4cadb61cca5"
+    },
+    "evidence/validation/D259_SMALL_RETURN/REGISTRATION.json": {
+      "bytes": 897,
+      "sha256": "8afc7e2117347ae8998a31b637bb7ed9e87be3bab69e0b709bd94387435268c5"
+    },
+    "evidence/validation/D259_SMALL_RETURN/REVIEWS.md": {
+      "bytes": 2173,
+      "sha256": "c21b1f2683ffc7104fafb05d9a653d5a808094add0038c055b2d360504b2febc"
+    },
+    "research/D259_SMALL_RETURN_BYPASS.md": {
+      "bytes": 19736,
+      "sha256": "24fee6e0a320610f34058963f963fdeb7c35696da8d27256723c0bf434f6575f"
+    },
+    "research/d259_small_return/core.py": {
+      "bytes": 5953,
+      "sha256": "9eb0a7f6e663ee86f459a969534a636d0bd2d3559bb364a6555a1c9d0b08f9f3"
+    },
+    "research/d259_small_return/fixed.py": {
+      "bytes": 8232,
+      "sha256": "500e796317e46967070bc4502ffc70b82ba81fdb9351eb2427c2511af9bed18c"
+    },
+    "research/d259_small_return/packets.py": {
+      "bytes": 5094,
+      "sha256": "490766f2a64076d87d1d95db50fc47bf80704ef87c6ed4408ae74c2583b9f31c"
+    },
+    "research/d259_small_return/targets.py": {
+      "bytes": 4330,
+      "sha256": "5c3f076381d1aaebd9a9bd36e044e0b16ef698481e4bd33d9318658188dfee89"
+    }
+  },
+  "executed_import_closure": {
+    "lcl/__init__.py": "134055506d3e9cd4fa538177844d28a44d5ab567ec220cf54048e63d1a8a7374",
+    "lcl/verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "research/d242_binary_interior_kernel/originals.py": "2e14c95c024ccb7ce03de05c4b8efb14bbab2b717e3f0ce8acd6ce352b896e4d",
+    "research/d253_size_six_cap/model.py": "581b5c5f7177a537104eafa1e051aa5bca84d93d503c10e427de189e8d5f9a1c",
+    "research/d253_size_six_cap/audit.py": "91272b648e0224c9029862a0fd86d1acd5885d64b26f38e91cce08d6691ad24f",
+    "research/d253_size_six_cap/named.py": "7f87d44f6447d9e15e7897bfdce143745469e0de0f8e64963bfe781911fb0f85",
+    "research/d254_archived_donor/crosswalk.py": "2c215578bfca596d41e8c0f82818a092cefe5e4a1e6cb56628bd68be3ba742fd",
+    "research/d259_small_return/core.py": "9eb0a7f6e663ee86f459a969534a636d0bd2d3559bb364a6555a1c9d0b08f9f3",
+    "research/d244_terminal_cap/model.py": "6ef3ce2deeb2af747ddd0b77f3be9b52075525bfeb5fae69057d09222a2ee822",
+    "research/d259_small_return/packets.py": "490766f2a64076d87d1d95db50fc47bf80704ef87c6ed4408ae74c2583b9f31c",
+    "research/d259_small_return/targets.py": "5c3f076381d1aaebd9a9bd36e044e0b16ef698481e4bd33d9318658188dfee89",
+    "research/d259_small_return/fixed.py": "500e796317e46967070bc4502ffc70b82ba81fdb9351eb2427c2511af9bed18c"
+  },
+  "runtime": {
+    "launcher": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+    "base": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+    "dll": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+    "venv_cfg": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b"
+  }
+}

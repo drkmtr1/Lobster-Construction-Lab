@@ -1521,3 +1521,7 @@ The seven adjacent systems are discharged by literal projected operands, without
 ## D258 two-level h*=13 obligation closed in scope
 
 The crosswalk and returning diagonal proof supply every registered two-level kernel, pending Director review, including larger originals in the residue by exact D236 restoration. All earlier positive subdomains and capped runs stand. General heterogeneous profiles outside the stated suppliers and the thirteen D256 dense standalone whole types remain open, with zero physical exclusions. Other parity or Project policy work lies outside this packet. [Proof](D258_RAISED_PAIR_TWO_LEVEL.md).
+
+## D259 remaining smaller-core and heterogeneous duties
+
+Both fixed discriminator targets have exact symbolic returning rays. The independent G8 lift, first-return boundary and D244 terminal interface close the stated sufficient physical domain, pending Director review. General g=5 demand supply and a core/packet selection for every heterogeneous h*=13 list remain open. A reduction to nine without an independently supplied remaining source is not a labeling theorem. Historical D256 incomplete placements and thirteen dense standalone obligations retain their scope. [Proof](D259_SMALL_RETURN_BYPASS.md).

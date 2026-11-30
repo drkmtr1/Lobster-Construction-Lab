@@ -1356,3 +1356,7 @@ For the exact D255 nine-corner prescription on the unit-free source at F=q+10, w
   "supersedes":[]
 }
 ```
+
+## D259 exact skew-gap limitations
+
+A pure free-host g=5 skew gap lacks any possible lowest lower output because every lower-target shift is +1 or +2. The particular even unit-reservoir A attempt would need two distinct shifts −3 at half-width four, which has only one such endpoint pair. Neither mechanism obstruction excludes the core demands: A has an exact different cut and B an independent high-hole construction. The three explicit g=5 seed families do not cover, for example, twenty-three quotas separated by at least four, because there is no equal or difference-two high pair for the stated menu. This is a selector boundary, not a physical exclusion. [Proof](D259_SMALL_RETURN_BYPASS.md).

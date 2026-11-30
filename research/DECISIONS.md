@@ -1362,3 +1362,7 @@ D257 Director acceptance was recorded separately at `8c2d3efec8854336f60e8619bc2
 ## D258 Director acceptance
 
 The Director accepted D258 at 87d5aee9040a0f4679a10875c6eddb53d4233152 within its exact two-level physical domain. Retain the complete crosswalk, symbolic cores, zero discovery releases, and both historical D256 incomplete dispositions. [Acceptance and receiving custody](../evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
+
+## D259 smaller-core fixed-only closeout
+
+D258 Director acceptance was synchronized separately at `ca3020fde25794d82aa12ba119bbc920b27c8110`. Use the exact unit/A/B, balanced-block and G8/G16 palette proofs, retain the width-nine low-cross parity analysis, and apply only actually supplied returning packets and D244 physical cap masks. Both discriminators closed symbolically, so no discovery system was released. Verify only the frozen roster and named carries, retain all historical incomplete evidence and stop at Director review of D259. [Handoff](../handoffs/CODEX-20261129-d259-small-return.md).
