@@ -1334,3 +1334,7 @@ The Director accepted D254 at `0a9baa8683f88e8c19021513125ac7ee7cc5795b` within 
 ## D255 relative growth, scoped shell fixture repair and final physical bypass
 
 Match all 477,920 registered combinations before targeted shell work. Retain only actual side supports matched to that relative key. Use one reviewed inert preflight reallocation, preserve the blocked receipt and superseded fixture identity, and requalify with a reproducing regression. Release one scoped shell attempt once. Retain its exact 146/158 relative result. The explicit donor-311 splice then supplies one further relative key and exact physical reassignment avoids the other eleven, which discharges the registered physical obligation independently of a complete standalone cap menu. No full-cap replay, scientific rerun, limit expansion, successor investigation or policy release follows. [Closeout](../evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md)
+
+## D255 Director acceptance of complete h*=12 physical supply
+
+The Director accepted D255 within its exact registered arbitrary-positive-odd physical theorem, restoration and reversal. The 146/158 historical shell attempt remains INCOMPLETE. Later standalone coverage is 147/158 with eleven unresolved standalone keys and zero physical exclusions. [Acceptance and byte custody](../evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md).

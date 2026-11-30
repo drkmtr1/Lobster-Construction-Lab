@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D255 closeout. Complete registered arbitrary-positive-odd h*=12 supply and exact D236 residue reconstruction, pending Director review.
+**Current objective:** D256 independent compatible size-seven terminal supply or an exact h*=13 bypass, prioritizing the forced exceptional-left family.
 
 ## Checkpoints and authority
 
@@ -12,9 +12,9 @@
 - **Accepted science:** D252 at `ea54c874ca6a658f435aca39f7d0540726d69ef5`, complete cap and exact odd h*=11 residue supply. [Separate acceptance](evidence/validation/D253_SIZE_SIX_CAP/D252_ACCEPTANCE.md) · [D252 theorem](evidence/validation/D252_SIZE_FIVE_CAP/SCIENTIFIC_CLOSEOUT.md).
 - **Latest accepted science:** D253 at `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f` in the exact partial 1,972-type domain. Historical science remains INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [D253 proof](research/D253_SIZE_SIX_TERMINAL_CAP.md) · [Closeout](evidence/validation/D253_SIZE_SIX_CAP/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d253-size-six-cap.md).
 - **Latest accepted science:** D254 at `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, in its exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Proof](research/D254_ARCHIVED_DONOR_CLOSURE.md) · [Exact closeout](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d254-archived-donor.md).
-- **Pending D255:** initial preparation `48be801565f04e95db3619cee9dacf2fc8935ec4`, refrozen repair `bd576c0d2f098618483280aa359c9fc5a61d0156`, qualified execution `e5ae81817e314ac314bd4e70c5de87c580a4b396`. [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Selective/returning proof](research/D255_SIDE_SELECTIVE_SUPPLY.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261129-d255-side-selective.md).
+- **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
-- **Authority:** The D255 investigation is closed after one bounded shell release and one inert admission repair. No rerun, clamp expansion, other reduced-size investigation, successor or policy release is authorized.
+- **Authority:** D256 symbolic compatible construction and gated bounded targeted hard operands only. The full provisional normalized registry, prior residual replays, other parity and policy release have no authority here.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -35,4 +35,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D255.**
+**D256 size-seven compatible supply and exceptional-left challenge.**

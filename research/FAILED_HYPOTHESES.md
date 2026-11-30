@@ -1230,9 +1230,19 @@ In the translated terminal shell, the greatest projected coordinate in each lane
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D255-SHELL-MAXIMUM", "investigations": ["D255"],
-  "kind": "obstruction", "status": "pending", "title": "Exact greatest-coordinate obstruction to rigid terminal shells",
-  "aliases": ["isolated elevated pair", "sign-homogeneous low shifts", "two-layer shell obstruction"],
+  "schema": 1,
+  "id": "K-D255-SHELL-MAXIMUM",
+  "investigations": [
+    "D255"
+  ],
+  "kind": "obstruction",
+  "status": "accepted",
+  "title": "Exact greatest-coordinate obstruction to rigid terminal shells",
+  "aliases": [
+    "isolated elevated pair",
+    "sign-homogeneous low shifts",
+    "two-layer shell obstruction"
+  ],
   "mechanism": "Neither high orientation can touch the greatest projected coordinate, leaving a maximal input or output impossible for uniform-sign lows.",
   "input": "The exact fresh equal outer blocks of the D255 selective shell, and a registered support with low shifts of one sign.",
   "topology": "Rigid two-layer outer growth at the movable eleven-interior cap.",
@@ -1241,8 +1251,18 @@ In the translated terminal shell, the greatest projected coordinate in each lane
   "resources": "Signed low shifts and high complement sums on each lane.",
   "output": "Exact obstruction to that specific shell support regardless of width or projection symmetry.",
   "exclusion": "No cap-type exclusion or physical infeasibility. Independent core choices and inherited marks may bypass it.",
-  "dependencies": ["K-D255-SELECTIVE-RELATIVE-CAP"], "compatibility": [],
-  "primary": ["research/D255_SIDE_SELECTIVE_SUPPLY.md::### Exact maximum-coordinate restriction"],
-  "disposition": ["research/FAILED_HYPOTHESES.md::## D255 rigid selective-shell maximum-coordinate obstruction"], "navigation": [], "supersedes": []
+  "dependencies": [
+    "K-D255-SELECTIVE-RELATIVE-CAP"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D255_SIDE_SELECTIVE_SUPPLY.md::### Exact maximum-coordinate restriction"
+  ],
+  "disposition": [
+    "research/FAILED_HYPOTHESES.md::## D255 rigid selective-shell maximum-coordinate obstruction",
+    "research/DECISIONS.md::## D255 Director acceptance of complete h*=12 physical supply"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```

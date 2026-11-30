@@ -2758,10 +2758,20 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D255-ODD-RESIDUE-12", "investigations": ["D255"],
-  "kind": "reconstruction", "status": "pending",
+  "schema": 1,
+  "id": "K-D255-ODD-RESIDUE-12",
+  "investigations": [
+    "D255"
+  ],
+  "kind": "reconstruction",
+  "status": "accepted",
   "title": "Complete registered arbitrary-odd h*=12 and residue construction",
-  "aliases": ["side-selective terminal cap", "adaptive singleton reassignment", "relative key81", "complete residue twelve"],
+  "aliases": [
+    "side-selective terminal cap",
+    "adaptive singleton reassignment",
+    "relative key81",
+    "complete residue twelve"
+  ],
   "mechanism": "Independent movable D251 core, exact coefficient and marked relative cap growth, literal key81 cut and a physical singleton or same-side pair bypass for the remaining standalone keys.",
   "input": "Any registered named four-section original with h≥12 congruent to twelve mod four, and positive odd quotas.",
   "topology": "Even left interior count at least two, odd right count at least three, their sum 2h−3; two actual exterior branches.",
@@ -2770,19 +2780,45 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "resources": "D236 reverse packet log, actual D251/D248/D249/D250 returning cores, D253/D254 cap suppliers plus D255 side-selective relative coverage and literal splice.",
   "output": "Independently constructed exact graceful original and literal section reversal on the registered residue.",
   "exclusion": "The eleven standalone relative keys remain unresolved and are physically bypassed. Other residues, arbitrary parity and new spine roles remain separate.",
-  "dependencies": ["D236","D241","K-D251-ODD-H10","K-D253-ADAPTIVE-BRIDGE","K-D254-DONOR-EXTENSION"], "compatibility": [],
-  "primary": ["research/D255_ADAPTIVE_CLOSURE.md","research/D255_SIDE_SELECTIVE_SUPPLY.md"],
-  "disposition": ["research/FINDINGS.md::## D255 complete registered physical h*=12 and residue supply"],
-  "navigation": ["evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md"], "supersedes": []
+  "dependencies": [
+    "D236",
+    "D241",
+    "K-D251-ODD-H10",
+    "K-D253-ADAPTIVE-BRIDGE",
+    "K-D254-DONOR-EXTENSION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D255_ADAPTIVE_CLOSURE.md",
+    "research/D255_SIDE_SELECTIVE_SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D255 complete registered physical h*=12 and residue supply",
+    "research/DECISIONS.md::## D255 Director acceptance of complete h*=12 physical supply"
+  ],
+  "navigation": [
+    "evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md"
+  ],
+  "supersedes": []
 }
 ```
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D255-SELECTIVE-RELATIVE-CAP", "investigations": ["D255"],
-  "kind": "extension-supplier", "status": "pending",
+  "schema": 1,
+  "id": "K-D255-SELECTIVE-RELATIVE-CAP",
+  "investigations": [
+    "D255"
+  ],
+  "kind": "extension-supplier",
+  "status": "accepted",
   "title": "Exact selective outer growth and relative cap suppliers",
-  "aliases": ["two-layer joint shell", "same support plus four six", "high-side relative normalization", "key 81 literal return"],
+  "aliases": [
+    "two-layer joint shell",
+    "same support plus four six",
+    "high-side relative normalization",
+    "key 81 literal return"
+  ],
   "mechanism": "Translate the exact retained packet and duplicate a projected permutation or insert a joint two-layer shell on exactly the matched support. Key81 instead visits the missing mark in a literal four-column excursion.",
   "input": "A compatible returning source, actual relative donor marks and an exact shell or the explicit key81 donor.",
   "topology": "D253 five-pair eleven-interior cap, both named inherited anchors and its left exterior.",
@@ -2791,18 +2827,39 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "resources": "Bound exact old donor, marks for every required excess, +2 or compatible +4 and +6 shells, or fixed key81 excursion.",
   "output": "Exact cap allocation with independently raised high-side quotas and unchanged low side until common growth.",
   "exclusion": "No cross-mask inference, eleven remaining standalone relative keys. The historical shell result stays INCOMPLETE at 146/158.",
-  "dependencies": ["K-D253-SIZE-SIX-CAP","K-D254-DONOR-EXTENSION"], "compatibility": [],
-  "primary": ["research/D255_SIDE_SELECTIVE_SUPPLY.md::## Selective terminal outer transport","research/D255_ADAPTIVE_CLOSURE.md::## Key 81 at exact support 1150-26"],
-  "disposition": ["research/FINDINGS.md::## D255 complete registered physical h*=12 and residue supply"], "navigation": [], "supersedes": []
+  "dependencies": [
+    "K-D253-SIZE-SIX-CAP",
+    "K-D254-DONOR-EXTENSION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D255_SIDE_SELECTIVE_SUPPLY.md::## Selective terminal outer transport",
+    "research/D255_ADAPTIVE_CLOSURE.md::## Key 81 at exact support 1150-26"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D255 complete registered physical h*=12 and residue supply",
+    "research/DECISIONS.md::## D255 Director acceptance of complete h*=12 physical supply"
+  ],
+  "navigation": [],
+  "supersedes": []
 }
 ```
 
 ```lcl-capability
 {
-  "schema": 1, "id": "K-D255-NINE-CORNER-PAIR", "investigations": ["D255"],
-  "kind": "extension-supplier", "status": "pending",
+  "schema": 1,
+  "id": "K-D255-NINE-CORNER-PAIR",
+  "investigations": [
+    "D255"
+  ],
+  "kind": "extension-supplier",
+  "status": "accepted",
   "title": "Generalized nine-corner exact independently elevated pair",
-  "aliases": ["unequal pair", "D250 A", "guarded D248 adjacent reservoir"],
+  "aliases": [
+    "unequal pair",
+    "D250 A",
+    "guarded D248 adjacent reservoir"
+  ],
   "mechanism": "Exact nine-corner replacement with one independent identity/crossed choice at each paired new slot.",
   "input": "Actual unit-free D250 A source with the nine fixed old rows and exact S2 anchor indices. Guard supplies it for canonical right compulsory demands all at least u+4.",
   "topology": "Movable ten-interior returning core and a single independently raised whole free pair at L3/H3.",
@@ -2811,9 +2868,21 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "resources": "Four exact released tagged palettes and nine old terminal identities.",
   "output": "An anchored returning core with exact independent elevated pair and all other quotas retained.",
   "exclusion": "D248 arbitrary returning supply alone does not imply the nine-corner incidence premise.",
-  "dependencies": ["D248","D250"], "compatibility": [],
-  "primary": ["research/D255_SIDE_SELECTIVE_SUPPLY.md::## Generalized nine-corner elevated pair"],
-  "disposition": ["research/FINDINGS.md::## D255 complete registered physical h*=12 and residue supply"],
-  "navigation": ["evidence/validation/D255_SIDE_SELECTIVE/UNEQUAL_CHECKS.json"], "supersedes": []
+  "dependencies": [
+    "D248",
+    "D250"
+  ],
+  "compatibility": [],
+  "primary": [
+    "research/D255_SIDE_SELECTIVE_SUPPLY.md::## Generalized nine-corner elevated pair"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D255 complete registered physical h*=12 and residue supply",
+    "research/DECISIONS.md::## D255 Director acceptance of complete h*=12 physical supply"
+  ],
+  "navigation": [
+    "evidence/validation/D255_SIDE_SELECTIVE/UNEQUAL_CHECKS.json"
+  ],
+  "supersedes": []
 }
 ```
