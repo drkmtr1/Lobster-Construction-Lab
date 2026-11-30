@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D269 parity-adaptive transfer orders and multiplicity closure.
+**Current objective:** D270 reflected allocation language and independent magnitude shells.
 
 ## Checkpoints and authority
 
@@ -28,8 +28,8 @@
 - **Latest accepted:** D266 at `6f873de791e63d84d01745feb083d54e2f979ff5`, separately synchronized at `0fc622d582f93ab2cfd7f52bf810176bd3182265`. [Acceptance](evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
 - **Latest accepted:** D267 at `b2089c4558828ede8a4100ae400fc157fbe3a5b2`, separately synchronized at `d8856216801933934f6b676734d41fa24e2534ee`. [Acceptance and baseline reconciliation](evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
 - **Latest accepted:** D268 at `d87b13bf923f9e616653983981e540dee2fd802a`; separate synchronized acceptance at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. [Acceptance and policy reconciliation](evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).
-- **Pending Director review:** D269 exact transfer-order and magnitude criteria, unbounded guarded mixed-parity domains, the restricted all-magnitude B obstruction, and ordinary hard profiles. [D269 handoff](handoffs/CODEX-20261130-d269-transfer-orders.md).
-- **Authority:** D269 execution closed. Receiving-chat v24/S07 applies within its packet. Repository v22, adopted rev1 and v17 safeguards remain. Rev2 adoption remains unresolved. No policy release or successor authority.
+- **Latest accepted:** D269 at `f303db2b86d8304cbe6d4791662cd236de0883a2`. [Director acceptance](evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md) · [D269 handoff](handoffs/CODEX-20261130-d269-transfer-orders.md).
+- **Authority:** D270 only. Receiving-chat v24/S07, repository v22 continuity, adopted rev1 and v17 safeguards remain. Rev2 adoption remains unresolved. No policy release or successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -61,4 +61,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D269.**
+**Execute the authorized D270 reflected-allocation and magnitude-shell task.**

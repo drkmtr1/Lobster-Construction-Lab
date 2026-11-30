@@ -3696,11 +3696,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D269 exact transfer admission and unbounded parity families
 
-**Pending Director review.** The individually preserving marks give exact terminal palettes, and an odd x+y passes both D268 exception classes. Single and even equal-interval phases have exact signed trim, magnitude and final-retention rules. An eight-state criterion decides fixed-mark parity order admission under the nonfinal magnitude guard. The append operates at an exact endpoint in its phase, and explicit mixed-block, guarded A and guarded B orders supply actual ordinary originals at unbounded heights and independent magnitudes within their domains. [Proof](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md).
+**Director-accepted at exact scope.** The individually preserving marks give exact terminal palettes, and an odd x+y passes both D268 exception classes. Single and even equal-interval phases have exact signed trim, magnitude and final-retention rules. An eight-state criterion decides fixed-mark parity order admission under the nonfinal magnitude guard. The append operates at an exact endpoint in its phase, and explicit mixed-block, guarded A and guarded B orders supply actual ordinary originals at unbounded heights and independent magnitudes within their domains. [Proof](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D269-TRANSFER-ORDERS","investigations":["D269"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D269-TRANSFER-ORDERS","investigations":["D269"],"kind":"standalone-supplier","status":"accepted",
   "title":"Exact alternating transfer admission and mixed-parity multiplicity closure",
   "aliases":["preservation skeleton","signed end counts","equal intervals","Euler trail","parity order","append lemma"],
   "mechanism":"Exact opposite-host reflection, single or equal-interval trims, an eight-state parity test under a magnitude guard, and explicit offset orders.",
@@ -3720,11 +3720,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D269 hard originals and ordinary complementary bypasses
 
-**Pending Director review.** Three exact symbolic operands cover A1, A2 and B1. A2's minimum-demand family lifts in height; a zero-pinned left branch in the B1 family lifts independently in quota and the formula holds for all even h≥10. One order-free 42-row B2 allocation at mark (1,4) supplies its exact frozen ordinary original and reversal. It is a finite witness, with no inferred lift or return. [Ordinary proofs](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md#5-independently-supplied-ordinary-bypasses) · [B2 rows](../evidence/validation/D269_TRANSFER_ORDERS/repair-003/science-001/B2-raw.json).
+**Director-accepted at exact scope.** Three exact symbolic operands cover A1, A2 and B1. A2's minimum-demand family lifts in height; a zero-pinned left branch in the B1 family lifts independently in quota and the formula holds for all even h≥10. One order-free 42-row B2 allocation at mark (1,4) supplies its exact frozen ordinary original and reversal. It is a finite witness, with no inferred lift or return. [Ordinary proofs](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md#5-independently-supplied-ordinary-bypasses) · [B2 rows](../evidence/validation/D269_TRANSFER_ORDERS/repair-003/science-001/B2-raw.json).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D269-COMPLEMENTARY-BYPASS","investigations":["D269"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D269-COMPLEMENTARY-BYPASS","investigations":["D269"],"kind":"standalone-supplier","status":"accepted",
   "title":"Complementary-pair bypasses for mixed-parity hard originals",
   "aliases":["ordinary mixed parity","auxiliary double-star","omitted complementary labels","zero-pinned growth"],
   "mechanism":"Complementary indexed labels, flipped branch orientation, exact unused even and odd weight replacement, and zero-host augmentation.",
@@ -3744,7 +3744,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D269-B2-EXACT-CERTIFICATE","investigations":["D269"],"kind":"finite-certificate","status":"pending",
+  "schema":1,"id":"K-D269-B2-EXACT-CERTIFICATE","investigations":["D269"],"kind":"finite-certificate","status":"accepted",
   "title":"Order-free exact preservation-band allocation for B2",
   "aliases":["three odd right interiors","B2","42 tagged rows","even left quotas"],
   "mechanism":"Two-inventory host-quota matching with all legal tagged rows in one fixed preservation marking.",

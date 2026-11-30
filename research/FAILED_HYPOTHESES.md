@@ -1440,7 +1440,7 @@ With the imbalance-three exchange band, the two same-side homogeneous exceptions
 
 ## D269 parity admission does not imply alternating order supply
 
-**Exact restricted refutation pending Director review.** In the B exception at j=3, all high departures in a single interval have even jumps. Low offsets therefore stay odd starting from L1, and compulsory odd-demand L_(2y) at an even offset cannot appear in either phase. This applies to every permitted preservation mark and all magnitudes of the stated parity. A2 and B1 also fail the order grammar at their minima for the separate proved step constraints. D269's ordinary alternatives include the exact B2 positive, so these failures are restricted to the grammar. [Proof](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md#4-consequential-restricted-obstruction).
+**Director-accepted restricted refutation.** In the B exception at j=3, all high departures in a single interval have even jumps. Low offsets therefore stay odd starting from L1, and compulsory odd-demand L_(2y) at an even offset cannot appear in either phase. This applies to every permitted preservation mark and all magnitudes of the stated parity. A2 and B1 also fail the order grammar at their minima for the separate proved step constraints. D269's ordinary alternatives include the exact B2 positive, so these failures are restricted to the grammar. [Proof](D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md#4-consequential-restricted-obstruction).
 
 ```lcl-capability
 {

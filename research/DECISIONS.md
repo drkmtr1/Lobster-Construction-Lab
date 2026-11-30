@@ -1447,3 +1447,7 @@ Accepted at `d87b13bf923f9e616653983981e540dee2fd802a` for the two-skeleton admi
 ## D269 use guarded transfer closure and one order-free B2 comparison
 
 D268 was accepted separately at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. Use signed local transfer and exact actual side matching, with ordinary complementary bypasses where the transfer grammar fails. The all-magnitude B obstruction rules out indefinite family-by-family refinement of that grammar. A1, A2 and B1 discharged symbolically. Only B2 at its exact registered marking was released, producing an audited positive after 104 nodes. No further key, negative adoption, rerun or successor. All three pre-release repairs preserve the exact problem, failed evidence and unchanged native limits at admission. [Registration](../evidence/validation/D269_TRANSFER_ORDERS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261130-d269-transfer-orders.md).
+
+## D269 Director acceptance
+
+Accepted at `f303db2b86d8304cbe6d4791662cd236de0883a2` at exact scope. D270 independently matched 79 artifacts, 28 source/config identities, 93 runtime identities and all frozen roster copies. B2 remains finite and ordinary. [Acceptance](../evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md).
