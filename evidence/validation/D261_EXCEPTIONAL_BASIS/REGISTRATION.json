@@ -1,0 +1,19 @@
+{
+  "schema": "lcl.d261.fixed-registration.v1",
+  "acceptance": "08cbf217791500a2dcb3df1ceb6760e13310a634",
+  "authority": "Symbolic derivation and fixed verification only",
+  "worker": 1,
+  "profile_cap": 16,
+  "order_cap": 224,
+  "scientific_releases": 0,
+  "scientific_search_nodes": 0,
+  "phase_reservations": {
+    "intake": {"cpu_s": 15, "wall_s": 75, "events": 100000, "input_mib": 15, "output_mib": 1, "checker_calls": 0},
+    "proof_and_freeze": {"cpu_s": 35, "wall_s": 145, "events": 600000, "input_mib": 28, "output_mib": 4, "checker_calls": 0},
+    "fixed_and_preflight": {"cpu_s": 40, "wall_s": 95, "events": 1400000, "input_mib": 20, "output_mib": 8, "checker_calls": 32},
+    "audit_review_publication": {"cpu_s": 55, "wall_s": 200, "events": 1400000, "input_mib": 43, "output_mib": 10, "checker_calls": 0},
+    "reviewed_fixed_repair_reserve": {"cpu_s": 35, "wall_s": 85, "events": 1500000, "input_mib": 22, "output_mib": 9, "checker_calls": 32}
+  },
+  "aggregate": {"cpu_s": 180, "wall_s": 600, "events": 5000000, "input_mib": 128, "output_mib": 32, "checker_calls": 64},
+  "stop": "Fail closed on an unexplained scope, identity, index, guard or resource error. Preserve failed bytes. One minimal independently reviewed fixed repair only."
+}

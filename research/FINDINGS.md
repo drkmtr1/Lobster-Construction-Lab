@@ -3119,12 +3119,14 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D260 independent g=5 H2 bank
 
+**Director disposition — ACCEPTED** within the proved D260 scope. The original pending text is retained below. [Separate acceptance](../evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
+
 **Pending Director review.** Exact S2 supply with H2≥15, L3≥11 and every other active quota independently positive odd follows from a closed prefix and midpoint, independent H3/H4 blocks and an H2 skew reservoir. The high-hole variant supplies arbitrary H3/H4 with L3≥3 and H2≥H4+4+2(c+p) under its exact support guard. Both defining indices and the arbitrary odd exterior persist. Two small unit-free rays give separate literal positives. [Proof](D260_INDEPENDENT_H2_BANK.md) · [Fixed certificates](../evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D260-INDEPENDENT-H2-BANK","investigations":["D260"],
-  "kind":"standalone-supplier","status":"pending",
+  "kind":"standalone-supplier","status":"accepted",
   "title":"Independent g5 H2 bank and high-hole skew supplier",
   "aliases":["H2 reservoir","closed prefix","high-hole moves","independent H3 H4","arbitrary right exterior"],
   "mechanism":"Closed reflected prefix and exact midpoint, offset block insertion, disjoint H2 reflection exchanges or decreasing high holes.",
@@ -3137,19 +3139,21 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No universal bounded-free core supplier and no physical negatives.",
   "dependencies":["K-D259-SMALL-RETURN-SKEW","K-D259-PHYSICAL-SMALL-RETURN"],"compatibility":[],
   "primary":["research/D260_INDEPENDENT_H2_BANK.md::## Closed high growth and the H2 reservoir","research/D260_INDEPENDENT_H2_BANK.md::## Complementary high-hole supplier"],
-  "disposition":["research/FINDINGS.md::## D260 independent g=5 H2 bank"],
+  "disposition":["research/FINDINGS.md::## D260 independent g=5 H2 bank","research/DECISIONS.md::## D260 Director acceptance"],
   "navigation":["evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json"],"supersedes":[]
 }
 ```
 
 ## D260 guarded physical h*=13 supply
 
+**Director disposition — ACCEPTED** within the proved D260 scope. The original pending text is retained below. [Separate acceptance](../evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
+
 **Pending Director review.** A lawful pair slot for an actual quota≥15 nominee and another for a distinct quota≥11 nominee suffice. In particular U≥2 and every all-distinct list are supplied. Select the D236 packet before compulsory singles, then consume the seven-name D244 cap. The exact exterior transport, admitted further D236 restoration and literal named reversal follow. [Proof](D260_INDEPENDENT_H2_BANK.md) · [Handoff](../handoffs/CODEX-20261129-d260-h2-bank.md).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D260-GUARDED-H13-PHYSICAL","investigations":["D260"],
-  "kind":"standalone-supplier","status":"pending",
+  "kind":"standalone-supplier","status":"accepted",
   "title":"Adaptive h13 large nominees with independent returning packet",
   "aliases":["large same-side nominees","15/11 quota threshold","all distinct interiors","h13 smaller-core reduction"],
   "mechanism":"Reserve two feasible bank pairs, use the remaining seven slots to select one exact D236 packet, then choose singles and a D244 cap.",
@@ -3162,7 +3166,57 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"Universal heterogeneous h*=13 supply and dense standalone cap duties remain open.",
   "dependencies":["D236","D241","D244","K-D259-PHYSICAL-SMALL-RETURN","K-D260-INDEPENDENT-H2-BANK"],"compatibility":[],
   "primary":["research/D260_INDEPENDENT_H2_BANK.md::## Exact adaptive selection and bounded-free reduction","research/D260_INDEPENDENT_H2_BANK.md::## Reconstruction, overlap and termination"],
-  "disposition":["research/FINDINGS.md::## D260 guarded physical h*=13 supply"],
+  "disposition":["research/FINDINGS.md::## D260 guarded physical h*=13 supply","research/DECISIONS.md::## D260 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d260-h2-bank.md"],"supersedes":[]
+}
+```
+
+## D261 complementary H4 guarded supply
+
+**Pending Director review.** Exact H4 hole chains and the shared skew supply H2,H3≥3 independently, then all low demands and right exterior under H4≥H2+10 or its exact support guard. D259's unit-high alternative applies when both partners are unit. [Proof](D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Fixed evidence](../evidence/validation/D261_EXCEPTIONAL_BASIS/repair-001/FIXED_CERTIFICATES.json).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D261-H4-COMPLEMENT","investigations":["D261"],
+  "kind":"standalone-supplier","status":"pending",
+  "title":"Complementary g5 H4 hole and shared-skew bank",
+  "aliases":["high hole steps","independent high partners","H4 reservoir","right exterior"],
+  "mechanism":"Reroute default H4 neighbors in two exact reflected lanes and use guarded disjoint low swaps.",
+  "input":"Independent odd H2,H3 at least three and enough H4 reserve; arbitrary odd active lows.",
+  "topology":"g=5 returning core with complete pairs at offsets 2,3 and L4 right exterior.",
+  "domain":"H4 at least H2+10 suffices, with sharper support-dependent guard and retained both-unit alternative.",
+  "ports":"Exact designated S2 identities and a shared skew for arbitrary exterior.",
+  "resources":"Exact tagged permutations, rows with named indices, reserve and threshold signs.",
+  "output":"Independent exact returning allocation in the guarded magnitudes.",
+  "exclusion":"No claim of positivity at every bounded or arbitrary g5 vector.",
+  "dependencies":["K-D259-SMALL-RETURN-SKEW","K-D260-INDEPENDENT-H2-BANK"],"compatibility":[],
+  "primary":["research/D261_EXCEPTIONAL_COORDINATE_BASIS.md::## Complementary H4 bank"],
+  "disposition":["research/FINDINGS.md::## D261 complementary H4 guarded supply"],
+  "navigation":[],"supersedes":[]
+}
+```
+
+## D261 exact exceptional-coordinate finite reduction
+
+**Pending Director review.** Joint L1/L4 growth and exact one-dominant transport reduce the registered physical remainder to a finite sufficient representative menu of width at most 1,135. The elementary threshold is N0=CK+3 for K exceptional rows and C=6 or 3 according to the dominant shift. The condition is feasible tail pattern transport, preserving exceptional identities and constructing new dominant indices. Separate core supply remains required. [Proof](D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Handoff](../handoffs/CODEX-20261129-d261-exceptional-basis.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D261-EXCEPTIONAL-FINITE-BASIS","investigations":["D261"],
+  "kind":"reduction","status":"pending",
+  "title":"Finite g5 basis via joint low growth and signed exceptional components",
+  "aliases":["dominant L1 L4","finite magnitude reduction","eventual constancy","joint augmentation","boundary anchored paths","free fixed cycles"],
+  "mechanism":"Joint +2/+4 anchored shell, exact exceptional path and cycle encoding, affine anchored coordinates and central magnitude packing.",
+  "input":"Actual registered odd h*=13 selection or a supplied exact g5 one-dominant S2 pattern in its justified width regime.",
+  "topology":"g=5 smaller core, actual first return, later admissible D236 restoration and seven-name D244 cap.",
+  "domain":"Exact C-specific tail threshold and physical finite menu width at most 1135. No order cap on the mathematical original.",
+  "ports":"Prescribed actual anchor indices, independent cap and flanks, exact literal reversal.",
+  "resources":"Actual same-side capacities, both complete alphabets and exact boundary, integrality and distinctness conditions.",
+  "output":"Finite sufficient numerical obligation and constructive lift of every supplied representative.",
+  "exclusion":"No enumeration or universal positivity; isolated small patterns can fail to stabilize.",
+  "dependencies":["D236","D241","D244","K-D259-PHYSICAL-SMALL-RETURN","K-D260-GUARDED-H13-PHYSICAL","K-D261-H4-COMPLEMENT"],"compatibility":[],
+  "primary":["research/D261_EXCEPTIONAL_COORDINATE_BASIS.md::## Exact exceptional patterns","research/D261_EXCEPTIONAL_COORDINATE_BASIS.md::## Stabilization and explicit bound","research/D261_EXCEPTIONAL_COORDINATE_BASIS.md::## Finite sufficient menu and actual reconstruction"],
+  "disposition":["research/FINDINGS.md::## D261 exact exceptional-coordinate finite reduction"],
+  "navigation":["handoffs/CODEX-20261129-d261-exceptional-basis.md"],"supersedes":[]
 }
 ```

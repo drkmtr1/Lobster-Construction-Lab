@@ -1374,3 +1374,11 @@ The Director accepts D259 at `fddc38226a41426f970347b939b2392755ea4ff6` in its e
 ## D260 fixed-only independent H2 supply
 
 Use the exact closed-prefix H2 block and its independent high-hole alternative, then select the four-pair packet before assigning singles. Register the physical theorem and open bounded-free interface separately. Verify the frozen named roster with the unchanged checker and a separate audit, with zero search. D256’s historical incomplete placements and thirteen dense standalone obligations remain open in scope. [Registration](../evidence/validation/D260_H2_BANK/REGISTRATION.json) · [Handoff](../handoffs/CODEX-20261129-d260-h2-bank.md).
+
+## D260 Director acceptance
+
+D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` was accepted in its exact proved domains, recorded separately at published `08cbf217791500a2dcb3df1ceb6760e13310a634`. [Acceptance](../evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
+
+## D261 finite-basis fixed closeout
+
+Use the complementary H4 construction and the selector's three actual capacity cases. Retain the finite numerical width bound and exact reconstruction separately from positivity. The first fixed fixture attempted a size-isolated pattern in the tail; preserve the failed evidence and its one independently reviewed refreeze. Use only the fixed checks and retain the unsupplied representative obligation. [Failure and repair](../evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [Handoff](../handoffs/CODEX-20261129-d261-exceptional-basis.md).

@@ -1364,3 +1364,7 @@ A pure free-host g=5 skew gap lacks any possible lowest lower output because eve
 ## D260 guarded-menu limits
 
 The high block needs the stated spare positions for its explicit offsets. The sorted H2 exchange at reserve D=4 rejects a support containing both −3 and +2, under its particular sufficient rule. The alternate hole minimum is H4+4 before any low conversions. None is a necessity statement about an arbitrary returning core. The uniform free-13 example with right singles 13 and left single one lies outside these bank guards and the retained G8 baseline route. No physical exclusion was proved. [Proof](D260_INDEPENDENT_H2_BANK.md).
+
+## D261 exact finite-width exceptional pattern failure
+
+The genuine width-nine unit pattern with dominant L1 has a path from M−1 to M−6 at designated L4, whose output one requires input two. This fixed pattern forces M=8; larger widths require a different pattern. The first fixed attempt preserved this exact adverse result and its evidence. No target infeasibility follows. [Failure and reviewed repair](../evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [Proof](D261_EXCEPTIONAL_COORDINATE_BASIS.md).

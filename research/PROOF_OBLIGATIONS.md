@@ -1550,3 +1550,28 @@ Open. The U≥2 large-bank domain is supplied, with distinct 15/11 nominees suff
   "navigation":[],"supersedes":[]
 }
 ```
+
+## D261 residual finite positivity or physical bypass
+
+The former unbounded compulsory problem is reduced to the explicit finite sufficient menu, with width at most 1,135. Supply of all representatives still lacks a proof. The stated physical profile giving the F=49 selected core is untested. Use exact equivalent physical bypasses only with their actual premises. The historical D256 dense standalone obligations remain separate. [Primary proof](D261_EXCEPTIONAL_COORDINATE_BASIS.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D261-FINITE-POSITIVITY-OBLIGATION","investigations":["D261"],
+  "kind":"obligation","status":"open",
+  "title":"Positivity of residual finite g5 representatives or exact physical bypass",
+  "aliases":["F49 selected core","finite exceptional-basis complement","untested representative","remaining heterogeneous h13"],
+  "mechanism":"Supply only the necessary selected demand types or prove a different actual original reconstruction.",
+  "input":"The precise physically selected common-bin and bounded-compulsory keys, reduced by joint augmentation.",
+  "topology":"Registered h*=13 remainder and its admitted restoration to larger h.",
+  "domain":"Core representatives of width at most 1135, with a separate exact tail reconstruction theorem.",
+  "ports":"Both exact S2 identities for this interface or an independently justified physical bypass.",
+  "resources":"Actual name assignments and exact exceptional and dominant row palettes.",
+  "output":"Independent guarded supply or validated representative positivity still required.",
+  "exclusion":"The finite reduction confers no search authority or physical negative.",
+  "dependencies":["K-D260-BOUNDED-FREE-OBLIGATION","K-D261-EXCEPTIONAL-FINITE-BASIS"],"compatibility":[],
+  "primary":["research/D261_EXCEPTIONAL_COORDINATE_BASIS.md::## Finite sufficient menu and actual reconstruction","research/D261_EXCEPTIONAL_COORDINATE_BASIS.md::## Overlap and a consequential untested type"],
+  "disposition":["research/PROOF_OBLIGATIONS.md::## D261 residual finite positivity or physical bypass"],
+  "navigation":[],"supersedes":[]
+}
+```

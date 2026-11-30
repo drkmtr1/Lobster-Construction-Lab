@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D261 joint low augmentation and finite exceptional-coordinate basis.
+**Current objective:** D261 closeout awaiting Director review. Complementary H4 supply, joint low growth and exact finite representative reduction.
 
 ## Checkpoints and authority
 
@@ -18,8 +18,8 @@
 - **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains, recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
 - **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
 - **Latest accepted science:** D259 at `fddc38226a41426f970347b939b2392755ea4ff6` in its exact smaller-core and physical bypass domain, separately synchronized at `e477d3c5e502be258c9fdda7beb1ee3c9e118a29`. [Director acceptance](evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
-- **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
-- **Authority:** D261 symbolic work and fixed verification only. No discovery release, historical replay, successor or policy change.
+- **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains, separately synchronized at `08cbf217791500a2dcb3df1ceb6760e13310a634`. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
+- **Authority:** D261 completed symbolic work and fixed verification, using its one reviewed fixed repair. No discovery release, historical replay, successor or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -37,12 +37,14 @@
 - Fixed role assignments, other unsupplied geometries and broader parity and spine families remain separate. D245 and D249 historical crosswalks, six D235 deferred types and other scoped dispositions retain custody. [Proof obligations](research/PROOF_OBLIGATIONS.md) · [Failures and corrections](research/FAILED_HYPOTHESES.md).
 - D260 supplies the independent g=5 H2≥15/L3≥11 bank and an exact relative high-hole alternative. Distinct 15/11 nominees in lawful same-side slots suffice at h*=13, including all-distinct quota lists. A D236 packet is selected before choosing singles, and the D244 cap follows exact named restoration. When U≤1 two free pairs can be reserved in a common bin among {1,3}, {5,7}, {9,11}, {13}. Their universal returning supply with arbitrary compulsory quotas remains open. [Proof](research/D260_INDEPENDENT_H2_BANK.md) · [Verification](evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json) · [Handoff](handoffs/CODEX-20261129-d260-h2-bank.md).
 
+- D261 supplies the complementary H4 bank and exact joint L1/L4 growth. Three physical selector cases and one-dominant pattern transport give a finite sufficient numerical menu of width at most 1,135. Universal positivity and the consequential untested representatives remain open. [Proof](research/D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Preserved fixed failure](evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [Handoff](handoffs/CODEX-20261129-d261-exceptional-basis.md).
+
 ## Retrieval and historical custody
 
-Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D260` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
+Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D261` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
 
 [Pre-refactor STATE.md bytes](evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md) preserve all prior state dispositions as recorded at the separate acceptance checkpoint. [Raw SHA-256 and byte count](evidence/validation/LCL_CONTEXT_OPT_001/BASELINE.json). The archive is historical. The four authoritative ledgers remain [findings](research/FINDINGS.md), [failed hypotheses](research/FAILED_HYPOTHESES.md), [proof obligations](research/PROOF_OBLIGATIONS.md) and [decisions](research/DECISIONS.md).
 
 ## One next action
 
-**Execute the bounded D261 symbolic and fixed-verification task.**
+**Director review of D261.**

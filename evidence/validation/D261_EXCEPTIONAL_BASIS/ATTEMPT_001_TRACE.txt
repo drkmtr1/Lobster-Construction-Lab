@@ -1,0 +1,28 @@
+Captured tool output, transcribed as UTF-8 LF. Exit code 1. Outer tool slice 1.3310981 s.
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\preflight.py", line 104, in <module>
+    main(*sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\preflight.py", line 96, in main
+    measurements = fixed.run(registration, original_digest)
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\fixed.py", line 133, in run
+    cases = [certify(entry, meter) for entry in frozen["controls"]]
+             ~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\fixed.py", line 51, in certify
+    g5, witness = fixed_core(entry, meter.charge)
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\fixed.py", line 29, in fixed_core
+    rows, stats = basis.place(pattern, (sum(demand.values())-1)//2, charge)
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\basis.py", line 198, in place
+    width_check(rows, charge)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d261_exceptional_basis\basis.py", line 15, in width_check
+    exact_rows(rows, charge, True)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d253_size_six_cap\named.py", line 95, in exact_rows
+    raise ValueError("joined exact normalized equation")
+ValueError: joined exact normalized equation
