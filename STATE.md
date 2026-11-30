@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D261 closeout awaiting Director review. Complementary H4 supply, joint low growth and exact finite representative reduction.
+**Current objective:** D262 independent common-seven core supply and exact seven-key finite gate if needed.
 
 ## Checkpoints and authority
 
@@ -19,7 +19,8 @@
 - **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
 - **Latest accepted science:** D259 at `fddc38226a41426f970347b939b2392755ea4ff6` in its exact smaller-core and physical bypass domain, separately synchronized at `e477d3c5e502be258c9fdda7beb1ee3c9e118a29`. [Director acceptance](evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
 - **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains, separately synchronized at `08cbf217791500a2dcb3df1ceb6760e13310a634`. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
-- **Authority:** D261 completed symbolic work and fixed verification, using its one reviewed fixed repair. No discovery release, historical replay, successor or policy change.
+- **Latest accepted science:** D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e` within its exact proved domains. [Separate acceptance and H4 erratum](evidence/validation/D262_COMMON_SEVEN/D261_ACCEPTANCE.md).
+- **Authority:** D262 common-seven task only, with the seven-key bounded gate if needed. No broad registry, historical replay, successor or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -47,4 +48,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D261.**
+**Execute the bounded D262 common-seven task.**
