@@ -2987,7 +2987,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D258-INDEPENDENT-RAISED-PAIR",
   "investigations":["D258"],
   "kind":"extension-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"Independent raised L3/H3 pair with both returning anchors",
   "aliases":["calibrated L5 H5 skew patch","closed reflected raised pair","diagonal R5 R7 R9"],
   "mechanism":"Exact two-slot components in released skew palettes or an independently closed reflected band before D247's midpoint.",
@@ -3001,7 +3001,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["D243","D247","D250","D255"],
   "compatibility":[],
   "primary":["research/D258_RAISED_PAIR_TWO_LEVEL.md::## Independent closed raised-pair blocks","research/D258_RAISED_PAIR_TWO_LEVEL.md::## Calibrated small raised-pair rays"],
-  "disposition":["research/FINDINGS.md::## D258 independent calibrated and closed raised-pair core"],
+  "disposition":["research/FINDINGS.md::## D258 independent calibrated and closed raised-pair core","research/DECISIONS.md::## D258 Director acceptance"],
   "navigation":["evidence/validation/D258_RAISED_PAIR/FIXED_CERTIFICATES.json"],
   "supersedes":[]
 }
@@ -3017,7 +3017,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D258-ALL-TWO-LEVEL-H13",
   "investigations":["D258"],
   "kind":"standalone-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"All two-level registered physical profiles in the h*=13 residue",
   "aliases":["two odd levels","all physical splits","1,230 count crosswalk","arbitrary flanks"],
   "mechanism":"Side-respecting actual quota/count selection with independent cap and returning-core suppliers.",
@@ -3031,7 +3031,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["D236","D241","D243","D248","D249","D254","D255","K-D257-RELATIVE-SIZE-SEVEN","K-D258-INDEPENDENT-RAISED-PAIR"],
   "compatibility":[],
   "primary":["research/D258_RAISED_PAIR_TWO_LEVEL.md::## Complete physical count crosswalk","research/D258_RAISED_PAIR_TWO_LEVEL.md::## Three remaining physical profiles and exact restoration"],
-  "disposition":["research/FINDINGS.md::## D258 complete registered two-level h*=13 physical supply"],
+  "disposition":["research/FINDINGS.md::## D258 complete registered two-level h*=13 physical supply","research/DECISIONS.md::## D258 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d258-raised-pair.md"],
   "supersedes":[]
 }

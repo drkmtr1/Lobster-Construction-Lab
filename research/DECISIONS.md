@@ -1358,3 +1358,7 @@ The Director accepted D257 at 1816efd00e30b956ff0cc005030488e6412e8975 in its ex
 ## D258 complete symbolic closure and fixed-only verification
 
 D257 Director acceptance was recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. Regenerate the physical crosswalk by integer supplier matching and validate all 1,230 assignments. The two normalized literal patched rays close the conditional hybrid gate before release. Keep D243 adjacent ordinary overlap explicit, use no D256 replay, and preserve both capped placements and their thirteen dense standalone obligations. Verify only frozen originals and separately audited exact operands, with zero scientific systems and zero repair cycles. [Handoff](../handoffs/CODEX-20261129-d258-raised-pair.md).
+
+## D258 Director acceptance
+
+The Director accepted D258 at 87d5aee9040a0f4679a10875c6eddb53d4233152 within its exact two-level physical domain. Retain the complete crosswalk, symbolic cores, zero discovery releases, and both historical D256 incomplete dispositions. [Acceptance and receiving custody](../evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
