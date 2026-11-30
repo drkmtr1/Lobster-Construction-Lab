@@ -1,0 +1,22 @@
+{
+  "schema": "lcl.d262.common-seven-registration.v1",
+  "acceptance": "f2398a423e07f19e7cb21020e00a3523b543858c",
+  "worker": 1,
+  "worker_memory_mib": 512,
+  "profiles_cap": 16,
+  "order_cap": 320,
+  "systems": [[3,1],[5,1],[7,1],[3,3],[5,3],[9,3],[11,3]],
+  "discovery_gate": "Closed symbolically before any release; zero science or science rerun",
+  "reserve": {
+    "preparation_fixed_intake_closeout": {"events":1000000,"cpu_s":150,"wall_s":300,"input_mib":56,"output_mib":8,"checker_calls":16},
+    "scientific_release_1": {"events":30000000,"primary":14000000,"independent_negative":14000000,"cpu_s":200,"wall_s":300,"input_mib":64,"output_mib":32,"checker_calls":32},
+    "scientific_rerun_1": {"events":30000000,"primary":14000000,"independent_negative":14000000,"cpu_s":200,"wall_s":300,"input_mib":64,"output_mib":32,"checker_calls":32},
+    "repair_1": {"events":1000000,"cpu_s":100,"wall_s":150,"input_mib":24,"output_mib":8,"checker_calls":16},
+    "repair_2": {"events":1000000,"cpu_s":100,"wall_s":150,"input_mib":24,"output_mib":8,"checker_calls":16},
+    "repair_3": {"events":1000000,"cpu_s":100,"wall_s":150,"input_mib":24,"output_mib":8,"checker_calls":16}
+  },
+  "aggregate": {"events":64000000,"search":56000000,"cpu_s":850,"wall_s":1350,"input_mib":256,"output_mib":96,"checker_calls":128},
+  "fixed_suballocation": {"events":420000,"cpu_s":35,"wall_s":60,"input_mib":12,"output_mib":4,"checker_calls":16},
+  "cap_donor": {"type":76,"side_mask":4,"candidate":"candidate-0061.json","sha256":"c510adec6771eddf27a91eb5d28f97331faf1fb276a41772bc379ff571666b00","type_sha256":"364ee188571baa308b94a08927bd54304d3e7a961669046feddee125d5674afe"},
+  "stop": "Only literal supplied numeric and named controls. Preserve failed evidence, never promote interrupted data. No solver, native science lifecycle, or search after symbolic closure."
+}

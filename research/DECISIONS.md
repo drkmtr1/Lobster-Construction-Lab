@@ -1382,3 +1382,11 @@ D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` was accepted in its exact pro
 ## D261 finite-basis fixed closeout
 
 Use the complementary H4 construction and the selector's three actual capacity cases. Retain the finite numerical width bound and exact reconstruction separately from positivity. The first fixed fixture attempted a size-isolated pattern in the tail; preserve the failed evidence and its one independently reviewed refreeze. Use only the fixed checks and retain the unsupplied representative obligation. [Failure and repair](../evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [Handoff](../handoffs/CODEX-20261129-d261-exceptional-basis.md).
+
+## D261 Director acceptance and H4 erratum
+
+Accepted exact D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e`, separately published at `f2398a423e07f19e7cb21020e00a3523b543858c`. Correct the successive lower-coordinate difference to 4−k_next>0. Endpoint bounds and conclusions persist, as do the original proof and failed-attempt bytes. The Director's own artifact-by-artifact audit was limited; local intake completed the manifest checks. [Separate acceptance and erratum](../evidence/validation/D262_COMMON_SEVEN/D261_ACCEPTANCE.md).
+
+## D262 common-seven gate closed symbolically
+
+All seven registered normalized systems have explicit hand allocations before any scientific discovery. Retain their exact identities, both new rays, the stronger alternate t=3 ray, balanced four-slot growth and named reconstruction. Use fixed-only preflight and evidence lifecycle controls. No solver, finite registry campaign, science release or rerun. The three repair reserves and one science-rerun allowance are confined to the original bounded authority. [Proof](D262_COMMON_SEVEN_CORE.md) · [Supplier comparison](../evidence/validation/D262_COMMON_SEVEN/DISCUSSION.md).

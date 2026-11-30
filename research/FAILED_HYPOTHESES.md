@@ -1368,3 +1368,7 @@ The high block needs the stated spare positions for its explicit offsets. The so
 ## D261 exact finite-width exceptional pattern failure
 
 The genuine width-nine unit pattern with dominant L1 has a path from M−1 to M−6 at designated L4, whose output one requires input two. This fixed pattern forces M=8; larger widths require a different pattern. The first fixed attempt preserved this exact adverse result and its evidence. No target infeasibility follows. [Failure and reviewed repair](../evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [Proof](D261_EXCEPTIONAL_COORDINATE_BASIS.md).
+
+## D262 exceptional-ray formula limits
+
+The t=1 formula collides at N=5,6,7. The modified t=3 formula collides at N=6,7,9,10, while N=8 is valid and N≥11 is a ray. Separate literal certificates and an alternate ray supply all seven formerly uncovered keys. These collisions concern only the displayed formula. [Proof](D262_COMMON_SEVEN_CORE.md).
