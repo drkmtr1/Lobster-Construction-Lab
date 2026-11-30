@@ -1,0 +1,5 @@
+# D271 fixed symbolic registration
+
+Parent `78b41d475b961b9bb271fab06778fb4135886bf4` records separate D270 acceptance. Fixed execution verifies deterministic local generators, binary extraction, seed, bridge and loop recipes, frozen named original/reversal endpoints, and anchored exchanges with the four actual cap widths. It includes both D268 exceptions, a quota-362 control, one independently supplied D267 return, all seed parity combinations, and adverse fixed admission and geometry. No scientific keys, search, registry replay or discovery run is registered.
+
+Fixed attempt at most 12 profile pairs, order 12,000, 200,000 allocation rows, 4M events, 240 CPU and 480 executable wall seconds, 96 MiB input, 48 MiB output and 64 checker calls. Three optional distinct repair reserves of 2M non-discovery events, 120 CPU and 240 wall seconds, 48 MiB input, 24 MiB output and 64 calls each. Preserve exact failures and use fresh reviewed binding after any repair. One project-local 3.13 process at a time and 512 MiB native process/Job commitment. Keep the same protected original checker. No unused reserve confers successor authority.

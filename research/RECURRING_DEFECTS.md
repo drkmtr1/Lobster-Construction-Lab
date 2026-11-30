@@ -62,3 +62,7 @@ A subsequent pre-release wrapper used full-vector argument indexes against the s
 ## D270 detached exterior endpoint in a folded audit
 
 A folded edge uses the actual exterior branch center and the replacement inner root. Using the detached spine end instead duplicates a spine-edge weight. Reproduce on the exact B2 skeleton, where the branch-center pair is (1,4) and the detached endpoint pair is (2,8). Independently test literal preservation versus exchange before checking the full folded spectrum, in both orientations. Preserve the failure, refreeze the same named graphs, and leave the protected original-target checker unchanged. [First attempt](../evidence/validation/D270_REFLECTED_ALLOCATION/fixed-001/failure.json) · [Reproduction](../evidence/validation/D270_REFLECTED_ALLOCATION/FOLD_ENDPOINT_REPRODUCTION.json) · [Corrected fixed receipt](../evidence/validation/D270_REFLECTED_ALLOCATION/fixed-002/receipt.json).
+
+## D271 independent preservation audit offset
+
+The preservation skeleton's terminal difference base is h+1, while the exchange base is h. Derive the start from the actual occupied skeleton spectrum rather than borrowing a residual index convention. The read-only audit detected its own h−1 substitution against the literal original incidence and was corrected separately. D271 fixed artifacts and protected checker never changed. [Review](../evidence/validation/D271_PARITY_SHELLS/REVIEWS.md).

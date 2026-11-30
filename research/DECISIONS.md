@@ -1459,3 +1459,7 @@ D269's separate acceptance was synchronized at `71a38b8a2b97b8be70a0ff3afb2b4dc7
 ## D270 Director acceptance
 
 Accepted at `c6c65d84e35243ceb5edc8c135f97c0905d7686c` at exact scope. D271 intake matched all 33 artifacts, 34 bindings and 93 runtime files before the new task. Preserve the remaining compatible mixed-kernel obligation. [Acceptance](../evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md).
+
+## D271 replace dense feasibility by constructive parity correction
+
+Separate D270 acceptance synchronized at `78b41d475b961b9bb271fab06778fb4135886bf4`. Use exact local cycles and independent moment seeds, the D268 lawful parity selector and D270 outer bridges. Height-independent per-role costing improves the 362 request to 57; cap parity correction needs only 34. The symbolic derivation discharges the discovery gate. Verify eight preset named profiles and both reversals, with one admitted D267 return. [Registration](../evidence/validation/D271_PARITY_SHELLS/REGISTRATION.md) · [Proof](D271_PARITY_COMPLETE_LOCAL_SHELLS.md).

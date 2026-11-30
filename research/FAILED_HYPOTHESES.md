@@ -1485,3 +1485,7 @@ With the imbalance-three exchange band, the two same-side homogeneous exceptions
   "navigation":[],"supersedes":[]
 }
 ```
+
+## D271 local and compatible restrictions
+
+A block with odd total, odd high parity or odd signed-displacement moment cannot be a closed normalized two-lane permutation. The full binary basis proves the converse as an aggregate across supplied marks, not at any one prescribed state. The canonical cap needs its three fresh parities; small incoming widths may admit exceptional LU lows with the separately derived parity adjustment. Odd fresh total retains its rigid-transport obstruction. A failed compatible selector leaves ordinary alternatives, including the unconditional direct dense theorem. [Exact argument](D271_PARITY_COMPLETE_LOCAL_SHELLS.md#4-compatible-dense-sources-and-caps).

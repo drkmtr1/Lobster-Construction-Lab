@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d271_parity_shells\fixed.py", line 169, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d271_parity_shells\fixed.py", line 129, in main
+    config,digest,_=meter.read(FROZEN,sys.argv[2])
+                    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d254_archived_donor\crosswalk.py", line 48, in read
+    require(expected is None or digest == expected, f"source identity: {path}")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d254_archived_donor\crosswalk.py", line 20, in require
+    raise ValueError(explanation)
+ValueError: source identity: C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\D271_PARITY_SHELLS\FREEZE.json

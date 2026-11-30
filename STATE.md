@@ -30,7 +30,8 @@
 - **Latest accepted:** D268 at `d87b13bf923f9e616653983981e540dee2fd802a`; separate synchronized acceptance at `1ec148f4b4605f1c086d790bb99f3a269235e5d7`. [Acceptance and policy reconciliation](evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).
 - **Latest accepted:** D269 at `f303db2b86d8304cbe6d4791662cd236de0883a2`. [Director acceptance](evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md) · [D269 handoff](handoffs/CODEX-20261130-d269-transfer-orders.md).
 - **Latest accepted:** D270 at `c6c65d84e35243ceb5edc8c135f97c0905d7686c`. [Director acceptance](evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
-- **Authority:** D271 only. Retain v24/S07, adopted rev1 and repository v17. Rev2 remains proposed. No policy release or successor authority.
+- **Pending Director review:** D271 uniform dense-quota supply and compatible parity selector. [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
+- **Authority:** D271 execution closed. Retain v24/S07, adopted rev1 and repository v17. Rev2 remains proposed. No policy release or successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -52,8 +53,9 @@
 - D266 supplies every registered odd h*=13 profile and, with D251/D252/D255/D236, registered h≥10 in all four residues. Its 190-key sufficient menu records 157 shared positives, seven restricted shared negatives and 26 bypassed cells. All D256 historical standalone duties retain scope. [Proof](research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md) · [Handoff](handoffs/CODEX-20261129-d266-bounded-free.md).
 - D267 supplies all 104 adaptive even returning packet keys. It reconstructs the stated odd-remainder families and reduces h≥14 to compatible kernels at heights 10–13. General mixed-parity kernels and even flanks remain open. [Proof](research/D267_EVEN_RETURNING_PACKETS.md).
 - D268 classifies two exact parity obstruction classes for the exchange bands and passes both in a different preservation skeleton. All four hard originals have ordinary suppliers. Four exchange topologies transport D267 packets with independently supplied interfaces; general compatible mixed terminal supply is still open. [Fixed evidence](evidence/validation/D268_PARITY_SKELETON/fixed-001/receipt.json).
-- D269 makes the individually preserving alternating transfer grammar exact, with an eight-state criterion under a size guard and a phase-specific append. Explicit schedules give unbounded guarded ordinary domains. The B pattern at right count three defeats the grammar at all magnitudes. A1, A2 and B1 have symbolic ordinary operands. One bounded B2 exact allocation supplies its minimum instance and reversal. General mixed magnitudes outside the supplied domains and returning compatibility remain open. [D269 proof](research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md).
+- D269 gives the exact alternating-transfer grammar, guarded unbounded ordinary domains, the all-magnitude restricted B obstruction at right count three, and ordinary hard-profile supplies. [D269 proof](research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md).
 - D270 gives an exact arithmetic language and finite sparse magnitude reduction for both skeletons, explicit independent shells with S2 reanchor and even-total cap transport, and sparse B2 growth at six actual hosts. General mixed-kernel predicate coverage and preservation-compatible return remain open. [Proof](research/D270_GENERAL_REFLECTED_ALLOCATION.md).
+- D271 supplies all registered h≥10 originals with every quota ≥57, at arbitrary parity and split. Its compatible dense source and cap selector retains actual D267 carries. Sparse registered coverage and general lobster geometry remain open. [Proof](research/D271_PARITY_COMPLETE_LOCAL_SHELLS.md).
 
 ## Retrieval and historical custody
 
@@ -63,4 +65,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Execute authorized D271 parity shells and dense-quota verification.**
+**Director review of D271.**

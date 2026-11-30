@@ -1632,3 +1632,7 @@ Open: independently supply compatible returning cores and caps, or prove exact a
 ## D270 coverage of exact mixed-kernel predicates
 
 **Open.** A finite formulation and independent shells give exact predicates and guarded outputs for both skeletons and the four exchange core/cap interfaces. The complement still needs proved seed/role coverage, especially sparse simultaneous growth with obstructed placements, parity-admitted but unproved caps, and a preservation-compatible return or an exact alternative reconstruction. D267 logs must be consumed using actual names. Shapes outside the positive registered four sections retain separate obligations. A finite arithmetic expression or a failed particular moment is not a universal positivity decision. [Exact exit criterion](D270_GENERAL_REFLECTED_ALLOCATION.md#exact-generalization-bridge).
+
+## D271 sparse complement and geometry
+
+**Open.** The uniformly dense registered domain is supplied at 57 for all heights and actual parities. Study remaining lower-coordinate profiles only after the per-role bridge cost, canonical dense-compatible selector and prior ordinary suppliers are applied. Required residual coverage is a proved sparse transformation or an independent exact supply and reconstruction, including actual names where a D267 log is used. Zero quotas, direct leaves, absent sections or branches and arbitrary spine words retain distinct obligations. [Scope](D271_PARITY_COMPLETE_LOCAL_SHELLS.md#5-gate-and-s07-scope).
