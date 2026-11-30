@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D264 weighted exterior compression and complete common-five supply, awaiting Director review.
+**Current objective:** D265 adjacent-five cores and complete small-right physical supply.
 
 ## Checkpoints and authority
 
@@ -22,7 +22,7 @@
 - **Latest accepted science:** D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e` in its exact scope, separately synchronized at `f2398a423e07f19e7cb21020e00a3523b543858c`. [Acceptance and H4 erratum](evidence/validation/D262_COMMON_SEVEN/D261_ACCEPTANCE.md).
 - **Latest accepted science:** D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` in its common-seven domains, separately synchronized at `91031c48a5346061a2768e40b8bf542925d7faf9`. [Acceptance](evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
 - **Latest accepted:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separate acceptance `54fb73033b5f7b49eee97d975a2e94f744b16170`. [Acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
-- **Authority:** D264 completed with fixed verification only. The hybrid gate was unnecessary. No successor authority.
+- **Authority:** D265 only. Eight hard keys gate the remaining targeted keys. Three reviewed repair reserves and one rerun after invalidation; no broad census.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -52,4 +52,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D264.**
+**Execute the authorized D265 symbolic and hard-key gate.**
