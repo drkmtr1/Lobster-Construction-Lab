@@ -48,3 +48,7 @@ The two preliminary read-only audit stops involved aliasing the built-in case-in
 ## D267 native lock path identity and constant pair-symbol census
 
 The fixed path guard rejected the relative D235 archive inventory name because the opened object's final path is absolute. Bind every archive input to the pinned lexical repository root before the existing final-object comparison. Keep fail-closed stale-digest checks and use a fresh freeze with the exact same named originals. A distinct preliminary census excluded BBBB by treating four equal pair symbols as eight equal host demands. Exclude only the genuinely homogeneous AAAA and DDDD words. [Original fixed stop](../evidence/validation/D267_EVEN_PACKETS/fixed-001/failure.json) · [Census stop](../evidence/validation/D267_EVEN_PACKETS/PRELIMINARY_REGISTRY_STOP.md) · [Repaired fixed receipt](../evidence/validation/D267_EVEN_PACKETS/fixed-002/receipt.json).
+
+## D268 review control for inherited endpoint and cut constants
+
+An earlier verifier pins the D241 exterior weights to 3 and m−h+1. An alternate marking must audit the actual weights x and m−y instead. For a shared high at offset k, check I+W=F−k, including the subtraction of one in the full high sum, rather than just the skew displacement. Independent prefreeze review caught both borrowed-interface mismatches. The fixed D268 controls exercise actual alternate folded edges, both skeleton bands and the exact H5 sum. These were corrected drafts, not altered historical results. [Review](../evidence/validation/D268_PARITY_SKELETON/REVIEWS.md).

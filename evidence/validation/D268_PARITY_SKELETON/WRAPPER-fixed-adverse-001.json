@@ -1,0 +1,23 @@
+{
+  "corrected_parser": true,
+  "parser_failure": "1 | ForEach-Object {$_ .ToString()}",
+  "reserved_variable": "VariableNotWritable",
+  "prefix_order_validated": true,
+  "stale_exit": 1,
+  "trace": [
+    "Traceback (most recent call last):",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d268_parity_skeleton\\fixed.py\", line 249, in <module>",
+    "    main()",
+    "    ~~~~^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d268_parity_skeleton\\fixed.py\", line 217, in main",
+    "    freeze,_,_=meter.read(opening,sys.argv[2])",
+    "               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read",
+    "    require(expected is None or digest == expected, f\"source identity: {path}\")",
+    "    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require",
+    "    raise ValueError(explanation)",
+    "ValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D268_PARITY_SKELETON\\FREEZE.json"
+  ],
+  "attempt": "fixed-adverse-001"
+}

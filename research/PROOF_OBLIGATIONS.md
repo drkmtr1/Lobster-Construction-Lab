@@ -1619,3 +1619,7 @@ Open: independently supply compatible returning cores and caps, or prove exact a
   "navigation":[],"supersedes":[]
 }
 ```
+
+## D268 remaining jointly compatible mixed terminal supply
+
+**Open.** At each of the four D267 reduced heights, supply exact terminal allocations for arbitrary positive quotas jointly with actual parity-admitted side assignments and a compatible independent cap/return, or furnish an exact back-translation of the actual removed names by another architecture. The two parity-exception classes require a changed exchange band or another reconstruction. Imbalance-one preservation admits their parity but still needs terminal supply and a return mechanism. Ordinary positive controls settle their exact originals only, including the broader unit-interior two-quota-two flank family with no log-reconstruction conclusion. Outside the positive four-section geometry, direct leaves/zero quotas, empty sections, other multiplicities and arbitrary spine words remain outside these reductions. [Critical dependency and exit](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md#6-coverage-compatibility-and-generalization-exit).

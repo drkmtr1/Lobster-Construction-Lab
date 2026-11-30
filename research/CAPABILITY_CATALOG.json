@@ -4689,6 +4689,199 @@
       "title": "Four-column unit parity block does not return at S2 or S−1",
       "topology": "Fixed returning packet splice at S2 or S−1 in the D234 uniform band."
     },
+    "K-D268-ADAPTIVE-PARITY-SKELETON": {
+      "aliases": [
+        "generalized exterior exchange",
+        "individual preservation",
+        "homogeneous-side parity exceptions",
+        "imbalance one",
+        "imbalance three"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "D217",
+        "D222",
+        "D241",
+        "K-D267-MIXED-PARITY-REDUCTION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D268 exact parity-adaptive skeleton selection"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3624"
+      ],
+      "domain": "Necessary parity admission for all actual parity counts in the union; exact two restricted failures for the exchange band.",
+      "exclusion": "Parity admission is not terminal allocation or ordinary gracefulness.",
+      "id": "K-D268-ADAPTIVE-PARITY-SKELETON",
+      "input": "Registered four-section profile of positive integer quotas, including both flank parities.",
+      "investigations": [
+        "D268"
+      ],
+      "kind": "reduction",
+      "mechanism": "Four exchange mark choices, exact side-count intervals for even quotas on odd labels, alternate band with fixed exterior weights.",
+      "navigation": [
+        "handoffs/CODEX-20261130-d268-parity-skeleton.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261130-d268-parity-skeleton.md"
+      ],
+      "origin": "research/FINDINGS.md:3628",
+      "output": "A parity-admitted actual skeleton and exact unsolved terminal allocation interface.",
+      "ports": "Extreme roots, both spine-end marks and both actual exterior centers; shifted or alternate reserve roles.",
+      "primary": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md::## 2. Exact necessary parity classification",
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md::## 3. Exact second marking for both parity obstructions"
+      ],
+      "primary_locators": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md:18",
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md:55"
+      ],
+      "resources": "Two exact residual terminal palettes with low intercept 3 or 1, respectively.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Exact parity selection across two complementary-pair skeletons",
+      "topology": "Even left and odd right with their exact minima, h>=10; same named folded vertices and exact restoration."
+    },
+    "K-D268-EXCHANGE-PARITY-EXCEPTIONS": {
+      "aliases": [
+        "homogeneous-side exception",
+        "even flank mark failure",
+        "exchange signs"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D268-ADAPTIVE-PARITY-SKELETON"
+      ],
+      "disposition": [
+        "research/FAILED_HYPOTHESES.md::## D268 restricted exchange parity and global-skew failures"
+      ],
+      "disposition_locators": [
+        "research/FAILED_HYPOTHESES.md:1416"
+      ],
+      "domain": "Exactly the two homogeneous parity-count classes of the canonical exchange menu.",
+      "exclusion": "No ordinary infeasibility or allocation claim for alternate bands.",
+      "id": "K-D268-EXCHANGE-PARITY-EXCEPTIONS",
+      "input": "Extreme roots with whole complementary pairs and all three unpaired lows on the odd-size side.",
+      "investigations": [
+        "D268"
+      ],
+      "kind": "obstruction",
+      "mechanism": "Even-center parity moment invariant under every allowed exterior exchange sign.",
+      "navigation": [],
+      "navigation_locators": [],
+      "origin": "research/FAILED_HYPOTHESES.md:1420",
+      "output": "Restricted necessary-parity failure and a second skeleton passing that moment.",
+      "ports": "Both actual flanks and spine-end labels in the joint exchange.",
+      "primary": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md::## 2. Exact necessary parity classification"
+      ],
+      "primary_locators": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md:18"
+      ],
+      "resources": "Imbalance-three contiguous terminal bands.",
+      "status": "refuted",
+      "supersedes": [],
+      "title": "Two parity obstructions to the fixed exchange-band architecture",
+      "topology": "Registered positive four-section exchange skeleton."
+    },
+    "K-D268-EXCHANGE-RETURN-PORTS": {
+      "aliases": [
+        "alternate S2 reserves",
+        "even right exterior",
+        "dominant L4 rays",
+        "H5 reservoir"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "D230",
+        "D241",
+        "D259",
+        "K-D267-ADAPTIVE-EVEN-RETURN"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D268 exchange reserve transport and exact exterior supply"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3648"
+      ],
+      "domain": "Unit-other right exterior rays and the exact H5 reserve guard; at least width nine for the exhibited incoming core.",
+      "exclusion": "No generic supply of nonunit even left cap flanks or of the preservation-band return algebra.",
+      "id": "K-D268-EXCHANGE-RETURN-PORTS",
+      "input": "Independently supplied incoming S2 source, each actual same-side packet, and matching independently supplied terminal cap.",
+      "investigations": [
+        "D268"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Four exact seed types, raw skew growth or exceptional paths and cycles, displacement-correct four-pair transport with exact anchor replacements.",
+      "navigation": [
+        "evidence/validation/D268_PARITY_SKELETON/fixed-001/receipt.json"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D268_PARITY_SKELETON/fixed-001/receipt.json"
+      ],
+      "origin": "research/FINDINGS.md:3652",
+      "output": "Exact named packet restoration at compatible alternate marks.",
+      "ports": "Both index-zero S2 designations and exact shifted exterior, low/high reserves and fresh left cap roles.",
+      "primary": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md::## 4. Returning compatibility in the exchange architecture"
+      ],
+      "primary_locators": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md:67"
+      ],
+      "resources": "Separate complete input/output palettes and matching cap/packet demands.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Four exchange reserve topologies with independent returning interface",
+      "topology": "Four reduced exchange heights with positive magnitudes in the proved source domains."
+    },
+    "K-D268-TWO-EVEN-FLANK-ORDINARY": {
+      "aliases": [
+        "two unmatched terminals",
+        "missing complementary index",
+        "double-star contree",
+        "two even flanks"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "D222",
+        "D237"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D268 ordinary two quota-two flank construction"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3672"
+      ],
+      "domain": "Unbounded h with both flanks two; one-enlarged branch comparison is separate.",
+      "exclusion": "No compatible D268 folded/S2 supply for those even left-flank originals is inferred.",
+      "id": "K-D268-TWO-EVEN-FLANK-ORDINARY",
+      "input": "Registered four-section unit interiors and both actual flank quotas exactly two.",
+      "investigations": [
+        "D268"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Reflected small-side leaves, auxiliary edge moved at a midpoint, complementary pair lift plus one independent odd missing difference.",
+      "navigation": [
+        "handoffs/CODEX-20261130-d268-parity-skeleton.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261130-d268-parity-skeleton.md"
+      ],
+      "origin": "research/FINDINGS.md:3676",
+      "output": "Complete ordinary graceful labeling of the actual name graph and its reversal.",
+      "ports": "Original matched spine ends and the original two flank centers and extra terminal indices.",
+      "primary": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md::## 5. Exact ordinary bypass for the adverse controls"
+      ],
+      "primary_locators": [
+        "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md:111"
+      ],
+      "resources": "Complete even auxiliary spectrum and all odd terms of the matching formula.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Ordinary exact lift for two quota-two flanks with unit interiors",
+      "topology": "Every registered split at each h>=10 and literal reversal."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -5303,6 +5496,10 @@
       "sha256_lf": "4a9b880744a197f8e886540b035cf6ddceef79b61867afa5cb634163e9d569a5",
       "utf8_lf_bytes": 111905
     },
+    "evidence/validation/D268_PARITY_SKELETON/fixed-001/receipt.json": {
+      "sha256_lf": "e099803d7df4154394e148fc84ede7d35ff854b3b40ade2cde007a7ec8b61256",
+      "utf8_lf_bytes": 1781
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -5346,6 +5543,10 @@
     "handoffs/CODEX-20261129-d267-even-packets.md": {
       "sha256_lf": "ea9e1dd63f21d40abec1e8e4b406a65c04f80e15c79745df4857977bb9e7092d",
       "utf8_lf_bytes": 5143
+    },
+    "handoffs/CODEX-20261130-d268-parity-skeleton.md": {
+      "sha256_lf": "5a644222f0198897c9435e158b9056e4ed5a26646fee49646e5fb2a373cc5f2d",
+      "utf8_lf_bytes": 4734
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -5571,17 +5772,21 @@
       "sha256_lf": "69a6e80028a127b23f629ec4db84d5dd62460b2b51fa19ce282a2c04cf934199",
       "utf8_lf_bytes": 20061
     },
+    "research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md": {
+      "sha256_lf": "dc8c1c579e456e10c9f68b882c4edde6727a2faae70fe84b5af5446d1d4c8d1c",
+      "utf8_lf_bytes": 22458
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "c8bb3c9394101a9f8dfe13de079f9fd5a432baf4e8274751f8a842f3f4332ed6",
-      "utf8_lf_bytes": 339246
+      "sha256_lf": "18a3410c54dfea47eb3d9bd14623d5b6ed1fb7c16c26b4ab955678eb7a2ee939",
+      "utf8_lf_bytes": 340104
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "5301d10fe058c9c2861fb2f88d91fb02a1dc79c7e7fd5514ebf221efdd605be5",
-      "utf8_lf_bytes": 160265
+      "sha256_lf": "c9d841c2a9949e4dd6e49984e5c71783d1bdd8e40f716351d5d19ea65fbb45ee",
+      "utf8_lf_bytes": 162458
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "f5c64f66950929a1e42e644475e5bfd206348f8eca05e712bdadf099223ab3f2",
-      "utf8_lf_bytes": 394382
+      "sha256_lf": "2f713e42abac39f0837699c10ea402634d3099fdc5e369dc77b218ca254217c0",
+      "utf8_lf_bytes": 401306
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -5652,8 +5857,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "2913cfbd3439641b1ed0db0855e459505749d15c696fe580f410562683286030",
-      "utf8_lf_bytes": 202873
+      "sha256_lf": "d4fcec0ff00561a1a804ee41747edf490a6143211b7ef61c5709ebb03e77b1a5",
+      "utf8_lf_bytes": 203881
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

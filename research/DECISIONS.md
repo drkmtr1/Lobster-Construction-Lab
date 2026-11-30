@@ -1434,3 +1434,7 @@ Use adjacent same-side quota sorting, a direct even P2 relocation for AAAB, and 
 ## D267 Director acceptance
 
 Accepted at `b2089c4558828ede8a4100ae400fc157fbe3a5b2` within the exact packet, reconstruction, reduction and restricted-negative scopes. D268 intake independently checked 34 artifact and 82 frozen source identities. Proposed new policy material gives no replacement authority. [Acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
+
+## D268 general parity selection and symbolic hard-gate exit
+
+Separate D267 acceptance was synchronized at `d8856216801933934f6b676734d41fa24e2534ee`. D268 challenges the skeleton rather than imposing repeated parity-specific target searches. Retain the adaptive exchange consumer where compatible and the alternative preservation skeleton at parity layer for the restricted classes. The hard originals are all symbolically supplied by matching lifts or exact alternate reconstruction, so execute fixed verification only. Unknown joint terminal supply remains the critical strategy dependency, not a new list of numerical assignments. No policy release, successor or science qualification beyond observed branches. [Registration](../evidence/validation/D268_PARITY_SKELETON/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261130-d268-parity-skeleton.md).

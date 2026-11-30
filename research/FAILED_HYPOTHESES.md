@@ -1412,3 +1412,27 @@ The rigid four-column block adding once to each fresh host cannot return at S2 o
   "navigation":[],"supersedes":[]
 }
 ```
+
+## D268 restricted exchange parity and global-skew failures
+
+With the imbalance-three exchange band, the two same-side homogeneous exceptions in the proof exhaust necessary parity failure. Changing the signs of the exchange without changing the specified band/side architecture leaves both obstructions. The individually preserving imbalance-one skeleton passes parity in both cases and has a different allocation equation. The standard x=3 mark fails the prescribed odd-height even-left-flank cases, while x=2 passes parity. The independent hard-original positives are ordinary. In the two stated g=6 unit-other types with exterior L4, the exact normalized moment forbids even exterior and the all-row global skew would require an odd shift with even high count. Odd exterior is positively supplied by exceptional rays. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D268-EXCHANGE-PARITY-EXCEPTIONS","investigations":["D268"],"kind":"obstruction","status":"refuted",
+  "title":"Two parity obstructions to the fixed exchange-band architecture",
+  "aliases":["homogeneous-side exception","even flank mark failure","exchange signs"],
+  "mechanism":"Even-center parity moment invariant under every allowed exterior exchange sign.",
+  "input":"Extreme roots with whole complementary pairs and all three unpaired lows on the odd-size side.",
+  "topology":"Registered positive four-section exchange skeleton.",
+  "domain":"Exactly the two homogeneous parity-count classes of the canonical exchange menu.",
+  "ports":"Both actual flanks and spine-end labels in the joint exchange.",
+  "resources":"Imbalance-three contiguous terminal bands.",
+  "output":"Restricted necessary-parity failure and a second skeleton passing that moment.",
+  "exclusion":"No ordinary infeasibility or allocation claim for alternate bands.",
+  "dependencies":["K-D268-ADAPTIVE-PARITY-SKELETON"],"compatibility":[],
+  "primary":["research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md::## 2. Exact necessary parity classification"],
+  "disposition":["research/FAILED_HYPOTHESES.md::## D268 restricted exchange parity and global-skew failures"],
+  "navigation":[],"supersedes":[]
+}
+```
