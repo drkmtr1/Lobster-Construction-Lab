@@ -1,0 +1,33 @@
+{
+  "schema": "lcl.d256.qualification.v1",
+  "status": "QUALIFIED",
+  "preparation_checkout": "bf3bde3408c2e2f26ded66fbee9d1ec29f8d3e65",
+  "manifest_sha256": "b330ed26120c739efb9eef1b55c1990cbe41fb80fe81fbd517ca23ac8a0f1a72",
+  "qualification": {
+    "observed": "NATURAL",
+    "inventory_sha256": "cd6128f3879e400032fd09f0ca32b7bc2b9c6be5b80ca1ebb21b849f0fa35b64",
+    "receipt_sha256": "4292ced650a24150d3e70896c9198f7512fb42ef6043451469d758630dfd2045",
+    "raw_records": 21,
+    "raw_bytes": 646859,
+    "events": 191499,
+    "discovery_charges": 0,
+    "named_evaluations": 16,
+    "measured_cpu": 9.40625,
+    "conservative_cpu": 15.43775,
+    "foreground_wall": 14.375,
+    "peak_committed_process_job": [13156352, 14012416]
+  },
+  "interruption": {
+    "observed": "INNER_WALL",
+    "inventory_sha256": "d8a5061ed84dd40cac36fea22dceb425d82fa92dced6204a23b67e49e7053e0b",
+    "receipt_sha256": "6dc870f05676a0884d82908ac68fecdc0e4d46495ac186a6403b391dbeb6a178",
+    "raw_records": 11,
+    "raw_bytes": 14518,
+    "pending_only_preserved": true,
+    "measured_cpu": 12.953125,
+    "conservative_cpu": 15.140375,
+    "foreground_wall": 16.187,
+    "peak_committed_process_job": [13213696, 14069760]
+  },
+  "bound_scope": "Observed known normal and controlled inner-wall-stop only. Checked current 19-file Python closure, exact runtime, clean cache custody, stale receipt/closure/schema rejection, admission margin and CPU sample-delta adverse tests, size-seven constraints and named P1/P3 original/reversal paths. No target discovery."
+}
