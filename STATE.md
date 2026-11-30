@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D268 general parity-adaptive skeleton and compatible reconstruction.
+**Current objective:** D269 parity-adaptive transfer orders and multiplicity closure.
 
 ## Checkpoints and authority
 
@@ -27,8 +27,8 @@
 - **Latest accepted:** D265 at `95a5b20a1348cbfe7109a4bdd5c5abc761e6dd0d`, separately synchronized at `65003b4f38d07e555929b4367e7ab4854f8a063c`. [Acceptance](evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
 - **Latest accepted:** D266 at `6f873de791e63d84d01745feb083d54e2f979ff5`, separately synchronized at `0fc622d582f93ab2cfd7f52bf810176bd3182265`. [Acceptance](evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
 - **Latest accepted:** D267 at `b2089c4558828ede8a4100ae400fc157fbe3a5b2`, separately synchronized at `d8856216801933934f6b676734d41fa24e2534ee`. [Acceptance and baseline reconciliation](evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md).
-- **Pending:** D268 exact parity classification, second skeleton, compatible transport and ordinary hard-gate bypass. [Proof](research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md) · [Handoff](handoffs/CODEX-20261130-d268-parity-skeleton.md).
-- **Authority:** D268 closed for Director review. Rev2 and S07/v24 remain drafts. v22, adopted rev1 and v17 apply. No successor or policy release.
+- **Latest accepted:** D268 at `d87b13bf923f9e616653983981e540dee2fd802a`. [Acceptance and policy reconciliation](evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).
+- **Authority:** D269 only. Receiving-chat v24/S07 is reported. Preserve repository v22/adopted rev1 safeguards and v17; rev2 adoption remains unresolved. No policy release.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -59,4 +59,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D268.**
+**Execute the authorized D269 bounded parity-adaptive transfer and closure task.**

@@ -1438,3 +1438,7 @@ Accepted at `b2089c4558828ede8a4100ae400fc157fbe3a5b2` within the exact packet, 
 ## D268 general parity selection and symbolic hard-gate exit
 
 Separate D267 acceptance was synchronized at `d8856216801933934f6b676734d41fa24e2534ee`. D268 challenges the skeleton rather than imposing repeated parity-specific target searches. Retain the adaptive exchange consumer where compatible and the alternative preservation skeleton at parity layer for the restricted classes. The hard originals are all symbolically supplied by matching lifts or exact alternate reconstruction, so execute fixed verification only. Unknown joint terminal supply remains the critical strategy dependency, not a new list of numerical assignments. No policy release, successor or science qualification beyond observed branches. [Registration](../evidence/validation/D268_PARITY_SKELETON/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261130-d268-parity-skeleton.md).
+
+## D268 Director acceptance
+
+Accepted at `d87b13bf923f9e616653983981e540dee2fd802a` for the two-skeleton admission, exact restricted exceptions, conditional transports, scoped independent suppliers and ordinary hard positives. D269 intake checked 31 artifact and 26 frozen source identities. Receiving-chat v24/S07 direction and repository rev1 continuity are reconciled without treating the proposed rev2 as adopted. [Acceptance](../evidence/validation/D269_TRANSFER_ORDERS/D268_ACCEPTANCE.md).

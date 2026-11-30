@@ -3623,11 +3623,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D268 exact parity-adaptive skeleton selection
 
-**Pending Director review.** The exchange skeleton's necessary parity gate has exactly two homogeneous-side obstruction classes. No alternate sign choice removes them while retaining the same extreme-root assignments, complete pairs and right unpaired band. A second imbalance-one skeleton preserving exterior differences individually admits both classes. All named positive-quota parity counts therefore admit one of two exact skeletons, at the parity layer only. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md).
+**Director-accepted at exact scope.** The exchange skeleton's necessary parity gate has exactly two homogeneous-side obstruction classes. No alternate sign choice removes them while retaining the same extreme-root assignments, complete pairs and right unpaired band. A second imbalance-one skeleton preserving exterior differences individually admits both classes. All named positive-quota parity counts therefore admit one of two exact skeletons, at the parity layer only. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D268-ADAPTIVE-PARITY-SKELETON","investigations":["D268"],"kind":"reduction","status":"pending",
+  "schema":1,"id":"K-D268-ADAPTIVE-PARITY-SKELETON","investigations":["D268"],"kind":"reduction","status":"accepted",
   "title":"Exact parity selection across two complementary-pair skeletons",
   "aliases":["generalized exterior exchange","individual preservation","homogeneous-side parity exceptions","imbalance one","imbalance three"],
   "mechanism":"Four exchange mark choices, exact side-count intervals for even quotas on odd labels, alternate band with fixed exterior weights.",
@@ -3647,11 +3647,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D268 exchange reserve transport and exact exterior supply
 
-**Pending Director review.** All four exchange topologies accept independently supplied D267 returns and terminal caps under their exact inherited and fresh host premises. Unit g=6 sources and independently supplied unit caps of widths 4–7 suffice for all four topologies. Two alternate core rays have odd exterior quota exactly when the other demands are unit. The remaining two rays admit both right-exterior parities. A guarded H5 bank also supplies independently variable odd lows in the alternate (2,1) topology. The shorter g=5 source and F=9/F=10 controls retain the actual right-exterior anchor through the return. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md#4-returning-compatibility-in-the-exchange-architecture).
+**Director-accepted at exact scope.** All four exchange topologies accept independently supplied D267 returns and terminal caps under their exact inherited and fresh host premises. Unit g=6 sources and independently supplied unit caps of widths 4–7 suffice for all four topologies. Two alternate core rays have odd exterior quota exactly when the other demands are unit. The remaining two rays admit both right-exterior parities. A guarded H5 bank also supplies independently variable odd lows in the alternate (2,1) topology. The shorter g=5 source and F=9/F=10 controls retain the actual right-exterior anchor through the return. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md#4-returning-compatibility-in-the-exchange-architecture).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D268-EXCHANGE-RETURN-PORTS","investigations":["D268"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D268-EXCHANGE-RETURN-PORTS","investigations":["D268"],"kind":"extension-supplier","status":"accepted",
   "title":"Four exchange reserve topologies with independent returning interface",
   "aliases":["alternate S2 reserves","even right exterior","dominant L4 rays","H5 reservoir"],
   "mechanism":"Four exact seed types, raw skew growth or exceptional paths and cycles, displacement-correct four-pair transport with exact anchor replacements.",
@@ -3671,11 +3671,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D268 ordinary two quota-two flank construction
 
-**Pending Director review.** Every registered h≥10 split with unit interiors and both flank quotas two has a graceful original and literal reversal. A reflected subset of a double-star auxiliary permits one indexed leaf shift before the complementary lift. The second unmatched edge realizes the missing odd weight. Both single-enlargement controls are supplied by the previously available zero-pinned matching argument. This discharges all four hard originals by exact ordinary reconstruction. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md#5-exact-ordinary-bypass-for-the-adverse-controls).
+**Director-accepted at exact scope.** Every registered h≥10 split with unit interiors and both flank quotas two has a graceful original and literal reversal. A reflected subset of a double-star auxiliary permits one indexed leaf shift before the complementary lift. The second unmatched edge realizes the missing odd weight. Both single-enlargement controls are supplied by the previously available zero-pinned matching argument. This discharges all four hard originals by exact ordinary reconstruction. [Proof](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md#5-exact-ordinary-bypass-for-the-adverse-controls).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D268-TWO-EVEN-FLANK-ORDINARY","investigations":["D268"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D268-TWO-EVEN-FLANK-ORDINARY","investigations":["D268"],"kind":"standalone-supplier","status":"accepted",
   "title":"Ordinary exact lift for two quota-two flanks with unit interiors",
   "aliases":["two unmatched terminals","missing complementary index","double-star contree","two even flanks"],
   "mechanism":"Reflected small-side leaves, auxiliary edge moved at a midpoint, complementary pair lift plus one independent odd missing difference.",
