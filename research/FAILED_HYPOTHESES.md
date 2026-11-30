@@ -1224,3 +1224,25 @@ Consider ten actual left quota-u interiors and eleven actual right quota-v inter
   "supersedes": []
 }
 ```
+## D255 rigid selective-shell maximum-coordinate obstruction
+
+In the translated terminal shell, the greatest projected coordinate in each lane cannot be matched by a high, whose sum is strictly smaller. A support with only positive low displacements has no legal maximal input, and a support with only negative low displacements has no legal maximal output. This excludes 15 registered supports at any width of the specified shell, including each isolated whole pair, even with asymmetric tagged allocation. The isolated-pair physical shapes receive independent adaptive bypass. Numerically scheduled no-witness cases imply no further exclusions. [Proof](D255_SIDE_SELECTIVE_SUPPLY.md) · [Physical theorem](D255_ADAPTIVE_CLOSURE.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D255-SHELL-MAXIMUM", "investigations": ["D255"],
+  "kind": "obstruction", "status": "pending", "title": "Exact greatest-coordinate obstruction to rigid terminal shells",
+  "aliases": ["isolated elevated pair", "sign-homogeneous low shifts", "two-layer shell obstruction"],
+  "mechanism": "Neither high orientation can touch the greatest projected coordinate, leaving a maximal input or output impossible for uniform-sign lows.",
+  "input": "The exact fresh equal outer blocks of the D255 selective shell, and a registered support with low shifts of one sign.",
+  "topology": "Rigid two-layer outer growth at the movable eleven-interior cap.",
+  "domain": "Fifteen registered numerical supports at every width in the exact stated transport.",
+  "ports": "Fresh complete tagged slots and exact projected endpoints.",
+  "resources": "Signed low shifts and high complement sums on each lane.",
+  "output": "Exact obstruction to that specific shell support regardless of width or projection symmetry.",
+  "exclusion": "No cap-type exclusion or physical infeasibility. Independent core choices and inherited marks may bypass it.",
+  "dependencies": ["K-D255-SELECTIVE-RELATIVE-CAP"], "compatibility": [],
+  "primary": ["research/D255_SIDE_SELECTIVE_SUPPLY.md::### Exact maximum-coordinate restriction"],
+  "disposition": ["research/FAILED_HYPOTHESES.md::## D255 rigid selective-shell maximum-coordinate obstruction"], "navigation": [], "supersedes": []
+}
+```

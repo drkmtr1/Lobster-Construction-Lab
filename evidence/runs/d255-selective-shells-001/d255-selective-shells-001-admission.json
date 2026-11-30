@@ -1,0 +1,74 @@
+{
+  "schema": "lcl.d255.admission.v1",
+  "mode": "scientific",
+  "attempt": "d255-selective-shells-001",
+  "execution_checkout": "e5ae81817e314ac314bd4e70c5de87c580a4b396",
+  "preparation_checkout": "bd576c0d2f098618483280aa359c9fc5a61d0156",
+  "d254_acceptance": "b31d3b4e55800c8f90ed357b4fb84544696b3cc2",
+  "manifest_sha256": "695256122165f2949e2a3bb7c46d12595d414717f97fa79bf0dc194faa5748e5",
+  "registration_sha256": "4ccffdc1e5a83711f908bc8765fabacb1e159e589fd2e79081cf7280d3cba8e7",
+  "runtime_sha256": "3fd9fe7d3cac4fa6bfea406e2e8e0a2d07817a82fabba54993d97e23826b8241",
+  "authority_sha256": "bd0af01796d0226c12e319858e1bf1a9b2e69feaa5cbbabf2f7a7e0b6ebb64c5",
+  "qualification_sha256": "2f269457b0e26630b5e807c2c1f11f1acca090259b19ba1d61b430fcee4105e5",
+  "runtime": {
+    "implementation": "cpython",
+    "version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "machine": "AMD64",
+    "executable": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Scripts\\python.exe",
+    "base_executable": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "prefix": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv",
+    "base_prefix": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313",
+    "dont_write_bytecode": true,
+    "applicable_module_files": [
+      "lcl/__init__.py",
+      "lcl/budget.py",
+      "lcl/engines.py",
+      "lcl/model.py",
+      "lcl/records.py",
+      "lcl/search.py",
+      "lcl/verify.py",
+      "research/d229_homogeneous_pair_kernel/audit.py",
+      "research/d229_homogeneous_pair_kernel/coverage.py",
+      "research/d229_homogeneous_pair_kernel/model.py",
+      "research/d229_homogeneous_pair_kernel/retained.py",
+      "research/d229_homogeneous_pair_kernel/search.py",
+      "research/d231_unequal_pair_kernel/audit.py",
+      "research/d231_unequal_pair_kernel/driver.py",
+      "research/d231_unequal_pair_kernel/model.py",
+      "research/d204_readiness_v9/native.py"
+    ],
+    "startup_paths": [
+      "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\DLLs",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\Lib",
+      "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313",
+      "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv",
+      "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\.venv\\Lib\\site-packages"
+    ],
+    "standard_library_shadow_checks": 22,
+    "uninvoked_optional_adapters": [
+      "networkx",
+      "sympy",
+      "z3"
+    ],
+    "lookup": "PathFinder only, no project or task modules imported",
+    "probe_cpu_seconds": 0.25,
+    "launcher_sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+    "base_sha256": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+    "dll_sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+    "venv_config_sha256": "78989c73c08f515aadaf1ec5f8f24929021b48b284f4efc907a04938634af28b",
+    "native_api_probe": {
+      "executable": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "kernel_exports_resolved": 10,
+      "source_modules_imported": 0,
+      "processes_or_jobs_created_by_probe": 0
+    }
+  },
+  "memory_contract": {
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 536870912,
+    "active_limit": 2
+  },
+  "current_closure_sha256": "7e4c658c69cf94a04e58d225655aefe588728d7e5930496120c2a310a83290a2"
+}

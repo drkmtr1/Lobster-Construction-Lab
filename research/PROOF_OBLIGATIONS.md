@@ -1480,3 +1480,6 @@ D254 reduces the live residual to keys 220, 617, 1115, 1150, 1626, 1641 and 1933
   "supersedes": []
 }
 ```
+## D255 registered h*=12 physical obligation discharged
+
+D255 completes the registered positive-odd physical h*=12 theorem and its D236 residue reconstruction, pending Director review. Preserve D254's historical 1,995/2,002 and D255's historical bounded 146/158 relative terminal separately. Key 81 raises the exact standalone relative supplier set to 147. The remaining eleven standalone relative keys 52,53,67,68,69,78,79,80,110,111,112 are avoided by proved exact physical choices, with no physical exclusion. Universal standalone relative supply is separate and is not needed for this physical theorem. Other residues and other arbitrary-odd role geometries remain outside D255. [Proof](D255_ADAPTIVE_CLOSURE.md) · [Closeout](../evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md)
