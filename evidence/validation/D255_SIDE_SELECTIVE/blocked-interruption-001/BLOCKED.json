@@ -1,0 +1,23 @@
+{
+  "debit": {
+    "cpu_seconds": 25,
+    "wall_seconds": 35,
+    "input_mib": 150
+  },
+  "cause": "Admission depleted combined CPU reserve",
+  "raw": [
+    {
+      "sha256": "3b4fd46927836f6b5dbc439cc42ba0fdc33406f2e43d87c3c1b961d17b6bd779",
+      "name": "d255-shell-interruption-001-admission.json",
+      "bytes": 3661
+    },
+    {
+      "sha256": "4edf295a6b993d261a557fc144d09dab5ffc39754ef061661bae961ae2061935",
+      "name": "d255-shell-interruption-001-live.json",
+      "bytes": 2961
+    }
+  ],
+  "mode": "interruption",
+  "schema": "lcl.d255.blocked-fixture.v1",
+  "outcome": "BEFORE_OBSERVER_BOOTSTRAP"
+}

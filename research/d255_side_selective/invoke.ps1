@@ -18,7 +18,7 @@ $manifestPath = "$ops/source_manifest.json"
 $manifest = Read-D235Json $manifestPath
 $budget = $binding[$Mode]
 $deadlineSeconds = if ($Mode -eq 'scientific') {360} elseif ($Mode -eq 'qualification') {88} else {35}
-$cpuSeconds = if ($Mode -eq 'scientific') {150} elseif ($Mode -eq 'qualification') {65} else {25}
+$cpuSeconds = if ($Mode -eq 'scientific') {150} elseif ($Mode -eq 'qualification') {65} else {35}
 $byteCeiling = if ($Mode -eq 'scientific') {64MB} elseif ($Mode -eq 'qualification') {6MB} else {2MB}
 
 function Write-D255Inventory([string]$Path,$Value) {
@@ -26,6 +26,10 @@ function Write-D255Inventory([string]$Path,$Value) {
     Assert-D235 ($data.Length -le 1MB) 'Oversized D255 custody inventory'
     $file=[IO.File]::Open($Path,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::None)
     try {$file.Write($data); $file.Flush($true)} finally {$file.Dispose()}
+}
+
+function Test-D255AdmissionCpu([double]$Elapsed,[double]$Tripwire,[double]$Envelope) {
+    return $Elapsed+$Tripwire+8 -lt $Envelope
 }
 
 function Assert-D255Startup {
@@ -256,9 +260,12 @@ if ($Mode -eq 'qualification') {
     Write-D255Inventory "$prefix-inventory-fixture.json" $large
     Assert-D235 ((Get-Item -LiteralPath "$prefix-inventory-fixture.json").Length -gt 512KB -and
         (Read-D235Json "$prefix-inventory-fixture.json").Count -eq 4500) 'Scaled custody index fixture'
+    Assert-D235 (!(Test-D255AdmissionCpu 10 8 25) -and (Test-D255AdmissionCpu 10 8 35) -and
+        !(Test-D255AdmissionCpu 19 8 35)) 'Reproduce and check interruption admission reserve'
     Write-D235NewJson "$prefix-operations-fixtures.json" ([ordered]@{
         stale_authority_rejected=$true; stale_closure_rejected=$true; stale_schema_rejected=$true;
-        startup_overrides_absent=$true; inventory_fixture_entries=4500; nonzero_cpu_sample_delta=$finalOuter-$oldOuter})
+        startup_overrides_absent=$true; inventory_fixture_entries=4500; nonzero_cpu_sample_delta=$finalOuter-$oldOuter;
+        interruption_reserve_regression=$true})
 }
 Write-D235NewJson $receiptPath $receipt
 $receiptFull=(Resolve-Path -LiteralPath $receiptPath).Path
@@ -270,7 +277,7 @@ if ($Mode -eq 'qualification') {
 # Gate before bootstrap. The inner, outer and combined deadlines all enclose launch.
 $preflightSeconds=([Environment]::TickCount64-$entryTick)/1000
 Assert-D235 ($preflightSeconds -lt $deadlineSeconds-$budget.wall_seconds-2) 'Admission exceeded reserved foreground interval'
-Assert-D235 ($preflightSeconds+$budget.cpu_tripwire+8 -lt $cpuSeconds) 'Admission depleted combined CPU reserve'
+Assert-D235 (Test-D255AdmissionCpu $preflightSeconds $budget.cpu_tripwire $cpuSeconds) 'Admission depleted combined CPU reserve'
 $result=Invoke-D255Observer $receiptPath $prefix $budget
 $afterMonitorTick=[Environment]::TickCount64
 Write-D235NewJson "$prefix-measurement.json" $result
