@@ -2916,3 +2916,63 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D257 independent relative size-seven growth and selective shells
+
+**Pending Director review.** Exact returned frontier walks supply Menu A on up to eight independently growable elevated paired hosts and Menu B under independently growable per-side thresholds. A separate spur admits higher H3 when its L1 payment fits the seed support. The relative and common shells restore exact actual odd quotas while preserving both named inherited replacements. Projected G=2…8 shells independently give each required unmarked adjacent system, and a literal downstep gives a single triple. Retained D255 projected G=6 on three complete pairs transfers to the size-seven alphabet. [Proof](D257_RELATIVE_CAP_GROWTH.md) · [Fixed certificates](../evidence/validation/D257_RELATIVE_CAP/FIXED_CERTIFICATES.json).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D257-RELATIVE-SIZE-SEVEN",
+  "investigations": ["D257"],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Relative size-seven cap menus and exact selective shells",
+  "aliases": ["size-seven terminal", "threshold dominance", "unmarked adjacent shells", "paired minimum", "frontier excursion"],
+  "mechanism": "Uniform frontier returns with nested excursions and literal projected two-block permutations.",
+  "input": "D256 size-seven terminal resources at lawful S2 interface. Per-side actual relative quota matching.",
+  "topology": "Six movable interior pairs and one left H3 singleton in the four-section size-seven cap.",
+  "domain": "Independent sparse and threshold demand menus, and exact two-level support increments at displayed projected masks.",
+  "ports": "Both designated incoming L10/L11 replacements and arbitrary H3 under stated seed or spur premises.",
+  "resources": "Two independent tagged alphabets, actual marks and exact host multiplicities.",
+  "output": "A filled cap with exact independently requested demands under the chosen menu and preserved names.",
+  "exclusion": "No all-mask claim. Supra-baseline H3 in Menu A needs at least two elevated hosts; literal one-triple seed retains its lower-H3 premise.",
+  "dependencies": ["D252", "D255", "K-D256-SIZE-SEVEN-EXCEPTION"],
+  "compatibility": [],
+  "primary": ["research/D257_RELATIVE_CAP_GROWTH.md::## Menus A and B with independently growable demands", "research/D257_RELATIVE_CAP_GROWTH.md::## Literal selective shells without marks"],
+  "disposition": ["research/FINDINGS.md::## D257 independent relative size-seven growth and selective shells"],
+  "navigation": ["evidence/validation/D257_RELATIVE_CAP/FIXED_CERTIFICATES.json"],
+  "supersedes": []
+}
+```
+
+## D257 adaptive physical supply for two-level, sparse and spaced families
+
+**Pending Director review.** Under the D256 named geometry at h*=13, every physical split in a common adjacent-odd interior alphabet is supplied with arbitrary positive odd flanks. At ℓ=2,j=21 both left demands may be independently arbitrary, with right demands at any two odd levels, or common minimum outside at most eight independent elevations by at least four, or pairwise gaps at least four. Real side capacities and exact interfaces govern all selections. An admitted D236 reduction into these domains has exact reverse restoration before the cap, exterior exchange and literal reversal. [Proof](D257_RELATIVE_CAP_GROWTH.md) · [Handoff](../handoffs/CODEX-20261129-d257-relative-cap.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D257-ADAPTIVE-H13-SUBDOMAINS",
+  "investigations": ["D257"],
+  "kind": "standalone-supplier",
+  "status": "pending",
+  "title": "Adaptive adjacent-odd h13 and two-left-name physical families",
+  "aliases": ["all-splits adjacent alphabet", "two left names", "spaced right quotas", "adaptive complete pair assignment"],
+  "mechanism": "Physical quota-level and side capacity matching with independent returning core and terminal cap selection.",
+  "input": "Registered named positive-odd geometry and actual quota multiset in one of the proved families.",
+  "topology": "All physical h*=13 splits in one adjacent alphabet, and selected ell=2,j=21 right quota families.",
+  "domain": "Arbitrary odd flanks, exact named adjacent, two-level, sparse or spaced conditions as specified by physical split.",
+  "ports": "D250 or D251 core with exact S2 anchors, D256 seven-cap, and admitted D236 log where present.",
+  "resources": "Real same-side pairs and reserved singles, independent returning allocations and exact both cap palettes.",
+  "output": "Ordinary graceful named original and reversal, and admitted restored originals with reductions in these domains.",
+  "exclusion": "Universal arbitrary odd h*=13 and general wider-gap mixed splits remain open.",
+  "dependencies": ["D236", "D241", "D248", "D249", "D250", "D251", "K-D257-RELATIVE-SIZE-SEVEN"],
+  "compatibility": [],
+  "primary": ["research/D257_RELATIVE_CAP_GROWTH.md::## Two left names and 21 rights", "research/D257_RELATIVE_CAP_GROWTH.md::## All splits in one adjacent-odd alphabet"],
+  "disposition": ["research/FINDINGS.md::## D257 adaptive physical supply for two-level, sparse and spaced families"],
+  "navigation": ["handoffs/CODEX-20261129-d257-relative-cap.md"],
+  "supersedes": []
+}
+```

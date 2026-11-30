@@ -1296,3 +1296,33 @@ In the exact size-seven cap every complete allocation has global LU−UL=7. Σ3 
   "supersedes": []
 }
 ```
+
+## D257 literal mixed-shell masks alone do not cover all physical splits
+
+The new width-2 through width-8 shell supports all contain at least one mixed base/elevated pair. Consequently they cannot by themselves supply a cap with all left names at v and all right names at w>v in the ℓ=10,j=13 split. Neither side has capacity six for a uniform cap. The retained D255 complete-pair G=6 projection solves the missing extreme side counts in the adjacent theorem. Separately a one-host projected G=1 shell is impossible among the selectable paired roles: the singleton coordinate has displacement or sum zero, while the permitted low shifts are nonzero and each G−1−k is negative. The unmarked literal one-triple downstep is valid. These are scope limits of specific mechanisms, not physical exclusions. [Matching and exact bypass](D257_RELATIVE_CAP_GROWTH.md#all-splits-in-one-adjacent-odd-alphabet).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D257-MIXED-SUPPORT-LIMIT",
+  "investigations": ["D257"],
+  "kind": "obstruction",
+  "status": "refuted",
+  "title": "Universal side matching from the seven mixed-shell supports alone",
+  "aliases": ["pure physical side", "mixed support gap", "one-host projected shell"],
+  "mechanism": "All displayed mixed supports force a heterogeneous pair, which is unavailable on side-homogeneous profiles.",
+  "input": "The seven specific projected G=2..8 supports and real side capacities.",
+  "topology": "Size-seven terminal cap with ell=10,j=13 homogeneous opposite sides.",
+  "domain": "This literal restriction only, with a separate projected width-one arithmetic bound.",
+  "ports": "Actual whole pairs and independent H3.",
+  "resources": "Elevated quota count per whole pair.",
+  "output": "Exact restricted side-matching obstruction and the need for a pure-pair operand.",
+  "exclusion": "The retained G=6 pure-pair projection bypasses this in the adjacent theorem. No physical exclusion.",
+  "dependencies": ["K-D257-RELATIVE-SIZE-SEVEN"],
+  "compatibility": [],
+  "primary": ["research/D257_RELATIVE_CAP_GROWTH.md::## Exact physical matching"],
+  "disposition": ["research/FAILED_HYPOTHESES.md::## D257 literal mixed-shell masks alone do not cover all physical splits"],
+  "navigation": [],
+  "supersedes": []
+}
+```

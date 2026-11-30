@@ -1346,3 +1346,7 @@ Record D255 acceptance separately at `106e3f912420ed10e0ece433a22fcd1ed5686ea3`.
 ## D256 Director acceptance
 
 The Director accepted D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply, named reconstruction and scoped obstruction domains. Both placement caps remain INCOMPLETE, with thirteen unresolved dense whole types, seven equal-elevated subdomains and zero physical exclusions. [Acceptance and receiving custody](../evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
+
+## D257 relative constructive closure without discovery release
+
+Record and synchronize D256 acceptance separately at `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. Use paired relative normalization, literal closed excursions and selective projected shells before the conditional gate. All seven adjacent systems have exact symbolic operands. The retained projected pure-three shell closes the two matching extremes for the all-splits adjacent theorem. Fixed verification only used sixteen frozen originals, verified their reversals and preserved the prior protections. Zero scientific executions, primary charges, recovery cycles and physical exclusions. Retain all prior INCOMPLETE dispositions and stop at Director review of D257. [Handoff](../handoffs/CODEX-20261129-d257-relative-cap.md).
