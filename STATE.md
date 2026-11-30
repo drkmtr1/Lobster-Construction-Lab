@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D265 complete registered small-right supply, awaiting Director review.
+**Current objective:** D266 bounded-free g5 supply and residual h*=13 selection.
 
 ## Checkpoints and authority
 
@@ -23,7 +23,7 @@
 - **Latest accepted science:** D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` in its common-seven domains, separately synchronized at `91031c48a5346061a2768e40b8bf542925d7faf9`. [Acceptance](evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
 - **Latest accepted:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separate acceptance `54fb73033b5f7b49eee97d975a2e94f744b16170`. [Acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
 - **Latest accepted:** D264 at `d474b3c7e2524bcf0337dcf4f53cff83a3cfab08`, separate acceptance `ccc4797492c52df6f52ac70cc32a15148091b77e`. [Acceptance](evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
-- **Authority:** D265 completed with proof and fixed checks. No scientific release or successor authority.
+- **Authority:** D266 only. Symbolic gate before targeted science, three reviewed recovery reserves, no broad census.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -54,4 +54,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D265.**
+**Execute the D266 symbolic and residual gate.**
