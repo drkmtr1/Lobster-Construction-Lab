@@ -1,0 +1,12 @@
+{
+  "schema": "lcl.d256.registration.v1",
+  "acceptance": "106e3f912420ed10e0ece433a22fcd1ed5686ea3",
+  "bounded_targets": 26,
+  "additional_controls": ["T5","T7-9","unit-base","return-P1","return-P3","raised-H1"],
+  "ordered_one_exception_modes": ["five","unit"],
+  "alternate_seed": "H3=1,H1=7,eleven other interiors five; missing Sigma5 at H1=5 proved, actual right excess at least seven",
+  "scientific_schedule": {"numeric_systems": ["H1-unit", "raised-H1"], "orders": [0], "placement_cap": 250000},
+  "limits": {"hard_targets":32,"placements":120,"per_placement_primary":250000,"primary":15000000,"live":50000,"events":40000000,"named_evaluations":768,"cpu_seconds":180,"wall_seconds":420,"input_mib":256,"output_mib":64,"max_order":224,"worker":1,"process_commit_mib":256,"job_commit_mib":512},
+  "fixed": {"events":3500000,"cpu_seconds":45,"wall_seconds":90,"input_mib":20,"output_mib":12,"named_evaluations":130},
+  "aggregate": {"placements":240,"primary":30000000,"events":90000000,"named_evaluations":2048,"cpu_seconds":480,"wall_seconds":1400,"input_mib":768,"output_mib":128,"repair":1,"science_rerun":1}
+}
