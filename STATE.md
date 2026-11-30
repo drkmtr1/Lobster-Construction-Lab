@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D263 large-left selection and width-703 finite reduction, awaiting Director review.
+**Current objective:** D264 weighted exterior compression and the targeted small-right gate.
 
 ## Checkpoints and authority
 
@@ -21,7 +21,8 @@
 - **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains, separately synchronized at `08cbf217791500a2dcb3df1ceb6760e13310a634`. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
 - **Latest accepted science:** D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e` in its exact scope, separately synchronized at `f2398a423e07f19e7cb21020e00a3523b543858c`. [Acceptance and H4 erratum](evidence/validation/D262_COMMON_SEVEN/D261_ACCEPTANCE.md).
 - **Latest accepted science:** D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` in its common-seven domains, separately synchronized at `91031c48a5346061a2768e40b8bf542925d7faf9`. [Acceptance](evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
-- **Authority:** D263 completed symbolic and fixed verification. No solver, broad registry, historical replay, successor or policy change.
+- **Accepted science:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a` in its exact balanced-pair and finite-reduction domains. [Separate acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
+- **Authority:** D264 only, with an eight-key prerequisite for the other twenty keys, three reviewed repairs, and at most one science rerun for a defect. No broad registry or historical replay.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -50,4 +51,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D263.**
+**Execute the authorized D264 hard gate.**
