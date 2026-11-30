@@ -1,0 +1,23 @@
+{
+  "schema": "lcl.d263.balanced-pair-registration.v1",
+  "acceptance": "91031c48a5346061a2768e40b8bf542925d7faf9",
+  "worker": 1, "worker_memory_mib": 512, "profiles_cap": 12, "order_cap": 400,
+  "reserve": {
+    "initial": {"events":4000000,"cpu_s":240,"wall_s":480,"input_mib":96,"output_mib":48,"checker_calls":32},
+    "repair_1": {"events":2000000,"cpu_s":120,"wall_s":240,"input_mib":48,"output_mib":24,"checker_calls":32},
+    "repair_2": {"events":2000000,"cpu_s":120,"wall_s":240,"input_mib":48,"output_mib":24,"checker_calls":32},
+    "repair_3": {"events":2000000,"cpu_s":120,"wall_s":240,"input_mib":48,"output_mib":24,"checker_calls":32}
+  },
+  "aggregate": {"events":10000000,"cpu_s":600,"wall_s":1200,"input_mib":240,"output_mib":120,"checker_calls":128},
+  "fixed_suballocation": {"events":1000000,"cpu_s":75,"wall_s":120,"input_mib":24,"output_mib":16,"checker_calls":24},
+  "packet_donor_sha256": "8877a537e64d8b80bd911b55245a2a4a33fce21cf5f734811fa42ee1ca12d12e",
+  "cap_donors": {
+    "50":["candidate-0070.json","b194e9539e75248669bb25336499d7f58d70f86a20561beaa6b1d91e7f8f0e65","f6bf7096b09866216c560f048bf5d264113321945baf4fa7a756c2d865a8d210"],
+    "63":["candidate-0041.json","8a16d265680d64aa30ceb7499c3a2c1c8db64c97c28cf11d295f8c03a7d99cb3","945c3dae712763b78522b4d301badad9f1742b6ce64bd0b48172e5d949cf8439"],
+    "49":["candidate-0071.json","5a17077dd03825cfc545e5cb7497ff478c904d06437ec9b057878ffd571d01dd","01099960f8564ff57b63df9fc3a6bebfb7de6bebc36316aa49933dfed362f85f"],
+    "66":["candidate-0001.json","49cba1be89e70d64cbbcd497af711c39c5b9a5a4efa4600a49b59524fe32f220","ae5ae9609aced35b747a7fdf58e063c737100fbecbac9fde34d8c2129913c93c"],
+    "44":["candidate-0066.json","9b405ab50960057e04579c6f943c4044c2b5fcccc2948dc1bd58d7202752a531","2cf56a6301d32b185c2f9a5d6b48376084649566dacb4da070975b54214b98b0"]
+  },
+  "search_nodes": 0, "science_releases": 0,
+  "stop": "Exact independently frozen fixtures only. No discovery, solver, historic replay or successor."
+}

@@ -1372,3 +1372,7 @@ The genuine width-nine unit pattern with dominant L1 has a path from M−1 to M�
 ## D262 exceptional-ray formula limits
 
 The t=1 formula collides at N=5,6,7. The modified t=3 formula collides at N=6,7,9,10, while N=8 is valid and N≥11 is a ray. Separate literal certificates and an alternate ray supply all seven formerly uncovered keys. These collisions concern only the displayed formula. [Proof](D262_COMMON_SEVEN_CORE.md).
+
+## D263 exact balanced packing boundaries
+
+An odd number of opposite ±2 requests with no ±1 requests cannot use the mixed four-shift block. An insufficient half-reserve rejects the sorted −3 suffix under the stated interface. Both are predicate controls and carry no exclusion for a returning core or named original. [Proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md).

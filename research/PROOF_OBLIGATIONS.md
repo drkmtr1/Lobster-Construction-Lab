@@ -1555,6 +1555,8 @@ Open. The U≥2 large-bank domain is supplied, with distinct 15/11 nominees suff
 
 **D262 scoped discharge.** The formerly untested selected F=49 representative and its actual physical family are supplied by common-seven growth. The broader finite positivity obligation below remains open outside the proved suppliers. [D262](D262_COMMON_SEVEN_CORE.md).
 
+**D263 scoped reduction.** Actual large-left selectors remove the unbounded L1 branch. The sufficient bound for the residual width is now 703, with small-right exterior transport still driving it. General positivity remains required outside the proved suppliers. [D263 proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md).
+
 The former unbounded compulsory problem is reduced to the explicit finite sufficient menu, with width at most 1,135. Supply of all representatives still lacks a proof. The stated physical profile giving the F=49 selected core is untested. Use exact equivalent physical bypasses only with their actual premises. The historical D256 dense standalone obligations remain separate. [Primary proof](D261_EXCEPTIONAL_COORDINATE_BASIS.md).
 
 ```lcl-capability

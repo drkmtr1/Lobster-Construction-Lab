@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D263 balanced-pair cancellation and large-left selection.
+**Current objective:** D263 large-left selection and width-703 finite reduction, awaiting Director review.
 
 ## Checkpoints and authority
 
@@ -20,8 +20,8 @@
 - **Latest accepted science:** D259 at `fddc38226a41426f970347b939b2392755ea4ff6` in its exact smaller-core and physical bypass domain, separately synchronized at `e477d3c5e502be258c9fdda7beb1ee3c9e118a29`. [Director acceptance](evidence/validation/D260_H2_BANK/D259_ACCEPTANCE.md).
 - **Latest accepted science:** D260 at `9155de748a8c76f9a65a7f5d43132aefbc63bb6e` within its exact proved domains, separately synchronized at `08cbf217791500a2dcb3df1ceb6760e13310a634`. [Director acceptance](evidence/validation/D261_EXCEPTIONAL_BASIS/D260_ACCEPTANCE.md).
 - **Latest accepted science:** D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e` in its exact scope, separately synchronized at `f2398a423e07f19e7cb21020e00a3523b543858c`. [Acceptance and H4 erratum](evidence/validation/D262_COMMON_SEVEN/D261_ACCEPTANCE.md).
-- **Latest accepted science:** D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` in its exact common-seven domains. [Separate acceptance](evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
-- **Authority:** D263 symbolic and fixed verification only, with three scoped fixed repairs. No solver, broad registry, historical replay, successor or policy change.
+- **Latest accepted science:** D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` in its common-seven domains, separately synchronized at `91031c48a5346061a2768e40b8bf542925d7faf9`. [Acceptance](evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
+- **Authority:** D263 completed symbolic and fixed verification. No solver, broad registry, historical replay, successor or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -39,15 +39,15 @@
 - Fixed role assignments, other unsupplied geometries and broader parity and spine families remain separate. D245 and D249 historical crosswalks, six D235 deferred types and other scoped dispositions retain custody. [Proof obligations](research/PROOF_OBLIGATIONS.md) · [Failures and corrections](research/FAILED_HYPOTHESES.md).
 - D260 supplies the independent g=5 H2≥15/L3≥11 bank and an exact relative high-hole alternative. Distinct 15/11 nominees in lawful same-side slots suffice at h*=13, including all-distinct quota lists. A D236 packet is selected before choosing singles, and the D244 cap follows exact named restoration. When U≤1 two free pairs can be reserved in a common bin among {1,3}, {5,7}, {9,11}, {13}. Their universal returning supply with arbitrary compulsory quotas remains open. [Proof](research/D260_INDEPENDENT_H2_BANK.md) · [Verification](evidence/validation/D260_H2_BANK/FIXED_CERTIFICATES.json) · [Handoff](handoffs/CODEX-20261129-d260-h2-bank.md).
 
-- D261 supplies the complementary H4 bank and exact joint L1/L4 growth. Three physical selector cases and one-dominant pattern transport give a finite sufficient numerical menu of width at most 1,135. Universal positivity and the consequential untested representatives remain open. [Proof](research/D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Preserved fixed failure](evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [Handoff](handoffs/CODEX-20261129-d261-exceptional-basis.md).
-- D262 supplies every positive odd common-seven g=5 profile with independent L1 and exterior L4. Seven hand certificates complete the finite gate and the exact T(q,u,p,t) family includes D261's F=49 case, with independent D230 packet and D244 cap. The rest of the heterogeneous obligation is open. [Proof](research/D262_COMMON_SEVEN_CORE.md) · [Handoff](handoffs/CODEX-20261129-d262-common-seven.md).
+- D261 supplies the complementary H4 bank, joint L1/L4 growth and exact finite reduction at width 1,135. D262 supplies every positive odd common-seven core and the T(q,u,p,t) family, including the former F=49 case. General representative positivity remains open. [D261 proof](research/D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Preserved failure](evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [D262 proof](research/D262_COMMON_SEVEN_CORE.md).
+- D263 supplies large-left kernels at (2,21) from quota 7 and (4,19) from quota 21, with independent flanks and admitted restorations. Balanced cancellations and exact dense H2 assignments eliminate the unbounded L1 branch. The remaining sufficient numerical width is 703; its general positivity is open. [Proof](research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md) · [Handoff](handoffs/CODEX-20261129-d263-balanced-pair.md).
 
 ## Retrieval and historical custody
 
-Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D262` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
+Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D263` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
 
 [Pre-refactor STATE.md bytes](evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md) preserve all prior state dispositions as recorded at the separate acceptance checkpoint. [Raw SHA-256 and byte count](evidence/validation/LCL_CONTEXT_OPT_001/BASELINE.json). The archive is historical. The four authoritative ledgers remain [findings](research/FINDINGS.md), [failed hypotheses](research/FAILED_HYPOTHESES.md), [proof obligations](research/PROOF_OBLIGATIONS.md) and [decisions](research/DECISIONS.md).
 
 ## One next action
 
-**Execute the bounded D263 proof and fixed verification.**
+**Director review of D263.**

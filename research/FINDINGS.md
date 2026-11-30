@@ -3227,12 +3227,14 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D262 explicit exceptional rays
 
+**Director disposition — ACCEPTED** in the exact D262 scope. Earlier pending text is retained below. [Separate acceptance](../evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
+
 **Pending Director review.** The Director's raw L1-default rays supply every odd q≥9 at exterior t=1, and q=7 or any odd q≥13 at t=3, with seven interior units. An independent alternate t=3 ray supplies every odd q≥11. All inequalities and designated anchors are exact. [Proof](D262_COMMON_SEVEN_CORE.md).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D262-EXCEPTIONAL-RAYS","investigations":["D262"],
-  "kind":"standalone-supplier","status":"pending",
+  "kind":"standalone-supplier","status":"accepted",
   "title":"g5 dominant L1 exceptional-row rays at exterior one and three",
   "aliases":["default shift two","odd q ray","alternate exterior-three ray","boundary paths"],
   "mechanism":"Explicit exceptional rows and exact complementary output set, with all other rows at L1.",
@@ -3245,19 +3247,21 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"Reported formula collisions are restricted to those placements.",
   "dependencies":["K-D261-EXCEPTIONAL-FINITE-BASIS"],"compatibility":[],
   "primary":["research/D262_COMMON_SEVEN_CORE.md::## Exact palette and two Director rays","research/D262_COMMON_SEVEN_CORE.md::## Seven small certificates and a sharper t=3 ray"],
-  "disposition":["research/FINDINGS.md::## D262 explicit exceptional rays"],
+  "disposition":["research/FINDINGS.md::## D262 explicit exceptional rays","research/DECISIONS.md::## D262 Director acceptance"],
   "navigation":[],"supersedes":[]
 }
 ```
 
 ## D262 balanced four-shift augmentation
 
+**Director disposition — ACCEPTED** in the exact D262 scope. Earlier pending text is retained below. [Separate acceptance](../evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
+
 **Pending Director review.** The exact nonrotation matching e=(2,0,3,1) at f=(0,1,2,3) is a zero-added-H4 block increasing L2,L3,L5,L6 equally from the D261 bank with three equal highs. The skew and both anchor identities return and independently admit exterior growth. [Proof](D262_COMMON_SEVEN_CORE.md).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D262-FOUR-SHIFT-BLOCK","investigations":["D262"],
-  "kind":"extension-supplier","status":"pending",
+  "kind":"extension-supplier","status":"accepted",
   "title":"Zero-reserve simultaneous four-low growth at g5",
   "aliases":["balanced four positions","nonrotation permutation","H4 retained","four low conversion"],
   "mechanism":"Pair each distinct reflected half index with the exact four-permutation neighbor and swap reflected weights.",
@@ -3270,19 +3274,21 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No general heterogeneous numerical coverage.",
   "dependencies":["K-D261-H4-COMPLEMENT","K-D259-SMALL-RETURN-SKEW"],"compatibility":[],
   "primary":["research/D262_COMMON_SEVEN_CORE.md::## Independent common magnitude and exterior"],
-  "disposition":["research/FINDINGS.md::## D262 balanced four-shift augmentation"],
+  "disposition":["research/FINDINGS.md::## D262 balanced four-shift augmentation","research/DECISIONS.md::## D262 Director acceptance"],
   "navigation":[],"supersedes":[]
 }
 ```
 
 ## D262 seven literal finite certificates
 
+**Director disposition — ACCEPTED** in the exact D262 scope. Earlier pending text is retained below. [Separate acceptance](../evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
+
 **Pending Director review.** All seven registered unit-seven t=1 or t=3 exceptions have explicit raw row certificates, exact palettes and both designated anchors. The gate was closed symbolically before any search. [Tables](D262_COMMON_SEVEN_CORE.md#seven-small-certificates-and-a-sharper-t3-ray) · [Fixed certificates](../evidence/validation/D262_COMMON_SEVEN/FIXED_CERTIFICATES.json).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D262-SEVEN-FINITE-CERTIFICATES","investigations":["D262"],
-  "kind":"finite-certificate","status":"pending",
+  "kind":"finite-certificate","status":"accepted",
   "title":"Seven explicit common unit-seven exceptional allocations",
   "aliases":["finite gate closed by hand","q3 q5 q7","exterior three","no cut"],
   "mechanism":"Exact boundary path and cycle row placements with L1 defaults.",
@@ -3295,19 +3301,21 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No general D261 registry coverage asserted.",
   "dependencies":["K-D261-EXCEPTIONAL-FINITE-BASIS"],"compatibility":[],
   "primary":["research/D262_COMMON_SEVEN_CORE.md::## Seven small certificates and a sharper t=3 ray"],
-  "disposition":["research/FINDINGS.md::## D262 seven literal finite certificates"],
+  "disposition":["research/FINDINGS.md::## D262 seven literal finite certificates","research/DECISIONS.md::## D262 Director acceptance"],
   "navigation":["evidence/validation/D262_COMMON_SEVEN/FIXED_CERTIFICATES.json"],"supersedes":[]
 }
 ```
 
 ## D262 complete independent common-seven supply
 
+**Director disposition — ACCEPTED** in the exact D262 scope. Earlier pending text is retained below. [Separate acceptance](../evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
+
 **Pending Director review.** Every positive odd q,t,u has the independent g=5 S2 common-seven supplier. This supplies the exact named T(q,u,p,t) family and any lawful common-seven partition with the independently supplied width-four return and D244 cap. The former selected width-49 representative now has an explicit reconstructed original and reversal. [Proof](D262_COMMON_SEVEN_CORE.md) · [Handoff](../handoffs/CODEX-20261129-d262-common-seven.md).
 
 ```lcl-capability
 {
   "schema":1,"id":"K-D262-COMMON-SEVEN-SUPPLY","investigations":["D262"],
-  "kind":"standalone-supplier","status":"pending",
+  "kind":"standalone-supplier","status":"accepted",
   "title":"Arbitrary odd g5 common-seven interior and independent left single and exterior",
   "aliases":["complete common seven","T family","width49","joint common restoration"],
   "mechanism":"Joint plus two plus four, exact low-dominant rays and seven seeds, zero-reserve balanced top branch, and G8 common lift.",
@@ -3320,7 +3328,57 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"General heterogeneous h*=13 and D261 residual finite positivity remain open.",
   "dependencies":["K-D262-EXCEPTIONAL-RAYS","K-D262-FOUR-SHIFT-BLOCK","K-D262-SEVEN-FINITE-CERTIFICATES","K-D259-PHYSICAL-SMALL-RETURN","D244"],"compatibility":[],
   "primary":["research/D262_COMMON_SEVEN_CORE.md::## Independent common magnitude and exterior","research/D262_COMMON_SEVEN_CORE.md::## Literal physical selection and scope"],
-  "disposition":["research/FINDINGS.md::## D262 complete independent common-seven supply"],
+  "disposition":["research/FINDINGS.md::## D262 complete independent common-seven supply","research/DECISIONS.md::## D262 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d262-common-seven.md"],"supersedes":[]
+}
+```
+
+## D263 balanced paired increments at fixed reserve
+
+**Pending Director review.** At g=5 with H2=H3=u, L2=L6=x, L3=L5=y, H4=v and L1=q, pack balanced rotations and one D262 mixed four-slot block if needed. For q,x,y≥u, v≥u+6 and either (x−u)/2 even or y>u, only −3 shifts remain and the half-reserve three suffices. Right exterior and both anchors remain exact. [Proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D263-BALANCED-PAIR-CANCELLATION","investigations":["D263"],
+  "kind":"standalone-supplier","status":"pending",
+  "title":"Balanced equal low pairs with fixed H4 reserve",
+  "aliases":["balanced opposite shifts","D262 mixed block","H4 half-reserve three","arbitrary L1"],
+  "mechanism":"Disjoint four- and two-position matchings cancel opposite increments before a sorted one-sign tail.",
+  "input":"Actual equal pair quotas H2/H3=u, L2/L6=x and L3/L5=y, all positive odd.",
+  "topology":"g=5 exact returning core with independent right exterior.",
+  "domain":"q,x,y at least u; v at least u+6; a even or b at least one.",
+  "ports":"Exact L4 and L3 designated indices, returned H4 skew and exterior ray.",
+  "resources":"Both exact inventories and disjoint two-half conversion slots.",
+  "output":"Independent g5 allocation in the stated balanced domain.",
+  "exclusion":"No inference for unbalanced demands or an unavailable mixed block.",
+  "dependencies":["K-D259-SMALL-RETURN-SKEW","K-D262-FOUR-SHIFT-BLOCK"],"compatibility":[],
+  "primary":["research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md::## Balanced-pair cancellation"],
+  "disposition":["research/FINDINGS.md::## D263 balanced paired increments at fixed reserve"],
+  "navigation":[],"supersedes":[]
+}
+```
+
+## D263 large-left physical supply and narrower finite reduction
+
+**Pending Director review.** Actual left quota at least seven at (2,21), or at least twenty-one at (4,19), suffices with independently arbitrary odd flanks and admitted D236 restorations. Exact dense H2 assignments and common-seven or balanced selections remove the unbounded L1 branch. The remaining finite sufficient width is 703, driven by the unchanged small-right exterior branch. [Proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md) · [Handoff](../handoffs/CODEX-20261129-d263-balanced-pair.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D263-LARGE-LEFT-REDUCTION","investigations":["D263"],
+  "kind":"reduction","status":"pending",
+  "title":"Large-left physical supply eliminates unbounded L1",
+  "aliases":["width703","two-left quota seven","four-left quota twenty-one","dense maximum 11 or 13"],
+  "mechanism":"Adaptive actual-name selection with D260 bank, common-seven, balanced cancellations, and dense high-hole escape.",
+  "input":"Registered odd h*=13 named topology with exact same-side capacities and arbitrary odd flanks.",
+  "topology":"(2,21) and (4,19) large-left kernels, then D261 selector on their complement.",
+  "domain":"Left at least seven or twenty-one respectively; remaining sufficient numerical width 703.",
+  "ports":"Exact actual returning indices and independent D244 cap.",
+  "resources":"Exact packet and cap names, threshold counts and D261 exterior transport.",
+  "output":"Named positivity on the large-left domains and a narrower sufficient finite obligation.",
+  "exclusion":"Remaining representative positivity and dense D256 cap duties stay open.",
+  "dependencies":["K-D263-BALANCED-PAIR-CANCELLATION","K-D260-GUARDED-H13-PHYSICAL","K-D261-EXCEPTIONAL-FINITE-BASIS","K-D262-COMMON-SEVEN-SUPPLY","D236","D244"],"compatibility":[],
+  "primary":["research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md::## Large-left selection at (2,21)","research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md::## Large-left selection at (4,19)","research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md::## Finite basis and literal reconstruction"],
+  "disposition":["research/FINDINGS.md::## D263 large-left physical supply and narrower finite reduction"],
+  "navigation":["handoffs/CODEX-20261129-d263-balanced-pair.md"],"supersedes":[]
 }
 ```

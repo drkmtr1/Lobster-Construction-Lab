@@ -1390,3 +1390,11 @@ Accepted exact D261 at `d7c6e9c1439bfbde6b8d6819b558e20a0424d79e`, separately pu
 ## D262 common-seven gate closed symbolically
 
 All seven registered normalized systems have explicit hand allocations before any scientific discovery. Retain their exact identities, both new rays, the stronger alternate t=3 ray, balanced four-slot growth and named reconstruction. Use fixed-only preflight and evidence lifecycle controls. No solver, finite registry campaign, science release or rerun. The three repair reserves and one science-rerun allowance are confined to the original bounded authority. [Proof](D262_COMMON_SEVEN_CORE.md) · [Supplier comparison](../evidence/validation/D262_COMMON_SEVEN/DISCUSSION.md).
+
+## D262 Director acceptance
+
+Accepted D262 at `dfdeea8c6f123e85037a0f5bea10d45427c917cc` and recorded separately at `91031c48a5346061a2768e40b8bf542925d7faf9`. Independent Director byte verification covered eight critical entries; receiving intake checked full custody. [Acceptance](../evidence/validation/D263_BALANCED_PAIR/D262_ACCEPTANCE.md).
+
+## D263 physical selector and fixed-only closeout
+
+Use the balanced shared gap and exact dense H2 alternatives, preserving the common-seven and packet selections and their actual names. Adopt the proved sharper sufficient 7/21 thresholds in this pending result and keep width 703 and unsupplied positivity separate. The full-support H2=27 port assignment was independently corrected and refrozen before the first labeling, with all original graph identities unchanged. The single fixed run uses the exact archived and constructive packet/cap components, three registered but unused repair reserves, and no search or historical replay. [Proof](D263_BALANCED_PAIR_AND_LARGE_LEFT.md) · [Handoff](../handoffs/CODEX-20261129-d263-balanced-pair.md).

@@ -12430,6 +12430,47 @@
         "start": 13
       }
     ],
+    "handoffs/CODEX-20261129-d263-balanced-pair.md": [
+      {
+        "end": 6,
+        "heading": "D263 Director handoff — large-left supply and width 703",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D236",
+          "D256",
+          "D260",
+          "D261",
+          "H2",
+          "L1"
+        ],
+        "start": 1
+      },
+      {
+        "end": 12,
+        "heading": "Fixed verification",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "H2",
+          "P3"
+        ],
+        "start": 7
+      },
+      {
+        "end": 20,
+        "heading": "Exact custody",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D262"
+        ],
+        "start": 13
+      }
+    ],
     "handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md": [
       {
         "end": 6,
@@ -19976,6 +20017,129 @@
         "start": 58
       }
     ],
+    "research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md": [
+      {
+        "end": 4,
+        "heading": "D263 — Balanced-pair cancellation and bounded left magnitude",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D261",
+          "L1"
+        ],
+        "start": 1
+      },
+      {
+        "end": 18,
+        "heading": "Balanced-pair cancellation",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D259",
+          "D260",
+          "D262",
+          "H2",
+          "H3",
+          "H4",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ],
+        "start": 5
+      },
+      {
+        "end": 26,
+        "heading": "Large-left selection at (2,21)",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D236",
+          "D257",
+          "D260",
+          "D262",
+          "H2",
+          "H3",
+          "H4",
+          "L1",
+          "L2",
+          "L3",
+          "L5",
+          "L6"
+        ],
+        "start": 19
+      },
+      {
+        "end": 36,
+        "heading": "Dense complements",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D236",
+          "D244",
+          "D260",
+          "H2",
+          "H3",
+          "H4",
+          "L1",
+          "L2",
+          "L3",
+          "L5",
+          "L6"
+        ],
+        "start": 27
+      },
+      {
+        "end": 42,
+        "heading": "Large-left selection at (4,19)",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D236",
+          "D244",
+          "D260",
+          "D262",
+          "H2",
+          "H3",
+          "H4",
+          "L1",
+          "L2",
+          "L3",
+          "P1"
+        ],
+        "start": 37
+      },
+      {
+        "end": 49,
+        "heading": "Finite basis and literal reconstruction",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D236",
+          "D241",
+          "D244",
+          "D256",
+          "D259",
+          "D260",
+          "D261",
+          "D262",
+          "L1",
+          "L3",
+          "L4",
+          "L7",
+          "L8"
+        ],
+        "start": 43
+      }
+    ],
     "research/DECISIONS.md": [
       {
         "end": 6,
@@ -24504,13 +24668,35 @@
         "start": 1386
       },
       {
-        "end": 1392,
+        "end": 1393,
         "heading": "D262 common-seven gate closed symbolically",
         "identifiers": [
           "D262"
         ],
         "mentions": [],
         "start": 1390
+      },
+      {
+        "end": 1397,
+        "heading": "D262 Director acceptance",
+        "identifiers": [
+          "D262"
+        ],
+        "mentions": [
+          "D263"
+        ],
+        "start": 1394
+      },
+      {
+        "end": 1400,
+        "heading": "D263 physical selector and fixed-only closeout",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "H2"
+        ],
+        "start": 1398
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -26793,13 +26979,22 @@
         "start": 1368
       },
       {
-        "end": 1374,
+        "end": 1375,
         "heading": "D262 exceptional-ray formula limits",
         "identifiers": [
           "D262"
         ],
         "mentions": [],
         "start": 1372
+      },
+      {
+        "end": 1378,
+        "heading": "D263 exact balanced packing boundaries",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [],
+        "start": 1376
       }
     ],
     "research/FINDINGS.md": [
@@ -30662,13 +30857,14 @@
         "start": 3201
       },
       {
-        "end": 3252,
+        "end": 3254,
         "heading": "D262 explicit exceptional rays",
         "identifiers": [
           "D262"
         ],
         "mentions": [
           "D261",
+          "D263",
           "L1",
           "L3",
           "L4"
@@ -30676,7 +30872,7 @@
         "start": 3228
       },
       {
-        "end": 3277,
+        "end": 3281,
         "heading": "D262 balanced four-shift augmentation",
         "identifiers": [
           "D262"
@@ -30684,6 +30880,7 @@
         "mentions": [
           "D259",
           "D261",
+          "D263",
           "H2",
           "H3",
           "H4",
@@ -30692,24 +30889,25 @@
           "L5",
           "L6"
         ],
-        "start": 3253
+        "start": 3255
       },
       {
-        "end": 3302,
+        "end": 3308,
         "heading": "D262 seven literal finite certificates",
         "identifiers": [
           "D262"
         ],
         "mentions": [
           "D261",
+          "D263",
           "L1",
           "L3",
           "L4"
         ],
-        "start": 3278
+        "start": 3282
       },
       {
-        "end": 3326,
+        "end": 3335,
         "heading": "D262 complete independent common-seven supply",
         "identifiers": [
           "D262"
@@ -30719,11 +30917,52 @@
           "D244",
           "D259",
           "D261",
+          "D263",
           "L1",
           "L4",
           "L8"
         ],
-        "start": 3303
+        "start": 3309
+      },
+      {
+        "end": 3360,
+        "heading": "D263 balanced paired increments at fixed reserve",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D259",
+          "D262",
+          "H2",
+          "H3",
+          "H4",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6"
+        ],
+        "start": 3336
+      },
+      {
+        "end": 3384,
+        "heading": "D263 large-left physical supply and narrower finite reduction",
+        "identifiers": [
+          "D263"
+        ],
+        "mentions": [
+          "D236",
+          "D244",
+          "D256",
+          "D260",
+          "D261",
+          "D262",
+          "H13",
+          "H2",
+          "L1"
+        ],
+        "start": 3361
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -42472,7 +42711,7 @@
         "start": 1529
       },
       {
-        "end": 1579,
+        "end": 1581,
         "heading": "D261 residual finite positivity or physical bypass",
         "identifiers": [
           "D261"
@@ -42481,7 +42720,9 @@
           "D256",
           "D260",
           "D262",
-          "H13"
+          "D263",
+          "H13",
+          "L1"
         ],
         "start": 1554
       }
@@ -46840,6 +47081,11 @@
       "sha256_lf": "3ec6ca363b10799fcb435928cce73803f7d0bbd42e54fb6b6771825d51bc4700",
       "utf8_lf_bytes": 4800
     },
+    "handoffs/CODEX-20261129-d263-balanced-pair.md": {
+      "entries": 3,
+      "sha256_lf": "149497e712377f787b18f613bc53014718a5128ae151fb376b83b16ae0f11f23",
+      "utf8_lf_bytes": 4718
+    },
     "handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md": {
       "entries": 4,
       "sha256_lf": "6a0ca85b9949d04fd770f9b79afb79603c6ea08264233db2d1fa501bf0beda14",
@@ -47395,10 +47641,15 @@
       "sha256_lf": "be91954426e1980c01dd9b76ee074a8c3b93fab1b06be30f5af5641a51a3c328",
       "utf8_lf_bytes": 10233
     },
+    "research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md": {
+      "entries": 6,
+      "sha256_lf": "d6f3e562cd5d58db4c2c9ebb811aebadda54681a9f2f88e354881aea2a004115",
+      "utf8_lf_bytes": 13367
+    },
     "research/DECISIONS.md": {
-      "entries": 395,
-      "sha256_lf": "9fcdd1c8583d351698be622a03d42376eb05d13a5af7e8e4fcbd0b79c3cff72e",
-      "utf8_lf_bytes": 333288
+      "entries": 397,
+      "sha256_lf": "e9dc4811faa894f5f008a0fa8e5a0136f999a7b4c3e4b9b57d74256d74216955",
+      "utf8_lf_bytes": 334381
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -47406,14 +47657,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 203,
-      "sha256_lf": "70caf7675bc667063199a86dee9aa99282a3b9615103f8a3b47e805aa1384085",
-      "utf8_lf_bytes": 156296
+      "entries": 204,
+      "sha256_lf": "1ecea0407ffea76cb213ffd4495edd5b471da177364d080daea73513b02a957e",
+      "utf8_lf_bytes": 156665
     },
     "research/FINDINGS.md": {
-      "entries": 314,
-      "sha256_lf": "41b6c7aa061ae894500058bd1f81c05fff320557b34758bcd5b74897587d25fa",
-      "utf8_lf_bytes": 368041
+      "entries": 316,
+      "sha256_lf": "4b8990c4e6fb31a890f83e7a708bb099927d75ac77e13c4dc1b333dbe648cb43",
+      "utf8_lf_bytes": 373040
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -48017,8 +48268,8 @@
     },
     "research/PROOF_OBLIGATIONS.md": {
       "entries": 194,
-      "sha256_lf": "21f7c071d6c17f55f1dc055d13e930b84b2eb283cc6c5d6bb6dbff3210963570",
-      "utf8_lf_bytes": 197933
+      "sha256_lf": "69c5b46c3155f55a8fba83853a3b26b1f426604629718f4539dbe337739e77b8",
+      "utf8_lf_bytes": 198249
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,
