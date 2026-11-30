@@ -3389,11 +3389,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D264 weighted exterior stabilization
 
+**Director disposition — ACCEPTED** in the exact D264 scope. [Separate acceptance](../evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
+
 **Pending Director review.** An exactly feasible dominant-L4 tail pattern transports to every N≥ceil(S/2)+K/2+3. A margin of six gives a constructible local exterior mark. The sufficient representative widths are 329 generally and 257 in the bounded-right branch, or 335 and 263 with the stronger marked-tail guarantee. Remaining representative positivity is open. [Proof](D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D264-WEIGHTED-EXTERIOR","investigations":["D264"],"kind":"reduction","status":"pending",
+  "schema":1,"id":"K-D264-WEIGHTED-EXTERIOR","investigations":["D264"],"kind":"reduction","status":"accepted",
   "title":"Weighted stabilization of an exterior-dominant g5 pattern",
   "aliases":["width 329","width 335 marked tail","signed paths and cycles","weighted exception compression"],
   "mechanism":"Pack signed fixed and free cycles in the center and bound the anchored path by half its constant weight.",
@@ -3406,18 +3408,20 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No assertion of unsolved representative positivity or analogous bound for other dominant hosts.",
   "dependencies":["K-D261-EXCEPTIONAL-FINITE-BASIS","K-D263-LARGE-LEFT-REDUCTION"],"compatibility":[],
   "primary":["research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## Weighted exterior stabilization","research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## A marked tail and exact local pump"],
-  "disposition":["research/FINDINGS.md::## D264 weighted exterior stabilization"],
+  "disposition":["research/FINDINGS.md::## D264 weighted exterior stabilization","research/DECISIONS.md::## D264 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d264-small-right.md"],"supersedes":[]
 }
 ```
 
 ## D264 local exterior pump
 
+**Director disposition — ACCEPTED** in the exact D264 scope. [Separate acceptance](../evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
+
 **Pending Director review.** The genuine reflected Σ−1 cut admits repeated L4-only +2 growth while preserving all old physical terminal indices. A literal common-five seven control uses it in place of the global skew. [Proof](D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D264-LOCAL-EXTERIOR-PUMP","investigations":["D264"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D264-LOCAL-EXTERIOR-PUMP","investigations":["D264"],"kind":"extension-supplier","status":"accepted",
   "title":"Local reflected exterior pump without global skew",
   "aliases":["Sigma minus one","pending output mark","independent t plus two"],
   "mechanism":"Retain earlier inputs and claimed outputs, translate the entire suffix and add two L4 rows.",
@@ -3430,18 +3434,20 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"A missing sufficient mark does not exclude unrestricted S2 supply.",
   "dependencies":["D236","K-D259-SMALL-RETURN-SKEW"],"compatibility":[],
   "primary":["research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## A marked tail and exact local pump"],
-  "disposition":["research/FINDINGS.md::## D264 local exterior pump"],
+  "disposition":["research/FINDINGS.md::## D264 local exterior pump","research/DECISIONS.md::## D264 Director acceptance"],
   "navigation":["evidence/validation/D264_SMALL_RIGHT/fixed-001/arithmetic.json"],"supersedes":[]
 }
 ```
 
 ## D264 independent small-right common-five supplier
 
+**Director disposition — ACCEPTED** in the exact D264 scope. [Separate acceptance](../evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
+
 **Pending Director review.** The three literal skew seeds, width-six/seven selective blocks, width-ten repeatable common rise and G8 transfer supply all 28 registered keys, and every positive odd common quota, with binary right singles and arbitrary exterior. The small-right physical selector at (18,5) or (20,3) composes with exact D236 and D244 and admits independently arbitrary flanks. The hard frozen originals also have a retained size-seven bypass. [Proof](D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D264-COMMON-FIVE-SUPPLY","investigations":["D264"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D264-COMMON-FIVE-SUPPLY","investigations":["D264"],"kind":"standalone-supplier","status":"accepted",
   "title":"Common-five independent returning core with binary right singles",
   "aliases":["small right","binary right multiset","closed prefix","28 keys","common-five plus four"],
   "mechanism":"Literal skew operands, H4 exchange, closed reflected permutation blocks and exterior-neutral G8 lift.",
@@ -3454,7 +3460,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No coverage assertion for a required arbitrary orientation or general heterogeneous h*=13 positivity.",
   "dependencies":["K-D259-SMALL-RETURN-SKEW","D260","D236","D244"],"compatibility":[],
   "primary":["research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## Independent common-five supply at every odd level","research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md::## Physical use"],
-  "disposition":["research/FINDINGS.md::## D264 independent small-right common-five supplier"],
+  "disposition":["research/FINDINGS.md::## D264 independent small-right common-five supplier","research/DECISIONS.md::## D264 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d264-small-right.md"],"supersedes":[]
+}
+```
+
+## D265 adjacent-five arbitrary-right supplier
+
+**Pending Director review.** Every common odd quota and every mixed adjacent-five base u≡1 mod 4 admits independent arbitrary positive odd right demands and exterior. Four exact shared H4 skew seeds, closed blocks, and a terminal width-six completion handle all 32 registered keys and the u=9 lift. [Proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","investigations":["D265"],"kind":"standalone-supplier","status":"pending",
+  "title":"Adjacent-five returning core with unrestricted right singles",
+  "aliases":["arbitrary right-singleton extension","mixed five seeds","terminal width-six 333","closed-prefix plus four"],
+  "mechanism":"Shared H4 reservoir with distinct positive shift conversions, closed projected lifts and terminal binary completion.",
+  "input":"Five common-role positive odd quotas at one level or selected counts at u and u+2.",
+  "topology":"g5 exact S2 core with three independent right singleton demands and independent exterior.",
+  "domain":"All positive odd common quotas. Mixed bases u≡1 mod 4, with free assignments among the five roles.",
+  "ports":"L1,L2,H2,L3,H3 in the supplied orientation; H4,L5,L6 independently odd; L4 exterior; both anchors.",
+  "resources":"Two raw permutations, H4 shared cut before growth and exact terminal index sets.",
+  "output":"Exact S2 source ready for the independent D259 return; all 32 base keys and u=9 lifts.",
+  "exclusion":"No arbitrary prescribed orientation or mixed base u≡3 mod 4 is asserted. The terminal 333 block need not keep a skew.",
+  "dependencies":["K-D264-COMMON-FIVE-SUPPLY","K-D259-SMALL-RETURN-SKEW","D260"],"compatibility":[],
+  "primary":["research/D265_ADJACENT_FIVE_SMALL_RIGHT.md::## Exact right-singleton continuation","research/D265_ADJACENT_FIVE_SMALL_RIGHT.md::## Unit-right mixed-five literals and adjacent lift"],
+  "disposition":["research/FINDINGS.md::## D265 adjacent-five arbitrary-right supplier"],
+  "navigation":["handoffs/CODEX-20261129-d265-adjacent-five.md"],"supersedes":[]
+}
+```
+
+## D265 complete small-right physical supply
+
+**Pending Director review.** Every registered arbitrary-positive-odd profile at (18,5) and (20,3) is supplied, with independent odd flanks, both named designations and literal reversal. The quota-u single and two same-side common-pair multiplicity criterion is sufficient more generally. [Proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D265-COMPLETE-SMALL-RIGHT-PHYSICAL","investigations":["D265"],"kind":"standalone-supplier","status":"pending",
+  "title":"Complete registered small-right odd physical supply",
+  "aliases":["eighteen left five right","twenty left three right","packet before singles","common-five multiplicity criterion"],
+  "mechanism":"D260 large-bank split or five names in one four-bin left alphabet; packet selected before right singles.",
+  "input":"Registered odd h*=13 profile on the two small-right splits, or a common-five actual name selection at any split.",
+  "topology":"Named h*=13 kernel and admitted greater D236 restorations.",
+  "domain":"All odd quotas in (18,5),(20,3); conditional common-five other splits.",
+  "ports":"Actual pairs, both L7/L8 replacements, independent cap and both original flanks.",
+  "resources":"Capped homogeneous binary pairs or a sorted same-side nonbinary packet; D244 cap from the residual names.",
+  "output":"Complete physical supply in scope, exact original and reversal, with both independent flanks.",
+  "exclusion":"No universal heterogeneous claim at other splits, and no change to historical dense cap obligations.",
+  "dependencies":["K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","K-D260-GUARDED-H13-PHYSICAL","D236","D244"],"compatibility":[],
+  "primary":["research/D265_ADJACENT_FIVE_SMALL_RIGHT.md::## Complete physical selector and reconstruction"],
+  "disposition":["research/FINDINGS.md::## D265 complete small-right physical supply"],
+  "navigation":["handoffs/CODEX-20261129-d265-adjacent-five.md"],"supersedes":[]
 }
 ```

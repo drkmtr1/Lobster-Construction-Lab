@@ -1406,3 +1406,11 @@ Accepted at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separately synchronized 
 ## D264 scoped registration and fixed-only closeout
 
 The independent skew rays, closed blocks and G8 transfer solve all eight hard keys and then the entire 28-key menu symbolically. The exact-domain allocation design was considered and left unreleased. No science worker, negative traversal or expansion was needed. The fixed roster includes four controls beyond the 28 registered keys. One exercises a local mark and pump without imposing it on the other suppliers. Use adaptive binary right-single selection when two right packet names must remain homogeneous. Preserve the corrected premise and all previous limitations. [Registration](../evidence/validation/D264_SMALL_RIGHT/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d264-small-right.md).
+
+## D264 Director acceptance
+
+Accepted at `d474b3c7e2524bcf0337dcf4f53cff83a3cfab08` and synchronized separately at `ccc4797492c52df6f52ac70cc32a15148091b77e`. Receiving intake verified all 49 manifest entries and their custody without replaying fixed or native execution. [Acceptance](../evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
+
+## D265 shared choices and fixed-only closeout
+
+Four explicit mixed-five unit-right seeds suffice. Apply the larger odd right demands through the shared reservoir, but in the binary 333 case finish exterior growth first and use the exact terminal width-six block. Keep the terminal block separate from a skew-preserving supplier. Complete the whole small-right selector using packet-before-singles. All hard and remaining base keys closed symbolically, so no science qualification or release occurred. One wrapper-only repair corrected false outer failure after expected stale child rejection, with the first attempt retained and an independent refreeze. [Registration](../evidence/validation/D265_ADJACENT_FIVE/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d265-adjacent-five.md).

@@ -1,0 +1,22 @@
+{
+  "parser_fixture": "1 | ForEach-Object {$_ .ToString()}",
+  "corrected_parser_pass": true,
+  "attempt": "fixed-adverse-stale-002",
+  "stale_exit": 1,
+  "wall_seconds": 0.5592314,
+  "trace": [
+    "Traceback (most recent call last):",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d265_adjacent_five\\fixed.py\", line 216, in <module>",
+    "    main()",
+    "    ~~~~^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d265_adjacent_five\\fixed.py\", line 174, in main",
+    "    frozen,_,_ = meter.read(OUT/\"FREEZE.json\",sys.argv[2])",
+    "                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read",
+    "    require(expected is None or digest == expected, f\"source identity: {path}\")",
+    "    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require",
+    "    raise ValueError(explanation)",
+    "ValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D265_ADJACENT_FIVE\\FREEZE.json"
+  ]
+}

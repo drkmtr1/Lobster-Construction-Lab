@@ -1380,3 +1380,7 @@ An odd number of opposite ±2 requests with no ±1 requests cannot use the mixed
 ## D264 fixed right-reservation limitation
 
 At (18,5), a fixed choice of three right singles can leave a mixed binary right pair. If the thirteen left residual names have binary counts 6 and 7, each level then supplies only three homogeneous pairs. The homogeneous four-pair fallback requires adapting the actual names: with all five rights binary, first set aside an equal pair, then use the remaining supplied multiset as singles. This failure of a fixed placement supplies no physical exclusion. [D264 physical selection](D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md#physical-use).
+
+## D265 closed-prefix and terminal-cut restrictions
+
+The F11 mixed seed has a valid shared skew but its outer three columns cross into the middle, so it cannot directly accept the closed-prefix lift. The e=1 supplier at u≥5 uses a different, closed common seed and a single L3 identity column. The width-six terminal 333 completion is used only after finishing the exterior; its exact rows need not renew a skew. These are scoped interface limits with positive alternate suppliers. [Proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).

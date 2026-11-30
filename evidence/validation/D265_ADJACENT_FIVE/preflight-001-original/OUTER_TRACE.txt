@@ -1,0 +1,8 @@
+Historical parsing error reproduced and stale admission rejected
+Exception:
+Line |
+   4 |  if($LASTEXITCODE){throw 'stale fixture'}
+     |                    ~~~~~~~~~~~~~~~~~~~~~
+     | stale fixture
+
+Outer exit 1. This is the text rendering of the failing outer shell call. The original emitted JSON is retained separately.

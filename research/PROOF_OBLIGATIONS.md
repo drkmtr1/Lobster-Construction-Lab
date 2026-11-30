@@ -1583,3 +1583,7 @@ The former unbounded compulsory problem is reduced to the explicit finite suffic
 ## D264 narrowed exterior basis and common-five disposition
 
 The 28 registered common-five keys and all larger odd common values are symbolically supplied, including the actual small-right selector and admitted returning packets. The D263 residual exterior basis now has sufficient width at most 329, or 335 for the optional marked-tail representation. The maximum for the bounded-right exterior branch is 257, or 263 for that marked representation. These bounds give a finite sufficiency statement only. General heterogeneous representative positivity and alternative physical coverage outside the supplied menus remain open. D256's incomplete placements and thirteen dense standalone obligations are unchanged. [D264 proof](D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md).
+
+## D265 small-right physical obligation discharged
+
+All registered arbitrary-positive-odd profiles at (18,5) and (20,3) now have exact compatible supply, independent flanks and admitted restoration. The equal-core criterion is a separate conditional domain at all other registered splits. General heterogeneous coverage outside the union of proved domains remains open, including other finite representative cases. D256's historical incomplete placements and thirteen standalone obligations retain their scope. [D265 proof](D265_ADJACENT_FIVE_SMALL_RIGHT.md).

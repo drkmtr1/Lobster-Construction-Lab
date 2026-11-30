@@ -1,0 +1,10 @@
+# D265 scoped discovery and overlap
+
+The principal question was registered arbitrary-odd supply at the two small-right splits. The numerical question was an independently supplied adjacent-five core and 32 exact keys. The relevant retained mechanisms were shared H4 exchange, D260's closed prefix and large bank, D264's arbitrary common magnitude, its local mark, D259's width-four first return, D236's exact adjacent packet selection and D244's arbitrary-odd terminal cap.
+
+- The four literal small mixed seeds and D264's common seeds provide independent skew, while D259's high gap and an exact six-row terminal block covers all right values. The optional FREE4 block is separately verified. No fixed high-row orientation or raw skew was imposed beyond the needs of the actual supplier.
+- D243, D250 and D256–D258 supply overlapping adjacent, two-level or compatible cap cases under their existing premises. D264 covered selected common-five small-right profiles with binary rights. D260 already covers the large-bank selector. D265 closes the remaining physical lists in the two splits rather than requiring every numerical orientation.
+- The hard left list in the packet can force one bin in the proposed selector. This does not prove that another architecture would fail. The compatible named fixed roster exercises all eight hard keys and a forced optional right packet pair for its reserved five names. Keeping the first D259 exterior designation and D244 cap identity permits arbitrary actual flanks.
+- After the eight hard keys were supplied symbolically, the same exact seeds and lifts resolved the 24 remaining base keys. The width-ten lift provides the prospective u=9 cases, so no fallback or additional system was released. No search, census, exhaustion or infeasibility is claimed.
+
+Sources were taken from the actual LCL primary arguments and pinned accepted scopes. No upstream experiments or policy change occurred. D256 and all other incomplete or restricted historical evidence retains its former meaning.
