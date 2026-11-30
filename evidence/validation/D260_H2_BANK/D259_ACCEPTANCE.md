@@ -1,0 +1,5 @@
+# D259 Director acceptance
+
+The Director accepts D259 at `fddc38226a41426f970347b939b2392755ea4ff6` within its exact sufficient domain. Direct review reconstructed 28 named labelings, 56 spectra, 5,408 endpoint differences, all six numerical stages, 226 returning rows, 204 cap rows, 60 designated entries and 78 final exterior indices. All 14 artifact lengths and hashes matched, as did manifest SHA-256 `04f7f8a5e87042606acd7798beda28ceb9e1eb9ad661196ba4574c15c6f18709`, published ancestry and both upstream main pins. Local runtime and comprehensive inherited-index custody remain reported.
+
+Receiving intake verified the local artifact bytes and Git blob identities, twelve executed source hashes, clean sole LCL checkout and published main, both published upstream pins, baseline annotated tag and peel, and the protected checker. D259 ran no discovery. Both D256 incomplete placements and thirteen dense standalone obligations remain in their historical scopes. D260 is authorized for symbolic work and fixed verification only under Director v22, Owner-adopted rev1 and reliability v17.
