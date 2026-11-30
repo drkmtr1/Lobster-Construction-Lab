@@ -1,0 +1,40 @@
+{
+  "receipt": "runs/d256-cap-qualification-001-admission.json",
+  "receipt_sha256": "4292ced650a24150d3e70896c9198f7512fb42ef6043451469d758630dfd2045",
+  "observer_argv": [
+    "-I",
+    "-S",
+    "-B",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d256_size_seven_cap\\observe.py\"",
+    "\"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d256-cap-qualification-001-admission.json\"",
+    "4292ced650a24150d3e70896c9198f7512fb42ef6043451469d758630dfd2045",
+    "337360906"
+  ],
+  "start_utc": "2026-11-30T00:52:33.0689464+00:00",
+  "end_utc": "2026-11-30T00:52:34.6473344+00:00",
+  "start_tick": 337298906,
+  "absolute_stop_tick": 337360906,
+  "hard_deadline_tick": 337363906,
+  "foreground_seconds": 1.562,
+  "observer_signaled": true,
+  "observer_cpu_seconds": 0.28125,
+  "observer_exit": 0,
+  "outer_monitor_cpu_seconds": 1.359375,
+  "combined_cpu_seconds": 2.203125,
+  "member_accounting_basis": "TERMINAL_JOB",
+  "members": {
+    "suspended": {
+      "pid": 34372,
+      "signaled": true,
+      "cpu_seconds": 0.03125
+    },
+    "worker": {
+      "pid": 22656,
+      "signaled": true,
+      "cpu_seconds": 0.53125
+    }
+  },
+  "status": "NATURAL",
+  "error": null,
+  "observer_report_sha256": "5188c60e9d109093a5c89f45ea07e2bf3c6a64815391550d954037fe448ceb01"
+}
