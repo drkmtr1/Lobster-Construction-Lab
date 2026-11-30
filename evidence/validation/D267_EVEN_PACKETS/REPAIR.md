@@ -1,0 +1,7 @@
+# D267 fixed admission repair
+
+The initial fixed admission stopped before any algebra, graph labeling or checker use. The archived inventory was supplied to the native lock helper as a relative path, while the helper compares the Windows final opened path to the literal pinned absolute path. The trace and first freeze remain immutable. The root-cause sweep found the same relative-path construction for all 48 archived primary/audit inputs, so all 49 paths now join the pinned lexical repository root before the unchanged native comparison. Original-output and source lock paths were already rooted. No resolver was added that could disguise a reparse alias.
+
+The independent implementation reviewer checked the fix against the helper, the first failure and the exact final fixed source. The fresh freeze confirms the same prelabel originals and all graph identities. The direct reproducer is the former path through native file acquisition, followed by the corrected binding in the new fixed attempt. The paired stale-digest fixture passed and preserves the intended child failure and outer successful reporting. It also exercises the historical malformed parser member syntax, reserved variable and name-prefix controls.
+
+[Initial failure](fixed-001/failure.json) · [Original freeze](FREEZE.json) · [Fresh freeze](FREEZE_002.json) · [Positive receipt](fixed-002/receipt.json) · [Stale trace](WRAPPER-fixed-adverse-001.json). The separate preliminary constant-word census stop is recorded [here](PRELIMINARY_REGISTRY_STOP.md). Neither stop released science.

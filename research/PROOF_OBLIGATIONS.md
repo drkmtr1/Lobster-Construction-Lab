@@ -1591,3 +1591,29 @@ All registered arbitrary-positive-odd profiles at (18,5) and (20,3) now have exa
 ## D266 registered arbitrary-positive-odd physical obligation discharged
 
 D266 supplies all registered odd-quota profiles at h*=13 across every split. Together with D251, D252 and D255 this discharges the four reduced odd-quota kernel obligations for D236 at h≥10. D266's 26 bypassed numerical keys and seven restricted negatives do not carry physical exclusions or open physical duties in that geometry. The earlier D256 standalone investigations, mixed parity, other geometries and smaller or unregistered cases retain their previous dispositions. [D266 theorem](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).
+
+The Director's separate D266 acceptance retires that physical obligation. Earlier standalone interface questions remain distinct. [Acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
+
+## D267 compatible mixed-parity kernels at heights 10–13
+
+Open: independently supply compatible returning cores and caps, or prove exact alternate original reconstruction under the recorded removal log, for the mixed-parity reduced profiles not covered by the supplied selectors. Include both flank parities where the compatible interface is claimed. Ordinary gracefulness of a reduced original alone does not recover the recorded packets. All-odd kernels with odd flanks are discharged by D266. D267's complete even-packet supplier is pending review and discharges the adaptive packet subproblem, not the reduced kernel. This record grants no successor authority. [Reduction and limits](D267_EVEN_RETURNING_PACKETS.md#4-name-transport-physical-selector-and-termination).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D267-COMPATIBLE-MIXED-KERNELS","investigations":["D267"],"kind":"obligation","status":"open",
+  "title":"Compatible mixed-parity reduced kernels",
+  "aliases":["mixed kernel complement","even flanks","remaining four reduced heights"],
+  "mechanism":"Find a compatible returning core and cap or supply the named original by an exact alternate reconstruction of the actual removal log.",
+  "input":"The reduced actual named profile and its independently supplied removal packets.",
+  "topology":"Four-section original with the registered side minima at h=10 through 13.",
+  "domain":"Mixed-parity complement outside the supplied deletion domains and any retained exact alternatives.",
+  "ports":"Actual named branches and terminal indices, both flank incidences, returning designations or an exact alternate interface.",
+  "resources":"Exact final vertex bijection and actual edge differences with all recorded names restored.",
+  "output":"A compatible mixed-parity kernel supplier remains required.",
+  "exclusion":"No search authority, obstruction or whole-geometry ordinary infeasibility follows.",
+  "dependencies":["K-D267-MIXED-PARITY-REDUCTION"],"compatibility":[],
+  "primary":["research/D267_EVEN_RETURNING_PACKETS.md::## 4. Name transport, physical selector and termination"],
+  "disposition":["research/PROOF_OBLIGATIONS.md::## D267 compatible mixed-parity kernels at heights 10–13"],
+  "navigation":[],"supersedes":[]
+}
+```

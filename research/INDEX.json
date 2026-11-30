@@ -12592,6 +12592,46 @@
         "start": 13
       }
     ],
+    "handoffs/CODEX-20261129-d267-even-packets.md": [
+      {
+        "end": 4,
+        "heading": "D267 Director handoff — even returning packets and mixed-parity reduction",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [],
+        "start": 1
+      },
+      {
+        "end": 14,
+        "heading": "Scope and proof",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D219",
+          "D230",
+          "D235",
+          "D236",
+          "D266",
+          "P2"
+        ],
+        "start": 5
+      },
+      {
+        "end": 25,
+        "heading": "Verification and custody",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D266",
+          "P2",
+          "P4"
+        ],
+        "start": 15
+      }
+    ],
     "handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md": [
       {
         "end": 6,
@@ -20597,6 +20637,93 @@
         "start": 57
       }
     ],
+    "research/D267_EVEN_RETURNING_PACKETS.md": [
+      {
+        "end": 4,
+        "heading": "D267 — Adaptive even returning packets and mixed-parity reduction",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [],
+        "start": 1
+      },
+      {
+        "end": 27,
+        "heading": "1. Transport and the exact reflected splice",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "F-2"
+        ],
+        "start": 5
+      },
+      {
+        "end": 37,
+        "heading": "2. Parity blocks and direct adjacent suppliers",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D230",
+          "L0",
+          "L3",
+          "L4"
+        ],
+        "start": 28
+      },
+      {
+        "end": 51,
+        "heading": "3. Wide symbolic crosswalk and magnitude lift",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D230",
+          "D235"
+        ],
+        "start": 38
+      },
+      {
+        "end": 65,
+        "heading": "4. Name transport, physical selector and termination",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D221",
+          "D230",
+          "D235",
+          "D236",
+          "D241",
+          "D266"
+        ],
+        "start": 52
+      },
+      {
+        "end": 70,
+        "heading": "5. Scope and discovery comparison",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D217",
+          "D218",
+          "D219",
+          "D222",
+          "D227",
+          "D230",
+          "D234",
+          "D235",
+          "D236",
+          "D241",
+          "D244",
+          "D259",
+          "D266"
+        ],
+        "start": 66
+      }
+    ],
     "research/DECISIONS.md": [
       {
         "end": 6,
@@ -25207,13 +25334,35 @@
         "start": 1418
       },
       {
-        "end": 1424,
+        "end": 1425,
         "heading": "D266 adaptive selection over the symbolic crosswalk",
         "identifiers": [
           "D266"
         ],
         "mentions": [],
         "start": 1422
+      },
+      {
+        "end": 1429,
+        "heading": "D266 Director acceptance",
+        "identifiers": [
+          "D266"
+        ],
+        "mentions": [
+          "D267"
+        ],
+        "start": 1426
+      },
+      {
+        "end": 1432,
+        "heading": "D267 adaptive parity splice and fixed-only gate",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "P2"
+        ],
+        "start": 1430
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -27534,7 +27683,7 @@
         "start": 1384
       },
       {
-        "end": 1390,
+        "end": 1391,
         "heading": "D266 restricted shared-skew negatives and selective mark guard",
         "identifiers": [
           "D266"
@@ -27545,6 +27694,19 @@
           "L1"
         ],
         "start": 1388
+      },
+      {
+        "end": 1414,
+        "heading": "D267 exact parity-block interface limits",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D230",
+          "D234",
+          "P2"
+        ],
+        "start": 1392
       }
     ],
     "research/FINDINGS.md": [
@@ -31609,7 +31771,7 @@
         "start": 3494
       },
       {
-        "end": 3543,
+        "end": 3545,
         "heading": "D266 exact shared L1 pump and bounded-free symbolic menu",
         "identifiers": [
           "D266",
@@ -31620,12 +31782,13 @@
           "D260",
           "D264",
           "D265",
+          "D267",
           "H4"
         ],
         "start": 3520
       },
       {
-        "end": 3566,
+        "end": 3571,
         "heading": "D266 complete registered odd physical supply in all four residues",
         "identifiers": [
           "D266"
@@ -31638,9 +31801,40 @@
           "D255",
           "D256",
           "D265",
+          "D267",
           "L1"
         ],
-        "start": 3544
+        "start": 3546
+      },
+      {
+        "end": 3595,
+        "heading": "D267 independent adaptive even returning packets",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D230",
+          "D234",
+          "D235",
+          "D259",
+          "L7",
+          "L8",
+          "P2"
+        ],
+        "start": 3572
+      },
+      {
+        "end": 3618,
+        "heading": "D267 mixed-parity structural reduction and odd-remainder supply",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D236",
+          "D241",
+          "D266"
+        ],
+        "start": 3596
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -43428,7 +43622,7 @@
         "start": 1587
       },
       {
-        "end": 1593,
+        "end": 1596,
         "heading": "D266 registered arbitrary-positive-odd physical obligation discharged",
         "identifiers": [
           "D266"
@@ -43438,9 +43632,21 @@
           "D251",
           "D252",
           "D255",
-          "D256"
+          "D256",
+          "D267"
         ],
         "start": 1591
+      },
+      {
+        "end": 1619,
+        "heading": "D267 compatible mixed-parity kernels at heights 10–13",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D266"
+        ],
+        "start": 1597
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -45062,13 +45268,24 @@
         "start": 40
       },
       {
-        "end": 46,
+        "end": 47,
         "heading": "D266 independent PowerShell audit translation",
         "identifiers": [
           "D266"
         ],
         "mentions": [],
         "start": 44
+      },
+      {
+        "end": 50,
+        "heading": "D267 native lock path identity and constant pair-symbol census",
+        "identifiers": [
+          "D267"
+        ],
+        "mentions": [
+          "D235"
+        ],
+        "start": 48
       }
     ],
     "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md": [
@@ -47836,6 +48053,11 @@
       "sha256_lf": "be8a52a5ab358593a9ab10122bc65b8b3e1e2624a87ef7aed1f0ca35473d90fc",
       "utf8_lf_bytes": 4812
     },
+    "handoffs/CODEX-20261129-d267-even-packets.md": {
+      "entries": 3,
+      "sha256_lf": "ea9e1dd63f21d40abec1e8e4b406a65c04f80e15c79745df4857977bb9e7092d",
+      "utf8_lf_bytes": 5143
+    },
     "handoffs/CODEX-20261129-lcl-context-opt-001-corrective.md": {
       "entries": 4,
       "sha256_lf": "6a0ca85b9949d04fd770f9b79afb79603c6ea08264233db2d1fa501bf0beda14",
@@ -48411,10 +48633,15 @@
       "sha256_lf": "1e4822e127ed68ae05de5327059db4c2f95630b72ba06f70b505debdf994bf4e",
       "utf8_lf_bytes": 18545
     },
+    "research/D267_EVEN_RETURNING_PACKETS.md": {
+      "entries": 6,
+      "sha256_lf": "69a6e80028a127b23f629ec4db84d5dd62460b2b51fa19ce282a2c04cf934199",
+      "utf8_lf_bytes": 20061
+    },
     "research/DECISIONS.md": {
-      "entries": 403,
-      "sha256_lf": "a3f0c1d5f27aab6743f64f515d3b1d3015572eace4ab3a93b2aca9624a93f79a",
-      "utf8_lf_bytes": 337680
+      "entries": 405,
+      "sha256_lf": "e5dc7cd39db60174cd699b9a32dcc6e0df324cb96eb63f32e2c57e1682842fc3",
+      "utf8_lf_bytes": 338860
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -48422,14 +48649,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 207,
-      "sha256_lf": "437fa1e1a67d32db67dee67a16668a191fead2a70e02a6e8fdd60c22179812bc",
-      "utf8_lf_bytes": 158295
+      "entries": 208,
+      "sha256_lf": "5301d10fe058c9c2861fb2f88d91fb02a1dc79c7e7fd5514ebf221efdd605be5",
+      "utf8_lf_bytes": 160265
     },
     "research/FINDINGS.md": {
-      "entries": 323,
-      "sha256_lf": "643c86f81c2067da7a15eb8f9afe3c922132b92cb6c462c66e3d8b2413e2e1e2",
-      "utf8_lf_bytes": 388611
+      "entries": 325,
+      "sha256_lf": "08bc25a7b0cf80aaebe18defd2cfe6dedd4cc620fb25ab55b061d2c3fe83b0f9",
+      "utf8_lf_bytes": 394039
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -49032,9 +49259,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 197,
-      "sha256_lf": "a5341514f413d2def6c1af68acdcc7dabd13c7bf72324471fe7702166d648803",
-      "utf8_lf_bytes": 200189
+      "entries": 198,
+      "sha256_lf": "428fba2c02e7e5472e2f56c080fbbea2d48705564fc79572368a122fa78de4cb",
+      "utf8_lf_bytes": 202649
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,
@@ -49172,9 +49399,9 @@
       "utf8_lf_bytes": 8636
     },
     "research/RECURRING_DEFECTS.md": {
-      "entries": 8,
-      "sha256_lf": "346b3945bb2b217f44f67748f235d8cf4cb7cda5e9b18ee34aeb9accdef4259f",
-      "utf8_lf_bytes": 15710
+      "entries": 9,
+      "sha256_lf": "cb43f1f1a50d153677c51997dba0222c7d8580e78ff4d2cd5669447fc0a5cd09",
+      "utf8_lf_bytes": 16544
     },
     "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md": {
       "entries": 6,

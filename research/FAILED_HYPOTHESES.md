@@ -1388,3 +1388,27 @@ The F11 mixed seed has a valid shared skew but its outer three columns cross int
 ## D266 restricted shared-skew negatives and selective mark guard
 
 For unit free/right/exterior, shared H4 skews fail at q=3 and the six q≥9 values in the 190-key registry. Exact proofs use lower-lane moment and resource collisions. D262 supplies these unit-right exterior demands by another route. A selective L1 mark requires eight L1 rows and at least five high rows; unit free/right quotas cannot meet the latter condition. There are no physical exclusions. [D266 proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).
+
+## D267 exact parity-block interface limits
+
+The rigid four-column block adding once to each fresh host cannot return at S2 or S−1. After the extreme-offset and zero-offset rows, the remaining two positions per lane cannot realize the required displacement of magnitude two. The odd-minus-one donor for AAAB also retains the n=5 D230 anchor collision. A repaired even P2 supplies AAAB directly. These are scoped route exclusions with no packet key left unresolved and no physical exclusion. [Proof](D267_EVEN_RETURNING_PACKETS.md#2-parity-blocks-and-direct-adjacent-suppliers).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D267-RIGID-PARITY-BLOCK-LIMIT","investigations":["D267"],"kind":"obstruction","status":"refuted",
+  "title":"Four-column unit parity block does not return at S2 or S−1",
+  "aliases":["parity insertion obstruction","rigid unit increments","paired slot displacement"],
+  "mechanism":"Extreme output occupancy and zero-shift forced rows leave no two-step displacement.",
+  "input":"Same-state reflected insertion with four columns and exactly one row per ordinary host.",
+  "topology":"Fixed returning packet splice at S2 or S−1 in the D234 uniform band.",
+  "domain":"Only the rigid returning local block at those states.",
+  "ports":"Each of the eight ordinary host tags, with earlier rows fixed and the old suffix translated.",
+  "resources":"Two full tagged input columns per coordinate and exact shifted output intervals.",
+  "output":"The stated local block is impossible; exact S0 and S1 alternatives exist.",
+  "exclusion":"No exclusion for a different transport, independent packet supply or ordinary gracefulness.",
+  "dependencies":["D234","K-D267-ADAPTIVE-EVEN-RETURN"],"compatibility":[],
+  "primary":["research/D267_EVEN_RETURNING_PACKETS.md::## 2. Parity blocks and direct adjacent suppliers"],
+  "disposition":["research/FAILED_HYPOTHESES.md::## D267 exact parity-block interface limits"],
+  "navigation":[],"supersedes":[]
+}
+```

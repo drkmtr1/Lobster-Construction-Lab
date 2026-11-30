@@ -1,0 +1,25 @@
+# D267 Director handoff — even returning packets and mixed-parity reduction
+
+**Disposition for Director review:** Complete independent adaptive even S2 packet supply. Complete named reconstruction for the stated odd-remainder families. Structural reduction of general registered positive mixed parity to compatible kernels at heights 10–13. General compatible mixed-kernel supply remains open.
+
+## Scope and proof
+
+For an actual group of eight independently positive-even branch quotas, form four whole pairs by adjacent sorting within each physical side and orient those pairs as permitted by the operand. At any compatible incoming S2 width at least nine, the supplier returns both exact S2 anchors and preserves both old named replacement terminals and every carried index. The literal S0 and S1 parity blocks add one to each fresh host; their rigid four-column forms fail at S2 and S−1 only. The adjacent AAAB corner uses the repaired even P2, bypassing the historical n=5 odd-donor anchor collision. The independent mark loops and D230 common rise lift all actual even magnitudes.
+
+The complete sufficient crosswalk has 13 adjacent and 91 wide physical words, maximum normalized half-width 22. First suppliers split 13 literal adjacent, 30 corner compositions, 37 literal-D235 splice extensions and 24 retained D235 parity lifts. No unresolved even key, allocation search, negative traversal or historical replay. Both hard named originals were supplied. The separated CCFF original overlaps D219 ordinary Domain A. The adjacent corner and all transfer conclusions retain their declared architecture.
+
+For general registered positive quotas, the actual same-side selector removes eight names at every height ≥14. It keeps the flanks and all actual names. In the low-even-capacity branch, three-category floor counts yield at least seven homogeneous odd pairs unless a nonbinary odd branch already gives an admissible D236 group. This improves the terminal bound to 10–13. Conditional restoration requires the corresponding compatible reduced interface. Unconditionally, odd flanks and complete even deletion within the exact side and total divisibility constraints leave a D266 all-odd remainder. A separate literal mixed packet clears two even names with six selected odd names, including one even on each side, under its exact grouping premise. Both results go through exact reverse restoration before the independent cap and literal reversal.
+
+[Primary proof](../research/D267_EVEN_RETURNING_PACKETS.md) · [Discovery and scope comparisons](../evidence/validation/D267_EVEN_PACKETS/DISCOVERY.md) · [Crosswalk](../evidence/validation/D267_EVEN_PACKETS/fixed-002/crosswalk.json).
+
+## Verification and custody
+
+Separate D266 acceptance was synchronized at `0fc622d582f93ab2cfd7f52bf810176bd3182265` before D267 work. Intake verified all 33 D266 artifacts and 40 frozen identities, its manifest and handoff, protected checker/AGENTS/reliability, baseline tag/peel and both upstream pins. All historical incomplete and restricted outcomes survive.
+
+Fresh fixed verification `fixed-002` checked all 104 constructive operands at incoming widths nine and eleven, including 3,224 reflected rows and 254 actual growth marks. Seven independently frozen named originals and seven literal reversals passed the unchanged protected checker. The independent named audit checked 28 spectra, 2,444 endpoint differences, 395 final rows, 419 ordinary carries and 30 designated replacements. It verified both hard cases, nonempty parity, P2/P4, mixed even removal, two returns, unequal odd flanks and exact indexed carries. The pre-admission path defect and preliminary census stop remain preserved. The fresh wrapper fixtures passed stale binding, parser, expected child exit, reserved variable and name-prefix sorting; the fixed publication fixture retained an interrupted raw candidate. The isolated one-member Job was observed; no unused native scientific branch is claimed qualified.
+
+The 34-artifact [manifest](../evidence/validation/D267_EVEN_PACKETS/MANIFEST.json) is 8,981 bytes, SHA-256 `f14628350a65384eb0170792590b35d268ec17ba1529899b4b5d2ed53e063c7f`. The manifest-bound exact proof SHA-256 is `69a6e80028a127b23f629ec4db84d5dd62460b2b51fa19ce282a2c04cf934199`. [Freeze](../evidence/validation/D267_EVEN_PACKETS/FREEZE_002.json) SHA-256 `6f1eb7bfd9a9b58c60db52b77f9204a7e7104c222bd4d5bb2a1aaa65ba9ffdc7`. [Fixed receipt](../evidence/validation/D267_EVEN_PACKETS/fixed-002/receipt.json) SHA-256 `d5ab7c22cd2217300d822f53b52e83b21fc71866ab810c01575626eb4822ea07`. [Reviews](../evidence/validation/D267_EVEN_PACKETS/REVIEWS.md) · [Repair](../evidence/validation/D267_EVEN_PACKETS/REPAIR.md) · [Accounting](../evidence/validation/D267_EVEN_PACKETS/ACCOUNTING.md).
+
+The four authoritative ledgers and capability records retain the exact split between complete adaptive even packets, unconditional odd-remainder families and open mixed kernels. The accepted arbitrary-odd physical obligation is retired; historical standalone duties remain. No successor or Project release is authorized.
+
+**Sole next action: Director review of D267.**

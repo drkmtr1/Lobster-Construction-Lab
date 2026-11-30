@@ -1422,3 +1422,11 @@ Accepted at `95a5b20a1348cbfe7109a4bdd5c5abc761e6dd0d` and separately synchroniz
 ## D266 adaptive selection over the symbolic crosswalk
 
 Keep the physical theorem separate from the sufficient width-75 register. Complete all upper-bin pair shapes independently, use exact binary mixed/unit or pure-three selectors, and reserve a right-unit common-seven core only in its proved homogeneous residual binary route. Both proposed hard originals have alternate retained bank supplies and exact new named reconstructions. The full symbolic physical argument closes the gate, so no search, fallback release or actual native science qualification is needed. [Registration](../evidence/validation/D266_BOUNDED_FREE/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d266-bounded-free.md).
+
+## D266 Director acceptance
+
+Accepted at `6f873de791e63d84d01745feb083d54e2f979ff5`, separately recorded and synchronized at `0fc622d582f93ab2cfd7f52bf810176bd3182265`. Intake verified all 33 artifacts and the 40 frozen source identities/aliases. The accepted odd physical obligation is retired while all historical restricted and incomplete dispositions survive. [Acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
+
+## D267 adaptive parity splice and fixed-only gate
+
+Use adjacent same-side quota sorting, a direct even P2 relocation for AAAB, and a complete constructive/retained-mark crosswalk for the remainder. This resolves both physical challenges and every sufficient even key, so no numerical allocation solver or unused science-path qualifier was released. The mixed reduction uses three class floor counts per eligible side and reaches heights 10–13. Pending remains pending after synchronization. The one fixed admission repair preserves original graphs, previous freeze/failure and native lock semantics. [Registration](../evidence/validation/D267_EVEN_PACKETS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261129-d267-even-packets.md).

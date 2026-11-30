@@ -1,0 +1,23 @@
+{
+  "stale_exit": 1,
+  "prefix_order_validated": true,
+  "corrected_parser": true,
+  "reserved_variable": "VariableNotWritable",
+  "trace": [
+    "Traceback (most recent call last):",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d267_even_packets\\fixed.py\", line 182, in <module>",
+    "    main()",
+    "    ~~~~^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d267_even_packets\\fixed.py\", line 150, in main",
+    "    freeze, _, _ = meter.read(FROZEN,sys.argv[2])",
+    "                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read",
+    "    require(expected is None or digest == expected, f\"source identity: {path}\")",
+    "    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require",
+    "    raise ValueError(explanation)",
+    "ValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D267_EVEN_PACKETS\\FREEZE_002.json"
+  ],
+  "parser_failure": "1 | ForEach-Object {$_ .ToString()}",
+  "attempt": "fixed-adverse-001"
+}

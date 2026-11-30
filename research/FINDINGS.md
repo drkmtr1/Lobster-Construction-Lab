@@ -3519,11 +3519,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D266 exact shared L1 pump and bounded-free symbolic menu
 
+**Director disposition — ACCEPTED** within the exact D266 scopes at `6f873de791e63d84d01745feb083d54e2f979ff5`. [Separate acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
+
 **Pending Director review.** The witnessed shared mark permits independent L1+2 growth and transports through FREE4. All 130 upper-bin keys and 27 binary-bin keys have exact shared-skew suppliers. Seven pure unit-free cells are restricted shared-skew negatives and 26 remain bypassed. [Proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D266-SELECTIVE-L1-BOUNDED-FREE","investigations":["D266"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D266-SELECTIVE-L1-BOUNDED-FREE","investigations":["D266"],"kind":"extension-supplier","status":"accepted",
   "title":"Selective L1 pump and independent bounded-free shared cores",
   "aliases":["shared H4 skew","selective L1 pump","FREE4","closed marked block","157 shared positives"],
   "mechanism":"Actual tagged frontier permutation pump, marked closed block, pure seeds, identity weight exchanges and independent projected free rise.",
@@ -3536,18 +3538,20 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"Seven scoped shared negatives and 26 bypassed cells remain distinct. No necessary physical cut or mark.",
   "dependencies":["K-D265-ADJACENT-FIVE-ARBITRARY-RIGHT","K-D264-LOCAL-EXTERIOR-PUMP","D259","D260"],"compatibility":[],
   "primary":["research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Selective L1 pump","research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Closed insertions and exact symbolic menu"],
-  "disposition":["research/FINDINGS.md::## D266 exact shared L1 pump and bounded-free symbolic menu"],
+  "disposition":["research/FINDINGS.md::## D266 exact shared L1 pump and bounded-free symbolic menu","research/DECISIONS.md::## D266 Director acceptance"],
   "navigation":["evidence/validation/D266_BOUNDED_FREE/fixed-001/CROSSWALK.json"],"supersedes":[]
 }
 ```
 
 ## D266 complete registered odd physical supply in all four residues
 
+**Director disposition — ACCEPTED** at the same checkpoint, for every registered positive-odd original at h≥10. [Separate acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
+
 **Pending Director review.** All registered positive-odd h*=13 splits have compatible S2 core/cap supply and literal named reconstruction. Together with D251, D252, D255 and D236 this supplies every h≥10 in the registered geometry. [Proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D266-COMPLETE-REGISTERED-ODD-RESIDUES","investigations":["D266"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D266-COMPLETE-REGISTERED-ODD-RESIDUES","investigations":["D266"],"kind":"standalone-supplier","status":"accepted",
   "title":"Complete registered positive-odd physical supply for h at least ten",
   "aliases":["all h*=13 splits","four reduced residues","adaptive binary bypass","named exact restoration"],
   "mechanism":"Bounded-bin same-side pair selection, exact upper-bin or binary supplier, common-seven exception, compatible D236 reverse restoration.",
@@ -3560,7 +3564,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"No general lobster theorem, no parity or smaller-geometry extension, and no change to standalone D256 dispositions.",
   "dependencies":["K-D266-SELECTIVE-L1-BOUNDED-FREE","K-D265-COMPLETE-SMALL-RIGHT-PHYSICAL","D251","D252","D255","D236"],"compatibility":[],
   "primary":["research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Adaptive physical selection, including the binary branch","research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md::## Names, restoration and all four residues"],
-  "disposition":["research/FINDINGS.md::## D266 complete registered odd physical supply in all four residues"],
+  "disposition":["research/FINDINGS.md::## D266 complete registered odd physical supply in all four residues","research/DECISIONS.md::## D266 Director acceptance"],
   "navigation":["handoffs/CODEX-20261129-d266-bounded-free.md"],"supersedes":[]
+}
+```
+
+## D267 independent adaptive even returning packets
+
+**Pending Director review.** Every selected group of eight positive-even names in four same-side slots has compatible S2 supply by adjacent sorting within each side and assigning the pairs to exact numerical offsets. The table resolves all 104 normalized physical pair words with independent magnitude lift. S0 and S1 parity blocks, a repaired P2 corner and exact wide compositions close the gate symbolically. [Proof](D267_EVEN_RETURNING_PACKETS.md) · [Crosswalk](../evidence/validation/D267_EVEN_PACKETS/fixed-002/crosswalk.json).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D267-ADAPTIVE-EVEN-RETURN","investigations":["D267"],"kind":"standalone-supplier","status":"pending",
+  "title":"Independent adaptive four-pair even returning S2 packets",
+  "aliases":["positive-even restoring packet","threshold straddling pairs","adjacent sorted even packet","empty frontier parity block","S1 parity change","P2 corner"],
+  "mechanism":"Exact reflected insertions at S0/S1, a literal P2 replacement move, marked quota loops and parity-neutral common growth.",
+  "input":"Eight positive even quotas on actual selected names, an independently supplied S2 incoming allocation for attachment, and freedom to form adjacent quota-sorted pairs within each side.",
+  "topology":"Four complete same-side pairs in a size-four returning packet with two actual replaced and two fresh designated terminals.",
+  "domain":"All independently positive even selected quotas in the stated adaptive geometry, incoming F at least nine.",
+  "ports":"Incoming exact S2 anchors, their inherited L7/L8 identities, both fresh S2 anchors, two complete raw alphabets.",
+  "resources":"104 clamped pair words, exact permutations and checked offset marks at every clamped six. D230 common +2 restores minima.",
+  "output":"Independent returning S2 allocation with exact names and arbitrary even magnitudes.",
+  "exclusion":"Arbitrary forced pairings and universal mixed-parity cores or caps are separate. No ordinary novelty asserted.",
+  "dependencies":["D230","D234","D235","D259"],"compatibility":[],
+  "primary":["research/D267_EVEN_RETURNING_PACKETS.md::## 1. Transport and the exact reflected splice","research/D267_EVEN_RETURNING_PACKETS.md::## 3. Wide symbolic crosswalk and magnitude lift"],
+  "disposition":["research/FINDINGS.md::## D267 independent adaptive even returning packets"],
+  "navigation":["handoffs/CODEX-20261129-d267-even-packets.md"],"supersedes":[]
+}
+```
+
+## D267 mixed-parity structural reduction and odd-remainder supply
+
+**Pending Director review.** At h≥14 the capped parity and binary homogeneous pair counts give an admissible removable packet. Every reduction stops at a compatible-kernel obligation of height 10–13. Independently, every registered odd-flank original with even counts separately even, total divisible by eight and registered odd remainder is supplied. One exact selectable mixed packet with two even names and six odd names gives an additional named domain. [Proof](D267_EVEN_RETURNING_PACKETS.md#4-name-transport-physical-selector-and-termination).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D267-MIXED-PARITY-REDUCTION","investigations":["D267"],"kind":"reduction","status":"pending",
+  "title":"Mixed parity reduction to compatible kernels at heights ten through thirteen",
+  "aliases":["bounded mixed multiplicity","parity floor count","four pair deletion","odd remainder supply","odd flank even removal"],
+  "mechanism":"Capped pair counts split by parity and odd homogeneous levels, followed by exact reverse restoration before the independent cap.",
+  "input":"Registered four-section original at h>=10 with arbitrary positive quotas and the exact side minima.",
+  "topology":"Even left, odd right, two physical flank branches, matched named restoration.",
+  "domain":"Structural reduction for all positive quota parities. Unconditional when compatible all-odd remainder and odd-flank deletion predicates hold.",
+  "ports":"Actual same-side pairs and all terminal indices, exact returning core and independent compatible cap.",
+  "resources":"Both side capacities, each recorded group independently supplied, same original flanks retained.",
+  "output":"Four reduced kernel heights; named original and reversal when a compatible kernel is supplied.",
+  "exclusion":"No assertion of universal compatible mixed kernel supply, even flank completion or ordinary gracefulness outside the represented domains.",
+  "dependencies":["K-D267-ADAPTIVE-EVEN-RETURN","K-D266-COMPLETE-REGISTERED-ODD-RESIDUES","D236","D241"],"compatibility":[],
+  "primary":["research/D267_EVEN_RETURNING_PACKETS.md::## 4. Name transport, physical selector and termination"],
+  "disposition":["research/FINDINGS.md::## D267 mixed-parity structural reduction and odd-remainder supply"],
+  "navigation":["handoffs/CODEX-20261129-d267-even-packets.md"],"supersedes":[]
 }
 ```

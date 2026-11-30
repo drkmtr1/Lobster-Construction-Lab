@@ -24,7 +24,9 @@
 - **Latest accepted:** D263 at `5acca77c95ff9e2bb08e40720c36d78486b1802a`, separate acceptance `54fb73033b5f7b49eee97d975a2e94f744b16170`. [Acceptance](evidence/validation/D264_SMALL_RIGHT/D263_ACCEPTANCE.md).
 - **Latest accepted:** D264 at `d474b3c7e2524bcf0337dcf4f53cff83a3cfab08`, separate acceptance `ccc4797492c52df6f52ac70cc32a15148091b77e`. [Acceptance](evidence/validation/D265_ADJACENT_FIVE/D264_ACCEPTANCE.md).
 - **Latest accepted:** D265 at `95a5b20a1348cbfe7109a4bdd5c5abc761e6dd0d`, separately synchronized at `65003b4f38d07e555929b4367e7ab4854f8a063c`. [Acceptance](evidence/validation/D266_BOUNDED_FREE/D265_ACCEPTANCE.md).
-- **Authority:** D267 only. Symbolic donor crosswalk before a targeted gate; three reviewed repair reserves, no broad allocation census.
+- **Latest accepted:** D266 at `6f873de791e63d84d01745feb083d54e2f979ff5`, separately synchronized at `0fc622d582f93ab2cfd7f52bf810176bd3182265`. [Acceptance](evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md).
+- **Pending checkpoint:** D267 complete adaptive even packet supply and bounded mixed-parity reduction, fixed verification only. [Proof](research/D267_EVEN_RETURNING_PACKETS.md) · [Handoff](handoffs/CODEX-20261129-d267-even-packets.md).
+- **Authority:** D267 work closed for review. No discovery release, successor or policy change.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -43,10 +45,9 @@
 - D260 supplies the g5 H2≥15/L3≥11 bank and relative high-hole alternative. Distinct 15/11 nominees in lawful pair slots suffice; when U≤1 two free pairs can be selected in one bounded bin. [Proof and verification](handoffs/CODEX-20261129-d260-h2-bank.md).
 
 - D261 supplies the complementary H4 bank, joint L1/L4 growth and exact finite reduction at width 1,135. D262 supplies every positive odd common-seven core and the T(q,u,p,t) family, including the former F=49 case. General representative positivity remains open. [D261 proof](research/D261_EXCEPTIONAL_COORDINATE_BASIS.md) · [Preserved failure](evidence/validation/D261_EXCEPTIONAL_BASIS/FAILED_ATTEMPT.md) · [D262 proof](research/D262_COMMON_SEVEN_CORE.md).
-- D263 supplies large-left kernels at (2,21) from quota 7 and (4,19) from quota 21, with independent flanks and admitted restorations. Balanced cancellations and exact dense H2 assignments eliminate the unbounded L1 branch. The remaining sufficient numerical width is 703; its general positivity is open. [Proof](research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md) · [Handoff](handoffs/CODEX-20261129-d263-balanced-pair.md).
-- D264 supplies all 28 registered common-five keys and all positive odd common levels with binary right singles and arbitrary odd exterior. It supplies the selected small-right physical domains with both flanks and narrows the sufficient exterior basis to width 329 (335 with a mark). General residual positivity remains open. [Proof](research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md) · [Handoff](handoffs/CODEX-20261129-d264-small-right.md).
-- D265 supplies every registered odd original at (18,5) and (20,3), independent flanks and admitted restorations. Its arbitrary-right adjacent-five cores cover all 32 base keys and the u=9 lift symbolically. The equal-core multiplicity criterion also applies at other splits. [Proof](research/D265_ADJACENT_FIVE_SMALL_RIGHT.md) · [Handoff](handoffs/CODEX-20261129-d265-adjacent-five.md).
+- Retained odd constructions include [D263 balanced pairs and large-left thresholds](research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md), [D264 weighted exterior bounds and common-five supply](research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md) and [D265 complete small-right supply](research/D265_ADJACENT_FIVE_SMALL_RIGHT.md). Standalone omitted interfaces remain scoped in their proofs and the ledgers.
 - D266 supplies every registered odd h*=13 profile and, with D251/D252/D255/D236, registered h≥10 in all four residues. Its 190-key sufficient menu records 157 shared positives, seven restricted shared negatives and 26 bypassed cells. All D256 historical standalone duties retain scope. [Proof](research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md) · [Handoff](handoffs/CODEX-20261129-d266-bounded-free.md).
+- D267 proposes complete independently positive-even packets in the adaptive adjacent-sorted four-pair geometry, all 104 normalized keys, and exact odd-flank reconstruction where removal leaves a registered all-odd remainder. The structural selector reduces h≥14 to compatible kernels at heights 10–13. General mixed-parity kernels and even flanks remain open. [Proof](research/D267_EVEN_RETURNING_PACKETS.md) · [Fixed receipt](evidence/validation/D267_EVEN_PACKETS/fixed-002/receipt.json).
 
 ## Retrieval and historical custody
 
@@ -56,4 +57,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Execute the D267 symbolic donor and hard-key gate.**
+**Director review of D267.**
