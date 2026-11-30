@@ -1350,3 +1350,7 @@ The Director accepted D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its 
 ## D257 relative constructive closure without discovery release
 
 Record and synchronize D256 acceptance separately at `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. Use paired relative normalization, literal closed excursions and selective projected shells before the conditional gate. All seven adjacent systems have exact symbolic operands. The retained projected pure-three shell closes the two matching extremes for the all-splits adjacent theorem. Fixed verification only used sixteen frozen originals, verified their reversals and preserved the prior protections. Zero scientific executions, primary charges, recovery cycles and physical exclusions. Retain all prior INCOMPLETE dispositions and stop at Director review of D257. [Handoff](../handoffs/CODEX-20261129-d257-relative-cap.md).
+
+## D257 Director acceptance
+
+The Director accepted D257 at 1816efd00e30b956ff0cc005030488e6412e8975 in its exact compatible-supply domains. D243 already supplies ordinary gracefulness in the registered adjacent-odd domain. D257 provides a separate compatible interface and broader stated domains. Earlier incomplete placements and the thirteen dense standalone duties remain exact. [Acceptance and custody](../evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).

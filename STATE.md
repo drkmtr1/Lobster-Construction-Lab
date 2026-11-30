@@ -1,7 +1,7 @@
 # Lobster Construction Lab — live state
 
 **Updated:** November 29, 2026, Pacific/Honolulu.  
-**Current objective:** D257 closeout awaiting Director review. Proved compatible adjacent-odd supply at every h*=13 split and the stated two-left-name subdomains.
+**Current objective:** D258 independent raised-pair core and compatible two-level physical supply at h*=13.
 
 ## Checkpoints and authority
 
@@ -15,7 +15,8 @@
 - **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. Separate synchronized acceptance `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
 - **Instructions:** Director v22, Owner-adopted rev1 and repository [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). Rev1 bytes matched its adopted identity. The [v23 clause review](evidence/validation/D252_SIZE_FIVE_CAP/V23_REVIEW.md) passed for supplied texts and the draft remains unreleased.
 - **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope, with separate published acceptance `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
-- **Authority:** D257 finished its bounded proof and fixed-only verification. All seven proposed adjacent systems were solved algebraically. No scientific release, replay, successor or policy change.
+- **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
+- **Authority:** D258 bounded proof, arithmetic crosswalk, fixed verification and conditional science for the two small normalized cores and matched controls only. Earlier incomplete results, other parity and Project policy have no task authority here.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -38,4 +39,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director review of D257.**
+**Develop and verify D258 raised-pair and two-level physical supply.**

@@ -2927,7 +2927,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id": "K-D257-RELATIVE-SIZE-SEVEN",
   "investigations": ["D257"],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Relative size-seven cap menus and exact selective shells",
   "aliases": ["size-seven terminal", "threshold dominance", "unmarked adjacent shells", "paired minimum", "frontier excursion"],
   "mechanism": "Uniform frontier returns with nested excursions and literal projected two-block permutations.",
@@ -2941,7 +2941,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies": ["D252", "D255", "K-D256-SIZE-SEVEN-EXCEPTION"],
   "compatibility": [],
   "primary": ["research/D257_RELATIVE_CAP_GROWTH.md::## Menus A and B with independently growable demands", "research/D257_RELATIVE_CAP_GROWTH.md::## Literal selective shells without marks"],
-  "disposition": ["research/FINDINGS.md::## D257 independent relative size-seven growth and selective shells"],
+  "disposition": ["research/FINDINGS.md::## D257 independent relative size-seven growth and selective shells", "research/DECISIONS.md::## D257 Director acceptance"],
   "navigation": ["evidence/validation/D257_RELATIVE_CAP/FIXED_CERTIFICATES.json"],
   "supersedes": []
 }
@@ -2957,7 +2957,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id": "K-D257-ADAPTIVE-H13-SUBDOMAINS",
   "investigations": ["D257"],
   "kind": "standalone-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Adaptive adjacent-odd h13 and two-left-name physical families",
   "aliases": ["all-splits adjacent alphabet", "two left names", "spaced right quotas", "adaptive complete pair assignment"],
   "mechanism": "Physical quota-level and side capacity matching with independent returning core and terminal cap selection.",
@@ -2971,7 +2971,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies": ["D236", "D241", "D248", "D249", "D250", "D251", "K-D257-RELATIVE-SIZE-SEVEN"],
   "compatibility": [],
   "primary": ["research/D257_RELATIVE_CAP_GROWTH.md::## Two left names and 21 rights", "research/D257_RELATIVE_CAP_GROWTH.md::## All splits in one adjacent-odd alphabet"],
-  "disposition": ["research/FINDINGS.md::## D257 adaptive physical supply for two-level, sparse and spaced families"],
+  "disposition": ["research/FINDINGS.md::## D257 adaptive physical supply for two-level, sparse and spaced families", "research/DECISIONS.md::## D257 Director acceptance"],
   "navigation": ["handoffs/CODEX-20261129-d257-relative-cap.md"],
   "supersedes": []
 }
