@@ -4379,15 +4379,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D281 sibling-kernel inflation and compatible connectors
 
-**Pending Director C01/S04.** Exact rank-preserving growth is the nonnegative integer kernel of strict label-span minus strict pendant-difference rank. Effective finite generators project onto actual sibling quotas. Caterpillar sweeps have simultaneous zero columns. R241 adds the exact connector balance, with explicit coupled D078 witnesses. The full registered study closed 324 antichains and 1,776 masks under the declared pure-group scope. [Proof](D281_SIBLING_KERNEL_INFLATION.md) · [Audit](../evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json).
+**Director accepted.** Exact rank-preserving growth is the nonnegative integer kernel of strict label-span minus strict pendant-difference rank. Effective finite generators project onto actual sibling quotas. Caterpillar sweeps have simultaneous zero columns. R241 adds the exact connector balance, with explicit coupled D078 witnesses. The full registered study closed 324 antichains and 1,776 masks under the declared pure-group scope. [Proof](D281_SIBLING_KERNEL_INFLATION.md) · [Audit](../evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D281"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D281 sibling-kernel inflation and compatible connectors"],
+  "disposition":["research/FINDINGS.md::## D281 sibling-kernel inflation and compatible connectors","evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261130-d281-sibling-inflation.md","evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json"],
   "supersedes":[],
   "id":"K-D281-SIBLING-RANK-INFLATION",

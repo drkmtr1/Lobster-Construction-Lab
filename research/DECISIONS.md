@@ -1551,3 +1551,7 @@ The Director accepts D280's exact indexed, independent-supplier and restricted d
 ## D281 exact sibling reconstruction and architecture-level obstruction
 
 Keep the global leaf-rank matrix, effective integer basis and true connector budget as named reconstruction tools. Use symbolic caterpillar full support, then the exact residual pure-group traversal and dual exhaustion. Preserve the fixed coupled-caller failure and its reviewed repair. The subdivided-star theorem stops universal pure singleton inflation, even though all small seeds have ordinary witnesses. D281 is pending Director C01/S04 and authorizes no successor. [Proof](D281_SIBLING_KERNEL_INFLATION.md) · [Reviews](../evidence/validation/D281_SIBLING_INFLATION/REVIEWS_AND_ACCOUNTING.md).
+
+## Director accepts D281 and Owner forwards D282
+
+D281 is accepted in its exact rank-inflation, effective basis, supply, composition and bounded exclusion scopes. D282 tests adaptive weighted blocks without assuming a graceful unit compression. Proposed Track A v27 remains a separate unadopted matter. [Acceptance and authority](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md).
