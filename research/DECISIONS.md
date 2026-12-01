@@ -1483,3 +1483,7 @@ The map retains exact four-section geometry, unbounded quotas versus bounded-hei
 ## D272 Director acceptance and D273 pivot
 
 The Director accepted all five exact D272 claims and independently checked five archived files and ten named originals/reversals. D273 intake rematched all 24 artifacts. The v26 live decision gate applies under the Owner's forwarding and revision 2. Compare simultaneous shared-row parity reduction with the exact retained ordinary suppliers, through independent marked donors and with fixed A/B tests only if needed after symbolic work. This targets MT-06 without demanding the D272 separation or support bound. MT-07 compatibility needs its own inputs. [Acceptance and scope](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md).
+
+## D273 literal donors close the bounded search gate
+
+Use the exact shared-row coincidence of the D268 exchange bands. Separate collision-free graph selection from the independent marked-donor predicate and preserve recipient names before labels. Both prescribed donors were supplied symbolically, so only fixed preparation and verification ran. The neutral L3 lift and fixed-role obstruction supply general consequences beyond the two base witnesses. Refer the remaining registered complement and alternative routes to the Director at C01/S04. [Primary proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).

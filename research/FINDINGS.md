@@ -3882,6 +3882,54 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 }
 ```
 
+## D273 exact odd-width shared-row transfer
+
+**Pending Director review.** In a lawful parity-admitted D268 exchange placement of odd width, shared rows split into two complete bipartite parity components. An abstract correction exists. A simultaneous usable set has distinct sum and difference projections. Any collision-free degree-parity set reduces to a forest and admits positive odd quotas by orienting away from roots. Actual transfer requires independently supplied complete donor rows at all prescribed outgoing pins, and restores the exact original names and reversal. Neutral L3 shell growth preserves those pins. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D273-SHARED-ROW-PARITY-TRANSFER","investigations":["D273"],"kind":"conditional-consumer","status":"pending",
+  "title":"Simultaneous shared-row parity transfer from a marked odd donor",
+  "aliases":["shared terminal row","difference diagonal","sum diagonal","parity forest","positive odd donor","pinned transfer"],
+  "mechanism":"Distinct exact low/high row coincidences implement a capacitated directed parity correction while preserving both raw palettes.",
+  "input":"Lawful parity-admitted odd-width D268 exchange placement, collision-free oriented parity correction, and independent odd donor with all outgoing row pins.",
+  "topology":"Registered four-section originals with h at least ten, actual flanks and same-side whole pairs.",
+  "domain":"Odd F, registered exchange placement. Selector and marked-donor obligations are explicit.",
+  "ports":"Every pinned row is bound to its actual original recipient terminal before labels.",
+  "resources":"Both complete raw permutations and exact selected sum/difference coordinates.",
+  "output":"Original ordinary graceful labeling and literal reversal. Neutral L3 growth retains all pins.",
+  "exclusion":"No ordinary-to-pinned implication, universal collision-free selector, even-width result or D267 return follows.",
+  "dependencies":["K-D268-ADAPTIVE-PARITY-SKELETON","K-D270-INDEPENDENT-SHELLS"],"compatibility":[],
+  "primary":["research/D273_SIMULTANEOUS_SHARED_ROW_PARITY.md::## 3. Pinned donor theorem, actual original and lift"],
+  "disposition":["research/FINDINGS.md::## D273 exact odd-width shared-row transfer"],
+  "navigation":["handoffs/CODEX-20261130-d273-shared-row-parity.md"],"supersedes":[]
+}
+```
+
+## D273 independent A and B pinned donor rays
+
+**Pending Director review.** Exact hand-derived 21- and 25-row donors supply the frozen A and B originals with their prescribed two and four arrows, respectively. With other quotas unchanged, the literal neutral lift raises the actual left interior index 4 by any nonnegative even amount and yields both ordinary named rays with the same transfer identities. The minimum A target is already ordinary by D268. [Literal tables](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md#4-frozen-cases-and-literal-supply).
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D273-PINNED-A-B-RAYS","investigations":["D273"],"kind":"standalone-supplier","status":"pending",
+  "title":"Independent marked odd donor supply for the D273 A and B rays",
+  "aliases":["fixed A B pins","L3 neutral growth","two even flanks","crowded sparse mixed donor"],
+  "mechanism":"Literal simultaneous pinned donor permutations followed by an arbitrary number of neutral outer pairs.",
+  "input":"The exact A or B named profile with arbitrary nonnegative even increments only at the actual left interior index 4.",
+  "topology":"h ten, left eight right nine, exchange x two and y eight.",
+  "domain":"Two independent infinite magnitude rays. Only their bases were executed in fixed verification.",
+  "ports":"Two outgoing pins for A and four for B, with exact original receiver identities and both actual flanks.",
+  "resources":"Full named label bijections, both raw palettes, jointly preserved original and folded differences.",
+  "output":"Ordinary original and reversal, with exact independent simultaneous marked donors.",
+  "exclusion":"No arbitrary multiquota donor claim, mandatory pairing or returning kernel promise.",
+  "dependencies":["K-D273-SHARED-ROW-PARITY-TRANSFER"],"compatibility":[],
+  "primary":["research/D273_SIMULTANEOUS_SHARED_ROW_PARITY.md::## 4. Frozen cases and literal supply"],
+  "disposition":["research/FINDINGS.md::## D273 independent A and B pinned donor rays"],
+  "navigation":["handoffs/CODEX-20261130-d273-shared-row-parity.md"],"supersedes":[]
+}
+```
+
 ## D271 compatible dense exchange core and cap
 
 **Director-accepted at exact scope.** Across the four exchange source rosters, demands at least 57 and the exact source moment suffice, with both actual index-zero anchors. A canonical cap at widths 4–7 with fresh demands at least 34 is supplied exactly when the even fresh total and two stated cap parities hold. The finite actual-side selector with independent D267 return operands gives exact conditional compatible reconstruction.

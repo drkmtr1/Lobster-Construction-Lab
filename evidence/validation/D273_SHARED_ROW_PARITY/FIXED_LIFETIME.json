@@ -1,0 +1,60 @@
+{
+  "schema": "lcl.d273.fixed-watchdog.v1",
+  "elapsed_seconds": 6.230908,
+  "commands": [
+    {
+      "step": "original names and pins",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 0.515625,
+      "wall_seconds": 1.2321784,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "step": "frozen runtime and sources",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 0.828125,
+      "wall_seconds": 1.6353007,
+      "stdout": "bd0bfdb2029b0362c9c2e62eaf4e2669c127028d86f0ed25db603b283ad8827a\r\n",
+      "stderr": ""
+    },
+    {
+      "step": "native normal and interrupted inert cases",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 0.390625,
+      "wall_seconds": 0.9876813,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "step": "malformed native startup tail",
+      "exit": 1,
+      "timed_out": false,
+      "cpu_seconds": 0.25,
+      "wall_seconds": 0.2890094,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d269_transfer_orders\\run.py\", line 18, in <module>\r\n    raise RuntimeError(\"exact startup-only child arguments\")\r\nRuntimeError: exact startup-only child arguments\r\n"
+    },
+    {
+      "step": "stale binding",
+      "exit": 1,
+      "timed_out": false,
+      "cpu_seconds": 0.484375,
+      "wall_seconds": 0.562152,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d273_shared_row_parity\\fixed.py\", line 167, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d273_shared_row_parity\\fixed.py\", line 124, in main\r\n    conf, digest, _ = meter.read(FROZEN, sys.argv[2])\r\n                      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D273_SHARED_ROW_PARITY\\FREEZE.json\r\n"
+    },
+    {
+      "step": "literal named A/B",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 1.109375,
+      "wall_seconds": 1.3334762,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}
