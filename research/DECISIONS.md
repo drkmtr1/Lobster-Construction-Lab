@@ -1593,3 +1593,7 @@ Accept the exact D285 scopes and preserve the historical hereditary exclusions. 
 Replace the fixed hereditary difference-order requirement with disjointness of actual affine edge intervals. Keep named topology, positive widths, the specified signed vertex classes and independent parameters. Derive exact marked-copy segment sums and a two-row arithmetic certificate before testing unresolved predicates. [Registration](../evidence/validation/D286_RANK_PROGRAMS/REGISTRATION.md).
 
 The nonextreme-root ownership argument and the extreme-root quota order close the three registered predicates symbolically. Keep only the prespecified fixed arithmetic, named and native lifecycle verification. No scientific visit, repair or rerun. Return D286 independently for C01/S04 with the new finite certificate and the exact scope of all three exclusions. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Reviews](../evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md).
+
+## Director accepts D286 and Owner forwards D287
+
+Accept the exact D286 scopes. Develop variable-spine incidence, arithmetic certification and structural-language coverage under D287. Preserve the earlier exclusions, active v27, adopted revision 2 and reliability v17. [Acceptance and authority](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).

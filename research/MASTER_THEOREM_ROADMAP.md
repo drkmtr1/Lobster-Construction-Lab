@@ -180,6 +180,8 @@ MT-03/04/08/09/10/11/12/13 gain a finite certificate for arbitrary repetitions o
 
 The Director accepted these exact scopes. D286 tests spectrum certification without hereditary edge order. [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
 
-### D286 pending nonhereditary spectrum certification
+### D286 accepted nonhereditary spectrum certification
 
 MT-03/04/08/09/10/11/12/13 gain an exact finite test for actual arbitrary packet words and independent affine magnitudes without enforcing hereditary difference order. The supplied dictionaries cover unbounded count and stated independent magnitudes. The three registered fixed homogeneous singleton-core independent chambers are analytically excluded. Unrestricted adaptive programs, arbitrary core selection and actual spine decomposition remain open. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md).
+
+The Director accepted these exact scopes. D287 addresses variable-length actual spines and structural-language coverage. [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).

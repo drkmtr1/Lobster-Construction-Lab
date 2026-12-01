@@ -4529,15 +4529,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D286 nonhereditary rank programs and exact arithmetic spectrum certificates
 
-**Pending independent Director C01/S04.** Two marked copies and exact segment sums yield finitely many two-row integer collision predicates for arbitrary finite words and independent magnitudes. The explicit signed-minor bound decides every branch. Actual supplied cases include singleton-core fixed-common-quota pairs, nonsingleton odd pairs with independent growth and heterogeneous direct-leaf dictionaries. Fixed-word edge orders are magnitude-invariant under universality but can vary when the word changes. The three registered singleton-core independent parity chambers close analytically at a fixed homogeneous program. No scientific release. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Fixed audit](../evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md).
+**Director accepted.** Two marked copies and exact segment sums yield finitely many two-row integer collision predicates for arbitrary finite words and independent magnitudes. The explicit signed-minor bound decides every branch. Actual supplied cases include singleton-core fixed-common-quota pairs, nonsingleton odd pairs with independent growth and heterogeneous direct-leaf dictionaries. Fixed-word edge orders are magnitude-invariant under universality but can vary when the word changes. The three registered singleton-core independent parity chambers close analytically at a fixed homogeneous program. No scientific release. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Fixed audit](../evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md) · [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D286"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D286 nonhereditary rank programs and exact arithmetic spectrum certificates","evidence/validation/D286_RANK_PROGRAMS/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D286 nonhereditary rank programs and exact arithmetic spectrum certificates","evidence/validation/D286_RANK_PROGRAMS/DISPOSITIONS.json","evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d286-rank-programs.md","evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D286-NONHEREDITARY-RANK-PROGRAMS",
