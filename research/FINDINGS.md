@@ -4559,15 +4559,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D287 whole-spine rank grammars and structural coverage
 
-**Pending independent Director C01/S04.** At most four marked positions reduce possible collisions in annotated regular spine languages to exact integer systems with Euler segment balances. A signed-minor bound gives a terminating purely integral decision. Physical projection and automaton inclusion certify structural coverage with exact independent magnitudes. Alternate B and retained A compose in the nonempty language with at most one B, which must be initial. The matching exact grammar residual consists of A/B words with a noninitial B. The registered literal-order all-word predicate is analytically excluded, with a stronger exclusion for any fixed number of classes retaining the literal B order. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Dispositions](../evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json).
+**Director accepted.** At most four marked positions reduce possible collisions in annotated regular spine languages to exact integer systems with Euler segment balances. A signed-minor bound gives a terminating purely integral decision. Physical projection and automaton inclusion certify structural coverage with exact independent magnitudes. Alternate B and retained A compose in the nonempty language with at most one B, which must be initial. The matching exact grammar residual consists of A/B words with a noninitial B. The registered literal-order all-word predicate is analytically excluded, with a stronger exclusion for any fixed number of classes retaining the literal B order. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Dispositions](../evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D287"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D287 whole-spine rank grammars and structural coverage","evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D287 whole-spine rank grammars and structural coverage","evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json","evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d287-whole-spine.md","evidence/validation/D287_WHOLE_SPINE/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D287-WHOLE-SPINE-RANK-GRAMMARS",

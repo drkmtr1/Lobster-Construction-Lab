@@ -186,6 +186,8 @@ MT-03/04/08/09/10/11/12/13 gain an exact finite test for actual arbitrary packet
 
 The Director accepted these exact scopes. D287 addresses variable-length actual spines and structural-language coverage. [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
 
-### D287 pending variable-spine certification
+### D287 accepted variable-spine certification
 
 MT-03/04/08/09/10/11/12/13 gain a finite certificate for supplied rank programs with actual connector edges, regular structural phases and independent magnitudes, and a projected inclusion test. Alternate initial B followed by arbitrary A is a supplied heterogeneous domain. The literal B fixed-class obstruction and the exact projected residual separate further supplier selection from verification. Universal decomposition, arbitrary mixed words and complete magnitude coverage remain open. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Handoff](../handoffs/CODEX-20261201-d287-whole-spine.md).
+
+The Director accepted these exact scopes. D288 addresses actual smaller-tree reduction and independent free-mate reconstruction. [Acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
