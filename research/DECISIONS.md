@@ -1495,3 +1495,7 @@ The Director accepted D273 at its exact scopes and directly checked the 21 artif
 ## D274 symbolic supply closes C before the discovery gate
 
 Keep the distinction between midpoint parity correction, simultaneous resource packing and independent donor completion. Exact hand operands supply both fixed profiles, including C at the exhibited pairing, so the conditional C experiment and its donor-pattern menu were unnecessary. Use only deterministic fixed verification and independent audit. Preserve the limited C and shell-B rays and the conditional bridge-budget theorem as pending C01/S04. The sole next action is Director review. [Proof](D274_JOINT_ROW_PARITY.md) · [Registration](../evidence/validation/D274_JOINT_ROW_PARITY/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261130-d274-joint-row-parity.md)
+
+## D274 Director acceptance and D275 authority
+
+The Director accepted the exact D274 scopes at `5410b86478dd446a35dbd8ef83030673c2485f14`. Owner forwarding authorizes D275 only. Test independent mixed returning packets before spending resources on larger ordinary marked donors. Apply MT-06 and MT-07 jointly by parity-defect deletion and exact named restoration. [Intake and authority](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md).

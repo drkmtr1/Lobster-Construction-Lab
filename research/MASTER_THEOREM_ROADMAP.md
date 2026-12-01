@@ -2,7 +2,7 @@
 
 **Purpose:** explain what remains between the accepted results and the universal objective, and how a completed investigation changes the next research decision.
 
-**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is pending. [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
+**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
 
 ## 1. The objective and what would finish it
 
@@ -91,7 +91,7 @@ Let **C** be the union of exact domains of applicable **accepted** results, afte
 | D271 — accepted | Direct ordinary supply throughout R when every quota is ≥57. Anchored cores need their moment condition and bound 57; canonical caps need their exact parity conditions and bound 34. Use the exact per-role cost tests where better. [Proof](D271_PARITY_COMPLETE_LOCAL_SHELLS.md); [acceptance](../evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md). | Necessity of either bound; rejection below a bound; automatic transport from an ordinary labeling. |
 | D272 — accepted | Componentwise support budgeting, the separated sparse selector, sparse-flank domain, and scoped compatible applications. [Proof](D272_SUPPORT_SEPARATED_ALLOCATION.md) · [acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). | Universal sparse coverage or unconditional compatible reduction. |
 | D273 — accepted | Exact odd-width shared-row consumer, A/B pinned rays and fixed-placement collision restrictions. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md). | General marked donor supply or D267 returning compatibility. |
-| D274 — pending | Abstract four-singleton correction, exact simultaneous consumer, conditional manufacture of midpoint pins, and two ordinary h=10 role-vector rays. [Proof](D274_JOINT_ROW_PARITY.md). | Simultaneous feasibility from parity alone, uniform low-cost seed/bridge supply, or a compatible return. |
+| D274 — accepted | Abstract four-singleton correction, exact simultaneous consumer, conditional manufacture of midpoint pins, and two ordinary h=10 role-vector rays. [Proof](D274_JOINT_ROW_PARITY.md). | Simultaneous feasibility from parity alone, uniform low-cost seed/bridge supply, or a compatible return. |
 
 ### The precise D272 qualification
 
@@ -107,7 +107,7 @@ The remaining questions include inadequate support budgets, crowded sparse roles
 
 ## 4. The critical decision after a result is solved
 
-D274 is ready for the Director's C01/S04 decision. The abstract correction replaces a possibly growing shared-row requirement by at most four singleton coincidences and midpoint exchanges. Residual MT-06 needs a physically valid simultaneous selector and independent low-cost donor supply, or an exact ordinary bypass. MT-07 retains its existing interface conditions. [D274 proof and exit criterion](D274_JOINT_ROW_PARITY.md#6-portfolio-remaining-obligation-and-s07) · [Live STATE](../STATE.md)
+D274 is accepted in the exact ordinary and conditional scopes. D275 tests independent mixed packets to remove parity defects where actual pairing and odd remainder permit exact reversal. General MT-06 supply and MT-07 compatible reconstruction remain open. [D274 acceptance](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md) · [Live STATE](../STATE.md)
 
 | Reviewed outcome | Effect on the roadmap | Next decision |
 |---|---|---|

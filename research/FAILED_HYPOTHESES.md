@@ -1502,11 +1502,11 @@ Strictly positive supporting shifts give no preimage of the first upper output i
 
 ## D274 separate component selectors can collide
 
-**Pending scope review.** At the C marking, parity-admitted even demands at L2,H1,L3,H2 force two colliding inputs under the prescribed endpoint-pairing and at-most-two-shared-edges-per-component rule. Choosing L2,H3,L3,H2 instead forces an output collision. Neither argument rules out longer paths, alternative placements, or ordinary gracefulness. The D273 singleton obstruction at C itself is retained with a constructive joint two-row bypass. [Proof](D274_JOINT_ROW_PARITY.md#2-abstract-correction-with-at-most-four-shared-rows)
+**Director-accepted restricted obstruction.** At the C marking, parity-admitted even demands at L2,H1,L3,H2 force two colliding inputs under the prescribed endpoint-pairing and at-most-two-shared-edges-per-component rule. Choosing L2,H3,L3,H2 instead forces an output collision. Neither argument rules out longer paths, alternative placements, or ordinary gracefulness. The D273 singleton obstruction at C itself is retained with a constructive joint two-row bypass. [Proof](D274_JOINT_ROW_PARITY.md#2-abstract-correction-with-at-most-four-shared-rows)
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D274-COMPONENT-COLLISIONS","investigations":["D274"],"kind":"obstruction","status":"pending",
+  "schema":1,"id":"K-D274-COMPONENT-COLLISIONS","investigations":["D274"],"kind":"obstruction","status":"refuted",
   "title":"Cross-component collisions despite separate abstract correction",
   "aliases":["per-component singleton bound","input collision","output collision"],
   "mechanism":"Opposite-type parity leftovers force one direct shared edge per component under the local edge cap. Their raw diagonals coincide.",

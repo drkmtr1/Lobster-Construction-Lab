@@ -3956,11 +3956,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D274 odd-width joint parity correction and shell budgets
 
-**Pending Director C01/S04.** At a parity-admitted D268 exchange placement with odd F, at most four opposite-type shared arrows suffice at the abstract count level. Active midpoint pairs handle the remaining even-demand roles with positive odd donor counts. Exact simultaneous pin packing and marked donor completion are separate conditions. A sufficiently budgeted returning bridge manufactures midpoint pins at cost 2(t+1) per donor block of gap t. [Primary proof](D274_JOINT_ROW_PARITY.md) · [Separate reviews](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md)
+**Director-accepted at exact scope.** At a parity-admitted D268 exchange placement with odd F, at most four opposite-type shared arrows suffice at the abstract count level. Active midpoint pairs handle the remaining even-demand roles with positive odd donor counts. Exact simultaneous pin packing and marked donor completion are separate conditions. A sufficiently budgeted returning bridge manufactures midpoint pins at cost 2(t+1) per donor block of gap t. [Primary proof](D274_JOINT_ROW_PARITY.md) · [Director acceptance](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md) · [Separate reviews](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md)
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D274-JOINT-PARITY-CORRECTION","investigations":["D274"],"kind":"conditional-consumer","status":"pending",
+  "schema":1,"id":"K-D274-JOINT-PARITY-CORRECTION","investigations":["D274"],"kind":"conditional-consumer","status":"accepted",
   "title":"Odd-width midpoint exchanges and bounded shared-row correction",
   "aliases":["same-type swap","constant singleton budget","simultaneous donor","midpoint pin manufacture"],
   "mechanism":"Pair even-demand endpoints at active same-type midpoints, orient a small shared forest, and transpose the reserved donor outputs. Returning shell loop runs can furnish individual gap pins.",
@@ -3980,11 +3980,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D274 shell-B and C literal donors and ordinary rays
 
-**Pending Director C01/S04.** Hand-supplied 27- and 31-row donors pass exact named reconstruction. C uses five midpoint blocks and one shared row on the previously obstructed singleton-only placement. Neutral L3 growth and lawful full pair relocation at h=10 give two exact ordinary rays. Six protected checker calls passed and the separate archive audit checked all actual, folded and donor differences. Zero science. [Literal proof](D274_JOINT_ROW_PARITY.md#5-literal-fixed-operands-and-scope) · [Evidence](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md)
+**Director-accepted at exact scope.** Hand-supplied 27- and 31-row donors pass exact named reconstruction. C uses five midpoint blocks and one shared row on the previously obstructed singleton-only placement. Neutral L3 growth and lawful full pair relocation at h=10 give two exact ordinary rays. Six protected checker calls passed and the separate archive audit checked all actual, folded and donor differences. Zero science. [Literal proof](D274_JOINT_ROW_PARITY.md#5-literal-fixed-operands-and-scope) · [Evidence](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md)
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D274-LITERAL-JOINT-DONOR-RAYS","investigations":["D274"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D274-LITERAL-JOINT-DONOR-RAYS","investigations":["D274"],"kind":"standalone-supplier","status":"accepted",
   "title":"Shell-B and C joint donors with neutral L3 magnitude lift",
   "aliases":["shell-B","C all-low discriminator","31-row joint donor","ordinary h=10 rays"],
   "mechanism":"One exact neutral shell on retained D273 B, and one new literal simultaneous donor for C. Translate all old rows under further neutral L3 outer shells.",
