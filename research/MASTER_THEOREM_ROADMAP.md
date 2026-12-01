@@ -2,7 +2,7 @@
 
 **Purpose:** explain what remains between the accepted results and the universal objective, and how a completed investigation changes the next research decision.
 
-**Source checkpoints:** D272 science at `4093cc7164fcd80c61c2e8fbdb2a6569b4de28eb` and review at `dfe897ffc841b547e56e880ef53b610f6a507fb1`. [Director acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) records the exact accepted scope. [Live STATE](../STATE.md), authoritative ledgers and primary proofs govern. Apply the Director's [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) and [selection worksheet](../docs/RESEARCH_SELECTION.md) before making the next decision.
+**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is pending. [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
 
 ## 1. The objective and what would finish it
 
@@ -90,10 +90,12 @@ Let **C** be the union of exact domains of applicable **accepted** results, afte
 | D270 — accepted | Exact reflected allocation language, finite magnitude reductions under their premises and independent growth/anchored/cap mechanisms. [Proof](D270_GENERAL_REFLECTED_ALLOCATION.md); [acceptance](../evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md). | Positivity of every representative; universal physical coverage; preservation-compatible return through every mixed log. |
 | D271 — accepted | Direct ordinary supply throughout R when every quota is ≥57. Anchored cores need their moment condition and bound 57; canonical caps need their exact parity conditions and bound 34. Use the exact per-role cost tests where better. [Proof](D271_PARITY_COMPLETE_LOCAL_SHELLS.md); [acceptance](../evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md). | Necessity of either bound; rejection below a bound; automatic transport from an ordinary labeling. |
 | D272 — accepted | Componentwise support budgeting, the separated sparse selector, sparse-flank domain, and scoped compatible applications. [Proof](D272_SUPPORT_SEPARATED_ALLOCATION.md) · [acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). | Universal sparse coverage or unconditional compatible reduction. |
+| D273 — accepted | Exact odd-width shared-row consumer, A/B pinned rays and fixed-placement collision restrictions. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md). | General marked donor supply or D267 returning compatibility. |
+| D274 — pending | Abstract four-singleton correction, exact simultaneous consumer, conditional manufacture of midpoint pins, and two ordinary h=10 role-vector rays. [Proof](D274_JOINT_ROW_PARITY.md). | Simultaneous feasibility from parity alone, uniform low-cost seed/bridge supply, or a compatible return. |
 
 ### The precise D272 qualification
 
-Its main pending physical selector chooses Q≥1, requires both flanks ≥57+2Q, and requires **every interior quota to be either ≤Q or ≥57+2Q**. If sL and sR count sparse interior names, it also requires
+Its main accepted physical selector chooses Q≥1, requires both flanks ≥57+2Q, and requires **every interior quota to be either ≤Q or ≥57+2Q**. If sL and sR count sparse interior names, it also requires
 
 \[
 s_L\le(\ell-2)/2,\qquad s_R\le(j-3)/2,\qquad s_L+s_R\le W(h),
@@ -105,7 +107,7 @@ The remaining questions include inadequate support budgets, crowded sparse roles
 
 ## 4. The critical decision after a result is solved
 
-The Director accepted D273's two independent named magnitude rays and conditional odd-width reduction, with its exact fixed-placement collision obstruction. The Owner forwarded D274 to test joint two-row corrections for MT-06. The residual needs independent joint supply and simultaneous placements, or an ordinary bypass. MT-07 retains its existing interface conditions. [D273 acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Live STATE](../STATE.md). The following table retains the decision alternatives.
+D274 is ready for the Director's C01/S04 decision. The abstract correction replaces a possibly growing shared-row requirement by at most four singleton coincidences and midpoint exchanges. Residual MT-06 needs a physically valid simultaneous selector and independent low-cost donor supply, or an exact ordinary bypass. MT-07 retains its existing interface conditions. [D274 proof and exit criterion](D274_JOINT_ROW_PARITY.md#6-portfolio-remaining-obligation-and-s07) · [Live STATE](../STATE.md)
 
 | Reviewed outcome | Effect on the roadmap | Next decision |
 |---|---|---|

@@ -1,0 +1,11 @@
+# D274 handoff for Director C01/S04
+
+**Pending disposition.** The abstract correction for every parity-admitted odd-width exchange placement uses active same-type midpoints and at most four opposite-type shared rows. Four are necessary in some cases within that endpoint-pair rule. Separate component selection can still force a collision. Exact simultaneous packing and independent marked donor completion remain necessary. [Proof](../research/D274_JOINT_ROW_PARITY.md)
+
+**C is supplied.** Five disjoint two-row blocks and the L12→H1 shared row supply eleven actual recipient leaves. This bypasses the D273 singleton-only obstruction at C's fixed marking. The prescribed shell-B fixture also passes. Both exact h=10 role vectors lift independently by any even increment at L3 and admit lawful whole-pair role relocation. The fixed run passed six protected checks. The separate archive review recalculated 204 original, 204 folded and 102 donor differences from actual endpoints. It confirmed 58 raw rows and 17 exact transferred identities. [Review and accounting](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md) · [Manifest](../evidence/validation/D274_JOINT_ROW_PARITY/MANIFEST.json)
+
+**Generalization and exit.** A supplied returning shell can furnish a midpoint gap t at a cost of 2(t+1) donor rows. This confines the pinned-seed premise to the shared rows when bridge and growth budgets hold. The two ordinary rays extend the verified MT-06 portfolio. The residual still requires a lawful simultaneous selector and independent sparse donor supply or an exact ordinary bypass. Even-width profiles and exchange-obstructed classes retain their separate duties. MT-07 needs the exact chosen D267 ports and named restoration whenever the reduction route is used. [Proof and S07 exit](../research/D274_JOINT_ROW_PARITY.md#6-portfolio-remaining-obligation-and-s07) · [Roadmap](../research/MASTER_THEOREM_ROADMAP.md)
+
+Hand supply closed C before the discovery gate. Scientific attempts, pattern visits, nodes and reruns were zero. D273 acceptance was published separately at `59bda01ed0696d5636075f07ccadbb8def67f023`. [Acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md)
+
+**Sole next action:** Director C01/S04 review of D274.

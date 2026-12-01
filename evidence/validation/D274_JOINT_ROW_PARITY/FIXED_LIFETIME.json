@@ -1,0 +1,51 @@
+{
+  "schema": "lcl.d274.fixed-watchdog.v1",
+  "elapsed_seconds": 3.9689929,
+  "commands": [
+    {
+      "step": "original names and pins",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 0.46875,
+      "wall_seconds": 0.5213307,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "step": "frozen runtime and sources",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 0.40625,
+      "wall_seconds": 0.4456278,
+      "stdout": "dd3969401a1e726fb0f22f35b6fffb87a2de6089c893d7a51499b3a180462957\r\n",
+      "stderr": ""
+    },
+    {
+      "step": "controlled native interruption",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 0.390625,
+      "wall_seconds": 0.726019,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "step": "stale binding",
+      "exit": 1,
+      "timed_out": false,
+      "cpu_seconds": 0.53125,
+      "wall_seconds": 0.6435388,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d274_joint_row_parity\\fixed.py\", line 175, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d274_joint_row_parity\\fixed.py\", line 132, in main\r\n    conf, digest, _ = meter.read(FROZEN, sys.argv[2])\r\n                      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D274_JOINT_ROW_PARITY\\FREEZE.json\r\n"
+    },
+    {
+      "step": "literal named shell-B and C",
+      "exit": 0,
+      "timed_out": false,
+      "cpu_seconds": 1.1875,
+      "wall_seconds": 1.4466474,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

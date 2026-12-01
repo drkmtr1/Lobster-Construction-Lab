@@ -1491,3 +1491,7 @@ Use the exact shared-row coincidence of the D268 exchange bands. Separate collis
 ## D273 Director acceptance and D274 joint exchange scope
 
 The Director accepted D273 at its exact scopes and directly checked the 21 artifact sizes and blobs and the named certificate and row counts. The Owner forwarded D274 only. Target the singleton collision bottleneck of MT-06 with same-type two-row exchanges and independently supplied simultaneous donors. Only unresolved C may enter the bounded gate after symbolic work. [Authority and intake](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md).
+
+## D274 symbolic supply closes C before the discovery gate
+
+Keep the distinction between midpoint parity correction, simultaneous resource packing and independent donor completion. Exact hand operands supply both fixed profiles, including C at the exhibited pairing, so the conditional C experiment and its donor-pattern menu were unnecessary. Use only deterministic fixed verification and independent audit. Preserve the limited C and shell-B rays and the conditional bridge-budget theorem as pending C01/S04. The sole next action is Director review. [Proof](D274_JOINT_ROW_PARITY.md) · [Registration](../evidence/validation/D274_JOINT_ROW_PARITY/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261130-d274-joint-row-parity.md)

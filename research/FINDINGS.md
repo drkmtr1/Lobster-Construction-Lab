@@ -3953,3 +3953,51 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "navigation":["handoffs/CODEX-20261130-d271-parity-shells.md"],"supersedes":[]
 }
 ```
+
+## D274 odd-width joint parity correction and shell budgets
+
+**Pending Director C01/S04.** At a parity-admitted D268 exchange placement with odd F, at most four opposite-type shared arrows suffice at the abstract count level. Active midpoint pairs handle the remaining even-demand roles with positive odd donor counts. Exact simultaneous pin packing and marked donor completion are separate conditions. A sufficiently budgeted returning bridge manufactures midpoint pins at cost 2(t+1) per donor block of gap t. [Primary proof](D274_JOINT_ROW_PARITY.md) · [Separate reviews](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md)
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D274-JOINT-PARITY-CORRECTION","investigations":["D274"],"kind":"conditional-consumer","status":"pending",
+  "title":"Odd-width midpoint exchanges and bounded shared-row correction",
+  "aliases":["same-type swap","constant singleton budget","simultaneous donor","midpoint pin manufacture"],
+  "mechanism":"Pair even-demand endpoints at active same-type midpoints, orient a small shared forest, and transpose the reserved donor outputs. Returning shell loop runs can furnish individual gap pins.",
+  "input":"Parity-admitted odd F, a lawful exchange placement, disjoint exact pins and an independently supplied donor, or the stated seed and componentwise bridge budgets.",
+  "topology":"Registered D268 exchange geometry at h at least 10.",
+  "domain":"Abstract odd-count correction and exact ordinary reconstruction whenever simultaneous supply holds.",
+  "ports":"Actual same-type midpoint and recipient roles; at most four opposite-type singleton arrows in the abstract selector.",
+  "resources":"Both raw palettes, complete remaining per-host counts and actual recipient terminal names.",
+  "output":"Exact named original and reversal from a complete witness; conditional outer-shell manufacture of midpoint pins.",
+  "exclusion":"Abstract counts do not resolve joint collisions or sparse donor supply. No D267-compatible claim or ordinary exclusion.",
+  "dependencies":["K-D273-SHARED-ROW-PARITY-TRANSFER","K-D270-INDEPENDENT-SHELLS","K-D271-DENSE-QUOTA-SUPPLY"],"compatibility":[],
+  "primary":["research/D274_JOINT_ROW_PARITY.md::## 2. Abstract correction with at most four shared rows","research/D274_JOINT_ROW_PARITY.md::## 3. Simultaneous resources and exact named transfer","research/D274_JOINT_ROW_PARITY.md::## 4. Constructive shell route above an exact cost vector"],
+  "disposition":["research/FINDINGS.md::## D274 odd-width joint parity correction and shell budgets"],
+  "navigation":["handoffs/CODEX-20261130-d274-joint-row-parity.md"],"supersedes":[]
+}
+```
+
+## D274 shell-B and C literal donors and ordinary rays
+
+**Pending Director C01/S04.** Hand-supplied 27- and 31-row donors pass exact named reconstruction. C uses five midpoint blocks and one shared row on the previously obstructed singleton-only placement. Neutral L3 growth and lawful full pair relocation at h=10 give two exact ordinary rays. Six protected checker calls passed and the separate archive audit checked all actual, folded and donor differences. Zero science. [Literal proof](D274_JOINT_ROW_PARITY.md#5-literal-fixed-operands-and-scope) · [Evidence](../evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md)
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D274-LITERAL-JOINT-DONOR-RAYS","investigations":["D274"],"kind":"standalone-supplier","status":"pending",
+  "title":"Shell-B and C joint donors with neutral L3 magnitude lift",
+  "aliases":["shell-B","C all-low discriminator","31-row joint donor","ordinary h=10 rays"],
+  "mechanism":"One exact neutral shell on retained D273 B, and one new literal simultaneous donor for C. Translate all old rows under further neutral L3 outer shells.",
+  "input":"Either exact role vector of D274 §5, with any independent even increment at actual L3.",
+  "topology":"h=10, x=2, y=8, every lawful whole-pair side relocation of the exact role quotas and literal reversal.",
+  "domain":"Two exact ordinary positive mixed-quota rays and their lawful physical role placements.",
+  "ports":"Compulsory L2,L8 flanks, left H2,L6, right H8,L11,L12; six movable whole pairs.",
+  "resources":"Two complete ranked palettes; 17 exact named terminal edits across the two fixed cases.",
+  "output":"Independently supplied ordinary graceful labelings at every quota and placement in these rays.",
+  "exclusion":"No arbitrary magnitude extension at another role, arbitrary parity classification, or returning-packet claim.",
+  "dependencies":["K-D274-JOINT-PARITY-CORRECTION","K-D273-PINNED-A-B-RAYS"],"compatibility":[],
+  "primary":["research/D274_JOINT_ROW_PARITY.md::## 5. Literal fixed operands and scope"],
+  "disposition":["research/FINDINGS.md::## D274 shell-B and C literal donors and ordinary rays"],
+  "navigation":["handoffs/CODEX-20261130-d274-joint-row-parity.md"],"supersedes":[]
+}
+```

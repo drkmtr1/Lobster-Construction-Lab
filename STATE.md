@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D274 joint two-row parity correction and simultaneous donor supply.
+**Current objective:** Director C01/S04 review of D274 joint two-row parity correction and simultaneous donor supply.
 
 ## Checkpoints and authority
 
@@ -32,8 +32,8 @@
 - **Latest accepted:** D270 at `c6c65d84e35243ceb5edc8c135f97c0905d7686c`. [Director acceptance](evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
 - **Latest accepted:** D271 at `9db93dd7132082fd4ae3cca748e59026c0bf037a`. [Acceptance and authority](evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
 - **Latest accepted:** D272 at `4093cc7164fcd80c61c2e8fbdb2a6569b4de28eb` within all five exact reviewed claims. [Acceptance](evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) · [Proof](research/D272_SUPPORT_SEPARATED_ALLOCATION.md) · [C01 review support](research/D272_DIRECTOR_REVIEW_SUPPORT.md).
-- **Latest accepted:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, exact shared-row transfer, restricted obstruction and independent A/B pinned rays. [Director acceptance](evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Proof](research/D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).
-- **Authority:** Owner-forwarded D274 only. Symbolic work first. C is the only possible bounded experiment under the stated gates. No automatic successor.
+- **Latest accepted:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. Exact shared-row transfer, restricted obstruction and independent A/B pinned rays. [Director acceptance](evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Proof](research/D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).
+- **Pending D274:** Odd-width abstract correction with at most four shared rows; an exact simultaneous donor predicate and conditional shell manufacture; two supplied h=10 role-vector rays including C. Fixed verification passed and scientific usage was zero. [Proof](research/D274_JOINT_ROW_PARITY.md) · [Handoff](handoffs/CODEX-20261130-d274-joint-row-parity.md) · [Review and evidence](evidence/validation/D274_JOINT_ROW_PARITY/REVIEWS_AND_ACCOUNTING.md).
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -69,4 +69,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D274 joint two-row parity correction and simultaneous donor supply.**
+**Director C01/S04 review of D274.**

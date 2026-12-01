@@ -5529,6 +5529,149 @@
       "title": "Simultaneous shared-row parity transfer from a marked odd donor",
       "topology": "Registered four-section originals with h at least ten, actual flanks and same-side whole pairs."
     },
+    "K-D274-COMPONENT-COLLISIONS": {
+      "aliases": [
+        "per-component singleton bound",
+        "input collision",
+        "output collision"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D274-JOINT-PARITY-CORRECTION"
+      ],
+      "disposition": [
+        "research/FAILED_HYPOTHESES.md::## D274 separate component selectors can collide"
+      ],
+      "disposition_locators": [
+        "research/FAILED_HYPOTHESES.md:1503"
+      ],
+      "domain": "Restricted collision obstruction for the stated decomposition.",
+      "exclusion": "Alternative paths, placements and ordinary solutions remain available questions.",
+      "id": "K-D274-COMPONENT-COLLISIONS",
+      "input": "The two specified four-even-role sets at the h=10 C marking.",
+      "investigations": [
+        "D274"
+      ],
+      "kind": "obstruction",
+      "mechanism": "Opposite-type parity leftovers force one direct shared edge per component under the local edge cap. Their raw diagonals coincide.",
+      "navigation": [],
+      "navigation_locators": [],
+      "origin": "research/FAILED_HYPOTHESES.md:1507",
+      "output": "Exact obstruction to this separate-component selection rule.",
+      "ports": "Shared rows in both shifted-index parity components.",
+      "primary": [
+        "research/D274_JOINT_ROW_PARITY.md::## 2. Abstract correction with at most four shared rows"
+      ],
+      "primary_locators": [
+        "research/D274_JOINT_ROW_PARITY.md:13"
+      ],
+      "resources": "One raw input or one raw output requested twice.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Cross-component collisions despite separate abstract correction",
+      "topology": "Fixed D268 exchange placement and at most two shared edges per component."
+    },
+    "K-D274-JOINT-PARITY-CORRECTION": {
+      "aliases": [
+        "same-type swap",
+        "constant singleton budget",
+        "simultaneous donor",
+        "midpoint pin manufacture"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D273-SHARED-ROW-PARITY-TRANSFER",
+        "K-D270-INDEPENDENT-SHELLS",
+        "K-D271-DENSE-QUOTA-SUPPLY"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D274 odd-width joint parity correction and shell budgets"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3957"
+      ],
+      "domain": "Abstract odd-count correction and exact ordinary reconstruction whenever simultaneous supply holds.",
+      "exclusion": "Abstract counts do not resolve joint collisions or sparse donor supply. No D267-compatible claim or ordinary exclusion.",
+      "id": "K-D274-JOINT-PARITY-CORRECTION",
+      "input": "Parity-admitted odd F, a lawful exchange placement, disjoint exact pins and an independently supplied donor, or the stated seed and componentwise bridge budgets.",
+      "investigations": [
+        "D274"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Pair even-demand endpoints at active same-type midpoints, orient a small shared forest, and transpose the reserved donor outputs. Returning shell loop runs can furnish individual gap pins.",
+      "navigation": [
+        "handoffs/CODEX-20261130-d274-joint-row-parity.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261130-d274-joint-row-parity.md"
+      ],
+      "origin": "research/FINDINGS.md:3961",
+      "output": "Exact named original and reversal from a complete witness; conditional outer-shell manufacture of midpoint pins.",
+      "ports": "Actual same-type midpoint and recipient roles; at most four opposite-type singleton arrows in the abstract selector.",
+      "primary": [
+        "research/D274_JOINT_ROW_PARITY.md::## 2. Abstract correction with at most four shared rows",
+        "research/D274_JOINT_ROW_PARITY.md::## 3. Simultaneous resources and exact named transfer",
+        "research/D274_JOINT_ROW_PARITY.md::## 4. Constructive shell route above an exact cost vector"
+      ],
+      "primary_locators": [
+        "research/D274_JOINT_ROW_PARITY.md:13",
+        "research/D274_JOINT_ROW_PARITY.md:27",
+        "research/D274_JOINT_ROW_PARITY.md:35"
+      ],
+      "resources": "Both raw palettes, complete remaining per-host counts and actual recipient terminal names.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Odd-width midpoint exchanges and bounded shared-row correction",
+      "topology": "Registered D268 exchange geometry at h at least 10."
+    },
+    "K-D274-LITERAL-JOINT-DONOR-RAYS": {
+      "aliases": [
+        "shell-B",
+        "C all-low discriminator",
+        "31-row joint donor",
+        "ordinary h=10 rays"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D274-JOINT-PARITY-CORRECTION",
+        "K-D273-PINNED-A-B-RAYS"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D274 shell-B and C literal donors and ordinary rays"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:3981"
+      ],
+      "domain": "Two exact ordinary positive mixed-quota rays and their lawful physical role placements.",
+      "exclusion": "No arbitrary magnitude extension at another role, arbitrary parity classification, or returning-packet claim.",
+      "id": "K-D274-LITERAL-JOINT-DONOR-RAYS",
+      "input": "Either exact role vector of D274 §5, with any independent even increment at actual L3.",
+      "investigations": [
+        "D274"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "One exact neutral shell on retained D273 B, and one new literal simultaneous donor for C. Translate all old rows under further neutral L3 outer shells.",
+      "navigation": [
+        "handoffs/CODEX-20261130-d274-joint-row-parity.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261130-d274-joint-row-parity.md"
+      ],
+      "origin": "research/FINDINGS.md:3985",
+      "output": "Independently supplied ordinary graceful labelings at every quota and placement in these rays.",
+      "ports": "Compulsory L2,L8 flanks, left H2,L6, right H8,L11,L12; six movable whole pairs.",
+      "primary": [
+        "research/D274_JOINT_ROW_PARITY.md::## 5. Literal fixed operands and scope"
+      ],
+      "primary_locators": [
+        "research/D274_JOINT_ROW_PARITY.md:41"
+      ],
+      "resources": "Two complete ranked palettes; 17 exact named terminal edits across the two fixed cases.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Shell-B and C joint donors with neutral L3 magnitude lift",
+      "topology": "h=10, x=2, y=8, every lawful whole-pair side relocation of the exact role quotas and literal reversal."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -6219,6 +6362,10 @@
       "sha256_lf": "713bdb347a31634fa5b2d7b83953ff81239947af62d55a22df53cfa7c03a5804",
       "utf8_lf_bytes": 5656
     },
+    "handoffs/CODEX-20261130-d274-joint-row-parity.md": {
+      "sha256_lf": "6bc4b917d31731feb76fd18c19fee872bd47a633c678c31a87f911d67e2eae47",
+      "utf8_lf_bytes": 2279
+    },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
       "utf8_lf_bytes": 11477
@@ -6467,17 +6614,21 @@
       "sha256_lf": "25baa378a9d19b4131f3fa656db027d3407dd68556baffb370f76e26dcc4f952",
       "utf8_lf_bytes": 16055
     },
+    "research/D274_JOINT_ROW_PARITY.md": {
+      "sha256_lf": "ae3cbb227e9eaff5791228b46e8932b19b7880d4ce5afd3ffff38d66dc6fdee4",
+      "utf8_lf_bytes": 18630
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "67a36abd90193d619e3bb72ac4943b2903261a45a289438ff1ca4ecd12ccec59",
-      "utf8_lf_bytes": 348389
+      "sha256_lf": "3865e23ff826fc376feaa5231b1cba9a679dfb20fcae3f545e3e02b23a812a4d",
+      "utf8_lf_bytes": 349122
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "7a872247197a453398a23d9a1a8d7e8c2e5b1633d9faac8603e75f5c367a7f76",
-      "utf8_lf_bytes": 169112
+      "sha256_lf": "caaa0ed2ce4552990ae662d6608bd4df34590a41963a1ffa64a28cf9bbbf6456",
+      "utf8_lf_bytes": 171007
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "6c0ae97129d57a8a37c8884e73b10727e344ccf27a5069bd0a54f197c5fa830d",
-      "utf8_lf_bytes": 426957
+      "sha256_lf": "321b915fa1ebc4983aa6c6aa2ec914505276c558f44551937f0dd55d96f283e5",
+      "utf8_lf_bytes": 431873
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -6548,8 +6699,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "1c5d9a535664b4f490091d19aef542a7e41959c0886763fd47f8ee4f5824e9db",
-      "utf8_lf_bytes": 208058
+      "sha256_lf": "540e882fa408feb98a480db7a508a4c55973b35751f3bee691509bba198959de",
+      "utf8_lf_bytes": 208920
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
