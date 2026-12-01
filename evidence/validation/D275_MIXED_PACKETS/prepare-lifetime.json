@@ -1,0 +1,75 @@
+{
+  "schema": "lcl.d275.lifetime.v1",
+  "phase": "prepare",
+  "seconds": 1.9600232,
+  "commands": [
+    {
+      "mode": "freeze",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 25832,
+      "cpu_seconds": 0.296875,
+      "wall_seconds": 0.40893,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "a914b73ab6858b91e06fb52ce2cb50818fbeca4afbd87a816dbdac67038efce3\r\n",
+      "stderr": ""
+    },
+    {
+      "mode": "fixed",
+      "id": "fixed-001",
+      "exit": 0,
+      "worker_pid": 27964,
+      "cpu_seconds": 0.4375,
+      "wall_seconds": 0.5346735,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "a914b73ab6858b91e06fb52ce2cb50818fbeca4afbd87a816dbdac67038efce3",
+      "status": "PASS",
+      "receipt": "9470f1c0889a6d6758bbaba6c788b91cc1cab10f5926e82e8e4d0540ae9bb5d3"
+    },
+    {
+      "mode": "stale",
+      "id": "stale-001",
+      "exit": 1,
+      "worker_pid": 8572,
+      "cpu_seconds": 0.21875,
+      "wall_seconds": 0.2264266,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d275_mixed_packets\\run.py\", line 259, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d275_mixed_packets\\run.py\", line 255, in main\r\n    run(*args)\r\n    ~~~^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d275_mixed_packets\\run.py\", line 203, in run\r\n    conf, _, _ = meter.read(FROZEN, digest)\r\n                 ~~~~~~~~~~^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D275_MIXED_PACKETS\\FREEZE.json\r\n",
+      "freeze": "a914b73ab6858b91e06fb52ce2cb50818fbeca4afbd87a816dbdac67038efce3",
+      "status": "PASS"
+    },
+    {
+      "mode": "interrupted",
+      "id": "interrupted-001",
+      "exit": -1,
+      "worker_pid": 24240,
+      "cpu_seconds": 0.40625,
+      "wall_seconds": 0.4742022,
+      "timed_out": false,
+      "killed": true,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "a914b73ab6858b91e06fb52ce2cb50818fbeca4afbd87a816dbdac67038efce3",
+      "status": "PASS",
+      "candidate": "41ac3123fde614362aff66f95fe55e21e1b1b41bed82e23496d2b3b14d53f8e5"
+    },
+    {
+      "mode": "qualify",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 2208,
+      "cpu_seconds": 0.1875,
+      "wall_seconds": 0.192866,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

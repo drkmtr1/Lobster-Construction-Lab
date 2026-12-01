@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D275 independent mixed-parity returning packets and parity-defect deletion.
+**Current objective:** Director C01/S04 review of D275 mixed returning packets and parity-defect deletion.
 
 ## Checkpoints and authority
 
@@ -33,7 +33,8 @@
 - **Latest accepted:** D271 at `9db93dd7132082fd4ae3cca748e59026c0bf037a`. [Acceptance and authority](evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
 - **Latest accepted:** D272 at `4093cc7164fcd80c61c2e8fbdb2a6569b4de28eb` within all five exact reviewed claims. [Acceptance](evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) · [Proof](research/D272_SUPPORT_SEPARATED_ALLOCATION.md) · [C01 review support](research/D272_DIRECTOR_REVIEW_SUPPORT.md).
 - **Latest accepted:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. Exact shared-row transfer, restricted obstruction and independent A/B pinned rays. [Director acceptance](evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Proof](research/D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).
-- **Latest accepted:** D274 at `5410b86478dd446a35dbd8ef83030673c2485f14` in its exact joint correction, conditional donor, shell, literal and restricted collision scopes. [Acceptance](evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md) · [Proof](research/D274_JOINT_ROW_PARITY.md).
+- **Latest accepted:** D274 at `5410b86478dd446a35dbd8ef83030673c2485f14`, separately synchronized at `7454e68e82cfa56d28f3e33deaa153868cbccdaf`. [Acceptance](evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md) · [Proof](research/D274_JOINT_ROW_PARITY.md).
+- **Pending D275:** Canonical mixed returning packets for quotas ≥6 and all four sparse parity types with one distinguished pair varying over a common baseline. Exact odd-remainder deletion and named restoration under actual side conditions. Bounded slice fully classified, with 120 positives and 114 restrictions. [Proof](research/D275_MIXED_RETURNING_PACKETS.md) · [Handoff](handoffs/CODEX-20261130-d275-mixed-packets.md) · [Audited evidence](evidence/validation/D275_MIXED_PACKETS/ARCHIVE_AUDIT.json).
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -69,4 +70,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D275 independent mixed-parity returning packets and parity-defect deletion.**
+**Director C01/S04 review of D275.**

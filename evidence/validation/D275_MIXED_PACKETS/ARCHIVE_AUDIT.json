@@ -1,0 +1,183 @@
+{
+  "schema": "lcl.d275.archive-audit.v1",
+  "status": "PASS",
+  "counts": {
+    "reads": 362,
+    "input_bytes": 779369,
+    "checked_seals": 356,
+    "replacement_identities": 484,
+    "ordinary_carries": 3944,
+    "named_allocations": 242,
+    "original_differences": 15390,
+    "folded_differences": 15390,
+    "positive_certificates": 121,
+    "reflected_rows": 1766,
+    "final_rows": 4065,
+    "actual_marks": 105,
+    "required_marks": 95
+  },
+  "states": {
+    "SCIENTIFIC_POSITIVE": 93,
+    "ABSENT_CANONICAL_CUT": 96,
+    "SYMBOLIC_SUPPLIED": 27,
+    "CANONICAL_EXHAUSTED_BOTH": 18
+  },
+  "nodes": {
+    "primary": 13775,
+    "corroboration": 89826
+  },
+  "visits": {
+    "primary": 111,
+    "corroboration": 18
+  },
+  "science_receipt_sha256": "454b10d0e47fc0bae0a120a6d5c83d116d63776a95c23fc2ec3aa53b9ecae866",
+  "matrix": [
+    {
+      "type": "EE-EE-OE-OE",
+      "marked": false,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 4
+    },
+    {
+      "type": "EE-EE-OE-OE",
+      "marked": true,
+      "status": "ABSENT_CANONICAL_CUT",
+      "count": 8
+    },
+    {
+      "type": "EE-EE-OE-OE",
+      "marked": true,
+      "status": "CANONICAL_EXHAUSTED_BOTH",
+      "count": 6
+    },
+    {
+      "type": "EE-EE-OE-OE",
+      "marked": true,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 10
+    },
+    {
+      "type": "EE-EE-OE-OE",
+      "marked": true,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 8
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": false,
+      "status": "CANONICAL_EXHAUSTED_BOTH",
+      "count": 1
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": false,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 5
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": false,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 2
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": true,
+      "status": "ABSENT_CANONICAL_CUT",
+      "count": 32
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": true,
+      "status": "CANONICAL_EXHAUSTED_BOTH",
+      "count": 5
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": true,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 25
+    },
+    {
+      "type": "OE-OE-OE-OE",
+      "marked": true,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 2
+    },
+    {
+      "type": "OO-EE-OE-OE",
+      "marked": false,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 5
+    },
+    {
+      "type": "OO-EE-OE-OE",
+      "marked": false,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 3
+    },
+    {
+      "type": "OO-EE-OE-OE",
+      "marked": true,
+      "status": "ABSENT_CANONICAL_CUT",
+      "count": 32
+    },
+    {
+      "type": "OO-EE-OE-OE",
+      "marked": true,
+      "status": "CANONICAL_EXHAUSTED_BOTH",
+      "count": 3
+    },
+    {
+      "type": "OO-EE-OE-OE",
+      "marked": true,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 25
+    },
+    {
+      "type": "OO-EE-OE-OE",
+      "marked": true,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 4
+    },
+    {
+      "type": "OO-OO-EE-EE",
+      "marked": false,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 4
+    },
+    {
+      "type": "OO-OO-EE-EE",
+      "marked": false,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 2
+    },
+    {
+      "type": "OO-OO-EE-EE",
+      "marked": true,
+      "status": "ABSENT_CANONICAL_CUT",
+      "count": 24
+    },
+    {
+      "type": "OO-OO-EE-EE",
+      "marked": true,
+      "status": "CANONICAL_EXHAUSTED_BOTH",
+      "count": 3
+    },
+    {
+      "type": "OO-OO-EE-EE",
+      "marked": true,
+      "status": "SCIENTIFIC_POSITIVE",
+      "count": 19
+    },
+    {
+      "type": "OO-OO-EE-EE",
+      "marked": true,
+      "status": "SYMBOLIC_SUPPLIED",
+      "count": 2
+    }
+  ],
+  "objective": "Archived arithmetic, no project checker or solver invoked",
+  "process_cpu_seconds": 0.203125,
+  "elapsed_wall_seconds": 0.5776429999968968
+}

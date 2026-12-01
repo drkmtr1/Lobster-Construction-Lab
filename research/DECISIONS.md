@@ -1499,3 +1499,7 @@ Keep the distinction between midpoint parity correction, simultaneous resource p
 ## D274 Director acceptance and D275 authority
 
 The Director accepted the exact D274 scopes at `5410b86478dd446a35dbd8ef83030673c2485f14`. Owner forwarding authorizes D275 only. Test independent mixed returning packets before spending resources on larger ordinary marked donors. Apply MT-06 and MT-07 jointly by parity-defect deletion and exact named restoration. [Intake and authority](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md).
+
+## D275 separate exact packet supply from named parity-defect deletion
+
+The dense and sparse hand constructions settled some bounded keys and the cut masks decided 96 others. The qualified unresolved slice exercised two exact independent traversals for restricted negatives. No full clamp-registry traversal was required or authorized. The marked results support independent growth of a distinguished actual pair and the exact deletion-log consumer under actual capacities and an independently supplied odd remainder. Retain all historical D235 and D267 scopes and keep broader sparse packet and mixed-kernel supply open. [Primary proof](D275_MIXED_RETURNING_PACKETS.md) · [Handoff](../handoffs/CODEX-20261130-d275-mixed-packets.md)

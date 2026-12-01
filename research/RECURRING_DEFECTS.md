@@ -66,3 +66,7 @@ A folded edge uses the actual exterior branch center and the replacement inner r
 ## D271 independent preservation audit offset
 
 The preservation skeleton's terminal difference base is h+1, while the exchange base is h. Derive the start from the actual occupied skeleton spectrum rather than borrowing a residual index convention. The read-only audit detected its own h−1 substitution against the literal original incidence and was corrected separately. D271 fixed artifacts and protected checker never changed. [Review](../evidence/validation/D271_PARITY_SHELLS/REVIEWS.md).
+
+## D275 interrupted candidate readiness
+
+A prefreeze implementation review caught a race between exclusive creation and complete writing of the raw candidate. File existence alone cannot authorize the interruption probe or prove raw bytes survived. Read back the intended closed record, bind its hash and the exact admitted worker PID, then interrupt. Require the worker to exit and withhold the terminal receipt. The D275 controlled interrupted worker left precisely the expected hash-bound raw record and no receipt. The stale-binding path separately rejected before admission. These are prospective regression controls. D274's independently corrected PowerShell key-type audit and all prior attempt evidence retain their original scope. [Review and lifetimes](../evidence/validation/D275_MIXED_PACKETS/REVIEWS_AND_ACCOUNTING.md) · [Interrupted archive](../evidence/validation/D275_MIXED_PACKETS/interrupted-001/archive.json).

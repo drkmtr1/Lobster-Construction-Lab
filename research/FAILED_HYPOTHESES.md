@@ -1523,3 +1523,27 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   "navigation":[],"supersedes":[]
 }
 ```
+
+## D275 short packet cut and fixed-placement restrictions
+
+**Pending restricted dispositions.** Exactly 96 of the 208 marked first-growth predicates lack a required scheduled slot at every uniform cut. Dual exact enumeration additionally exhausts 17 marked predicates and the unmarked `21212121` minimum. The physical OE OE OE OE type has other constructive placements. These are neither unrestricted ordinary negatives nor failures of every returning architecture.
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D275-EXACT-SHORT-RESTRICTIONS","investigations":["D275"],"kind":"obstruction","status":"pending",
+  "title":"Restricted short-cut and ordered packet failures",
+  "aliases":["96 absent masks","21212121","17 marked exhausted"],
+  "mechanism":"Exact scheduled-slot obstruction or independently corroborated row-cover exhaustion.",
+  "input":"The exact frozen 234-key slice with fixed canonical ordered quotas and requested marks.",
+  "topology":"Canonical width-four S2 packets, short-width cuts and both indexed anchors.",
+  "domain":"The recorded fixed placement and mark predicates alone.",
+  "ports":"Both tagged alphabets with exact inherited replacements and fresh designations.",
+  "resources":"Actual short cut masks and two exhaustive search orders without state merging.",
+  "output":"114 exact scoped restrictions and zero ordinary exclusions.",
+  "exclusion":"Other placements of a physical type and other unmarked or compatible architectures remain separate.",
+  "dependencies":["K-D275-DENSE-MIXED-RETURN"],"compatibility":[],
+  "primary":["research/D275_MIXED_RETURNING_PACKETS.md::### Exact slice dispositions"],
+  "disposition":["research/FAILED_HYPOTHESES.md::## D275 short packet cut and fixed-placement restrictions"],
+  "navigation":["handoffs/CODEX-20261130-d275-mixed-packets.md"],"supersedes":[]
+}
+```
