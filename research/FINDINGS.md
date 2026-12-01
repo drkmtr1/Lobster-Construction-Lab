@@ -4223,7 +4223,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D278 exact sparse unit-high and two-even cap suppliers
 
-**Pending Director C01/S04.** The indexed pre-anchor terminal cap has exact canonical unit-high criterion 2q(L1)+q(L2)−q(L4)≤6 when L1,L3 are positive odd and L2,L4 positive even. Standard six-unit even-flank supply is exact at Q=2; alternate six-unit supply is exact at p≤Q+4. The quantified standard odd-flank route selects two even interior magnitudes into distinct free pairs under the stated odd companion premises.
+**Director accepted.** The indexed pre-anchor terminal cap has exact canonical unit-high criterion 2q(L1)+q(L2)−q(L4)≤6 when L1,L3 are positive odd and L2,L4 positive even. Standard six-unit even-flank supply is exact at Q=2; alternate six-unit supply is exact at p≤Q+4. The quantified standard odd-flank route selects two even interior magnitudes into distinct free pairs under the stated odd companion premises.
 
 ```lcl-capability
 {
@@ -4231,12 +4231,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations": [
     "D278"
   ],
-  "status": "pending",
+  "status": "accepted",
   "compatibility": [],
   "disposition": [
     "research/FINDINGS.md::## D278 exact sparse unit-high and two-even cap suppliers"
   ],
   "navigation": [
+    "evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md",
     "handoffs/CODEX-20261130-d278-terminal-defect-absorption.md"
   ],
   "supersedes": [],
@@ -4269,7 +4270,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D278 lifted physical-arm registry and selected defect deletion
 
-**Pending Director C01/S04.** The bounded normalized physical registry supplies 140/153 standard and 93/95 alternate words with exact whole-word magnitude lifts. For an actual selected cap and independently supplied core, the side-count predicate and accepted D267/D276/D277 logs yield ordinary original and reversal after absorbing one or two last even interior names.
+**Director accepted.** The bounded normalized physical registry supplies 140/153 standard and 93/95 alternate words with exact whole-word magnitude lifts. For an actual selected cap and independently supplied core, the side-count predicate and accepted D267/D276/D277 logs yield ordinary original and reversal after absorbing one or two last even interior names.
 
 ```lcl-capability
 {
@@ -4277,12 +4278,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations": [
     "D278"
   ],
-  "status": "pending",
+  "status": "accepted",
   "compatibility": [],
   "disposition": [
     "research/FINDINGS.md::## D278 lifted physical-arm registry and selected defect deletion"
   ],
   "navigation": [
+    "evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md",
     "handoffs/CODEX-20261130-d278-terminal-defect-absorption.md"
   ],
   "supersedes": [],

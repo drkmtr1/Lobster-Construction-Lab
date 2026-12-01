@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** Director C01/S04 review of D278 terminal defect absorption.
+**Current objective:** D279 parity-changing skew transport and two-axis reservoir steering.
 
 ## Checkpoints and authority
 
@@ -37,7 +37,7 @@
 - **Latest accepted:** D275 at `ea54a32da7edf27dd75d1c89e3b146dad742a097`, separately synchronized at `da56293b921275bf361ce046eda630d60f2f5146`. [Acceptance](evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Proof](research/D275_MIXED_RETURNING_PACKETS.md).
 - **Latest accepted D276:** `ce1a428bc28e8a3ad6f26764f387e3c088f2ab77`, separately synchronized at `33f3c792f6a5aa8d9274cdf8a69871c2492abdff`. All positive magnitudes in the four specified mixed physical pair types have adaptive S2 return. Coverage is 213 joint-marked physical patterns plus four exact alternate suppliers. Exact actual-side grouping and odd-remainder reverse restoration apply. [Director acceptance](evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md). [Proof](research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md) · [Audit](evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/ARCHIVE_AUDIT.json) · [Handoff](handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md).
 - **Latest accepted D277:** `7235f260c92422e66598cb50c06d21b172d7fbfe`. [Director acceptance](evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md). All registered h≥10 with odd interiors and odd left flank have compatible arbitrary positive right exterior. Exact five-vector defect grouping extends into this remainder. All ten g5 bases are symbolic. [Proof](research/D277_PARITY_FLEXIBLE_EXTERIOR.md) · [Audit](evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/ARCHIVE_AUDIT.json) · [Handoff](handoffs/CODEX-20261130-d277-parity-flexible-exterior.md).
-- **Pending D278:** Exact unit-high two-even cap cones and clipped moment; 140/153 standard and 93/95 alternate magnitude words supplied. Fifteen residual physical arms retain exact scope. Reconstruction requires the actual selected compatible core/log. [Proof](research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md) · [Audit](evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/ARCHIVE_AUDIT.json) · [Handoff](handoffs/CODEX-20261130-d278-terminal-defect-absorption.md).
+- **Latest accepted D278:** `68c1d0d2b98cd6417eb99d25c5a6c0ed16150cf8`. [Director acceptance](evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md). Exact unit-high two-even cap cones and clipped moment; 140/153 standard and 93/95 alternate magnitude words supplied. Fifteen residual physical arms retain exact scope. Reconstruction requires the actual selected compatible core/log. [Proof](research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md) · [Audit](evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/ARCHIVE_AUDIT.json) · [Handoff](handoffs/CODEX-20261130-d278-terminal-defect-absorption.md).
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -73,4 +73,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director C01/S04 review of D278.**
+**D279 parity-changing skew transport and two-axis reservoir steering.**

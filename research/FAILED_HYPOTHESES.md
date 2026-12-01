@@ -1619,7 +1619,7 @@ Strictly positive supporting shifts give no preimage of the first upper output i
 
 ## D278 clipped lower moment and exact canonical sparse complement
 
-**Pending scoped review.** Four unit high demands imply X_LL≤1. Standard even flank with other even low Q≥4 and six other unit demands fails even without marks. Alternate even flank with six other unit demands requires p≤Q+4, attained by exact separate operands. Thus Q≥4, p≥Q+6 excludes both compared canonical cap views, including a frozen matched named graph. Fourteen other ordered marked predicates were independently exhausted at their exact scope.
+**Director accepted the restricted scope.** Four unit high demands imply X_LL≤1. Standard even flank with other even low Q≥4 and six other unit demands fails even without marks. Alternate even flank with six other unit demands requires p≤Q+4, attained by exact separate operands. Thus Q≥4, p≥Q+6 excludes both compared canonical cap views, including a frozen matched named graph. Fourteen other ordered marked predicates were independently exhausted at their exact scope.
 
 ```lcl-capability
 {
@@ -1627,12 +1627,13 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   "investigations": [
     "D278"
   ],
-  "status": "pending",
+  "status": "refuted",
   "compatibility": [],
   "disposition": [
     "research/FAILED_HYPOTHESES.md::## D278 clipped lower moment and exact canonical sparse complement"
   ],
   "navigation": [
+    "evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md",
     "handoffs/CODEX-20261130-d278-terminal-defect-absorption.md"
   ],
   "supersedes": [],

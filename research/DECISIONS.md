@@ -1527,3 +1527,7 @@ D277 is accepted in its exact all-height and indexed reconstruction scopes. D278
 ## D278 terminal cap suppliers and scoped architectural limit
 
 Use final-cap independence to absorb selected last even names. The clipped lower-cut moment is decisive on the two canonical six-unit views. Audit whole-word lifts separately from fixed row exhaustion and select a genuinely supplied incoming core on the remaining actual names. Preserve all 15 residual physical arms and the 14 restricted ordered double exhaustions. Return to Director C01/S04. [Proof](../research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md) · [Review](../handoffs/CODEX-20261130-d278-terminal-defect-absorption.md).
+
+## Director accepts D278 and Owner forwards D279
+
+D278 accepted at its exact cap, finite-basis and restricted-negative scopes. D279 tests parity-changing continuation at supplied genuine skews, with independent sources, exact transport and conditional bounded source predicates only where useful. [Acceptance and authority](../evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md).
