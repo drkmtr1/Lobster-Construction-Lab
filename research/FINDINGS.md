@@ -4320,15 +4320,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D279 parity-changing skew and indexed transport
 
-**Pending Director C01/S04.** Exact low/high insertions, canonical transport of the skew, and per-parent budgets yield conditional unbounded original supply and odd-total compatible return extensions. The matched named D278 bypass has \(Q=6\), arbitrary positive left flank and unit other demands. D278's marked residuals remain unchanged. The registered source gates supplied 37 exact cuts. [Proof](D279_PARITY_CHANGING_SKEW.md).
+**Director accepted.** Exact low/high insertions, canonical transport of the skew, and per-parent budgets yield conditional unbounded original supply and odd-total compatible return extensions. The matched named D278 bypass has \(Q=6\), arbitrary positive left flank and unit other demands. D278's marked residuals remain unchanged. The registered source gates supplied 37 exact cuts. [Proof](D279_PARITY_CHANGING_SKEW.md).
 
 ```lcl-capability
 {
   "schema": 1,
   "investigations": ["D279"],
-  "status": "pending",
+  "status": "accepted",
   "compatibility": [],
-  "disposition": ["research/FINDINGS.md::## D279 parity-changing skew and indexed transport"],
+  "disposition": ["research/FINDINGS.md::## D279 parity-changing skew and indexed transport", "evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md"],
   "navigation": ["handoffs/CODEX-20261130-d279-two-axis-skew.md", "evidence/validation/D279_TWO_AXIS_SKEW/ARCHIVE_AUDIT.json"],
   "supersedes": [],
   "id": "K-D279-TWO-AXIS-SKEW-TRANSPORT",

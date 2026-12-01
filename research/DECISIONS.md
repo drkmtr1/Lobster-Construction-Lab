@@ -1535,3 +1535,7 @@ D278 accepted at its exact cap, finite-basis and restricted-negative scopes. D27
 ## D279 exact steering and scoped source release
 
 Use independent canonical even stages, then add parity-changing increments at actual hosts enabled by the transported skew. Charge movement to each actual parent, including repeated visits. Fixed qualification separated the constructive or analytically excluded source cuts before releasing 24 residual predicates. The two exact traversals jointly exhausted three scoped negatives. Preserve audited positives and all D278 dispositions. C02 remains KEEP v26. Return to Director C01/S04 with D279 pending. [Proof](D279_PARITY_CHANGING_SKEW.md) · [Handoff](../handoffs/CODEX-20261130-d279-two-axis-skew.md).
+
+## Director accepts D279 and Owner forwards D280
+
+D279 is accepted within its exact indexed, conditional and restricted source scopes. D280 targets bounded endpoint corrections and real direct-leaf reconstruction. Any science requires creation-time commitment containment through drain. Preserve the D279 bootstrap limitation and all D278 residuals. [Acceptance and authority](../evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md).
