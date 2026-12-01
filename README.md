@@ -16,6 +16,8 @@ C:\Users\Will\Projects\Lobster_Construction_Lab
 
 For an existing checkout, start with [AGENTS.md](AGENTS.md), [STATE.md](STATE.md) and the [compact context protocol](docs/CONTEXT_PROTOCOL.md). [START_HERE.md](START_HERE.md) separates optional first-time setup and the H010 demonstration from active task authority.
 
+The [master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) connects accepted results and open obligations to the universal goal. The [research selection worksheet](docs/RESEARCH_SELECTION.md) explains how a completed result changes the next decision. Both are source-linked navigation; `STATE.md` retains the sole live action.
+
 The core needs no third-party Python packages. Use 64-bit CPython 3.12 or 3.13. The original release validation used Linux/Python 3.12. Later Windows execution evidence has its own recorded scopes.
 
 ## What works now
@@ -47,6 +49,8 @@ The four-pair diagnostic in `configs/b2_pilot.json` is intentionally small. Its 
 |---|---|
 | Current objective and one next action | `STATE.md` |
 | Session intake, source retrieval and transitions | `docs/CONTEXT_PROTOCOL.md` |
+| Universal dependencies, exact coverage and closure criteria (navigation) | [Master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) |
+| Successor comparison and complete task-packet worksheet (navigation) | [Research selection](docs/RESEARCH_SELECTION.md) |
 | Historical B2 research plan and milestones | `docs/RESEARCH_PLAN.md` |
 | Definitions, profiles, interfaces, counting convention | `docs/MATHEMATICS.md` |
 | Accepted retained/project findings | `research/FINDINGS.md` |

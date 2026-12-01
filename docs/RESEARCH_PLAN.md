@@ -2,6 +2,8 @@
 
 **Historical B2 roadmap and later strategic references.** The task selections, milestones and commands below record their own checkpoints. Use [live STATE.md](../STATE.md) and [context intake](CONTEXT_PROTOCOL.md) for current work. Measured results belong in experiment artifacts and the research ledgers. Method and source IDs are in [METHOD_SELECTION.md](METHOD_SELECTION.md) and [SOURCES.md](SOURCES.md).
 
+For the current universal-goal dependency map, exact coverage and closure criteria, see the [master theorem roadmap](../research/MASTER_THEOREM_ROADMAP.md). The [selection worksheet](RESEARCH_SELECTION.md) implements existing dependency-first decisions without changing the historical plan below or creating a second live action.
+
 ## Retained strategic assessment
 
 The [D207 strategic assessment](../research/D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md) and [supplier and domain inventory](../research/D207_SUPPLIER_INVENTORY.md) record the dependency map and compatibility conditions at that checkpoint. The strategy prioritizes independently compatible ordinary suppliers with actual ports, resource allocation and structural coverage. The two-section plan below gives the historical baseline for those specific constructions.
