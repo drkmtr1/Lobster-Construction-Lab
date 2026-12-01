@@ -1686,3 +1686,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D283 structural renewal beyond supplied bands and gaps
 
 **Director accepted.** The affine attachment criterion, zero-width inverse, extreme renewal with direct leaves, fixed-deficit coupled spine progression and separate nonextreme two-cut supplies apply in their exact domains. General independent renewal, arbitrary hosts and structures, multi-center or alternating occupied/empty section words, adaptive old orders where the registered menu is exhausted, and universal decomposition, initialization and closure remain open. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md).
+
+## D284 complete registered union and arbitrary-core complement
+
+**Pending Director review.** The complete 546-chamber D283/D284 extension union separates independent magnitudes from the studied small structural substrates. General graceful compatible core supply, adaptive residual choice outside those fields, arbitrary branch and spine decomposition and universal initialization/closure remain open. Simultaneous path and nested-star programs prove unbounded-size partial domains, with a complementary bare-star restriction. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md).

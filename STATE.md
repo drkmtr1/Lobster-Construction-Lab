@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D284 joint dormant-bank compatibility and adaptive core reconstruction.
+**Current objective:** Director C01/S04 review of D284 joint dormant-bank compatibility and adaptive core reconstruction.
 
 ## Checkpoints and authority
 
@@ -45,6 +45,8 @@
 
 ## Exact mathematical state
 
+- **Pending D284:** exact local bank and pairwise precedence criterion, zero-residual limitations, and arbitrary-size constructive path and nested-star domains. P cores supply all 44 residual representatives and 150 named cases. Together with D283, this closes the registered union of 546 named magnitude chambers. [Proof](research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](handoffs/CODEX-20261201-d284-dormant-banks.md).
+
 - **Director-accepted D283 at 66bfee04dd644e65d3a2808b2848735a94052a0a:** exact affine structural attachment and prefix signatures, zero-width retraction, independent extreme and selected nonextreme supply, and coupled renewed spine extension. The fixed-menu result is 115 supplied and 44 jointly exhausted representative chambers, transferring to 396 supplied and 150 restricted named chambers. [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).
 
 - **Director-accepted D282 at 19de449eac080cbe3a24274901e0d60baa9fcdb4:** all 13 weighted classes supply the 75 residual named masks. Together with the 1,701 supported D281 masks this supplies all magnitudes on the 324 registered parity-compressed profiles. Universal one-slot supply fails even with changing orders. [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](handoffs/CODEX-20261130-d282-weighted-blocks.md).
@@ -80,4 +82,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D284 joint dormant-bank compatibility and adaptive core reconstruction.** [Acceptance and authority](evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md).
+**Director C01/S04 review of D284.** [Proof](research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](handoffs/CODEX-20261201-d284-dormant-banks.md).

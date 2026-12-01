@@ -1571,3 +1571,7 @@ Retain all old independent slopes and actual graph identities. Use extreme and f
 ## Director accepts D283 and Owner forwards D284
 
 The exact affine-attachment and restricted dispositions are accepted. D284 investigates adaptive independently supplied cores with joint dormant-bank compatibility. Retain v27, adopted revision 2 and repository reliability v17. [Acceptance and authority](../evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md).
+
+## D284 independently compatible cores replace frozen orders in the residual
+
+Adopt the exact finite bank predicate for the 44 residual representatives. Separate local cut conditions, pair compatibility and consistent gap order. The bounded release supplied all targets on P cores. Keep both variants in the binding and record R as unused after verified supply. Retain the pre-native JSON binding failure and executed narrow repair. Return D284 pending Director C01/S04. [Registration](../evidence/validation/D284_DORMANT_BANKS/REGISTRATION.md) · [Proof](D284_DORMANT_BANK_COMPATIBILITY.md).

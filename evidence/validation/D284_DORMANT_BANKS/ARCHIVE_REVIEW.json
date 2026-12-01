@@ -1,0 +1,97 @@
+{
+  "actual_science_accounting": {
+    "events": 2468334,
+    "input_bytes": 34153113,
+    "named_evaluations": 600,
+    "output_bytes": 257512
+  },
+  "archive_audit_accounting": {
+    "bytes_read": 12034921,
+    "cpu_seconds": 0.296875,
+    "discovery_nodes": 0,
+    "events": 575515,
+    "inherited_dormant_bank_logs": 860,
+    "preserved_failed_source_bindings": 6,
+    "prior_git_blobs": 5,
+    "protected_calls": 0,
+    "receipt_payload_seals": 10,
+    "runtime_bindings": 97,
+    "sha256_matches": 156,
+    "source_bindings": 42,
+    "unmeasured_bootstrap_reserve_cpu_seconds": 1,
+    "unmeasured_bootstrap_reserve_input_bytes": 1048576,
+    "variant_member_original_crosswalks": 300,
+    "wall_seconds": 0.30061730003217235
+  },
+  "failed_pre_native_preserved": true,
+  "freeze": "11ce0af8b9b9fc01a6ed4f81015f2d1730258ea909189ced93be5d60460af453",
+  "limitation": "Seal and evidence checks plus qualified audit rerun. No protected checker, native lifecycle, or scientific traversal was replayed.",
+  "native_lifecycle_archives": 4,
+  "recorded_search_counters": [
+    {
+      "bank": 82862,
+      "core": 227288
+    },
+    {
+      "bank": 0,
+      "core": 0
+    }
+  ],
+  "registry": {
+    "cases": 44,
+    "core_orders": {
+      "7": 2,
+      "8": 9,
+      "9": 21,
+      "10": 33,
+      "11": 21,
+      "12": 2
+    },
+    "named": 150,
+    "variants": 88
+  },
+  "separately_replayed_qualified_audit": {
+    "fixed": {
+      "archived_endpoint_differences": 72,
+      "archived_labelings": 8,
+      "cases": 2,
+      "core_member_edges": 8,
+      "core_member_slots": 10,
+      "dispositions": {
+        "SUPPLIED": 2
+      },
+      "fresh_slot_names": 16,
+      "frozen_graph_seals": 8,
+      "independent_directions": 4,
+      "isolated_endpoint_differences": 92,
+      "isolated_labelings": 8,
+      "named_certificates": 2,
+      "rank_interval_checks": 80,
+      "retained_slot_names": 28,
+      "variant_records": 2
+    },
+    "science": {
+      "archived_endpoint_differences": 11220,
+      "archived_labelings": 600,
+      "cases": 44,
+      "core_member_edges": 2604,
+      "core_member_slots": 2904,
+      "dispositions": {
+        "SUPPLIED": 44
+      },
+      "fresh_slot_names": 2104,
+      "frozen_graph_seals": 1200,
+      "independent_directions": 155,
+      "isolated_endpoint_differences": 18326,
+      "isolated_labelings": 1052,
+      "named_certificates": 150,
+      "primary_bank": 82862,
+      "primary_core": 227288,
+      "primary_visits": 44,
+      "rank_interval_checks": 3860,
+      "retained_slot_names": 5924,
+      "variant_records": 88
+    }
+  },
+  "status": "PASS"
+}

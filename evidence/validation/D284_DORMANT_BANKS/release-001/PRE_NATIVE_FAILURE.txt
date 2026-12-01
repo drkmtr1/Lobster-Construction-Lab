@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d284_dormant_banks\run.py", line 222, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d284_dormant_banks\run.py", line 195, in main
+    conf,_=admit(stack,meter,digest)
+           ~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d284_dormant_banks\run.py", line 100, in admit
+    require(conf==bindings(meter)|{"originals":conf["originals"]},"exact current freeze binding")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d279_two_axis_skew\model.py", line 8, in require
+    raise ValueError(reason)
+ValueError: exact current freeze binding

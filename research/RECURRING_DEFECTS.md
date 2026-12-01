@@ -82,3 +82,7 @@ The first fixed launch passed suspended membership and failed the second members
 ## D281 pure support versus coupled witness contract
 
 The first admitted fixed job rejected the reflected M-run because its caller treated two different-parent cancelling columns as independent pure group increments. The failure is archived. The corrected fixed control explicitly supplies both widths and asserts rejection of the original implicit call. Science retains the exact pure group mask predicate. The corrected freeze and native stale/interrupted controls were executed before release. [Failure and repair scope](../evidence/validation/D281_SIBLING_INFLATION/REVIEWS_AND_ACCOUNTING.md).
+
+## D284 exact configuration JSON type round trip
+
+Release-001 stopped before native creation when tuple-valued engine envelopes serialized to JSON arrays and reopened as lists. Exact admission correctly rejected the mismatch. The reviewed fix normalizes only the two configuration containers at the serialization boundary. The actual failing freeze, source bytes and diagnostic are retained. The fresh release reproduces the old failure in the isolated round-trip check and passes complete fixed admission with unchanged exact budgets. [Failed snapshot](../evidence/validation/D284_DORMANT_BANKS/release-001/PRE_NATIVE_FAILURE.txt) · [Executed reproducer](../evidence/validation/D284_DORMANT_BANKS/release-002/PRE_NATIVE_REGRESSION.json).

@@ -169,3 +169,7 @@ MT-03/04/08/09 gain a finite affine representation per bounded split model and i
 ### D283 accepted affine structural extension
 
 MT-03/04 gain an exact affine attachment and old-gap test. MT-08/09/10 gain new actual structure with independent magnitudes, arbitrary finite direct-leaf or empty-section tails from extreme hosts and coupled genuine-center renewal. MT-11/12/13 gain the conditional composition, retraction and named recovery. General ports, independent arbitrary occupied sections and compatible decomposition/closure remain open. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).
+
+### D284 pending simultaneous bank compatibility
+
+MT-03/04/08/09/10 gain independent simultaneous bank selection and arbitrary-size constructive path and nested-star families. MT-11/12/13 gain a finite exact selector and actual reconstruction from compatible reduced cores. Adaptive P variants close the 44 D283 residual representatives, yielding the 546-chamber registered union. General residual choices, structural supply and decomposition/closure are still open. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).

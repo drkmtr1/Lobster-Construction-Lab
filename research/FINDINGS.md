@@ -4466,3 +4466,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 1. Exact relative-order attachment criterion","research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 2. Zero-slot retraction and actual names","research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 3. Extreme hosts and compatible spine renewal","research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 4. Nonextreme rooted suppliers"]
 }
 ```
+
+## D284 joint dormant-bank compatibility and adaptive core supply
+
+**Pending Director review.** Exact local bank cuts and coherent pair projections characterize joint independent growth on an actual graceful core. Path and nested-star constructions supply arbitrary-size instances, and bare-star intermediate-rank conflict excludes universal parity-zero residual selection. All 44 D283 residual chambers have supplied P variants, transferring to 150 actual named chambers. The registered D283/D284 union is complete across 546 named magnitude chambers. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md) · [Dispositions](../evidence/validation/D284_DORMANT_BANKS/release-002/science-001/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D284"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D284 joint dormant-bank compatibility and adaptive core supply"],
+  "navigation":["handoffs/CODEX-20261201-d284-dormant-banks.md","evidence/validation/D284_DORMANT_BANKS/ARCHIVE_REVIEW.json"],
+  "supersedes":[],
+  "id":"K-D284-JOINT-DORMANT-BANKS",
+  "kind":"reconstruction",
+  "title":"Joint dormant-bank compatibility on independently graceful cores",
+  "aliases":["dormant leaf slots","compatible pairs","nested star banks","adaptive core"],
+  "mechanism":"Check single or equal-pair cut coefficients, merge coherent two-bank projections and restore exact actual named sibling groups.",
+  "input":"An independently supplied graceful core and actual retained parent and deleted-sibling data.",
+  "topology":"General finite cores for the selector, and constructive paths and nested-star families.",
+  "domain":"Arbitrary independent bank magnitudes in each compatible placement and all 546 named chambers in the registered D283/D284 union.",
+  "ports":"Actual retained bank parents and old label and difference gaps.",
+  "resources":"Both exact palettes, local cut and old threshold coefficients, jointly acyclic within-gap comparisons, and actual names.",
+  "output":"Graceful actual expansion with exact independent growth at each admitted actual parent.",
+  "exclusion":"Bare stars with all arms active cannot always use zero-residual single/equal-pair banks. Universal core supply and decomposition remain open.",
+  "dependencies":["K-D283-AFFINE-ROOTED-ATTACHMENT","K-D282-WEIGHTED-BLOCK-RECONSTRUCTION"],
+  "primary":["research/D284_DORMANT_BANK_COMPATIBILITY.md::## 1. Local cuts, own growth and difference gaps","research/D284_DORMANT_BANK_COMPATIBILITY.md::## 2. Exact global gluing","research/D284_DORMANT_BANK_COMPATIBILITY.md::## 3. Variable-size constructive supply and its limits","research/D284_DORMANT_BANK_COMPATIBILITY.md::## 4. Actual residuals and reconstruction"]
+}
+```
