@@ -4556,3 +4556,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 1. Actual rank programs and spectrum equivalence","research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 2. Finite marked-copy arithmetic","research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 3. Pure integer decision and checked shortcuts"]
 }
 ```
+
+## D287 whole-spine rank grammars and structural coverage
+
+**Pending independent Director C01/S04.** At most four marked positions reduce possible collisions in annotated regular spine languages to exact integer systems with Euler segment balances. A signed-minor bound gives a terminating purely integral decision. Physical projection and automaton inclusion certify structural coverage with exact independent magnitudes. Alternate B and retained A compose in the nonempty language with at most one B, which must be initial. The matching exact grammar residual consists of A/B words with a noninitial B. The registered literal-order all-word predicate is analytically excluded, with a stronger exclusion for any fixed number of classes retaining the literal B order. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Dispositions](../evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D287"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D287 whole-spine rank grammars and structural coverage","evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d287-whole-spine.md","evidence/validation/D287_WHOLE_SPINE/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D287-WHOLE-SPINE-RANK-GRAMMARS",
+  "kind":"reconstruction",
+  "title":"Finite arithmetic and coverage tests for whole-spine rank grammars",
+  "aliases":["physical word automaton","Euler segment balance","structural coverage","marked spine connector"],
+  "mechanism":"Enumerate guarded edge endpoints and Euler transition supports for finite collision certification, then test inclusion in the exact physical projection.",
+  "input":"A supplied annotated regular language, signed ordered vertex classes and exact parameter maps for actual affine leaf slots.",
+  "topology":"Actual finite spine words with branch centers, direct leaves, empty sections and named connectors.",
+  "domain":"All accepted words and independent magnitudes of a certified supplied grammar; direct sweeps, retained one-center and packet routes, and optional initial B followed by arbitrary A.",
+  "ports":"Exact actual consecutive spine vertices and most-recent-spine attachments, with retained magnitude and incidence bindings.",
+  "resources":"Both exact palettes, typed automaton arcs, occupied weakly connected flows, protected independent magnitudes and physical-word coverage.",
+  "output":"Terminating named graceful reconstruction for admitted words, or a realizable collision or missing structural word at the declared interface.",
+  "exclusion":"The fixed literal B order cannot repeat under signed classes at all independent magnitudes. This leaves adaptive programs, general A/B supply and universal decomposition open.",
+  "dependencies":["K-D286-NONHEREDITARY-RANK-PROGRAMS","K-D285-REPEATABLE-STRUCTURAL-PACKETS"],
+  "primary":["research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 2. Marked positions and exact regular segment arithmetic","research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 4. Structural projection, coverage and reconstruction","research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 5. Constructive variable-spine instances"]
+}
+```

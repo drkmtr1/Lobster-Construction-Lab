@@ -6784,6 +6784,62 @@
       "title": "Exact arithmetic certificates for nonhereditary rank programs",
       "topology": "Fixed singleton-width core order, fresh rooted components with exact one-core attachment and no interpacket edges."
     },
+    "K-D287-WHOLE-SPINE-RANK-GRAMMARS": {
+      "aliases": [
+        "physical word automaton",
+        "Euler segment balance",
+        "structural coverage",
+        "marked spine connector"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D286-NONHEREDITARY-RANK-PROGRAMS",
+        "K-D285-REPEATABLE-STRUCTURAL-PACKETS"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D287 whole-spine rank grammars and structural coverage",
+        "evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:4560",
+        "evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json"
+      ],
+      "domain": "All accepted words and independent magnitudes of a certified supplied grammar; direct sweeps, retained one-center and packet routes, and optional initial B followed by arbitrary A.",
+      "exclusion": "The fixed literal B order cannot repeat under signed classes at all independent magnitudes. This leaves adaptive programs, general A/B supply and universal decomposition open.",
+      "id": "K-D287-WHOLE-SPINE-RANK-GRAMMARS",
+      "input": "A supplied annotated regular language, signed ordered vertex classes and exact parameter maps for actual affine leaf slots.",
+      "investigations": [
+        "D287"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Enumerate guarded edge endpoints and Euler transition supports for finite collision certification, then test inclusion in the exact physical projection.",
+      "navigation": [
+        "handoffs/CODEX-20261201-d287-whole-spine.md",
+        "evidence/validation/D287_WHOLE_SPINE/REVIEWS_AND_ACCOUNTING.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261201-d287-whole-spine.md",
+        "evidence/validation/D287_WHOLE_SPINE/REVIEWS_AND_ACCOUNTING.md"
+      ],
+      "origin": "research/FINDINGS.md:4564",
+      "output": "Terminating named graceful reconstruction for admitted words, or a realizable collision or missing structural word at the declared interface.",
+      "ports": "Exact actual consecutive spine vertices and most-recent-spine attachments, with retained magnitude and incidence bindings.",
+      "primary": [
+        "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 2. Marked positions and exact regular segment arithmetic",
+        "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 4. Structural projection, coverage and reconstruction",
+        "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 5. Constructive variable-spine instances"
+      ],
+      "primary_locators": [
+        "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md:19",
+        "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md:52",
+        "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md:60"
+      ],
+      "resources": "Both exact palettes, typed automaton arcs, occupied weakly connected flows, protected independent magnitudes and physical-word coverage.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Finite arithmetic and coverage tests for whole-spine rank grammars",
+      "topology": "Actual finite spine words with branch centers, direct leaves, empty sections and named connectors."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -7490,6 +7546,14 @@
       "sha256_lf": "a0ad140b235e6e1137cbbcad38eec83aa40ac629385a652983c76b3f0bf49aa9",
       "utf8_lf_bytes": 2126
     },
+    "evidence/validation/D287_WHOLE_SPINE/DISPOSITIONS.json": {
+      "sha256_lf": "96e2b35872c08b0ea3098d3c83dab3ac80b5172acd9c015317703459e7801174",
+      "utf8_lf_bytes": 882
+    },
+    "evidence/validation/D287_WHOLE_SPINE/REVIEWS_AND_ACCOUNTING.md": {
+      "sha256_lf": "7cd847f83f5c46a693738a60710211ae131fb1167164e996d57e7399b6cf057b",
+      "utf8_lf_bytes": 5895
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -7609,6 +7673,10 @@
     "handoffs/CODEX-20261201-d286-rank-programs.md": {
       "sha256_lf": "73d8212e70e71ca2eb1fcbf6b253347035b26d5b4ee5e27efdffc6c2db66a974",
       "utf8_lf_bytes": 2531
+    },
+    "handoffs/CODEX-20261201-d287-whole-spine.md": {
+      "sha256_lf": "79e9db78e55a566a51d260cf174dd43280b0d191d62f561a9fb888dceb59f3ac",
+      "utf8_lf_bytes": 2497
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -7910,17 +7978,21 @@
       "sha256_lf": "af1e0b0da6df0d91f1e5eb2b711b634e982e04e529b7eb9a3d33d6be70e0d02c",
       "utf8_lf_bytes": 25574
     },
+    "research/D287_WHOLE_SPINE_RANK_GRAMMARS.md": {
+      "sha256_lf": "777be7b2a354b34929bd8b5b84d5031039537135c0726349da895453ef2d616e",
+      "utf8_lf_bytes": 32951
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "2a1b5e051c33385865faeb9cda516ac6009d888e6ddd44f6c4636481a40b6224",
-      "utf8_lf_bytes": 362881
+      "sha256_lf": "3c307a6458766f2f0251dcfb03872ecf8b4f6c5440fb7c0f97474ffe4f66e4fb",
+      "utf8_lf_bytes": 364151
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "b85ddf1ef3baaecb07f83fa1bb97c71a4d757ecd0ee7a27aa283d879ba044956",
-      "utf8_lf_bytes": 185969
+      "sha256_lf": "74762bab1f695491683acad9eabec5904df44acc002e45b93f0eed08cddd8135",
+      "utf8_lf_bytes": 186705
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "d5a156d18e39cba0908d800d9cf5872dca5b8cb0420a7ecff30b6e34f6747b58",
-      "utf8_lf_bytes": 475522
+      "sha256_lf": "62197019eb305537647a1d1f5789137bd688d7bebace9924abf7d405d819b488",
+      "utf8_lf_bytes": 478759
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -7991,8 +8063,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "0787134bdb3c3dc5403115b57afe2f1df4118f0c3b18b64ad8f05d9abe825853",
-      "utf8_lf_bytes": 216972
+      "sha256_lf": "c33fa106d84f05cca61163ded35ef5021bccc563b7ee2e0ecedb7eec56edb5d7",
+      "utf8_lf_bytes": 217553
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

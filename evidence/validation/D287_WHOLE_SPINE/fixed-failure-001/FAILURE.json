@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_PRE_NATIVE",
+  "exit": 1,
+  "no_science": true,
+  "source_sha256": "d992df23c1736e1a151be4142f64582f0a0a2d8207699b7e7d74a3409ccf6159",
+  "error": "SyntaxError: '(' was never closed",
+  "line": 212,
+  "source": "    require(all(g.adjacent(tiny,[\"S\"]*3,edge,[\"\"]*4) for edge in (",
+  "command": ".venv/d269-runtime/python.exe -I -S -B research/d287_whole_spine/run.py prepare",
+  "reproduced_from_exact_source": true
+}

@@ -1698,3 +1698,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D286 finite verification and adaptive supply gap
 
 **Director accepted.** Remove unbounded word length and independent magnitude from certificate checking on supplied rank programs. General actual core selection, adaptive word and magnitude programs, wider representations, and arbitrary lobster spine decomposition remain open. All three registered singleton-core independent parity obligations are analytically excluded for one fixed homogeneous rank program. The result neither gives a general solver for suitable programs nor retires the ordinary coverage complement. [Proof and exact scope](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
+
+## D287 exact structural coverage and remaining supply
+
+**Pending independent Director C01/S04.** A supplied rank grammar can now be certified on variable-length spine words, with exact magnitude-open inclusion against a declared structural target. The supplied A/B subgrammar leaves precisely words with a noninitial B. Adaptive B types, other variable-spine constructions, arbitrary actual decomposition and a magnitude-complete grammar for every lobster remain open. Physical membership alone gives no fullness of the parameter map. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md).

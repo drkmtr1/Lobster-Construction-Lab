@@ -185,3 +185,7 @@ The Director accepted these exact scopes. D286 tests spectrum certification with
 MT-03/04/08/09/10/11/12/13 gain an exact finite test for actual arbitrary packet words and independent affine magnitudes without enforcing hereditary difference order. The supplied dictionaries cover unbounded count and stated independent magnitudes. The three registered fixed homogeneous singleton-core independent chambers are analytically excluded. Unrestricted adaptive programs, arbitrary core selection and actual spine decomposition remain open. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md).
 
 The Director accepted these exact scopes. D287 addresses variable-length actual spines and structural-language coverage. [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
+
+### D287 pending variable-spine certification
+
+MT-03/04/08/09/10/11/12/13 gain a finite certificate for supplied rank programs with actual connector edges, regular structural phases and independent magnitudes, and a projected inclusion test. Alternate initial B followed by arbitrary A is a supplied heterogeneous domain. The literal B fixed-class obstruction and the exact projected residual separate further supplier selection from verification. Universal decomposition, arbitrary mixed words and complete magnitude coverage remain open. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Handoff](../handoffs/CODEX-20261201-d287-whole-spine.md).

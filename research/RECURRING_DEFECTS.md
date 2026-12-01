@@ -94,3 +94,9 @@ Release 001 failed fixed independent verification on an incorrectly transcribed 
 ### D286 inherited checks
 
 The fixed-only D286 execution recomputed the original tuple, checked the missing and live receipt helpers, resolved the bound path alias and compared tuple/list JSON identity. Its controller rejected both malformed and same-length changed payloads. Stale admission and controlled interruption remained unpromoted. [Executed controls](../evidence/validation/D286_RANK_PROGRAMS/fixed-release-001/fixed-001/DEFECT_CONTROLS.json) · [Native qualification](../evidence/validation/D286_RANK_PROGRAMS/fixed-release-001/QUALIFIED.json).
+
+### D287 shared connector guard syntax
+
+The initial fixed preparation stopped before native creation with an unclosed call in a new shared-role connector control. The repaired expression uses the same named pair of edges and same check. Release 002 explicitly compiled and rejected the preserved source before sealing the executed regressions, and the corrected guard passed. This narrow repair did not affect theorem semantics or scientific scope. [Failure](../evidence/validation/D287_WHOLE_SPINE/fixed-failure-001/FAILURE.json) · [Repair](../evidence/validation/D287_WHOLE_SPINE/REPAIR_001.md) · [Control](../evidence/validation/D287_WHOLE_SPINE/fixed-release-002/fixed-001/DEFECT_CONTROLS.json).
+
+The independent archive reader also rejected an actual connector after testing whether the last atom of A was S. A has a second-section branch after its last spine role. The corrected test locates the actual S role and checks the intervening physical substring, so trailing attachments remain allowed. No native replay or production correction was needed. [Archive-only guard defect](../evidence/validation/D287_WHOLE_SPINE/ARCHIVE_AUDIT_GUARD.md).

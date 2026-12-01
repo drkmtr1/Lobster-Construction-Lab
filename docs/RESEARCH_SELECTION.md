@@ -132,3 +132,7 @@ C01/S04 accepted the whole-packet affine theorem, three-copy criterion, typed di
 ### D286 accepted closeout
 
 C01/S04 accepted the exact marked-copy certificate, integer bound, supplied domains and singleton-core obstruction. Only fixed validation ran. The Owner forwarded D287 for actual variable-length spines and grammar coverage, with arbitrary structural supply still open. [Proof](../research/D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md) · [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
+
+### D287 pending closeout
+
+Review the marked-connector integer certificate, projected structural coverage, alternate initial B construction and literal B repetition obstruction at their exact scopes. The registered predicate closed symbolically. Independent selection of adaptive actual grammars remains open. D287 returns independently for C01/S04 with no successor selected. [Proof](../research/D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Handoff](../handoffs/CODEX-20261201-d287-whole-spine.md).
