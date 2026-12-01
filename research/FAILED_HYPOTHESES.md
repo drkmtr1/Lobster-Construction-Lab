@@ -1550,11 +1550,11 @@ Strictly positive supporting shifts give no preimage of the first upper output i
 
 ## D276 wholly absent joint-marked clamped representatives
 
-**Pending restricted disposition.** Four of the 217 physical patterns have no canonical joint-cut placement, across exactly 64 ordered registrations. At n=8 both available equal-parity state pairs fail the exact nested-prefix criterion. The independent alternate magnitude suppliers supply all four actual patterns. The 42 ordered primary-only attempts bypassed by other positives remain uncorroborated and are not adopted negatives.
+**Director accepted the restricted obstruction.** Four of the 217 physical patterns have no canonical joint-cut placement, across exactly 64 ordered registrations. At n=8 both available equal-parity state pairs fail the exact nested-prefix criterion. The independent alternate magnitude suppliers supply all four actual patterns. The 42 ordered primary-only attempts bypassed by other positives remain uncorroborated and are not adopted negatives.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D276-FOUR-STRUCTURAL-JOINT-CUT-FAILURES","investigations":["D276"],"kind":"obstruction","status":"pending",
+  "schema":1,"id":"K-D276-FOUR-STRUCTURAL-JOINT-CUT-FAILURES","investigations":["D276"],"kind":"obstruction","status":"refuted",
   "title":"Four physical words have no jointly marked clamped placement",
   "aliases":["nested prefix masks","64 ordered exclusions","n8 two offsets"],
   "mechanism":"Complete structural cut compatibility and fixed parity of the marked offsets.",
@@ -1568,6 +1568,6 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   "dependencies":["K-D275-EXACT-SHORT-RESTRICTIONS"],"compatibility":[],
   "primary":["research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md::## 2. Exact simultaneous-prefix criterion and cut exclusions","research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md::## 4. Exact alternate supply for the four excluded physical words"],
   "disposition":["research/FAILED_HYPOTHESES.md::## D276 wholly absent joint-marked clamped representatives"],
-  "navigation":["handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
+  "navigation":["evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md","handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
 }
 ```

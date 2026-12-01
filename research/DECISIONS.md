@@ -1511,3 +1511,7 @@ The Director accepted D275 at its exact scopes. Owner forwarding authorizes D276
 ## D276 close the physical magnitude objective through two exact routes
 
 The exact joint-cut rule excludes all 64 placements of four clamped physical words. Preserve the scoped failures and use the independent alternate growth proofs for their actual pairs. Archived constructive growth and one qualified bounded attempt supply each of the other 213 words. The pre-release scope correction transferred three proved late operands to the crosswalk before any science, preserving the first qualification and the exact original graph registry. All 217 types are supplied at arbitrary actual magnitudes pending Director review. The sole next action is C01/S04. [Proof](D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md) · [Handoff](../handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md)
+
+## Director accepts D276 and Owner forwards D277
+
+D276 is accepted at its exact physical and restricted scopes. Owner forwarding selects independent right-exterior parity flexibility for MT-03/04/06/07. Reuse the four supplied mixed-packet types and preserve historic attempts. [Acceptance and authority](../evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md).

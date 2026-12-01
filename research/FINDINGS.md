@@ -4076,11 +4076,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D276 complete adaptive mixed-packet magnitudes
 
-**Pending Director C01/S04.** Every actual four-pair set of types OO OO EE EE, OO EE OE OE, OE OE OE OE and EE EE OE OE has an independent compatible width-four return at arbitrary positive magnitudes, preserving its actual pairs and sides. Of 217 physical words, 213 jointly marked suppliers lift from the exact common-depressed basis. The other four have exact alternate growth constructions. All 6,630 ordered registrations have scoped dispositions, with zero incomplete or physically excluded types.
+**Director accepted.** Every actual four-pair set of types OO OO EE EE, OO EE OE OE, OE OE OE OE and EE EE OE OE has an independent compatible width-four return at arbitrary positive magnitudes, preserving its actual pairs and sides. Of 217 physical words, 213 jointly marked suppliers lift from the exact common-depressed basis. The other four have exact alternate growth constructions. All 6,630 ordered registrations have scoped dispositions, with zero incomplete or physically excluded types.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D276-FOUR-TYPE-ALL-MAGNITUDES","investigations":["D276"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D276-FOUR-TYPE-ALL-MAGNITUDES","investigations":["D276"],"kind":"extension-supplier","status":"accepted",
   "title":"Complete adaptive physical mixed-packet magnitude supply",
   "aliases":["217 physical patterns","joint marks","common depression","two-host alternate reservoir","one packet four same-side pairs"],
   "mechanism":"Exact parity clamp and physical placement, independent loop lifts on joint cuts, or exact alternate growth for the four wholly absent marked patterns.",
@@ -4094,17 +4094,17 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D275-DENSE-MIXED-RETURN","K-D275-SPARSE-PAIR-RAYS","K-D267-ADAPTIVE-EVEN-RETURN"],"compatibility":[],
   "primary":["research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md::## 1. Exact physical normalization and magnitude lift","research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md::## 4. Exact alternate supply for the four excluded physical words","research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md::## 6. Complete physical coverage and exact ordered dispositions"],
   "disposition":["research/FINDINGS.md::## D276 complete adaptive mixed-packet magnitudes"],
-  "navigation":["handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
+  "navigation":["evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md","handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
 }
 ```
 
 ## D276 exact grouping criterion and physical reconstruction
 
-**Pending Director C01/S04.** The five available packet count vectors characterize exact grouping at the selected EE/OE/OO totals. With actual side capacities, odd flanks and a registered all-odd remainder of height at least ten, it gives named parity-defect deletion and reverse restoration without magnitude restrictions on the four mixed group types.
+**Director accepted.** The five available packet count vectors characterize exact grouping at the selected EE/OE/OO totals. With actual side capacities, odd flanks and a registered all-odd remainder of height at least ten, it gives named parity-defect deletion and reverse restoration without magnitude restrictions on the four mixed group types.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D276-PACKET-COUNT-GROUPING","investigations":["D276"],"kind":"reduction","status":"pending",
+  "schema":1,"id":"K-D276-PACKET-COUNT-GROUPING","investigations":["D276"],"kind":"reduction","status":"accepted",
   "title":"Exact grouping of selected pairs into supplied defect packets",
   "aliases":["MT-06 and MT-07","packet count equations","all-odd remainder","mod-8 defect counts"],
   "mechanism":"Select actual even and odd names under side-local pair counts, solve five exact count vectors, and reverse the selected named return log.",
@@ -4118,6 +4118,6 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D276-FOUR-TYPE-ALL-MAGNITUDES","K-D266-COMPLETE-REGISTERED-ODD-RESIDUES","K-D267-MIXED-PARITY-REDUCTION"],"compatibility":[],
   "primary":["research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md::## 7. Physical grouping and exact named deletion"],
   "disposition":["research/FINDINGS.md::## D276 exact grouping criterion and physical reconstruction"],
-  "navigation":["handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
+  "navigation":["evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md","handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
 }
 ```
