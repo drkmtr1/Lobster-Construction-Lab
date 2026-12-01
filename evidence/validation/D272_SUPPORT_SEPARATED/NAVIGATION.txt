@@ -1,0 +1,8 @@
+Live STATE UTF-8 bytes: 15890
+D272 compact context UTF-8 bytes: 29032
+Research index and capability catalog match their sources. Focused suites: 15 research context tests and 8 knowledge tests passed.
+Initial generation placed the candidate catalog at research/CAPABILITIES.json, so the official catalog check reported stale metadata and used its source-derived fallback. The byte-identical candidate was placed at the actual research/CAPABILITY_CATALOG.json and the auxiliary copy was removed. The fresh official check passed. Production proof, code, scope and evidence were unaffected.
+Initial integrity stdout: {"error":"Stored catalog inconsistent or stale. Bypassed using source-derived records.","next_action":"Correct the declared input or consult docs/OPERATIONS.md","status":"ERROR"}
+handoffs/CODEX-20261130-d272-support-separated.md 4462 e835453c854bbdbbe74392453f3cfaf51e8bfff6298148aa98d24e688f430001
+research/INDEX.json 1149371 b8c90774dacbc73b56855a900ca6d1be309f3cb0413ed32c1ddbce9b94ce4d4f
+research/CAPABILITY_CATALOG.json 280088 5a90dfacb3c601413d82ad4713ba1592f88507698a3a3c319b9afbed14a138fe

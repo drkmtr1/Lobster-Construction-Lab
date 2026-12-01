@@ -1,0 +1,5 @@
+# D272 fixed symbolic registration
+
+The independently synchronized D271 acceptance parent is `35a81a556eef2fbbdf7b6f0e83046ad2a38a1c9b`; Owner-adopted revision 2 and repository reliability v17 apply. Fixed only. Freeze three prespecified named physical selector profiles, one alternate preservation-mark sparse-flank profile and one anchored source / D267 P2 / canonical cap profile, with literal reversals. Include isolated low and high block checks, actual separated omissions and no-support adverse. No discovery keys, parity census, or replay.
+
+At most 12 profile pairs, order 12,000 and 200,000 allocation rows. One project-local Python 3.13 process and native 512 MiB commitment. Fixed envelope 4M events, 240 CPU seconds, 480 wall seconds, 96 MiB read, 48 MiB write and 64 protected calls. Three separately available defect reserves each 2M non-discovery events, 120 CPU seconds, 240 wall seconds, 48 MiB read, 24 MiB write and 64 protected calls; preserve raw failed attempts and use fresh reviewed binding after repair. No science release or successor authority.

@@ -1636,3 +1636,7 @@ Open: independently supply compatible returning cores and caps, or prove exact a
 ## D271 sparse complement and geometry
 
 **Open.** The uniformly dense registered domain is supplied at 57 for all heights and actual parities. Study remaining lower-coordinate profiles only after the per-role bridge cost, canonical dense-compatible selector and prior ordinary suppliers are applied. Required residual coverage is a proved sparse transformation or an independent exact supply and reconstruction, including actual names where a D267 log is used. Zero quotas, direct leaves, absent sections or branches and arbitrary spine words retain distinct obligations. [Scope](D271_PARITY_COMPLETE_LOCAL_SHELLS.md#5-gate-and-s07-scope).
+
+## D272 remaining support and arbitrary-lobster obligations
+
+**Open.** Apply the separated-window selector, the alternate sparse-flank marking and the exact componentwise support criterion before considering the residual. The remaining registered complement includes shortages of supporting names, crowded sparse roles, sparse compulsory placements and parity-deficient support not bypassed by earlier suppliers. Compatible mixed reduced profiles still require actual independent pinned components and consumption of their named D267 log, or an exact alternative. General lobster geometry, including zero demands, omitted sections or branches and arbitrary spine words, remains separate. [Generalization bridge and exit](D272_SUPPORT_SEPARATED_ALLOCATION.md#5-portfolio-scope-and-exit-criterion).

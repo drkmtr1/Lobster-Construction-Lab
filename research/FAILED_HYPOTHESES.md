@@ -1489,3 +1489,7 @@ With the imbalance-three exchange band, the two same-side homogeneous exceptions
 ## D271 local and compatible restrictions
 
 A block with odd total, odd high parity or odd signed-displacement moment cannot be a closed normalized two-lane permutation. The full binary basis proves the converse as an aggregate across supplied marks, not at any one prescribed state. The canonical cap needs its three fresh parities; small incoming widths may admit exceptional LU lows with the separately derived parity adjustment. Odd fresh total retains its rigid-transport obstruction. A failed compatible selector leaves ordinary alternatives, including the unconditional direct dense theorem. [Exact argument](D271_PARITY_COMPLETE_LOCAL_SHELLS.md#4-compatible-dense-sources-and-caps).
+
+## D272 limits of support-only shells and local recipes
+
+Strictly positive supporting shifts give no preimage of the first upper output in a nonempty generic closed block starting at S0. A sufficiently long run of sparse lows removes every available neutral for the corresponding bounded-width single-sparse-low swap. Deleting supporting roles can also eliminate visiting marks or reduce the binary generator span. These are scoped constraints on the declared mechanisms, with no ordinary physical exclusion. A sparse neutral flank in one preservation marking can instead be handled by independently selecting a different mark in the proved domain. [Exact conditions](D272_SUPPORT_SEPARATED_ALLOCATION.md#1-exact-block-insertion-and-support-budget).

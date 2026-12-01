@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D272 support-separated sparse allocation and physical coverage.
+**Current objective:** Director review of the D272 support-separated theorem, physical selector and compatible subdomains.
 
 ## Checkpoints and authority
 
@@ -31,7 +31,8 @@
 - **Latest accepted:** D269 at `f303db2b86d8304cbe6d4791662cd236de0883a2`. [Director acceptance](evidence/validation/D270_REFLECTED_ALLOCATION/D269_ACCEPTANCE.md) · [D269 handoff](handoffs/CODEX-20261130-d269-transfer-orders.md).
 - **Latest accepted:** D270 at `c6c65d84e35243ceb5edc8c135f97c0905d7686c`. [Director acceptance](evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
 - **Latest accepted:** D271 at `9db93dd7132082fd4ae3cca748e59026c0bf037a`. [Acceptance and authority](evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
-- **Authority:** D272 only. No policy/settings changes or successor authority.
+- **Pending:** D272 proves actual registered sparse supply at support quota 57+2Q in its separated count domain, including all parity patterns under its selector. Compatible sparse core/cap subdomains preserve D267 carries under their independent hypotheses. [Proof](research/D272_SUPPORT_SEPARATED_ALLOCATION.md) · [Handoff](handoffs/CODEX-20261130-d272-support-separated.md).
+- **Authority:** D272 closed for Director review. No policy/settings changes or successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -39,7 +40,7 @@
 - D251 supplies every arbitrary-positive-odd movable h=10 kernel with even left at least two, odd right at least three, and ℓ+j=2h−3. Guarded free-host banks restore both exact S2 identities; the complementary physical case uses D250's common adjacent-odd alphabet. Both flanks, cap roles, same-side pairs, original and reversal follow through D241/D244. [D251 fixed evidence](evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json)
 - D236 selects actual removable names and permits kernel selection after reducing to h=10. Reverse restoration before the cap supplies every registered h≥10 with h≡10 mod 4. D250's separate reserved-name theorem retains its own alphabet and side-capacity premises. [D236](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [D244](research/D244_ARBITRARY_ODD_TERMINAL_CAP.md) · [D250 proof](research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md)
 - D252 supplies every arbitrary positive odd size-five cap with nine interiors, odd left and even right. At h=11, withhold a lawful actual whole pair to obtain the D251 core and place that pair in the enlarged cap. D236 then supplies exact named reconstruction for every registered h≥11 with h≡11 mod 4, restoring all admitted logs before the widened cap. [D252 proof](research/D252_SIZE_FIVE_TERMINAL_CAP.md) · [Archive](evidence/runs/d252-widened-cap-001/INVENTORY.json)
-- D253/D254 retained 1,972/2,002 and 1,995/2,002 eleven-interior cap positives respectively. Their distinct historical incomplete/restricted scopes remain despite D255's physical closure. [D253 terminal](evidence/runs/d253-size-six-cap-001/terminal.json) · [D254 exact residual and bypass](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md).
+- D253 and D254 retained distinct incomplete outcomes (1,972/2,002 and 1,995/2,002). [D253 terminal](evidence/runs/d253-size-six-cap-001/terminal.json) · [D254 residual](evidence/validation/D254_ARCHIVED_DONOR/SCIENTIFIC_CLOSEOUT.md).
 - D255 verifies independent exact positive odd supply for every registered h*=12 original and literal reversal, and every registered h≥12 with h≡12 mod4 by D236 restoration before the cap. Side-selective outer growth and the generalized nine-corner pair give independent component supply. The standalone historical bounded shell terminal remains INCOMPLETE at 146/158. A literal donor-311 splice adds key81, and exact adaptive physical selection bypasses the eleven remaining standalone relative keys. Zero physical exclusions. [Complete proof](research/D255_ADAPTIVE_CLOSURE.md) · [Independent reviews](evidence/validation/D255_SIDE_SELECTIVE/SEPARATE_REVIEWS.md).
 - D256 supplies the forced exceptional-left family, thirteen sparse hard types and stated odd physical domains. Preserve thirteen dense unresolved duties, seven equal-elevated positive slices, both historical capped placements and zero physical exclusions. [Proof](research/D256_SIZE_SEVEN_CAP.md) · [Closeout](evidence/validation/D256_SIZE_SEVEN_CAP/CLOSEOUT.md).
 - D257 supplies paired relative growth, sparse and threshold menus, seven unmarked adjacent systems and stated odd families with D236 restoration. Preserve its historical unresolved scopes. [Proof](research/D257_RELATIVE_CAP_GROWTH.md) · [Handoff](handoffs/CODEX-20261129-d257-relative-cap.md).
@@ -55,7 +56,7 @@
 - D268 classifies two exact parity obstruction classes for the exchange bands and passes both in a different preservation skeleton. All four hard originals have ordinary suppliers. Four exchange topologies transport D267 packets with independently supplied interfaces; general compatible mixed terminal supply is still open. [Fixed evidence](evidence/validation/D268_PARITY_SKELETON/fixed-001/receipt.json).
 - D269 gives the exact alternating-transfer grammar, guarded unbounded ordinary domains, the all-magnitude restricted B obstruction at right count three, and ordinary hard-profile supplies. [D269 proof](research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md).
 - D270 gives an exact arithmetic language and finite sparse magnitude reduction for both skeletons, explicit independent shells with S2 reanchor and even-total cap transport, and sparse B2 growth at six actual hosts. General mixed-kernel predicate coverage and preservation-compatible return remain open. [Proof](research/D270_GENERAL_REFLECTED_ALLOCATION.md).
-- D271 supplies all registered h≥10 originals with every quota ≥57, at arbitrary parity and split. Its compatible dense source and cap selector retains actual D267 carries. Sparse registered coverage and general lobster geometry remain open. [Proof](research/D271_PARITY_COMPLETE_LOCAL_SHELLS.md).
+- D271 supplies registered h≥10 at quota ≥57, arbitrary parity and split. Its conditional compatible selector retains D267 carries. [Proof](research/D271_PARITY_COMPLETE_LOCAL_SHELLS.md).
 
 ## Retrieval and historical custody
 
@@ -65,4 +66,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Execute authorized D272 support-separated sparse-allocation verification.**
+**Director review of D272.**

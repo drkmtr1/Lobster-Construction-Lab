@@ -1467,3 +1467,7 @@ Separate D270 acceptance synchronized at `78b41d475b961b9bb271fab06778fb4135886b
 ## D271 Director acceptance and D272 authority
 
 D271 was accepted at `9db93dd7132082fd4ae3cca748e59026c0bf037a` at exact scope. D272 matched 27 artifacts, 33 source bindings, 93 runtime identities and the frozen roster. Owner-adopted baseline revision 2 supersedes its pending status; v24 and repository v17 remain recorded. [Acceptance](../evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md).
+
+## D272 spend supporting quotas before binary completion
+
+Use exact jointly tagged permutations at supplied marks to exhaust sparse roles. Reuse the D270 bridge and D271 basis after proving separation, local load, generator span and named whole-pair selection. Permit a cross-side exchange of numerical positions of two complete pairs while keeping actual names and sides. Keep ordinary coverage and conditional return coverage distinct. The registered structural claims discharge the scoped gate symbolically; no scientific key or rerun is released. The governing-record note in the context protocol now points to D271's separate acceptance for the correction to the baseline adoption record. [Discovery record](../evidence/validation/D272_SUPPORT_SEPARATED/DISCOVERY.md) · [Proof](D272_SUPPORT_SEPARATED_ALLOCATION.md).

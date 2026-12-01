@@ -3834,6 +3834,54 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 }
 ```
 
+## D272 support-separated sparse supply and named selection
+
+**Pending Director review.** A real marked bridge allows exact sparse low and high insertions whose auxiliary counts are borne by supporting roles. Componentwise budgets and actual binary span give an explicit sufficient construction. For either complete roster, isolated sparse roles of quota at most Q and support quotas at least 57+2Q suffice under the exact moment. A parity-adaptive selector with disjoint adjacent free-pair windows supplies all physical parities when s_s≤C_s, s_L+s_R≤W(h), and both flanks support. An alternate preservation marking supplies sparse flanks in the two stated exception classes. General sparse positivity remains open.
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D272-SEPARATED-SPARSE-SUPPLY","investigations":["D272"],"kind":"standalone-supplier","status":"pending",
+  "title":"Support-separated sparse allocation with physical parity selection",
+  "aliases":["sparse holes","support budget","neutral splice","parity-adaptive whole-pair selector","sparse flank"],
+  "mechanism":"Exact sparse-count blocks, support-only marked bridge, restricted binary basis and independent residual loops.",
+  "input":"Moment-admitted separated sparse roles with quota at most Q and supporting quotas 57+2Q, or the exact componentwise budget, actual marks and generator span.",
+  "topology":"Both complete D268 rosters and the stated registered named physical selector, h at least ten.",
+  "domain":"Isolated shifted indices at separation at least five. Named windows allow unbounded count with height. A separate preservation mark admits the exact sparse flank exception domains.",
+  "ports":"Actual whole same-side pairs, compulsory ports and fixed flank identities with literal reversal.",
+  "resources":"Both exact tagged slot inventories, actual marked frontier, and componentwise quota accounting.",
+  "output":"Exact ordinary allocation, original reconstruction and literal reversal in the named count domain.",
+  "exclusion":"No automatic returning interface. Crowded, neutral-deficient and unsupplied sparse geometries remain open.",
+  "dependencies":["K-D268-ADAPTIVE-PARITY-SKELETON","K-D270-INDEPENDENT-SHELLS","K-D271-DENSE-QUOTA-SUPPLY"],"compatibility":[],
+  "primary":["research/D272_SUPPORT_SEPARATED_ALLOCATION.md::## 1. Exact block insertion and support budget","research/D272_SUPPORT_SEPARATED_ALLOCATION.md::## 3. Physical selection for every parity pattern in the count domain"],
+  "disposition":["research/FINDINGS.md::## D272 support-separated sparse supply and named selection"],
+  "navigation":["handoffs/CODEX-20261130-d272-support-separated.md"],"supersedes":[]
+}
+```
+
+## D272 compatible isolated endpoint subdomains
+
+**Pending Director review.** For the specified g6 exchange source H5 can be sparse up to Q with support 57+Q under the anchored moment. Canonical widths 4–7 admit sparse H_a up to Q with support 34+7(Q−1) under their exact parity conditions. Real D267 packets compose under lawful physical assignments with independent operands and indexed replacements.
+
+```lcl-capability
+{
+  "schema":1,"id":"K-D272-COMPATIBLE-SPARSE-ENDPOINTS","investigations":["D272"],"kind":"extension-supplier","status":"pending",
+  "title":"Compatible sparse high endpoint in an anchored core and canonical cap",
+  "aliases":["sparse H5","sparse cap endpoint","conditioned D267 return","designated replacements"],
+  "mechanism":"Remove endpoint bridge load on the sparse high and use a supported triangle followed by residual parity correction.",
+  "input":"Exact selected source and cap roles, independent packet operands, anchored moment and canonical cap parities.",
+  "topology":"g6 source mark (x,z)=(2,0) and canonical cap widths a=4 through 7.",
+  "domain":"H5 sparse in source with support 57+Q, H_a sparse in cap with support 34+7(Q−1).",
+  "ports":"Both S2 anchors and inherited named replacements, actual packet ports and literal reversal.",
+  "resources":"Independent exact raw and reflected palettes and both designated identities.",
+  "output":"Independently supplied components with exact conditional D267 reconstruction.",
+  "exclusion":"Other sparse core/cap rosters, odd fresh-total canonical caps and universal compatible selection remain open.",
+  "dependencies":["K-D267-ADAPTIVE-EVEN-RETURN","K-D271-DENSE-COMPATIBLE-SELECTOR","K-D272-SEPARATED-SPARSE-SUPPLY"],"compatibility":[],
+  "primary":["research/D272_SUPPORT_SEPARATED_ALLOCATION.md::## 4. Compatible applications"],
+  "disposition":["research/FINDINGS.md::## D272 compatible isolated endpoint subdomains"],
+  "navigation":["handoffs/CODEX-20261130-d272-support-separated.md"],"supersedes":[]
+}
+```
+
 ## D271 compatible dense exchange core and cap
 
 **Director-accepted at exact scope.** Across the four exchange source rosters, demands at least 57 and the exact source moment suffice, with both actual index-zero anchors. A canonical cap at widths 4–7 with fresh demands at least 34 is supplied exactly when the even fresh total and two stated cap parities hold. The finite actual-side selector with independent D267 return operands gives exact conditional compatible reconstruction.
