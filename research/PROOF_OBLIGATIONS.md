@@ -1682,3 +1682,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D282 weighted blocks and structural supply beyond the registered union
 
 **Director accepted.** The weighted interval equations, effective affine layout sets and all 75 weighted chambers together with D281 supply every sibling magnitude in the 324-profile parity-compressed registry. General bounded multiblock supply, magnitude chambers outside this registry, compatible structural decomposition and initialization/closure remain open. No failed one-slot test excludes ordinary gracefulness. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
+
+## D283 structural renewal beyond supplied bands and gaps
+
+**Pending Director review.** The affine attachment criterion, zero-width inverse, extreme renewal with direct leaves, fixed-deficit coupled spine progression and separate nonextreme two-cut supplies apply in their exact domains. General independent renewal, arbitrary hosts and structures, multi-center or alternating occupied/empty section words, adaptive old orders where the registered menu is exhausted, and universal decomposition, initialization and closure remain open. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md).

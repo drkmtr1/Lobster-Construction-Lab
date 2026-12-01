@@ -4436,3 +4436,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 1. Exact weighted label and difference blocks","research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 2. Affine directions and a deterministic order selector","research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 4. Physical selector and all 324 registered magnitude families"]
 }
 ```
+
+## D283 affine structural attachment and compatible rooted supply
+
+**Pending Director review.** Relative-order structural attachment holds exactly when every old span accounts for the preceding new edge widths and every new edge satisfies full affine tiling. This gives exact gap constraints, lawful zero-slot retraction and independent new structure via extreme and selected nonextreme suppliers. A deficit recurrence gives coupled unbounded spine extension. In the registered fixed menu, 115 representatives supply 396 named magnitude chambers. The other 44 representatives are jointly exhausted at their stated interface. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Dispositions](../evidence/validation/D283_AFFINE_ATTACHMENTS/release-001/science-001/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D283"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D283 affine structural attachment and compatible rooted supply"],
+  "navigation":["handoffs/CODEX-20261201-d283-affine-attachments.md","evidence/validation/D283_AFFINE_ATTACHMENTS/ARCHIVE_AUDIT.json"],
+  "supersedes":[],
+  "id":"K-D283-AFFINE-ROOTED-ATTACHMENT",
+  "kind":"reconstruction",
+  "title":"Affine rooted attachment preserving independently expandable old programs",
+  "aliases":["affine structural extension","old gap signatures","zero slot retraction","spine deficit renewal"],
+  "mechanism":"Balance fresh widths across the retained edge spans and edge prefixes, then tile and test each new edge in the same joint orders.",
+  "input":"An independently supplied weighted program with an actual named host and selected rooted extension.",
+  "topology":"General tree attachment criterion, and quantified lobster suppliers for the stated spine and host geometries.",
+  "domain":"Independent extreme steps, direct-leaf and empty-section renewal, fixed-deficit and two-cut nonextreme supply, and the exact registered chambers.",
+  "ports":"Actual spine endpoints, extreme structural hosts, or prescribed affine cut/deficit identities.",
+  "resources":"Both interval palettes, actual old incidences, independent coefficient vectors and compatible new edge order.",
+  "output":"Exact expanded named tree and the specifically established returned interface.",
+  "exclusion":"General renewable independent arbitrary-host attachment remains open. Restricted exhaustions are confined to the frozen old programs and admitted layout menu.",
+  "dependencies":["K-D282-WEIGHTED-BLOCK-RECONSTRUCTION"],
+  "primary":["research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 1. Exact relative-order attachment criterion","research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 2. Zero-slot retraction and actual names","research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 3. Extreme hosts and compatible spine renewal","research/D283_AFFINE_STRUCTURE_ATTACHMENT.md::## 4. Nonextreme rooted suppliers"]
+}
+```

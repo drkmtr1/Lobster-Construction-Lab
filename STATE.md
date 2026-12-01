@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D283 affine structural extension and compatible rooted attachments.
+**Current objective:** Director C01/S04 review of D283 affine structural extension and compatible rooted attachments.
 
 ## Checkpoints and authority
 
@@ -45,6 +45,8 @@
 
 ## Exact mathematical state
 
+- **Pending D283:** exact affine structural attachment and prefix signatures, zero-width retraction, independent extreme and selected nonextreme supply, and coupled renewed spine extension. The fixed-menu result is 115 supplied and 44 jointly exhausted representative chambers, transferring to 396 supplied and 150 restricted named chambers. [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).
+
 - **Director-accepted D282 at 19de449eac080cbe3a24274901e0d60baa9fcdb4:** all 13 weighted classes supply the 75 residual named masks. Together with the 1,701 supported D281 masks this supplies all magnitudes on the 324 registered parity-compressed profiles. Universal one-slot supply fails even with changing orders. [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](handoffs/CODEX-20261130-d282-weighted-blocks.md).
 
 - D251 supplies every arbitrary-positive-odd movable h=10 kernel with even left at least two, odd right at least three, and ℓ+j=2h−3. Guarded free-host banks restore both exact S2 identities; the complementary physical case uses D250's common adjacent-odd alphabet. Both flanks, cap roles, same-side pairs, original and reversal follow through D241/D244. [D251 fixed evidence](evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json)
@@ -78,4 +80,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D283 affine structural extension and compatible rooted attachments.** [Prior acceptance and bounded authority](evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md).
+**Director C01/S04 review of D283.** [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).

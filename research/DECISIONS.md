@@ -1563,3 +1563,7 @@ Use weighted palettes directly when requiring a graceful unit compression blocks
 ## Director accepts D282 and Owner forwards D283
 
 D282 is accepted in its exact scopes. Apply the already active v27 and adopted revision 2 with reliability v17. D283 preserves archived orders and magnitude directions while testing compatible rooted structure. The earlier bounded exclusions retain their scopes. [Acceptance, v27 reconciliation and authority](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md).
+
+## D283 exact structural insertion on supplied magnitude programs
+
+Retain all old independent slopes and actual graph identities. Use extreme and fixed-deficit symbolic deductions before bounded joint-order discovery. Adopt no ordinary negatives from restricted exhaustion. The equal-slot nonextreme supplier, two-cut construction and coupled deficit recurrence give separate exact structural bridges past an isolated attachment. Return pending D283 for Director C01/S04. [Registration](../evidence/validation/D283_AFFINE_ATTACHMENTS/REGISTRATION.md) · [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).

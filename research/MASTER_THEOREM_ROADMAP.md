@@ -165,3 +165,7 @@ MT-03/04/08/09 gain exact rank-preserving leaf-block restoration at actual one/t
 ### D282 accepted weighted-block reconstruction
 
 MT-03/04/08/09 gain a finite affine representation per bounded split model and independent quota supply across the full 324 registered parity-compressed profiles, including genuine direct leaves and empty sections. MT-11/12/13 gain the constructive finite union and exact reconstruction there. The strengthened one-slot obstruction motivates adaptive split counts. Independent general structural templates, compatible composition and initialization/closure remain open. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
+
+### D283 pending affine structural extension
+
+MT-03/04 gain an exact affine attachment and old-gap test. MT-08/09/10 gain new actual structure with independent magnitudes, arbitrary finite direct-leaf or empty-section tails from extreme hosts and coupled genuine-center renewal. MT-11/12/13 gain the conditional composition, retraction and named recovery. General ports, independent arbitrary occupied sections and compatible decomposition/closure remain open. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).

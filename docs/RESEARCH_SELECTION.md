@@ -116,3 +116,7 @@ Assess rank-preserving label bands, actual sibling and port capacity and indepen
 ### D282 accepted closeout
 
 C01/S04 accepts the affine block theorem, superincreasing one-slot obstruction and complete 324-profile magnitude union in their exact scopes. The forwarded D283 investigates compatible structural attachments to these magnitude chambers. [Acceptance](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md). Distinguish the weighted template certificates and physical transfer from a general structural decomposition. Preserve D281's exact exclusions and all earlier scopes. [Proof](../research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
+
+### D283 pending closeout
+
+Reassess the exact affine compatibility, reusable nonextreme suppliers and coupled spine renewal. Distinguish these mechanisms from the frozen interleaving outcomes and ordinary gracefulness. The 44 restricted representative exhaustions inform the adaptive-order gap. Scope and next action remain with the Director. [Proof](../research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).
