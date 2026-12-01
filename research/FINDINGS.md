@@ -4220,3 +4220,98 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   ]
 }
 ```
+
+## D278 exact sparse unit-high and two-even cap suppliers
+
+**Pending Director C01/S04.** The indexed pre-anchor terminal cap has exact canonical unit-high criterion 2q(L1)+q(L2)−q(L4)≤6 when L1,L3 are positive odd and L2,L4 positive even. Standard six-unit even-flank supply is exact at Q=2; alternate six-unit supply is exact at p≤Q+4. The quantified standard odd-flank route selects two even interior magnitudes into distinct free pairs under the stated odd companion premises.
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D278"
+  ],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": [
+    "research/FINDINGS.md::## D278 exact sparse unit-high and two-even cap suppliers"
+  ],
+  "navigation": [
+    "handoffs/CODEX-20261130-d278-terminal-defect-absorption.md"
+  ],
+  "supersedes": [],
+  "id": "K-D278-UNIT-HIGH-TWO-EVEN-CAPS",
+  "kind": "extension-supplier",
+  "title": "Exact sparse two-even caps without outgoing pins",
+  "aliases": [
+    "clipped lower moment",
+    "alternate even flank",
+    "standard two free even lows",
+    "same-side parity defects"
+  ],
+  "mechanism": "Exact reflected permutations, clipped lower-cut moment, neutral and joint projected shells.",
+  "input": "Indexed old source F≥9 at a compatible exchange marking, actual positive fresh quotas, and two inherited replacements.",
+  "topology": "Width-four final cap with a distinguished actual left flank pair.",
+  "domain": "Exact displayed unit-high numerical rosters, the standard six-unit neutral cone, and stated common-background and placement extensions.",
+  "ports": "Both old index-zero identities and actual cap roles, with no outgoing pin.",
+  "resources": "Exact two tagged vacancy alphabets and their projected outer complements.",
+  "output": "Independently supplied final cap at all positive permitted magnitudes.",
+  "exclusion": "Separate incoming-core supply and ordinary positivity outside the stated architectures.",
+  "dependencies": [
+    "K-D277-PARITY-FLEXIBLE-ODD-REMAINDER"
+  ],
+  "primary": [
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 1. Exact two-tag resource transport",
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 2. A sharp sparse obstruction and quantified suppliers"
+  ]
+}
+```
+
+## D278 lifted physical-arm registry and selected defect deletion
+
+**Pending Director C01/S04.** The bounded normalized physical registry supplies 140/153 standard and 93/95 alternate words with exact whole-word magnitude lifts. For an actual selected cap and independently supplied core, the side-count predicate and accepted D267/D276/D277 logs yield ordinary original and reversal after absorbing one or two last even interior names.
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D278"
+  ],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": [
+    "research/FINDINGS.md::## D278 lifted physical-arm registry and selected defect deletion"
+  ],
+  "navigation": [
+    "handoffs/CODEX-20261130-d278-terminal-defect-absorption.md"
+  ],
+  "supersedes": [],
+  "id": "K-D278-TWO-EVEN-CAP-PHYSICAL-CROSSWALK",
+  "kind": "reduction",
+  "title": "Lifted two-even cap registry and compatible physical placement",
+  "aliases": [
+    "233 supplied physical arms",
+    "153 standard keys",
+    "95 alternate keys",
+    "last parity defects"
+  ],
+  "mechanism": "Distinguished actual flank-pair normalization, joint exact cut growth or quantified alternate lift, then reverse selected log and terminal cap.",
+  "input": "Actual side counts and names, a supported two-even cap placement and independently supplied incoming core.",
+  "topology": "Registered exchange four-section originals whose actual reserved inventory admits the named supplier.",
+  "domain": "140 standard and 93 alternate normalized words plus exact independent sparse cones.",
+  "ports": "Chosen whole same-side pairs, actual reserves and two inherited index-zero replacements.",
+  "resources": "D244/D243 cap marks and shells, D267/D276 packets, D277/D268 exact source interfaces.",
+  "output": "Full exact ordinary original and literal reversal on the stated conditionally selected family.",
+  "exclusion": "Thirteen standard and two alternate whole-word normalization gaps, other incoming cores, odd-total caps and arbitrary parity/geometry remain separate.",
+  "dependencies": [
+    "K-D278-UNIT-HIGH-TWO-EVEN-CAPS",
+    "K-D276-PACKET-COUNT-GROUPING",
+    "K-D277-PARITY-FLEXIBLE-DEFECT-DELETION"
+  ],
+  "primary": [
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 3. Exact cap normalization and finite scope",
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 4. Actual named selection, reconstruction and limits",
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 5. Bounded positive closure and remaining scope"
+  ]
+}
+```

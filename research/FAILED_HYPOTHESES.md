@@ -1616,3 +1616,46 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   ]
 }
 ```
+
+## D278 clipped lower moment and exact canonical sparse complement
+
+**Pending scoped review.** Four unit high demands imply X_LL≤1. Standard even flank with other even low Q≥4 and six other unit demands fails even without marks. Alternate even flank with six other unit demands requires p≤Q+4, attained by exact separate operands. Thus Q≥4, p≥Q+6 excludes both compared canonical cap views, including a frozen matched named graph. Fourteen other ordered marked predicates were independently exhausted at their exact scope.
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D278"
+  ],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": [
+    "research/FAILED_HYPOTHESES.md::## D278 clipped lower moment and exact canonical sparse complement"
+  ],
+  "navigation": [
+    "handoffs/CODEX-20261130-d278-terminal-defect-absorption.md"
+  ],
+  "supersedes": [],
+  "id": "K-D278-CLIPPED-LOWER-MOMENT-OBSTRUCTION",
+  "kind": "obstruction",
+  "title": "Canonical clipped lower moment and marked residuals",
+  "aliases": [
+    "two-view sparse obstruction",
+    "four unit highs",
+    "exact restricted cap exclusions"
+  ],
+  "mechanism": "Sum of lower cut imbalances bounds all tagged LL drift; separate high inventory and exact dual traversal of registered joint-mark filters.",
+  "input": "Canonical cap with four unit highs, or a declared fixed normalized marked predicate.",
+  "topology": "Exact two-tag width-four final cap at an eligible exchange view.",
+  "domain": "Specific six-unit sparse views, general moment inequality, and the retained marked ordered exclusions.",
+  "ports": "Actual two inherited replacements and given cap parity roles.",
+  "resources": "Strict lower prefixes and isolated lower weight; both tagged palettes for finite predicates.",
+  "output": "Precise scoped canonical or marked exclusion.",
+  "exclusion": "No ordinary negative, no exclusion of other markings, width classes or independently supplied interfaces.",
+  "dependencies": [],
+  "primary": [
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 2. A sharp sparse obstruction and quantified suppliers",
+    "research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md::## 5. Bounded positive closure and remaining scope"
+  ]
+}
+```

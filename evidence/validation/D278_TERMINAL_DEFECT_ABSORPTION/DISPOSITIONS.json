@@ -1,0 +1,7466 @@
+{
+  "scope": "exact ordered marked normalization and quantified physical bypasses; ordinary status separate",
+  "counts": {
+    "CONSTRUCTIVE": 12,
+    "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY": 406,
+    "SUPPLIED": 221,
+    "HIGH_MARK_INVENTORY": 104,
+    "JOINTLY_EXHAUSTED": 14,
+    "LL_CLIPPED_MOMENT": 6
+  },
+  "residual": {
+    "standard-11121213": {
+      "31211121": "HIGH_MARK_INVENTORY",
+      "13211121": "HIGH_MARK_INVENTORY",
+      "31121112": "HIGH_MARK_INVENTORY",
+      "13121112": "JOINTLY_EXHAUSTED"
+    },
+    "standard-11121233": {
+      "33211121": "HIGH_MARK_INVENTORY",
+      "33121112": "JOINTLY_EXHAUSTED"
+    },
+    "standard-12111114": {
+      "14111211": "JOINTLY_EXHAUSTED"
+    },
+    "standard-12111123": {
+      "32111211": "HIGH_MARK_INVENTORY"
+    },
+    "standard-12111323": {
+      "32311211": "HIGH_MARK_INVENTORY",
+      "32131211": "JOINTLY_EXHAUSTED",
+      "32111231": "HIGH_MARK_INVENTORY",
+      "32111213": "JOINTLY_EXHAUSTED"
+    },
+    "standard-21111114": {
+      "41112111": "LL_CLIPPED_MOMENT"
+    },
+    "standard-21111123": {
+      "23112111": "HIGH_MARK_INVENTORY"
+    },
+    "standard-21111134": {
+      "43112111": "HIGH_MARK_INVENTORY"
+    },
+    "standard-21111314": {
+      "41312111": "LL_CLIPPED_MOMENT",
+      "41132111": "HIGH_MARK_INVENTORY",
+      "41112131": "HIGH_MARK_INVENTORY",
+      "41112113": "HIGH_MARK_INVENTORY"
+    },
+    "standard-21111433": {
+      "41332111": "HIGH_MARK_INVENTORY",
+      "41112133": "HIGH_MARK_INVENTORY"
+    },
+    "standard-21121313": {
+      "21312131": "HIGH_MARK_INVENTORY",
+      "21132131": "JOINTLY_EXHAUSTED",
+      "21312113": "JOINTLY_EXHAUSTED",
+      "21132113": "JOINTLY_EXHAUSTED"
+    },
+    "standard-21131314": {
+      "41312131": "LL_CLIPPED_MOMENT",
+      "41132131": "HIGH_MARK_INVENTORY",
+      "41312113": "HIGH_MARK_INVENTORY",
+      "41132113": "JOINTLY_EXHAUSTED"
+    },
+    "standard-23111114": {
+      "41112311": "HIGH_MARK_INVENTORY"
+    },
+    "alternate-41111112": {
+      "11411121": "HIGH_MARK_INVENTORY"
+    },
+    "alternate-41111114": {
+      "11411141": "HIGH_MARK_INVENTORY"
+    }
+  },
+  "physical": {
+    "standard-11111212": {
+      "supplier": "11211121",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "11211121": {
+          "status": "CONSTRUCTIVE",
+          "required": []
+        },
+        "11121112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": []
+        }
+      }
+    },
+    "standard-11111214": {
+      "supplier": "11411121",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "11411121": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            1
+          ]
+        },
+        "11211141": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        },
+        "11141112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1
+          ]
+        },
+        "11121114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-11111223": {
+      "supplier": "11231121",
+      "provenance": "science",
+      "ordered": {
+        "11231121": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        },
+        "11211123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        },
+        "11321112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1
+          ]
+        },
+        "11121132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-11111234": {
+      "supplier": "11431121",
+      "provenance": "science",
+      "ordered": {
+        "11431121": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        },
+        "11211143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        },
+        "11341112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1
+          ]
+        },
+        "11121134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-11111414": {
+      "supplier": "11411141",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "11411141": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11141114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-11111423": {
+      "supplier": "11231141",
+      "provenance": "science",
+      "ordered": {
+        "11231141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11411123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11141132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11321114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-11111434": {
+      "supplier": "11431141",
+      "provenance": "science",
+      "ordered": {
+        "11431141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11411143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11341114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11141134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-11112323": {
+      "supplier": "11231123",
+      "provenance": "science",
+      "ordered": {
+        "11231123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11321132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-11112334": {
+      "supplier": "11431123",
+      "provenance": "science",
+      "ordered": {
+        "11431123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11231143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11341132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11321134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-11113434": {
+      "supplier": "11431143",
+      "provenance": "science",
+      "ordered": {
+        "11431143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11341134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-11121213": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "31211121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "13211121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "31121112": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "13121112": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-11121233": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "33211121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "33121112": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-11121314": {
+      "supplier": "13141112",
+      "provenance": "science",
+      "ordered": {
+        "31411121": {
+          "status": "LL_CLIPPED_MOMENT",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13411121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31211141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13211141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "31141112": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13141112": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31121114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13121114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11121323": {
+      "supplier": "13231121",
+      "provenance": "science",
+      "ordered": {
+        "31231121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13231121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31211123": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13211123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "31321112": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13321112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31121132": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13121132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11121334": {
+      "supplier": "13431121",
+      "provenance": "science",
+      "ordered": {
+        "31431121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13431121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31211143": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13211143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "31341112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13341112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31121134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13121134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11121433": {
+      "supplier": "33141112",
+      "provenance": "science",
+      "ordered": {
+        "33411121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33211141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "33141112": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33121114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11122333": {
+      "supplier": "33231121",
+      "provenance": "science",
+      "ordered": {
+        "33231121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33211123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "33321112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33121132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11123334": {
+      "supplier": "33431121",
+      "provenance": "science",
+      "ordered": {
+        "33431121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33211143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "33341112": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33121134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11131414": {
+      "supplier": "13141114",
+      "provenance": "science",
+      "ordered": {
+        "31411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31141114": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13141114": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11131423": {
+      "supplier": "13231141",
+      "provenance": "science",
+      "ordered": {
+        "31231141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13231141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31411123": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13411123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31141132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13141132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31321114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13321114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11131434": {
+      "supplier": "13431141",
+      "provenance": "science",
+      "ordered": {
+        "31431141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13431141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31411143": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13411143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31341114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13341114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31141134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13141134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11132323": {
+      "supplier": "31231123",
+      "provenance": "science",
+      "ordered": {
+        "31231123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13231123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31321132": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13321132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11132334": {
+      "supplier": "31431123",
+      "provenance": "science",
+      "ordered": {
+        "31431123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13431123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31231143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13231143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31341132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13341132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31321134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13321134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11133434": {
+      "supplier": "31431143",
+      "provenance": "science",
+      "ordered": {
+        "31431143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13431143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31341134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13341134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11141433": {
+      "supplier": "33141114",
+      "provenance": "science",
+      "ordered": {
+        "33411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33141114": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11142333": {
+      "supplier": "33231141",
+      "provenance": "science",
+      "ordered": {
+        "33231141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33411123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33141132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33321114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11143334": {
+      "supplier": "33431141",
+      "provenance": "science",
+      "ordered": {
+        "33431141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33411143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33341114": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33141134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11232333": {
+      "supplier": "33231123",
+      "provenance": "science",
+      "ordered": {
+        "33231123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33321132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11233334": {
+      "supplier": "33431123",
+      "provenance": "science",
+      "ordered": {
+        "33431123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33231143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33341132": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33321134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-11333434": {
+      "supplier": "33431143",
+      "provenance": "science",
+      "ordered": {
+        "33431143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33341134": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111112": {
+      "supplier": "12111211",
+      "provenance": "science",
+      "ordered": {
+        "12111211": {
+          "status": "SUPPLIED",
+          "required": []
+        }
+      }
+    },
+    "standard-12111114": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "14111211": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111123": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "32111211": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111134": {
+      "supplier": "34111211",
+      "provenance": "science",
+      "ordered": {
+        "34111211": {
+          "status": "SUPPLIED",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111213": {
+      "supplier": "12131211",
+      "provenance": "science",
+      "ordered": {
+        "12311211": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            1
+          ]
+        },
+        "12131211": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        },
+        "12111231": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        },
+        "12111213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-12111233": {
+      "supplier": "12331211",
+      "provenance": "science",
+      "ordered": {
+        "12331211": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        },
+        "12111233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-12111314": {
+      "supplier": "14131211",
+      "provenance": "science",
+      "ordered": {
+        "14311211": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "14131211": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "14111231": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "14111213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111323": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "32311211": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "32131211": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "32111231": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "32111213": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111334": {
+      "supplier": "34311211",
+      "provenance": "science",
+      "ordered": {
+        "34311211": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "34131211": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "34111231": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "34111213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12111433": {
+      "supplier": "14331211",
+      "provenance": "science",
+      "ordered": {
+        "14331211": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "14111233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12112333": {
+      "supplier": "32331211",
+      "provenance": "science",
+      "ordered": {
+        "32331211": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "32111233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12113334": {
+      "supplier": "34331211",
+      "provenance": "science",
+      "ordered": {
+        "34331211": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "34111233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12121313": {
+      "supplier": "12311231",
+      "provenance": "science",
+      "ordered": {
+        "12311231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "12131231": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "12311213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "12131213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-12121333": {
+      "supplier": "12331231",
+      "provenance": "science",
+      "ordered": {
+        "12331231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "12331213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "12311233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "12131233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-12123333": {
+      "supplier": "12331233",
+      "provenance": "science",
+      "ordered": {
+        "12331233": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-12131314": {
+      "supplier": "14311231",
+      "provenance": "science",
+      "ordered": {
+        "14311231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "14131231": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "14311213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "14131213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12131323": {
+      "supplier": "32131231",
+      "provenance": "science",
+      "ordered": {
+        "32311231": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "32131231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "32311213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "32131213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12131334": {
+      "supplier": "34311231",
+      "provenance": "science",
+      "ordered": {
+        "34311231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "34131231": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "34311213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "34131213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12131433": {
+      "supplier": "14331231",
+      "provenance": "science",
+      "ordered": {
+        "14331231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "14331213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "14311233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "14131233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12132333": {
+      "supplier": "32331231",
+      "provenance": "science",
+      "ordered": {
+        "32331231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "32331213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "32311233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "32131233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12133334": {
+      "supplier": "34331231",
+      "provenance": "science",
+      "ordered": {
+        "34331231": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "34331213": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "34311233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "34131233": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12143333": {
+      "supplier": "14331233",
+      "provenance": "science",
+      "ordered": {
+        "14331233": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12233333": {
+      "supplier": "32331233",
+      "provenance": "science",
+      "ordered": {
+        "32331233": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-12333334": {
+      "supplier": "34331233",
+      "provenance": "science",
+      "ordered": {
+        "34331233": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13111212": {
+      "supplier": "11121312",
+      "provenance": "D244-candidate-0022.json",
+      "ordered": {
+        "11211321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0
+          ]
+        },
+        "11121312": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            0
+          ]
+        }
+      }
+    },
+    "standard-13111214": {
+      "supplier": "11121314",
+      "provenance": "D244-candidate-0022.json",
+      "ordered": {
+        "11411321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "11211341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        },
+        "11141312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "11121314": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-13111223": {
+      "supplier": "11121332",
+      "provenance": "D244-candidate-0022.json",
+      "ordered": {
+        "11231321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "11211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        },
+        "11321312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "11121332": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-13111234": {
+      "supplier": "11121334",
+      "provenance": "D244-candidate-0022.json",
+      "ordered": {
+        "11431321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "11211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        },
+        "11341312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "11121334": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-13111414": {
+      "supplier": "11411341",
+      "provenance": "science",
+      "ordered": {
+        "11411341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11141314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-13111423": {
+      "supplier": "11231341",
+      "provenance": "science",
+      "ordered": {
+        "11231341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11141332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11321314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-13111434": {
+      "supplier": "11431341",
+      "provenance": "science",
+      "ordered": {
+        "11431341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11341314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11141334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-13112323": {
+      "supplier": "11231323",
+      "provenance": "science",
+      "ordered": {
+        "11231323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11321332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-13112334": {
+      "supplier": "11431323",
+      "provenance": "science",
+      "ordered": {
+        "11431323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11341332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11321334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-13113434": {
+      "supplier": "11431343",
+      "provenance": "science",
+      "ordered": {
+        "11431343": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "11341334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-13121213": {
+      "supplier": "13211321",
+      "provenance": "science",
+      "ordered": {
+        "31211321": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "13211321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "31121312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "13121312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13121233": {
+      "supplier": "33211321",
+      "provenance": "science",
+      "ordered": {
+        "33211321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "33121312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13121314": {
+      "supplier": "13411321",
+      "provenance": "science",
+      "ordered": {
+        "31411321": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13411321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31211341": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13211341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "31141312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13141312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31121314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13121314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13121323": {
+      "supplier": "31231321",
+      "provenance": "science",
+      "ordered": {
+        "31231321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13231321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "31321312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13321312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31121332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13121332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13121334": {
+      "supplier": "31431321",
+      "provenance": "science",
+      "ordered": {
+        "31431321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13431321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "31341312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13341312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31121334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13121334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13121433": {
+      "supplier": "33411321",
+      "provenance": "science",
+      "ordered": {
+        "33411321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "33211341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "33141312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "33121314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13122333": {
+      "supplier": "33231321",
+      "provenance": "science",
+      "ordered": {
+        "33231321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "33211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "33321312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "33121332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13123334": {
+      "supplier": "33431321",
+      "provenance": "science",
+      "ordered": {
+        "33431321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "33211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "33341312": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "33121334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13131414": {
+      "supplier": "13411341",
+      "provenance": "science",
+      "ordered": {
+        "31411341": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13411341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31141314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13141314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13131423": {
+      "supplier": "31231341",
+      "provenance": "science",
+      "ordered": {
+        "31231341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13231341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31141332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13141332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31321314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13321314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13131434": {
+      "supplier": "31431341",
+      "provenance": "science",
+      "ordered": {
+        "31431341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13431341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31341314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13341314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31141334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13141334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13132323": {
+      "supplier": "31231323",
+      "provenance": "science",
+      "ordered": {
+        "31231323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13231323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31321332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13321332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13132334": {
+      "supplier": "31431323",
+      "provenance": "science",
+      "ordered": {
+        "31431323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13431323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31341332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13341332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31321334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13321334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13133434": {
+      "supplier": "31431343",
+      "provenance": "science",
+      "ordered": {
+        "31431343": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13431343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31341334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13341334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13141433": {
+      "supplier": "33411341",
+      "provenance": "science",
+      "ordered": {
+        "33411341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33141314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13142333": {
+      "supplier": "33231341",
+      "provenance": "science",
+      "ordered": {
+        "33231341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33141332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33321314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13143334": {
+      "supplier": "33431341",
+      "provenance": "science",
+      "ordered": {
+        "33431341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33341314": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33141334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13232333": {
+      "supplier": "33231323",
+      "provenance": "science",
+      "ordered": {
+        "33231323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33321332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-13233334": {
+      "supplier": "33431323",
+      "provenance": "science",
+      "ordered": {
+        "33431323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33341332": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "33321334": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111112": {
+      "supplier": "12111411",
+      "provenance": "science",
+      "ordered": {
+        "12111411": {
+          "status": "SUPPLIED",
+          "required": [
+            0
+          ]
+        }
+      }
+    },
+    "standard-14111114": {
+      "supplier": "14111411",
+      "provenance": "science",
+      "ordered": {
+        "14111411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111123": {
+      "supplier": "32111411",
+      "provenance": "science",
+      "ordered": {
+        "32111411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111134": {
+      "supplier": "34111411",
+      "provenance": "science",
+      "ordered": {
+        "34111411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111213": {
+      "supplier": "12311411",
+      "provenance": "science",
+      "ordered": {
+        "12311411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "12131411": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "12111431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        },
+        "12111413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-14111233": {
+      "supplier": "12331411",
+      "provenance": "science",
+      "ordered": {
+        "12331411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "12111433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-14111314": {
+      "supplier": "14311411",
+      "provenance": "science",
+      "ordered": {
+        "14311411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "14131411": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "14111431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "14111413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111323": {
+      "supplier": "32311411",
+      "provenance": "science",
+      "ordered": {
+        "32311411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "32131411": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "32111431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "32111413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111334": {
+      "supplier": "34311411",
+      "provenance": "science",
+      "ordered": {
+        "34311411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "34131411": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "34111431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "34111413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14111433": {
+      "supplier": "14331411",
+      "provenance": "science",
+      "ordered": {
+        "14331411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "14111433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14112333": {
+      "supplier": "32331411",
+      "provenance": "science",
+      "ordered": {
+        "32331411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "32111433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14113334": {
+      "supplier": "34331411",
+      "provenance": "science",
+      "ordered": {
+        "34331411": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "34111433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14121313": {
+      "supplier": "12311431",
+      "provenance": "science",
+      "ordered": {
+        "12311431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "12131431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "12311413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "12131413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-14121333": {
+      "supplier": "12331431",
+      "provenance": "science",
+      "ordered": {
+        "12331431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "12331413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "12311433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "12131433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-14123333": {
+      "supplier": "12331433",
+      "provenance": "science",
+      "ordered": {
+        "12331433": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-14131314": {
+      "supplier": "14311431",
+      "provenance": "science",
+      "ordered": {
+        "14311431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "14131431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "14311413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "14131413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14131323": {
+      "supplier": "32311431",
+      "provenance": "science",
+      "ordered": {
+        "32311431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "32131431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "32311413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "32131413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14131334": {
+      "supplier": "34311431",
+      "provenance": "science",
+      "ordered": {
+        "34311431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "34131431": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "34311413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "34131413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14131433": {
+      "supplier": "14331431",
+      "provenance": "science",
+      "ordered": {
+        "14331431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "14331413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "14311433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "14131433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14132333": {
+      "supplier": "32331431",
+      "provenance": "science",
+      "ordered": {
+        "32331431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "32331413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "32311433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "32131433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14133334": {
+      "supplier": "34331431",
+      "provenance": "science",
+      "ordered": {
+        "34331431": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "34331413": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "34311433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "34131433": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14143333": {
+      "supplier": "14331433",
+      "provenance": "science",
+      "ordered": {
+        "14331433": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-14233333": {
+      "supplier": "32331433",
+      "provenance": "science",
+      "ordered": {
+        "32331433": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111112": {
+      "supplier": "21112111",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "21112111": {
+          "status": "CONSTRUCTIVE",
+          "required": []
+        }
+      }
+    },
+    "standard-21111114": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "41112111": {
+          "status": "LL_CLIPPED_MOMENT",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111123": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "23112111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111134": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "43112111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111213": {
+      "supplier": "21132111",
+      "provenance": "science",
+      "ordered": {
+        "21312111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1
+          ]
+        },
+        "21132111": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        },
+        "21112131": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        },
+        "21112113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-21111233": {
+      "supplier": "21332111",
+      "provenance": "science",
+      "ordered": {
+        "21332111": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        },
+        "21112133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "standard-21111314": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "41312111": {
+          "status": "LL_CLIPPED_MOMENT",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "41132111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "41112131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "41112113": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111323": {
+      "supplier": "23132111",
+      "provenance": "science",
+      "ordered": {
+        "23312111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "23132111": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "23112131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "23112113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111334": {
+      "supplier": "43132111",
+      "provenance": "science",
+      "ordered": {
+        "43312111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "43132111": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "43112131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "43112113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21111433": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "41332111": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "41112133": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21112333": {
+      "supplier": "23332111",
+      "provenance": "science",
+      "ordered": {
+        "23332111": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "23112133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21113334": {
+      "supplier": "43332111",
+      "provenance": "science",
+      "ordered": {
+        "43332111": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "43112133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21121313": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "21312131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "21132131": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "21312113": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "21132113": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-21121333": {
+      "supplier": "21332131",
+      "provenance": "science",
+      "ordered": {
+        "21332131": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "21332113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "21312133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "21132133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-21123333": {
+      "supplier": "21332133",
+      "provenance": "science",
+      "ordered": {
+        "21332133": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "standard-21131314": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "41312131": {
+          "status": "LL_CLIPPED_MOMENT",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "41132131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "41312113": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "41132113": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21131323": {
+      "supplier": "23132131",
+      "provenance": "science",
+      "ordered": {
+        "23312131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "23132131": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "23312113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "23132113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21131334": {
+      "supplier": "43132131",
+      "provenance": "science",
+      "ordered": {
+        "43312131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "43132131": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "43312113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "43132113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21131433": {
+      "supplier": "41332113",
+      "provenance": "science",
+      "ordered": {
+        "41332131": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "41332113": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "41312133": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "41132133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21132333": {
+      "supplier": "23332131",
+      "provenance": "science",
+      "ordered": {
+        "23332131": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "23332113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "23312133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "23132133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21133334": {
+      "supplier": "43332131",
+      "provenance": "science",
+      "ordered": {
+        "43332131": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "43332113": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "43312133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "43132133": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21143333": {
+      "supplier": "41332133",
+      "provenance": "science",
+      "ordered": {
+        "41332133": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21233333": {
+      "supplier": "23332133",
+      "provenance": "science",
+      "ordered": {
+        "23332133": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-21333334": {
+      "supplier": "43332133",
+      "provenance": "science",
+      "ordered": {
+        "43332133": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111112": {
+      "supplier": "21112311",
+      "provenance": "science",
+      "ordered": {
+        "21112311": {
+          "status": "SUPPLIED",
+          "required": [
+            0
+          ]
+        }
+      }
+    },
+    "standard-23111114": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "41112311": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111123": {
+      "supplier": "23112311",
+      "provenance": "science",
+      "ordered": {
+        "23112311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111134": {
+      "supplier": "43112311",
+      "provenance": "science",
+      "ordered": {
+        "43112311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111213": {
+      "supplier": "21312311",
+      "provenance": "science",
+      "ordered": {
+        "21312311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "21132311": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "21112331": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        },
+        "21112313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-23111233": {
+      "supplier": "21332311",
+      "provenance": "science",
+      "ordered": {
+        "21332311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1
+          ]
+        },
+        "21112333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "standard-23111314": {
+      "supplier": "41132311",
+      "provenance": "science",
+      "ordered": {
+        "41312311": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "41132311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "41112331": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "41112313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111323": {
+      "supplier": "23312311",
+      "provenance": "science",
+      "ordered": {
+        "23312311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "23132311": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "23112331": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "23112313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111334": {
+      "supplier": "43312311",
+      "provenance": "science",
+      "ordered": {
+        "43312311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "43132311": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "43112331": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "43112313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23111433": {
+      "supplier": "41332311",
+      "provenance": "science",
+      "ordered": {
+        "41332311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "41112333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23112333": {
+      "supplier": "23332311",
+      "provenance": "science",
+      "ordered": {
+        "23332311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "23112333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23113334": {
+      "supplier": "43332311",
+      "provenance": "science",
+      "ordered": {
+        "43332311": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "43112333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23121313": {
+      "supplier": "21312331",
+      "provenance": "science",
+      "ordered": {
+        "21312331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "21132331": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "21312313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "21132313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-23121333": {
+      "supplier": "21332331",
+      "provenance": "science",
+      "ordered": {
+        "21332331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "21332313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "21312333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "21132333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-23123333": {
+      "supplier": "21332333",
+      "provenance": "science",
+      "ordered": {
+        "21332333": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "standard-23131314": {
+      "supplier": "41132331",
+      "provenance": "science",
+      "ordered": {
+        "41312331": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "41132331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "41312313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "41132313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23131323": {
+      "supplier": "23312331",
+      "provenance": "science",
+      "ordered": {
+        "23312331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "23132331": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "23312313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "23132313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23131334": {
+      "supplier": "43312331",
+      "provenance": "science",
+      "ordered": {
+        "43312331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "43132331": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "43312313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "43132313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23131433": {
+      "supplier": "41332331",
+      "provenance": "science",
+      "ordered": {
+        "41332331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "41332313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "41312333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "41132333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23132333": {
+      "supplier": "23332331",
+      "provenance": "science",
+      "ordered": {
+        "23332331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "23332313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "23312333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "23132333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23133334": {
+      "supplier": "43332331",
+      "provenance": "science",
+      "ordered": {
+        "43332331": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "43332313": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "43312333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "43132333": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23143333": {
+      "supplier": "41332333",
+      "provenance": "science",
+      "ordered": {
+        "41332333": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "standard-23233333": {
+      "supplier": "23332333",
+      "provenance": "science",
+      "ordered": {
+        "23332333": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21111112": {
+      "supplier": "11211121",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "11211121": {
+          "status": "CONSTRUCTIVE",
+          "required": []
+        }
+      }
+    },
+    "alternate-21111114": {
+      "supplier": "11211141",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "11211141": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "alternate-21111123": {
+      "supplier": "11211123",
+      "provenance": "science",
+      "ordered": {
+        "11211123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "alternate-21111134": {
+      "supplier": "11211143",
+      "provenance": "science",
+      "ordered": {
+        "11211143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1
+          ]
+        }
+      }
+    },
+    "alternate-21111213": {
+      "supplier": "11213121",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "31211121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "13211121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "11213121": {
+          "status": "CONSTRUCTIVE",
+          "required": []
+        },
+        "11211321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21111233": {
+      "supplier": "11213321",
+      "provenance": "science",
+      "ordered": {
+        "33211121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "11213321": {
+          "status": "SUPPLIED",
+          "required": [
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21111314": {
+      "supplier": "11213141",
+      "provenance": "quantified-unit-high-or-neutral",
+      "ordered": {
+        "31211141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13211141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "11213141": {
+          "status": "CONSTRUCTIVE",
+          "required": [
+            -1
+          ]
+        },
+        "11211341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21111323": {
+      "supplier": "11213123",
+      "provenance": "science",
+      "ordered": {
+        "31211123": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13211123": {
+          "status": "JOINTLY_EXHAUSTED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "11213123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1
+          ]
+        },
+        "11211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21111334": {
+      "supplier": "13211143",
+      "provenance": "science",
+      "ordered": {
+        "31211143": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13211143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "11213143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1
+          ]
+        },
+        "11211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21111433": {
+      "supplier": "11213341",
+      "provenance": "science",
+      "ordered": {
+        "33211141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "11213341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21112333": {
+      "supplier": "33211123",
+      "provenance": "science",
+      "ordered": {
+        "33211123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "11213323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21113334": {
+      "supplier": "33211143",
+      "provenance": "science",
+      "ordered": {
+        "33211143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "11213343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    "alternate-21121313": {
+      "supplier": "13211321",
+      "provenance": "science",
+      "ordered": {
+        "31213121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "13213121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "31211321": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "13211321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21121333": {
+      "supplier": "33211321",
+      "provenance": "science",
+      "ordered": {
+        "33213121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            2
+          ]
+        },
+        "33211321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "31213321": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            2
+          ]
+        },
+        "13213321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21123333": {
+      "supplier": "33213321",
+      "provenance": "science",
+      "ordered": {
+        "33213321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21131314": {
+      "supplier": "13211341",
+      "provenance": "science",
+      "ordered": {
+        "31213141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13213141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "31211341": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13211341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21131323": {
+      "supplier": "13213123",
+      "provenance": "science",
+      "ordered": {
+        "31213123": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13213123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "31211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21131334": {
+      "supplier": "13213143",
+      "provenance": "science",
+      "ordered": {
+        "31213143": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "13213143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "31211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21131433": {
+      "supplier": "33211341",
+      "provenance": "science",
+      "ordered": {
+        "33213141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "33211341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "31213341": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13213341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21132333": {
+      "supplier": "33213123",
+      "provenance": "science",
+      "ordered": {
+        "33213123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "33211323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "31213323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13213323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21133334": {
+      "supplier": "33213143",
+      "provenance": "science",
+      "ordered": {
+        "33213143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            2
+          ]
+        },
+        "33211343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "31213343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        },
+        "13213343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21143333": {
+      "supplier": "33213341",
+      "provenance": "science",
+      "ordered": {
+        "33213341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21233333": {
+      "supplier": "33213323",
+      "provenance": "science",
+      "ordered": {
+        "33213323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-21333334": {
+      "supplier": "33213343",
+      "provenance": "science",
+      "ordered": {
+        "33213343": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23111112": {
+      "supplier": "11231121",
+      "provenance": "science",
+      "ordered": {
+        "11231121": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111114": {
+      "supplier": "11231141",
+      "provenance": "science",
+      "ordered": {
+        "11231141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111123": {
+      "supplier": "11231123",
+      "provenance": "science",
+      "ordered": {
+        "11231123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111134": {
+      "supplier": "11231143",
+      "provenance": "science",
+      "ordered": {
+        "11231143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111213": {
+      "supplier": "13231121",
+      "provenance": "science",
+      "ordered": {
+        "31231121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13231121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "11233121": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1
+          ]
+        },
+        "11231321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111233": {
+      "supplier": "33231121",
+      "provenance": "science",
+      "ordered": {
+        "33231121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "11233321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111314": {
+      "supplier": "13231141",
+      "provenance": "science",
+      "ordered": {
+        "31231141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13231141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11233141": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11231341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111323": {
+      "supplier": "31231123",
+      "provenance": "science",
+      "ordered": {
+        "31231123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13231123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11233123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11231323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111334": {
+      "supplier": "31231143",
+      "provenance": "science",
+      "ordered": {
+        "31231143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13231143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11233143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23111433": {
+      "supplier": "33231141",
+      "provenance": "science",
+      "ordered": {
+        "33231141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11233341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23112333": {
+      "supplier": "33231123",
+      "provenance": "science",
+      "ordered": {
+        "33231123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11233323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23113334": {
+      "supplier": "33231143",
+      "provenance": "science",
+      "ordered": {
+        "33231143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11233343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-23121313": {
+      "supplier": "13233121",
+      "provenance": "science",
+      "ordered": {
+        "31233121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13233121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31231321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13231321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23121333": {
+      "supplier": "33233121",
+      "provenance": "science",
+      "ordered": {
+        "33233121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33231321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31233321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13233321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23123333": {
+      "supplier": "33233321",
+      "provenance": "science",
+      "ordered": {
+        "33233321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23131314": {
+      "supplier": "13233141",
+      "provenance": "science",
+      "ordered": {
+        "31233141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13233141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31231341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13231341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23131323": {
+      "supplier": "31233123",
+      "provenance": "science",
+      "ordered": {
+        "31233123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13233123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31231323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13231323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23131334": {
+      "supplier": "31233143",
+      "provenance": "science",
+      "ordered": {
+        "31233143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13233143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23131433": {
+      "supplier": "33233141",
+      "provenance": "science",
+      "ordered": {
+        "33233141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33231341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31233341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13233341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23132333": {
+      "supplier": "33233123",
+      "provenance": "science",
+      "ordered": {
+        "33233123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33231323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31233323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13233323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23133334": {
+      "supplier": "33233143",
+      "provenance": "science",
+      "ordered": {
+        "33233143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33231343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31233343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13233343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23143333": {
+      "supplier": "33233341",
+      "provenance": "science",
+      "ordered": {
+        "33233341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23233333": {
+      "supplier": "33233323",
+      "provenance": "science",
+      "ordered": {
+        "33233323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-23333334": {
+      "supplier": "33233343",
+      "provenance": "science",
+      "ordered": {
+        "33233343": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41111112": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "11411121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111114": {
+      "supplier": null,
+      "provenance": null,
+      "ordered": {
+        "11411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111123": {
+      "supplier": "11411123",
+      "provenance": "science",
+      "ordered": {
+        "11411123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111134": {
+      "supplier": "11411143",
+      "provenance": "science",
+      "ordered": {
+        "11411143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111213": {
+      "supplier": "11411321",
+      "provenance": "science",
+      "ordered": {
+        "31411121": {
+          "status": "LL_CLIPPED_MOMENT",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13411121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "11413121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1
+          ]
+        },
+        "11411321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111233": {
+      "supplier": "11413321",
+      "provenance": "science",
+      "ordered": {
+        "33411121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "11413321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111314": {
+      "supplier": "11411341",
+      "provenance": "science",
+      "ordered": {
+        "31411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11413141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11411341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111323": {
+      "supplier": "13411123",
+      "provenance": "science",
+      "ordered": {
+        "31411123": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13411123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11413123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111334": {
+      "supplier": "13411143",
+      "provenance": "science",
+      "ordered": {
+        "31411143": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13411143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11413143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41111433": {
+      "supplier": "11413341",
+      "provenance": "science",
+      "ordered": {
+        "33411141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11413341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41112333": {
+      "supplier": "33411123",
+      "provenance": "science",
+      "ordered": {
+        "33411123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11413323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41113334": {
+      "supplier": "33411143",
+      "provenance": "science",
+      "ordered": {
+        "33411143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11413343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-41121313": {
+      "supplier": "13411321",
+      "provenance": "science",
+      "ordered": {
+        "31413121": {
+          "status": "LL_CLIPPED_MOMENT",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13413121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31411321": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13411321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41121333": {
+      "supplier": "33411321",
+      "provenance": "science",
+      "ordered": {
+        "33413121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33411321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31413321": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13413321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41123333": {
+      "supplier": "33413321",
+      "provenance": "science",
+      "ordered": {
+        "33413321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41131314": {
+      "supplier": "13411341",
+      "provenance": "science",
+      "ordered": {
+        "31413141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13413141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31411341": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13411341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41131323": {
+      "supplier": "13413123",
+      "provenance": "science",
+      "ordered": {
+        "31413123": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13413123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41131334": {
+      "supplier": "13413143",
+      "provenance": "science",
+      "ordered": {
+        "31413143": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13413143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41131433": {
+      "supplier": "33411341",
+      "provenance": "science",
+      "ordered": {
+        "33413141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33411341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31413341": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13413341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41132333": {
+      "supplier": "33413123",
+      "provenance": "science",
+      "ordered": {
+        "33413123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33411323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31413323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13413323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41133334": {
+      "supplier": "33413143",
+      "provenance": "science",
+      "ordered": {
+        "33413143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33411343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31413343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13413343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41143333": {
+      "supplier": "33413341",
+      "provenance": "science",
+      "ordered": {
+        "33413341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41233333": {
+      "supplier": "33413323",
+      "provenance": "science",
+      "ordered": {
+        "33413323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-41333334": {
+      "supplier": "33413343",
+      "provenance": "science",
+      "ordered": {
+        "33413343": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43111112": {
+      "supplier": "11431121",
+      "provenance": "science",
+      "ordered": {
+        "11431121": {
+          "status": "SUPPLIED",
+          "required": [
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111114": {
+      "supplier": "11431141",
+      "provenance": "science",
+      "ordered": {
+        "11431141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111123": {
+      "supplier": "11431123",
+      "provenance": "science",
+      "ordered": {
+        "11431123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111134": {
+      "supplier": "11431143",
+      "provenance": "science",
+      "ordered": {
+        "11431143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111213": {
+      "supplier": "13431121",
+      "provenance": "science",
+      "ordered": {
+        "31431121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13431121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "11433121": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            1
+          ]
+        },
+        "11431321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111233": {
+      "supplier": "33431121",
+      "provenance": "science",
+      "ordered": {
+        "33431121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "11433321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111314": {
+      "supplier": "13431141",
+      "provenance": "science",
+      "ordered": {
+        "31431141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13431141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11433141": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11431341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111323": {
+      "supplier": "31431123",
+      "provenance": "science",
+      "ordered": {
+        "31431123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13431123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11433123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11431323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111334": {
+      "supplier": "31431143",
+      "provenance": "science",
+      "ordered": {
+        "31431143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13431143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11433143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1
+          ]
+        },
+        "11431343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43111433": {
+      "supplier": "33431141",
+      "provenance": "science",
+      "ordered": {
+        "33431141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11433341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43112333": {
+      "supplier": "33431123",
+      "provenance": "science",
+      "ordered": {
+        "33431123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11433323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43113334": {
+      "supplier": "33431143",
+      "provenance": "science",
+      "ordered": {
+        "33431143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "11433343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "alternate-43121313": {
+      "supplier": "13433121",
+      "provenance": "science",
+      "ordered": {
+        "31433121": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "13433121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "31431321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13431321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43121333": {
+      "supplier": "33433121",
+      "provenance": "science",
+      "ordered": {
+        "33433121": {
+          "status": "SUPPLIED",
+          "required": [
+            1,
+            2
+          ]
+        },
+        "33431321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "31433321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        },
+        "13433321": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43123333": {
+      "supplier": "33433321",
+      "provenance": "science",
+      "ordered": {
+        "33433321": {
+          "status": "SUPPLIED",
+          "required": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43131314": {
+      "supplier": "13433141",
+      "provenance": "science",
+      "ordered": {
+        "31433141": {
+          "status": "HIGH_MARK_INVENTORY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13433141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31431341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13431341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43131323": {
+      "supplier": "31433123",
+      "provenance": "science",
+      "ordered": {
+        "31433123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13433123": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31431323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13431323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43131334": {
+      "supplier": "31433143",
+      "provenance": "science",
+      "ordered": {
+        "31433143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "13433143": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "31431343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13431343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43131433": {
+      "supplier": "33433141",
+      "provenance": "science",
+      "ordered": {
+        "33433141": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33431341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31433341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13433341": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43132333": {
+      "supplier": "33433123",
+      "provenance": "science",
+      "ordered": {
+        "33433123": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33431323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31433323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13433323": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43133334": {
+      "supplier": "33433143",
+      "provenance": "science",
+      "ordered": {
+        "33433143": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            1,
+            2
+          ]
+        },
+        "33431343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "31433343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        },
+        "13433343": {
+          "status": "DISCOVERY_NOT_NEEDED_AFTER_PHYSICAL_SUPPLY",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43143333": {
+      "supplier": "33433341",
+      "provenance": "science",
+      "ordered": {
+        "33433341": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "alternate-43233333": {
+      "supplier": "33433323",
+      "provenance": "science",
+      "ordered": {
+        "33433323": {
+          "status": "SUPPLIED",
+          "required": [
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  }
+}

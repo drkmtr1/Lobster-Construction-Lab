@@ -1665,4 +1665,4 @@ D272 is accepted in its exact domains. MT-06 and MT-07 remain open as below. [Di
 
 ## D278 terminal defect absorption
 
-Open. Supply independently lifted two-even terminal caps and exact physical selection at standard and alternate markings, or record the exact residual. Require compatible incoming cores at their actual marks.
+**Pending Director C01/S04.** D278 supplies 140/153 standard and 93/95 alternate lifted physical arms and independent sharp sparse cones. The other 13 and 2 retain exact marked-normalization gaps. The six-unit complement Q≥4 and p≥Q+6 blocks both specific canonical views even unmarked. Incoming-core availability on the actual named remainder, unmarked alternatives, other parity classes and geometry remain separate. [Proof](../research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md) · [Exact dispositions](../evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/DISPOSITIONS.json).

@@ -1,0 +1,75 @@
+{
+  "schema": "lcl.d278.lifetime.v1",
+  "phase": "prepare",
+  "seconds": 2.446521,
+  "commands": [
+    {
+      "mode": "freeze",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 18360,
+      "cpu_seconds": 0.359375,
+      "wall_seconds": 0.6866825,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "90f9919c37f2dd22ea592a7a058b8a0c502ab5ea30430412062076f674bd7e35\r\n",
+      "stderr": ""
+    },
+    {
+      "mode": "fixed",
+      "id": "fixed-001",
+      "exit": 0,
+      "worker_pid": 27392,
+      "cpu_seconds": 0.578125,
+      "wall_seconds": 0.821276,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "90f9919c37f2dd22ea592a7a058b8a0c502ab5ea30430412062076f674bd7e35",
+      "status": "PASS",
+      "receipt": "ffa26cad3e609b54a0d4b9e0c657a3d97d6af19a384ddf1067b6d58f66795ff3"
+    },
+    {
+      "mode": "stale",
+      "id": "stale-001",
+      "exit": 1,
+      "worker_pid": 30896,
+      "cpu_seconds": 0.140625,
+      "wall_seconds": 0.2099859,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d278_terminal_defects\\run.py\", line 178, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d278_terminal_defects\\run.py\", line 174, in main\r\n    worker(*args,meter)\r\n    ~~~~~~^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d278_terminal_defects\\run.py\", line 90, in worker\r\n    frozen,_,_=meter.read(FREEZE,digest)\r\n               ~~~~~~~~~~^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D278_TERMINAL_DEFECT_ABSORPTION\\release-001\\FREEZE.json\r\n",
+      "freeze": "90f9919c37f2dd22ea592a7a058b8a0c502ab5ea30430412062076f674bd7e35",
+      "status": "PASS"
+    },
+    {
+      "mode": "interrupted",
+      "id": "interrupted-001",
+      "exit": -1,
+      "worker_pid": 9528,
+      "cpu_seconds": 0.34375,
+      "wall_seconds": 0.4602133,
+      "timed_out": false,
+      "killed": true,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "90f9919c37f2dd22ea592a7a058b8a0c502ab5ea30430412062076f674bd7e35",
+      "status": "PASS",
+      "candidate": "41ac3123fde614362aff66f95fe55e21e1b1b41bed82e23496d2b3b14d53f8e5"
+    },
+    {
+      "mode": "qualify",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 19356,
+      "cpu_seconds": 0.09375,
+      "wall_seconds": 0.1623158,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}
