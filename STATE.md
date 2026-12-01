@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D282 weighted-block reconstruction and adaptive sibling splitting.
+**Current objective:** Director C01/S04 review of D282 weighted-block reconstruction and adaptive sibling splitting.
 
 ## Checkpoints and authority
 
@@ -45,6 +45,8 @@
 
 ## Exact mathematical state
 
+- **Pending D282:** all 13 weighted classes supply the 75 residual named masks. Together with the 1,701 supported D281 masks this supplies all magnitudes on the 324 registered parity-compressed profiles. Universal one-slot supply fails even with changing orders. [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](handoffs/CODEX-20261130-d282-weighted-blocks.md).
+
 - D251 supplies every arbitrary-positive-odd movable h=10 kernel with even left at least two, odd right at least three, and ℓ+j=2h−3. Guarded free-host banks restore both exact S2 identities; the complementary physical case uses D250's common adjacent-odd alphabet. Both flanks, cap roles, same-side pairs, original and reversal follow through D241/D244. [D251 fixed evidence](evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json)
 - D236 selects actual removable names and permits kernel selection after reducing to h=10. Reverse restoration before the cap supplies every registered h≥10 with h≡10 mod 4. D250's separate reserved-name theorem retains its own alphabet and side-capacity premises. [D236](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [D244](research/D244_ARBITRARY_ODD_TERMINAL_CAP.md) · [D250 proof](research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md)
 - D252 supplies every arbitrary positive odd size-five cap with nine interiors, odd left and even right. At h=11, withhold a lawful actual whole pair to obtain the D251 core and place that pair in the enlarged cap. D236 then supplies exact named reconstruction for every registered h≥11 with h≡11 mod 4, restoring all admitted logs before the widened cap. [D252 proof](research/D252_SIZE_FIVE_TERMINAL_CAP.md) · [Archive](evidence/runs/d252-widened-cap-001/INVENTORY.json)
@@ -76,4 +78,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D282 weighted-block reconstruction and adaptive sibling splitting.** [Acceptance and authority](evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md).
+**Director C01/S04 review of D282.** [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Scope and custody](handoffs/CODEX-20261130-d282-weighted-blocks.md).

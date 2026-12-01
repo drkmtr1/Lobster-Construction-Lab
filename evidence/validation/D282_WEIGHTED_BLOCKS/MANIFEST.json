@@ -1,0 +1,195 @@
+{
+  "schema": "lcl.d282.manifest.v1",
+  "accepted_D281": "5928ff08a737566549084b099378eaf176b2f6b3",
+  "acceptance_parent": "988e78086fe7a6bfe63bf314b27006d143218cc6",
+  "acceptance_blob": "b62b1a1b2af117fe26fc1f49e291881eaedf6061",
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "protected_blobs": {
+    "AGENTS.md": "2c0c40d9641b918b98c341025bbfebbc0f3b7c08",
+    "docs/RESEARCH_RELIABILITY.md": "9707a9d551103c1437e4d0e99f762c6924667441",
+    "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "research/d280_signed_rounding/supervisor.py": "758c48fed85dcd29f4f59651c526e1c20cd8c458"
+  },
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "freeze_sha256": "340f839df19de7b4436147252cfe7e632fc2a5c00a645ad93c46553a0f9d5b91",
+  "originals_sha256": "ccc3eb20d662a5e14983e5541c620748827f581deee05e9752f68cbd504fe3d8",
+  "qualification_sha256": "f4b88f376b56d9dd27dfed318bde51223c57b4b309984d1a48988456ea90ec81",
+  "runtime_bindings": 97,
+  "source_bindings": 36,
+  "census": {
+    "compressed_profiles": 324,
+    "D281_supported_masks": 1701,
+    "D281_restricted_exhaustions": 74,
+    "D281_analytical_exclusions": 1,
+    "D282_classes_supplied": 13,
+    "D282_named_masks_supplied": 75,
+    "D282_restricted_exhaustions": 0,
+    "D282_incomplete": 0
+  },
+  "artifacts": {
+    "evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json": {
+      "bytes": 1107,
+      "sha256": "a0aab6b6d3ae390c0d04ab0c2ffbcf5de01940ee7c825ad4181f12ccf4a4c863",
+      "git_blob": "a7463e124223833bca920c42ab206990e56d4b38"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.py": {
+      "bytes": 21289,
+      "sha256": "54e9d505d01b73f61d6c309ea612ba087e16c3dd5a20941eba7edc5a01f1718c",
+      "git_blob": "c2a1249651beeae782bbca981c097cde12f46636"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/NAVIGATION.json": {
+      "bytes": 636,
+      "sha256": "d7910f7c80f35ff7b06bd8771db19fc3cbf82ebe41b6af8fb3645ca260efdfd7",
+      "git_blob": "0eaff0fccdc947c14350c68be97b028534ced08f"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/REGISTRATION.md": {
+      "bytes": 2526,
+      "sha256": "52ba1b499ab92bbd8fedc2910860f3ec741a3446042b933c8a959b71b7c06ee4",
+      "git_blob": "866ed731e36b058bb3e770395df0a4f593a09d3c"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/fixed-001/admission.json": {
+      "bytes": 183,
+      "sha256": "c1e45b8dfd38dee636e5b2ad4cf16de1b84bab6a453264401020851d870611ea",
+      "git_blob": "5b130ad41b6a04abda5079bf0afa39c8438ab980"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/fixed-001/archive.json": {
+      "bytes": 670,
+      "sha256": "2580f4549e207446e6939be21bc90de7a7bd49bb5749ff71aba6b2b9e325fdcc",
+      "git_blob": "d941823ff140a23fdfbc6610225113befe15d5a4"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/fixed-001/FIXED_CERTIFICATES.json": {
+      "bytes": 4116,
+      "sha256": "294914e801dcee9345e76ef7f833a5afbae48b5dda1dc108932577418ab7364a",
+      "git_blob": "957944ac4d5aea79b0977a725f3aa8f7ebaf826a"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/fixed-001/native-admission-observations.json": {
+      "bytes": 297,
+      "sha256": "445ce797206c1d128843fa83690126377c17b89f4fbebe9c009874cd3840507d",
+      "git_blob": "41f6153df845d3d7335aa7f96243360f7c8a1bc1"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/fixed-001/receipt.json": {
+      "bytes": 669,
+      "sha256": "09941ba0b49b355309628aefe324523d96e5b384a935782dd19b651c0156b66d",
+      "git_blob": "41e2e1b470d2641a015ce2589bda644d57d0c66a"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/FREEZE.json": {
+      "bytes": 23582,
+      "sha256": "340f839df19de7b4436147252cfe7e632fc2a5c00a645ad93c46553a0f9d5b91",
+      "git_blob": "40c8f9a3a27f535dff4b772730be007e1d63e278"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/interrupted-001/admission.json": {
+      "bytes": 190,
+      "sha256": "549a124d3ce2cd3991eef7e3835c888297c7d431a7461f4dd405fdd96887dcd8",
+      "git_blob": "37115539642d71ff982e945e432f0c602e939cf5"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/interrupted-001/archive.json": {
+      "bytes": 615,
+      "sha256": "caa40ed9cea6a281770438da839ab882b7ff2408f99736656c651e9aeb2130a7",
+      "git_blob": "85fa4cf61f8ac17f810be03c38e4e31f60d83f15"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/interrupted-001/native-admission-observations.json": {
+      "bytes": 298,
+      "sha256": "9129d4a8e64221a75f81b27f9a77b95eac9a8a1547a392fa024bb9fd1bd10098",
+      "git_blob": "b23e3d1fd1a9fe55abee0804cc6ec510cfdf8044"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/interrupted-001/unsealed.json": {
+      "bytes": 19,
+      "sha256": "d5db858c90642b55e171e6e3fd7b88ab59724fa6e7e73c511a20a5206343637d",
+      "git_blob": "ae805b5f6e7c2a1c2397ee5d869eb7521bf95ea7"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/ORIGINALS.json": {
+      "bytes": 63367,
+      "sha256": "ccc3eb20d662a5e14983e5541c620748827f581deee05e9752f68cbd504fe3d8",
+      "git_blob": "43eb6da12a576604390513dcb20af957fec66412"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/PREPARATION.json": {
+      "bytes": 140,
+      "sha256": "352c176c6e8c7d85f83ac1f0a864e4379549c636a4b942344c8b25a5bcf71317",
+      "git_blob": "96d1ff5a6b22390534e6a1ca44ca3c4d60ff5887"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/QUALIFIED.json": {
+      "bytes": 233,
+      "sha256": "f4b88f376b56d9dd27dfed318bde51223c57b4b309984d1a48988456ea90ec81",
+      "git_blob": "58fc85599a726352c72ecd2a96b140a0df4193d5"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/science-001/admission.json": {
+      "bytes": 186,
+      "sha256": "0877a04cd041cbfe61e640c8087935bd3e383fb76808e70d636507babdb2b0c0",
+      "git_blob": "d82d50687549dfcb90dc3a3db7f5e2f50b20797a"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/science-001/archive.json": {
+      "bytes": 678,
+      "sha256": "e9ddb24e83dc3077b674e00516938817734c3e6ddcdcc31226424091305df2a7",
+      "git_blob": "0a3088a8456bafe18d71c95669e6698ec0060d71"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/science-001/CLASS_DISPOSITIONS.json": {
+      "bytes": 3413,
+      "sha256": "42b8f5a23241c35c9bb87f4bd90c4cd2a431f43dbde79957b4c5f5b49f7e9ed2",
+      "git_blob": "04b00e8dc94cdc963220f82327b5bcff1eba4b46"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/science-001/NAMED_CERTIFICATES.json": {
+      "bytes": 108794,
+      "sha256": "141a6345538627425dd2b1f8c4d282515a9c875c594d0e28e152f4c8dd49e29d",
+      "git_blob": "a6c3970b733c173849189df56d939915344c6aac"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/science-001/native-admission-observations.json": {
+      "bytes": 295,
+      "sha256": "8df01d20d5b1a724dfb99d3b71e12a35e24fbabd42526a5ee453189bb91e1c70",
+      "git_blob": "231c82e9f5a79c0a7ccf8f213b2849787ac91015"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/science-001/receipt.json": {
+      "bytes": 852,
+      "sha256": "d323976b75445b0462faf42fdf47e2be6ce6051d7d3e144310a1d03c98c59715",
+      "git_blob": "6a588fbf46648e6191cba36ed5724206af966e57"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/SCIENCE_WRAPPER.json": {
+      "bytes": 137,
+      "sha256": "ae789af2ac32fd44628e418fe76952c50b9e74720d4b42b44e403e07dc79e9ee",
+      "git_blob": "d95e40aa229b49c43ebf19155de0ed7a65e7e655"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/release-001/stale-001/archive.json": {
+      "bytes": 2024,
+      "sha256": "8361bd888c4a289f02ddfae97814aef50485e7f4ee5d20faf0f935af69aa5796",
+      "git_blob": "5d31565335dc3893d1b9ab295d7eca332bd1fc9b"
+    },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/REVIEWS_AND_ACCOUNTING.md": {
+      "bytes": 4819,
+      "sha256": "fc85df9d7b933af4a155ffab51bf898e4f33961a3e0f6e111c69eb551814845f",
+      "git_blob": "df3d8dbc19002bf56583459e795327d019ff8759"
+    },
+    "handoffs/CODEX-20261130-d282-weighted-blocks.md": {
+      "bytes": 2901,
+      "sha256": "3829c42d460bf1f4834be5614ca32d56ac538a0e38753b0983c11dd5898c1d60",
+      "git_blob": "93ececea7debf60e74980ebc765ec47cca7cefbf"
+    },
+    "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md": {
+      "bytes": 21806,
+      "sha256": "b71beeef6a65647b8ff84c3bce8434c19447d1ba0db758c3dc7887f9934e3933",
+      "git_blob": "9f63360c60c2e78425889f61f7486e34a4f09102"
+    },
+    "research/d282_weighted_blocks/coverage.py": {
+      "bytes": 5448,
+      "sha256": "88884e65b4cdc9a8df0e11f790f0446597db8385dd23698811f84c4c59a2868b",
+      "git_blob": "f3718f0ebdcacd47b5662027cef2a083e0a091d3"
+    },
+    "research/d282_weighted_blocks/model.py": {
+      "bytes": 9880,
+      "sha256": "5bebaa77dd2611f48844bd052284c76de61c4bedc0c90f285ed6c022f02f5397",
+      "git_blob": "8f1b1d1f24c29ff5b0854ec2c20822f4af51ca40"
+    },
+    "research/d282_weighted_blocks/run.py": {
+      "bytes": 8776,
+      "sha256": "4205bde074481080df3ba5ad64a56f3ba8ddbe13d595b5c2289e8453be1fbfcf",
+      "git_blob": "66f87aa16eb90c48ba3ae13f025177af4348f42c"
+    },
+    "research/d282_weighted_blocks/search.py": {
+      "bytes": 6360,
+      "sha256": "a0174d994e6dceade4a07a8307154bb0a84d1a48980b45939f9b4e201d20eb73",
+      "git_blob": "f716fbd59ac5fe975309c1803bf08a74a9cc7e8b"
+    }
+  }
+}

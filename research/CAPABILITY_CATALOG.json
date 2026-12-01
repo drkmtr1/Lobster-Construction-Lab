@@ -6498,6 +6498,59 @@
       "title": "Actual sibling compression and rank-preserving integer reconstruction",
       "topology": "Any tree for the criterion, caterpillar sweeps and supplied R241 paths for constructive examples."
     },
+    "K-D282-WEIGHTED-BLOCK-RECONSTRUCTION": {
+      "aliases": [
+        "weighted block",
+        "affine magnitude chamber",
+        "sibling split",
+        "coefficient chain"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D281-SIBLING-RANK-INFLATION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D282 weighted-block reconstruction and adaptive sibling splitting"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:4410"
+      ],
+      "domain": "Exact weighted layouts with bounded splits, pure independent growth in each supplied chamber, and the complete registered union.",
+      "exclusion": "Universal one-slot supply fails even with varying ranks and edge orders. Arbitrary structural supply and compatible decomposition remain open.",
+      "id": "K-D282-WEIGHTED-BLOCK-RECONSTRUCTION",
+      "input": "A retained tree with actual named sibling slots and a supplied weighted layout or finite chamber certificate.",
+      "investigations": [
+        "D282"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Tile vertex and edge-difference ranges exactly with weighted slots and preserve those equalities through nonnegative integral directions.",
+      "navigation": [
+        "handoffs/CODEX-20261130-d282-weighted-blocks.md",
+        "evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261130-d282-weighted-blocks.md",
+        "evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json"
+      ],
+      "origin": "research/FINDINGS.md:4414",
+      "output": "Exact named graceful original under the proved direction and incidence conditions.",
+      "ports": "Actual retained parents and ordered sibling names.",
+      "primary": [
+        "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 1. Exact weighted label and difference blocks",
+        "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 2. Affine directions and a deterministic order selector",
+        "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 4. Physical selector and all 324 registered magnitude families"
+      ],
+      "primary_locators": [
+        "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md:5",
+        "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md:21",
+        "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md:55"
+      ],
+      "resources": "Both complete interval palettes, compatible edge order, and actual slot widths and direction vectors.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Ordered weighted leaf blocks and independent sibling splitting",
+      "topology": "General tree criterion and constructive supply on the 324 parity-compressed registered lobster profiles."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -7152,6 +7205,10 @@
       "sha256_lf": "0d223d07bf86df2785e1128c05f6c5a291cfab88b79795cd55e46d8092903b49",
       "utf8_lf_bytes": 1694
     },
+    "evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json": {
+      "sha256_lf": "a0aab6b6d3ae390c0d04ab0c2ffbcf5de01940ee7c825ad4181f12ccf4a4c863",
+      "utf8_lf_bytes": 1107
+    },
     "evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md": {
       "sha256_lf": "da12f6959da1f42f643bafbdd679227caefc7b7b18321d9b906a4f2030d76730",
       "utf8_lf_bytes": 1780
@@ -7255,6 +7312,10 @@
     "handoffs/CODEX-20261130-d281-sibling-inflation.md": {
       "sha256_lf": "02af84a95b89e2732fc3afc5fb4c8bbd597dc9e7bbeb103c3428c52d5966cc13",
       "utf8_lf_bytes": 2856
+    },
+    "handoffs/CODEX-20261130-d282-weighted-blocks.md": {
+      "sha256_lf": "3829c42d460bf1f4834be5614ca32d56ac538a0e38753b0983c11dd5898c1d60",
+      "utf8_lf_bytes": 2901
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -7536,17 +7597,21 @@
       "sha256_lf": "79df13a9cc1a5fc6477e1ddbb5fdcdceac8e8409809cec92544c3e68122dc8b6",
       "utf8_lf_bytes": 27223
     },
+    "research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md": {
+      "sha256_lf": "b71beeef6a65647b8ff84c3bce8434c19447d1ba0db758c3dc7887f9934e3933",
+      "utf8_lf_bytes": 21806
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "2c229c74fde92d9c53e7d192bc314c2dba50a9b9b19142a0c91d364a0e47a350",
-      "utf8_lf_bytes": 357159
+      "sha256_lf": "3ceae936bd640ed97de16f4576f2863d558167d7ba0348f581be5cd96afeb8d1",
+      "utf8_lf_bytes": 357820
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "a8e8d134c04fad5b6121b3bc52fa8c18e335080dd1058e27c0b6ce418cd9973e",
-      "utf8_lf_bytes": 181409
+      "sha256_lf": "1551ccb15b16f41cbf3ed3d5f9157ee22bbf0434d389e23e0fb5a72fa166f4e5",
+      "utf8_lf_bytes": 182085
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "a89bfc3392c5ff29c078d628c7ed81b1963eba6f73f09f936b19a3aa7c025b67",
-      "utf8_lf_bytes": 460729
+      "sha256_lf": "85ad20d0c06054f79c03f0ecb137c69aad8d571fa07223415e6f7b24003737a9",
+      "utf8_lf_bytes": 463398
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -7617,8 +7682,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "34fcc5b71cd713f9d76d2099cc89160ca3b8a4485fb36f44dfe367d2f03a1a95",
-      "utf8_lf_bytes": 213744
+      "sha256_lf": "6cc3d4e8fe4d7324ced403a596bae24eac426b16e48cf385bad5f21f95a46126",
+      "utf8_lf_bytes": 214359
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

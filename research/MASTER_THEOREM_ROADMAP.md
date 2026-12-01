@@ -161,3 +161,7 @@ MT-03/04 gain exact carry and vacancy conditions under bounded signed correction
 ### D281 accepted global sibling compression
 
 MT-03/04/08/09 gain exact rank-preserving leaf-block restoration at actual one/two representative groups with unchanged spine geometry and direct leaves. MT-11/12/13 gain conditional initialization, port balance and finite reconstruction. The singleton-star proof excludes the universal pure independent approach. Effective projected monoids, broader edge ordering and supplied compatible decompositions remain distinct. [D281 proof](D281_SIBLING_KERNEL_INFLATION.md) · [Handoff](../handoffs/CODEX-20261130-d281-sibling-inflation.md) · [Separate acceptance](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md).
+
+### D282 pending weighted-block reconstruction
+
+MT-03/04/08/09 gain a finite affine representation per bounded split model and independent quota supply across the full 324 registered parity-compressed profiles, including genuine direct leaves and empty sections. MT-11/12/13 gain the constructive finite union and exact reconstruction there. The strengthened one-slot obstruction motivates adaptive split counts. Independent general structural templates, compatible composition and initialization/closure remain open. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).

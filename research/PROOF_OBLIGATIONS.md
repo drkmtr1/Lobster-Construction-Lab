@@ -1678,3 +1678,7 @@ Director accepted in the exact scopes. The carry and completion predicates, inde
 ## D281 actual sibling compression and non-pure supplies
 
 Director accepted within the exact scopes. The signed span matrix gives an effective magnitude reduction on each supplied seed. Arbitrary structural decomposition, independently supplied reduced labelings, complete projected magnitude coverage and compatible initialization/closure remain open. The full rank-preserving pure-singleton strategy fails. The actual coupled kernel and alternate edge-block order are exact alternatives without an assertion of universal supply. Keep the complete registered finite antichain and original identities. [Proof](D281_SIBLING_KERNEL_INFLATION.md).
+
+## D282 weighted blocks and structural supply beyond the registered union
+
+**Pending Director review.** The weighted interval equations, effective affine layout sets and all 75 weighted chambers together with D281 supply every sibling magnitude in the 324-profile parity-compressed registry. General bounded multiblock supply, magnitude chambers outside this registry, compatible structural decomposition and initialization/closure remain open. No failed one-slot test excludes ordinary gracefulness. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).

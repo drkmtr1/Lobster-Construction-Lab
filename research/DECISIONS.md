@@ -1555,3 +1555,7 @@ Keep the global leaf-rank matrix, effective integer basis and true connector bud
 ## Director accepts D281 and Owner forwards D282
 
 D281 is accepted in its exact rank-inflation, effective basis, supply, composition and bounded exclusion scopes. D282 tests adaptive weighted blocks without assuming a graceful unit compression. Proposed Track A v27 remains a separate unadopted matter. [Acceptance and authority](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md).
+
+## D282 affine leaf slots and exact template transfer
+
+Use weighted palettes directly when requiring a graceful unit compression blocks independent growth. Retain the 1,701 supported D281 masks. Qualify both traversals on fixed cases and use the 13 verified representative classes for the other 75 actual masks. One release supplied all classes with no rerun or repair. Transfer through verified whole-group maps and audit actual spectra and reversals. Preserve the original one-slot exclusions and return D282 for Director C01/S04. [Registration](../evidence/validation/D282_WEIGHTED_BLOCKS/REGISTRATION.md) · [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md).

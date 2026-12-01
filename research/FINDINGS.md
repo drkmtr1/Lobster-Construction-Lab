@@ -4406,3 +4406,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D281_SIBLING_KERNEL_INFLATION.md::## 1. Exact named rank inflation","research/D281_SIBLING_KERNEL_INFLATION.md::## 2. Effective integer basis and physical compression","research/D281_SIBLING_KERNEL_INFLATION.md::## 5. R241 composition and actual port budgets"]
 }
 ```
+
+## D282 weighted-block reconstruction and adaptive sibling splitting
+
+**Pending Director review.** Exact label and difference tiles admit nongraceful unit compression. Coefficient-chain order and affine generators permit simultaneous independent growth from one supplied baseline. All thirteen verified colored templates supply the 75 residual D281 masks. With the 1,701 retained positive masks this supplies all magnitudes on the 324 registered parity-compressed seed families, preserving actual direct leaves, empty sections and reversal. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Independent audit](../evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D282"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D282 weighted-block reconstruction and adaptive sibling splitting"],
+  "navigation":["handoffs/CODEX-20261130-d282-weighted-blocks.md","evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json"],
+  "supersedes":[],
+  "id":"K-D282-WEIGHTED-BLOCK-RECONSTRUCTION",
+  "kind":"reconstruction",
+  "title":"Ordered weighted leaf blocks and independent sibling splitting",
+  "aliases":["weighted block","affine magnitude chamber","sibling split","coefficient chain"],
+  "mechanism":"Tile vertex and edge-difference ranges exactly with weighted slots and preserve those equalities through nonnegative integral directions.",
+  "input":"A retained tree with actual named sibling slots and a supplied weighted layout or finite chamber certificate.",
+  "topology":"General tree criterion and constructive supply on the 324 parity-compressed registered lobster profiles.",
+  "domain":"Exact weighted layouts with bounded splits, pure independent growth in each supplied chamber, and the complete registered union.",
+  "ports":"Actual retained parents and ordered sibling names.",
+  "resources":"Both complete interval palettes, compatible edge order, and actual slot widths and direction vectors.",
+  "output":"Exact named graceful original under the proved direction and incidence conditions.",
+  "exclusion":"Universal one-slot supply fails even with varying ranks and edge orders. Arbitrary structural supply and compatible decomposition remain open.",
+  "dependencies":["K-D281-SIBLING-RANK-INFLATION"],
+  "primary":["research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 1. Exact weighted label and difference blocks","research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 2. Affine directions and a deterministic order selector","research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md::## 4. Physical selector and all 324 registered magnitude families"]
+}
+```
