@@ -1539,3 +1539,7 @@ Use independent canonical even stages, then add parity-changing increments at ac
 ## Director accepts D279 and Owner forwards D280
 
 D279 is accepted within its exact indexed, conditional and restricted source scopes. D280 targets bounded endpoint corrections and real direct-leaf reconstruction. Any science requires creation-time commitment containment through drain. Preserve the D279 bootstrap limitation and all D278 residuals. [Acceptance and authority](../evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md).
+
+## D280 signed transport, physical direct leaves and creation-time admission
+
+Use exact signed endpoint perturbations and independent vacancy solution rather than a mandatory large skew reservoir. The literal one-row mover, wider direct-leaf swaps and the independently audited odd-return cone carry the result beyond a finite table. Preserve both native admission failures before the detached creation repair. The qualified science release used the exact remaining registry once. Return with D280 pending and exact nonrenewal and source limitations. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Reviews](../evidence/validation/D280_SIGNED_ROUNDING/REVIEWS_AND_ACCOUNTING.md).

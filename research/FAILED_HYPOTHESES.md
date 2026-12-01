@@ -1664,3 +1664,7 @@ Strictly positive supporting shifts give no preimage of the first upper output i
 ## D279 restricted source-skew failures
 
 At the alternate unit source \(F=11,(I,W)=(4,6)\), the active L8 has no legal resource slot. The standard unit \((4,4)\) pinned cut forces a weight-zero collision between L6 and H5. Across the exact frozen source registry, 460 marked predicates fail analytic conditions and three additional standard predicates were independently exhausted. The findings concern the stated source rosters, indexed pins and exact cuts. D278's residual arms and all ordinary feasibility questions outside those interfaces retain their scopes. [Proof](D279_PARITY_CHANGING_SKEW.md) · [Complete dispositions](../evidence/validation/D279_TWO_AXIS_SKEW/release-001/science-001/coverage.json).
+
+## D280 exact bounded carry exclusions
+
+At standard t=1, radius zero leaves exactly two total-nine carry patterns, and neither supports a returned one-rise vector with both new pins. Radius one supplies positives in that slice. Across the four exact radius-one source rosters, 100 vectors fail necessary moment or pin tests and 32 eligible predicates were jointly exhausted. All twelve eligible total-seven rows belong to that restricted exhaustion. Wider symbolic caps can deliberately contain a real direct leaf. These are scoped failures of the marked interface. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Dispositions](../evidence/validation/D280_SIGNED_ROUNDING/release-003/science-001/coverage.json).

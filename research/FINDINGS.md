@@ -4347,3 +4347,32 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary": ["research/D279_PARITY_CHANGING_SKEW.md::## Genuine skew and two-axis insertion", "research/D279_PARITY_CHANGING_SKEW.md::## Canonical transport and odd-fresh supply", "research/D279_PARITY_CHANGING_SKEW.md::## Unbounded physical domains"]
 }
 ```
+
+## D280 signed-rounding carry and sparse defect reconstruction
+
+**Pending Director C01/S04.** Exact bounded carry and two-palette completion, a one-row returning surgery under a weight-zero mover condition, odd-fresh unbounded growth cones, and wider direct-leaf caps preserve actual parents and terminal indices. All-zero and sole-positive profiles have independent ordinary suppliers. Of 176 keys, 100 fail analytical admission, two have literal supply, 42 have audited scientific certificates and 32 are jointly exhausted. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Independent audit](../evidence/validation/D280_SIGNED_ROUNDING/ARCHIVE_AUDIT.json).
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D280"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D280 signed-rounding carry and sparse defect reconstruction"],
+  "navigation":["handoffs/CODEX-20261130-d280-signed-rounding.md","evidence/validation/D280_SIGNED_ROUNDING/ARCHIVE_AUDIT.json"],
+  "supersedes":[],
+  "id":"K-D280-SIGNED-CARRY-DEFECT-SUPPLY",
+  "kind":"extension-supplier",
+  "title":"Bounded signed carry, exact sparse return and direct-leaf cap",
+  "aliases":["signed rounding","zero-quota direct leaf","weight-zero mover","odd-total signed return"],
+  "mechanism":"Correct inherited endpoint pairs and independently fill both exact complement palettes at the true branch quotas.",
+  "input":"Anchored source, bounded corrections, independently supplied residual rows and actual physical assignments.",
+  "topology":"Registered exchange geometry, width-four returns and eligible width-four to seven cap rosters.",
+  "domain":"Exact carry predicate, literal arbitrary-width input cone, odd-fresh skew growth and explicit wider direct-leaf caps.",
+  "ports":"Two indexed inherited replacements, actual terminal parent names and exact outgoing pins when required.",
+  "resources":"Exact raw permutations and vacancies, correction bounds, and true skews where growth is invoked.",
+  "output":"Compatible signed packet or exact original and reversal with eligible supplied caps.",
+  "exclusion":"Unused source configurations or movers, unavailable completion or renewal, broader zero profiles and arbitrary spine words.",
+  "dependencies":["K-D279-TWO-AXIS-SKEW-TRANSPORT"],
+  "primary":["research/D280_SIGNED_ROUNDING_TRANSPORT.md::## 1. Exact carry and completion","research/D280_SIGNED_ROUNDING_TRANSPORT.md::## 3. Literal surgery, wider caps and unbounded magnitude","research/D280_SIGNED_ROUNDING_TRANSPORT.md::## 4. Physical assignment and direct leaves"]
+}
+```

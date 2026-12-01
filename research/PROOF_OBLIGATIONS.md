@@ -1673,4 +1673,4 @@ Director accepted within exact scopes. The parity-changing continuation, canonic
 
 ## D280 signed-rounding transport and sparse defect reconstruction
 
-Open under the sole forwarded packet. Separate carry existence, exact residual completion, actual names and renewable interface availability. [D279 acceptance and D280 authority](../evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md).
+Pending Director review. The exact carry and completion predicates, independent moved-row complements, odd-total growth cones and direct-leaf suppliers cover their actual named domains. General compatible mixed kernels, arbitrary zero patterns, absent sections, general spine words, unavailable movers and arbitrary renewal remain open. All twelve eligible total-seven radius-one predicates fail for the four frozen sources and pins. The wider direct-leaf caps bypass that scope. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Exact coverage](../evidence/validation/D280_SIGNED_ROUNDING/release-003/science-001/coverage.json).
