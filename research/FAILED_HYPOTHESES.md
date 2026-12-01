@@ -1682,3 +1682,5 @@ The Director accepted this exact D282 one-slot obstruction. [Separate dispositio
 ## D283 fixed archived orders and renewable-port limits
 
 With a translated contiguous old band the stipulated extreme spine return can fail for a new positive section, and a nonextreme A host cannot use that architecture for \(m\ge q\). Single-gap insertion of a connected component of order at least two forces a complete old crossing cut. These are conditional placement obstructions. The bounded dual traversal jointly exhausts 44 representative chambers at their exact frozen old programs and added slot menu, transferring to 150 actual named chambers. Two-gap constructions and changed old programs have separate positively supplied domains. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Exact dispositions](../evidence/validation/D283_AFFINE_ATTACHMENTS/release-001/science-001/DISPOSITIONS.json).
+
+The Director accepted these exact D283 restrictions. The translated-band extreme return obstruction retains the extreme old host and m ≥ q+2, q ≥ 1 premises. [Separate disposition](../evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md).

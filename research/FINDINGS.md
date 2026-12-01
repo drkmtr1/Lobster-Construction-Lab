@@ -4439,15 +4439,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D283 affine structural attachment and compatible rooted supply
 
-**Pending Director review.** Relative-order structural attachment holds exactly when every old span accounts for the preceding new edge widths and every new edge satisfies full affine tiling. This gives exact gap constraints, lawful zero-slot retraction and independent new structure via extreme and selected nonextreme suppliers. A deficit recurrence gives coupled unbounded spine extension. In the registered fixed menu, 115 representatives supply 396 named magnitude chambers. The other 44 representatives are jointly exhausted at their stated interface. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Dispositions](../evidence/validation/D283_AFFINE_ATTACHMENTS/release-001/science-001/DISPOSITIONS.json).
+**Director accepted.** Relative-order structural attachment holds exactly when every old span accounts for the preceding new edge widths and every new edge satisfies full affine tiling. This gives exact gap constraints, lawful zero-slot retraction and independent new structure via extreme and selected nonextreme suppliers. A deficit recurrence gives coupled unbounded spine extension. In the registered fixed menu, 115 representatives supply 396 named magnitude chambers. The other 44 representatives are jointly exhausted at their stated interface. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Dispositions](../evidence/validation/D283_AFFINE_ATTACHMENTS/release-001/science-001/DISPOSITIONS.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D283"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D283 affine structural attachment and compatible rooted supply"],
+  "disposition":["research/FINDINGS.md::## D283 affine structural attachment and compatible rooted supply","evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d283-affine-attachments.md","evidence/validation/D283_AFFINE_ATTACHMENTS/ARCHIVE_AUDIT.json"],
   "supersedes":[],
   "id":"K-D283-AFFINE-ROOTED-ATTACHMENT",

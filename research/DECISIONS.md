@@ -1567,3 +1567,7 @@ D282 is accepted in its exact scopes. Apply the already active v27 and adopted r
 ## D283 exact structural insertion on supplied magnitude programs
 
 Retain all old independent slopes and actual graph identities. Use extreme and fixed-deficit symbolic deductions before bounded joint-order discovery. Adopt no ordinary negatives from restricted exhaustion. The equal-slot nonextreme supplier, two-cut construction and coupled deficit recurrence give separate exact structural bridges past an isolated attachment. Return pending D283 for Director C01/S04. [Registration](../evidence/validation/D283_AFFINE_ATTACHMENTS/REGISTRATION.md) · [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).
+
+## Director accepts D283 and Owner forwards D284
+
+The exact affine-attachment and restricted dispositions are accepted. D284 investigates adaptive independently supplied cores with joint dormant-bank compatibility. Retain v27, adopted revision 2 and repository reliability v17. [Acceptance and authority](../evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md).

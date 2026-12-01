@@ -1,0 +1,11 @@
+# D283 Director acceptance and D284 authority
+
+The Director accepts D283 at 66bfee04dd644e65d3a2808b2848735a94052a0a within its exact affine attachment, prefix signatures, zero-width retraction, independent extreme and nonextreme supply, coupled deficit-renewal and restricted dispositions. The translated-band return obstruction assumes an extreme old host and m ≥ q+2, q ≥ 1. D278's fifteen residuals, D281's 75 exclusions and D283's 44 representative and 150 named fixed-order exclusions retain their scopes.
+
+The Director matched 34 manifest sizes and Git blobs, protected objects, immediate D282 acceptance ancestry, tag and peel, and upstream pins. The Director checked 400 certificates, 1,600 archived labelings, 31,116 differences, 1,447 isolated directions, 2,894 isolated-growth labelings and 52,308 differences. It checked 396 maps with 4,192 slots and 3,796 edges, 73 fully exhausted layouts per engine and the complete chamber census. All 75 retractions, 200 emptied slots and 541 contracted differences were reconstructed. The Director did not repeat native execution, complete raw runtime hashing or discovery traversals. The exercised native path and the one-bracket audit-only recovery are accepted. One repair reserve and one scientific release were used, with no rerun.
+
+D284 intake matched all 34 manifest raw hashes, lengths and committed blobs. Manifest SHA-256 is 5e6c703db991df8f4ae0ab4cec2cfa92e9fbf3fb4afbce1bd6fb07704e9ffb30. Live LCL main matched the clean sole worktree. Immediate D282 acceptance parent is 30029f36f5847843e486423b70c35a4dfd16ca97. The protected tag and peel and both live upstream pins match provenance. No conflicting laboratory worker was observed.
+
+Owner forwarding authorizes D284 only. Active v27 is retained, with the readable Project settings reconciliation from D283, adopted baseline revision 2 including §§H/K, and repository reliability v17. C02 KEEP v27.
+
+[Accepted proof](../../../research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Manifest](../D283_AFFINE_ATTACHMENTS/MANIFEST.json) · [Prior v27 verification](../D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md).
