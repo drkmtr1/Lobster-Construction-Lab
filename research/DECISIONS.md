@@ -1579,3 +1579,7 @@ Adopt the exact finite bank predicate for the 44 residual representatives. Separ
 ## Director accepts D284 and Owner forwards D285
 
 D284 is accepted in its exact scopes. D285 develops independently repeatable structural packets with finite comparison certificates. The 324-profile and 546-chamber domains retain their completed scopes. Keep v27, adopted revision 2, repository reliability v17 and historical restrictions. [Acceptance and bounded authority](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md).
+
+## D285 closes the fixed core packet registry at exact scope
+
+Prove the finite compatibility criterion before discovery. Deduct 13 analytical and nine constructive keys. Use independent exact traversals for the 14 residual predicates, preserving fixed local orders in each candidate pair and using only the induced triple comparison check. The released residual exhausts jointly. Preserve two fixed-readiness failures and their separate reviewed corrections, no rerun. This establishes a quantified repetition mechanism and scoped obstructions. Arbitrary compatible cores and dictionaries remain unsupplied. Return D285 pending Director C01/S04. [Registration](../evidence/validation/D285_STRUCTURAL_PACKETS/REGISTRATION.md) · [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md).

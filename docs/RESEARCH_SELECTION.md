@@ -124,3 +124,7 @@ C01/S04 accepted the exact affine compatibility, reusable nonextreme suppliers a
 ### D284 accepted closeout
 
 C01/S04 accepted the exact dormant-bank gluing theorem, its unbounded constructive and obstruction domains, and the closed 546-chamber registered union. D285 is forwarded to investigate repeatable actual structural packets. [Acceptance](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md). Keep the old-order exclusions at their original predicate and distinguish the new core supply from universal compatibility. [Proof](../research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).
+
+### D285 pending closeout
+
+Assess the whole-packet affine theorem, three-copy criterion, typed dictionary scope and actual odd-pair constructive domains separately from restricted exclusions. The registered residual is exhausted at its exact predicate. The reusable finite certificate does not supply every compatible core or a universal decomposition. D285 returns for C01/S04 with no successor chosen. [Proof](../research/D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](../handoffs/CODEX-20261201-d285-structural-packets.md).

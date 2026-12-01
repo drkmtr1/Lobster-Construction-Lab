@@ -4496,3 +4496,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D284_DORMANT_BANK_COMPATIBILITY.md::## 1. Local cuts, own growth and difference gaps","research/D284_DORMANT_BANK_COMPATIBILITY.md::## 2. Exact global gluing","research/D284_DORMANT_BANK_COMPATIBILITY.md::## 3. Variable-size constructive supply and its limits","research/D284_DORMANT_BANK_COMPATIBILITY.md::## 4. Actual residuals and reconstruction"]
 }
 ```
+
+## D285 repeatable structural packets and finite compatibility certificates
+
+**Pending Director C01/S04.** Coherent local and pair affine equations plus acyclic common-gap comparisons suffice for any finite compatible packet list. Three copies certify arbitrary homogeneous repetition, and ordered pair/triple dictionaries admit exact heterogeneous words. Nine constructive odd-pair types repeat at three nonsingleton actual path hosts with independent terminal magnitudes. The registry records 13 analytical exclusions, 14 joint restricted exhaustions and zero incomplete cases. All 27 copy-count records and 216 actual labelings were independently audited. [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Dispositions](../evidence/validation/D285_STRUCTURAL_PACKETS/release-003/science-001/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D285"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D285 repeatable structural packets and finite compatibility certificates","evidence/validation/D285_STRUCTURAL_PACKETS/release-003/science-001/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d285-structural-packets.md","evidence/validation/D285_STRUCTURAL_PACKETS/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D285-REPEATABLE-STRUCTURAL-PACKETS",
+  "kind":"reconstruction",
+  "title":"Repeatable structural packets with finite compatibility certificates",
+  "aliases":["three-copy certificate","packet deletion","compatible dictionary","odd-pair repetition"],
+  "mechanism":"Add the exact affine foreign-edge contributions and extend the coherent shared-gap comparisons on an actual core.",
+  "input":"Independently supplied core orders and named local, ordered pair and consistent triple programs.",
+  "topology":"Finite rooted fresh components each attached once to the core. Odd-pair constructive supply at three admitted nonsingleton path contexts.",
+  "domain":"Arbitrary finite admitted words of a supplied dictionary, and arbitrary repeat counts and independent odd magnitudes in the nine constructive types.",
+  "ports":"Actual named attachment hosts and their core vertex and difference gaps.",
+  "resources":"Both palettes, exact packet projection identities, affine slope balances and acyclic comparisons.",
+  "output":"Graceful actual graph with independently instantiated leaf magnitudes and exact whole-packet projections.",
+  "exclusion":"Homogeneous one-arm repetition is impossible on every fixed core at positive quota. Further exclusions retain the exact registered core/split/template menu. General dictionary supply remains open.",
+  "dependencies":["K-D284-JOINT-DORMANT-BANKS","K-D283-AFFINE-ROOTED-ATTACHMENT"],
+  "primary":["research/D285_STRUCTURAL_PACKET_REPEATABILITY.md::## 1. Whole-packet compatibility","research/D285_STRUCTURAL_PACKET_REPEATABILITY.md::## 2. Three-copy certificate and typed dictionaries","research/D285_STRUCTURAL_PACKET_REPEATABILITY.md::## 3. A repeatable two-odd-arm program"]
+}
+```
