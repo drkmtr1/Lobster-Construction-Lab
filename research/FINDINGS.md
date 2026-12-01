@@ -4004,11 +4004,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D275 canonical dense mixed return
 
-**Pending Director C01/S04.** The corrected post-anchor palette has even total, high parity and signed moment. Two low rotations and three high triangles span its binary kernel. Exact marked bridges and per-role costs give independent returning supply at all canonical-admitted quotas at least six. The fixed dense original verifies the one-seed route, while the six-bound also uses two independently supplied sparse seeds.
+**Director-accepted at exact scope.** The corrected post-anchor palette has even total, high parity and signed moment. Two low rotations and three high triangles span its binary kernel. Exact marked bridges and per-role costs give independent returning supply at all canonical-admitted quotas at least six. The fixed dense original verifies the one-seed route, while the six-bound also uses two independently supplied sparse seeds.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D275-DENSE-MIXED-RETURN","investigations":["D275"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D275-DENSE-MIXED-RETURN","investigations":["D275"],"kind":"extension-supplier","status":"accepted",
   "title":"Independent dense mixed-parity width-four return",
   "aliases":["canonical S2 packet","six-bound","parity basis","two inherited replacements"],
   "mechanism":"Exact repaired seed and opposite-type frontier bridge, binary parity blocks and independent even loops.",
@@ -4028,11 +4028,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D275 sparse pair rays and exact first-growth slice
 
-**Pending Director C01/S04.** All four selected physical types have independent minimum supply and any one actual pair may vary by two independent even surpluses over the common parity baseline. The bounded slice has 120 positives, including 27 symbolic, and 114 scoped restrictions. The n=6 nonuniform surgery gives new S−1 supply from its exact quasi-prefix. Joint marked normalization is sufficient but unevaluated outside the proved results.
+**Director-accepted at exact scope.** All four selected physical types have independent minimum supply and any one actual pair may vary by two independent even surpluses over the common parity baseline. The bounded slice has 120 positives, including 27 symbolic, and 114 scoped restrictions. The n=6 nonuniform surgery gives new S−1 supply from its exact quasi-prefix. Joint marked normalization is sufficient but unevaluated outside the proved results.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D275-SPARSE-PAIR-RAYS","investigations":["D275"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D275-SPARSE-PAIR-RAYS","investigations":["D275"],"kind":"extension-supplier","status":"accepted",
   "title":"Sparse one-pair independent magnitude rays",
   "aliases":["four parity types","first elevation","6,630 conditional clamp keys","n6 boundary surgery"],
   "mechanism":"A witnessed genuine cut serves both roles at its offset; apply two independent even lifts and a final common increase.",
@@ -4052,11 +4052,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D275 exact physical parity-defect deletion
 
-**Pending Director C01/S04.** For odd flanks, if actual same-side groups fit capacities and contain all even interiors with independent returning supply, delete the groups and supply the actual registered odd remainder at height at least ten. Reverse the exact logs before the chosen cap. In particular E=8k+4 admits the specified OO OO EE EE mixed group where the magnitude supplier applies. Four-/six-even groups and mixed pairs extend the exact side-count condition.
+**Director-accepted at exact scope.** For odd flanks, if actual same-side groups fit capacities and contain all even interiors with independent returning supply, delete the groups and supply the actual registered odd remainder at height at least ten. Reverse the exact logs before the chosen cap. In particular E=8k+4 admits the specified OO OO EE EE mixed group where the magnitude supplier applies. Four-/six-even groups and mixed pairs extend the exact side-count condition.
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D275-PARITY-DEFECT-DELETION","investigations":["D275"],"kind":"reduction","status":"pending",
+  "schema":1,"id":"K-D275-PARITY-DEFECT-DELETION","investigations":["D275"],"kind":"reduction","status":"accepted",
   "title":"Parity-defect deletion and named odd-remainder reconstruction",
   "aliases":["MT-06","MT-07","8k+4 even branches","odd remainder","six-even packet"],
   "mechanism":"Cover every even actual name by disjoint independently supplied groups of four same-side pairs, then restore the reversed log before the cap.",

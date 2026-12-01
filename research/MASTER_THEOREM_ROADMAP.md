@@ -2,7 +2,7 @@
 
 **Purpose:** explain what remains between the accepted results and the universal objective, and how a completed investigation changes the next research decision.
 
-**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
+**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [D275 disposition](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
 
 ## 1. The objective and what would finish it
 
@@ -92,7 +92,7 @@ Let **C** be the union of exact domains of applicable **accepted** results, afte
 | D272 — accepted | Componentwise support budgeting, the separated sparse selector, sparse-flank domain, and scoped compatible applications. [Proof](D272_SUPPORT_SEPARATED_ALLOCATION.md) · [acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). | Universal sparse coverage or unconditional compatible reduction. |
 | D273 — accepted | Exact odd-width shared-row consumer, A/B pinned rays and fixed-placement collision restrictions. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md). | General marked donor supply or D267 returning compatibility. |
 | D274 — accepted | Abstract four-singleton correction, exact simultaneous consumer, conditional manufacture of midpoint pins, and two ordinary h=10 role-vector rays. [Proof](D274_JOINT_ROW_PARITY.md). | Simultaneous feasibility from parity alone, uniform low-cost seed/bridge supply, or a compatible return. |
-| D275 — pending | Independent mixed returning packets under the canonical parity and dense or exact sparse budgets. Four sparse physical types admit individual variation of either endpoint of one pair. Independently supplied packet logs can clear actual parity defects and reconstruct via the odd remainder. [Proof](D275_MIXED_RETURNING_PACKETS.md). | Arbitrary sparse mixed packet magnitudes, a universally available deletion grouping, or compatible supply of general mixed kernels. |
+| D275 — accepted | Independent mixed returning packets under the canonical parity and dense or exact sparse budgets. Four sparse physical types admit individual variation of either endpoint of one pair. Independently supplied packet logs can clear actual parity defects and reconstruct via the odd remainder. [Proof](D275_MIXED_RETURNING_PACKETS.md). | Arbitrary sparse mixed packet magnitudes, a universally available deletion grouping, or compatible supply of general mixed kernels. |
 
 ### The precise D272 qualification
 
@@ -108,7 +108,7 @@ The remaining questions include inadequate support budgets, crowded sparse roles
 
 ## 4. The critical decision after a result is solved
 
-D275 awaits C01/S04. Its independently supplied mixed packets enable parity-defect deletion on exact actual groupings and bypass large marked donors there. Residual MT-06 and MT-07 still require compatible coverage under unsupplied sparse magnitudes and physical groupings, or another exact bypass. [D274 acceptance](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md) · [D275 proof and exit criterion](D275_MIXED_RETURNING_PACKETS.md#5-physical-parity-defect-deletion-and-scope) · [Live STATE](../STATE.md)
+D275 is accepted within its independent dense and sparse packet scopes. D276 seeks adaptive physical mixed-packet magnitude coverage, including simultaneous capped growth across several actual pairs, for MT-03/04/06/07. [D275 acceptance](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md)
 
 | Reviewed outcome | Effect on the roadmap | Next decision |
 |---|---|---|

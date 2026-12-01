@@ -1503,3 +1503,7 @@ The Director accepted the exact D274 scopes at `5410b86478dd446a35dbd8ef83030673
 ## D275 separate exact packet supply from named parity-defect deletion
 
 The dense and sparse hand constructions settled some bounded keys and the cut masks decided 96 others. The qualified unresolved slice exercised two exact independent traversals for restricted negatives. No full clamp-registry traversal was required or authorized. The marked results support independent growth of a distinguished actual pair and the exact deletion-log consumer under actual capacities and an independently supplied odd remainder. Retain all historical D235 and D267 scopes and keep broader sparse packet and mixed-kernel supply open. [Primary proof](D275_MIXED_RETURNING_PACKETS.md) · [Handoff](../handoffs/CODEX-20261130-d275-mixed-packets.md)
+
+## D275 Director acceptance and D276 authority
+
+The Director accepted D275 at its exact scopes. Owner forwarding authorizes D276 only. Seek adaptive physical supply of complete four-pair operands, with one jointly marked placement per normalized physical pattern and independent magnitude lift. Apply exact archived growth before the conditional bounded gate. [Intake and authority](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md).
