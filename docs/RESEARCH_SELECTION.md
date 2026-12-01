@@ -137,6 +137,6 @@ C01/S04 accepted the exact marked-copy certificate, integer bound, supplied doma
 
 C01/S04 accepted the marked-connector integer certificate, projected structural coverage, alternate initial B construction and literal B obstruction. No discovery ran. The Owner forwarded D288 for paired smaller-tree reconstruction. [Proof](../research/D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Handoff](../handoffs/CODEX-20261201-d287-whole-spine.md) · [Acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
 
-### D288 pending Director review
+### D288 accepted closeout
 
-The symbolic quotient-star obstruction closes the conditional science gate. The theorem delivers exact actual pairing, joint free-mate allocation and unbounded scoped suppliers. The proposed profiles remain unvisited as scientific predicates. Independent C01/S04 review is the sole next action. [Proof](../research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](../handoffs/CODEX-20261201-d288-paired-reduction.md).
+The symbolic quotient-star obstruction closes the conditional science gate. The theorem delivers exact actual pairing, joint free-mate allocation and unbounded scoped suppliers. The proposed profiles remain unvisited as scientific predicates. D288 is Director-accepted at exact scope. Owner forwarding authorizes D289 only. [Proof](../research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](../handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).

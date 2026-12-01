@@ -1613,3 +1613,7 @@ Accept the exact D287 scopes. D288 investigates an actual paired contraction and
 The fixed-mate rule from D237 is a sufficient restriction. D288 separates actual pair admission, graceful auxiliary core supply, and the remaining joint index allocation. Verify the least distinguishing cases: an exact strict same-auxiliary witness, an admitted star with impossible odd completion, an unmatched singleton, and components with colliding parity pools. The all-star obstruction settles the universal supplier question without visiting the seven proposed scientific predicates. Fixed scope and recovery authority are in [the registration](../evidence/validation/D288_PAIRED_REDUCTION/REGISTRATION.md).
 
 D288 closed the optional science gate on the exact quotient-star obstruction. Exact cycle selection on all hub extras, the strict free-mate witness and the genuine-only sweep establish the proved reusable scopes. All seven registered scientific predicates retain unvisited status. Actual native evidence is fixed-only. [Dispositions](../evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json) · [Accounting](../evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md).
+
+## D288 Director acceptance and D289 boundary
+
+D288 is accepted within its exact scopes. The universal paired-caterpillar supplier is rejected, the opposite-pool exclusion retains its common-index premises, and P1–P7 remain UNVISITED. D289 alone is authorized. [Director disposition](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).

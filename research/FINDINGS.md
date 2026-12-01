@@ -4589,15 +4589,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D288 paired structural reduction and free mates
 
-**Pending independent Director review.** Actual even-order pair admission is equivalent to perfect matching of the even-terminal structural forest. Odd order admits a separate actual singleton with an auxiliary maximum-index pin. A supplied graceful auxiliary lifts exactly through joint free-index and actual host quotas. The two-host-per-pool allocator uses balanced components and finite host-count convolution. A strict named free-mate witness, odd dilation, genuine-only sweep and exact hub-star cycle selector give independent supplied domains. The one-extra quotient stars with size divisible by three refute universal paired-caterpillar supply. The proposed seven scientific cases remain unvisited. [Proof](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Dispositions](../evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json).
+**Director accepted at exact scope.** Actual even-order pair admission is equivalent to perfect matching of the even-terminal structural forest. Odd order admits a separate actual singleton with an auxiliary maximum-index pin. A supplied graceful auxiliary lifts exactly through joint free-index and actual host quotas. The two-host-per-pool allocator uses balanced components and finite host-count convolution. A strict named free-mate witness, odd dilation, genuine-only sweep and exact hub-star cycle selector give independent supplied domains. The one-extra quotient stars with size divisible by three refute universal paired-caterpillar supply. The proposed seven scientific cases remain unvisited. [Proof](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Dispositions](../evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D288"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D288 paired structural reduction and free mates","evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D288 paired structural reduction and free mates","evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json","evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d288-paired-reduction.md","evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D288-PAIRED-FREE-MATE-RECONSTRUCTION",

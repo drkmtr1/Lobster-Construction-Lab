@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D288 paired structural reduction and independent free-mate reconstruction. Proof and fixed evidence are pending independent Director review.
+**Current objective:** D289 universal recursive pairing and split-index reconstruction.
 
 ## Checkpoints and authority
 
@@ -49,7 +49,7 @@
 - **Director-accepted D285 at 31dcf6d71dc8835786e15fea1317984fb6514813:** whole-packet affine compatibility, three-copy repeatability and typed dictionaries. Nine constructive repeat types, 13 analytical exclusions, 14 jointly exhausted registered predicates and no incomplete cases. The exclusions concern the specified coherent repeat architecture. [Proof](research/D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Acceptance and D286 authority](evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md) · [Release and reviews](evidence/validation/D285_STRUCTURAL_PACKETS/REVIEWS_AND_ACCOUNTING.md).
 - **Director-accepted D286 at 7b6333621bc4955a1821ae04bbc6fb18badc0acd:** exact finite spectrum certification for supplied rank programs with arbitrary words and independent affine magnitudes. EE, EO and OO at the singleton core are analytically excluded for a fixed homogeneous rank program. Four supplied controls passed all 2,508 arithmetic systems. No scientific release. [Proof](research/D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Acceptance and D287 authority](evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261201-d286-rank-programs.md).
 - **Director-accepted D287 at 2090b41341d1735c01946ca9e4cb230098d41f81:** finite arithmetic certificates for regular actual spine words and an exact structural inclusion test. Alternate initial B followed by arbitrary A has a supplied grammar. The registered all-word predicate and the stronger literal B fixed-class repetition are analytically excluded. No scientific release. [Proof](research/D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Acceptance and D288 authority](evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
-- **Pending D288:** exact paired reduction and free-mate allocation, odd dilation and independently supplied genuine-only sweeps. A quotient-star family disproves universal paired-caterpillar supply, while the exact hub cycle tests supply the admitted star cases. Fixed qualifications and named audits passed. No scientific release, repair or rerun. D287 acceptance is separately published at `67d50e0c8e70aee073e61eedbc6d2efb00286d2b`. [Proof](research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](handoffs/CODEX-20261201-d288-paired-reduction.md).
+- **Director-accepted D288 at a4f8f44378631383f38465b5ca5b2a3fcf8540cd:** exact paired reduction and free-mate allocation, odd dilation and independently supplied genuine-only sweeps. A quotient-star family disproves universal paired-caterpillar supply, while the exact hub cycle tests supply the admitted star cases. Fixed qualifications and named audits passed. No scientific release, repair or rerun. D287 acceptance is separately published at `67d50e0c8e70aee073e61eedbc6d2efb00286d2b`. [Proof](research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance and D289 authority](evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
 
 - **Director-accepted D283 at 66bfee04dd644e65d3a2808b2848735a94052a0a:** exact affine structural attachment and prefix signatures, zero-width retraction, independent extreme and selected nonextreme supply, and coupled renewed spine extension. The fixed-menu result is 115 supplied and 44 jointly exhausted representative chambers, transferring to 396 supplied and 150 restricted named chambers. [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).
 
@@ -86,4 +86,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D288.** [Scoped handoff](handoffs/CODEX-20261201-d288-paired-reduction.md).
+**D289 universal recursive pairing and split-index reconstruction.** [Acceptance and authority](evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
