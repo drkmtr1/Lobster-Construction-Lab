@@ -1661,4 +1661,8 @@ D272 is accepted in its exact domains. MT-06 and MT-07 remain open as below. [Di
 
 ## D277 parity-flexible odd-interior remainder
 
-**Pending Director C01/S04.** D277 closes the stated candidate right-exterior restriction through the independent g6 and g5 routes, including every reduced residue and exact actual log. D276 remains accepted at its original scope. The enlarged defect-deletion domain has the proven side-count/menu criterion. The remaining compatible and ordinary complements include even left flank, unsupported side groupings, odd-total or unsupplied two-even packets, mixed kernels outside the selected remainder and other geometries. [Proof](../research/D277_PARITY_FLEXIBLE_EXTERIOR.md).
+**Director accepted.** D277 closes the stated right-exterior restriction through the independent g6 and g5 routes, including every reduced residue and exact actual log. D276 remains accepted at its original scope. The enlarged defect-deletion domain has the proven side-count/menu criterion. The remaining compatible and ordinary complements include even left flank, unsupported side groupings, odd-total or unsupplied two-even packets, mixed kernels outside the selected remainder and other geometries. [Proof](../research/D277_PARITY_FLEXIBLE_EXTERIOR.md).
+
+## D278 terminal defect absorption
+
+Open. Supply independently lifted two-even terminal caps and exact physical selection at standard and alternate markings, or record the exact residual. Require compatible incoming cores at their actual marks.

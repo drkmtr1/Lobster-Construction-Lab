@@ -4124,7 +4124,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D277 parity-flexible compatible odd-interior remainder
 
-**Pending Director C01/S04.** At every registered h≥10 all positive odd interior quotas and positive odd left flank are supplied with arbitrary positive right exterior. Exact skew and closed-middle parity completion retain actual anchors, both palettes, every named restoration and literal reversal. All ten registered g5 bases are symbolic positives. No scientific release.
+**Director accepted.** At every registered h≥10 all positive odd interior quotas and positive odd left flank are supplied with arbitrary positive right exterior. Exact skew and closed-middle parity completion retain actual anchors, both palettes, every named restoration and literal reversal. All ten registered g5 bases are symbolic positives. No scientific release.
 
 ```lcl-capability
 {
@@ -4132,12 +4132,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations": [
     "D277"
   ],
-  "status": "pending",
+  "status": "accepted",
   "compatibility": [],
   "disposition": [
     "research/FINDINGS.md::## D277 parity-flexible compatible odd-interior remainder"
   ],
   "navigation": [
+    "evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md",
     "handoffs/CODEX-20261130-d277-parity-flexible-exterior.md"
   ],
   "supersedes": [],
@@ -4175,7 +4176,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D277 exact side-count criterion for parity-defect deletion
 
-**Pending Director C01/S04.** D276's five-vector menu admits the exact stated count test on chosen actual side capacities. When the actual remainder is registered at height at least ten with all interiors odd, the new right-flank supplier and reverse log give exact mixed-interior reconstruction.
+**Director accepted.** D276's five-vector menu admits the exact stated count test on chosen actual side capacities. When the actual remainder is registered at height at least ten with all interiors odd, the new right-flank supplier and reverse log give exact mixed-interior reconstruction.
 
 ```lcl-capability
 {
@@ -4183,12 +4184,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations": [
     "D277"
   ],
-  "status": "pending",
+  "status": "accepted",
   "compatibility": [],
   "disposition": [
     "research/FINDINGS.md::## D277 exact side-count criterion for parity-defect deletion"
   ],
   "navigation": [
+    "evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md",
     "handoffs/CODEX-20261130-d277-parity-flexible-exterior.md"
   ],
   "supersedes": [],

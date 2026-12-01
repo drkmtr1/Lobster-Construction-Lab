@@ -1574,7 +1574,7 @@ Strictly positive supporting shifts give no preimage of the first upper output i
 
 ## D277 parity-sensitive shared continuation and rigid fresh pin
 
-**Pending scoped review.** Odd raw skew growth preserves the row equations and both designations, while the same shared sum and skew difference cannot both hold afterward. At n=a+1, positive width-a affine carry sends old weight zero to one and blocks a new designated L4(2,1). The latter retains the n=5 width-four obstruction without restricting terminal caps.
+**Director accepted the exact restrictions.** Odd raw skew growth preserves the row equations and both designations, while the same shared sum and skew difference cannot both hold afterward. At n=a+1, positive width-a affine carry sends old weight zero to one and blocks a new designated L4(2,1). The latter retains the n=5 width-four obstruction without restricting terminal caps.
 
 ```lcl-capability
 {
@@ -1582,12 +1582,13 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   "investigations": [
     "D277"
   ],
-  "status": "pending",
+  "status": "refuted",
   "compatibility": [],
   "disposition": [
     "research/FAILED_HYPOTHESES.md::## D277 parity-sensitive shared continuation and rigid fresh pin"
   ],
   "navigation": [
+    "evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md",
     "handoffs/CODEX-20261130-d277-parity-flexible-exterior.md"
   ],
   "supersedes": [],

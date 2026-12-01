@@ -1519,3 +1519,7 @@ D276 is accepted at its exact physical and restricted scopes. Owner forwarding s
 ## D277 closes the exterior gate symbolically
 
 Use raw skew after all shared high growth, exact even-width midpoints on the closed axis, and the indexed common-seven basis for the exceptional g5 selection. The exact terminal 333 gap resolves the sole binary-right continuation without a successor shared cut. The ten registered bases have explicit suppliers, so no science was released. D277 remains pending at its stated compatible and ordinary domains. [Proof](../research/D277_PARITY_FLEXIBLE_EXTERIOR.md) · [Handoff](../handoffs/CODEX-20261130-d277-parity-flexible-exterior.md).
+
+## Director accepts D277 and Owner forwards D278
+
+D277 is accepted in its exact all-height and indexed reconstruction scopes. D278 targets two-even terminal defect absorption with exact physical selection, prioritizing constructive magnitude lifts and keeping each marking’s incoming-core conditions. [Acceptance and authority](../evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md).
