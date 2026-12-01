@@ -3836,11 +3836,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D272 support-separated sparse supply and named selection
 
-**Pending Director review.** A real marked bridge allows exact sparse low and high insertions whose auxiliary counts are borne by supporting roles. Componentwise budgets and actual binary span give an explicit sufficient construction. For either complete roster, isolated sparse roles of quota at most Q and support quotas at least 57+2Q suffice under the exact moment. A parity-adaptive selector with disjoint adjacent free-pair windows supplies all physical parities when s_s≤C_s, s_L+s_R≤W(h), and both flanks support. An alternate preservation marking supplies sparse flanks in the two stated exception classes. General sparse positivity remains open.
+**Director-accepted at exact scope.** A real marked bridge allows exact sparse low and high insertions whose auxiliary counts are borne by supporting roles. Componentwise budgets and actual binary span give an explicit sufficient construction. For either complete roster, isolated sparse roles of quota at most Q and support quotas at least 57+2Q suffice under the exact moment. A parity-adaptive selector with disjoint adjacent free-pair windows supplies all physical parities when s_s≤C_s, s_L+s_R≤W(h), and both flanks support. An alternate preservation marking supplies sparse flanks in the two stated exception classes. General sparse positivity remains open. [Director acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D272-SEPARATED-SPARSE-SUPPLY","investigations":["D272"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D272-SEPARATED-SPARSE-SUPPLY","investigations":["D272"],"kind":"standalone-supplier","status":"accepted",
   "title":"Support-separated sparse allocation with physical parity selection",
   "aliases":["sparse holes","support budget","neutral splice","parity-adaptive whole-pair selector","sparse flank"],
   "mechanism":"Exact sparse-count blocks, support-only marked bridge, restricted binary basis and independent residual loops.",
@@ -3860,11 +3860,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D272 compatible isolated endpoint subdomains
 
-**Pending Director review.** For the specified g6 exchange source H5 can be sparse up to Q with support 57+Q under the anchored moment. Canonical widths 4–7 admit sparse H_a up to Q with support 34+7(Q−1) under their exact parity conditions. Real D267 packets compose under lawful physical assignments with independent operands and indexed replacements.
+**Director-accepted at exact scope.** For the specified g6 exchange source H5 can be sparse up to Q with support 57+Q under the anchored moment. Canonical widths 4–7 admit sparse H_a up to Q with support 34+7(Q−1) under their exact parity conditions. Real D267 packets compose under lawful physical assignments with independent operands and indexed replacements. [Director acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D272-COMPATIBLE-SPARSE-ENDPOINTS","investigations":["D272"],"kind":"extension-supplier","status":"pending",
+  "schema":1,"id":"K-D272-COMPATIBLE-SPARSE-ENDPOINTS","investigations":["D272"],"kind":"extension-supplier","status":"accepted",
   "title":"Compatible sparse high endpoint in an anchored core and canonical cap",
   "aliases":["sparse H5","sparse cap endpoint","conditioned D267 return","designated replacements"],
   "mechanism":"Remove endpoint bridge load on the sparse high and use a supported triangle followed by residual parity correction.",

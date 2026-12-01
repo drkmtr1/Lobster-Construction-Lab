@@ -83,7 +83,7 @@ A future hybrid packet must budget preparation, validation, scientific execution
 
 Repair reserves are not three additional scientific reruns. Preserve original bytes and statuses. A resource-limited INCOMPLETE is not automatically a defect. Stop on exhausted allowance, unsafe recovery, contradiction or an unqualified out-of-scope change. Documentation/link checks do not qualify a hybrid scientific path.
 
-## 5. Worked decision at the roadmap checkpoint
+## 5. Historical worked decision at the roadmap checkpoint
 
 **Source:** `4093cc7164fcd80c61c2e8fbdb2a6569b4de28eb`. D271 is accepted; D272's [handoff](../handoffs/CODEX-20261130-d272-support-separated.md) and claims remain pending. Its reported evidence and symbolic claims have been read for scope in the roadmap task; this is not a completed C01 scientific acceptance audit.
 
@@ -94,6 +94,8 @@ Repair reserves are not three additional scientific reruns. Preserve original by
 - **Decision now:** finish Director review of D272. A successor scientific choice is not made by this documentation task. The [review continuation packet](../tasks/LCL_D272_DIRECTOR_REVIEW.md) is prepared for that existing action, not released as a new investigation.
 - **After a scoped acceptance:** reassess whether a general support/coverage reduction or exact alternate construction has the strongest bridge to R minus accepted coverage. Do not select another sparse family without that bridge.
 - **C02:** KEEP v25. The roadmap implements existing dependency-first and reassessment duties; it changes no protected requirement, research priority or Project setting.
+
+The [Director's later D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) resolves this historical example. The Owner-identified [active v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) adds the Director's mandatory live-source decision gate. The current packet authorizes D273 only, with MT-06 ordinary coverage first and MT-07 interface supply independent where needed.
 
 ## 6. What to report to the Owner
 

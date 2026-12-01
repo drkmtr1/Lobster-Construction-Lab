@@ -1492,4 +1492,6 @@ A block with odd total, odd high parity or odd signed-displacement moment cannot
 
 ## D272 limits of support-only shells and local recipes
 
+The Director accepts the restricted obstructions and retains their ordinary-scope limits. [Disposition](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md).
+
 Strictly positive supporting shifts give no preimage of the first upper output in a nonempty generic closed block starting at S0. A sufficiently long run of sparse lows removes every available neutral for the corresponding bounded-width single-sparse-low swap. Deleting supporting roles can also eliminate visiting marks or reduce the binary generator span. These are scoped constraints on the declared mechanisms, with no ordinary physical exclusion. A sparse neutral flank in one preservation marking can instead be handled by independently selecting a different mark in the proved domain. [Exact conditions](D272_SUPPORT_SEPARATED_ALLOCATION.md#1-exact-block-insertion-and-support-budget).

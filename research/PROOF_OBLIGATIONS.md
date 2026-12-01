@@ -1639,4 +1639,6 @@ Open: independently supply compatible returning cores and caps, or prove exact a
 
 ## D272 remaining support and arbitrary-lobster obligations
 
+D272 is accepted in its exact domains. MT-06 and MT-07 remain open as below. [Disposition](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md).
+
 **Open.** Apply the separated-window selector, the alternate sparse-flank marking and the exact componentwise support criterion before considering the residual. The remaining registered complement includes shortages of supporting names, crowded sparse roles, sparse compulsory placements and parity-deficient support not bypassed by earlier suppliers. Compatible mixed reduced profiles still require actual independent pinned components and consumption of their named D267 log, or an exact alternative. General lobster geometry, including zero demands, omitted sections or branches and arbitrary spine words, remains separate. [Generalization bridge and exit](D272_SUPPORT_SEPARATED_ALLOCATION.md#5-portfolio-scope-and-exit-criterion).
