@@ -1660,3 +1660,7 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   ]
 }
 ```
+
+## D279 restricted source-skew failures
+
+At the alternate unit source \(F=11,(I,W)=(4,6)\), the active L8 has no legal resource slot. The standard unit \((4,4)\) pinned cut forces a weight-zero collision between L6 and H5. Across the exact frozen source registry, 460 marked predicates fail analytic conditions and three additional standard predicates were independently exhausted. The findings concern the stated source rosters, indexed pins and exact cuts. D278's residual arms and all ordinary feasibility questions outside those interfaces retain their scopes. [Proof](D279_PARITY_CHANGING_SKEW.md) · [Complete dispositions](../evidence/validation/D279_TWO_AXIS_SKEW/release-001/science-001/coverage.json).

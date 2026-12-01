@@ -4317,3 +4317,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   ]
 }
 ```
+
+## D279 parity-changing skew and indexed transport
+
+**Pending Director C01/S04.** Exact low/high insertions, canonical transport of the skew, and per-parent budgets yield conditional unbounded original supply and odd-total compatible return extensions. The matched named D278 bypass has \(Q=6\), arbitrary positive left flank and unit other demands. D278's marked residuals remain unchanged. The registered source gates supplied 37 exact cuts. [Proof](D279_PARITY_CHANGING_SKEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": ["D279"],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": ["research/FINDINGS.md::## D279 parity-changing skew and indexed transport"],
+  "navigation": ["handoffs/CODEX-20261130-d279-two-axis-skew.md", "evidence/validation/D279_TWO_AXIS_SKEW/ARCHIVE_AUDIT.json"],
+  "supersedes": [],
+  "id": "K-D279-TWO-AXIS-SKEW-TRANSPORT",
+  "kind": "continuation",
+  "title": "Parity-changing skew transport and per-parent reservoir steering",
+  "aliases": ["two-axis reservoir", "odd-total fresh return", "genuine raw skew"],
+  "mechanism": "Translate two alphabet suffixes, fill their gaps by an identity or reflection, and carry the skew through a supplied canonical even stage.",
+  "input": "Independent genuine source skew, actual same-side roles, supplied return or cap, exact per-parent nonnegative growth budgets.",
+  "topology": "Registered exchange four-section geometry, all admitted heights and splits under the actual selector.",
+  "domain": "Quantified reservoir cones, exact insertion words and odd-fresh-total extensions.",
+  "ports": "Exact actual terminal indices, inherited replacements and when returning both new S2 designations.",
+  "resources": "Two complete raw permutations, genuine cut, canonical vacancy endpoints and actual fresh index range.",
+  "output": "Exact original and reversal or compatible enlarged S2 return.",
+  "exclusion": "Unavailable source or reservoir, unsupported noncanonical interfaces, arbitrary mixed kernels and broader spine geometry.",
+  "dependencies": [],
+  "primary": ["research/D279_PARITY_CHANGING_SKEW.md::## Genuine skew and two-axis insertion", "research/D279_PARITY_CHANGING_SKEW.md::## Canonical transport and odd-fresh supply", "research/D279_PARITY_CHANGING_SKEW.md::## Unbounded physical domains"]
+}
+```

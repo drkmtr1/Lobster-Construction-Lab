@@ -1669,4 +1669,4 @@ D272 is accepted in its exact domains. MT-06 and MT-07 remain open as below. [Di
 
 ## D279 parity-changing skew and reservoir steering
 
-Open. Verify the exact parity-changing continuation, indexed canonical transport and physically selectable steering budgets. Do not reopen D278 residual arms.
+Pending Director review. The parity-changing continuation, canonical cut transport, componentwise budget test and actual selector cover the stated unbounded domains. They require a supplied genuine source, a lawful actual assignment and every independently supplied return and cap. General skew sources, insufficient reservoir budgets, noncanonical interfaces, arbitrary mixed kernels and broader spine geometry remain open. The 37-state finite positive set is used only with its proved lift. D278's fifteen residual physical arms keep their original scope. [Proof](D279_PARITY_CHANGING_SKEW.md).

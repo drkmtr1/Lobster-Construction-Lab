@@ -1531,3 +1531,7 @@ Use final-cap independence to absorb selected last even names. The clipped lower
 ## Director accepts D278 and Owner forwards D279
 
 D278 accepted at its exact cap, finite-basis and restricted-negative scopes. D279 tests parity-changing continuation at supplied genuine skews, with independent sources, exact transport and conditional bounded source predicates only where useful. [Acceptance and authority](../evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md).
+
+## D279 exact steering and scoped source release
+
+Use independent canonical even stages, then add parity-changing increments at actual hosts enabled by the transported skew. Charge movement to each actual parent, including repeated visits. Fixed qualification separated the constructive or analytically excluded source cuts before releasing 24 residual predicates. The two exact traversals jointly exhausted three scoped negatives. Preserve audited positives and all D278 dispositions. C02 remains KEEP v26. Return to Director C01/S04 with D279 pending. [Proof](D279_PARITY_CHANGING_SKEW.md) · [Handoff](../handoffs/CODEX-20261130-d279-two-axis-skew.md).

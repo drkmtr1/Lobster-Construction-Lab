@@ -1,0 +1,75 @@
+{
+  "schema": "lcl.d279.lifetime.v1",
+  "phase": "prepare",
+  "seconds": 3.2394325,
+  "commands": [
+    {
+      "mode": "freeze",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 20220,
+      "cpu_seconds": 0.34375,
+      "wall_seconds": 1.6296564,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "57069cf1eda7d89175ba9beda8a76d080c5ff536719009ad95c7c9909b5b7c39\r\n",
+      "stderr": ""
+    },
+    {
+      "mode": "fixed",
+      "id": "fixed-001",
+      "exit": 0,
+      "worker_pid": 32848,
+      "cpu_seconds": 0.484375,
+      "wall_seconds": 0.6813171,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "57069cf1eda7d89175ba9beda8a76d080c5ff536719009ad95c7c9909b5b7c39",
+      "status": "PASS",
+      "receipt": "7b4408c52cd93bec1f156b1cdac97cf62d1acb989f676c1d99c4920bea24b37e"
+    },
+    {
+      "mode": "stale",
+      "id": "stale-001",
+      "exit": 1,
+      "worker_pid": 14832,
+      "cpu_seconds": 0.140625,
+      "wall_seconds": 0.2280066,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d279_two_axis_skew\\run.py\", line 178, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d279_two_axis_skew\\run.py\", line 174, in main\r\n    worker(*args,meter)\r\n    ~~~~~~^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d279_two_axis_skew\\run.py\", line 90, in worker\r\n    frozen,_,_=meter.read(FREEZE,digest)\r\n               ~~~~~~~~~~^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D279_TWO_AXIS_SKEW\\release-001\\FREEZE.json\r\n",
+      "freeze": "57069cf1eda7d89175ba9beda8a76d080c5ff536719009ad95c7c9909b5b7c39",
+      "status": "PASS"
+    },
+    {
+      "mode": "interrupted",
+      "id": "interrupted-001",
+      "exit": -1,
+      "worker_pid": 9236,
+      "cpu_seconds": 0.265625,
+      "wall_seconds": 0.4418923,
+      "timed_out": false,
+      "killed": true,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "57069cf1eda7d89175ba9beda8a76d080c5ff536719009ad95c7c9909b5b7c39",
+      "status": "PASS",
+      "candidate": "41ac3123fde614362aff66f95fe55e21e1b1b41bed82e23496d2b3b14d53f8e5"
+    },
+    {
+      "mode": "qualify",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 22408,
+      "cpu_seconds": 0.171875,
+      "wall_seconds": 0.1659855,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

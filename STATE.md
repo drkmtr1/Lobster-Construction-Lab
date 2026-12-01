@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D279 parity-changing skew transport and two-axis reservoir steering.
+**Current objective:** Director C01/S04 review of D279 parity-changing skew transport and two-axis reservoir steering.
 
 ## Checkpoints and authority
 
@@ -73,4 +73,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D279 parity-changing skew transport and two-axis reservoir steering.**
+**Director C01/S04 review of D279.** D279 is pending in its exact proved scopes. [Proof](research/D279_PARITY_CHANGING_SKEW.md) · [Handoff](handoffs/CODEX-20261130-d279-two-axis-skew.md) · [Independent archive audit](evidence/validation/D279_TWO_AXIS_SKEW/ARCHIVE_AUDIT.json). No successor authorized.
