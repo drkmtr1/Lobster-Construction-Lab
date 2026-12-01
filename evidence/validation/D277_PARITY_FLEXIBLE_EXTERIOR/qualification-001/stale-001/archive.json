@@ -1,0 +1,14 @@
+{
+  "mode": "stale",
+  "id": "stale-001",
+  "exit": 1,
+  "worker_pid": 10260,
+  "cpu_seconds": 0.421875,
+  "wall_seconds": 0.5288289,
+  "timed_out": false,
+  "killed": false,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d277_parity_flexible\\run.py\", line 166, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d277_parity_flexible\\run.py\", line 162, in main\r\n    worker(*args,meter)\r\n    ~~~~~~^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d277_parity_flexible\\run.py\", line 85, in worker\r\n    frozen,_,_=meter.read(FREEZE,digest)\r\n               ~~~~~~~~~~^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D277_PARITY_FLEXIBLE_EXTERIOR\\qualification-001\\FREEZE.json\r\n",
+  "freeze": "c4c5ba10aaa49d35388684152d2d7e0ffc7d330c95486645ba265fc08c86f7cd",
+  "status": "PASS"
+}

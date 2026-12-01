@@ -1515,3 +1515,7 @@ The exact joint-cut rule excludes all 64 placements of four clamped physical wor
 ## Director accepts D276 and Owner forwards D277
 
 D276 is accepted at its exact physical and restricted scopes. Owner forwarding selects independent right-exterior parity flexibility for MT-03/04/06/07. Reuse the four supplied mixed-packet types and preserve historic attempts. [Acceptance and authority](../evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md).
+
+## D277 closes the exterior gate symbolically
+
+Use raw skew after all shared high growth, exact even-width midpoints on the closed axis, and the indexed common-seven basis for the exceptional g5 selection. The exact terminal 333 gap resolves the sole binary-right continuation without a successor shared cut. The ten registered bases have explicit suppliers, so no science was released. D277 remains pending at its stated compatible and ordinary domains. [Proof](../research/D277_PARITY_FLEXIBLE_EXTERIOR.md) · [Handoff](../handoffs/CODEX-20261130-d277-parity-flexible-exterior.md).

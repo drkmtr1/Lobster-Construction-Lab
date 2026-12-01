@@ -1,0 +1,75 @@
+{
+  "schema": "lcl.d277.lifetime.v1",
+  "phase": "prepare",
+  "seconds": 4.4548279,
+  "commands": [
+    {
+      "mode": "freeze",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 33716,
+      "cpu_seconds": 0.546875,
+      "wall_seconds": 0.8603925,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "c4c5ba10aaa49d35388684152d2d7e0ffc7d330c95486645ba265fc08c86f7cd\r\n",
+      "stderr": ""
+    },
+    {
+      "mode": "fixed",
+      "id": "fixed-001",
+      "exit": 0,
+      "worker_pid": 21752,
+      "cpu_seconds": 0.90625,
+      "wall_seconds": 1.2908045,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "c4c5ba10aaa49d35388684152d2d7e0ffc7d330c95486645ba265fc08c86f7cd",
+      "status": "PASS",
+      "receipt": "3bcb083d7d480d5671361702a6c13b31b2b08674d682ef8caa861e365c73803a"
+    },
+    {
+      "mode": "stale",
+      "id": "stale-001",
+      "exit": 1,
+      "worker_pid": 10260,
+      "cpu_seconds": 0.421875,
+      "wall_seconds": 0.5288289,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d277_parity_flexible\\run.py\", line 166, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d277_parity_flexible\\run.py\", line 162, in main\r\n    worker(*args,meter)\r\n    ~~~~~~^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d277_parity_flexible\\run.py\", line 85, in worker\r\n    frozen,_,_=meter.read(FREEZE,digest)\r\n               ~~~~~~~~~~^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 48, in read\r\n    require(expected is None or digest == expected, f\"source identity: {path}\")\r\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\research\\d254_archived_donor\\crosswalk.py\", line 20, in require\r\n    raise ValueError(explanation)\r\nValueError: source identity: C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D277_PARITY_FLEXIBLE_EXTERIOR\\qualification-001\\FREEZE.json\r\n",
+      "freeze": "c4c5ba10aaa49d35388684152d2d7e0ffc7d330c95486645ba265fc08c86f7cd",
+      "status": "PASS"
+    },
+    {
+      "mode": "interrupted",
+      "id": "interrupted-001",
+      "exit": -1,
+      "worker_pid": 31060,
+      "cpu_seconds": 0.578125,
+      "wall_seconds": 0.9122843,
+      "timed_out": false,
+      "killed": true,
+      "stdout": "",
+      "stderr": "",
+      "freeze": "c4c5ba10aaa49d35388684152d2d7e0ffc7d330c95486645ba265fc08c86f7cd",
+      "status": "PASS",
+      "candidate": "41ac3123fde614362aff66f95fe55e21e1b1b41bed82e23496d2b3b14d53f8e5"
+    },
+    {
+      "mode": "qualify",
+      "id": "preparation",
+      "exit": 0,
+      "worker_pid": 26880,
+      "cpu_seconds": 0.4375,
+      "wall_seconds": 0.5395478,
+      "timed_out": false,
+      "killed": false,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

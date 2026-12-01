@@ -1571,3 +1571,47 @@ Strictly positive supporting shifts give no preimage of the first upper output i
   "navigation":["evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md","handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
 }
 ```
+
+## D277 parity-sensitive shared continuation and rigid fresh pin
+
+**Pending scoped review.** Odd raw skew growth preserves the row equations and both designations, while the same shared sum and skew difference cannot both hold afterward. At n=a+1, positive width-a affine carry sends old weight zero to one and blocks a new designated L4(2,1). The latter retains the n=5 width-four obstruction without restricting terminal caps.
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D277"
+  ],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": [
+    "research/FAILED_HYPOTHESES.md::## D277 parity-sensitive shared continuation and rigid fresh pin"
+  ],
+  "navigation": [
+    "handoffs/CODEX-20261130-d277-parity-flexible-exterior.md"
+  ],
+  "supersedes": [],
+  "id": "K-D277-SHARED-SUM-AND-RIGID-ANCHOR-RESTRICTIONS",
+  "kind": "obstruction",
+  "title": "Odd-gap shared equality and rigid fresh-anchor obstructions",
+  "aliases": [
+    "odd shared parity",
+    "n=a+1",
+    "old weight zero",
+    "scoped affine return"
+  ],
+  "mechanism": "Parity of sum versus difference, and exact occupied weight one.",
+  "input": "Fixed shared skew difference after odd growth, or a rigid width-a affine return with fresh L4 designation and n=a+1.",
+  "topology": "Restricted sufficient returning/allocation architecture.",
+  "domain": "Fixed shared continuation, and the specified rigid return with a≥4.",
+  "ports": "Both designated S2 indices and the new lower-anchor weight.",
+  "resources": "Actual old and new input and output palettes.",
+  "output": "Exact restricted exclusion.",
+  "exclusion": "No cap, alternate return or ordinary negative.",
+  "dependencies": [],
+  "primary": [
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 1. Skew insertion and its exact limits",
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 6. Exact simplified defect grouping"
+  ]
+}
+```

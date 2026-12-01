@@ -4121,3 +4121,100 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "navigation":["evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md","handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md"],"supersedes":[]
 }
 ```
+
+## D277 parity-flexible compatible odd-interior remainder
+
+**Pending Director C01/S04.** At every registered h≥10 all positive odd interior quotas and positive odd left flank are supplied with arbitrary positive right exterior. Exact skew and closed-middle parity completion retain actual anchors, both palettes, every named restoration and literal reversal. All ten registered g5 bases are symbolic positives. No scientific release.
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D277"
+  ],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": [
+    "research/FINDINGS.md::## D277 parity-flexible compatible odd-interior remainder"
+  ],
+  "navigation": [
+    "handoffs/CODEX-20261130-d277-parity-flexible-exterior.md"
+  ],
+  "supersedes": [],
+  "id": "K-D277-PARITY-FLEXIBLE-ODD-REMAINDER",
+  "kind": "extension-supplier",
+  "title": "Compatible odd-interior kernels with arbitrary right exterior",
+  "aliases": [
+    "parity-free raw skew",
+    "even right exterior",
+    "common-seven even base",
+    "333 terminal gap",
+    "even closed g6 midpoint"
+  ],
+  "mechanism": "Raw gap and combined shared gap, projected midpoint permutations, exceptional paths and cycles, adaptive D266 core and cap selection.",
+  "input": "Registered positive four-section original with odd interior quotas, odd left flank and arbitrary positive right flank.",
+  "topology": "All registered heights h≥10, even-left odd-right split, and literal reversal.",
+  "domain": "All four reduced residues and their exact D236 named restoration logs.",
+  "ports": "Both inherited S2 names, shifted singleton and flank roles, both terminal-zero replacement indices.",
+  "resources": "Both full raw palettes and parity-independent tagged vacancies.",
+  "output": "Independent compatible source and exact ordinary labeling of the supplied actual original.",
+  "exclusion": "Even left flank on the even-count side, unsupplied mixed kernels, and arbitrary lobster geometry remain separate.",
+  "dependencies": [
+    "K-D266-COMPLETE-REGISTERED-ODD-RESIDUES",
+    "K-D267-MIXED-PARITY-REDUCTION"
+  ],
+  "primary": [
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 1. Skew insertion and its exact limits",
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 2. Independent g6 sources and the first three reduced heights",
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 3. Independent g5 common-seven supplier",
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 4. Arbitrary right-singleton continuation and all h*=13 splits",
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 5. Exact all-height reconstruction"
+  ]
+}
+```
+
+## D277 exact side-count criterion for parity-defect deletion
+
+**Pending Director C01/S04.** D276's five-vector menu admits the exact stated count test on chosen actual side capacities. When the actual remainder is registered at height at least ten with all interiors odd, the new right-flank supplier and reverse log give exact mixed-interior reconstruction.
+
+```lcl-capability
+{
+  "schema": 1,
+  "investigations": [
+    "D277"
+  ],
+  "status": "pending",
+  "compatibility": [],
+  "disposition": [
+    "research/FINDINGS.md::## D277 exact side-count criterion for parity-defect deletion"
+  ],
+  "navigation": [
+    "handoffs/CODEX-20261130-d277-parity-flexible-exterior.md"
+  ],
+  "supersedes": [],
+  "id": "K-D277-PARITY-FLEXIBLE-DEFECT-DELETION",
+  "kind": "reduction",
+  "title": "Defect deletion with arbitrary positive right flank",
+  "aliases": [
+    "five-vector menu",
+    "paired side capacity",
+    "simplified defect grouping",
+    "even right flank"
+  ],
+  "mechanism": "Choose side-local mixed pairs using parity and minimum inventory, group exact whole pairs and re-pair actual all-even sets locally.",
+  "input": "Actual even branches of total E=2d, selected side pair counts and available names, odd left flank, positive right flank.",
+  "topology": "Named registered four-section originals with a registered odd-interior remainder.",
+  "domain": "Exact five-vector menu, 2g≤d≤4g, side capacity bounds, and summed local mixed capacity at least two when d is odd.",
+  "ports": "The same actual pairs and terminal indices in the selected reverse log.",
+  "resources": "D267 all-even, D276 four mixed suppliers, D277 independent remainder.",
+  "output": "Compatible restoration and ordinary original/reversal gracefulness on the declared selected grouping.",
+  "exclusion": "No unrestricted even-left, odd-total defect, universal two-even or arbitrary mixed-kernel claim.",
+  "dependencies": [
+    "K-D276-PACKET-COUNT-GROUPING",
+    "K-D277-PARITY-FLEXIBLE-ODD-REMAINDER"
+  ],
+  "primary": [
+    "research/D277_PARITY_FLEXIBLE_EXTERIOR.md::## 6. Exact simplified defect grouping"
+  ]
+}
+```
