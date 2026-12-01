@@ -1676,3 +1676,5 @@ Deleting all zero-column tokens in a subdivided k-arm star preserves both surviv
 ## D282 universal single-slot supply with changing orders
 
 For a subdivided star with at least three arms, choose even growth superincreasing above the largest rank discrepancy. The bounded integer coefficients must all vanish, so any one-slot layout for these widths would give a graceful unit seed and all-zero independent columns. D281 excludes that seed. The obstruction survives varying vertex ranks and arbitrary edge-block order. It leaves coupled, multiblock and ordinary labelings available. D281's 74 restricted exhaustions and one analytical exclusion remain unchanged. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md#3-one-slot-obstruction-and-exact-alternatives).
+
+The Director accepted this exact D282 one-slot obstruction. [Separate disposition](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md).

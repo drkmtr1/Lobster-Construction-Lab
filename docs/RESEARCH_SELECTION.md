@@ -113,6 +113,6 @@ Reassess the exact signed-carry, independent completion and growth domains separ
 
 Assess rank-preserving label bands, actual sibling and port capacity and independence from the same seed. The star obstruction and exact antichain bound the pure mask approach. Coupled growth and other edge orders remain precise alternatives, with arbitrary compatible seed supply still open. The Director accepted these exact scopes and the Owner forwarded D282. [Acceptance](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md) · [D281 handoff](../handoffs/CODEX-20261130-d281-sibling-inflation.md).
 
-### D282 pending closeout
+### D282 accepted closeout
 
-C01/S04 assesses the affine block theorem, superincreasing one-slot obstruction and complete 324-profile magnitude union. Distinguish the weighted template certificates and physical transfer from a general structural decomposition. Preserve D281's exact exclusions and all earlier scopes. [Proof](../research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
+C01/S04 accepts the affine block theorem, superincreasing one-slot obstruction and complete 324-profile magnitude union in their exact scopes. The forwarded D283 investigates compatible structural attachments to these magnitude chambers. [Acceptance](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md). Distinguish the weighted template certificates and physical transfer from a general structural decomposition. Preserve D281's exact exclusions and all earlier scopes. [Proof](../research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).

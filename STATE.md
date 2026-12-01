@@ -1,8 +1,8 @@
 # Lobster Construction Lab — live state
 
-**Updated:** November 30, 2026, Pacific/Honolulu.
+**Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Director C01/S04 review of D282 weighted-block reconstruction and adaptive sibling splitting.
+**Current objective:** D283 affine structural extension and compatible rooted attachments.
 
 ## Checkpoints and authority
 
@@ -14,7 +14,7 @@
 - **Accepted D253:** `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f`, 1,972 supplied types, historically INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d253-size-six-cap.md).
 - **Accepted D254:** `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d254-archived-donor.md).
 - **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. Separate synchronized acceptance `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
-- **Instructions:** Owner-identified active [v26](evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md), adopted [baseline revision 2](evidence/validation/LCL_ROADMAP_001/POLICY_BASELINE_REV2.md), [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). [v25](evidence/validation/LCL_ROADMAP_001/PROJECT_INSTRUCTIONS_V25.md) is historical. External settings were not inspected or changed.
+- **Instructions:** Verified active v27, [readable-version reconciliation](evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md), historical [v26](evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md), adopted [baseline revision 2](evidence/validation/LCL_ROADMAP_001/POLICY_BASELINE_REV2.md), [reliability v17](docs/RESEARCH_RELIABILITY.md), [AGENTS](AGENTS.md) and [continuity](docs/REPOSITORY_CONTINUITY.md). [v25](evidence/validation/LCL_ROADMAP_001/PROJECT_INSTRUCTIONS_V25.md) is historical. D283 intake read the active instructions and made no settings changes.
 - **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope, with separate published acceptance `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
 - **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains, recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
 - **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
@@ -45,7 +45,7 @@
 
 ## Exact mathematical state
 
-- **Pending D282:** all 13 weighted classes supply the 75 residual named masks. Together with the 1,701 supported D281 masks this supplies all magnitudes on the 324 registered parity-compressed profiles. Universal one-slot supply fails even with changing orders. [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](handoffs/CODEX-20261130-d282-weighted-blocks.md).
+- **Director-accepted D282 at 19de449eac080cbe3a24274901e0d60baa9fcdb4:** all 13 weighted classes supply the 75 residual named masks. Together with the 1,701 supported D281 masks this supplies all magnitudes on the 324 registered parity-compressed profiles. Universal one-slot supply fails even with changing orders. [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](handoffs/CODEX-20261130-d282-weighted-blocks.md).
 
 - D251 supplies every arbitrary-positive-odd movable h=10 kernel with even left at least two, odd right at least three, and ℓ+j=2h−3. Guarded free-host banks restore both exact S2 identities; the complementary physical case uses D250's common adjacent-odd alphabet. Both flanks, cap roles, same-side pairs, original and reversal follow through D241/D244. [D251 fixed evidence](evidence/validation/D251_ADAPTIVE_BANKS/FIXED_001.json)
 - D236 selects actual removable names and permits kernel selection after reducing to h=10. Reverse restoration before the cap supplies every registered h≥10 with h≡10 mod 4. D250's separate reserved-name theorem retains its own alphabet and side-capacity premises. [D236](research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md) · [D244](research/D244_ARBITRARY_ODD_TERMINAL_CAP.md) · [D250 proof](research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md)
@@ -78,4 +78,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director C01/S04 review of D282.** [Proof](research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Scope and custody](handoffs/CODEX-20261130-d282-weighted-blocks.md).
+**D283 affine structural extension and compatible rooted attachments.** [Prior acceptance and bounded authority](evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md).

@@ -4409,15 +4409,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D282 weighted-block reconstruction and adaptive sibling splitting
 
-**Pending Director review.** Exact label and difference tiles admit nongraceful unit compression. Coefficient-chain order and affine generators permit simultaneous independent growth from one supplied baseline. All thirteen verified colored templates supply the 75 residual D281 masks. With the 1,701 retained positive masks this supplies all magnitudes on the 324 registered parity-compressed seed families, preserving actual direct leaves, empty sections and reversal. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Independent audit](../evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json).
+**Director accepted.** Exact label and difference tiles admit nongraceful unit compression. Coefficient-chain order and affine generators permit simultaneous independent growth from one supplied baseline. All thirteen verified colored templates supply the 75 residual D281 masks. With the 1,701 retained positive masks this supplies all magnitudes on the 324 registered parity-compressed seed families, preserving actual direct leaves, empty sections and reversal. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Independent audit](../evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D282"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D282 weighted-block reconstruction and adaptive sibling splitting"],
+  "disposition":["research/FINDINGS.md::## D282 weighted-block reconstruction and adaptive sibling splitting","evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261130-d282-weighted-blocks.md","evidence/validation/D282_WEIGHTED_BLOCKS/ARCHIVE_AUDIT.json"],
   "supersedes":[],
   "id":"K-D282-WEIGHTED-BLOCK-RECONSTRUCTION",

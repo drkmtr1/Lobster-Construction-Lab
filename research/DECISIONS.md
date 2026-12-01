@@ -1559,3 +1559,7 @@ D281 is accepted in its exact rank-inflation, effective basis, supply, compositi
 ## D282 affine leaf slots and exact template transfer
 
 Use weighted palettes directly when requiring a graceful unit compression blocks independent growth. Retain the 1,701 supported D281 masks. Qualify both traversals on fixed cases and use the 13 verified representative classes for the other 75 actual masks. One release supplied all classes with no rerun or repair. Transfer through verified whole-group maps and audit actual spectra and reversals. Preserve the original one-slot exclusions and return D282 for Director C01/S04. [Registration](../evidence/validation/D282_WEIGHTED_BLOCKS/REGISTRATION.md) · [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md).
+
+## Director accepts D282 and Owner forwards D283
+
+D282 is accepted in its exact scopes. Apply the already active v27 and adopted revision 2 with reliability v17. D283 preserves archived orders and magnitude directions while testing compatible rooted structure. The earlier bounded exclusions retain their scopes. [Acceptance, v27 reconciliation and authority](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md).

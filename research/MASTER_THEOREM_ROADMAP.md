@@ -2,7 +2,7 @@
 
 **Purpose:** explain what remains between the accepted results and the universal objective, and how a completed investigation changes the next research decision.
 
-**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [D275 disposition](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [v26 decision gate](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
+**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [D275 disposition](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [Active v27 reconciliation](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md) · [Historical v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
 
 ## 1. The objective and what would finish it
 
@@ -162,6 +162,6 @@ MT-03/04 gain exact carry and vacancy conditions under bounded signed correction
 
 MT-03/04/08/09 gain exact rank-preserving leaf-block restoration at actual one/two representative groups with unchanged spine geometry and direct leaves. MT-11/12/13 gain conditional initialization, port balance and finite reconstruction. The singleton-star proof excludes the universal pure independent approach. Effective projected monoids, broader edge ordering and supplied compatible decompositions remain distinct. [D281 proof](D281_SIBLING_KERNEL_INFLATION.md) · [Handoff](../handoffs/CODEX-20261130-d281-sibling-inflation.md) · [Separate acceptance](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md).
 
-### D282 pending weighted-block reconstruction
+### D282 accepted weighted-block reconstruction
 
 MT-03/04/08/09 gain a finite affine representation per bounded split model and independent quota supply across the full 324 registered parity-compressed profiles, including genuine direct leaves and empty sections. MT-11/12/13 gain the constructive finite union and exact reconstruction there. The strengthened one-slot obstruction motivates adaptive split counts. Independent general structural templates, compatible composition and initialization/closure remain open. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
