@@ -3884,11 +3884,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D273 exact odd-width shared-row transfer
 
-**Pending Director review.** In a lawful parity-admitted D268 exchange placement of odd width, shared rows split into two complete bipartite parity components. An abstract correction exists. A simultaneous usable set has distinct sum and difference projections. Any collision-free degree-parity set reduces to a forest and admits positive odd quotas by orienting away from roots. Actual transfer requires independently supplied complete donor rows at all prescribed outgoing pins, and restores the exact original names and reversal. Neutral L3 shell growth preserves those pins. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).
+**Director-accepted at exact scope.** In a lawful parity-admitted D268 exchange placement of odd width, shared rows split into two complete bipartite parity components. An abstract correction exists. A simultaneous usable set has distinct sum and difference projections. Any collision-free degree-parity set reduces to a forest and admits positive odd quotas by orienting away from roots. Actual transfer requires independently supplied complete donor rows at all prescribed outgoing pins, and restores the exact original names and reversal. Neutral L3 shell growth preserves those pins. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [Acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D273-SHARED-ROW-PARITY-TRANSFER","investigations":["D273"],"kind":"conditional-consumer","status":"pending",
+  "schema":1,"id":"K-D273-SHARED-ROW-PARITY-TRANSFER","investigations":["D273"],"kind":"conditional-consumer","status":"accepted",
   "title":"Simultaneous shared-row parity transfer from a marked odd donor",
   "aliases":["shared terminal row","difference diagonal","sum diagonal","parity forest","positive odd donor","pinned transfer"],
   "mechanism":"Distinct exact low/high row coincidences implement a capacitated directed parity correction while preserving both raw palettes.",
@@ -3908,11 +3908,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D273 independent A and B pinned donor rays
 
-**Pending Director review.** Exact hand-derived 21- and 25-row donors supply the frozen A and B originals with their prescribed two and four arrows, respectively. With other quotas unchanged, the literal neutral lift raises the actual left interior index 4 by any nonnegative even amount and yields both ordinary named rays with the same transfer identities. The minimum A target is already ordinary by D268. [Literal tables](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md#4-frozen-cases-and-literal-supply).
+**Director-accepted at exact scope.** Exact hand-derived 21- and 25-row donors supply the frozen A and B originals with their prescribed two and four arrows, respectively. With other quotas unchanged, the literal neutral lift raises the actual left interior index 4 by any nonnegative even amount and yields both ordinary named rays with the same transfer identities. The minimum A target is already ordinary by D268. [Literal tables](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md#4-frozen-cases-and-literal-supply) · [Acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md).
 
 ```lcl-capability
 {
-  "schema":1,"id":"K-D273-PINNED-A-B-RAYS","investigations":["D273"],"kind":"standalone-supplier","status":"pending",
+  "schema":1,"id":"K-D273-PINNED-A-B-RAYS","investigations":["D273"],"kind":"standalone-supplier","status":"accepted",
   "title":"Independent marked odd donor supply for the D273 A and B rays",
   "aliases":["fixed A B pins","L3 neutral growth","two even flanks","crowded sparse mixed donor"],
   "mechanism":"Literal simultaneous pinned donor permutations followed by an arbitrary number of neutral outer pairs.",

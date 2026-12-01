@@ -1487,3 +1487,7 @@ The Director accepted all five exact D272 claims and independently checked five 
 ## D273 literal donors close the bounded search gate
 
 Use the exact shared-row coincidence of the D268 exchange bands. Separate collision-free graph selection from the independent marked-donor predicate and preserve recipient names before labels. Both prescribed donors were supplied symbolically, so only fixed preparation and verification ran. The neutral L3 lift and fixed-role obstruction supply general consequences beyond the two base witnesses. Refer the remaining registered complement and alternative routes to the Director at C01/S04. [Primary proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md).
+
+## D273 Director acceptance and D274 joint exchange scope
+
+The Director accepted D273 at its exact scopes and directly checked the 21 artifact sizes and blobs and the named certificate and row counts. The Owner forwarded D274 only. Target the singleton collision bottleneck of MT-06 with same-type two-row exchanges and independently supplied simultaneous donors. Only unresolved C may enter the bounded gate after symbolic work. [Authority and intake](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md).

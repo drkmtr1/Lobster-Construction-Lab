@@ -105,7 +105,7 @@ The remaining questions include inadequate support budgets, crowded sparse roles
 
 ## 4. The critical decision after a result is solved
 
-The Director accepted D272 and selected shared-row parity reduction to tackle MT-06 without demanding dense supporting roles. D273 is pending C01/S04. It supplies two independent named magnitude rays and a conditional odd-width reduction, with a symbolic fixed-placement collision obstruction. The residual still needs independent pinned donor supply and adaptive collision-free placement, or an ordinary bypass. MT-07 is unchanged beyond its previously supplied interfaces. [D273](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [Live STATE](../STATE.md). The following table retains the decision alternatives.
+The Director accepted D273's two independent named magnitude rays and conditional odd-width reduction, with its exact fixed-placement collision obstruction. The Owner forwarded D274 to test joint two-row corrections for MT-06. The residual needs independent joint supply and simultaneous placements, or an ordinary bypass. MT-07 retains its existing interface conditions. [D273 acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [Live STATE](../STATE.md). The following table retains the decision alternatives.
 
 | Reviewed outcome | Effect on the roadmap | Next decision |
 |---|---|---|

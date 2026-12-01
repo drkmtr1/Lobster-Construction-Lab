@@ -95,7 +95,7 @@ Repair reserves are not three additional scientific reruns. Preserve original by
 - **After a scoped acceptance:** reassess whether a general support/coverage reduction or exact alternate construction has the strongest bridge to R minus accepted coverage. Do not select another sparse family without that bridge.
 - **C02:** KEEP v25. The roadmap implements existing dependency-first and reassessment duties; it changes no protected requirement, research priority or Project setting.
 
-The [Director's later D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) resolves this historical example. The Owner-identified [active v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) adds the Director's mandatory live-source decision gate. The current packet authorizes D273 only, with MT-06 ordinary coverage first and MT-07 interface supply independent where needed.
+The [Director's later D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) resolves this historical example. The Owner-identified [active v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) adds the Director's mandatory live-source decision gate. The [D273 disposition and D274 scope](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) retain MT-06 ordinary coverage first and MT-07 interface supply where needed.
 
 ## 6. What to report to the Owner
 
