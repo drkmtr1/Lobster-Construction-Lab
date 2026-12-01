@@ -108,3 +108,7 @@ For maintenance, state that the work improves navigation/continuity and does not
 ### D280 accepted closeout
 
 Reassess the exact signed-carry, independent completion and growth domains separately. The all-zero and sole-positive original theorem and wider zero caps advance MT-09 even though the exact total-seven returning slice is exhausted. Preserve the restricted census, actual named side conditions, selected unbounded growth and remaining renewal/source gaps. The separate [D280 acceptance](../evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md) records the exact disposition and forwarded D281 task. [D280 handoff](../handoffs/CODEX-20261130-d280-signed-rounding.md).
+
+### D281 pending closeout
+
+Assess rank-preserving label bands, actual sibling and port capacity and independence from the same seed. The star obstruction and exact antichain bound the pure mask approach. Coupled growth and other edge orders remain precise alternatives, with arbitrary compatible seed supply still open. Return for Director C01/S04 as the sole action. [D281 handoff](../handoffs/CODEX-20261130-d281-sibling-inflation.md).

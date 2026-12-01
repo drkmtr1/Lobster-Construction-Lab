@@ -4376,3 +4376,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D280_SIGNED_ROUNDING_TRANSPORT.md::## 1. Exact carry and completion","research/D280_SIGNED_ROUNDING_TRANSPORT.md::## 3. Literal surgery, wider caps and unbounded magnitude","research/D280_SIGNED_ROUNDING_TRANSPORT.md::## 4. Physical assignment and direct leaves"]
 }
 ```
+
+## D281 sibling-kernel inflation and compatible connectors
+
+**Pending Director C01/S04.** Exact rank-preserving growth is the nonnegative integer kernel of strict label-span minus strict pendant-difference rank. Effective finite generators project onto actual sibling quotas. Caterpillar sweeps have simultaneous zero columns. R241 adds the exact connector balance, with explicit coupled D078 witnesses. The full registered study closed 324 antichains and 1,776 masks under the declared pure-group scope. [Proof](D281_SIBLING_KERNEL_INFLATION.md) · [Audit](../evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D281"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D281 sibling-kernel inflation and compatible connectors"],
+  "navigation":["handoffs/CODEX-20261130-d281-sibling-inflation.md","evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json"],
+  "supersedes":[],
+  "id":"K-D281-SIBLING-RANK-INFLATION",
+  "kind":"reconstruction",
+  "title":"Actual sibling compression and rank-preserving integer reconstruction",
+  "aliases":["leaf block growth","sibling kernel","zero column","connector balance"],
+  "mechanism":"Keep one or two actual representatives per nonempty sibling group, inflate in both ordered palettes and test the exact kernel or compatible port equations.",
+  "input":"An independently supplied graceful seed with actual retained parents and named growth demands.",
+  "topology":"Any tree for the criterion, caterpillar sweeps and supplied R241 paths for constructive examples.",
+  "domain":"Exact rank-inflation monoid, compatible alpha blocks, paired and coupled growth, and full registered small mask antichains.",
+  "ports":"Named retained leaf representatives and their actual parents, retained spine and physical R241 ports.",
+  "resources":"Both complete rank palettes, actual incidence identities and a connector budget per adjacent block.",
+  "output":"Exact graceful expanded named tree when the equations and actual quota identities hold.",
+  "exclusion":"Universal pure singleton support fails, and arbitrary independent seed supply and decomposition stay open.",
+  "dependencies":[],
+  "primary":["research/D281_SIBLING_KERNEL_INFLATION.md::## 1. Exact named rank inflation","research/D281_SIBLING_KERNEL_INFLATION.md::## 2. Effective integer basis and physical compression","research/D281_SIBLING_KERNEL_INFLATION.md::## 5. R241 composition and actual port budgets"]
+}
+```

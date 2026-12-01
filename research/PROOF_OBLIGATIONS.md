@@ -1674,3 +1674,7 @@ Director accepted within exact scopes. The parity-changing continuation, canonic
 ## D280 signed-rounding transport and sparse defect reconstruction
 
 Director accepted in the exact scopes. The carry and completion predicates, independent moved-row complements, odd-total growth cones and direct-leaf suppliers cover their actual named domains. General compatible mixed kernels, arbitrary zero patterns, absent sections, general spine words, unavailable movers and arbitrary renewal remain open. All twelve eligible total-seven radius-one predicates fail for the four frozen sources and pins. The wider direct-leaf caps bypass that scope. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Exact coverage](../evidence/validation/D280_SIGNED_ROUNDING/release-003/science-001/coverage.json).
+
+## D281 actual sibling compression and non-pure supplies
+
+Pending Director review. The signed span matrix gives an effective magnitude reduction on each supplied seed. Arbitrary structural decomposition, independently supplied reduced labelings, complete projected magnitude coverage and compatible initialization/closure remain open. The full rank-preserving pure-singleton strategy fails. The actual coupled kernel and alternate edge-block order are exact alternatives without an assertion of universal supply. Keep the complete registered finite antichain and original identities. [Proof](D281_SIBLING_KERNEL_INFLATION.md).

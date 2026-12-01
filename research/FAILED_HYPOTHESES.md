@@ -1668,3 +1668,7 @@ At the alternate unit source \(F=11,(I,W)=(4,6)\), the active L8 has no legal re
 ## D280 exact bounded carry exclusions
 
 At standard t=1, radius zero leaves exactly two total-nine carry patterns, and neither supports a returned one-rise vector with both new pins. Radius one supplies positives in that slice. Across the four exact radius-one source rosters, 100 vectors fail necessary moment or pin tests and 32 eligible predicates were jointly exhausted. All twelve eligible total-seven rows belong to that restricted exhaustion. Wider symbolic caps can deliberately contain a real direct leaf. These are scoped failures of the marked interface. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Dispositions](../evidence/validation/D280_SIGNED_ROUNDING/release-003/science-001/coverage.json).
+
+## D281 singleton support obstruction
+
+Deleting all zero-column tokens in a subdivided k-arm star preserves both surviving orders. At k≥3 the compressed root-zero star has a branch of label two with no rank-compatible single insertion, so the full independent singleton-token menu is impossible. The seven-vertex named star has three incomparable singleton maxima, with all three pure pairs jointly exhausted. Ordinary and coupled growth remain compatible with these restrictions. Across the fixed study 74 masks were jointly exhausted and one analytically excluded. [Proof and exact scope](D281_SIBLING_KERNEL_INFLATION.md) · [Dispositions](../evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/MASKS.json).

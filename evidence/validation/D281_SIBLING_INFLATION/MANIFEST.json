@@ -1,0 +1,245 @@
+{
+  "schema": "lcl.d281.manifest.v1",
+  "accepted_D280": "d65f48c8e433d3f1c7e153a11d46f6b9df7773e4",
+  "acceptance_parent": "36ad5f55b9a53c156fafc938fde187e808fd3a52",
+  "acceptance_blob": "d1732f3dee465f5003db733d4aabafef75b39a22",
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "protected_blobs": {
+    "AGENTS.md": "2c0c40d9641b918b98c341025bbfebbc0f3b7c08",
+    "docs/RESEARCH_RELIABILITY.md": "9707a9d551103c1437e4d0e99f762c6924667441",
+    "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7"
+  },
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "freeze_sha256": "fba379982b6e1ea980db888e14fc4663dd3413252c9c2311d80194570576c39a",
+  "originals_sha256": "ed767512a4e78fb58054d0b04224777ede7cb2e44d9031e2d2b74f6c664e9f82",
+  "qualification_sha256": "1415c41e141b6152822ef4da1763415ac069f9b4e1e24ab78dc19380a7620320",
+  "runtime_and_source": [
+    97,
+    32
+  ],
+  "mask_census": {
+    "SUPPORTED": 1701,
+    "JOINTLY_EXHAUSTED": 74,
+    "ANALYTICAL_STAR": 1
+  },
+  "receipt_sha256": {
+    "fixed": "1608c2ac859d3943022e8f1a2785953ccf3cf27170fe682357bcfef5e20b2e39",
+    "science": "732a3f782b660916fac1dba74430d8f0265444973acd62413ea6c8335382074c"
+  },
+  "artifacts": {
+    "evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json": {
+      "bytes": 1078,
+      "sha256": "3a2b7b3445636358c1e5e602bc2858a6b53b6f0b4f135b38abd3d13fe36e5997",
+      "git_blob": "b155818d70adeeec71a41ca2ebead8afb70848e8"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.py": {
+      "bytes": 19611,
+      "sha256": "a00b214c0c088d1159f0f9f04b2f81b641a5d93fe5769a9e96ccffc3069812c3",
+      "git_blob": "f514ad0fe8499106fad7148851887aaf09b93ee2"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/NAVIGATION.json": {
+      "bytes": 169,
+      "sha256": "e5c2b6e94c92ba8a66de83ba911a0a8c9a77c475cf6cee3ce6330c449ddde98d",
+      "git_blob": "16861574b4dd562b5b9873f725cb5f2302b9e0df"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/REGISTRATION.md": {
+      "bytes": 4964,
+      "sha256": "acfd4f7039943a201fa371b653e7cd477bb9ba9f4bcf8b9ccd0599a7ce450eb1",
+      "git_blob": "d42d5be9b92daf6cb807ede116b3e0d17ed71461"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/fixed-001/admission.json": {
+      "bytes": 184,
+      "sha256": "84d3dde9618aaebcd6d4743ae221975ef4e843c569b6daa1be8182b768fd974a",
+      "git_blob": "4c3bcb50ad4608f7ccd66937dee59b29794dcfa1"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/fixed-001/native-admission-observations.json": {
+      "bytes": 295,
+      "sha256": "5308e884e84772e3008d6c8e482d28f84a9e2acccad948b33096c9a4e768fe54",
+      "git_blob": "e4649d2ea036478655ab45cf2f4f17bde8c59ddb"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/fixed-001/supervisor-failure.json": {
+      "bytes": 1627,
+      "sha256": "df8c9f37bb1947bb3a4e91519b3b577cf98be2a5947d99df7f042534243d2e23",
+      "git_blob": "cbce194d9bdcd7018be5f811e81b23afc4d1feff"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/FREEZE.json": {
+      "bytes": 22890,
+      "sha256": "192986f57e36dc306331c6a34124d9164e34ceb2db455583dd32c7bd68acc8ff",
+      "git_blob": "29e78f4c0fe09541095461c15f7653732847a540"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/ORIGINALS.json": {
+      "bytes": 306631,
+      "sha256": "ed767512a4e78fb58054d0b04224777ede7cb2e44d9031e2d2b74f6c664e9f82",
+      "git_blob": "d36c6e08e506b7e7860dfebb7f22c90dc1b6c156"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/source/coverage.py": {
+      "bytes": 7026,
+      "sha256": "53e836404ebc29ea2fed5da21fa75cb4e53ae8c6738a61a42575e6022c91e02b",
+      "git_blob": "ff7d1d7faa5d19502d3a75ccda4f3b766aa0b9c5"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/source/model.py": {
+      "bytes": 9178,
+      "sha256": "fd073e27594fa4de75aeef8c30539f56b3c3c73aefd7a3dbbd60277da4d4c7ca",
+      "git_blob": "10fde2f6cc75d968874421ac7fb8d6ba29f7da52"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/source/registration.md": {
+      "bytes": 3434,
+      "sha256": "33a8e7f15f52f110fdd53f20e5399b2aeff829164bd6e8ffe61faaa3160a1de6",
+      "git_blob": "086f444d87ab3acfe3de4f4f56423411227b09a7"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/source/run.py": {
+      "bytes": 7900,
+      "sha256": "e3982dcbb401d74e73c67a7ded871c261e4cf1c7a7faee8474c18a6b078d904e",
+      "git_blob": "8dfd6c21caf82435847a9310e9747f57346a7dbd"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-001-failed/source/search.py": {
+      "bytes": 5606,
+      "sha256": "b6f4d0ed7b3473ab590a1e4d4a58ca526c879a992b84087e5a5b45c75a6c89cc",
+      "git_blob": "eea6819a5455461e7dda0c531e6adbe8611baa82"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/fixed-001/admission.json": {
+      "bytes": 184,
+      "sha256": "e9f74cb24fb68262a8dec8d565dced4e4f96a125f88f3b576684d35a8232598d",
+      "git_blob": "4f0f88d1e3b534c55c79f8cccd3ac0c3be81571f"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/fixed-001/archive.json": {
+      "bytes": 671,
+      "sha256": "9eef990c9b906681086bc9d8fc71bc66576d1451ee8e7ebce3d814b2a209de7c",
+      "git_blob": "be34155cbb22aee93858e24414f6bd1ee710e36a"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/fixed-001/FIXED_CERTIFICATES.json": {
+      "bytes": 6977,
+      "sha256": "2ccef9b7e700268674a64dd1ad16a10f5013977f2ca7d9c2d98c8acfcf4665d0",
+      "git_blob": "bdb625b62613c23898821f118216d605c3b37882"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/fixed-001/native-admission-observations.json": {
+      "bytes": 298,
+      "sha256": "69472c8383eee159438fa726d88f661dd91ca0ad0709ab5ee09d605bdb6fda67",
+      "git_blob": "2902fd28045855f614ad2871edd72e2d830091c0"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/fixed-001/receipt.json": {
+      "bytes": 703,
+      "sha256": "1608c2ac859d3943022e8f1a2785953ccf3cf27170fe682357bcfef5e20b2e39",
+      "git_blob": "a58c1f5c2bdfaa05f6de2c70820277970bcfe631"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/FREEZE.json": {
+      "bytes": 23125,
+      "sha256": "fba379982b6e1ea980db888e14fc4663dd3413252c9c2311d80194570576c39a",
+      "git_blob": "34e4632ccc5c653c6b96c07de7b3e517ec84a02b"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/interrupted-001/admission.json": {
+      "bytes": 190,
+      "sha256": "4b9abc81a750a50e947354bee2e2de14592337579273bdd2f90e0d8030217816",
+      "git_blob": "557d4cd04fdf058e6a67f72eabc50f52d7ad833b"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/interrupted-001/archive.json": {
+      "bytes": 615,
+      "sha256": "3d72151dbfb6b40fe88dd90793c67e9a9416b2c78c5433bf666e938d6d7eb4c7",
+      "git_blob": "f1866abfd0713bfb014292e1c78a4fb0b8b0b0ae"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/interrupted-001/native-admission-observations.json": {
+      "bytes": 298,
+      "sha256": "fba8077fe3d976814087ac170d783bd87a9c59797b938364b312f898b327aa2a",
+      "git_blob": "264109041150a223a54c5248fc58c25d93da387b"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/interrupted-001/unsealed.json": {
+      "bytes": 19,
+      "sha256": "d5db858c90642b55e171e6e3fd7b88ab59724fa6e7e73c511a20a5206343637d",
+      "git_blob": "ae805b5f6e7c2a1c2397ee5d869eb7521bf95ea7"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/ORIGINALS.json": {
+      "bytes": 306631,
+      "sha256": "ed767512a4e78fb58054d0b04224777ede7cb2e44d9031e2d2b74f6c664e9f82",
+      "git_blob": "d36c6e08e506b7e7860dfebb7f22c90dc1b6c156"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/PREPARATION.json": {
+      "bytes": 141,
+      "sha256": "c8a040603386916766e388a6f6700a57d49e19ef8099b696344b5b194dd7b435",
+      "git_blob": "de22aeebbb277fd86b93eab812aa5771e7bc20ca"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/QUALIFIED.json": {
+      "bytes": 233,
+      "sha256": "1415c41e141b6152822ef4da1763415ac069f9b4e1e24ab78dc19380a7620320",
+      "git_blob": "2ce74719e37ef8feeeb37b68ed1bd2c893cbdd6b"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/admission.json": {
+      "bytes": 186,
+      "sha256": "2bc0247c11bfd946c2d1f9c658e7c1241ac5e089e439a012efc4d8867ab8102c",
+      "git_blob": "64679bf6a92a3a1bcbf85ba9144b6eb7215dfb64"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/archive.json": {
+      "bytes": 683,
+      "sha256": "0d5c4f07ca57a64e6f9badb9731aae964a4daf888bd28d3741c866f62d7f100b",
+      "git_blob": "3a8237948ef2ca1de88e8ad89e4dbea223b09483"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/MASKS.json": {
+      "bytes": 65117,
+      "sha256": "f5bd2545b02b07b02b1cc03dc52c6ea496db0500e55a05584ea82d50840f67a1",
+      "git_blob": "fd6dd062a5bc6f2ff0c5d23366f750467b163af9"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/native-admission-observations.json": {
+      "bytes": 298,
+      "sha256": "b40c11780992a0d7d81d5db166a980dc7ac162a7583ea092a94c17a005dda326",
+      "git_blob": "cab47271fc21f235a5a0f9860849f033c572a2d2"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/receipt.json": {
+      "bytes": 906,
+      "sha256": "732a3f782b660916fac1dba74430d8f0265444973acd62413ea6c8335382074c",
+      "git_blob": "818aca91c2b8ff370743a49c4d65df4c90f6f119"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/science-001/WITNESSES.json": {
+      "bytes": 454043,
+      "sha256": "7767d48a0de8bbc8670b0af81cda79495d090166299bdf161d3c66227f2a2694",
+      "git_blob": "4235a88cd4bdd9c84607fcc8e5a849f24c222d90"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/SCIENCE_WRAPPER.json": {
+      "bytes": 137,
+      "sha256": "7facff7af2b224331e1eb8a1c4b0c44752b971af6e0e1df94413ea7ed94b4b7f",
+      "git_blob": "7a5a7a7446fad1046aae1c80d5479c165e77b4ea"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/release-002/stale-001/archive.json": {
+      "bytes": 2035,
+      "sha256": "4085225a0f585fe20bba6ec6e238efd910823d0af48f858474d67d6f17d67134",
+      "git_blob": "fbbab86ef4bde494cba831284014abd0052fe79e"
+    },
+    "evidence/validation/D281_SIBLING_INFLATION/REVIEWS_AND_ACCOUNTING.md": {
+      "bytes": 5086,
+      "sha256": "d05b96a7de55eb95605c7259142a54d0645052460af7fa5fd3a00e34476cc8ea",
+      "git_blob": "78fab682b3b3ea80c119f69992dd8f67041d068b"
+    },
+    "handoffs/CODEX-20261130-d281-sibling-inflation.md": {
+      "bytes": 2856,
+      "sha256": "02af84a95b89e2732fc3afc5fb4c8bbd597dc9e7bbeb103c3428c52d5966cc13",
+      "git_blob": "85b6334c7d8a166fe979cdd6f2cd65ac146a6eec"
+    },
+    "research/d281_sibling_inflation/coverage.py": {
+      "bytes": 7312,
+      "sha256": "49f0d7b7e64985f4754e5b916925767643c9fd8a807c76f17aeb92b200b9c462",
+      "git_blob": "809d054838e311a4045b81902aa94a9f8c08842e"
+    },
+    "research/d281_sibling_inflation/model.py": {
+      "bytes": 9178,
+      "sha256": "fd073e27594fa4de75aeef8c30539f56b3c3c73aefd7a3dbbd60277da4d4c7ca",
+      "git_blob": "10fde2f6cc75d968874421ac7fb8d6ba29f7da52"
+    },
+    "research/d281_sibling_inflation/run.py": {
+      "bytes": 8155,
+      "sha256": "1787f44e420851675c49990bd61ed1d5a6a956258a05ccea9794ed489bd2cf45",
+      "git_blob": "78db6c733e22a5bfb6348a96ae7d1433793bf8c0"
+    },
+    "research/d281_sibling_inflation/search.py": {
+      "bytes": 5605,
+      "sha256": "06c6e4b68ad1491dcba141d14917329e9e36b3892575aa7a9d06a4966a380ae0",
+      "git_blob": "f0aa88eb1aa3aeab7de65da10e7e9e70c66d8ca7"
+    },
+    "research/D281_SIBLING_KERNEL_INFLATION.md": {
+      "bytes": 27223,
+      "sha256": "79df13a9cc1a5fc6477e1ddbb5fdcdceac8e8409809cec92544c3e68122dc8b6",
+      "git_blob": "b770cb8cdc42be2928920d574246560702352622"
+    }
+  }
+}

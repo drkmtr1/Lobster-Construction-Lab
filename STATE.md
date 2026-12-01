@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** D281 global sibling-kernel compression and rank-preserving leaf-block inflation.
+**Current objective:** Director C01/S04 review of D281 global sibling-kernel compression and rank-preserving leaf-block inflation.
 
 ## Checkpoints and authority
 
@@ -75,4 +75,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D281 global sibling-kernel compression and rank-preserving leaf-block inflation.** [Acceptance and authority](evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md).
+**Director C01/S04 review of D281.** D281 remains pending at the exact rank-inflation, composition, restricted-obstruction and bounded-antichain scopes. [Proof](research/D281_SIBLING_KERNEL_INFLATION.md) · [Handoff](handoffs/CODEX-20261130-d281-sibling-inflation.md) · [Independent audit](evidence/validation/D281_SIBLING_INFLATION/ARCHIVE_AUDIT.json). No successor authorized.

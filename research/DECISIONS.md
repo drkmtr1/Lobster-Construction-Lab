@@ -1547,3 +1547,7 @@ Use exact signed endpoint perturbations and independent vacancy solution rather 
 ## Director accepts D280 and Owner forwards D281
 
 The Director accepts D280's exact indexed, independent-supplier and restricted domains, including the exercised detached creation-time containment path. D281 studies actual sibling-kernel compression, exact integer-kernel restoration and compositional compatibility. [Acceptance and authority](../evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md).
+
+## D281 exact sibling reconstruction and architecture-level obstruction
+
+Keep the global leaf-rank matrix, effective integer basis and true connector budget as named reconstruction tools. Use symbolic caterpillar full support, then the exact residual pure-group traversal and dual exhaustion. Preserve the fixed coupled-caller failure and its reviewed repair. The subdivided-star theorem stops universal pure singleton inflation, even though all small seeds have ordinary witnesses. D281 is pending Director C01/S04 and authorizes no successor. [Proof](D281_SIBLING_KERNEL_INFLATION.md) · [Reviews](../evidence/validation/D281_SIBLING_INFLATION/REVIEWS_AND_ACCOUNTING.md).
