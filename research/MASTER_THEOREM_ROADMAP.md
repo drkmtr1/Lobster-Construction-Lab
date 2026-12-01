@@ -195,3 +195,7 @@ The Director accepted these exact scopes. D288 addresses actual smaller-tree red
 ### D288 accepted paired quotient reconstruction
 
 MT-03/04/07/08/09/10/11/12/13 gain an actual smaller-tree construction and exact joint supply criterion for recovering arbitrary available sibling resources. Odd dilation and genuine-only sweeps give infinite supplied domains. Hub-only even auxiliary stars have an exact constructive cycle criterion. The one-extra obstruction disproves universal auxiliary-caterpillar supply and separates compatible auxiliary selection from ordinary graceful labeling. General singleton supply, arbitrary auxiliary compatibility and universal original coverage remain open. [Proof](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](../handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
+
+### D289 pending universal recursive contraction
+
+MT-03/04/07/08/09/10/11/12/13 gain unconditional smaller-lobster structural reduction and exact two-lane numerical reconstruction. An internal-sibling family separates split supply from every common quotient and full eligible release. Unit-arm hubs, even-direct spines, moving extremes and dilation give actual unbounded interfaces. Universal compatible supply remains the bottleneck. [Proof](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](../handoffs/CODEX-20261201-d289-recursive-pairing.md).

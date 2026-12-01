@@ -1617,3 +1617,9 @@ D288 closed the optional science gate on the exact quotient-star obstruction. Ex
 ## D288 Director acceptance and D289 boundary
 
 D288 is accepted within its exact scopes. The universal paired-caterpillar supplier is rejected, the opposite-pool exclusion retains its common-index premises, and P1–P7 remain UNVISITED. D289 alone is authorized. [Director disposition](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
+
+## D289 recursive reduction and split-index registration
+
+D288's original-leaf predicate and shared-index odd completion are separable limitations. Use rooted recursive peeling for unconditional actual structural contraction, then exact parity-lane reconstruction and controlled pendant release. Three hand constructions discharge the only registered scientific existence predicates. Qualify only known fixed operands and preserve the residual universal numerical question. [Registration](../evidence/validation/D289_RECURSIVE_PAIRING/REGISTRATION.md).
+
+The three exact registered existence predicates were discharged by known hand operands before scientific admission. Use the symbolic common-quotient obstruction and adaptive split supplier rather than a larger census. One fixed token-order defect was preserved and independently repaired. [Dispositions](../evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json) · [Repair](../evidence/validation/D289_RECURSIVE_PAIRING/REPAIR_001.md).

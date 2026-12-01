@@ -4616,3 +4616,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 1. Structural admission and actual quotient","research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 2. Exact free-mate lifting","research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 5. Unbounded supplied domains and exact obstruction"]
 }
 ```
+
+## D289 universal recursive reduction and split indices
+
+**Pending independent Director review.** Every actual lobster has a legal recursive log with smaller lobster quotient. Independent parity index alphabets give an exact conditional lift, with finite actual odd-pendant allocation and same-parity component realignment. An exact common-quotient obstruction on the declared `[[2p,2q,0]]` log survives full eligible release, while split supply works for same-parity half-quotas. Unit-arm/direct hub stars, even-direct spine sweeps, moving-extreme words and dilation have independently supplied unbounded domains. All three scientific predicates are supplied by fixed hand operands. [Proof](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Dispositions](../evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D289"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D289 universal recursive reduction and split indices","evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d289-recursive-pairing.md","evidence/validation/D289_RECURSIVE_PAIRING/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D289-RECURSIVE-SPLIT-INDEX-RECONSTRUCTION",
+  "kind":"reconstruction",
+  "title":"Actual recursive lobster quotient and independent parity-lane reconstruction",
+  "aliases":["recursive pair contraction","split indices","terminal peel log","odd pendant release","internal siblings","moving extreme"],
+  "mechanism":"Peel actual terminal pair operations, contract the pair log and restore both physical parity lanes with independent indices, actual parent and lock constraints.",
+  "input":"Actual witnessing spine and exact recursive log, with a phase choice and independently supplied compatible numerical inventories.",
+  "topology":"All finite actual lobsters structurally, including original internal-vertex siblings, direct leaves and empty sections.",
+  "domain":"Exact even and pinned odd split lift, exact pendant release and component placement, and independent quantified hub, spine and extreme suppliers.",
+  "ports":"Actual recorded hosts, physical index lanes, retained genuine locks and optional singleton pin.",
+  "resources":"Both complete index alphabets, even-half weights, joint missing odd outputs and original indexed incidences.",
+  "output":"Legal smaller-lobster reduction universally, and named graceful reconstruction when the numerical criterion is supplied.",
+  "exclusion":"The prescribed internal-sibling two-arm log can fail every common graceful quotient even after eligible pendant release. Split supply is established for its same-parity half-quotas.",
+  "dependencies":["K-D288-PAIRED-FREE-MATE-RECONSTRUCTION","D237"],
+  "primary":["research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md::## 1. Universal actual contraction","research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md::## 2. Physical phases and independent index lanes","research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md::## 4. Independent supplies and renewal limits"]
+}
+```

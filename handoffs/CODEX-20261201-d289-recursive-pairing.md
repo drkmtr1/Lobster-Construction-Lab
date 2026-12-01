@@ -1,0 +1,11 @@
+# D289 handoff — recursive pairing and split indices
+
+**Pending independent Director C01/S04.** D288 acceptance was separately synchronized at `2f445cf6bb6112942f44ee4f8e84a44925d9e0a0`. Adopted revision 2, active v27 and repository v17 retain scope. The universal D288 supplier is rejected, its P1–P7 stay unvisited, and the genuinely distinct fixed-mate and opposite-pool results are preserved.
+
+Every actual finite lobster now has a legal recursive pair log with a lobster quotient of order ceil(N/2). The split-index reconstruction decouples its physical parity alphabets, supports true internal-vertex sibling pairs and jointly allocates odd pendant resources at fixed actual parents. All three registered fixed logs have exact hand witnesses, including the pinned odd case and the two-lock case, and the strict `[[3],[3]]` witness retains complementary genuine pairs while using index 2 across distinct sibling groups.
+
+For the prescribed log on `[[2p,2q,0]]`, every common graceful quotient fails even with all eligible original odd pendant releases. Split supply works when the half-quotas p and q have the same parity. Further quantified scopes include arbitrary unit-arm and direct-leaf stars, even-direct caterpillar sweeps, even moving-extreme continuation and odd dilation. The fixed-even one-arm obstruction and the odd frozen-band path obstruction identify precise limits of independent reuse. Universal compatible numerical selection and opposite-parity half-quota supply remain open.
+
+No discovery was released. One fixed native attempt exposed an ordering erratum in D288. The swapped outputs in token order are (3,1); the preserved D288 labels and exact scope are intact. Repair 1 was independently reviewed and passed under a fresh freeze. The archive contains 32 original/reversal and complement checks, 220 original differences, 30 peel rows and three genuine locks. [Proof](../research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Dispositions](../evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json) · [Reviews](../evidence/validation/D289_RECURSIVE_PAIRING/REVIEWS_AND_ACCOUNTING.md) · [Manifest](../evidence/validation/D289_RECURSIVE_PAIRING/MANIFEST.json).
+
+**Sole next action is independent Director C01/S04 review of D289.**
