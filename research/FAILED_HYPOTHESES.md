@@ -1688,3 +1688,5 @@ The Director accepted these exact D283 restrictions. The translated-band extreme
 ## D284 pair projection conflicts and zero-residual star obstruction
 
 Two unrelated locally valid single banks need not satisfy a foreign coefficient. Exact shared-gap compatibility and globally acyclic comparisons suffice for coherent projections. On a bare star with all arms active and at least three arms, the rank-one and intermediate-rank banks cannot coexist under either allowed bank shape. This excludes universal parity-zero residual reconstruction through this architecture. Proper selected nested banks and other retained cores have separate positive domains. The 44 D283 old-order negatives are bypassed by actual new programs, without altering their scope. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md).
+
+The Director accepted these exact D284 restrictions and the independent adaptive bypass of the bounded D283 residual. [Separate disposition](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md).

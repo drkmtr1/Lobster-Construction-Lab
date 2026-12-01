@@ -1689,4 +1689,4 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 
 ## D284 complete registered union and arbitrary-core complement
 
-**Pending Director review.** The complete 546-chamber D283/D284 extension union separates independent magnitudes from the studied small structural substrates. General graceful compatible core supply, adaptive residual choice outside those fields, arbitrary branch and spine decomposition and universal initialization/closure remain open. Simultaneous path and nested-star programs prove unbounded-size partial domains, with a complementary bare-star restriction. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md).
+**Director accepted.** The complete 546-chamber D283/D284 extension union separates independent magnitudes from the studied small structural substrates. General graceful compatible core supply, adaptive residual choice outside those fields, arbitrary branch and spine decomposition and universal initialization/closure remain open. Simultaneous path and nested-star programs prove unbounded-size partial domains, with a complementary bare-star restriction. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md).

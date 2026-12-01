@@ -4469,15 +4469,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D284 joint dormant-bank compatibility and adaptive core supply
 
-**Pending Director review.** Exact local bank cuts and coherent pair projections characterize joint independent growth on an actual graceful core. Path and nested-star constructions supply arbitrary-size instances, and bare-star intermediate-rank conflict excludes universal parity-zero residual selection. All 44 D283 residual chambers have supplied P variants, transferring to 150 actual named chambers. The registered D283/D284 union is complete across 546 named magnitude chambers. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md) · [Dispositions](../evidence/validation/D284_DORMANT_BANKS/release-002/science-001/DISPOSITIONS.json).
+**Director accepted.** Exact local bank cuts and coherent pair projections characterize joint independent growth on an actual graceful core. Path and nested-star constructions supply arbitrary-size instances, and bare-star intermediate-rank conflict excludes universal parity-zero residual selection. All 44 D283 residual chambers have supplied P variants, transferring to 150 actual named chambers. The registered D283/D284 union is complete across 546 named magnitude chambers. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md) · [Dispositions](../evidence/validation/D284_DORMANT_BANKS/release-002/science-001/DISPOSITIONS.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D284"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D284 joint dormant-bank compatibility and adaptive core supply"],
+  "disposition":["research/FINDINGS.md::## D284 joint dormant-bank compatibility and adaptive core supply","evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d284-dormant-banks.md","evidence/validation/D284_DORMANT_BANKS/ARCHIVE_REVIEW.json"],
   "supersedes":[],
   "id":"K-D284-JOINT-DORMANT-BANKS",

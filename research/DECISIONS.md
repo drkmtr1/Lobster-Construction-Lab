@@ -1575,3 +1575,7 @@ The exact affine-attachment and restricted dispositions are accepted. D284 inves
 ## D284 independently compatible cores replace frozen orders in the residual
 
 Adopt the exact finite bank predicate for the 44 residual representatives. Separate local cut conditions, pair compatibility and consistent gap order. The bounded release supplied all targets on P cores. Keep both variants in the binding and record R as unused after verified supply. Retain the pre-native JSON binding failure and executed narrow repair. Return D284 pending Director C01/S04. [Registration](../evidence/validation/D284_DORMANT_BANKS/REGISTRATION.md) · [Proof](D284_DORMANT_BANK_COMPATIBILITY.md).
+
+## Director accepts D284 and Owner forwards D285
+
+D284 is accepted in its exact scopes. D285 develops independently repeatable structural packets with finite comparison certificates. The 324-profile and 546-chamber domains retain their completed scopes. Keep v27, adopted revision 2, repository reliability v17 and historical restrictions. [Acceptance and bounded authority](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md).

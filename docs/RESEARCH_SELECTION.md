@@ -121,6 +121,6 @@ C01/S04 accepts the affine block theorem, superincreasing one-slot obstruction a
 
 C01/S04 accepted the exact affine compatibility, reusable nonextreme suppliers and coupled spine renewal. D284 is forwarded to investigate adaptive bank-compatible cores. [Acceptance](../evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md). Distinguish these mechanisms from the frozen interleaving outcomes and ordinary gracefulness. The 44 restricted representative exhaustions inform the adaptive-order gap. Scope and next action remain with the Director. [Proof](../research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).
 
-### D284 pending closeout
+### D284 accepted closeout
 
-Reassess the exact dormant-bank gluing theorem, unbounded constructive and obstruction domains, and closed 546-chamber registered union. Keep the old-order exclusions at their original predicate and distinguish the new core supply from universal compatibility. [Proof](../research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).
+C01/S04 accepted the exact dormant-bank gluing theorem, its unbounded constructive and obstruction domains, and the closed 546-chamber registered union. D285 is forwarded to investigate repeatable actual structural packets. [Acceptance](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md). Keep the old-order exclusions at their original predicate and distinguish the new core supply from universal compatibility. [Proof](../research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).
