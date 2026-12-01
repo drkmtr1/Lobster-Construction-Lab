@@ -1607,3 +1607,9 @@ Close the scientific gate. Equal-magnitude BB excludes the bounded literal predi
 ## Director accepts D287 and Owner forwards D288
 
 Accept the exact D287 scopes. D288 investigates an actual paired contraction and free-mate reconstruction from a smaller auxiliary. Preserve the literal-B and earlier exclusions, active v27, adopted revision 2 and reliability v17. [Acceptance and authority](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
+
+## D288 - Joint free-mate reconstruction
+
+The fixed-mate rule from D237 is a sufficient restriction. D288 separates actual pair admission, graceful auxiliary core supply, and the remaining joint index allocation. Verify the least distinguishing cases: an exact strict same-auxiliary witness, an admitted star with impossible odd completion, an unmatched singleton, and components with colliding parity pools. The all-star obstruction settles the universal supplier question without visiting the seven proposed scientific predicates. Fixed scope and recovery authority are in [the registration](../evidence/validation/D288_PAIRED_REDUCTION/REGISTRATION.md).
+
+D288 closed the optional science gate on the exact quotient-star obstruction. Exact cycle selection on all hub extras, the strict free-mate witness and the genuine-only sweep establish the proved reusable scopes. All seven registered scientific predicates retain unvisited status. Actual native evidence is fixed-only. [Dispositions](../evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json) · [Accounting](../evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md).

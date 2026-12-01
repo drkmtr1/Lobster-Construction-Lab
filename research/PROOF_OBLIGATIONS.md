@@ -1702,3 +1702,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D287 exact structural coverage and remaining supply
 
 **Director accepted.** A supplied rank grammar can now be certified on variable-length spine words, with exact magnitude-open inclusion against a declared structural target. The supplied A/B subgrammar leaves precisely words with a noninitial B. Adaptive B types, other variable-spine constructions, arbitrary actual decomposition and a magnitude-complete grammar for every lobster remain open. Physical membership alone gives no fullness of the parameter map. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
+
+## D288 remaining independent paired supply
+
+**Pending independent Director review.** Admission and reconstruction are exact conditional steps for actual genuine pairs and sibling leaves. A graceful auxiliary alone can fail odd completion even on a star. Use an independent compatible auxiliary, the exact hub-star selector where applicable, or alternate reconstruction. General admitted auxiliary selection, noncaterpillar quotient supply, general pinned singletons and nonpairable original geometries remain separate structural obligations. The registered seven exact predicates remain unvisited after the theorem-level obstruction closed the conditional scientific gate. [Proof](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](../handoffs/CODEX-20261201-d288-paired-reduction.md).

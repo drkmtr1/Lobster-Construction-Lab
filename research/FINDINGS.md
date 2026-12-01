@@ -4586,3 +4586,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 2. Marked positions and exact regular segment arithmetic","research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 4. Structural projection, coverage and reconstruction","research/D287_WHOLE_SPINE_RANK_GRAMMARS.md::## 5. Constructive variable-spine instances"]
 }
 ```
+
+## D288 paired structural reduction and free mates
+
+**Pending independent Director review.** Actual even-order pair admission is equivalent to perfect matching of the even-terminal structural forest. Odd order admits a separate actual singleton with an auxiliary maximum-index pin. A supplied graceful auxiliary lifts exactly through joint free-index and actual host quotas. The two-host-per-pool allocator uses balanced components and finite host-count convolution. A strict named free-mate witness, odd dilation, genuine-only sweep and exact hub-star cycle selector give independent supplied domains. The one-extra quotient stars with size divisible by three refute universal paired-caterpillar supply. The proposed seven scientific cases remain unvisited. [Proof](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Dispositions](../evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D288"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D288 paired structural reduction and free mates","evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d288-paired-reduction.md","evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D288-PAIRED-FREE-MATE-RECONSTRUCTION",
+  "kind":"reconstruction",
+  "title":"Actual paired quotient and joint free-mate reconstruction",
+  "aliases":["complementary pairs","contree","joint odd inventory","sibling mate permutation","odd dilation","quotient star"],
+  "mechanism":"Extract genuine matches and sibling pairs, supply a graceful actual quotient, and allocate opposite-parity mates jointly against the folded odd spectrum.",
+  "input":"Actual witnessing spine, admitted physical pairing and supplied graceful auxiliary, with a pinned actual singleton maximum when used.",
+  "topology":"Finite lobster spines with genuine centers, actual direct leaves, empty sections and sibling multiplicities.",
+  "domain":"Exact conditional even or pinned-singleton lift, exact two-host-per-pool allocator, supplied unit-terminal sweep, odd dilation and hub-only auxiliary star selector.",
+  "ports":"Actual genuine backbone parity, supplied auxiliary indices and optional actual singleton pin.",
+  "resources":"Both parity pools, all actual host counts, actual leaf identities and a joint missing odd-difference palette.",
+  "output":"Exact named graceful reconstruction and physical reversal, or scoped failure of the declared paired interface.",
+  "exclusion":"One-extra quotient stars with size divisible by three exclude the universal paired-caterpillar supplier. The strict profile excludes fixed mates within its declared pairing.",
+  "dependencies":["D237","K-D287-WHOLE-SPINE-RANK-GRAMMARS"],
+  "primary":["research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 1. Structural admission and actual quotient","research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 2. Exact free-mate lifting","research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 5. Unbounded supplied domains and exact obstruction"]
+}
+```

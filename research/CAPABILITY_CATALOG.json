@@ -6842,6 +6842,64 @@
       "title": "Finite arithmetic and coverage tests for whole-spine rank grammars",
       "topology": "Actual finite spine words with branch centers, direct leaves, empty sections and named connectors."
     },
+    "K-D288-PAIRED-FREE-MATE-RECONSTRUCTION": {
+      "aliases": [
+        "complementary pairs",
+        "contree",
+        "joint odd inventory",
+        "sibling mate permutation",
+        "odd dilation",
+        "quotient star"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "D237",
+        "K-D287-WHOLE-SPINE-RANK-GRAMMARS"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D288 paired structural reduction and free mates",
+        "evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:4590",
+        "evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json"
+      ],
+      "domain": "Exact conditional even or pinned-singleton lift, exact two-host-per-pool allocator, supplied unit-terminal sweep, odd dilation and hub-only auxiliary star selector.",
+      "exclusion": "One-extra quotient stars with size divisible by three exclude the universal paired-caterpillar supplier. The strict profile excludes fixed mates within its declared pairing.",
+      "id": "K-D288-PAIRED-FREE-MATE-RECONSTRUCTION",
+      "input": "Actual witnessing spine, admitted physical pairing and supplied graceful auxiliary, with a pinned actual singleton maximum when used.",
+      "investigations": [
+        "D288"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Extract genuine matches and sibling pairs, supply a graceful actual quotient, and allocate opposite-parity mates jointly against the folded odd spectrum.",
+      "navigation": [
+        "handoffs/CODEX-20261201-d288-paired-reduction.md",
+        "evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261201-d288-paired-reduction.md",
+        "evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md"
+      ],
+      "origin": "research/FINDINGS.md:4594",
+      "output": "Exact named graceful reconstruction and physical reversal, or scoped failure of the declared paired interface.",
+      "ports": "Actual genuine backbone parity, supplied auxiliary indices and optional actual singleton pin.",
+      "primary": [
+        "research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 1. Structural admission and actual quotient",
+        "research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 2. Exact free-mate lifting",
+        "research/D288_PAIRED_STRUCTURAL_REDUCTION.md::## 5. Unbounded supplied domains and exact obstruction"
+      ],
+      "primary_locators": [
+        "research/D288_PAIRED_STRUCTURAL_REDUCTION.md:5",
+        "research/D288_PAIRED_STRUCTURAL_REDUCTION.md:15",
+        "research/D288_PAIRED_STRUCTURAL_REDUCTION.md:39"
+      ],
+      "resources": "Both parity pools, all actual host counts, actual leaf identities and a joint missing odd-difference palette.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Actual paired quotient and joint free-mate reconstruction",
+      "topology": "Finite lobster spines with genuine centers, actual direct leaves, empty sections and sibling multiplicities."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -7560,6 +7618,14 @@
       "sha256_lf": "e0e436ad00b7f0b8596a1e2e7006cb9ef48970bc47600c776701e7e300f8f4cb",
       "utf8_lf_bytes": 1979
     },
+    "evidence/validation/D288_PAIRED_REDUCTION/DISPOSITIONS.json": {
+      "sha256_lf": "d05b84005fb83c36cbb8e536e95b7535d36d17d3a4ca51ef0623899dc1de2d8b",
+      "utf8_lf_bytes": 1917
+    },
+    "evidence/validation/D288_PAIRED_REDUCTION/REVIEWS_AND_ACCOUNTING.md": {
+      "sha256_lf": "cd2bd3a492ab4a302932e0d6f48cc15f2d8542cb42981d37c988dbd8196868cd",
+      "utf8_lf_bytes": 5581
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -7683,6 +7749,10 @@
     "handoffs/CODEX-20261201-d287-whole-spine.md": {
       "sha256_lf": "79e9db78e55a566a51d260cf174dd43280b0d191d62f561a9fb888dceb59f3ac",
       "utf8_lf_bytes": 2497
+    },
+    "handoffs/CODEX-20261201-d288-paired-reduction.md": {
+      "sha256_lf": "3c1c41cfe033fb938700f4a1c2d361f8b690f25490b07ef8c74927782a393c1d",
+      "utf8_lf_bytes": 2521
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -7988,17 +8058,21 @@
       "sha256_lf": "777be7b2a354b34929bd8b5b84d5031039537135c0726349da895453ef2d616e",
       "utf8_lf_bytes": 32951
     },
+    "research/D288_PAIRED_STRUCTURAL_REDUCTION.md": {
+      "sha256_lf": "53d0e483dc34bc974db49fcd3a4e0698f99c724c7b7be7ecbd395c1e3d8b5f52",
+      "utf8_lf_bytes": 20093
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "fbf4cc18117e64e5788b1ca6314792b12d62f9b7bec219836e34746fe4bee069",
-      "utf8_lf_bytes": 364526
+      "sha256_lf": "e4f102195b46d9a1dd6d8bd40e4c5ec6ce24ae60047cdcd3d5301226acb8b4a8",
+      "utf8_lf_bytes": 365672
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "3cf07ad71ade0d8d55cf32d9cd1072b5a03f6db3a61aeec86e5187a7326b3449",
-      "utf8_lf_bytes": 186782
+      "sha256_lf": "5274ea9171cc26276758119c203c4bad2847ea1a75fcd700c3209f1fba57ea86",
+      "utf8_lf_bytes": 187648
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "5140d51b8d0ec8cc797d5129ccf1626ebf274667c3cb7aceeafe9debe89a0b52",
-      "utf8_lf_bytes": 478885
+      "sha256_lf": "7384d058a7dd8f78c37d2acea3d714b935841246c5dbbd18ab189bf222677b3e",
+      "utf8_lf_bytes": 481999
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -8069,8 +8143,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "b45bb6ddcc864ec06ac596b0e1d382479b17aacfbdc1391c13bba095b2c5aeea",
-      "utf8_lf_bytes": 217615
+      "sha256_lf": "e682df43a4341355a243a632f2312468611bf5f674ced4a9faafbe63c71af41e",
+      "utf8_lf_bytes": 218402
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
