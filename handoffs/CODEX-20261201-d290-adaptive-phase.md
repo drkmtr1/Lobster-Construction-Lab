@@ -1,0 +1,9 @@
+# D290 handoff — adaptive recursive phase compatibility
+
+**Pending independent Director C01/S04.** D289 acceptance was published separately at `8b4a3a0dc39bdc979cade52f2cadda9b19176f8b`. It includes the preserved D288 token-order erratum. Adopted revision 2, active v27 and repository v17 retain scope. v28 remains proposed.
+
+The exact local rule forces each even child subtree to share its actual host's phase and requires ceil(o/2) opposite phases among its o odd-order children. It constructs a legal actual deepest-first log and counts normalized assignments by a product of binomial coefficients. The independent literal oracle uses actual live deepest terminal operations. Forced split components give parity and even-weight inventories; a root-local construction supplies every actual caterpillar with arbitrary direct-leaf counts and arbitrarily many new leaves at a supplied zero root. Universal numerical supply across general lobsters remains open.
+
+The dual tree generators froze 187 unrooted types of orders 7–10, including one nonlobster and 186 lobsters. All 186 supplied an exact ordinary labeling with a compatible eligible root and actual log. Of these, 160 came from independent routes and 26 from distinct searched cases. The independent archive re-audited all 186 labelings, 1,548 differences and 838 science peel rows. No negative lobster, incomplete case, repair or scientific rerun. The finite evidence includes positive even excess beyond genuine matching; the exact proposed numerical invariant is joint occupied-set placement with |C|/2−1 additional even weights per odd-cut component. No universal assembly theorem follows from this registry. [Proof](../research/D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Reviews and accounting](../evidence/validation/D290_ADAPTIVE_PHASE/REVIEWS_AND_ACCOUNTING.md) · [Manifest](../evidence/validation/D290_ADAPTIVE_PHASE/MANIFEST.json).
+
+**Sole next action is independent Director C01/S04 review of D290.**

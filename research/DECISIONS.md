@@ -1627,3 +1627,9 @@ The three exact registered existence predicates were discharged by known hand op
 ## D289 Director acceptance and D290 authority
 
 D289 is accepted at exact scope. The D288 token-order erratum, reviewed fixed repair, and independent P1–P3 certificates are accepted. Numerical compatibility remains open. Only D290 is authorized; v28 remains proposed. [Director disposition](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
+
+## D290 adaptive numerical and topology registration
+
+Replace fixed logs by the exact local phase selector while retaining actual incidences. Challenge with two distinct topology generators and a literal terminal oracle. Consume the independently supplied caterpillar sweep and earlier exact compatible operands before numerical search. [Registration](../evidence/validation/D290_ADAPTIVE_PHASE/REGISTRATION.md).
+
+D290 completed its one qualified scientific release. Independent suppliers discharged 160 lobster predicates and the remaining 26 supplied by exact primary search. No negative inference, repair, or scientific rerun. Use the forced-cut numerical inventories to identify the outstanding universal supplier question, with no next task selected. [Reviews](../evidence/validation/D290_ADAPTIVE_PHASE/REVIEWS_AND_ACCOUNTING.md).

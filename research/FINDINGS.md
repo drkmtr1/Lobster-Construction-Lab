@@ -4646,3 +4646,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md::## 1. Universal actual contraction","research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md::## 2. Physical phases and independent index lanes","research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md::## 4. Independent supplies and renewal limits"]
 }
 ```
+
+## D290 adaptive recursive phase compatibility
+
+**Pending independent Director review.** The exact local phase criterion and product count give all even-root actual recursive phases without a prescribed log or numerical magnitude pin. Forced even-side edges and odd-cut components give exact per-component phase and edge inventories. The ordinary spine sweep independently gives compatible numerical supply on all actual caterpillars with arbitrary direct-leaf counts, and root zero permits arbitrarily many new directs. All 186 lobsters in the bounded order-7–10 graph registry supplied. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Dispositions](../evidence/validation/D290_ADAPTIVE_PHASE/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D290"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D290 adaptive recursive phase compatibility","evidence/validation/D290_ADAPTIVE_PHASE/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d290-adaptive-phase.md","evidence/validation/D290_ADAPTIVE_PHASE/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D290-ADAPTIVE-RECURSIVE-PHASE-COMPATIBILITY",
+  "kind":"reconstruction",
+  "title":"Exact adaptive rooted phase selector and compatible caterpillar supply",
+  "aliases":["phase admission","even child side","odd cut component","phase count","root zero renewal","caterpillar sweep"],
+  "mechanism":"Factor local recursive phases by rooted subtree parity and connect exact occupied index resources to the two ordinary difference spectra.",
+  "input":"Actual rooted tree and phases for log recognition, or an actual caterpillar spine for independent numerical construction.",
+  "topology":"Finite actual rooted trees structurally, and arbitrary actual caterpillar spines with direct leaf quotas numerically.",
+  "domain":"Exact adaptive phase recognition, count and rooted reconstruction; unbounded caterpillar and zero-root growth; complete finite lobster registry at orders 7–10.",
+  "ports":"Actual eligible even root, actual terminal pair hosts, forced-same cuts and odd-cut component entrances.",
+  "resources":"Both actual physical phase lanes, local named child choices, all same-phase and opposite-phase weights, and original indexed incidences.",
+  "output":"Legal actual recursive log for the declared phase, or explicit compatible graceful labeling in independently supplied domains.",
+  "exclusion":"The P6 forced even cut can prohibit a particular known graceful labeling. Universal independently compatible labeling for general lobsters remains open.",
+  "dependencies":["K-D289-RECURSIVE-SPLIT-INDEX-RECONSTRUCTION","K-D288-PAIRED-FREE-MATE-RECONSTRUCTION"],
+  "primary":["research/D290_ADAPTIVE_RECURSIVE_PHASE.md::## 1. Exact local phase theorem","research/D290_ADAPTIVE_RECURSIVE_PHASE.md::## 2. Forced components and numerical constraints","research/D290_ADAPTIVE_RECURSIVE_PHASE.md::## 3. Independent all-caterpillar supplier and renewal"]
+}
+```

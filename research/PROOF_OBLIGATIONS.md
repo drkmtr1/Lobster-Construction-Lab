@@ -1710,3 +1710,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D289 compatible numerical selection
 
 **Director accepted at exact scope.** The original-leaf admission condition is removed by a universal actual pair log. Independent split indices and odd pendant release supply the declared numerical criterion, and quantified hub, moving-extreme and spine suppliers resolve specific domains. Arbitrary compatible numerical supply, remaining opposite-parity half-quota internal-sibling cases, and a complete union of reconstruction interfaces remain open. Ordinary gracefulness of the smaller quotient cannot discharge these duties. [Proof](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](../handoffs/CODEX-20261201-d289-recursive-pairing.md) · [Acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
+
+## D290 remaining joint numerical phase supply
+
+**Pending independent Director review.** Adaptive structural phase compatibility is exact and every actual caterpillar supplies compatible labels. All registered lobster originals of orders 7–10 have audited witnesses. For larger lobsters, the explicit unsupplied obligation is joint placement of occupied parity index sets with each odd-cut component's required even-weight reserves and the actual connecting and odd spectra. Exact per-component balances are necessary inventories. They do not independently produce general numerical labels. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](../handoffs/CODEX-20261201-d290-adaptive-phase.md).
