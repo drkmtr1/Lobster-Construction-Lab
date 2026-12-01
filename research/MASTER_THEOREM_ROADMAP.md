@@ -174,6 +174,8 @@ MT-03/04 gain an exact affine attachment and old-gap test. MT-08/09/10 gain new 
 
 MT-03/04/08/09/10 gain independent simultaneous bank selection and arbitrary-size constructive path and nested-star families. MT-11/12/13 gain a finite exact selector and actual reconstruction from compatible reduced cores. Adaptive P variants close the 44 D283 residual representatives, yielding the 546-chamber registered union. General residual choices, structural supply and decomposition/closure are still open. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).
 
-### D285 pending structural repeatability
+### D285 accepted structural repeatability
 
 MT-03/04/08/09/10/11/12/13 gain a finite certificate for arbitrary repetitions of independently compatible rooted packets, with independent growth and exact named reconstruction. Nine nonsingleton odd-pair types are supplied. The one-arm, singleton-core unit-pair and heterogeneous precedence obstructions separate the interface from ordinary coverage. The other 14 exhaustions are confined to the registered contexts, orders, splits and directions. General actual core supply, heterogeneous dictionaries, decomposition and initialization/closure remain open. [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](../handoffs/CODEX-20261201-d285-structural-packets.md).
+
+The Director accepted these exact scopes. D286 tests spectrum certification without hereditary edge order. [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).

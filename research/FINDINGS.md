@@ -4499,15 +4499,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D285 repeatable structural packets and finite compatibility certificates
 
-**Pending Director C01/S04.** Coherent local and pair affine equations plus acyclic common-gap comparisons suffice for any finite compatible packet list. Three copies certify arbitrary homogeneous repetition, and ordered pair/triple dictionaries admit exact heterogeneous words. Nine constructive odd-pair types repeat at three nonsingleton actual path hosts with independent terminal magnitudes. The registry records 13 analytical exclusions, 14 joint restricted exhaustions and zero incomplete cases. All 27 copy-count records and 216 actual labelings were independently audited. [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Dispositions](../evidence/validation/D285_STRUCTURAL_PACKETS/release-003/science-001/DISPOSITIONS.json).
+**Director accepted.** Coherent local and pair affine equations plus acyclic common-gap comparisons suffice for any finite compatible packet list. Three copies certify arbitrary homogeneous repetition, and ordered pair/triple dictionaries admit exact heterogeneous words. Nine constructive odd-pair types repeat at three nonsingleton actual path hosts with independent terminal magnitudes. The registry records 13 analytical exclusions, 14 joint restricted exhaustions and zero incomplete cases. All 27 copy-count records and 216 actual labelings were independently audited. [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Dispositions](../evidence/validation/D285_STRUCTURAL_PACKETS/release-003/science-001/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D285"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D285 repeatable structural packets and finite compatibility certificates","evidence/validation/D285_STRUCTURAL_PACKETS/release-003/science-001/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D285 repeatable structural packets and finite compatibility certificates","evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md","evidence/validation/D285_STRUCTURAL_PACKETS/release-003/science-001/DISPOSITIONS.json"],
   "navigation":["handoffs/CODEX-20261201-d285-structural-packets.md","evidence/validation/D285_STRUCTURAL_PACKETS/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D285-REPEATABLE-STRUCTURAL-PACKETS",

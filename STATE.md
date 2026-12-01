@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Director C01/S04 review of D285 repeatable structural packets and finite compatibility certificates.
+**Current objective:** D286 nonhereditary rank programs and exact arithmetic spectrum certificates.
 
 ## Checkpoints and authority
 
@@ -46,7 +46,7 @@
 ## Exact mathematical state
 
 - **Director-accepted D284 at 5a81ebc4cb7e1d6989ea118c606afbd795c01076:** exact local bank and pairwise precedence criterion, zero-residual limitations, and arbitrary-size constructive path and nested-star domains. P cores supply all 44 residual representatives and 150 named cases. Together with D283, this closes the registered union of 546 named magnitude chambers. [Proof](research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](handoffs/CODEX-20261201-d284-dormant-banks.md).
-- **D285 pending Director review:** whole-packet affine compatibility, three-copy repeatability and typed dictionaries. Nine constructive repeat types, 13 analytical exclusions, 14 jointly exhausted registered predicates and no incomplete cases. The exclusions concern the specified coherent repeat architecture. [Proof](research/D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](handoffs/CODEX-20261201-d285-structural-packets.md) · [Release and reviews](evidence/validation/D285_STRUCTURAL_PACKETS/REVIEWS_AND_ACCOUNTING.md).
+- **Director-accepted D285 at 31dcf6d71dc8835786e15fea1317984fb6514813:** whole-packet affine compatibility, three-copy repeatability and typed dictionaries. Nine constructive repeat types, 13 analytical exclusions, 14 jointly exhausted registered predicates and no incomplete cases. The exclusions concern the specified coherent repeat architecture. [Proof](research/D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Acceptance and D286 authority](evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md) · [Release and reviews](evidence/validation/D285_STRUCTURAL_PACKETS/REVIEWS_AND_ACCOUNTING.md).
 
 - **Director-accepted D283 at 66bfee04dd644e65d3a2808b2848735a94052a0a:** exact affine structural attachment and prefix signatures, zero-width retraction, independent extreme and selected nonextreme supply, and coupled renewed spine extension. The fixed-menu result is 115 supplied and 44 jointly exhausted representative chambers, transferring to 396 supplied and 150 restricted named chambers. [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).
 
@@ -83,4 +83,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director C01/S04 review of D285.** [Handoff](handoffs/CODEX-20261201-d285-structural-packets.md).
+**D286 nonhereditary rank programs and exact arithmetic spectrum certificates.** [Acceptance and authority](evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).

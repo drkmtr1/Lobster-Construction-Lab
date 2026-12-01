@@ -1583,3 +1583,7 @@ D284 is accepted in its exact scopes. D285 develops independently repeatable str
 ## D285 closes the fixed core packet registry at exact scope
 
 Prove the finite compatibility criterion before discovery. Deduct 13 analytical and nine constructive keys. Use independent exact traversals for the 14 residual predicates, preserving fixed local orders in each candidate pair and using only the induced triple comparison check. The released residual exhausts jointly. Preserve two fixed-readiness failures and their separate reviewed corrections, no rerun. This establishes a quantified repetition mechanism and scoped obstructions. Arbitrary compatible cores and dictionaries remain unsupplied. Return D285 pending Director C01/S04. [Registration](../evidence/validation/D285_STRUCTURAL_PACKETS/REGISTRATION.md) · [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md).
+
+## Director accepts D285 and Owner forwards D286
+
+Accept the exact D285 scopes and preserve the historical hereditary exclusions. D286 develops order-independent spectrum certificates for supplied rank programs with independent affine widths. The only conditional discovery targets are the registered singleton-core EE, EO and OO programs. Keep v27, adopted revision 2 and reliability v17. [Acceptance and authority](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
