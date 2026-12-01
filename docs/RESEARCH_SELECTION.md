@@ -95,7 +95,7 @@ Repair reserves are not three additional scientific reruns. Preserve original by
 - **After a scoped acceptance:** reassess whether a general support/coverage reduction or exact alternate construction has the strongest bridge to R minus accepted coverage. Do not select another sparse family without that bridge.
 - **C02:** KEEP v25. The roadmap implements existing dependency-first and reassessment duties; it changes no protected requirement, research priority or Project setting.
 
-The Director's D272 acceptance resolves this historical example. Active v26 adds the live-source decision gate. D275 is accepted at exact scope. Owner-forwarded D276 targets adaptive four-pair magnitude supply. Evaluate both exact ordinary bypasses for MT-06 and compatible deletion/return for MT-07. D275's defect-packet route needs independent actual magnitude supply and legal side grouping. [D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) · [Active v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [D275 handoff](../handoffs/CODEX-20261130-d275-mixed-packets.md)
+The Director's D272 acceptance resolves this historical example. Active v26 adds the live-source decision gate. D276 now awaits C01/S04 after complete four-type magnitude coverage through exact compatible operands. Assess remaining side groupings and ordinary or compatible bypasses for MT-06/07 separately from the supplied packet domains. [D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) · [Active v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [D276 handoff](../handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md)
 
 ## 6. What to report to the Owner
 

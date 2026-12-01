@@ -1,0 +1,80 @@
+{
+  "schema": "lcl.d276.archive-audit.v1",
+  "status": "PASS",
+  "counts": {
+    "reads": 607,
+    "input_bytes": 5140566,
+    "source_bindings": 99,
+    "frozen_physical_groups": 217,
+    "frozen_ordered_placements": 6630,
+    "frozen_graph_digests": 13260,
+    "frozen_absent_ordered_tuples": 926,
+    "checked_seals": 484,
+    "replacement_identities": 896,
+    "ordinary_carries": 8614,
+    "named_allocations": 448,
+    "original_differences": 31116,
+    "folded_differences": 31116,
+    "positive_certificates": 224,
+    "reflected_rows": 4582,
+    "final_rows": 8838,
+    "actual_marks": 640,
+    "required_marks": 632,
+    "actual_cut_instances": 876,
+    "alternate:11,14,14,22": 1,
+    "alternate:11,22,23,23": 1,
+    "alternate:12,12,13,24": 1,
+    "alternate:11,14,22,23": 2,
+    "retained_D275_certificates": 15,
+    "marked_route_excluded_ordered": 64
+  },
+  "physical_statuses": {
+    "CONSTRUCTIVE_SUPPLIED": 143,
+    "DISCOVERED_SUPPLIED": 70,
+    "MARKED_ROUTE_EXCLUDED": 4
+  },
+  "ordered_statuses": {
+    "NOT_VISITED_PHYSICAL_SUPPLIED": 6311,
+    "CONSTRUCTIVE_WITNESS": 143,
+    "POSITIVE": 70,
+    "PRIMARY_EXHAUSTED": 42,
+    "ABSENT_JOINT_CUT": 64
+  },
+  "excluded": {
+    "11,14,14,22": 8,
+    "11,14,22,23": 16,
+    "11,22,23,23": 8,
+    "12,12,13,24": 32
+  },
+  "nodes": {
+    "primary": 24320,
+    "corroboration": 0
+  },
+  "visits": {
+    "primary": 112,
+    "corroboration": 0
+  },
+  "science_receipt_sha256": "075833423505a419a8e2cf4bd1398b6e0a2b1cd820f977a5459e695bad3dcfad",
+  "freeze_sha256": [
+    "c62d56b53cde70e3d29dba7be927179cfb394c1902e410506c5b0f364a47e567",
+    "1861a53e3ce205a7a9b8488304a941de4c11c79537adbcd3d6f74fb7a85ee00f"
+  ],
+  "frozen_originals_sha256": "151aec244370141ca26f63ff7962f218d56e7779e574856408955d6a79d0ed0a",
+  "lifetime": {
+    "first_preparation": {
+      "foreground_seconds": 3.3183068,
+      "children_CPU_seconds": 2.75
+    },
+    "repair_preparation": {
+      "foreground_seconds": 3.2086223,
+      "children_CPU_seconds": 2.75
+    },
+    "science": {
+      "foreground_seconds": 3.5530945,
+      "children_CPU_seconds": 1.53125
+    }
+  },
+  "process_cpu_seconds": 1.6875,
+  "elapsed_wall_seconds": 1.6973334000213072,
+  "objective": "Independent archived arithmetic, no project checker or solver invoked"
+}

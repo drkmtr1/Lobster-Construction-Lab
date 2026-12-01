@@ -93,6 +93,7 @@ Let **C** be the union of exact domains of applicable **accepted** results, afte
 | D273 — accepted | Exact odd-width shared-row consumer, A/B pinned rays and fixed-placement collision restrictions. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md). | General marked donor supply or D267 returning compatibility. |
 | D274 — accepted | Abstract four-singleton correction, exact simultaneous consumer, conditional manufacture of midpoint pins, and two ordinary h=10 role-vector rays. [Proof](D274_JOINT_ROW_PARITY.md). | Simultaneous feasibility from parity alone, uniform low-cost seed/bridge supply, or a compatible return. |
 | D275 — accepted | Independent mixed returning packets under the canonical parity and dense or exact sparse budgets. Four sparse physical types admit individual variation of either endpoint of one pair. Independently supplied packet logs can clear actual parity defects and reconstruct via the odd remainder. [Proof](D275_MIXED_RETURNING_PACKETS.md). | Arbitrary sparse mixed packet magnitudes, a universally available deletion grouping, or compatible supply of general mixed kernels. |
+| D276 — pending | All positive magnitudes in the four selected mixed parity types have adaptive named S2 return. 213 normalized words use joint marks and four use exact alternate growth. An exact grouping criterion for the independently supplied menu gives named parity-defect deletion without D275's sparse magnitude restrictions. [Proof](D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md). | Universal two-even packets, even flanks, every physical side grouping, general mixed kernels or arbitrary lobster shapes. |
 
 ### The precise D272 qualification
 
@@ -108,7 +109,7 @@ The remaining questions include inadequate support budgets, crowded sparse roles
 
 ## 4. The critical decision after a result is solved
 
-D275 is accepted within its independent dense and sparse packet scopes. D276 seeks adaptive physical mixed-packet magnitude coverage, including simultaneous capped growth across several actual pairs, for MT-03/04/06/07. [D275 acceptance](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md)
+D276 awaits C01/S04 with complete adaptive magnitude supply for the four mixed types. MT-03/04 gain independent exact returning operands. MT-06/07 gain the physical odd-remainder route under the exact available-packet grouping and side conditions. Remaining registered and general structural obligations require separate supply or bypass. [D275 acceptance](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [D276 handoff](../handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md) · [Live STATE](../STATE.md)
 
 | Reviewed outcome | Effect on the roadmap | Next decision |
 |---|---|---|
