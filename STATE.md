@@ -2,7 +2,7 @@
 
 **Updated:** November 30, 2026, Pacific/Honolulu.
 
-**Current objective:** Director C01/S04 review of D280 signed-rounding transport and sparse defect reconstruction.
+**Current objective:** D281 global sibling-kernel compression and rank-preserving leaf-block inflation.
 
 ## Checkpoints and authority
 
@@ -39,6 +39,7 @@
 - **Latest accepted D277:** `7235f260c92422e66598cb50c06d21b172d7fbfe`. [Director acceptance](evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md). All registered h≥10 with odd interiors and odd left flank have compatible arbitrary positive right exterior. Exact five-vector defect grouping extends into this remainder. All ten g5 bases are symbolic. [Proof](research/D277_PARITY_FLEXIBLE_EXTERIOR.md) · [Audit](evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/ARCHIVE_AUDIT.json) · [Handoff](handoffs/CODEX-20261130-d277-parity-flexible-exterior.md).
 - **Latest accepted D278:** `68c1d0d2b98cd6417eb99d25c5a6c0ed16150cf8`. [Director acceptance](evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md). Exact unit-high two-even cap cones and clipped moment; 140/153 standard and 93/95 alternate magnitude words supplied. Fifteen residual physical arms retain exact scope. Reconstruction requires the actual selected compatible core/log. [Proof](research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md) · [Audit](evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/ARCHIVE_AUDIT.json) · [Handoff](handoffs/CODEX-20261130-d278-terminal-defect-absorption.md).
 - **Latest accepted D279:** `b9207a5e88016271b49551fcf62d06d2a6ab82ec`, with separate acceptance `959d157689eccf33beca70836533f92d1d8dc923`. Exact skew insertion and transport, componentwise budgets, selected odd-fresh continuation and restricted source predicates. [Acceptance](evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md).
+- **Latest accepted D280:** `d65f48c8e433d3f1c7e153a11d46f6b9df7773e4`. [Separate acceptance](evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md). Exact bounded rounding, mover supply, direct-leaf and restricted scopes.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
@@ -74,4 +75,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Director C01/S04 review of D280.** D280 remains pending at the exact signed-carry, wider-cap, direct-leaf and bounded-science scopes. [Proof](research/D280_SIGNED_ROUNDING_TRANSPORT.md) · [Handoff](handoffs/CODEX-20261130-d280-signed-rounding.md) · [Independent archive audit](evidence/validation/D280_SIGNED_ROUNDING/ARCHIVE_AUDIT.json). No successor authorized.
+**D281 global sibling-kernel compression and rank-preserving leaf-block inflation.** [Acceptance and authority](evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md).

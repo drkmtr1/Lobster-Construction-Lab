@@ -105,6 +105,6 @@ Lead with what changed mathematically and its exact domain. A useful explanation
 
 For maintenance, state that the work improves navigation/continuity and does not add a theorem. Include the complete permissible follow-on prompt in the same response, or identify the specific active-task, authority, safety, recovery or material-source exception. Do not require an extra Owner turn simply to draft an otherwise permissible prompt.
 
-### D280 pending closeout
+### D280 accepted closeout
 
-Reassess the exact signed-carry, independent completion and growth domains separately. The all-zero and sole-positive original theorem and wider zero caps advance MT-09 even though the exact total-seven returning slice is exhausted. Preserve the restricted census, actual named side conditions, selected unbounded growth and remaining renewal/source gaps. The sole next action remains Director C01/S04. [D280 handoff](../handoffs/CODEX-20261130-d280-signed-rounding.md).
+Reassess the exact signed-carry, independent completion and growth domains separately. The all-zero and sole-positive original theorem and wider zero caps advance MT-09 even though the exact total-seven returning slice is exhausted. Preserve the restricted census, actual named side conditions, selected unbounded growth and remaining renewal/source gaps. The separate [D280 acceptance](../evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md) records the exact disposition and forwarded D281 task. [D280 handoff](../handoffs/CODEX-20261130-d280-signed-rounding.md).

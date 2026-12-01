@@ -1543,3 +1543,7 @@ D279 is accepted within its exact indexed, conditional and restricted source sco
 ## D280 signed transport, physical direct leaves and creation-time admission
 
 Use exact signed endpoint perturbations and independent vacancy solution rather than a mandatory large skew reservoir. The literal one-row mover, wider direct-leaf swaps and the independently audited odd-return cone carry the result beyond a finite table. Preserve both native admission failures before the detached creation repair. The qualified science release used the exact remaining registry once. Return with D280 pending and exact nonrenewal and source limitations. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Reviews](../evidence/validation/D280_SIGNED_ROUNDING/REVIEWS_AND_ACCOUNTING.md).
+
+## Director accepts D280 and Owner forwards D281
+
+The Director accepts D280's exact indexed, independent-supplier and restricted domains, including the exercised detached creation-time containment path. D281 studies actual sibling-kernel compression, exact integer-kernel restoration and compositional compatibility. [Acceptance and authority](../evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md).

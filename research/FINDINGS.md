@@ -4350,14 +4350,14 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D280 signed-rounding carry and sparse defect reconstruction
 
-**Pending Director C01/S04.** Exact bounded carry and two-palette completion, a one-row returning surgery under a weight-zero mover condition, odd-fresh unbounded growth cones, and wider direct-leaf caps preserve actual parents and terminal indices. All-zero and sole-positive profiles have independent ordinary suppliers. Of 176 keys, 100 fail analytical admission, two have literal supply, 42 have audited scientific certificates and 32 are jointly exhausted. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Independent audit](../evidence/validation/D280_SIGNED_ROUNDING/ARCHIVE_AUDIT.json).
+**Director accepted.** Exact bounded carry and two-palette completion, a one-row returning surgery under a weight-zero mover condition, odd-fresh unbounded growth cones, and wider direct-leaf caps preserve actual parents and terminal indices. All-zero and sole-positive profiles have independent ordinary suppliers. Of 176 keys, 100 fail analytical admission, two have literal supply, 42 have audited scientific certificates and 32 are jointly exhausted. [Proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Independent audit](../evidence/validation/D280_SIGNED_ROUNDING/ARCHIVE_AUDIT.json).
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D280"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D280 signed-rounding carry and sparse defect reconstruction"],
+  "disposition":["research/FINDINGS.md::## D280 signed-rounding carry and sparse defect reconstruction","evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261130-d280-signed-rounding.md","evidence/validation/D280_SIGNED_ROUNDING/ARCHIVE_AUDIT.json"],
   "supersedes":[],
   "id":"K-D280-SIGNED-CARRY-DEFECT-SUPPLY",
