@@ -4619,15 +4619,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D289 universal recursive reduction and split indices
 
-**Pending independent Director review.** Every actual lobster has a legal recursive log with smaller lobster quotient. Independent parity index alphabets give an exact conditional lift, with finite actual odd-pendant allocation and same-parity component realignment. An exact common-quotient obstruction on the declared `[[2p,2q,0]]` log survives full eligible release, while split supply works for same-parity half-quotas. Unit-arm/direct hub stars, even-direct spine sweeps, moving-extreme words and dilation have independently supplied unbounded domains. All three scientific predicates are supplied by fixed hand operands. [Proof](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Dispositions](../evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json).
+**Director accepted at exact scope.** Every actual lobster has a legal recursive log with smaller lobster quotient. Independent parity index alphabets give an exact conditional lift, with finite actual odd-pendant allocation and same-parity component realignment. An exact common-quotient obstruction on the declared `[[2p,2q,0]]` log survives full eligible release, while split supply works for same-parity half-quotas. Unit-arm/direct hub stars, even-direct spine sweeps, moving-extreme words and dilation have independently supplied unbounded domains. All three scientific predicates are supplied by fixed hand operands. [Proof](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Dispositions](../evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D289"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D289 universal recursive reduction and split indices","evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D289 universal recursive reduction and split indices","evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json","evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d289-recursive-pairing.md","evidence/validation/D289_RECURSIVE_PAIRING/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D289-RECURSIVE-SPLIT-INDEX-RECONSTRUCTION",

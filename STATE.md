@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D289 universal recursive pairing and split-index reconstruction. Proof and fixed verification are pending independent Director review.
+**Current objective:** D290 adaptive recursive phase compatibility and independent numerical supply.
 
 ## Checkpoints and authority
 
@@ -50,7 +50,7 @@
 - **Director-accepted D286 at 7b6333621bc4955a1821ae04bbc6fb18badc0acd:** exact finite spectrum certification for supplied rank programs with arbitrary words and independent affine magnitudes. EE, EO and OO at the singleton core are analytically excluded for a fixed homogeneous rank program. Four supplied controls passed all 2,508 arithmetic systems. No scientific release. [Proof](research/D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Acceptance and D287 authority](evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261201-d286-rank-programs.md).
 - **Director-accepted D287 at 2090b41341d1735c01946ca9e4cb230098d41f81:** finite arithmetic certificates for regular actual spine words and an exact structural inclusion test. Alternate initial B followed by arbitrary A has a supplied grammar. The registered all-word predicate and the stronger literal B fixed-class repetition are analytically excluded. No scientific release. [Proof](research/D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Acceptance and D288 authority](evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
 - **Director-accepted D288 at a4f8f44378631383f38465b5ca5b2a3fcf8540cd:** exact paired reduction and free-mate allocation, odd dilation and independently supplied genuine-only sweeps. A quotient-star family disproves universal paired-caterpillar supply, while the exact hub cycle tests supply the admitted star cases. Fixed qualifications and named audits passed. No scientific release, repair or rerun. D287 acceptance is separately published at `67d50e0c8e70aee073e61eedbc6d2efb00286d2b`. [Proof](research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance and D289 authority](evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
-- **Pending D289:** universal actual recursive contraction, exact split-index and pendant-release restoration, an unbounded common-index obstruction and split supplier, and fixed certificates for P1–P3. One isolated fixed repair passed after a token-order erratum in D288. No scientific release or rerun. D288 acceptance was separately published at `2f445cf6bb6112942f44ee4f8e84a44925d9e0a0`. [Proof](research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](handoffs/CODEX-20261201-d289-recursive-pairing.md).
+- **Director-accepted D289 at 1b3c21ffdf12de130827a6c23fd72e835fb76fa9:** universal actual recursive contraction, exact split-index and pendant-release restoration, an unbounded common-index obstruction and split supplier, and fixed certificates for P1–P3. One isolated fixed repair passed after a token-order erratum in D288. No scientific release or rerun. D288 acceptance was separately published at `2f445cf6bb6112942f44ee4f8e84a44925d9e0a0`. [Proof](research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](handoffs/CODEX-20261201-d289-recursive-pairing.md) · [Acceptance and D290 authority](evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
 
 - **Director-accepted D283 at 66bfee04dd644e65d3a2808b2848735a94052a0a:** exact affine structural attachment and prefix signatures, zero-width retraction, independent extreme and selected nonextreme supply, and coupled renewed spine extension. The fixed-menu result is 115 supplied and 44 jointly exhausted representative chambers, transferring to 396 supplied and 150 restricted named chambers. [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).
 
@@ -87,4 +87,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D289.** [Scoped handoff](handoffs/CODEX-20261201-d289-recursive-pairing.md).
+**D290 adaptive recursive phase compatibility and independent numerical supply.** [Acceptance and authority](evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).

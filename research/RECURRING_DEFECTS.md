@@ -104,3 +104,5 @@ The independent archive reader also rejected an actual connector after testing w
 ## D289 retained D288 token-order correction
 
 Release 001 failed after native admission when a copied prior expectation reversed token order and actual host order. For D288's archived strict witness the fixed outputs are (2,2). Swapped outputs are (3,1) in token order 1,3, giving actual named weights (3,5). Physical sibling-host order gives (1,3). The accepted D288 witness and archived source bytes remain intact, with this erratum to its ordering sentence. The corrected fixed operand explicitly binds token, host and raw difference, retains prior helper, syntax, guard, alias, JSON and receipt regressions, and passed fresh admission and independent archive audit. [Repair and reproduction](../evidence/validation/D289_RECURSIVE_PAIRING/REPAIR_001.md).
+
+The Director accepted the exact token-order erratum and repair at D289 closeout. [Acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).

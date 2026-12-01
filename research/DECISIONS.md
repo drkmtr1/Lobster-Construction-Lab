@@ -1623,3 +1623,7 @@ D288 is accepted within its exact scopes. The universal paired-caterpillar suppl
 D288's original-leaf predicate and shared-index odd completion are separable limitations. Use rooted recursive peeling for unconditional actual structural contraction, then exact parity-lane reconstruction and controlled pendant release. Three hand constructions discharge the only registered scientific existence predicates. Qualify only known fixed operands and preserve the residual universal numerical question. [Registration](../evidence/validation/D289_RECURSIVE_PAIRING/REGISTRATION.md).
 
 The three exact registered existence predicates were discharged by known hand operands before scientific admission. Use the symbolic common-quotient obstruction and adaptive split supplier rather than a larger census. One fixed token-order defect was preserved and independently repaired. [Dispositions](../evidence/validation/D289_RECURSIVE_PAIRING/DISPOSITIONS.json) · [Repair](../evidence/validation/D289_RECURSIVE_PAIRING/REPAIR_001.md).
+
+## D289 Director acceptance and D290 authority
+
+D289 is accepted at exact scope. The D288 token-order erratum, reviewed fixed repair, and independent P1–P3 certificates are accepted. Numerical compatibility remains open. Only D290 is authorized; v28 remains proposed. [Director disposition](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
