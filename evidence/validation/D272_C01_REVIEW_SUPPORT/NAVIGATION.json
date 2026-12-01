@@ -1,0 +1,57 @@
+{
+  "action": "Director review of D272",
+  "base": "4bc268a75a8e4aa6b0cd4916ae5353e3c3061a23",
+  "documentation": {
+    "handoffs/CODEX-20261130-d272-c01-review-support.md": {
+      "bytes": 3705,
+      "sha256": "fd9fb924a62750f4a059fa351429dd850be0854cb9d7aed9365e923a44b37efd"
+    },
+    "research/D272_DIRECTOR_REVIEW_SUPPORT.md": {
+      "bytes": 26886,
+      "sha256": "cf58e8009576d9b8e96332b2ea48b2d24568c14cb6e5defd5a77f15d40766cb7"
+    }
+  },
+  "navigation": {
+    "catalog": {
+      "D272_dispositions": {
+        "K-D272-COMPATIBLE-SPARSE-ENDPOINTS": "pending",
+        "K-D272-SEPARATED-SPARSE-SUPPLY": "pending"
+      },
+      "sha256_lf": "e29a6a6a536f74af8500c55d56a5f36121f82e8f808fdbd63c7ac128ff817ceb",
+      "unchanged_bound_paths": 128
+    },
+    "index": {
+      "base_paths": 594,
+      "final_paths": 596,
+      "regenerated": [
+        "handoffs/CODEX-20261130-d272-c01-review-support.md",
+        "research/D272_DIRECTOR_REVIEW_SUPPORT.md"
+      ],
+      "sha256_lf": "1cc24ad698284dc1f2813a9258bbc634294c310f33b87dbdb7143a4479858edc"
+    },
+    "limit": "The full CLI scans 594 predecessor indexed files. The 200-file packet limit rules out a full rescan. This is a scoped exact refresh and continuity check. Corpus names were inventoried without reading old source payloads.",
+    "local_links_checked": 51,
+    "method": "Verify the canonical predecessor digests against the published roadmap full-check receipt. Reconcile complete path inventory and Git's exact changed set. Use the existing builder for the two new indexed files and check ranges, identity and byte-exact canonical JSON. Unchanged paths and generator follow by continuity. No change intersects the catalog registers, legacy map or bound source paths. Its source-derived bytes are unchanged and canonical serialization was checked.",
+    "state_lf_bytes": 16736
+  },
+  "review_accounting": {
+    "documentation_correction_reserves_unused": 3,
+    "executed": "read-only scientific review, Git custody and documentation navigation",
+    "final_navigation_recheck_cpu_seconds": 0.109375,
+    "final_navigation_recheck_elapsed_seconds": 0.278145,
+    "independence": "one mathematical reviewer and one evidence/implementation reviewer, both read-only",
+    "initial_reserve": {
+      "elapsed_minutes": 60,
+      "new_documentation_mib": 40,
+      "process_cpu_seconds": 180
+    },
+    "navigation_elapsed_seconds": 1.358242,
+    "navigation_process_cpu_seconds": 0.5625,
+    "no_scientific_cases_orders_nodes_states_workers_reruns": true,
+    "read_bound": "evidence reviewer opened 66 source/evidence/runtime payloads. The remaining scoped reviewer/coordinator reads are conservatively reserved within 74 additional files, for an upper bound of 140. Forwarded literature excerpts and runtime samples are included or separately bounded in that reserve. Git path inventories did not open source payloads.",
+    "scope_limit": "Short sequential commands were observed and covered by the initial reserve. Exact aggregate process CPU was not separately measured. No discovery, replay, new fixed/native fixture or scientific code/checker change."
+  },
+  "scientific_checkpoint": "4093cc7164fcd80c61c2e8fbdb2a6569b4de28eb",
+  "status": "D272 pending Director disposition",
+  "task": "D272 C01 review support"
+}

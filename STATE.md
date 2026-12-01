@@ -32,7 +32,7 @@
 - **Latest accepted:** D270 at `c6c65d84e35243ceb5edc8c135f97c0905d7686c`. [Director acceptance](evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d270-reflected-allocation.md).
 - **Latest accepted:** D271 at `9db93dd7132082fd4ae3cca748e59026c0bf037a`. [Acceptance and authority](evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md) · [Handoff](handoffs/CODEX-20261130-d271-parity-shells.md).
 - **Pending:** D272 proves actual registered sparse supply at support quota 57+2Q in its separated count domain, including all parity patterns under its selector. Compatible sparse core/cap subdomains preserve D267 carries under their independent hypotheses. [Proof](research/D272_SUPPORT_SEPARATED_ALLOCATION.md) · [Handoff](handoffs/CODEX-20261130-d272-support-separated.md).
-- **Authority:** D272 closed for Director review. No policy/settings changes or successor authority.
+- **Authority:** D272 closed for Director review. [C01 review support](research/D272_DIRECTOR_REVIEW_SUPPORT.md). No policy/settings changes or successor authority.
 - **Protected refs:** baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`. MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. [Provenance](references/PROVENANCE.json)
 
 ## Exact mathematical state
