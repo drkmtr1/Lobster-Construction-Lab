@@ -128,3 +128,7 @@ C01/S04 accepted the exact dormant-bank gluing theorem, its unbounded constructi
 ### D285 accepted closeout
 
 C01/S04 accepted the whole-packet affine theorem, three-copy criterion, typed dictionary scope, nine constructive types and exact exclusions. The Owner forwarded D286 to test finite arithmetic spectrum certificates without hereditary edge order. The finite certificate does not supply every compatible core or a universal decomposition. [Proof](../research/D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](../handoffs/CODEX-20261201-d285-structural-packets.md) · [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
+
+### D286 pending closeout
+
+Review separately the exact marked-copy certificate, integer bound, supplied unbounded domains and two-branch singleton-core obstruction. All three registered discriminators are resolved analytically, so only fixed validation ran. Arbitrary actual template and core selection remain open. D286 returns independently for C01/S04, with no successor selected. [Proof](../research/D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md).

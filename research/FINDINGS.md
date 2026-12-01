@@ -4526,3 +4526,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D285_STRUCTURAL_PACKET_REPEATABILITY.md::## 1. Whole-packet compatibility","research/D285_STRUCTURAL_PACKET_REPEATABILITY.md::## 2. Three-copy certificate and typed dictionaries","research/D285_STRUCTURAL_PACKET_REPEATABILITY.md::## 3. A repeatable two-odd-arm program"]
 }
 ```
+
+## D286 nonhereditary rank programs and exact arithmetic spectrum certificates
+
+**Pending independent Director C01/S04.** Two marked copies and exact segment sums yield finitely many two-row integer collision predicates for arbitrary finite words and independent magnitudes. The explicit signed-minor bound decides every branch. Actual supplied cases include singleton-core fixed-common-quota pairs, nonsingleton odd pairs with independent growth and heterogeneous direct-leaf dictionaries. Fixed-word edge orders are magnitude-invariant under universality but can vary when the word changes. The three registered singleton-core independent parity chambers close analytically at a fixed homogeneous program. No scientific release. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Fixed audit](../evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D286"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D286 nonhereditary rank programs and exact arithmetic spectrum certificates","evidence/validation/D286_RANK_PROGRAMS/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d286-rank-programs.md","evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D286-NONHEREDITARY-RANK-PROGRAMS",
+  "kind":"reconstruction",
+  "title":"Exact arithmetic certificates for nonhereditary rank programs",
+  "aliases":["marked-copy collision","segment sums","signed-minor bound","nonhereditary difference order"],
+  "mechanism":"Test disjoint actual affine difference intervals by enumerating at most two marked copies and integral segment counts and magnitude sums.",
+  "input":"An independently supplied actual core and a finite rank-program dictionary with positive affine leaf slots.",
+  "topology":"Fixed singleton-width core order, fresh rooted components with exact one-core attachment and no interpacket edges.",
+  "domain":"All finite words and independent nonnegative integer parameters of a verified supplied class program.",
+  "ports":"Actual named core attachment vertices and their signed gap-local class lists.",
+  "resources":"Exact vertex and difference palettes, actual named incidences and all integer collision branches.",
+  "output":"An exact certificate or realizable collision, and named reconstruction for every admitted finite word in certified programs.",
+  "exclusion":"The singleton-core homogeneous EE, EO and OO independent chambers fail one fixed program. Adaptive programs and general core and decomposition supply remain open.",
+  "dependencies":["K-D285-REPEATABLE-STRUCTURAL-PACKETS","K-D282-WEIGHTED-BLOCK-RECONSTRUCTION"],
+  "primary":["research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 1. Actual rank programs and spectrum equivalence","research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 2. Finite marked-copy arithmetic","research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 3. Pure integer decision and checked shortcuts"]
+}
+```

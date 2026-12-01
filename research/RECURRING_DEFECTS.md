@@ -90,3 +90,7 @@ Release-001 stopped before native creation when tuple-valued engine envelopes se
 ## D285 audit role order and receipt helper binding
 
 Release 001 failed fixed independent verification on an incorrectly transcribed `(root, leaf, center)` rank tuple. Release 002 passed the three native fixed lifecycle branches, then failed qualification sealing on a nonexistent receipt test helper. Preserve the exact bytes and sites. The two reproduced, narrowly corrected paths pass at the release-003 freeze, including malformed and same-size altered receipts. An independent read-only archive audit also found that logical freeze path aliases must be resolved before opening source files. Its corrected audit passed without changing production source or replaying science. [Rank repair](../evidence/validation/D285_STRUCTURAL_PACKETS/REPAIR_001.md) · [Receipt repair](../evidence/validation/D285_STRUCTURAL_PACKETS/REPAIR_002.md) · [Review](../evidence/validation/D285_STRUCTURAL_PACKETS/REVIEWS_AND_ACCOUNTING.md).
+
+### D286 inherited checks
+
+The fixed-only D286 execution recomputed the original tuple, checked the missing and live receipt helpers, resolved the bound path alias and compared tuple/list JSON identity. Its controller rejected both malformed and same-length changed payloads. Stale admission and controlled interruption remained unpromoted. [Executed controls](../evidence/validation/D286_RANK_PROGRAMS/fixed-release-001/fixed-001/DEFECT_CONTROLS.json) · [Native qualification](../evidence/validation/D286_RANK_PROGRAMS/fixed-release-001/QUALIFIED.json).

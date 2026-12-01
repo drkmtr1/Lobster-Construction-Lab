@@ -6726,6 +6726,62 @@
       "title": "Repeatable structural packets with finite compatibility certificates",
       "topology": "Finite rooted fresh components each attached once to the core. Odd-pair constructive supply at three admitted nonsingleton path contexts."
     },
+    "K-D286-NONHEREDITARY-RANK-PROGRAMS": {
+      "aliases": [
+        "marked-copy collision",
+        "segment sums",
+        "signed-minor bound",
+        "nonhereditary difference order"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D285-REPEATABLE-STRUCTURAL-PACKETS",
+        "K-D282-WEIGHTED-BLOCK-RECONSTRUCTION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D286 nonhereditary rank programs and exact arithmetic spectrum certificates",
+        "evidence/validation/D286_RANK_PROGRAMS/DISPOSITIONS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:4530",
+        "evidence/validation/D286_RANK_PROGRAMS/DISPOSITIONS.json"
+      ],
+      "domain": "All finite words and independent nonnegative integer parameters of a verified supplied class program.",
+      "exclusion": "The singleton-core homogeneous EE, EO and OO independent chambers fail one fixed program. Adaptive programs and general core and decomposition supply remain open.",
+      "id": "K-D286-NONHEREDITARY-RANK-PROGRAMS",
+      "input": "An independently supplied actual core and a finite rank-program dictionary with positive affine leaf slots.",
+      "investigations": [
+        "D286"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Test disjoint actual affine difference intervals by enumerating at most two marked copies and integral segment counts and magnitude sums.",
+      "navigation": [
+        "handoffs/CODEX-20261201-d286-rank-programs.md",
+        "evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261201-d286-rank-programs.md",
+        "evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md"
+      ],
+      "origin": "research/FINDINGS.md:4534",
+      "output": "An exact certificate or realizable collision, and named reconstruction for every admitted finite word in certified programs.",
+      "ports": "Actual named core attachment vertices and their signed gap-local class lists.",
+      "primary": [
+        "research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 1. Actual rank programs and spectrum equivalence",
+        "research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 2. Finite marked-copy arithmetic",
+        "research/D286_NONHEREDITARY_RANK_PROGRAMS.md::## 3. Pure integer decision and checked shortcuts"
+      ],
+      "primary_locators": [
+        "research/D286_NONHEREDITARY_RANK_PROGRAMS.md:5",
+        "research/D286_NONHEREDITARY_RANK_PROGRAMS.md:19",
+        "research/D286_NONHEREDITARY_RANK_PROGRAMS.md:43"
+      ],
+      "resources": "Exact vertex and difference palettes, actual named incidences and all integer collision branches.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Exact arithmetic certificates for nonhereditary rank programs",
+      "topology": "Fixed singleton-width core order, fresh rooted components with exact one-core attachment and no interpacket edges."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -7420,6 +7476,14 @@
       "sha256_lf": "658c4d50e10215ca66689c4931550fd17db5b8f43a1223611c7eb7406ccd0b7b",
       "utf8_lf_bytes": 2164
     },
+    "evidence/validation/D286_RANK_PROGRAMS/DISPOSITIONS.json": {
+      "sha256_lf": "c4f4ad60d4c27f01682a495be798e9878d9075f2592541d7493d704c3d419c6b",
+      "utf8_lf_bytes": 602
+    },
+    "evidence/validation/D286_RANK_PROGRAMS/REVIEWS_AND_ACCOUNTING.md": {
+      "sha256_lf": "e78a72cccb936caa16d1bb213e6437cbbeefde12b3831d1cc7aaae0894313283",
+      "utf8_lf_bytes": 6168
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -7535,6 +7599,10 @@
     "handoffs/CODEX-20261201-d285-structural-packets.md": {
       "sha256_lf": "b01747bd81b6351408f0f087332f2c24373f55b79e7f9ba18bceccad76890841",
       "utf8_lf_bytes": 2811
+    },
+    "handoffs/CODEX-20261201-d286-rank-programs.md": {
+      "sha256_lf": "73d8212e70e71ca2eb1fcbf6b253347035b26d5b4ee5e27efdffc6c2db66a974",
+      "utf8_lf_bytes": 2531
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -7832,17 +7900,21 @@
       "sha256_lf": "10a3f267b5e74e2dac9e1abe1d2d69f3507a00d0bc56a068626debb70ec825f0",
       "utf8_lf_bytes": 25776
     },
+    "research/D286_NONHEREDITARY_RANK_PROGRAMS.md": {
+      "sha256_lf": "af1e0b0da6df0d91f1e5eb2b711b634e982e04e529b7eb9a3d33d6be70e0d02c",
+      "utf8_lf_bytes": 25574
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "cf0059895728150b88906e39b56444c87e41f0a6a2934560272c3106cbc6919d",
-      "utf8_lf_bytes": 361585
+      "sha256_lf": "3192e8c59de8c4ea6cbdd4d7797a8c25c51ebe3084d59429459363751bfd773e",
+      "utf8_lf_bytes": 362523
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "ec960b17051c981898fda7177c58d9355a40ca141c81a6764db09021b7027b36",
-      "utf8_lf_bytes": 185091
+      "sha256_lf": "4fbb5215d03e3c4752f47ee1b55cd567558bab00bfab962904d53384265aa974",
+      "utf8_lf_bytes": 185897
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "e6c104e5b2163eb07eec1eb0a3232d11f80b5e8fcef7cfe997d379e9259ba841",
-      "utf8_lf_bytes": 472398
+      "sha256_lf": "d8e595b0aeab44c8af010a9bb1e20101f9d52aaf0c7b5553b9cb12c8bb6731e2",
+      "utf8_lf_bytes": 475406
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -7913,8 +7985,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "7b378018d4b3f1c081f6882568019df55f05e8268a7d9a6b1433f46c9e77d00f",
-      "utf8_lf_bytes": 216259
+      "sha256_lf": "cc70e9a8acd2a0e37eb047866ad833e44706b63c69a6e304f23647e2967fbaf3",
+      "utf8_lf_bytes": 216915
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

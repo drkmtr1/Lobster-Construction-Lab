@@ -179,3 +179,7 @@ MT-03/04/08/09/10 gain independent simultaneous bank selection and arbitrary-siz
 MT-03/04/08/09/10/11/12/13 gain a finite certificate for arbitrary repetitions of independently compatible rooted packets, with independent growth and exact named reconstruction. Nine nonsingleton odd-pair types are supplied. The one-arm, singleton-core unit-pair and heterogeneous precedence obstructions separate the interface from ordinary coverage. The other 14 exhaustions are confined to the registered contexts, orders, splits and directions. General actual core supply, heterogeneous dictionaries, decomposition and initialization/closure remain open. [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](../handoffs/CODEX-20261201-d285-structural-packets.md).
 
 The Director accepted these exact scopes. D286 tests spectrum certification without hereditary edge order. [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
+
+### D286 pending nonhereditary spectrum certification
+
+MT-03/04/08/09/10/11/12/13 gain an exact finite test for actual arbitrary packet words and independent affine magnitudes without enforcing hereditary difference order. The supplied dictionaries cover unbounded count and stated independent magnitudes. The three registered fixed homogeneous singleton-core independent chambers are analytically excluded. Unrestricted adaptive programs, arbitrary core selection and actual spine decomposition remain open. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md).

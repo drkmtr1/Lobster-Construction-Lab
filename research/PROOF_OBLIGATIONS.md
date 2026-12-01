@@ -1694,3 +1694,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D285 fixed-core packet supply and general decomposition
 
 **Director accepted.** The finite comparison certificate removes arbitrary copy count as an independent verification obligation once a compatible dictionary is supplied. General actual spine-core selection, additional magnitude and parity types, heterogeneous dictionary supply and complete decomposition/closure are separate. The coherent one-arm obstruction requires another interface wherever a lone genuine arm cannot be grouped in a supplied program. The 14 bounded exhaustions do not retire ordinary supply or broader packet-layout obligations. [Proof and exact complement](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
+
+## D286 finite verification and adaptive supply gap
+
+**Pending independent Director C01/S04.** Remove unbounded word length and independent magnitude from certificate checking on supplied rank programs. General actual core selection, adaptive word and magnitude programs, wider representations, and arbitrary lobster spine decomposition remain open. All three registered singleton-core independent parity obligations are analytically excluded for one fixed homogeneous rank program. The result neither gives a general solver for suitable programs nor retires the ordinary coverage complement. [Proof and exact scope](D286_NONHEREDITARY_RANK_PROGRAMS.md).
