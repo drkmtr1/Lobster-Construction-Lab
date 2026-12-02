@@ -1683,3 +1683,7 @@ The Director accepts D294 at exact scopes and preserves its capped and unvisited
 Verify the finite exact quota description of supplied bases and constructive reservoirs. The all-choice core-only stride obstruction on four-multiple path cores closes the discovery gate. Freeze the exact six identities and execute only prespecified fixed controls under a separately bounded qualification. [Registration](../evidence/validation/D295_RESIDUE_LAYERS/REGISTRATION.md).
 
 The separate mathematical review confirmed the stronger path-core exclusion for every Q≥s and the exact zero-host tail of the uniform dilation. Preserve all six exact scientific targets unvisited. Fixed-only qualification and archive audit passed, including the new dense control and historical D294 residual-argument regression. Preserve all prior incomplete outcomes and move to Director review. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Reviews and accounting](../evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md).
+
+## D295 Director acceptance and D296 authority
+
+The Director accepts D295 at exact scopes and preserves the symbolic obstructions and unvisited cases. D296 alone is authorized. v28 is the last confirmed Owner-adopted version in the repository. The Director reports readable v29 and separately proposed v30. Adopted revision 2 and reliability v17 remain. [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).

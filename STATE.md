@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Independent Director review of the published D295 residue-layer inflation and pooled quota circulation.
+**Current objective:** D296 nonuniform affine-core reconstruction and finite-width quota languages.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D295.** The exact residue layer and pooled quota theorems, unbounded constructive suppliers and all-choice dense core-only path obstruction passed independent review and await Director disposition. Fixed qualification and independent audit passed. Six scientific predicates remain unvisited after the symbolic stop. General wider-base and alternate mixed-quota supply remain open. D294 acceptance was published separately at `8aaffb719f27555697a20f51c13f3fbf9d72bd25` and its INCOMPLETE and unvisited cases persist. [Proof](research/D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](handoffs/CODEX-20261201-d295-residue-layers.md) · [D294 acceptance](evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
+**D296 nonuniform affine-core reconstruction and finite-width quota languages.** D295 is Director-accepted at `5d4e08b6abdbb556ceafc0887bec7e41a2e13540` in its exact lift, supplier and obstruction scopes. Six UNVISITED and zero scientific releases, repairs or reruns persist. D296 alone is authorized. [D295 acceptance](evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).

@@ -1,0 +1,9 @@
+# D295 Director acceptance and D296 intake
+
+**ACCEPT D295 at `5d4e08b6abdbb556ceafc0887bec7e41a2e13540` at exact scope.** This covers supplied residue lifts, forced zero tail, integer colored regular bipartite decomposition, exact finite profiles, cycle/reservoir suppliers, double stars, uniform quotas and the declared mixed domains. Reject weighted-parity-only supply and universal dense proper core-only progression. Preserve the all-choice four-multiple path-core obstruction with quotas Q−1,1 for Q≥s, the wider-base capacity exclusion at Q=s and independent ordinary bypass.
+
+The Director directly verified six registered original/reversal identities, six fixed lifts, 46 new-leaf receipts, 37 arcs, nine tail assignments, 174 differences, 28 manifest and acceptance blobs and lengths, 14 consequential raw hashes, four protected blobs, the tag/peel and upstream pins. Native execution and the complete runtime closure were not independently replayed. Retain six UNVISITED and zero scientific releases, repairs or reruns. D294's dense INCOMPLETE and all earlier outcomes persist.
+
+Local intake matched all 28 manifested byte lengths, SHA-256 values and Git blobs, previous manifest, separate acceptance ancestry, four protected blobs, live canonical and read-only upstream refs, baseline tag/peel and sole clean worktree. D295 manifest SHA-256 is `b76b086b2a06bdab5d50294814d9a89f8db38b77f57eac906a4f64db7552849f`. [Manifest](../D295_RESIDUE_LAYERS/MANIFEST.json).
+
+D296 alone is authorized. v28 remains the last confirmed Owner-adopted instruction version in the repository. The Director reports readable v29 and separately proposed v30. No direct Project settings readback was available from this workspace. Settings are unchanged. Apply adopted baseline revision 2 including §§H/K and repository reliability v17. [Baseline](../LCL_ROADMAP_001/POLICY_BASELINE_REV2.md) · [Reliability](../../../docs/RESEARCH_RELIABILITY.md).

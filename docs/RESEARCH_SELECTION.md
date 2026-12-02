@@ -165,6 +165,6 @@ Compact initialization and reversible component moves passed independent review.
 
 The exact allocator, independent infinite suppliers and endpoint limitations passed separate mathematical review. One reviewed pre-science repair passed fresh qualification. The bounded release verified one source-compatible exchange and stopped at the capped independent traversal, with one incomplete and four unvisited predicates. Universal mixed-quota selection remains open. D295 alone is authorized. [Proof](../research/D294_CORE_SPECTRUM_EXCHANGE.md) · [Handoff](../handoffs/CODEX-20261201-d294-core-spectrum.md). [Acceptance](../evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
 
-### D295 closeout pending Director review
+### D295 accepted closeout
 
-Exact pooled residue-layer allocation and quantified independent supplies passed separate mathematical review. The original-level path-core obstruction settled the dense core-only question negatively, and fixed-only qualification passed. All six scientific targets remain unvisited. Independent Director C01/S04 review of D295 is the sole next action. [Proof](../research/D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](../handoffs/CODEX-20261201-d295-residue-layers.md).
+Exact pooled residue-layer allocation and quantified independent supplies passed separate mathematical review. The original-level path-core obstruction settled the dense core-only question negatively, and fixed-only qualification passed. All six scientific targets remain unvisited. D296 alone is authorized. [Proof](../research/D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](../handoffs/CODEX-20261201-d295-residue-layers.md). [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).

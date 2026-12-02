@@ -4807,7 +4807,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations":["D295"],
   "status":"pending",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D295 residue-layer inflation and pooled quota circulation","evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D295 residue-layer inflation and pooled quota circulation","evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json","evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d295-residue-layers.md","evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D295-RESIDUE-LAYER-INFLATION",
