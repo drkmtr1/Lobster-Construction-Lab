@@ -258,6 +258,8 @@ MT-03/04 distinguish independently supplying core positions at the actual origin
 
 Director accepted the exact symbolic scope and provisional custody. D302 is the Owner-forwarded transfer-renewal packet after acceptance verification. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).
 
-### D302 auxiliary sources and transfer renewal, pending Director review
+### D302 auxiliary sources and transfer renewal, accepted symbolic scope
 
 MT-03/04 gains an independently swept caterpillar source on each actual nonleaf core and a conditional exact transfer/isometry interface allowing intermediate coordinate collisions. The core-A S-only parity slice is quantitatively supplied by physical transfers. Two bounded A histories are provisional and nine registered goals are incomplete. No new ordinary domain is claimed. The structural and terminating reachability demands on arbitrary original quotas remain open for MT-07/08–13. [Proof](../evidence/validation/D302_TRANSFER_RENEWAL/SELECTION_AND_PROOFS.md) · [Symbolic Development](../evidence/validation/D302_TRANSFER_RENEWAL/DEVELOPMENT.md) · [Handoff](../handoffs/CODEX-20261202-d302-transfer-renewal.md).
+
+The Director accepted this exact mathematical scope and provisional custody, and selected D303 core-spectrum exchange for a specified finite campaign. [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).

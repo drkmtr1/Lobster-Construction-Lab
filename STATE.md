@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** Preserve the D302 transfer-renewal closeout for independent Director review.
+**Current objective:** D303 parity-guided core-spectrum exchange and simultaneous original reconstruction.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D302.** The packet closed with two provisional transfer-only S histories, nine INCOMPLETE goals and an independently reviewed odd-total core-A theorem. There was no scientific renewal success, repair or rerun. D301 acceptance and its separate accounting erratum remain published at `88436106e7d25abc3c29478e21c2c533e6b11e5a`. [D302 handoff](handoffs/CODEX-20261202-d302-transfer-renewal.md) · [Closeout](evidence/validation/D302_TRANSFER_RENEWAL/CLOSEOUT.md).
+**D303 only.** After separate D302 acceptance publication is verified, complete D303's independently reviewed Development and executed D.1 admission before any registered Discovery search. D302 has accepted symbolic scope and provisional custody. A14 and A32 remain PROVISIONAL and the other nine goals INCOMPLETE. [D302 acceptance](evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md) · [Original D302 handoff](handoffs/CODEX-20261202-d302-transfer-renewal.md).

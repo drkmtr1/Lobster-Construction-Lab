@@ -5009,7 +5009,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D302 independent caterpillar sources and restricted transfer renewal
 
-**Independently reviewed, Director disposition pending.** Any actual lobster core supplies a graceful auxiliary caterpillar by concentrating its original pendant count at the first vertex of a declared core spine. The relaxed compact exact-spectrum state admits named pendant transfers and one/two-cut isometries through repeated coordinates. The fixed P4 route demonstrates R-enabled renewal. The two provisional A histories use T only from the reverse sweep S. For actual core A and positive quotas `(2,0,0,1,α,β)` with odd sum α+β, the reviewed construction and parity converse give reachability from S by T only exactly when α is odd. Nine registered goals remain INCOMPLETE for the bounded T/R predicate. [Proof](../evidence/validation/D302_TRANSFER_RENEWAL/SELECTION_AND_PROOFS.md) · [Development](../evidence/validation/D302_TRANSFER_RENEWAL/DEVELOPMENT.md) · [Independent audit](../evidence/validation/D302_TRANSFER_RENEWAL/AUDIT_RESULTS.json).
+**Director accepted at exact symbolic scope and provisional custody.** Any actual lobster core supplies a graceful auxiliary caterpillar by concentrating its original pendant count at the first vertex of a declared core spine. The relaxed compact exact-spectrum state admits named pendant transfers and one/two-cut isometries through repeated coordinates. The fixed P4 route demonstrates R-enabled renewal. The two provisional A histories use T only from the reverse sweep S. For actual core A and positive quotas `(2,0,0,1,α,β)` with odd sum α+β, the reviewed construction and parity converse give reachability from S by T only exactly when α is odd. Nine registered goals remain INCOMPLETE for the bounded T/R predicate. [Director acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md) · [Proof](../evidence/validation/D302_TRANSFER_RENEWAL/SELECTION_AND_PROOFS.md) · [Development](../evidence/validation/D302_TRANSFER_RENEWAL/DEVELOPMENT.md) · [Independent audit](../evidence/validation/D302_TRANSFER_RENEWAL/AUDIT_RESULTS.json).
 
 ```lcl-capability
 {
@@ -5017,7 +5017,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D302-CATERPILLAR-TRANSFER-RENEWAL",
   "investigations":["D302"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"Independent caterpillar seeds and exact-state transfer renewal",
   "aliases":["compact colliding coordinates","reverse caterpillar sweep","odd-total core A","even-host parity"],
   "mechanism":"Sweep an actual auxiliary caterpillar, transfer named token occurrences or renew coordinates through signed cut isometries, and require an ordinary endpoint on the actual named original.",
@@ -5031,7 +5031,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":[],
   "compatibility":[],
   "primary":["evidence/validation/D302_TRANSFER_RENEWAL/SELECTION_AND_PROOFS.md","evidence/validation/D302_TRANSFER_RENEWAL/DEVELOPMENT.md"],
-  "disposition":["research/FINDINGS.md::## D302 independent caterpillar sources and restricted transfer renewal","evidence/validation/D302_TRANSFER_RENEWAL/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D302 independent caterpillar sources and restricted transfer renewal","evidence/validation/D302_TRANSFER_RENEWAL/AUDIT_RESULTS.json","evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261202-d302-transfer-renewal.md","evidence/validation/D302_TRANSFER_RENEWAL/CLOSEOUT.md"],
   "supersedes":[]
 }

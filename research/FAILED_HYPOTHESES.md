@@ -1761,6 +1761,8 @@ For the ordinary supplied P3 original with quotas (2n,0,3n), any fixed endpoint 
 
 Director accepted these exact symbolic obstructions. The separately attributed review deduction also rejects interior choices inside the same core-A quota blocks. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).
 
-## D302 source-specific transfer barriers, Director disposition pending
+## D302 source-specific transfer barriers, accepted exact scope
 
 The all-high L seed has no first T move for any actual supplied core because all token coordinates exceed every host coordinate. For the fixed S seed of core A with positive odd-total `(α,β)`, an even α violates the even-coordinate-host token parity invariant in every T-only history. The two statements are scoped to their respective seeds and T. A23 and A41 remain INCOMPLETE for the registered T/R search, as do the four B and three C goals. The restricted generator, seed-priority imbalance and binding caps support no orbit exhaustion or ordinary exclusion. [Exact proof and scope](../evidence/validation/D302_TRANSFER_RENEWAL/DEVELOPMENT.md) · [Raw dispositions](../evidence/validation/D302_TRANSFER_RENEWAL/AUDIT_RESULTS.json).
+
+The Director accepted these scoped barriers and the provisional custody. One L expansion per case was a heuristic limitation. [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).

@@ -1751,3 +1751,7 @@ Accept the exact symbolic scopes and provisional Discovery closeout. Record the 
 ## D302 executed the single restricted source/renewal Discovery batch
 
 After independent scope/readiness review and native fixed qualification, use both frozen auxiliary seeds under one case cap on each of A/B/C. Preserve two provisional A histories, all nine INCOMPLETE goals and the one separately reviewed symbolic odd-total A T-only classification. Stop without retuning, a secondary family, repair, rerun or Certification. C02 KEEP baseline revision 3 and v34. [Registration](../evidence/validation/D302_TRANSFER_RENEWAL/REGISTRATION.md) · [Closeout](../evidence/validation/D302_TRANSFER_RENEWAL/CLOSEOUT.md).
+
+## D302 Director acceptance and D303 intake
+
+Accept D302's exact proofs and provisional custody. Keep the fixed P4 result separate from the two provisional T-only S histories, and retain all nine incomplete outcomes. D303 tests a direct independent core exchange and simultaneous residual consumer at the original size. Publish this acceptance before D303 admission. C02 KEEP revision 3/v34. [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
