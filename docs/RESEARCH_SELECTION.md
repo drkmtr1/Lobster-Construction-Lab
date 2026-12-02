@@ -172,3 +172,7 @@ Exact pooled residue-layer allocation and quantified independent supplies passed
 ### D296 accepted closeout
 
 The exact finite-width theorem, independent constructions and both registered symbolic exclusions passed independent review. Literal fixed table and pump checks passed under native qualification. Neither registered pump search was started. Universal affine-template supply remains open. D297 alone is authorized. [Proof](../research/D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](../handoffs/CODEX-20261201-d296-affine-strips.md). [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+
+### D297 closeout for Director C01/S04
+
+The selected problem was independent root-consistent initialization and quantitative mixed-quota reconstruction. Separate reviews support the determinant and ordered quota guarantees on their exact domains. Fixed qualification and the single bounded release completed all five compact predicates positively, each at L=b. The compact hypothesis remains open outside the proved domains. The remaining universal complement is the nondominant and structural portion outside the certified ordinary union. [Proof](../research/D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Registration](../evidence/validation/D297_CONSISTENT_BASES/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d297-consistent-bases.md).

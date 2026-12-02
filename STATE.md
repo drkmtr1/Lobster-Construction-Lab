@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D297 root-consistent parity bases and quantitative mixed-quota reconstruction.
+**Current objective:** Independent Director C01/S04 review of D297.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D297 root-consistent parity bases and quantitative mixed-quota reconstruction.** D296 is Director-accepted at `305bf1dd8868c65000c04c12f6df3e7bb0236743` in its exact theorem, supplier and shifted-exclusion scopes. Preserve two unvisited pump traversals and zero scientific starts, repairs and reruns. D297 alone is authorized. [D296 acceptance](evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D297.** The exact determinant bound and named dominant-quota reconstruction passed independent review. All five bounded bases attained `L=b`, and the ten expanded original and reversal certificates passed. Universal compact consistency and the nondominant complement remain open. D296 acceptance was separately published at `e7d3d90f42ae5a8b4a5f9ac9d3d0a20a889ca65b`, with its two unvisited pump traversals and all historical dispositions preserved. [D297 proof](research/D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Handoff](handoffs/CODEX-20261201-d297-consistent-bases.md) · [D296 acceptance](evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).

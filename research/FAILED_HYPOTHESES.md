@@ -1738,3 +1738,7 @@ The Director accepted these exact D284 restrictions and the independent adaptive
 ## D296 forced conflicts on registered shifted templates
 
 **Director accepted at exact scope.** For both registered shifted placements and host sets, weights m−2 and m−d are unused and both can be assigned only to label 2. This excludes complete allocation, and thus any of the proposed pumps, at every admitted even d≥32 and literally at every integer d≥5 with the same fixed placements. No ordinary or other-template conclusion follows. The projected bandwidth bound with unchanged original modulus can also fail for nonintegral slopes. Common-denominator reparameterization restores the integral theorem. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Dispositions](../evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json). [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+
+## D297 exact capacity limit for a supplied scale
+
+If a supplied base of maximum L is to retain its chosen scaled labels in an original alphabet `[0,m]`, then `dL≤m` is necessary for that placement. The fixed adverse fixture enforces this boundary. A different base, scale or ordinary construction may succeed. All five registered compact predicates are positive, with no adopted exclusion of any compact predicate. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Controls](../evidence/validation/D297_CONSISTENT_BASES/fixed-release-001/fixed-001/CONTROL_RESULTS.json).

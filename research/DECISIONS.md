@@ -1697,3 +1697,9 @@ Retain the actual stable boundary tables and independent literal fixed checks, t
 ## D296 Director acceptance and D297 authority
 
 The Director accepts D296 at exact scopes and preserves both unvisited pump traversals and established fixed-template exclusions. D297 alone is authorized. The Director has readable v30 and separately proposed v31; the last confirmed Owner adoption in the repo is v28. Adopted revision 2 and reliability v17 remain. [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+
+## D297 compact consistency and exact mixed-quota selection
+
+The accepted affine and residue allocations require a supplied placement. Instead, independently supply exact equality of occupied positive labels and differences at any selected actual root, then retain this equality when assigning nonroot leaf pairs. Prove the finite determinant bound and the sharper deadline rule before testing the separate compact hypothesis. The bounded discriminator uses only the five exact named parity bases. It prioritizes the maximum's actual root edge and uses a connected palette traversal with a separate signed-path adverse traversal. Executed fixed positive and adverse controls, source equality, the independent archive check and the one-member native lifecycle gate any discovery. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Registration](../evidence/validation/D297_CONSISTENT_BASES/REGISTRATION.md).
+
+Stop after the five primary positives and independent reconstruction audit. Each base reaches its minimum possible maximum L=b, so no further search on that predicate is needed. One scientific release, no independent adverse scientific start, incomplete case, adopted exclusion, repair or rerun. Universal compactness and nondominant quotas remain open. Submit D297 to independent Director C01/S04 review. [Handoff](../handoffs/CODEX-20261201-d297-consistent-bases.md).

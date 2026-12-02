@@ -4829,13 +4829,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D296 nonuniform affine reconstruction and finite-width quota languages
 
-**Independently reviewed, pending Director disposition.** Integer-affine placements admit exact stable signed fold tables and finite typed reservation frontiers. Their weighted paths give effective semilinear quota and scale sets. Rational slopes require a common-denominator scale parameter for the stated bandwidth. The independent nonuniform path enlarges D295’s proper-progression reach, and the shifted midpoint reservoir and maximum-host constructions give exact magnitude domains, including two symbolic repeatable directions without new zero-host leaves. Both registered shifted templates are excluded symbolically because two residual weights force label 2. Fixed qualification and literal audits passed with zero scientific starts. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Dispositions](../evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json).
+**Director accepted at exact scope.** Integer-affine placements admit exact stable signed fold tables and finite typed reservation frontiers. Their weighted paths give effective semilinear quota and scale sets. Rational slopes require a common-denominator scale parameter for the stated bandwidth. The independent nonuniform path enlarges D295’s proper-progression reach, and the shifted midpoint reservoir and maximum-host constructions give exact magnitude domains, including two symbolic repeatable directions without new zero-host leaves. Both registered shifted templates are excluded symbolically because two residual weights force label 2. Fixed qualification and literal audits passed with zero scientific starts. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Dispositions](../evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D296"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
   "disposition":["research/FINDINGS.md::## D296 nonuniform affine reconstruction and finite-width quota languages","evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json","evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d296-affine-strips.md","evidence/validation/D296_AFFINE_STRIPS/REVIEWS_AND_ACCOUNTING.md"],
@@ -4854,5 +4854,35 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "exclusion":"The registered shifted A and B placements force two residual weights onto label 2. Universal template selection for arbitrary cores and mixed quotas remains open.",
   "dependencies":["K-D295-RESIDUE-LAYER-INFLATION","K-D294-CORE-SPECTRUM-EXCHANGE"],
   "primary":["research/D296_NONUNIFORM_AFFINE_STRIPS.md::## 2. Folded strip and exact boundaries","research/D296_NONUNIFORM_AFFINE_STRIPS.md::## 3. Frontier and semilinearity","research/D296_NONUNIFORM_AFFINE_STRIPS.md::## 4. Independently supplied departures from common progression"]
+}
+```
+
+## D297 root-consistent parity bases and mixed-quota reconstruction
+
+**Independently reviewed, pending Director disposition.** Superdock’s qualitative existence theorem supplies consistency at any actual designated vertex. Exact tight-row determinants yield an independent bound `L≤floor(sqrt(5^b))≤5^s` on the parity base. At any selected positive-quota host, scale when necessary, restore even nonroot remainders with equal-palette reflected pairs at their own hosts, then consume the remaining common inventory at zero. The stated uniform and ordered sharper thresholds supply exact mixed quotas on every core with enough leaves at the selected root. A root-end caterpillar sweep and every star core supply compact bases at `L=b` under the respective premises. All five registered bases reached `L=b` and the actual reconstructed originals and reversals passed independent audit. The universal compact bound and nondominant complement remain open. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Dispositions](../evidence/validation/D297_CONSISTENT_BASES/science-release-001/science-001/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D297-ROOT-CONSISTENT-PARITY-BASES",
+  "investigations":["D297"],
+  "kind":"reconstruction",
+  "status":"pending",
+  "title":"Quantified root-consistent parity base and mixed-quota reconstruction",
+  "aliases":["equal positive palette","consistent labeling","determinant bound","dominant quota"],
+  "mechanism":"Independently supply a consistent parity base, bound the maximum by tight-row determinants, and restore actual even remainders with reflected pairs before the zero-host append.",
+  "input":"Actual nonleaf caterpillar core, actual positive-quota root, named retained odd pendants, and a sufficient root quota.",
+  "topology":"Arbitrary actual lobster cores and independent pendant multiplicities under the stated reservoir threshold.",
+  "domain":"Uniform and ordered sufficient quota bounds, exact E=0 append, compact sweeps and star cores, and five named optimal compact base witnesses.",
+  "ports":"Any selected actual positive-quota host at zero and each actual nonroot leaf parent for its own pairs.",
+  "resources":"An identical set of occupied positive labels and used positive differences, with disjoint actual pairs and zero-host residual inventory.",
+  "output":"Full named ordinary original and exact termination, with L bounded by floor(sqrt(5^b)) and a uniform sufficient root reserve.",
+  "exclusion":"Universal L≤b+s remains open. The sufficient reserve bound gives no negative for an original outside it.",
+  "dependencies":["K-D293-COMPACT-EXACT-SPECTRUM","K-D296-NONUNIFORM-AFFINE-STRIPS"],
+  "compatibility":[],
+  "primary":["research/D297_ROOT_CONSISTENT_PARITY_BASES.md::## 2. Exact determinant fallback","research/D297_ROOT_CONSISTENT_PARITY_BASES.md::## 3. Exact mixed-quota completion and sharper order","research/D297_ROOT_CONSISTENT_PARITY_BASES.md::## 5. Registered compact-consistency results"],
+  "disposition":["research/FINDINGS.md::## D297 root-consistent parity bases and mixed-quota reconstruction","evidence/validation/D297_CONSISTENT_BASES/science-release-001/science-001/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d297-consistent-bases.md","evidence/validation/D297_CONSISTENT_BASES/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[]
 }
 ```
