@@ -4679,15 +4679,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D291 adaptive parity-lane gap reconstruction
 
-**Pending independent Director review.** Exact lane-gap insertion preserves the order of surviving even edges and has an unreflected odd-rank shift/swap normal form. Actual sibling excess is exact. All retained caterpillar and genuine-only constructive sweeps have gap ancestry. Signed zero-host path renewal works in either order, supplying arbitrary unit-arm hubs. All 27 residuals have exact histories; the 159 independent crosswalk bypasses complete D290's bounded 186 originals. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Dispositions](../evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json).
+**Director accepted at exact scope.** Exact lane-gap insertion preserves the order of surviving even edges and has an unreflected odd-rank shift/swap normal form. Actual sibling excess is exact. All retained caterpillar and genuine-only constructive sweeps have gap ancestry. Signed zero-host path renewal works in either order, supplying arbitrary unit-arm hubs. All 27 residuals have exact histories; the 159 independent crosswalk bypasses complete D290's bounded 186 originals. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Dispositions](../evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D291"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D291 adaptive parity-lane gap reconstruction","evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D291 adaptive parity-lane gap reconstruction","evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json","evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d291-lane-gaps.md","evidence/validation/D291_LANE_GAPS/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D291-ADAPTIVE-PARITY-LANE-GAPS",
