@@ -1727,3 +1727,7 @@ Stop after the five compact positives and independent reconstruction audit. Ever
 ## D299 Director acceptance and D300 authority
 
 Accept D299 at its exact proved and finite scopes. Preserve both universal half-height questions, the older compactness and unrestricted packing questions, and all historical dispositions. Reconcile the stale D294 and D295 navigation status with their separate accepted records. D296 is already reconciled. D300 alone is authorized. C02 KEEP v33 as supplied in the Director session, with active settings readback unavailable here and the v28 historical repository record preserved. [Acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+
+## D300 proof-first selection and exit
+
+Use the upper-only exact-quota relaxation and one reserved allocation layer. Keep the D299 integer consumer and the unchanged protected checker and supervisor. Under H01 the symbolic implication settled the objective, so use only the five independently frozen original controls and fixed arithmetic and lifecycle checks. The six-color exclusion is analytic and independently checked; no exhaustive negative verifier or scientific search was launched. Separate D299 acceptance precedes this task. Submit the independently reviewed D300 results for Director C01/S04 review. [Registration](../evidence/validation/D300_RESERVED_LAYER/REGISTRATION.md) · [Accounting](../evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md).

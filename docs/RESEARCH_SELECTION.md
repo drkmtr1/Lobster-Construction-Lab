@@ -188,3 +188,7 @@ The Director accepted those exact scopes and forwarded D299 alone. [Acceptance](
 The selected problem was independent nonadjacent marked height and exact distributed sum-pair capacity. Separate reviews, fixed qualification and the independent audit passed. All five bounded compact predicates are positive at L=b. Both universal half-height questions and the original complement remain open. [Proof](../research/D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Registration](../evidence/validation/D299_MARKED_SUM_PAIRS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d299-marked-sum-pairs.md).
 
 The Director accepted the exact D299 scopes and forwarded D300 alone. [Acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+
+### D300 proof-first closeout
+
+The upper-only relaxation settled the all-color implication with one reserved layer. Independent fixed qualification and literal archive audit passed; no scientific start or rerun. Exit at the quantified fractional domain, with the exact prior-supplier complement and open base-selection obligations retained. [Registration](../evidence/validation/D300_RESERVED_LAYER/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).

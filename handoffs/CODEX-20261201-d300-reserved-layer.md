@@ -1,0 +1,11 @@
+# D300 handoff — exact all-color supply with one reserved allocation layer
+
+D300 proves that on the same finite two-row cell list, a rational operand with integer exact color totals and endpoint capacity P admits an integral allocation at P+1. The proof independently specializes the upper-only degree-bounded matroid rounding of Király, Lau and Singh. It gives the fixed-base bound ⌈ρ⌉ ≤ I ≤ ⌈ρ⌉+1 and exact named reconstruction whenever the actual original edge count is at least 2L(P+2). The uniform fractional operand uses P=⌈Σ k_u/a_u⌉. The unscaled zero-demand case requires L≤m for its supplied base. [Proof](../research/D300_RESERVED_LAYER.md).
+
+A, C120 and the retained-odd zero-demand control reconstructed both actual originals and their reversals. B and C80 fail their precise one-layer predicates. The checked Li–Liu–Yao fractional input and the independently reviewed mandatory-cell proof make the one-layer loss sharp. The two-layer C positive is a distinct original with root quota 90. The C80 original has root quota 50. No discovery launch or rerun, incomplete fixed negative or consumed repair. [Evidence and accounting](../evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md) · [Independent audit](../evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json) · [Manifest](../evidence/validation/D300_RESERVED_LAYER/MANIFEST.json).
+
+The S07 bridge supplies integer allocation for arbitrary colors from exact fractional endpoint capacity with one reserved layer, without a marked-height or compactness premise. MT-04 advances at this scope. The remaining original complement is outside the union of prior accepted ordinary suppliers and this fractional-capacity domain. Universal half-height, compact half-height, general consistency compactness, unrestricted mixed-distance packing and universal gracefulness remain open. Prior restrictions and incomplete or unvisited outcomes are preserved.
+
+D299 acceptance was separately published and verified before D300. C02 KEEP v33 is from the Director's direct supply, with unavailable active settings readback here and the historical v28 repository record preserved. The existing invalid capture ref was preserved. [Acceptance and custody](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+
+**Sole next action: independent Director C01/S04 review of D300.**

@@ -7545,6 +7545,64 @@
       "title": "Nonadjacent consistent height and exact distributed sum-pair allocation",
       "topology": "Arbitrary actual lobster cores with distinct marks at the stated numerical capacities."
     },
+    "K-D300-ALL-COLOR-RESERVED-LAYER": {
+      "aliases": [
+        "degree relaxation",
+        "integral color quotas",
+        "fractional endpoint capacity",
+        "reserved layer"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D299-MARKED-CONSISTENT-SUM-PAIRS"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D300 exact all-color supply with one reserved allocation layer",
+        "evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:4950",
+        "evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json"
+      ],
+      "domain": "Fractional feasibility at capacity P and original m at least 2L(P+2), or unscaled zero-remainder append at L at most m.",
+      "exclusion": "The Li–Liu–Yao six-color fixed one-layer example makes the additive layer cost sharp. A failed capacity condition does not exclude ordinary gracefulness or other bases.",
+      "id": "K-D300-ALL-COLOR-RESERVED-LAYER",
+      "input": "Independent actual root-consistent parity base, exact even nonroot remainders, rational legal-cell operand and actual original size.",
+      "investigations": [
+        "D300"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Upper-only iterative relaxation keeps exact colors, adds at most one to each individual endpoint budget, and decomposes the integral multiplicities into named reconstruction layers.",
+      "navigation": [
+        "handoffs/CODEX-20261201-d300-reserved-layer.md",
+        "evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261201-d300-reserved-layer.md",
+        "evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md"
+      ],
+      "origin": "research/FINDINGS.md:4954",
+      "output": "Integral exact colored pairs on at most P+1 layers and a graceful reconstruction of the same actual original.",
+      "ports": "Actual positive-quota root zero and each actual nonroot leaf parent, with no prescribed marked height.",
+      "primary": [
+        "research/D300_RESERVED_LAYER.md::## 1. Rounding with exact color totals",
+        "research/D300_RESERVED_LAYER.md::## 2. Named reconstruction at the actual original size",
+        "research/D300_RESERVED_LAYER.md::## 3. Independent fractional operand and precise complement",
+        "research/D300_RESERVED_LAYER.md::## 4. Fixed controls and scope"
+      ],
+      "primary_locators": [
+        "research/D300_RESERVED_LAYER.md:11",
+        "research/D300_RESERVED_LAYER.md:31",
+        "research/D300_RESERVED_LAYER.md:39",
+        "research/D300_RESERVED_LAYER.md:49"
+      ],
+      "resources": "Exact partition-matroid color totals, distinct left and right endpoint capacities and the remaining root palette.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "All-color fractional sum-pair allocation with one reserved layer",
+      "topology": "Arbitrary original lobster structure at the stated base and fractional-capacity premises."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -8403,6 +8461,14 @@
       "sha256_lf": "c9b25eaf6c5667c1fda90d11b4b3ac0dc898e86783d087bd13361ec37644152e",
       "utf8_lf_bytes": 77
     },
+    "evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md": {
+      "sha256_lf": "4e2e0636649ab3c5fad96d5c97159f90b4e358d41815072e72e6abe7c4967ea5",
+      "utf8_lf_bytes": 6085
+    },
+    "evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json": {
+      "sha256_lf": "2ce80ded7130b37dab8c29fada5725e6f400dfeba9e3a33e849fd1c02a7f10ed",
+      "utf8_lf_bytes": 607
+    },
     "evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md": {
       "sha256_lf": "d31853cc009278e924d3a76eac99d3adea3b4cccab049e25c2907f33fe62e47f",
       "utf8_lf_bytes": 2199
@@ -8578,6 +8644,10 @@
     "handoffs/CODEX-20261201-d299-marked-sum-pairs.md": {
       "sha256_lf": "9a5da013272c0d3265cbb0bcc8522852f524ab1d1f91b86370a2189f2a2a48e2",
       "utf8_lf_bytes": 1993
+    },
+    "handoffs/CODEX-20261201-d300-reserved-layer.md": {
+      "sha256_lf": "4e1db02f646b7503bb398a1a1941c2cf8c11847146e345a9e13745aa120b8796",
+      "utf8_lf_bytes": 2369
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -8931,17 +9001,21 @@
       "sha256_lf": "71120457901b6c21d99be74107a50e8f87e49e0b00bdd5f044cc8ad1e8fc1f9e",
       "utf8_lf_bytes": 22287
     },
+    "research/D300_RESERVED_LAYER.md": {
+      "sha256_lf": "8bac97635d010dca585f94b7717f0e624d2aee5cb7200ee4082b886a35fe79f3",
+      "utf8_lf_bytes": 13631
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "2a17361cee9558807d3235f65b105539e2f89dd7334d229159bac74b7594ed70",
-      "utf8_lf_bytes": 381964
+      "sha256_lf": "1792da55d6d9960e9f604069e3315b969b3be768c52b221955c251c6540c6b49",
+      "utf8_lf_bytes": 382727
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "0521974910b38f63eb449faa13366925fca4715170620e84f41df22b32486cb7",
-      "utf8_lf_bytes": 196352
+      "sha256_lf": "e2335d5641e93becb473a96f8ce287ee752917c725eb9f7c296e5e9a42565f7c",
+      "utf8_lf_bytes": 196993
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "52a702b4bf8bb33eda52c00d11de5025c4817912f4ebcd8485b5261cc22fd272",
-      "utf8_lf_bytes": 518644
+      "sha256_lf": "d32d8036b1b33c1fc838989f93638b5ffa828dca15e528e699e5ac127f33689a",
+      "utf8_lf_bytes": 521698
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9012,8 +9086,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "5549756a0b4fba5387a7df3ca36aef27fefe4077f0d0c6a14851853cc2549456",
-      "utf8_lf_bytes": 227457
+      "sha256_lf": "af84f886f1ceee5fa37319a1e2f2597b9c5f7ad3bfca3cfa114b2ac96e2c4360",
+      "utf8_lf_bytes": 228213
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

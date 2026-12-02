@@ -1750,3 +1750,7 @@ On equal positive palettes zero must be adjacent to the maximum. A fixed scaled 
 ## D299 strict marked-height and prefix-only allocation obstructions
 
 On the actual path r–w–t with additional base leaves confined to t, the root-zero edge forces w=L and any mark strictly above half would lack its own positive weight. Half can be reached on that topology. On one sum-pair layer the ranks one and two, one request each, pass the nested prefix capacities but cannot both use their required edges. This affects the declared allocation alone. All five exact compact half-height predicates passed, with neither universal half-height question decided. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Fixed controls](../evidence/validation/D299_MARKED_SUM_PAIRS/fixed-release-001/fixed-001/D299_CONTROLS.json).
+
+## D300 fixed allocation obstructions
+
+Ranks 4 and 8 with three requests each pass all prescribed nested-prefix and subset-moment screens and fail the one-layer predicate. The independently checked Li–Liu–Yao matrix supplies rational capacity one for six colors. Four forced largest-edge cases give a complete one-layer integral exclusion. The exact fixed cell optimum is two, witnessed by the distinct C120 reconstruction plan. Neither result excludes ordinary gracefulness of its original or a different consistent base. [Proof](D300_RESERVED_LAYER.md) · [Fixed audit](../evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json).

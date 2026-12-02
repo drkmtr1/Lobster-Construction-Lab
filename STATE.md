@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D300 exact all-color supply with one reserved allocation layer.
+**Current objective:** D300 closeout pending independent Director review.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D300 exact all-color supply with one reserved allocation layer.** D299 is Director-accepted at `e627dfe2eaac86c7773e36764fb3582af6d7ca2f` at its exact proved and finite scopes. Universal half-height, compact half-height and universal gracefulness remain open. D300 alone is authorized for symbolic proof and fixed qualification. [D299 acceptance](evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D300.** D300 proved exact all-color rounding with one reserved layer and quantified unpadded reconstruction. Fixed qualification and independent audit passed. The two fixed one-layer obstructions are exact; three original/reversal pairs are supplied. No scientific starts, reruns or consumed repair. Preserve D299 acceptance and all earlier dispositions. Universal half-height, compactness, mixed-distance packing and universal gracefulness remain open. [Handoff](handoffs/CODEX-20261201-d300-reserved-layer.md) · [D299 acceptance](evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).

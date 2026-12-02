@@ -4946,3 +4946,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D300 exact all-color supply with one reserved allocation layer
+
+**Pending independent Director review.** An exact rational colored two-row allocation with integer endpoint bound P rounds to integral exact color counts at P+1. The exact fixed-base optimum satisfies ⌈ρ⌉≤I≤⌈ρ⌉+1. At actual m≥2L(P+2), the layers restore the original named quotas and spectra. The uniform operand takes P=⌈Σ k_u/a_u⌉. Fixed A, C120 and retained-odd O have verified originals/reversals. B and C80 have proved fixed one-layer exclusions, and C gives sharpness for zero-loss rounding. D300 used fixed qualification only. [Proof](D300_RESERVED_LAYER.md) · [Audit](../evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D300-ALL-COLOR-RESERVED-LAYER",
+  "investigations":["D300"],
+  "kind":"reconstruction",
+  "status":"pending",
+  "title":"All-color fractional sum-pair allocation with one reserved layer",
+  "aliases":["degree relaxation","integral color quotas","fractional endpoint capacity","reserved layer"],
+  "mechanism":"Upper-only iterative relaxation keeps exact colors, adds at most one to each individual endpoint budget, and decomposes the integral multiplicities into named reconstruction layers.",
+  "input":"Independent actual root-consistent parity base, exact even nonroot remainders, rational legal-cell operand and actual original size.",
+  "topology":"Arbitrary original lobster structure at the stated base and fractional-capacity premises.",
+  "domain":"Fractional feasibility at capacity P and original m at least 2L(P+2), or unscaled zero-remainder append at L at most m.",
+  "ports":"Actual positive-quota root zero and each actual nonroot leaf parent, with no prescribed marked height.",
+  "resources":"Exact partition-matroid color totals, distinct left and right endpoint capacities and the remaining root palette.",
+  "output":"Integral exact colored pairs on at most P+1 layers and a graceful reconstruction of the same actual original.",
+  "exclusion":"The Li–Liu–Yao six-color fixed one-layer example makes the additive layer cost sharp. A failed capacity condition does not exclude ordinary gracefulness or other bases.",
+  "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D299-MARKED-CONSISTENT-SUM-PAIRS"],
+  "compatibility":[],
+  "primary":["research/D300_RESERVED_LAYER.md::## 1. Rounding with exact color totals","research/D300_RESERVED_LAYER.md::## 2. Named reconstruction at the actual original size","research/D300_RESERVED_LAYER.md::## 3. Independent fractional operand and precise complement","research/D300_RESERVED_LAYER.md::## 4. Fixed controls and scope"],
+  "disposition":["research/FINDINGS.md::## D300 exact all-color supply with one reserved allocation layer","evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json"],
+  "navigation":["handoffs/CODEX-20261201-d300-reserved-layer.md","evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md"],
+  "supersedes":[]
+}
+```
