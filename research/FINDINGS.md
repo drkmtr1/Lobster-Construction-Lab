@@ -4826,3 +4826,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D295_RESIDUE_LAYER_INFLATION.md::## 1. Exact independently supplied base lift","research/D295_RESIDUE_LAYER_INFLATION.md::## 2. Pooled circulation and a finite quota description","research/D295_RESIDUE_LAYER_INFLATION.md::## 4. Core-only exact domains and an all-choice obstruction"]
 }
 ```
+
+## D296 nonuniform affine reconstruction and finite-width quota languages
+
+**Independently reviewed, pending Director disposition.** Integer-affine placements admit exact stable signed fold tables and finite typed reservation frontiers. Their weighted paths give effective semilinear quota and scale sets. Rational slopes require a common-denominator scale parameter for the stated bandwidth. The independent nonuniform path enlarges D295’s proper-progression reach, and the shifted midpoint reservoir and maximum-host constructions give exact magnitude domains, including two symbolic repeatable directions without new zero-host leaves. Both registered shifted templates are excluded symbolically because two residual weights force label 2. Fixed qualification and literal audits passed with zero scientific starts. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Dispositions](../evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D296"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D296 nonuniform affine reconstruction and finite-width quota languages","evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d296-affine-strips.md","evidence/validation/D296_AFFINE_STRIPS/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D296-NONUNIFORM-AFFINE-STRIPS",
+  "kind":"reconstruction",
+  "title":"Exact folded-strip languages for independently supplied affine placements",
+  "aliases":["signed affine carries","finite-width quota language","semilinear template quotas","maximum-host pump"],
+  "mechanism":"Process both residual palettes by folded residue with typed future slot reservations, and sum actual host counts and length along exact accepting paths.",
+  "input":"Actual retained subtree, admissible integer-affine placements, designated original hosts and exact new names and quotas.",
+  "topology":"Arbitrary supplied actual nonleaf cores and retained names for the conditional theorem. Exact nonuniform path, shifted midpoint reservoir and maximum-host suppliers.",
+  "domain":"Effective fixed-template quota and scale decisions. Both even and odd fold boundaries, stable interior and a separately literal finite exceptional range.",
+  "ports":"Actual independently supplied root-zero or maximum host in the stated constructive domains, or a common homogeneous frontier for repeatable insertion.",
+  "resources":"Both actual folded palettes, exact signed coordinates, individual reserved cells, host colors and measured length.",
+  "output":"Exact named graceful reconstruction when the fixed-template language contains the required quotas, with independently insertable growth directions at supplied shared states.",
+  "exclusion":"The registered shifted A and B placements force two residual weights onto label 2. Universal template selection for arbitrary cores and mixed quotas remains open.",
+  "dependencies":["K-D295-RESIDUE-LAYER-INFLATION","K-D294-CORE-SPECTRUM-EXCHANGE"],
+  "primary":["research/D296_NONUNIFORM_AFFINE_STRIPS.md::## 2. Folded strip and exact boundaries","research/D296_NONUNIFORM_AFFINE_STRIPS.md::## 3. Frontier and semilinearity","research/D296_NONUNIFORM_AFFINE_STRIPS.md::## 4. Independently supplied departures from common progression"]
+}
+```

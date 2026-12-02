@@ -1687,3 +1687,9 @@ The separate mathematical review confirmed the stronger path-core exclusion for 
 ## D295 Director acceptance and D296 authority
 
 The Director accepts D295 at exact scopes and preserves the symbolic obstructions and unvisited cases. D296 alone is authorized. v28 is the last confirmed Owner-adopted version in the repository. The Director reports readable v29 and separately proposed v30. Adopted revision 2 and reliability v17 remain. [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
+
+## D296 finite-width affine quota language and symbolic stop
+
+Prove exact signed boundary, frontier and weighted automaton semantics on independently supplied affine placements. The registered A and B both force two different unused weights to label 2. This settles their bounded pump predicates before discovery. Verify the symbolic tables and separately supplied fixed controls under exact native qualification. [Registration](../evidence/validation/D296_AFFINE_STRIPS/REGISTRATION.md).
+
+Retain the actual stable boundary tables and independent literal fixed checks, the two exact symbolic exclusions, and the independently reviewed maximum-host growth proof on its different supplied placement. Close scientific discovery. The exact fixed qualification and archival audit passed without intervention. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Reviews and accounting](../evidence/validation/D296_AFFINE_STRIPS/REVIEWS_AND_ACCOUNTING.md).

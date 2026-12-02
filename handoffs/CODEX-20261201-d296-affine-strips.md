@@ -1,0 +1,11 @@
+# D296 handoff — Independent Director C01/S04 review
+
+D296 proves stable folded strips and exact finite-state quota languages for supplied integer-affine actual placements. The finite boundary rules handle both scale parities and use typed label and difference reservations. The resulting semilinear set gives exact fixed-template membership and finite-menu complement decisions. The independently supplied nonuniform path passes the old D295 numerical restriction, and the shifted reservoir and maximum-host paired-column switches give further quantified constructions. [Proof](../research/D296_NONUNIFORM_AFFINE_STRIPS.md).
+
+Both registered shifted templates fail before pump selection: weight m−2 and weight m−d both force label 2. The symbolic result closes the registered investigation across its whole admitted range and also applies literally at integer d≥5. Ordinary gracefulness and other placements remain open as distinct questions. In the common-progression maximum-host domain, two length-one homogeneous walks give independent growth without placing any new leaf at zero. General independently available affine templates for arbitrary geometry and mixed quotas remain the universal complement.
+
+Separate mathematical and implementation reviews, fixed native qualification and the independent archive passed. The audit verified eight fixed strip controls, two retained residue operands, 117 strip placements and 348 actual original/reversal differences. Four literal boundary controls corroborated the symbolic conflicts. Scientific starts were zero. [Exact dispositions](../evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json) · [Audit](../evidence/validation/D296_AFFINE_STRIPS/ARCHIVE_AUDIT.json) · [Reviews and accounting](../evidence/validation/D296_AFFINE_STRIPS/REVIEWS_AND_ACCOUNTING.md) · [Manifest](../evidence/validation/D296_AFFINE_STRIPS/MANIFEST.json).
+
+D295 acceptance was separately published at `580f68fdaf09877a39db7cefe01a0fe843601987`. All D294 and D295 dispositions were retained. The workspace had no direct Project settings readback and used v28 as the last confirmed Owner-adopted authority. [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
+
+**Sole next action:** Independent Director C01/S04 review of D296.

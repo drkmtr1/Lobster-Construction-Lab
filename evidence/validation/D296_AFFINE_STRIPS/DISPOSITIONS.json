@@ -1,0 +1,36 @@
+{
+  "schema": "lcl.d296.dispositions.v1",
+  "registry_sha256": "6da43aa5223fcf026d14327d9ff27f70cd26ad2eae4cd469aef6a46e88ad2597",
+  "status": "BOTH_EXACT_PREDICATES_SYMBOLICALLY_EXCLUDED",
+  "fixed_only": true,
+  "science_starts": 0,
+  "registered": 2,
+  "rows": [
+    {
+      "case": "A",
+      "M": 3,
+      "allowed_scale": "even integer d>=32",
+      "status": "SYMBOLIC_EXCLUDED",
+      "stronger_fixed_affine_scope": "integer d>=5, even without quota constraints",
+      "forced_weights": [
+        "3d-2",
+        "2d"
+      ],
+      "shared_required_label": 2,
+      "registered_pump_search": "UNVISITED_AFTER_SYMBOLIC_STOP"
+    },
+    {
+      "case": "B",
+      "M": 5,
+      "allowed_scale": "even integer d>=32",
+      "status": "SYMBOLIC_EXCLUDED",
+      "stronger_fixed_affine_scope": "integer d>=5, even without quota constraints",
+      "forced_weights": [
+        "5d-2",
+        "4d"
+      ],
+      "shared_required_label": 2,
+      "registered_pump_search": "UNVISITED_AFTER_SYMBOLIC_STOP"
+    }
+  ]
+}

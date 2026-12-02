@@ -130,3 +130,7 @@ The old independent allocation call omitted its already-computed R argument. The
 ## D295 fixed regression follow-through
 
 The fixed worker replayed the D294 repaired residual argument using the same known unequal/zero-quota named fixture and verified the archived bad call. It also exercised N159's exact sign and modular controls, N225's elementary moves and plateau, stale binding, altered receipts, no replacement, controlled interruption and complete drain. No D295 unqualified release or repair arose. [Fixed controls](../evidence/validation/D295_RESIDUE_LAYERS/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Reviews](../evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md).
+
+## D296 fixed regression follow-through
+
+Fixed validation reproduced the known D295 paired/self-row and retained-pendant cases and the boundary stride obstruction, ran the D294 repaired residual call, and exercised literal parallel colors, typed reservations, signed carries, duplicate pump edges, counting, stale bindings, changed receipts, no replacement, controlled interruption and complete drain. The independent review conservatively charged 116 small-scale literal-slot visits beyond the measured worker counter to preparation. No D296 repair or scientific release occurred. [Fixed controls](../evidence/validation/D296_AFFINE_STRIPS/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Reviews](../evidence/validation/D296_AFFINE_STRIPS/REVIEWS_AND_ACCOUNTING.md).

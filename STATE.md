@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D296 nonuniform affine-core reconstruction and finite-width quota languages.
+**Current objective:** Independent Director review of the published D296 nonuniform affine-core reconstruction and finite-width quota languages.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D296 nonuniform affine-core reconstruction and finite-width quota languages.** D295 is Director-accepted at `5d4e08b6abdbb556ceafc0887bec7e41a2e13540` in its exact lift, supplier and obstruction scopes. Six UNVISITED and zero scientific releases, repairs or reruns persist. D296 alone is authorized. [D295 acceptance](evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D296.** The exact integer-affine folded strip, semilinear language, nonuniform and reservoir suppliers, and two registered symbolic exclusions passed separate review. Fixed qualification and archive passed with zero scientific starts. General affine template selection remains open. D295 acceptance was published separately at `580f68fdaf09877a39db7cefe01a0fe843601987`, preserving six unvisited and all prior statuses. [Proof](research/D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](handoffs/CODEX-20261201-d296-affine-strips.md) · [D295 acceptance](evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
