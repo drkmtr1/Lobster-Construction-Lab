@@ -1653,3 +1653,7 @@ The Director accepts D291 at its exact mathematical, bounded and qualification s
 Test the exact all-width affine certificate and parity-minimal kernel interface. Consume only exact bound prior histories, and use the independent inverse and complete lane-word decisions only after qualified primary exhaustion. [Registration](../evidence/validation/D292_WIDTH_RENEWAL/REGISTRATION.md).
 
 The two all-seed obstruction families settle the universal fixed-program question without traversal. Freeze the exact 41-kernel registration, record the four symbolic dispositions and leave the other 37 unvisited. Release fixed qualification and independent read-only verification only. Retain universal adaptive magnitude reconstruction as open and leave the next research choice to the Director. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md) · [Dispositions](../evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json) · [Accounting](../evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md).
+
+## D292 Director acceptance and D293 authority
+
+The Director accepts D292 at exact theorem, supplier, obstruction and qualification scopes. The fixed all-parent universal condition is rejected, and the closed D292 scientific gate remains closed. D293 alone is authorized with active v28, baseline revision 2 and reliability v17. [Director acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).

@@ -4717,7 +4717,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations":["D292"],
   "status":"pending",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D292 arbitrary-width parity-lane renewal","evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D292 arbitrary-width parity-lane renewal","evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json","evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d292-width-renewal.md","evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D292-ARBITRARY-WIDTH-LANE-RENEWAL",
