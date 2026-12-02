@@ -5250,7 +5250,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D310 universal actual core-edge contraction and adaptive split
 
-**Independent symbolic and Discovery reviews passed. Director C01/S04 disposition pending.** Every actual core edge contracts to a named lobster with exactly one fewer core edge. An exact adaptive rank gap and two-host released palette characterize the declared split, with an independent compatible terminal-path selector on the ordinary caterpillar domain. In the provisional batch, 36 edges retain both successes and complete local failures; 19 also retain full-only contrasts. Seven originals exhibit this label sensitivity on every edge. Two C4-2 streams are INCOMPLETE before any quotient. Arbitrary branching-core compatibility, the residual-domain H_R and H_E questions, and universal ordinary coverage remain open. [Proofs](../evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Interpretation](../evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md) · [Audit](../evidence/validation/D310_CORE_EDGE_SPLIT/AUDIT_SUMMARY.json).
+**Director-accepted at exact symbolic scope.** Every actual core edge contracts to a named lobster with exactly one fewer core edge. An exact adaptive rank gap and two-host released palette characterize the declared split, with an independent compatible terminal-path selector on the ordinary caterpillar domain. In the provisional batch, 36 edges retain both successes and complete local failures; 19 also retain full-only contrasts. Seven originals exhibit this label sensitivity on every edge. Two C4-2 streams are INCOMPLETE before any quotient. Arbitrary branching-core compatibility, the residual-domain H_R and H_E questions, and universal ordinary coverage remain open. [Proofs](../evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Interpretation](../evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md) · [Audit](../evidence/validation/D310_CORE_EDGE_SPLIT/AUDIT_SUMMARY.json).
 
 ```lcl-capability
 {
@@ -5258,7 +5258,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
   "investigations":["D310"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Universal actual core-edge contraction and adaptive split",
   "aliases":["strict core-size reduction","rank-gapped split","released two-host palette","compatible quotient"],
   "mechanism":"Contract one actual nonleaf-core edge and restore its named endpoints by a rank insertion, ordered host-pair choice and exact two-host allocation.",
@@ -5272,7 +5272,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":[],
   "compatibility":[],
   "primary":["evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md","evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md","references/upstream/mdl/N226_R226_two_host_completion.md"],
-  "disposition":["research/FINDINGS.md::## D310 universal actual core-edge contraction and adaptive split","evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D310 universal actual core-edge contraction and adaptive split","evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md","evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md","handoffs/CODEX-20261202-d310-core-edge-split.md"],
   "supersedes":[]
 }

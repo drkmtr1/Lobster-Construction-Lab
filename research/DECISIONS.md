@@ -1824,3 +1824,7 @@ The Director accepts the exact D309 exchanges, structural refinements, unchanged
 ## D310 exact contraction and bounded split closeout
 
 After separate verified D309 acceptance, the two D310 gates passed and the sole 38-stream Discovery tranche ran. Strict contraction, exact split and compatible terminal-path sweep await Director review. Thirty-six edges have both first-positive and full-failure records, nineteen have an audited restricted-versus-full contrast, and two C4-2 streams remain resource INCOMPLETE. No certified residual-domain refutation, new ordinary scope or universal compatibility. No repair, rerun or Certification. C02 KEEP r4/v35. [Single decision](../evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md) · [Closeout](../evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md).
+
+## D310 Director acceptance and D311 intake
+
+The Director accepts D310's exact structural reduction, gap and released-palette consumer, terminal-path selector, reflected-port and control scopes. All Discovery stays provisional, with the two exact C4-2 caps and unvisited suffixes. The incompatible quotient observations do not establish the residual-domain H_R or H_E. C02 KEEP. After verified publication of this acceptance, D311 alone studies global release and endpoint repair on the issued frozen cohort. [Acceptance](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md) · [D311 decision](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md).
