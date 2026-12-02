@@ -4649,15 +4649,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D290 adaptive recursive phase compatibility
 
-**Pending independent Director review.** The exact local phase criterion and product count give all even-root actual recursive phases without a prescribed log or numerical magnitude pin. Forced even-side edges and odd-cut components give exact per-component phase and edge inventories. The ordinary spine sweep independently gives compatible numerical supply on all actual caterpillars with arbitrary direct-leaf counts, and root zero permits arbitrarily many new directs. All 186 lobsters in the bounded order-7–10 graph registry supplied. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Dispositions](../evidence/validation/D290_ADAPTIVE_PHASE/DISPOSITIONS.json).
+**Director accepted at exact scope.** The exact local phase criterion and product count give all even-root actual recursive phases without a prescribed log or numerical magnitude pin. Forced even-side edges and odd-cut components give exact per-component phase and edge inventories. The ordinary spine sweep independently gives compatible numerical supply on all actual caterpillars with arbitrary direct-leaf counts, and root zero permits arbitrarily many new directs. All 186 lobsters in the bounded order-7–10 graph registry supplied. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Dispositions](../evidence/validation/D290_ADAPTIVE_PHASE/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D290"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D290 adaptive recursive phase compatibility","evidence/validation/D290_ADAPTIVE_PHASE/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D290 adaptive recursive phase compatibility","evidence/validation/D290_ADAPTIVE_PHASE/DISPOSITIONS.json","evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d290-adaptive-phase.md","evidence/validation/D290_ADAPTIVE_PHASE/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D290-ADAPTIVE-RECURSIVE-PHASE-COMPATIBILITY",

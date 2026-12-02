@@ -1633,3 +1633,7 @@ D289 is accepted at exact scope. The D288 token-order erratum, reviewed fixed re
 Replace fixed logs by the exact local phase selector while retaining actual incidences. Challenge with two distinct topology generators and a literal terminal oracle. Consume the independently supplied caterpillar sweep and earlier exact compatible operands before numerical search. [Registration](../evidence/validation/D290_ADAPTIVE_PHASE/REGISTRATION.md).
 
 D290 completed its one qualified scientific release. Independent suppliers discharged 160 lobster predicates and the remaining 26 supplied by exact primary search. No negative inference, repair, or scientific rerun. Use the forced-cut numerical inventories to identify the outstanding universal supplier question, with no next task selected. [Reviews](../evidence/validation/D290_ADAPTIVE_PHASE/REVIEWS_AND_ACCOUNTING.md).
+
+## D290 Director acceptance and D291 authority
+
+The Director accepts D290 at its exact scientific and qualification scopes. D291 alone is authorized, with active v28 and retained adopted revision 2 and reliability v17. [Director disposition](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
