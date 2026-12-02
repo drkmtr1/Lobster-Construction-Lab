@@ -1,0 +1,11 @@
+# D300 Director C01 acceptance
+
+Director ACCEPT at `a917d2dd60b84f88872f33ac38c9c1c36712fc19` for exact-color additive-one rounding and the fixed-cell bound ceil(ρ) ≤ I ≤ ceil(ρ)+1; named-original reconstruction under m ≥ 2L(P+2); the uniform fractional operand; and the zero-demand unscaled completion for a supplied base only when L ≤ m. A, C120 and O are exact original and reversal certificates. B and C80 are restricted one-layer exclusions; C's fixed-cell sharpness is ρ=1 and I=2. C80 and C120 are distinct originals. A improves the compared screens and does not establish exclusion from the entire earlier supplier union. Preserve all open hypotheses and the uncovered ordinary domain.
+
+The later Director review independently reproduced 467 differences and 39 pair receipts and checked 28 manifested artifacts and 42 frozen computational sources. Original Windows qualification remains an archived observation; that Director review did not rerun it. Intake verified all 28 actual artifact hashes, sizes and committed identities and checked frozen source records. The provenance of the old AGENTS differs from the newly approved repository version by the separate governance commit as expected.
+
+Local and live main matched `7512a5f66d5c2a80beda7c8e4554053c190ccfa3`, child of D300 publication, with one clean worktree. The local and live baseline tag object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d` and peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70` and both live, read-only upstream pins matched. No active research worker was observed; both historical D212 lock markers opened exclusively for read. The pre-existing invalid capture ref remains untouched.
+
+Owner-confirmed application of uploaded baseline revision 3 and Project v34. The repository deployment at `7512a5f` was directly verified; no external settings readback is claimed. C02 KEEP revision 3 and v34, with prospective supplement and preserved reliability v17. D300 retains the original authorized contract. Publish and verify this acceptance separately before registering and launching D301.
+
+[Proof](../../../research/D300_RESERVED_LAYER.md) · [Independent D300 audit](../D300_RESERVED_LAYER/ARCHIVE_AUDIT.json) · [Manifest](../D300_RESERVED_LAYER/MANIFEST.json) · [Governance handoff](../../../handoffs/CODEX-20261201-lcl-policy-rev3.md).

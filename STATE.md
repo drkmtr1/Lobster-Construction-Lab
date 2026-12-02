@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D300 closeout pending independent Director review.
+**Current objective:** D300 Director acceptance and D301 intake.
 
 ## Checkpoints and authority
 
@@ -14,7 +14,7 @@
 - **Accepted D253:** `e18ccb1a0b1949a19f8ccbfb1e71616e1530c65f`, 1,972 supplied types, historically INCOMPLETE at 64 million primary charges. [Separate acceptance](evidence/validation/D254_ARCHIVED_DONOR/D253_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d253-size-six-cap.md).
 - **Accepted D254:** `0a9baa8683f88e8c19021513125ac7ee7cc5795b`, exact incomplete 1,995-key combined scope. [Separate acceptance](evidence/validation/D255_SIDE_SELECTIVE/D254_ACCEPTANCE.md) · [Handoff and source links](handoffs/CODEX-20261129-d254-archived-donor.md).
 - **Latest accepted D255:** `5617af006a9ce748c43e274937fc11a2f2fefdcf`, complete registered odd physical h*=12 and residue supply. Separate synchronized acceptance `106e3f912420ed10e0ece433a22fcd1ed5686ea3`. [Separate acceptance](evidence/validation/D256_SIZE_SEVEN_CAP/D255_ACCEPTANCE.md) · [Physical proof](research/D255_ADAPTIVE_CLOSURE.md) · [Closeout](evidence/validation/D255_SIDE_SELECTIVE/CLOSEOUT.md).
-- **Instructions:** Owner-directed [Project instructions v34](chatgpt_project/PROJECT_INSTRUCTIONS.md), [Director baseline revision 3](docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [prospective execution supplement](docs/RESEARCH_GOVERNANCE_REV3.md). [Repository integration handoff](handoffs/CODEX-20261201-lcl-policy-rev3.md). External Project settings application is not independently verified. [Reliability v17](docs/RESEARCH_RELIABILITY.md) is preserved. D300 retains its issued revision-2/v33/v17 contract and the [v33 intake record](evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md). Earlier v28 and prior versions remain historical.
+- **Instructions:** Owner-directed [Project instructions v34](chatgpt_project/PROJECT_INSTRUCTIONS.md), [Director baseline revision 3](docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [prospective execution supplement](docs/RESEARCH_GOVERNANCE_REV3.md). [Repository integration handoff](handoffs/CODEX-20261201-lcl-policy-rev3.md). The Owner confirms the uploaded baseline revision 3 and Project v34 are applied. Repository deployment was verified; no external settings readback is claimed. [Reliability v17](docs/RESEARCH_RELIABILITY.md) is preserved. D300 retains its issued revision-2/v33/v17 contract and the [v33 intake record](evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md). Earlier v28 and prior versions remain historical.
 - **Latest accepted science:** D256 at `d68244c07e58e682e150e6f5e2cfe55e9898927e` in its partial compatible-supply scope, with separate published acceptance `136dcd49b86ca91d7fa42c79e44e48d7818fb040`. [Director acceptance](evidence/validation/D257_RELATIVE_CAP/D256_ACCEPTANCE.md).
 - **Latest accepted science:** D257 at `1816efd00e30b956ff0cc005030488e6412e8975` in its exact compatible-supply domains, recorded separately at `8c2d3efec8854336f60e8619bc20f80f92fe98b2`. [Director acceptance](evidence/validation/D258_RAISED_PAIR/D257_ACCEPTANCE.md).
 - **Latest accepted science:** D258 at `87d5aee9040a0f4679a10875c6eddb53d4233152` in its exact two-level domain, with separate published acceptance `ca3020fde25794d82aa12ba119bbc920b27c8110`. [Director acceptance](evidence/validation/D259_SMALL_RETURN/D258_ACCEPTANCE.md).
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D300.** D300 proved exact all-color rounding with one reserved layer and quantified unpadded reconstruction. Fixed qualification and independent audit passed. The two fixed one-layer obstructions are exact; three original/reversal pairs are supplied. No scientific starts, reruns or consumed repair. Preserve D299 acceptance and all earlier dispositions. Universal half-height, compactness, mixed-distance packing and universal gracefulness remain open. [Handoff](handoffs/CODEX-20261201-d300-reserved-layer.md) · [D299 acceptance](evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+**Verify publication of D300 acceptance, then register the Owner-forwarded D301 campaign.** Preserve the D300 terms, exact scopes and open complement. [Director acceptance](evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md).

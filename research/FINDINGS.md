@@ -4949,7 +4949,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D300 exact all-color supply with one reserved allocation layer
 
-**Pending independent Director review.** An exact rational colored two-row allocation with integer endpoint bound P rounds to integral exact color counts at P+1. The exact fixed-base optimum satisfies ⌈ρ⌉≤I≤⌈ρ⌉+1. At actual m≥2L(P+2), the layers restore the original named quotas and spectra. The uniform operand takes P=⌈Σ k_u/a_u⌉. Fixed A, C120 and retained-odd O have verified originals/reversals. B and C80 have proved fixed one-layer exclusions, and C gives sharpness for zero-loss rounding. D300 used fixed qualification only. [Proof](D300_RESERVED_LAYER.md) · [Audit](../evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+**Director accepted at exact scope.** An exact rational colored two-row allocation with integer endpoint bound P rounds to integral exact color counts at P+1. The exact fixed-base optimum satisfies ⌈ρ⌉≤I≤⌈ρ⌉+1. At actual m≥2L(P+2), the layers restore the original named quotas and spectra. The uniform operand takes P=⌈Σ k_u/a_u⌉. Fixed A, C120 and retained-odd O have verified originals/reversals. B and C80 have proved fixed one-layer exclusions, and C gives sharpness for zero-loss rounding. D300 used fixed qualification only. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md) · [Proof](D300_RESERVED_LAYER.md) · [Audit](../evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
 
 ```lcl-capability
 {
@@ -4957,7 +4957,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D300-ALL-COLOR-RESERVED-LAYER",
   "investigations":["D300"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"All-color fractional sum-pair allocation with one reserved layer",
   "aliases":["degree relaxation","integral color quotas","fractional endpoint capacity","reserved layer"],
   "mechanism":"Upper-only iterative relaxation keeps exact colors, adds at most one to each individual endpoint budget, and decomposes the integral multiplicities into named reconstruction layers.",
@@ -4971,7 +4971,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D299-MARKED-CONSISTENT-SUM-PAIRS"],
   "compatibility":[],
   "primary":["research/D300_RESERVED_LAYER.md::## 1. Rounding with exact color totals","research/D300_RESERVED_LAYER.md::## 2. Named reconstruction at the actual original size","research/D300_RESERVED_LAYER.md::## 3. Independent fractional operand and precise complement","research/D300_RESERVED_LAYER.md::## 4. Fixed controls and scope"],
-  "disposition":["research/FINDINGS.md::## D300 exact all-color supply with one reserved allocation layer","evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json"],
+  "disposition":["research/FINDINGS.md::## D300 exact all-color supply with one reserved allocation layer","evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json","evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d300-reserved-layer.md","evidence/validation/D300_RESERVED_LAYER/ACCOUNTING.md"],
   "supersedes":[]
 }

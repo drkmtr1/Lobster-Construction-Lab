@@ -248,6 +248,6 @@ MT-03/04/07/08/09/10/11/12/13 gain independently supplied determinant-bounded ma
 
 D300 is the sole forwarded task. It targets MT-04 with a fractional capacity and one extra layer on a supplied base. [D299 acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
 
-### D300 exact all-color rounding, pending review
+### D300 accepted exact all-color rounding
 
-MT-04 gains a sharp one-layer rounding guarantee for arbitrary-color fractional endpoint capacity. MT-03/07/08–13 use the result through the exact named reconstruction at the actual capacity. It has no adjacency, marked-height or compactness requirement on the supplied consistent base. The S07 bridge ends at the stated fractional-capacity domain and prior supplier union. The unresolved original complement and universal questions are retained. [Proof](D300_RESERVED_LAYER.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+MT-04 gains a sharp one-layer rounding guarantee for arbitrary-color fractional endpoint capacity. MT-03/07/08–13 use the result through the exact named reconstruction at the actual capacity. It has no adjacency, marked-height or compactness requirement on the supplied consistent base. The S07 bridge ends at the stated fractional-capacity domain and prior supplier union. The unresolved original complement and universal questions are retained. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). [Proof](D300_RESERVED_LAYER.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).

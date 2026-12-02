@@ -199,6 +199,6 @@ The selected problem was independent nonadjacent marked height and exact distrib
 
 The Director accepted the exact D299 scopes and forwarded D300 alone. [Acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
 
-### D300 proof-first closeout
+### D300 accepted proof-first closeout
 
-The upper-only relaxation settled the all-color implication with one reserved layer. Independent fixed qualification and literal archive audit passed; no scientific start or rerun. Exit at the quantified fractional domain, with the exact prior-supplier complement and open base-selection obligations retained. [Registration](../evidence/validation/D300_RESERVED_LAYER/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+The upper-only relaxation settled the all-color implication with one reserved layer. Independent fixed qualification and literal archive audit passed; no scientific start or rerun. Exit at the quantified fractional domain, with the exact prior-supplier complement and open base-selection obligations retained. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). [Registration](../evidence/validation/D300_RESERVED_LAYER/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
