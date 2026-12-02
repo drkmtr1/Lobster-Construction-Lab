@@ -169,6 +169,6 @@ The exact allocator, independent infinite suppliers and endpoint limitations pas
 
 Exact pooled residue-layer allocation and quantified independent supplies passed separate mathematical review. The original-level path-core obstruction settled the dense core-only question negatively, and fixed-only qualification passed. All six scientific targets remain unvisited. D296 alone is authorized. [Proof](../research/D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](../handoffs/CODEX-20261201-d295-residue-layers.md). [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
 
-### D296 closeout pending Director review
+### D296 accepted closeout
 
-The exact finite-width theorem, independent constructions and both registered symbolic exclusions passed independent review. Literal fixed table and pump checks passed under native qualification. Neither registered pump search was started. Universal affine-template supply remains open. Independent Director C01/S04 review of D296 is the sole next action. [Proof](../research/D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](../handoffs/CODEX-20261201-d296-affine-strips.md).
+The exact finite-width theorem, independent constructions and both registered symbolic exclusions passed independent review. Literal fixed table and pump checks passed under native qualification. Neither registered pump search was started. Universal affine-template supply remains open. D297 alone is authorized. [Proof](../research/D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](../handoffs/CODEX-20261201-d296-affine-strips.md). [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).

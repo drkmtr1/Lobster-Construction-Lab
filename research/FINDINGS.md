@@ -4837,7 +4837,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations":["D296"],
   "status":"pending",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D296 nonuniform affine reconstruction and finite-width quota languages","evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D296 nonuniform affine reconstruction and finite-width quota languages","evidence/validation/D296_AFFINE_STRIPS/DISPOSITIONS.json","evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d296-affine-strips.md","evidence/validation/D296_AFFINE_STRIPS/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D296-NONUNIFORM-AFFINE-STRIPS",
