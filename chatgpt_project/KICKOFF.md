@@ -1,6 +1,6 @@
 # First message for the new ChatGPT Project
 
-> **Historical starter snapshot.** The instructions and task descriptions below record the v0.1.0 release. For current work, use [the setup entry point](SETUP.md), [v34](PROJECT_INSTRUCTIONS.md), [baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). Follow current STATE and actual packet authority.
+> **Historical starter snapshot.** The instructions and task descriptions below record the v0.1.0 release. For current work, use [the setup entry point](SETUP.md), [the Project mirror](PROJECT_INSTRUCTIONS.md), [the Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). Follow current STATE and actual packet authority.
 
 Read the project instructions, UPLOAD_CONTEXT.md, the source-linked audit and the current Codex handoff if supplied. Act as my mathematical research lead.
 

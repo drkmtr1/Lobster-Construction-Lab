@@ -14,6 +14,14 @@ ARCHIVE = "evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md"
 ARCHIVE_SOURCE = "STATE.md"
 ARCHIVE_CHECKPOINT = "61a6da1ebb0b3b8eb2df2a379b322cd1fffc3be7"
 ARCHIVE_SOURCE_BLOB = "529140f706e5138e2bbfedadc06aca0d81f0da5e"
+REV4_STATE_ARCHIVE = "evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/STATE.md"
+STATE_ARCHIVES = {
+    ARCHIVE: (ARCHIVE_SOURCE, ARCHIVE_CHECKPOINT, ARCHIVE_SOURCE_BLOB),
+    REV4_STATE_ARCHIVE: (
+        "STATE.md", "b7cb86283a63aba5ea003837a47390532915615d",
+        "692c6f417e3c837fd86aab2b669e315cf24d372c",
+    ),
+}
 INDEX = "research/INDEX.json"
 LEDGERS = tuple(f"research/{name}.md" for name in
                 ("FINDINGS", "FAILED_HYPOTHESES", "PROOF_OBLIGATIONS", "DECISIONS"))
@@ -47,7 +55,7 @@ def identity(text):
 
 
 def corpus(project):
-    files = [*LEDGERS, *GUIDES, ARCHIVE]
+    files = [*LEDGERS, *GUIDES, *STATE_ARCHIVES]
     for directory in ("research", "handoffs"):
         files.extend(path.relative_to(project).as_posix()
                      for path in (project / directory).rglob("*.md")
@@ -132,16 +140,18 @@ def checked_index(project, sources, missing, direct):
         ]
 
 
-def archive_origin():
-    return (f"Original source: {ARCHIVE_SOURCE} at {ARCHIVE_CHECKPOINT} (Git blob {ARCHIVE_SOURCE_BLOB}). "
-            "Relative archive links use the original repository root. Historical destinations refer to "
-            "that checkpoint's tree, and current destinations refer to the checkout.")
+def archive_origin(path):
+    source, checkpoint, blob = STATE_ARCHIVES[path]
+    return (f"Archived navigation: {path}. Original source: {source} at {checkpoint} (Git blob {blob}). "
+            "Relative archive links use the original source directory. Historical destinations refer to "
+            "that checkpoint's tree, and current destinations refer to the checkout. "
+            "This archive is not live status or authority.")
 
 
-def historical_tree(project):
+def historical_tree(project, checkpoint):
     try:
         result = subprocess.run(
-            ["git", "ls-tree", "--full-tree", "-r", "-t", "-z", "--name-only", ARCHIVE_CHECKPOINT],
+            ["git", "ls-tree", "--full-tree", "-r", "-t", "-z", "--name-only", checkpoint],
             cwd=project, check=True, capture_output=True, timeout=10,
         )
     except (OSError, subprocess.SubprocessError):
@@ -151,8 +161,8 @@ def historical_tree(project):
 
 def local_references(project, path, body, *, checkpoint_paths=None):
     references = {}
-    archived = path == ARCHIVE
-    origin = ARCHIVE_SOURCE if archived else path
+    archived = path in STATE_ARCHIVES
+    origin = STATE_ARCHIVES[path][0] if archived else path
     for literal, inline in [*((value, False) for value in LINK.findall(body)),
                             *((value, True) for value in INLINE_PATH.findall(body))]:
         try:
@@ -241,8 +251,9 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     matches = match_entries(index, sources, query, task)
     if not matches and not direct and not notes:
         notes.append("No stored index match. Checked the live source corpus directly.")
-    archived = any(path == ARCHIVE for _, path, _, _ in matches)
-    checkpoint_paths = historical_tree(project) if archived else None
+    matched_paths = {path for _, path, _, _ in matches}
+    archives = {path: historical_tree(project, location[1])
+                for path, location in STATE_ARCHIVES.items() if path in matched_paths}
     if missing:
         notes.append("Missing expected sources: " + ", ".join(missing))
     size = Counter("declaration" if rank == 0 else "mention or keyword" for rank, *_ in matches)
@@ -250,8 +261,8 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     heading += ("Locators are repository-relative, including when this output is exported. "
                 "Excerpts require checking the complete cited passage and any later correction.\n")
     heading += "".join(f"- {note}\n" for note in notes)
-    if archived:
-        heading += archive_origin() + "\n"
+    for path in archives:
+        heading += archive_origin(path) + "\n"
     if len(matches) > 1:
         heading += (f"{len(matches)} matches ({size['declaration']} identifier headings/files and "
                     f"{size['mention or keyword']} other references). Multiple records may be historical "
@@ -269,7 +280,7 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     shown = omitted_details = 0
     blocks = []
     for _, path, entry, body in matches:
-        block, locator = render_match(project, path, entry, body, checkpoint_paths)
+        block, locator = render_match(project, path, entry, body, archives.get(path))
         if len(block.encode("utf-8")) > budget:
             block = locator
             if len(block.encode("utf-8")) > budget:
@@ -289,15 +300,19 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
 def context(project, *, task=None, full=False):
     current = read_text(project / "STATE.md")
     if full:
-        paths = (ARCHIVE, *LEDGERS)
-        return "# Live and historical research context\n\n" + current + "".join(
-            f"\n\n# Source: {path}\n\n"
-            + (archive_origin() + " The archived text follows verbatim as read.\n\n" if path == ARCHIVE else "")
-            + read_text(project / path) for path in paths
-        )
+        sections = ["# Live and historical research context\n\n", current]
+        for path in STATE_ARCHIVES:
+            sections.append(f"\n\n# Source: {path}\n\n{archive_origin(path)}\n\n")
+            try:
+                sections.append(read_text(project / path))
+            except (OSError, UnicodeError):
+                sections.append(f"INCOMPLETE archived retrieval. Retrieve {path} or the pinned original above.\n")
+        for path in LEDGERS:
+            sections.append(f"\n\n# Source: {path}\n\n{read_text(project / path)}")
+        return "".join(sections)
     current = ("# Current handoff\n\n" + current.rstrip() +
                "\n\nUse docs/CONTEXT_PROTOCOL.md for intake and primary-source retrieval. "
-               "Use context --full for the historical state and four ledgers.\n")
+               "Use context --full for both historical state archives and four ledgers.\n")
     if task is not None:
         return lookup(project, task, task=True, prefix=current)
     if len(current.encode("utf-8")) > ROUTINE_BYTES:

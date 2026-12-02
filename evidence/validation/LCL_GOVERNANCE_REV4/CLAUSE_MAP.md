@@ -1,0 +1,60 @@
+# Actual integration traceability
+
+The [Owner-forwarded map](supplied/REQUIREMENT_MAP.md) gives the R01–R10 reasons, exact baseline rule comparison and v34 sectional map. The [pre-edit manifest](PRE_EDIT_MANIFEST.json) identifies the actual pre-edit checkout, and the reviewed integration diff binds the corresponding new files. This crosswalk identifies where the duties are now applied, including exceptions and effects. Historical disclosures in prior policy and issued packets remain readable from their original versions.
+
+## Protected clauses
+
+| Clause and relation to r3 | Operative destination, authority, modality and exact boundary |
+|---|---|
+| M01 exact | Baseline B and v35 S07 block. Director and researchers retain the universal original theorem or rigorous nongraceful original objective. No size-only substitute or efficiency requirement. |
+| M02 exact | Baseline B and AGENTS require independent custody of the given named topology, including actual ports, direct and empty sections and exact reconstruction. |
+| M03 exact | Baseline B requires all proof and interface duties used by a construction. Independently supplied operands and exact named lift remain necessary where used. |
+| M04 clarified | Baseline B incorporates v34's explicit ordinary proof and representation freedom. A chosen restricted architecture must establish its own premises, without imposing them on ordinary gracefulness. |
+| M05 exact | Baseline B and execution §§2/5 preserve evidence levels, faithful negative/count scope, independent checking, novelty and optional formalization. |
+| S01 exact | Baseline C, AGENTS and role overlays. Active Director strategy and acceptance, genuine separate reviewers, explicit isolated outputs, and one repository integrator. Self-review cannot satisfy an independent gate. |
+| S02 exact | Baseline C and single worksheet place the universal obligation over chronological progress, retain alternative architectures and exact complement. |
+| S03 exact | Baseline C and worksheet preserve mode-proportionate uncertainty, credible alternatives, leverage and scoped outcomes before selection. Discovery can start without a mature conjecture. |
+| S04 exact | Baseline C and v35 require reassessment before further selection after major theorem, at most three related tasks/branches/stages, repeated failure, stalled coverage or missing supply. No count resets. A full relevant portfolio is required at major transitions. |
+| S05 exact | Baseline C and worksheet retain independent supply where needed, coordinated finite development and exact coverage. |
+| S06 clarified | Baseline C, v35 and shared packet. Director must produce the complete copy-ready same-response task including reconciliation, all task-specific math, authority, controls, budgets and STOP for a permissible selection. A verified standing procedure may be incorporated. Active authority, holds, blockers and unsafe/exhausted recovery constrain selection. Drafting conveys no launch. |
+| S07 exact | Baseline C, v35 protected block and packet retain all-structures direction and every task's generalization bridge, remaining gap and exit. Families can test or prove wider duties. |
+| H01 exact | Baseline D and execution §2. Targeted hybrid discovery is required at genuine bottlenecks after architectural challenge. A prior symbolic resolution is recorded. Cost alone cannot veto it. No hidden target discovery in fixtures. |
+| H02 exact | Baseline D, D.3, execution §§1/3/4 and packet. Explicit numerical scope, admissions, real environments and actual permission. Qualified alternatives are optional and task-specific. Installation, paid use and security/settings changes still need explicit Owner scope. |
+| H03 clarified | Baseline D, D.1 and execution §§2/3. Index only identifies previously executed qualification; recheck actual source/runtime/config, intended or justified equivalent environment and affected paths, fresh checkout admission and original freeze. Discovery uses executed limited admission, separate reviewers and provisional outputs; scientific reliance uses full H03 and independent audit. |
+| H04 substantive duty retained | Baseline D, execution §§4/5, packet template. Future hybrid including Discovery requires three separately budgeted independently reviewed defect reserves and at most one qualifying invalidation rerun, including actual stop/refreeze/regression/re-admission. Issued contracts retain actual authority and limits. |
+| H05 exact | Baseline D and execution §§4–6 separate caps, actual metering, conservative failures, checkpoints and partial archive. Resource INCOMPLETE is not a negative or retry permission. |
+| E01 clarified | Baseline E, technical metadata guide, continuity and factual template. Preserve raw identities, disposition and independent reviews while reusing existing facts rather than duplicating editable status. Rendered and generated records are navigation. |
+| E02 clarified | Baseline E, v35, context and worksheet require direct four live GitHub sources at every listed Director trigger. One coherent retrieval covers overlapping triggers only with reverified checkpoint and all primary sources. An affected material source gap blocks acceptance, selection, execution and writes. Only independent self-contained provisional notes without execution remain permissible. Compact state archives keep original bytes and link origins. |
+| E03 prospective transition | Baseline E/H, STATE and execution delimit transition at a quiescent preserved/published boundary, one writer and unchanged prior contracts. D300-specific migration remains in exact archived r3/v34. No new scientific authorization. |
+| C01 exact | Baseline F, v35 and handoff preserve claim-by-claim independent Director disposition and terminal review/STOP. Publication and repository review do not accept science. |
+| C02 clarified | Baseline F, G and v35 require KEEP or UPDATE NEEDED, exact complete text under 8,000 Unicode characters for Project replacement, and checked actual versions/deployment. Volatile task directions move to live state and archives. |
+| P01 archival read clarified | Baseline G requires the full operative text and applicable addenda. Relevant archived policies still bind older tasks. Former §§H–M/Appendix 1 remain exact without routine unrelated reread. |
+| P02 exact | Baseline G preserves actual readable source, adoption/admission and material-conflict boundaries. Checksums are custody evidence, not adoption prerequisites. |
+| P03 exact | Baseline G and actual per-file diff require complete mapping and protect against silent weakening. |
+| P04 exact | Baseline G/H. A genuinely separate reviewer must challenge changed requirements and interactions before release. Static and test results complement independent review without replacing it. |
+| P05 exact | Baseline G and v35 preserve Owner authority, no repeated approval for the defined scope, and separate repository release and Owner-only application to external Project settings. |
+
+All D.1–D.4 and G.1–G.3 subsections are retained verbatim. Section A consolidates policy hierarchy, exact material-source stop, older-contract boundary and the distinction between Owner authorization, gate, deployment and research. Section H binds the preceding policy/history, exact current source checkpoint, safe quiescent transition, actual review, deployment limits and archive locators. R4/v35 are role-specific, with the execution protocol as the canonical prospective procedure.
+
+## Operational file destinations
+
+| Actual changed surface | Retained unique procedure and effect |
+|---|---|
+| `AGENTS.md` | Exact originals/integers, controlled change with preserved old source and separate review, one integrator, upstream read-only, project paths and permissions, and authorized Git. Common admission and recovery route to execution. |
+| `docs/RESEARCH_EXECUTION.md` | Consolidates v17 readiness, recovery and named restoration checks with the r3 prospective exceptions. Preserves intended/equivalent environment justification, actual checkout admission, affected test/readiness evidence and both separate reviews. |
+| `docs/CONTEXT_PROTOCOL.md` | Retains actual lookup commands, budget, exclusive export, authority and source-outage handling, explicit full archive retrieval and original-relative link semantics. Old section aliases remain. |
+| `docs/RESEARCH_SELECTION.md` | One decision record for forecasts versus actual accepted effects, independent inputs and alternatives, full S06 packet, C01/S04 and promotion. Preserves historical examples and their prior anchors. |
+| `docs/REPOSITORY_CONTINUITY.md` | Git and writer/dirty/ancestry/parent/checkpoint safeguards, publish exclusions and privacy, remote readback and FULL/PARTIAL/BLOCKED remain. One source-linked factual record for shared closeout facts. |
+| `docs/KNOWLEDGE_PROTOCOL.md` | Existing discovery levels, facets, rank, stable K IDs, checked compatibility, stale-source fallback, source-linked generation and final checks. Adds both historical STATE origins with unchanged schema. |
+| `docs/OPERATIONS.md` | Existing CLI commands, limits and metric meanings, checkpoint/case resume rather than stack resume, exact exit/status, path/lock/atomic write limits, named checker and method-specific tests unchanged. Route common closure and newly authorized recovery; older v17 and r3 remain referenced as historical. |
+| `docs/CODEX_RETURN_PROMPT.md`, `docs/OPENCHAMBER_HANDOFF.md` | Retain actual committed and uncommitted inspection, candidate/review/Director acceptance distinction, real reviewer separation, exact mode and budget gates, one writer, PENDING_CODEX_REVIEW and STOP. |
+| `.opencode/skills/lcl-bounded-research/SKILL.md`, `.opencode/skills/lcl-handoff/SKILL.md` | Replace repeated prose with exact role/operation routes. Retain task and gate boundaries and PENDING_CODEX_REVIEW. Project-local changes only. |
+| `handoffs/CONTINUITY_TEMPLATE.md`, `handoffs/HANDOFF_TEMPLATE.md`, new `RESEARCH_PACKET_TEMPLATE.md` and blank JSON templates | Keep exact time, authority, parent/checkpoint, working tree, resources, review and terminal action. Source references replace redundant copies. Templates neither authorize work nor supply evidence. |
+| `docs/QUALIFICATION_REGISTER.md`, `docs/GOVERNANCE_METADATA.md`, `tools/governance_metadata.py`, isolated metadata tests | Direct record discovery and optional single-record stdout-only literal renderer. Validates syntax, hash, path and role bindings, without inferring qualification, PASS or execution; an empty index is valid. Synthetic tests only. |
+| `STATE.md`, `lcl/research_context.py`, navigation tests and existing generated views | Preserve current scientific action/dispositions, compact old history into two exact source-located archives, report missing source/tree distinctly, preserve schema and old locators. Stale generated metadata falls back to sources. |
+| `README.md`, `START_HERE.md`, `docs/OPENCHAMBER_SETUP.md`, `docs/OPENCHAMBER_FIRST_PROMPT.md` | Route current guidance and clarify role review or authorized finite campaigns. Unique setup, environment and read-only orientation remain. |
+| `chatgpt_project/SETUP.md`, `KICKOFF.md`, `UPLOAD_CONTEXT.md` | Separate repository versus Owner-controlled Project application. Only historical kickoff/upload navigation banners change. `PACK_METADATA.json` remains historical. |
+| `research/MASTER_THEOREM_ROADMAP.md`, `research/DECISIONS.md` | Change only live policy links in the roadmap, preserving every MT row. Add one administrative decision with review, preserved authority and evidence references. |
+| `.gitattributes`, maintenance evidence and single handoff | Preserve raw bytes in the exact pre-edit and supplied archive and raw diffs. Bind actual source identities, reviews and tests, with no scientific disposition. |
+
+`docs/RESEARCH_RELIABILITY.md`, `docs/RESEARCH_GOVERNANCE_REV3.md`, scientific ledgers, checkers, algorithms, old records, evidence manifests and issued research packets stay at their pre-edit bytes. The scientific next action remains independent Director C01/S04 review of D304.

@@ -7,9 +7,9 @@ This folder originally shipped as the v0.1.0 manual setup pack. That delivery di
 
 ## Historical snapshots and current intake
 
-For current setup, use the full [Director baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), the exact [Project instructions v34](PROJECT_INSTRUCTIONS.md), the [prospective execution supplement](../docs/RESEARCH_GOVERNANCE_REV3.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). The Owner directed the amendment. Only the Owner applies Project settings or replaces uploaded sources. That external application is not independently verified by this repository synchronization.
+For current setup see the [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [exact Project mirror](PROJECT_INSTRUCTIONS.md), [execution protocol](../docs/RESEARCH_EXECUTION.md) and [live context protocol](../docs/CONTEXT_PROTOCOL.md). See [STATE](../STATE.md) for separately verified repository and external versions. The Owner applies external Project settings and uploads. Repository publication does not establish that external application.
 
-The [initial upload context](UPLOAD_CONTEXT.md), [initial kickoff](KICKOFF.md) and [pack metadata](PACK_METADATA.json) describe the historical starter release. The metadata's relative instruction filename and count refer to the [original 6,454-character text in the archived setup pack](../evidence/validation/LCL_POLICY_REV3/pre-edit/chatgpt_project/PROJECT_INSTRUCTIONS.md), not the live v34 copy. The historical design budget makes no claim about a product limit. Use a current handoff and verify live authority before any research. [Repository continuity](../docs/REPOSITORY_CONTINUITY.md).
+The [initial upload context](UPLOAD_CONTEXT.md), [initial kickoff](KICKOFF.md) and [pack metadata](PACK_METADATA.json) describe the historical starter release. The metadata's relative instruction filename and count refer to the [original 6,454-character text in the archived setup pack](../evidence/validation/LCL_POLICY_REV3/pre-edit/chatgpt_project/PROJECT_INSTRUCTIONS.md), rather than to the current repository mirror. The historical design budget makes no claim about a product limit. Use a current handoff and verify live authority before any research. [Repository continuity](../docs/REPOSITORY_CONTINUITY.md).
 
 ## ChatGPT and Codex responsibilities
 

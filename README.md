@@ -18,7 +18,7 @@ For an existing checkout, start with [AGENTS.md](AGENTS.md), [STATE.md](STATE.md
 
 The [master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) connects accepted results and open obligations to the universal goal. The [research selection worksheet](docs/RESEARCH_SELECTION.md) explains how a completed result changes the next decision. Both are source-linked navigation; `STATE.md` retains the sole live action.
 
-Current research uses [Director baseline revision 3](docs/LCL_DIRECTOR_POLICY_BASELINE.md), the [prospective execution supplement](docs/RESEARCH_GOVERNANCE_REV3.md) and the repository copy of [Project instructions v34](chatgpt_project/PROJECT_INSTRUCTIONS.md). The active packet defines the mode, admitted environment and authority.
+For newly authorized work see the [Director baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [execution protocol](docs/RESEARCH_EXECUTION.md) and [live STATE](STATE.md). The [Project mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md) records the Director role. Older packets retain their issued terms.
 
 The standard-library core uses 64-bit CPython 3.12 or 3.13. The original release validation used Linux/Python 3.12. Later Windows execution evidence has its own recorded scopes.
 

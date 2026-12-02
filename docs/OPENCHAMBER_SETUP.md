@@ -56,9 +56,9 @@ Use [the read-only orientation prompt](OPENCHAMBER_FIRST_PROMPT.md). Review the 
 
 ## Workflow and review
 
-- OpenChamber does one declared task in `STATE.md`, writing actual evidence and a handoff in `handoffs/`, guided by `docs/OPENCHAMBER_HANDOFF.md`.
+- OpenChamber follows the one authorized task or finite campaign in `STATE.md`, the [execution protocol](RESEARCH_EXECUTION.md) and [role handoff](OPENCHAMBER_HANDOFF.md). Record actual evidence and the scoped handoff in `handoffs/`.
 - The handoff is marked `PENDING_CODEX_REVIEW` for consequential results. OpenChamber may preserve a local Git commit, but does **not** tag it Codex-accepted or silently promote a theorem on its own.
-- When Codex is available, give it `docs/CODEX_RETURN_PROMPT.md`. Codex reviews actual committed and uncommitted changes, original-graph mathematics, independent checker, and handoff. Record an acceptance, revision or rejection in the project authority files.
+- When Codex is available, give it `docs/CODEX_RETURN_PROMPT.md`. Codex reviews actual committed and uncommitted changes, original-graph mathematics, independent checker, and handoff. Record scoped ACCEPT/REVISE/REJECT review findings. Scientific acceptance remains with the Director.
 - Never let both clients edit the same live working directory at once.
 
 The most recent reviewed `STATE.md` remains authoritative for the next action. This add-on does not rewrite or declare completion of that task.

@@ -7,7 +7,7 @@
 - Working-tree changes or excluded artifacts, hashes and availability:
 - Synchronization: VERIFIED / PARTIAL / BLOCKED; evidence and verification time (only assert what was actually verified):
 
-Use the [current baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [prospective supplement](../docs/RESEARCH_GOVERNANCE_REV3.md) for newly authorized work. Record the authorized stage boundary, independent review and promotion state where applicable. Preserve older packet contracts.
+Use the [current baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](../docs/RESEARCH_EXECUTION.md) for newly authorized work. Record the authorized stage boundary, independent review and promotion state where applicable. Preserve older packet contracts.
 
 ## Research status
 
@@ -20,7 +20,7 @@ Use the [current baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [prospec
 
 ## Work and checks
 
-- Changes, commands, per-attempt and shared aggregate limits, results and independent review:
+- Link the packet, changed paths, actual result, independent reviews and common resource account. Reuse the existing account or manifest for limits, charges and exact commands.
 - Publication/rights and secret review; any missing artifacts:
 - Remote branch and baseline tag verification:
 

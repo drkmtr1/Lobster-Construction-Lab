@@ -1,6 +1,6 @@
 # Experiments, verification, and recovery
 
-**Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under [baseline revision 3](LCL_DIRECTOR_POLICY_BASELINE.md) and the [prospective supplement](RESEARCH_GOVERNANCE_REV3.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This documentation update adds no software capability or qualification.
+**Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under the [Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](RESEARCH_EXECUTION.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This documentation update adds no software capability or qualification.
 
 ## Commands
 
@@ -61,7 +61,7 @@ Case IDs hash exact parameters, including physical ordering and the chosen inter
 
 ## Cancellation and resume
 
-Resume at **case boundaries**. The starter does not serialize an unfinished DFS stack, DP layer or SMT solver. Completed attempts remain valid evidence. Any retry or resume needs current packet authority, a matching manifest and the applicable [reliability v17](RESEARCH_RELIABILITY.md), [prospective supplement](RESEARCH_GOVERNANCE_REV3.md) and registered recovery controls. Stay within the shared remaining allowance. A checkpoint does not renew spent resources. Retain both attempts under their exact identities.
+Resume at **case boundaries**. The starter does not serialize an unfinished DFS stack, DP layer or SMT solver. Completed attempts remain valid evidence. Any retry or resume needs current packet authority, a matching manifest and the applicable issued contract and registered recovery controls. Newly authorized work uses the [execution protocol](RESEARCH_EXECUTION.md). For older packets consult the archived applicable policy, including [v17](RESEARCH_RELIABILITY.md) and the [revision-3 supplement](RESEARCH_GOVERNANCE_REV3.md) where applicable. Stay within the shared remaining allowance. A checkpoint does not renew spent resources. Retain both attempts under their exact identities.
 
 ```text
 python -m lcl pilot configs/b2_pilot.json --resume runs/b2-EXACT-DIRECTORY
@@ -83,4 +83,4 @@ Run the smallest checks addressing the changed risk. Constructor changes need ex
 
 ## Handoff and Git synchronization
 
-Update `STATE.md` and applicable research records; use the standardized handoff and closeout procedure in [REPOSITORY_CONTINUITY.md](REPOSITORY_CONTINUITY.md). Synchronize every completed run, including its reproducibility evidence, to the authorized LCL GitHub repository. Record blocked or partial synchronization honestly. Do not modify historical attempts or upstream repositories.
+Follow [repository continuity](REPOSITORY_CONTINUITY.md) for the standardized checkpoint, evidence custody and publication scope.

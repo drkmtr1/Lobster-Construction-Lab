@@ -1,0 +1,12 @@
+# LCL governance consolidation — revision 4 / Project v35
+
+**Status: Owner-authorized preparation; independent release and repository integration pending.** This package implements proposed changes in review-ready artifacts and supplies the bounded integration contract for the actual Codex repository. Do not copy the candidate files over an active checkout or apply Project settings before P04 review/release. The current operative versions remain r3/v34. Owner authorization for these defined changes is recorded; no duplicate approval after release gate passes. The actual last observed published checkpoint is `b7cb86283a63aba5ea003837a47390532915615d`, D304 closed awaiting Director review. No acceptance or successor is authorized. Reverify live source and writer.
+
+- `candidate/`: full candidate replacements/additions in repository-relative layout. `docs/LCL_DIRECTOR_POLICY_BASELINE.md` and `chatgpt_project/PROJECT_INSTRUCTIONS.md` are proposed Owner upload/settings texts after final release.
+- `archive/`: exact original full r3 baseline and v34 instructions. Former §§H–M and Appendix 1 remain intact. Archive matches published blob IDs.
+- `REQUIREMENT_MAP.md`, `baseline_rule_comparison.json`, `baseline.diff`: exact baseline protected-ID comparisons and Director-authored migration rationale; independent review pending.
+- `MIGRATION_PLAN.md`: actual repository integration, targeted edits to remaining active surfaces, compact STATE archive/lookup behavior, safeguards, release and bounded authority.
+- `CODEX_INTEGRATION_PROMPT.md`: full copy-ready administrative packet.
+- `templates/`, `tools/`, `tests/`: optional administrative metadata helpers and blank templates; STATE example is not a live file. Tests use only synthetic temporary files; no science, Windows qualification or actual repo integration claimed. `TEST_RESULTS.txt` records executed local tests. Templates are not evidence and a structural check is not qualification/acceptance.
+
+**Owner steps:** provide this ZIP and integration prompt to the existing Codex writer at a safe boundary. Obtain actual independent review and verified integration handoff; then apply the exact final v35 text and replace uploaded baseline with the released revision 4. Until then keep existing settings and policy. No scientific work is launched by these documents. The Director next reconciles actual release/authority and reviews any completed scientific handoff under C01/S04.

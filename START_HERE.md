@@ -8,7 +8,7 @@ Extract the ZIP so that `AGENTS.md` and `00_SETUP.cmd` are directly inside:
 C:\Users\Will\Projects\Lobster_Construction_Lab
 ```
 
-Your existing MDL folders can remain where they are. The original ZIP had no remote configured. A synchronized LCL checkout uses the canonical remote in [repository continuity](docs/REPOSITORY_CONTINUITY.md). An existing checkout starts with [live intake](docs/CONTEXT_PROTOCOL.md). The setup, demo and pilot sections below describe existing capabilities. Run them only under the relevant authority and admission. [Baseline revision 3](docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [prospective supplement](docs/RESEARCH_GOVERNANCE_REV3.md) govern future authorized work, including qualification of task-specific alternatives.
+Your existing MDL folders can remain where they are. The original ZIP had no remote configured. A synchronized LCL checkout uses the canonical remote in [repository continuity](docs/REPOSITORY_CONTINUITY.md). An existing checkout starts with [live intake](docs/CONTEXT_PROTOCOL.md). The setup, demo and pilot sections below describe existing capabilities. Run them only under the relevant authority and admission. The [Director baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](docs/RESEARCH_EXECUTION.md) govern future authorized work, including qualification of task-specific alternatives.
 
 ## 2. Use an existing compatible Python
 

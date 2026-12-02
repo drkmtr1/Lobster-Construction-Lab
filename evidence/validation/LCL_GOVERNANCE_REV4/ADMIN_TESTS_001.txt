@@ -1,0 +1,50 @@
+Start 2026-12-02T02:30:19.582874-10:00
+End 2026-12-02T02:30:21.698201-10:00
+Python 3.13.17
+Files test_governance_metadata.py, test_research_context.py, test_knowledge.py
+Exit 0
+test_blank (test_governance_metadata.TestMetadata.test_blank) ... ok
+test_bool_schema (test_governance_metadata.TestMetadata.test_bool_schema) ... ok
+test_cli_utf8_under_ascii_stdio (test_governance_metadata.TestMetadata.test_cli_utf8_under_ascii_stdio) ... ok
+test_closeout (test_governance_metadata.TestMetadata.test_closeout) ... ok
+test_duplicate_key (test_governance_metadata.TestMetadata.test_duplicate_key) ... ok
+test_duplicate_review (test_governance_metadata.TestMetadata.test_duplicate_review) ... ok
+test_missing_source (test_governance_metadata.TestMetadata.test_missing_source) ... ok
+test_modified_source (test_governance_metadata.TestMetadata.test_modified_source) ... ok
+test_nonfinite (test_governance_metadata.TestMetadata.test_nonfinite) ... ok
+test_nonfinite_exponent (test_governance_metadata.TestMetadata.test_nonfinite_exponent) ... ok
+test_path_escape (test_governance_metadata.TestMetadata.test_path_escape) ... ok
+test_qualification (test_governance_metadata.TestMetadata.test_qualification) ... ok
+test_untrusted_markdown_fields_are_literal (test_governance_metadata.TestMetadata.test_untrusted_markdown_fields_are_literal) ... ok
+test_wrong_review_role_source (test_governance_metadata.TestMetadata.test_wrong_review_role_source) ... ok
+test_archives_resolve_against_separate_checkpoints (test_research_context.ResearchContextTests.test_archives_resolve_against_separate_checkpoints) ... ok
+test_budget_reports_omission_without_prefix_truncation (test_research_context.ResearchContextTests.test_budget_reports_omission_without_prefix_truncation) ... ok
+test_compact_and_exact_task_lookup (test_research_context.ResearchContextTests.test_compact_and_exact_task_lookup) ... ok
+test_create_new_export (test_research_context.ResearchContextTests.test_create_new_export) ... ok
+test_direct_fallback_and_unknown_id (test_research_context.ResearchContextTests.test_direct_fallback_and_unknown_id) ... ok
+test_historical_view (test_research_context.ResearchContextTests.test_historical_view) ... ok
+test_index_portable_across_line_endings (test_research_context.ResearchContextTests.test_index_portable_across_line_endings) ... ok
+test_keyword_and_legacy_table_id (test_research_context.ResearchContextTests.test_keyword_and_legacy_table_id) ... ok
+test_missing_and_ambiguous_link_destinations (test_research_context.ResearchContextTests.test_missing_and_ambiguous_link_destinations) ... ok
+test_missing_and_malformed_index (test_research_context.ResearchContextTests.test_missing_and_malformed_index) ... ok
+test_missing_archive_keeps_other_context (test_research_context.ResearchContextTests.test_missing_archive_keeps_other_context) ... ok
+test_missing_index_range_even_with_adjusted_count (test_research_context.ResearchContextTests.test_missing_index_range_even_with_adjusted_count) ... ok
+test_oversized_live_state_is_explicit (test_research_context.ResearchContextTests.test_oversized_live_state_is_explicit) ... ok
+test_partial_identifier_or_mention_omission_with_surviving_matches (test_research_context.ResearchContextTests.test_partial_identifier_or_mention_omission_with_surviving_matches) ... ok
+test_relocated_archive_uses_original_root_and_distinguishes_views (test_research_context.ResearchContextTests.test_relocated_archive_uses_original_root_and_distinguishes_views) ... ok
+test_stale_archive_metadata_falls_back_to_source (test_research_context.ResearchContextTests.test_stale_archive_metadata_falls_back_to_source) ... ok
+test_stale_source_and_missing_expected_source (test_research_context.ResearchContextTests.test_stale_source_and_missing_expected_source) ... ok
+test_utf8_pipe_and_legacy_status_checkpoint (test_research_context.ResearchContextTests.test_utf8_pipe_and_legacy_status_checkpoint) ... ok
+test_deterministic_generation_and_index_check (test_knowledge.KnowledgeTests.test_deterministic_generation_and_index_check) ... ok
+test_disposition_in_same_ledger_ignores_metadata_self_mention (test_knowledge.KnowledgeTests.test_disposition_in_same_ledger_ignores_metadata_self_mention) ... ok
+test_duplicate_claim_and_malformed_record (test_knowledge.KnowledgeTests.test_duplicate_claim_and_malformed_record) ... ok
+test_generated_integrity_with_surviving_matches (test_knowledge.KnowledgeTests.test_generated_integrity_with_surviving_matches) ... ok
+test_live_registration_and_facets_without_generated_edits (test_knowledge.KnowledgeTests.test_live_registration_and_facets_without_generated_edits) ... ok
+test_missing_and_ambiguous_source_locator (test_knowledge.KnowledgeTests.test_missing_and_ambiguous_source_locator) ... ok
+test_output_budgets_paging_ties_and_exclusive_export (test_knowledge.KnowledgeTests.test_output_budgets_paging_ties_and_exclusive_export) ... ok
+test_pending_acceptance_and_explicit_supersession (test_knowledge.KnowledgeTests.test_pending_acceptance_and_explicit_supersession) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 1.703s
+
+OK

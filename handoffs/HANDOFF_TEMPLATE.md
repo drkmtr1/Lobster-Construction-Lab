@@ -8,7 +8,7 @@
 **OpenChamber session/model (if known):**  
 **Completion date and time zone:**
 
-Use the [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [prospective supplement](../docs/RESEARCH_GOVERNANCE_REV3.md) and [OpenChamber handoff protocol](../docs/OPENCHAMBER_HANDOFF.md). Identify an internal checkpoint or terminal handoff. An internal checkpoint can advance only through an authorized gate with the shared budget and review prerequisites satisfied.
+Use the [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [execution protocol](../docs/RESEARCH_EXECUTION.md) and [OpenChamber handoff protocol](../docs/OPENCHAMBER_HANDOFF.md). Identify an internal checkpoint or terminal handoff. An internal checkpoint can advance only through an authorized gate with the shared budget and review prerequisites satisfied.
 
 ## Precise mathematical target and restrictions
 
@@ -21,7 +21,7 @@ Use the [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [prospecti
 
 - Commands/scripts and exact configuration:
 - Environment/dependency versions:
-- Attempt and shared campaign limits, actual charges, review dependencies and remaining repair/rerun allowance:
+- Link the packet and resource account for actual limits, charges, review dependencies and remaining repair/rerun allowance. Use the [common continuity fields](CONTINUITY_TEMPLATE.md) for custody and exact publication readback.
 - Complete / incomplete / interrupted status and reasons:
 
 ## Evidence and independent checks

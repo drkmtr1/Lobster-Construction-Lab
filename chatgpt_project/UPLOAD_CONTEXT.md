@@ -1,6 +1,6 @@
 # Lobster Construction Lab — initial research context
 
-> **Historical starter snapshot.** The instructions and task descriptions below record the v0.1.0 release. For current work, use [the setup entry point](SETUP.md), [v34](PROJECT_INSTRUCTIONS.md), [baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). Follow current STATE and actual packet authority.
+> **Historical starter snapshot.** The instructions and task descriptions below record the v0.1.0 release. For current work, use [the setup entry point](SETUP.md), [the Project mirror](PROJECT_INSTRUCTIONS.md), [the Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). Follow current STATE and actual packet authority.
 
 **Snapshot:** version 0.1.0, November 20, 2026, Pacific/Honolulu. This is an upload snapshot; the Codex folder's `STATE.md` and research records become authoritative as work advances. ChatGPT uploads do not automatically synchronize with local files.
 

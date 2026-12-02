@@ -2,7 +2,7 @@
 
 **Strategic snapshot.** This view retains roadmap maintenance `50d85797cbe811715fdf452924538e6e9c004d80` and reconciles separate Director acceptance of D303 at exact symbolic and fixed-repair scope. All five D303 endpoints remain provisional. D304 alone is Owner-forwarded after verification. [D303 acceptance](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/D303_ACCEPTANCE.md) · [D303 handoff](../handoffs/CODEX-20261202-d303-core-spectrum-exchange.md) · [Live STATE](../STATE.md).
 
-Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) to turn an obligation into a Director decision. The roadmap supplies navigation and comparisons. Authority comes from the Owner and live task records; primary proofs and the topic ledgers own the exact mathematical position. [AGENTS](../AGENTS.md) · [Director baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Project v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) · [Prospective supplement](../docs/RESEARCH_GOVERNANCE_REV3.md).
+Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) to turn an obligation into a Director decision. The roadmap supplies navigation and comparisons. Authority comes from the Owner and live task records; primary proofs and the topic ledgers own the exact mathematical position. [AGENTS](../AGENTS.md) · [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Project mirror](../chatgpt_project/PROJECT_INSTRUCTIONS.md) · [Execution protocol](../docs/RESEARCH_EXECUTION.md).
 
 <a id="1-the-objective-and-what-would-finish-it"></a>
 ## A. Universal objective

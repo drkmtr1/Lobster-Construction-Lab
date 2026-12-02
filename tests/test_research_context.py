@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 from lcl import __main__ as cli
 from lcl import research_context
-from lcl.research_context import ARCHIVE, GUIDES, INDEX, LEDGERS, ROUTINE_BYTES
+from lcl.research_context import ARCHIVE, GUIDES, INDEX, LEDGERS, REV4_STATE_ARCHIVE, ROUTINE_BYTES
 from lcl.research_context import context, index_document, lookup
 
 
@@ -21,6 +21,7 @@ class ResearchContextTests(unittest.TestCase):
         self.root = Path(directory.name).resolve()
         self.put("STATE.md", "# Live\n\nAccepted D250.\n\n## One next action\n\nDirector review of LCL-CONTEXT-OPT-001.\n")
         self.put(ARCHIVE, "# Old state\n\nD212 interrupted and remains incomplete.\n")
+        self.put(REV4_STATE_ARCHIVE, "# Pre-revision-4 state\n\nD304 awaits Director review.\n")
         for path in (*LEDGERS, *GUIDES):
             self.put(path, "# Retained source\n")
         self.put("research/FINDINGS.md",
@@ -69,7 +70,7 @@ class ResearchContextTests(unittest.TestCase):
     def test_historical_view(self):
         full = context(self.root, full=True)
         self.assertIn("D212 interrupted and remains incomplete.", full)
-        for path in (ARCHIVE, *LEDGERS):
+        for path in (ARCHIVE, REV4_STATE_ARCHIVE, *LEDGERS):
             self.assertIn(f"# Source: {path}", full)
             self.assertIn((self.root / path).read_text(encoding="utf-8"), full)
         self.assertIn("Corrected manifest accounting", full)
@@ -148,6 +149,36 @@ class ResearchContextTests(unittest.TestCase):
                 self.assertIn("Pending at this dated checkpoint", result)
                 self.assertIn("inconsistent source-derived metadata", result)
                 self.assertIn(passage, result)
+
+    def test_archives_resolve_against_separate_checkpoints(self):
+        link = "[Proof](research/archived.md#premise)"
+        self.put(ARCHIVE, f"# Old D304 fixture\n\n{link}\n")
+        self.put(REV4_STATE_ARCHIVE, f"# Recent D304 fixture\n\n{link}\n")
+        self.put("research/archived.md", "# Premise\n")
+        self.make_index()
+        newer = research_context.STATE_ARCHIVES[REV4_STATE_ARCHIVE][1]
+        with patch.object(research_context, "historical_tree",
+                          side_effect=lambda project, rev: {"research/archived.md"} if rev == newer else set()):
+            indexed = lookup(self.root, "D304")
+            direct = lookup(self.root, "D304", direct=True)
+        for result in (indexed, direct):
+            old = result.split("— Old D304 fixture", 1)[1].split("\n- ", 1)[0]
+            recent = result.split("— Recent D304 fixture", 1)[1].split("\n- ", 1)[0]
+            self.assertIn("current only: research/archived.md#premise", old)
+            self.assertIn("historical + current: research/archived.md#premise", recent)
+            self.assertIn(f"Original source: STATE.md at {newer}", result)
+
+    def test_missing_archive_keeps_other_context(self):
+        (self.root / REV4_STATE_ARCHIVE).unlink()
+        self.assertIn(f"INCOMPLETE archived retrieval. Retrieve {REV4_STATE_ARCHIVE}", context(self.root, full=True))
+        self.assertIn("D212 interrupted", context(self.root, full=True))
+        self.assertIn(f"Missing expected sources: {REV4_STATE_ARCHIVE}", lookup(self.root, "D212"))
+
+    def test_stale_archive_metadata_falls_back_to_source(self):
+        self.put(REV4_STATE_ARCHIVE, "# Pre-revision-4 state\n\nExact late custody note for D304.\n")
+        result = lookup(self.root, "late custody note")
+        self.assertIn(f"source identity or entry count changed: {REV4_STATE_ARCHIVE}", result)
+        self.assertIn(f"{REV4_STATE_ARCHIVE}:1-3", result)
 
     def test_index_portable_across_line_endings(self):
         original = (self.root / INDEX).read_bytes()
