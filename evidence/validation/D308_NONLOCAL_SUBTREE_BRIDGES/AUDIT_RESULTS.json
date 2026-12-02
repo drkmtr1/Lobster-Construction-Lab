@@ -1,0 +1,353 @@
+{
+  "provisional": {
+    "Y1": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "scope": "first formal witness",
+      "shared_cap": null,
+      "counters": {
+        "events": 21608,
+        "proposals": 462,
+        "allocations": 0,
+        "generated": 381,
+        "expanded": 55,
+        "systems": 7,
+        "rows": 119,
+        "cpu_seconds": 0.046875,
+        "wall_seconds": 0.04487149999476969
+      },
+      "rounds": 82,
+      "peak_live": 7,
+      "branches": {
+        "Y1-v0-base": {
+          "patterns": 82,
+          "admitted": 6,
+          "root ownership": 6,
+          "orientation": 15,
+          "ownership": 10,
+          "partial collision": 8,
+          "returned": 2,
+          "attempted": 82,
+          "total": 216
+        },
+        "Y1-v0-plus2-v2": {
+          "patterns": 82,
+          "attempted": 82,
+          "total": 1944
+        },
+        "Y1-v2-base": {
+          "patterns": 72,
+          "admitted": 11,
+          "root ownership": 22,
+          "orientation": 38,
+          "partial collision": 16,
+          "returned": 10,
+          "ownership": 29,
+          "system": 7,
+          "positive lows infeasible": 2,
+          "forced collision": 4,
+          "attempted": 72,
+          "total": 72
+        },
+        "Y1-v2-plus2-v0": {
+          "patterns": 82,
+          "attempted": 82,
+          "total": 648
+        }
+      },
+      "capped": 0,
+      "worker": {
+        "events": 379005,
+        "input_bytes": 22764556,
+        "output_bytes": 106741,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 0.984375,
+        "native_wall": 1.0705205999547616,
+        "peak_process": 42311680
+      },
+      "branch": "Y1-v2-base",
+      "width": 5,
+      "literal": true,
+      "threshold": [
+        1,
+        0,
+        1046,
+        1
+      ],
+      "threshold_m": 1025
+    },
+    "Y2": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "scope": "first formal witness",
+      "shared_cap": null,
+      "counters": {
+        "events": 14900084,
+        "proposals": 33829,
+        "allocations": 0,
+        "generated": 24224,
+        "expanded": 10711,
+        "systems": 4564,
+        "rows": 222170,
+        "cpu_seconds": 44.125,
+        "wall_seconds": 44.358301800093614
+      },
+      "rounds": 2879,
+      "peak_live": 76,
+      "branches": {
+        "Y2-v1-base": {
+          "patterns": 2879,
+          "admitted": 162,
+          "root ownership": 484,
+          "orientation": 9121,
+          "partial collision": 2134,
+          "ownership": 10574,
+          "returned": 86,
+          "system": 4564,
+          "forced collision": 3935,
+          "positive lows infeasible": 628,
+          "attempted": 2879,
+          "total": 15552
+        },
+        "Y2-v1-plus2-v3": {
+          "patterns": 2879,
+          "attempted": 2879,
+          "total": 139968
+        },
+        "Y2-v3-base": {
+          "patterns": 2879,
+          "attempted": 2879,
+          "total": 15552
+        },
+        "Y2-v3-plus2-v1": {
+          "patterns": 2879,
+          "attempted": 2879,
+          "total": 139968
+        }
+      },
+      "capped": 0,
+      "worker": {
+        "events": 15257506,
+        "input_bytes": 22737389,
+        "output_bytes": 79576,
+        "receipt_write_events": 11,
+        "protected_calls": 0,
+        "native_cpu": 45.203125,
+        "native_wall": 45.43041939998511,
+        "peak_process": 42180608
+      },
+      "branch": "Y2-v1-base",
+      "width": 115,
+      "literal": false,
+      "threshold": [
+        1,
+        2377,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "threshold_m": 1840
+    },
+    "Y3": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "scope": "first formal witness",
+      "shared_cap": null,
+      "counters": {
+        "events": 2816399,
+        "proposals": 12917,
+        "allocations": 0,
+        "generated": 8389,
+        "expanded": 5020,
+        "systems": 1504,
+        "rows": 58920,
+        "cpu_seconds": 10.53125,
+        "wall_seconds": 10.589654100011103
+      },
+      "rounds": 553,
+      "peak_live": 65,
+      "branches": {
+        "Y3-a-base": {
+          "patterns": 553,
+          "admitted": 69,
+          "root ownership": 69,
+          "orientation": 1729,
+          "partial collision": 514,
+          "ownership": 1869,
+          "returned": 21,
+          "system": 606,
+          "forced collision": 587,
+          "positive lows infeasible": 19,
+          "attempted": 553,
+          "total": 1296
+        },
+        "Y3-a-plus2-b": {
+          "patterns": 553,
+          "attempted": 553,
+          "total": 11664
+        },
+        "Y3-b-base": {
+          "patterns": 432,
+          "admitted": 56,
+          "root ownership": 56,
+          "orientation": 2674,
+          "partial collision": 864,
+          "returned": 39,
+          "ownership": 3051,
+          "system": 898,
+          "forced collision": 842,
+          "positive lows infeasible": 55,
+          "attempted": 432,
+          "total": 432
+        },
+        "Y3-b-plus2-a": {
+          "patterns": 553,
+          "attempted": 553,
+          "total": 3888
+        }
+      },
+      "capped": 0,
+      "worker": {
+        "events": 3171119,
+        "input_bytes": 22674438,
+        "output_bytes": 16618,
+        "receipt_write_events": 11,
+        "protected_calls": 0,
+        "native_cpu": 11.5,
+        "native_wall": 11.645037800073624,
+        "peak_process": 41877504
+      },
+      "branch": "Y3-b-base",
+      "width": 183,
+      "literal": false,
+      "threshold": [
+        0,
+        1,
+        3840,
+        1,
+        1
+      ],
+      "threshold_m": 2929
+    },
+    "Y4": {
+      "status": "INCOMPLETE",
+      "scope": "shared cap",
+      "shared_cap": "rows",
+      "counters": {
+        "events": 351418001,
+        "proposals": 366553,
+        "allocations": 0,
+        "generated": 217511,
+        "expanded": 168225,
+        "systems": 82983,
+        "rows": 5000000,
+        "cpu_seconds": 1037.234375,
+        "wall_seconds": 1044.2334920000285
+      },
+      "rounds": 2060,
+      "peak_live": 730,
+      "branches": {
+        "Y4-y-base": {
+          "patterns": 2060,
+          "admitted": 341,
+          "root ownership": 679,
+          "orientation": 47521,
+          "partial collision": 10389,
+          "returned": 95,
+          "ownership": 54054,
+          "system": 26715,
+          "forced collision": 24399,
+          "positive lows infeasible": 2316,
+          "attempted": 2060,
+          "total": 15552
+        },
+        "Y4-y-plus2-a": {
+          "patterns": 2060,
+          "attempted": 2060,
+          "total": 139968
+        },
+        "Y4-y-plus2-b": {
+          "patterns": 2060,
+          "attempted": 2060,
+          "total": 139968
+        },
+        "Y4-a-base": {
+          "patterns": 2060,
+          "admitted": 306,
+          "root ownership": 306,
+          "orientation": 50115,
+          "partial collision": 10518,
+          "returned": 64,
+          "ownership": 56746,
+          "system": 28134,
+          "forced collision": 27871,
+          "positive lows infeasible": 263,
+          "attempted": 2060,
+          "total": 15552
+        },
+        "Y4-a-plus2-y": {
+          "patterns": 2060,
+          "attempted": 2060,
+          "total": 139968
+        },
+        "Y4-a-plus2-b": {
+          "patterns": 2060,
+          "attempted": 2060,
+          "total": 139968
+        },
+        "Y4-b-base": {
+          "patterns": 2060,
+          "admitted": 306,
+          "root ownership": 306,
+          "orientation": 50115,
+          "partial collision": 10518,
+          "returned": 64,
+          "ownership": 56746,
+          "system": 28134,
+          "forced collision": 27870,
+          "positive lows infeasible": 263,
+          "attempted": 2060,
+          "total": 15552
+        },
+        "Y4-b-plus2-y": {
+          "patterns": 2060,
+          "attempted": 2060,
+          "total": 139968
+        },
+        "Y4-b-plus2-a": {
+          "patterns": 2060,
+          "attempted": 2060,
+          "total": 139968
+        }
+      },
+      "capped": 0,
+      "worker": {
+        "events": 351777438,
+        "input_bytes": 22784287,
+        "output_bytes": 126476,
+        "receipt_write_events": 11,
+        "protected_calls": 0,
+        "native_cpu": 1040.671875,
+        "native_wall": 1045.1822271000128,
+        "peak_process": 48848896
+      },
+      "branch": null,
+      "width": null,
+      "literal": false,
+      "threshold": null,
+      "threshold_m": null
+    }
+  },
+  "status": "PASS",
+  "metrics": {
+    "input_bytes": 6070551,
+    "events": 253334,
+    "named_labelings": 2,
+    "named_differences": 2050,
+    "crossings": 0,
+    "retained_edges": 23,
+    "formal_systems": 3
+  },
+  "cpu_seconds": 0.15625,
+  "wall_seconds": 0.1868545999750495
+}

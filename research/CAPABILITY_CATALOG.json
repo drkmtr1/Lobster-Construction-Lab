@@ -7999,6 +7999,62 @@
       "title": "Marked structural barriers and width-independent affine seam decision",
       "topology": "Arbitrary actual caterpillar cores of lobsters; exact barrier components are analytical and preserve the original graph."
     },
+    "K-D308-NONLOCAL-SUBTREE-BRIDGE": {
+      "aliases": [
+        "missing maximum subtree",
+        "physical three-edge bridge",
+        "common inactive center",
+        "distance-three separated growers"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D304-FOLDED-COLUMN-GROWTH",
+        "K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION",
+        "K-D307-BARRIER-AFFINE-SEAM"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D308 nonlocal consistent-subtree bridges and common-center reduction",
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md",
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/AUDIT_RESULTS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5191",
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md",
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/AUDIT_RESULTS.json"
+      ],
+      "domain": "Independent selected growth at sufficient quotas under the unchanged D306 magnitude bound; finite residual or all remaining growing hosts share an inactive even-degree center.",
+      "exclusion": "The reduction gives no arbitrary common-center supply, residual decision or bound on structural size. Y1–Y3 provisional, Y4 INCOMPLETE under a shared resource cap.",
+      "id": "K-D308-NONLOCAL-SUBTREE-BRIDGE",
+      "input": "Actual nonleaf caterpillar core, fixed quotas and growing parities, with two actual selected hosts at distance at least three.",
+      "investigations": [
+        "D308"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Construct the actual middle subtree with independently equal positive inventories minus its maximum. Insert three exact bridge weights to close both palettes and recover a marked high growth port.",
+      "navigation": [
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md",
+        "handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md",
+        "handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md"
+      ],
+      "origin": "research/FINDINGS.md:5195",
+      "output": "Exact named independent ordinary supplier on the stated threshold domain and a quantified common-center necessary condition for a possible nongraceful original with two or more large quotas.",
+      "ports": "Actual zero root, original barrier and middle subtree ports, physical high terminal and retained special leaf.",
+      "primary": [
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/PROOFS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/PROOFS.md"
+      ],
+      "resources": "One missing positive maximum, distinct low dyadic classes, high offsets, exact signed affine ownership, pure zero seam and guarded folded growth.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Nonlocal consistent-subtree bridge and common-center reduction",
+      "topology": "Arbitrary actual caterpillar cores including zero barriers and fixed off-path subtrees."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9005,9 +9061,25 @@
       "sha256_lf": "87d315742e70fd1459eba2f770dc2a26ad15e4d0325d0bb1072ff28ad83b38b0",
       "utf8_lf_bytes": 16956
     },
+    "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/AUDIT_RESULTS.json": {
+      "sha256_lf": "4d1e47be74dec7b7543c92451629f4ae2d888554f84bb559977b1ec86834384f",
+      "utf8_lf_bytes": 8791
+    },
+    "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md": {
+      "sha256_lf": "af940ca79ef2215612ea9d47f273a3d5d54ca0ca57cac69a756970eddfaae0c9",
+      "utf8_lf_bytes": 5648
+    },
     "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/D307_ACCEPTANCE.md": {
       "sha256_lf": "7625840c82399bbc3d382cf5217269d757a4e9edd28f48deb897f0948f1d5db2",
       "utf8_lf_bytes": 2316
+    },
+    "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md": {
+      "sha256_lf": "541cb5b9f4dd2a5d580dc7ae6eaf1aad834d2c0b84c13820af05309401a79e36",
+      "utf8_lf_bytes": 5997
+    },
+    "evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/PROOFS.md": {
+      "sha256_lf": "d0885d9d03e782a9ed8776138b10b9b903711020f366ef800419f8b72543e2b1",
+      "utf8_lf_bytes": 13689
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9212,6 +9284,10 @@
     "handoffs/CODEX-20261202-d307-structural-affine-realizability.md": {
       "sha256_lf": "67a904c0dd4b87a3215ddacd578cd26bff5c9dbb7843efbd71dd06428c69bbc1",
       "utf8_lf_bytes": 4213
+    },
+    "handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md": {
+      "sha256_lf": "24e179a4b86ba336975c250c5fca2b2a7cc71f380bdba3bf21b4b8fcdb7d1086",
+      "utf8_lf_bytes": 3935
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9574,16 +9650,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "32cbf1ce2ac0ede7e82a7de9ab1afec77176cc4b137cd051992e1cc2c91d871c",
-      "utf8_lf_bytes": 395848
+      "sha256_lf": "7712462b4d6e3538e0347c8037acb06b7ace0d3c37e327d92d7f5023be95b81d",
+      "utf8_lf_bytes": 396680
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "e8e97cd4c0bfc65f251f22df41919594c1dfe205ebd3c38c08d54de27b975c5b",
-      "utf8_lf_bytes": 205112
+      "sha256_lf": "ab95c1a3f140950ba9665e69336fe88ea3c88ec281f8a49d345fc4ca2b3f1ec0",
+      "utf8_lf_bytes": 206000
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "ddc991e1320895d06a4a3bdbff46d3cf3d3bd7958c3125582cf9c967e4451e68",
-      "utf8_lf_bytes": 546572
+      "sha256_lf": "aca08bd49e81a2f7c8dfc1a7342db60c8e74a7a58729bbb5cadac5ef83921ede",
+      "utf8_lf_bytes": 549978
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9654,8 +9730,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "bfcfc80ae74afc8b205899a2a7aa3a25fcced63af3d0de3ee62b835f562d7756",
-      "utf8_lf_bytes": 236029
+      "sha256_lf": "c00c28df42bef6d5ba4f6ef6b4ef336ae929bda3a02449b32d97786b0d9b6a5a",
+      "utf8_lf_bytes": 236871
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

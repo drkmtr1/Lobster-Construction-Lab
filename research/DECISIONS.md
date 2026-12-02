@@ -1804,3 +1804,7 @@ The independently reviewed scoped proof and actual fixed admission satisfied D.2
 ## D307 Director acceptance and D308 intake
 
 The Director accepts the exact D307 barrier, finite magnitude, affine, determinant and P3 results and provisional X1–X4 custody. D308 alone studies independent distant nonlocal bridges and the bounded common-center complement. C02 KEEP r4/v35. [D307 acceptance](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/D307_ACCEPTANCE.md) · [D308 decision](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md).
+
+## D308 nonlocal bridge and common-center closeout
+
+Independent mathematical and executed implementation gates admitted only the preselected four-face complement. The result is an independent bridge and exact scoped magnitude reduction awaiting Director disposition, plus provisional Y1 literal and Y2/Y3 formal-only with Y4 resource INCOMPLETE. Retain the actual Y4 cap, in-flight system and unvisited types. No defect repair, invalidation, rerun, Certification, extra counts or new strategy. C02 KEEP r4/v35. Sole next action is independent Director C01/S04 review of D308. [Single decision](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md) · [Admission](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md).
