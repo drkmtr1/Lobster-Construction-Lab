@@ -1,0 +1,414 @@
+{
+  "provisional": {
+    "B": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "one audited base candidate sealed",
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "active types": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 216,
+            "done": true,
+            "outcomes": {
+              "active types": 100,
+              "bands": 16,
+              "parity": 84,
+              "tail": 13,
+              "extreme": 3
+            }
+          },
+          "S": {
+            "proposed": 216,
+            "done": true,
+            "outcomes": {
+              "parity": 74,
+              "bands": 56,
+              "coordinates": 52,
+              "spectrum": 8,
+              "active types": 18,
+              "tail": 8
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 10539,
+            "done": false,
+            "outcomes": {
+              "active types": 2046,
+              "bands": 2544,
+              "parity": 1765,
+              "coordinates": 2784,
+              "spectrum": 816,
+              "tail": 469,
+              "extreme": 85,
+              "no seam allocation": 15,
+              "duplicate": 15
+            }
+          },
+          "S": {
+            "proposed": 10539,
+            "done": false,
+            "outcomes": {
+              "parity": 377,
+              "bands": 8148,
+              "coordinates": 1716,
+              "spectrum": 65,
+              "active types": 162,
+              "tail": 24,
+              "extreme": 8,
+              "no seam allocation": 19,
+              "duplicate": 19,
+              "supplied": 1
+            }
+          }
+        }
+      },
+      "counters": {
+        "events": 697222,
+        "proposals": 21512,
+        "allocations": 35,
+        "generated": 21801,
+        "expanded": 21801,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.7894442999968305
+      },
+      "retained_distinct": 35,
+      "proposal_bound": 39314,
+      "worker": {
+        "events": 993889,
+        "input_bytes": 18902983,
+        "output_bytes": 14408,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 1.796875,
+        "native_wall": 1.888262000051327,
+        "peak_process": 23699456
+      },
+      "source": "S",
+      "cuts": [
+        1,
+        5
+      ],
+      "threshold": [
+        0,
+        15,
+        0,
+        2,
+        2,
+        2,
+        173
+      ]
+    },
+    "D": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "one audited base candidate sealed",
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "active types": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 3,
+            "done": false,
+            "outcomes": {
+              "active types": 2,
+              "bands": 1
+            }
+          },
+          "S": {
+            "proposed": 3,
+            "done": false,
+            "outcomes": {
+              "parity": 2,
+              "supplied": 1
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          },
+          "S": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          }
+        }
+      },
+      "counters": {
+        "events": 51941,
+        "proposals": 8,
+        "allocations": 1,
+        "generated": 126,
+        "expanded": 126,
+        "cpu_seconds": 0.15625,
+        "wall_seconds": 0.14891190000344068
+      },
+      "retained_distinct": 1,
+      "proposal_bound": 166754,
+      "worker": {
+        "events": 349148,
+        "input_bytes": 18907054,
+        "output_bytes": 18475,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 0.984375,
+        "native_wall": 1.0325072000268847,
+        "peak_process": 23695360
+      },
+      "source": "S",
+      "cuts": [
+        0
+      ],
+      "threshold": [
+        47,
+        0,
+        0,
+        1,
+        0,
+        255,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "E": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "one audited base candidate sealed",
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "active types": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "active types": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 148,
+            "done": false,
+            "outcomes": {
+              "active types": 34,
+              "bands": 84,
+              "parity": 14,
+              "tail": 11,
+              "extreme": 3,
+              "no seam allocation": 2
+            }
+          },
+          "S": {
+            "proposed": 148,
+            "done": false,
+            "outcomes": {
+              "active types": 43,
+              "no seam allocation": 5,
+              "duplicate": 5,
+              "parity": 11,
+              "coordinates": 19,
+              "bands": 64,
+              "supplied": 1
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          },
+          "S": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          }
+        }
+      },
+      "counters": {
+        "events": 82813,
+        "proposals": 298,
+        "allocations": 8,
+        "generated": 400,
+        "expanded": 400,
+        "cpu_seconds": 0.1875,
+        "wall_seconds": 0.17911739996634424
+      },
+      "retained_distinct": 8,
+      "proposal_bound": 244402,
+      "worker": {
+        "events": 380222,
+        "input_bytes": 18908840,
+        "output_bytes": 20264,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 1.453125,
+        "native_wall": 1.5427877999609336,
+        "peak_process": 23429120
+      },
+      "source": "S",
+      "cuts": [
+        2
+      ],
+      "threshold": [
+        39,
+        0,
+        1,
+        0,
+        0,
+        0,
+        265,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "H": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "one audited base candidate sealed",
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "active types": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 11,
+            "done": false,
+            "outcomes": {
+              "active types": 4,
+              "bands": 7
+            }
+          },
+          "S": {
+            "proposed": 11,
+            "done": false,
+            "outcomes": {
+              "parity": 4,
+              "no seam allocation": 1,
+              "duplicate": 1,
+              "coordinates": 4,
+              "supplied": 1
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          },
+          "S": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          }
+        }
+      },
+      "counters": {
+        "events": 41021570,
+        "proposals": 24,
+        "allocations": 2,
+        "generated": 117787,
+        "expanded": 117787,
+        "cpu_seconds": 109.265625,
+        "wall_seconds": 109.87532220000867
+      },
+      "retained_distinct": 2,
+      "proposal_bound": 640642,
+      "worker": {
+        "events": 41319521,
+        "input_bytes": 18913441,
+        "output_bytes": 24868,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 110.875,
+        "native_wall": 111.32683779997751,
+        "peak_process": 23744512
+      },
+      "source": "S",
+      "cuts": [
+        0
+      ],
+      "threshold": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        142,
+        1,
+        2,
+        343,
+        2,
+        1,
+        2
+      ]
+    }
+  },
+  "status": "PASS",
+  "metrics": {
+    "input_bytes": 333672,
+    "events": 17940,
+    "source_differences": 775,
+    "named_labelings": 8,
+    "named_differences": 1474,
+    "crossings": 16
+  },
+  "cpu_seconds": 0.046875,
+  "wall_seconds": 0.08113710000179708
+}

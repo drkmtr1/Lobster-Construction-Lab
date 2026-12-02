@@ -1,0 +1,11 @@
+# D304 navigation and custody
+
+The generated index and catalog passed both CLI checks. The index adds one handoff, and the sole added capability is K-D304-FOLDED-COLUMN-GROWTH with pending status. Existing capability rows are unchanged. The source and new-link check resolved 79 links before this custody note and its manifest were written. The authoritative STATE and handoff give the same single next action.
+
+One worktree on main matched the separately published D303 acceptance at `43a71f0f5a14f040bd0daf6804d65e39b06e4c8f` before publication. Final prepublication checks matched the raw length, SHA-256 and committed blob identity of 91 D303 manifest entries and seven protected blobs. D302 and D303 evidence trees remained unchanged. The local and remote annotated baseline object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d` and peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70` matched. The two read-only upstream main pins matched `858a8c1fcfda87ba40bb1adee498a6131504a803` and `e48b94eec4091b4fe189e325cab2eda464409943`.
+
+Readback found no active LCL worker or second LCL writer. The already-open OpenChamber application and its server had no LCL command-line binding or observed research child. The two historical zero-byte markers permitted exclusive read and were unchanged. The preexisting malformed Codex capture ref remains untouched. All four scientific workers and the controllers drained in their native receipts.
+
+All 47 bound sources and 99 runtime entries matched exact raw lengths and SHA-256 values in both qualification and Discovery freezes. The prelabel named scientific originals and seeds agree with the release copies. The [artifact manifest](MANIFEST.json) gives the raw lengths, hashes and Git blob identities. The archive carries no runtime executable, cache, credentials or unrelated local work. The handoff's containing commit is reported with actual remote verification outside the commit itself.
+
+The frozen standalone audit has one trailing blank line. The staged whitespace check initially flagged that line. A path-specific blank-at-EOF exemption preserves the qualified executable bytes and leaves all other whitespace checks enabled. No frozen source or scientific receipt changed.

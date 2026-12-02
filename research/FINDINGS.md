@@ -5066,3 +5066,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D304 folded-column insertion and independent multi-quota growth
+
+**Pending Director review.** The independently checked construction starts with an actual named exact completion on fixed mixed endpoint bands and an exact pure anchor seam. Insertion and direct or buffered recoloring supply independent even growth above an explicit fixed overhead vector in one parity/support class. Both outer seams survive guarded insertion. Universal fixed-band seam supply fails on the even endpoint-only P3 class, which retains ordinary gracefulness by D301. B/D/E/H supplied four provisional base/seam certificates. None supplies arbitrary initial bases or changes accepted ordinary coverage. [Proof](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md) · [Renewal](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/SEAM_RENEWAL.md) · [Closeout](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D304-FOLDED-COLUMN-GROWTH",
+  "investigations":["D304"],
+  "kind":"reconstruction",
+  "status":"pending",
+  "title":"Pure folded-column seam and independent even quota growth",
+  "aliases":["pure anchor crossing mask","two-lane column insertion","buffered same-type recoloring","fixed parity and support growth orthant"],
+  "mechanism":"Splice the exact pure anchor crossing pattern. Use direct opposite-host pairs or a buffer to recolor both label lanes without changing the two difference targets.",
+  "input":"Independently supplied exact named completion, fixed integral endpoint offsets in 0..B, m at least 16B, actual retained low zero, both active types and a pure interior anchor seam.",
+  "topology":"Fixed actual nonleaf caterpillar core with pendant additions at existing active original hosts.",
+  "domain":"Independent nonnegative pair increments above the stated fixed overhead, retaining support and parity. Guarded growth preserves both outer seams. B/D/E/H base predicates are provisional.",
+  "ports":"Actual core, host and old leaf names, exact signed folded source and difference slots, anchor and opposite active buffer.",
+  "resources":"Separate old and added label and difference palettes; exact crossing-mask type and positions; finite blocks with fixed overhead at the anchor and buffer.",
+  "output":"Named enlarged originals at their actual size and two usable seams, conditional on the input base and exact seam.",
+  "exclusion":"The actual P3 with positive even endpoint quotas and middle zero cannot admit the fixed-band mixed-type pure-seam premises. D301 independently supplies the obstructing ordinary originals. Independent arbitrary bases, sparse quotas and changing offset scales remain open.",
+  "dependencies":["K-D296-NONUNIFORM-AFFINE-STRIPS","K-D301-RESIDUAL-RESOURCE-PATHS"],
+  "compatibility":[],
+  "primary":["evidence/validation/D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md","evidence/validation/D304_FOLDED_COLUMN_GROWTH/SEAM_RENEWAL.md"],
+  "disposition":["research/FINDINGS.md::## D304 folded-column insertion and independent multi-quota growth","evidence/validation/D304_FOLDED_COLUMN_GROWTH/AUDIT_RESULTS.json"],
+  "navigation":["handoffs/CODEX-20261202-d304-folded-column-growth.md","evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md"],
+  "supersedes":[]
+}
+```
