@@ -1,0 +1,17 @@
+# D305 source-linked selection record
+
+## Authority and starting position
+
+The Owner-forwarded D305 packet selects one finite Development/Discovery campaign under [revision 4](../../../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [Project v35](../../../chatgpt_project/PROJECT_INSTRUCTIONS.md), [execution](../../../docs/RESEARCH_EXECUTION.md) and the [selection worksheet](../../../docs/RESEARCH_SELECTION.md). The live four-source gate and actual custody were reconciled at `5f8b56bceb33e8fe75d032b65a1d66f0d279d9bc`. Publish the [D304 acceptance](D304_ACCEPTANCE.md) before D305 execution. C02 KEEP. Earlier contracts remain at their actual historical terms.
+
+MT-03/04/08/11/12 requires independent first base and seam supply. Ordinary gracefulness and structural eligibility of this construction are different questions. The ordinary residual is the original universe outside the exact union of applicable accepted suppliers. The packet selects general fixed-support and parity magnitude growth on arbitrary structures, with independent physical inputs. It does not test universal gracefulness directly.
+
+## Alternatives and leverage
+
+Recursive physical child pairing can supply exact equal palettes and compatible geometry without a solved target. D297's consistent initialization supplies the comparative invariant. D298–D300 require their own reserve capacities. D296 affine strips and D303 core placement exchanges offer different evidence and independent input contracts. D301 refutes universal fixed-band placement on its exact P3 sequence, and D304 accepts a conditional magnitude consumer rather than universal initial supply. A constructive proof for eligible supports would remove simultaneous base/seam supply as a separate obligation on that admitted domain. Sparse quotas, ineligible support, and wider geometries remain distinct. [D297 proof](../../../research/D297_ROOT_CONSISTENT_PARITY_BASES.md) · [D299](../../../research/D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [D300](../../../research/D300_RESERVED_LAYER.md) · [D301](../../../research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [D304](../D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md).
+
+## Preselected stages and expected outcomes
+
+Independently challenge the candidate construction, grid and dense bound, then freeze and qualify only the affine boundary-palette menu and original cohort J/K/L/M. They are outside the stated recursive eligibility criterion. A provisional positive would show that criterion is not necessary for the tested consistent-band supply. Capped or unsupplied instances retain the actual bounded scope. The complement cannot change the selected envelope, indicate nongracefulness, or promote a negative. All cases use one worker and controller, one repository integrator and two separate reviewers. Apply the exact packet limits, three individually reviewed defect-only reserves and one possible qualifying invalidation rerun. A scoped gate failure or S04 trigger returns the affected work to Director review.
+
+Actual proof, frozen admission and outcomes will be recorded in their separate evidence sources as the authorized stages finish. S07 bridge: find independent first seams from the core and support, then grow actual quotas in a proved orthant. Remaining gap: sparse quotas, ineligible support and arbitrary wide or moving-band combinations outside the accepted union. Exit at the scoped result and bounded complement interpretation or an earlier applicable gate, STOP for Director C01/S04.

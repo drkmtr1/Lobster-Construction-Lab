@@ -1,0 +1,13 @@
+# D304 Director acceptance and D305 authority
+
+The Director ACCEPTS D304 at `b7cb86283a63aba5ea003837a47390532915615d` within its precise supplied-base scope. The verified prospective governance checkpoint `5f8b56bceb33e8fe75d032b65a1d66f0d279d9bc` has D304 as immediate parent. D303 acceptance remains `43a71f0f5a14f040bd0daf6804d65e39b06e4c8f`.
+
+- Accepted mathematics comprises the exact folded boundary maps, pure-seam insertion, direct and buffered recoloring, the independent even growth orthant and guarded renewal of both outer seams.
+- Accept the fixed-band pure-seam obstruction on the P3 core with positive even endpoint quotas and zero middle quota. Its independent ordinary bypass remains applicable.
+- Accept custody of B/D/E/H. All four original certificates remain PROVISIONAL. Universal compatible base and seam supply is unresolved. No certified negative, new accepted ordinary domain, repairs or reruns. Preserve the unvisited strata, D303's five provisional endpoints, and D302's nine historical INCOMPLETE outcomes.
+- The Director matched all 65 manifested artifact blob identities and lengths at both the D304 and governance checkpoints. Independent reconstruction checked four exchanges, 775 source differences, eight final named labelings and 1,474 final differences, 699 pendant receipts, 16 crossing arcs and four threshold vectors. The Director did not replay Windows qualification, rehash the installed runtime independently or inspect current local processes.
+- The integrator separately matched 65 working-byte identities and Git entries at both checkpoints. The seven historically protected blobs match D304. The three authorized prospective policy changes are archived at exact prior scopes. The other four protected blobs, baseline annotated object and peel and both upstream pins matched. Main and the sole clean local worktree agreed, the legacy markers permitted exclusive read, and no matching active LCL worker or competing writer was observed. Preserve the malformed local capture ref, original D304 revision-3 contract, archives and scoped whitespace exemption.
+
+C02 KEEP revision 4 and v35. The Director can read v35 matching the exact 4,548-character repository mirror. Released revision 4 is verified in GitHub. External baseline attachment replacement and settings remain Owner-controlled. This record establishes neither machine settings readback nor additional adoption requirements.
+
+After this acceptance is separately published and read back, D305 alone is authorized by Owner forwarding. [D304 closeout](../D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md) · [D304 proofs](../D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md) · [D305 decision](DECISION.md).

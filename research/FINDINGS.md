@@ -5096,3 +5096,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D305 independent consistent-band initialization and structural support
+
+**Pending Director review.** Named paired children give a mixed-band consistent base and an exact zero-anchor seam wherever an active root has an eligible actual child. The explicit dense threshold F(s) therefore suffices for arbitrary independent full-positive quotas on an arbitrary actual core, with separate support/parity thresholds under the same eligibility rule. The forced high tail also implies adjacency of actual zero and maximum-core vertices, including cases with H<m. All four noneligible science supports J/K/L/M supplied provisional affine bases; their scale transfer is conditional on the actual supplied formal palettes. [Proofs](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md) · [Audit](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json) · [Closeout](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY",
+  "investigations":["D305"],
+  "kind":"standalone-supplier",
+  "status":"pending",
+  "title":"Independent consistent bands and zero-anchor seams on eligible supports",
+  "aliases":["finite rational dyadic grid","structural high child eligibility","dense all-positive threshold","separate affine palettes","maximum-core adjacency"],
+  "mechanism":"Choose actual high children recursively and pair actual children for equal label and weight resources. Complete exact unused palettes at zero and apply accepted D304.",
+  "input":"Actual nonleaf core, support and quota parity, an actual active root with an eligible child, and literal target quotas at or above the constructed vector.",
+  "topology":"Any actual nontrivial lobster core satisfying the eligible-root support rule. Full-positive support always satisfies it.",
+  "domain":"Independent even growth above explicit support/parity thresholds. Uniform F(s) for full-positive supports. Four noneligible affine certificates are provisional.",
+  "ports":"Actual active zero root, physical high child selections, actual retained and remaining pendant names, exact pure zero seam and opposite active buffer.",
+  "resources":"Distinct formal positive palettes, bounded rational grid, two separated endpoint bands, delayed integral midpoints, and equal leftover palettes at zero.",
+  "output":"An independently supplied base/seam and exact original reconstruction above threshold. A separate necessary maximum-core adjacency test and exact affine consumer.",
+  "exclusion":"The recursive rule does not apply when every active host is a core leaf and all inactive internal degrees are even. This is a restriction of the selector. General noneligible and sparse support supply remain open.",
+  "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D304-FOLDED-COLUMN-GROWTH","K-D301-RESIDUAL-RESOURCE-PATHS"],
+  "compatibility":[],
+  "primary":["evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/SCALE_LIFT.md"],
+  "disposition":["research/FINDINGS.md::## D305 independent consistent-band initialization and structural support","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json"],
+  "navigation":["handoffs/CODEX-20261202-d305-consistent-band-supply.md","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md"],
+  "supersedes":[]
+}
+```

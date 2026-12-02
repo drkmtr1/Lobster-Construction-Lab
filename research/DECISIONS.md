@@ -1779,3 +1779,7 @@ At published pre-edit main `b7cb86283a63aba5ea003837a47390532915615d`, the Owner
 ## D304 Director acceptance and D305 intake
 
 Accept D304's supplied-base growth, guarded seams, exact fixed-band P3 obstruction and provisional custody of all four endpoints; preserve exact exclusions, D303 and D302 histories and the original revision-3 contract. D305 alone targets independent first base and seam supply on actual eligible supports with a finite complementary affine menu. Publish this acceptance first. C02 KEEP r4/v35. [D304 acceptance](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/D304_ACCEPTANCE.md) · [D305 decision](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/DECISION.md).
+
+## D305 bounded complement and terminal review
+
+Follow the single [D305 decision](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/DECISION.md). Execute only the frozen affine J/K/L/M batch after independent fixed Repair 1 and repaired admission. Keep all four positives provisional, the scope proof independently reviewed and pending Director acceptance, and the one affine interpretation conditional. Preserve the failed fixed attempt and exact unaffected source closure. No scientific rerun or Certification. C02 KEEP r4/v35. [Closeout](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).

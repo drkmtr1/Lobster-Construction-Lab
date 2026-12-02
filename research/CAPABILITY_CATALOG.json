@@ -7827,6 +7827,62 @@
       "title": "Pure folded-column seam and independent even quota growth",
       "topology": "Fixed actual nonleaf caterpillar core with pendant additions at existing active original hosts."
     },
+    "K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY": {
+      "aliases": [
+        "finite rational dyadic grid",
+        "structural high child eligibility",
+        "dense all-positive threshold",
+        "separate affine palettes",
+        "maximum-core adjacency"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D304-FOLDED-COLUMN-GROWTH",
+        "K-D301-RESIDUAL-RESOURCE-PATHS"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D305 independent consistent-band initialization and structural support",
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5100",
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json"
+      ],
+      "domain": "Independent even growth above explicit support/parity thresholds. Uniform F(s) for full-positive supports. Four noneligible affine certificates are provisional.",
+      "exclusion": "The recursive rule does not apply when every active host is a core leaf and all inactive internal degrees are even. This is a restriction of the selector. General noneligible and sparse support supply remain open.",
+      "id": "K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY",
+      "input": "Actual nonleaf core, support and quota parity, an actual active root with an eligible child, and literal target quotas at or above the constructed vector.",
+      "investigations": [
+        "D305"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Choose actual high children recursively and pair actual children for equal label and weight resources. Complete exact unused palettes at zero and apply accepted D304.",
+      "navigation": [
+        "handoffs/CODEX-20261202-d305-consistent-band-supply.md",
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261202-d305-consistent-band-supply.md",
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md"
+      ],
+      "origin": "research/FINDINGS.md:5104",
+      "output": "An independently supplied base/seam and exact original reconstruction above threshold. A separate necessary maximum-core adjacency test and exact affine consumer.",
+      "ports": "Actual active zero root, physical high child selections, actual retained and remaining pendant names, exact pure zero seam and opposite active buffer.",
+      "primary": [
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md",
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/SCALE_LIFT.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md",
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/SCALE_LIFT.md"
+      ],
+      "resources": "Distinct formal positive palettes, bounded rational grid, two separated endpoint bands, delayed integral midpoints, and equal leftover palettes at zero.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Independent consistent bands and zero-anchor seams on eligible supports",
+      "topology": "Any actual nontrivial lobster core satisfying the eligible-root support rule. Full-positive support always satisfies it."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -8773,9 +8829,25 @@
       "sha256_lf": "3b8e55c30a8edb9f449f418cbdd2b704cb9cb106cb032dcdaef072462d497b64",
       "utf8_lf_bytes": 14747
     },
+    "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json": {
+      "sha256_lf": "1c33924492e8fae147557114b88c846eaab145d7e7b0c640697ea7773c75d760",
+      "utf8_lf_bytes": 3983
+    },
+    "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md": {
+      "sha256_lf": "83957c3b6fe5227b197ae89a7a69dfc09a42f061cf8ba8f03fc30d58060f0257",
+      "utf8_lf_bytes": 4552
+    },
     "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/D304_ACCEPTANCE.md": {
       "sha256_lf": "56130393f207a969fb07195668b9d3727d2021a612d272c446fd5ddfc2a90044",
       "utf8_lf_bytes": 2700
+    },
+    "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md": {
+      "sha256_lf": "2fa6d1af50529c59eaeadefb0cabc366ce92b6daf3d824339e8f43ae25a3db50",
+      "utf8_lf_bytes": 12605
+    },
+    "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/SCALE_LIFT.md": {
+      "sha256_lf": "02b0b2c197c7d414c575115b6650248c84c59b3cb24f6ec65f0bfb6458744f9b",
+      "utf8_lf_bytes": 1662
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -8968,6 +9040,10 @@
     "handoffs/CODEX-20261202-d304-folded-column-growth.md": {
       "sha256_lf": "ebb811486a5440b4c252af47ba173964bfbce9361ad4a598b2b2f4077de6dfe3",
       "utf8_lf_bytes": 3411
+    },
+    "handoffs/CODEX-20261202-d305-consistent-band-supply.md": {
+      "sha256_lf": "5ba045f43523502da3a3eef1d14f7239ea19e5896a8f6b8f7c8c1b0cc1fb3fbd",
+      "utf8_lf_bytes": 3301
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9330,16 +9406,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "a3c7382a6a13d0c39dfdcff1251694deefb25ca1039a4caece33b62c866293ca",
-      "utf8_lf_bytes": 391982
+      "sha256_lf": "9a5d15d8440fdd14136f1546091dd6b0859e7adbc7b3a393edc2002d84377ede",
+      "utf8_lf_bytes": 392590
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "a227d4fab4d155d346ac713a4acb008f1e80644264d88e863cebd7dc16ccbff7",
-      "utf8_lf_bytes": 201367
+      "sha256_lf": "346dded32ebd568d60af66369cb19f40fec85f8db4748709f50e4d1e46f5c9a8",
+      "utf8_lf_bytes": 202275
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "86332e7a1b2e89790e632a414114a1b639e88678ae0625af35cc35ce7704315a",
-      "utf8_lf_bytes": 535635
+      "sha256_lf": "a479bb28c9275d27e3235753656acf8a7b932d7ea80df2789983edd49abd4a92",
+      "utf8_lf_bytes": 539037
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9410,8 +9486,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "328249cad365114ea3a5c65d6913535ace51644cfb911d2d6c47eb9b8292f634",
-      "utf8_lf_bytes": 233001
+      "sha256_lf": "82a25384284d72bf276347278b9a21684aeb1d4bb32712902ac4e326895a2e5a",
+      "utf8_lf_bytes": 233824
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
