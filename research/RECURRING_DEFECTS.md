@@ -126,3 +126,7 @@ Fixed qualification independently replayed the pinned N159 signs and modular cut
 ## D294 residual-set parameter binding
 
 The old independent allocation call omitted its already-computed R argument. The literal unequal/zero-quota fixed fixture reproduced the post-admission TypeError before scientific qualification. Its exact failed files are preserved. The independently reviewed fix passes R to the proper endpoint slot, and the same named test passed both engines and reversal checks under a new fixed identity. The science adverse case hit an event cap without a new defect. [Diagnosis and limits](../evidence/validation/D294_CORE_SPECTRUM/REPAIR_001.md) · [Exact failure](../evidence/validation/D294_CORE_SPECTRUM/fixed-release-001/fixed-001/supervisor-failure.json) · [Executed regression](../evidence/validation/D294_CORE_SPECTRUM/fixed-release-002/fixed-001/CONTROL_RESULTS.json).
+
+## D295 fixed regression follow-through
+
+The fixed worker replayed the D294 repaired residual argument using the same known unequal/zero-quota named fixture and verified the archived bad call. It also exercised N159's exact sign and modular controls, N225's elementary moves and plateau, stale binding, altered receipts, no replacement, controlled interruption and complete drain. No D295 unqualified release or repair arose. [Fixed controls](../evidence/validation/D295_RESIDUE_LAYERS/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Reviews](../evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md).

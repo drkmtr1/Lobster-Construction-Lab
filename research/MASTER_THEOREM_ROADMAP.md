@@ -219,3 +219,7 @@ MT-03/04/07/08/09/10/11/12/13 gain a compact independent full-original exact-spe
 ### D294 accepted direct core-spectrum exchange
 
 MT-03/04/07/08/09/10/11/12/13 gain exact conditional direct reconstruction via adaptive high banks and low exchanges, without intermediate ancestry. Independent double-star and unit-corona supplies and last-bank extreme renewal give exact infinite domains. Coarse inventory, fixed endpoint and source-order exclusions delimit the architecture. One new source-compatible endpoint was audited. The capped dense predicate remains incomplete after primary exhaustion, and four exact predicates are unvisited. The S07 complement is joint placement and exchange supply for unbounded mixed-quota cores. [Proof](D294_CORE_SPECTRUM_EXCHANGE.md) · [Handoff](../handoffs/CODEX-20261201-d294-core-spectrum.md). [Acceptance](../evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
+
+### D295 residue-layer magnitude reduction
+
+MT-03/04/07/08/09/10/11/12/13 gain exact scaled-base colored layer allocation and a finite magnitude test conditional on the independently graceful named base, with constructive double-star, uniform and reservoir domains. The unbounded path-core obstruction disproves universal dense core-only progression. Wider-base selection and alternate mixed-quota reconstruction remain the S07 complement. Discovery closed symbolically and all six registered targets remain unvisited. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](../handoffs/CODEX-20261201-d295-residue-layers.md).

@@ -1,0 +1,9 @@
+# D295 handoff — Independent Director C01/S04 review
+
+D295 proves an exact residue-layer lift for independently graceful actual bases and a finite quota-profile description via colored regular bipartite decomposition. It gives constructive even-quota and mixed-quota reservoir domains, arbitrary double stars, and uniform suppliers with the actual forced tail. Weighted parity alone is insufficient. [Proof](../research/D295_RESIDUE_LAYER_INFLATION.md).
+
+The proposed universal dense core-only hypothesis is false. For every positive multiple of four s and every `Q≥s`, take a path core of s edges with endpoint quotas `Q−1,1`. Every proper core-only stride and tail is impossible. The same original has independent ordinary supply by retaining its rare-end leaf and using a stride-one extreme append. Wider bases at `Q=s` also fail proper-stride capacity. General mixed-quota selection beyond these obstructions remains open.
+
+The symbolic result closed discovery. All six exact registered cases are frozen and unvisited. Fixed qualification passed, including the Director-supplied dense stride-six operand and the actual retained-pendant case. The independent audit checked six lifts and 174 original/reverse differences. D294 acceptance was separately published at `8aaffb719f27555697a20f51c13f3fbf9d72bd25`; the old dense bank predicate remains INCOMPLETE. [Acceptance](../evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md) · [Dispositions](../evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json) · [Audit](../evidence/validation/D295_RESIDUE_LAYERS/ARCHIVE_AUDIT.json) · [Reviews and accounting](../evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md) · [Manifest](../evidence/validation/D295_RESIDUE_LAYERS/MANIFEST.json).
+
+**Sole next action:** Independent Director C01/S04 review of D295.

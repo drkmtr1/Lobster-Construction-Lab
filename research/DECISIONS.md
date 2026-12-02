@@ -1677,3 +1677,9 @@ Preserve the pre-science fixed failure and the separately reviewed residual-argu
 ## D294 Director acceptance and D295 authority
 
 The Director accepts D294 at exact scopes and preserves its capped and unvisited outcomes. D295 alone is authorized. The Director reports readable v29; v28 is the last confirmed Owner-adopted version in the repository. Adopted revision 2 and reliability v17 remain. [Acceptance](../evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
+
+## D295 residue layers and pooled profile circulation
+
+Verify the finite exact quota description of supplied bases and constructive reservoirs. The all-choice core-only stride obstruction on four-multiple path cores closes the discovery gate. Freeze the exact six identities and execute only prespecified fixed controls under a separately bounded qualification. [Registration](../evidence/validation/D295_RESIDUE_LAYERS/REGISTRATION.md).
+
+The separate mathematical review confirmed the stronger path-core exclusion for every Q≥s and the exact zero-host tail of the uniform dilation. Preserve all six exact scientific targets unvisited. Fixed-only qualification and archive audit passed, including the new dense control and historical D294 residual-argument regression. Preserve all prior incomplete outcomes and move to Director review. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Reviews and accounting](../evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md).

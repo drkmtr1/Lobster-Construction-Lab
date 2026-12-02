@@ -4796,3 +4796,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D294_CORE_SPECTRUM_EXCHANGE.md::## 1. Exact exchange and physical reconstruction","research/D294_CORE_SPECTRUM_EXCHANGE.md::## 2. Forced signs and exact limits of coarse inventories","research/D294_CORE_SPECTRUM_EXCHANGE.md::## 3. Quantified suppliers"]
 }
 ```
+
+## D295 residue-layer inflation and pooled quota circulation
+
+**Independently reviewed, pending Director disposition.** Scaled independently graceful actual bases have exact colored paired-row and self-row allocations and a forced zero-host tail. Integer regular bipartite decomposition gives an exact finite profile description at fixed base and designated ranks. Explicit cycles yield independent reservoir supply for all-even nonzero quotas on arbitrary support and stated mixed quotas on the full set. Arbitrary double stars and uniform coronas are supplied. Four-multiple path cores with endpoint quotas Q−1,1 exclude all proper core-only strides for every Q≥s, despite independent ordinary supply. Six fixed lifts passed qualification and all six scientific predicates remain unvisited. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Dispositions](../evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D295"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D295 residue-layer inflation and pooled quota circulation","evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d295-residue-layers.md","evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D295-RESIDUE-LAYER-INFLATION",
+  "kind":"reconstruction",
+  "title":"Residue-layer inflation on supplied graceful bases",
+  "aliases":["pooled circulation","colored layer profiles","forced zero tail","residue-layer magnitude reduction"],
+  "mechanism":"Scale a supplied graceful base and allocate paired residue rows, an optional central row and a forced tail using exact integer color quotas.",
+  "input":"An independently supplied named graceful actual base including the nonleaf core, a proper integer stride, actual designated hosts and extras quotas.",
+  "topology":"Actual original lobster bases with their retained names and original incidences. Independent core-only suppliers for arbitrary double stars and uniform pendant quotas on every core vertex.",
+  "domain":"Exact finite quota profiles, parity-dependent cycle extraction and explicit independent even and mixed reservoir domains.",
+  "ports":"Actual host base ranks, the zero host for any high tail, and optional central-row selection.",
+  "resources":"Complete label and difference residue cells, actual colored arcs and aggregate exact integer quotas.",
+  "output":"An exact original graceful endpoint whenever independently supplied layer profiles and tail meet all actual quotas.",
+  "exclusion":"Weighted parity can fail exact supply. Four-multiple path cores with quotas Q−1,1 exclude every proper core-only progression for all Q≥s. General wider-base and alternate supply remain open.",
+  "dependencies":["K-D294-CORE-SPECTRUM-EXCHANGE","K-D293-COMPACT-EXACT-SPECTRUM"],
+  "primary":["research/D295_RESIDUE_LAYER_INFLATION.md::## 1. Exact independently supplied base lift","research/D295_RESIDUE_LAYER_INFLATION.md::## 2. Pooled circulation and a finite quota description","research/D295_RESIDUE_LAYER_INFLATION.md::## 4. Core-only exact domains and an all-choice obstruction"]
+}
+```
