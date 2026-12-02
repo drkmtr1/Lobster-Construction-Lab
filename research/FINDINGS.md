@@ -5247,3 +5247,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D310 universal actual core-edge contraction and adaptive split
+
+**Independent symbolic and Discovery reviews passed. Director C01/S04 disposition pending.** Every actual core edge contracts to a named lobster with exactly one fewer core edge. An exact adaptive rank gap and two-host released palette characterize the declared split, with an independent compatible terminal-path selector on the ordinary caterpillar domain. In the provisional batch, 36 edges retain both successes and complete local failures; 19 also retain full-only contrasts. Seven originals exhibit this label sensitivity on every edge. Two C4-2 streams are INCOMPLETE before any quotient. Arbitrary branching-core compatibility, the residual-domain H_R and H_E questions, and universal ordinary coverage remain open. [Proofs](../evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Interpretation](../evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md) · [Audit](../evidence/validation/D310_CORE_EDGE_SPLIT/AUDIT_SUMMARY.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
+  "investigations":["D310"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Universal actual core-edge contraction and adaptive split",
+  "aliases":["strict core-size reduction","rank-gapped split","released two-host palette","compatible quotient"],
+  "mechanism":"Contract one actual nonleaf-core edge and restore its named endpoints by a rank insertion, ordered host-pair choice and exact two-host allocation.",
+  "input":"Named original lobster and actual core edge, plus independently supplied graceful quotient labeling.",
+  "topology":"Every actual lobster with a nonempty nonleaf-core edge set. Terminal path cores have an independent compatible sweep.",
+  "domain":"Universal structural contraction. Exact finite reconstruction within the selected gap and released-label model.",
+  "ports":"Two actual original nonleaf hosts, their exact incidences and pendant pools, and one actual merged quotient vertex.",
+  "resources":"Rank gap, unaffected difference intervals, actual fixed edges and both unused label and difference palettes.",
+  "output":"Strictly smaller actual core and a literal exact lift when the independently supplied quotient labeling passes the consumer.",
+  "exclusion":"Compatible quotient selection remains open for arbitrary branching cores. The bounded audit is provisional, with two C4-2 caps and unvisited suffixes.",
+  "dependencies":[],
+  "compatibility":[],
+  "primary":["evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md","evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md","references/upstream/mdl/N226_R226_two_host_completion.md"],
+  "disposition":["research/FINDINGS.md::## D310 universal actual core-edge contraction and adaptive split","evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md","handoffs/CODEX-20261202-d310-core-edge-split.md"],
+  "supersedes":[]
+}
+```

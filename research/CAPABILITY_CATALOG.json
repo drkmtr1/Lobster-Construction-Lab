@@ -8116,6 +8116,59 @@
       "title": "Common-center exchanges and all-support finite magnitude reduction",
       "topology": "Arbitrary actual caterpillar core with growers at neighbors of one inactive even-degree center; combined reduction across all cores at each fixed size."
     },
+    "K-D310-CORE-EDGE-ADAPTIVE-SPLIT": {
+      "aliases": [
+        "strict core-size reduction",
+        "rank-gapped split",
+        "released two-host palette",
+        "compatible quotient"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "disposition": [
+        "research/FINDINGS.md::## D310 universal actual core-edge contraction and adaptive split",
+        "evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5251",
+        "evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md"
+      ],
+      "domain": "Universal structural contraction. Exact finite reconstruction within the selected gap and released-label model.",
+      "exclusion": "Compatible quotient selection remains open for arbitrary branching cores. The bounded audit is provisional, with two C4-2 caps and unvisited suffixes.",
+      "id": "K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
+      "input": "Named original lobster and actual core edge, plus independently supplied graceful quotient labeling.",
+      "investigations": [
+        "D310"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Contract one actual nonleaf-core edge and restore its named endpoints by a rank insertion, ordered host-pair choice and exact two-host allocation.",
+      "navigation": [
+        "evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md",
+        "handoffs/CODEX-20261202-d310-core-edge-split.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md",
+        "handoffs/CODEX-20261202-d310-core-edge-split.md"
+      ],
+      "origin": "research/FINDINGS.md:5255",
+      "output": "Strictly smaller actual core and a literal exact lift when the independently supplied quotient labeling passes the consumer.",
+      "ports": "Two actual original nonleaf hosts, their exact incidences and pendant pools, and one actual merged quotient vertex.",
+      "primary": [
+        "evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md",
+        "evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md",
+        "references/upstream/mdl/N226_R226_two_host_completion.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md",
+        "evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md",
+        "references/upstream/mdl/N226_R226_two_host_completion.md"
+      ],
+      "resources": "Rank gap, unaffected difference intervals, actual fixed edges and both unused label and difference palettes.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Universal actual core-edge contraction and adaptive split",
+      "topology": "Every actual lobster with a nonempty nonleaf-core edge set. Terminal path cores have an independent compatible sweep."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9162,9 +9215,25 @@
       "sha256_lf": "33f45cbd8e2774bddb5a4497eeaa85173eac432833affc7ee74b74cd5543977f",
       "utf8_lf_bytes": 4039
     },
+    "evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md": {
+      "sha256_lf": "f8fc2ee13182b320db2ae6c6f22d600da3eef44befd5b5f8818fc5153316d13d",
+      "utf8_lf_bytes": 2233
+    },
     "evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md": {
       "sha256_lf": "32af42b1955eaed915f2c12fedb12815f782f45099762b8c6f96f19dd763a760",
       "utf8_lf_bytes": 2311
+    },
+    "evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md": {
+      "sha256_lf": "19cb118270b46a013ca54f7d296fb26745501ce3a6212d8a5b1e6063324dbba2",
+      "utf8_lf_bytes": 3039
+    },
+    "evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md": {
+      "sha256_lf": "b038887d289546d9429bb70325e7f44a83c898bd18b87a38366b92928102f861",
+      "utf8_lf_bytes": 5337
+    },
+    "evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md": {
+      "sha256_lf": "451f0647b9ab32e634abae622e12086e4bc3587eb3632c59f14bb68309c5d8fe",
+      "utf8_lf_bytes": 11131
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9377,6 +9446,10 @@
     "handoffs/CODEX-20261202-d309-common-center-exchange.md": {
       "sha256_lf": "d005d5aba4dbcfb350b6564f540d554bc066ed9c25dcd1475efa65b4d5505e00",
       "utf8_lf_bytes": 2837
+    },
+    "handoffs/CODEX-20261202-d310-core-edge-split.md": {
+      "sha256_lf": "dc051c98e1d9abe10c78ad76daebed511205598e4a257d44ead9e6540020a376",
+      "utf8_lf_bytes": 3445
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9739,16 +9812,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "ad810e80a56c954f1f049c751cfa7665bd9f789344f959f0ec2543a4e26d31aa",
-      "utf8_lf_bytes": 398503
+      "sha256_lf": "c9d2335b2c1a1b892897feb53435d71c93853c6d7b49d1c5e7396e305589d0e6",
+      "utf8_lf_bytes": 399223
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "986b9791f698597cb000707df43be3d3cff03210e105f7f343a7dc48c88fdf91",
-      "utf8_lf_bytes": 207252
+      "sha256_lf": "9fb1545bd177c9c5141146baa9580b41cef89b9abf51a720586c6e8b49669c4b",
+      "utf8_lf_bytes": 208181
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "5ecefaf8d337020f1d505766c8bc4aaa6565e29f3b306eea6879431f54da9256",
-      "utf8_lf_bytes": 553401
+      "sha256_lf": "68881b77488aac49237c1ddfb6a71953d765f9827845c1c279b832e5514e59cf",
+      "utf8_lf_bytes": 556404
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9819,8 +9892,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "96716adbdd6e4797277e870a78fd1ef1a84cc567baccd76aa047a89d210a3d8a",
-      "utf8_lf_bytes": 237944
+      "sha256_lf": "7cb79d2795b86095ddef201ac1b3ab05b2d4c9cfb608355e5abec65b6bed6d36",
+      "utf8_lf_bytes": 238775
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

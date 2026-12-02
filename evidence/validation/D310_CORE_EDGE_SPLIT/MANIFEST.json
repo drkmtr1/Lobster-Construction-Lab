@@ -1,0 +1,1910 @@
+{
+  "schema": 1,
+  "mode": "Development and PROVISIONAL Discovery",
+  "acceptance_parent": "2587154287c81bf55a3f11a260e8dd7f8b9eb453",
+  "accepted_D309": "92b46d169078353efafcd4aaffeba60fd3fa75ad",
+  "protected_blobs": {
+    "AGENTS.md": "7e947270af8904e6aa436ae7a1acfd62ae0e2a43",
+    "docs/RESEARCH_RELIABILITY.md": "9707a9d551103c1437e4d0e99f762c6924667441",
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "4c45adcd53953e44fccbe7423b2dbf80487e5fa1",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md": "d28f16c7fd0e7f78f666d346f597f423c0ad99f6",
+    "docs/RESEARCH_GOVERNANCE_REV3.md": "f0767d7b6d15563afe4db673bcb4157703ac8513",
+    "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "research/d280_signed_rounding/supervisor.py": "758c48fed85dcd29f4f59651c526e1c20cd8c458",
+    "docs/RESEARCH_EXECUTION.md": "9c5f55e56ee4d3a92b87d228da711fc7ef5de4f9"
+  },
+  "valid_historical_artifacts": [
+    8,
+    65,
+    66,
+    90
+  ],
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "policy": "C02 KEEP revision 4/v35",
+  "repairs": 0,
+  "reruns": 0,
+  "certification": 0,
+  "starts": 38,
+  "diagnostic": {
+    "positive": 36,
+    "negative": 36,
+    "contrast": 19,
+    "incomplete": [
+      "C4-2-e1",
+      "C4-2-e5"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/ACCOUNTING.md",
+      "bytes": 3655,
+      "sha256": "03aa1d26804783aa3dc33da7566dc63136224f2b81f403dd41f6a69bf7c751e4",
+      "git_blob": "c49e7e94963da23f7fc0c21793e41089fa3e84ec"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/ADMISSION_REVIEWS.md",
+      "bytes": 3561,
+      "sha256": "d82d42cec2a487cb390e37e33bfe0f1d7634c0e96d5e91250c7acbe7cd724750",
+      "git_blob": "905b55c4f195cd95ef997a32e814e7254f9b6691"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/AUDIT_SUMMARY.json",
+      "bytes": 39989,
+      "sha256": "a9ae2cd22435e1c70af159c2d4bb97c395cbbc83123284df6a25a70b27a8e340",
+      "git_blob": "7e78dc002864fe235f1e9f657057edc303ee9312"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md",
+      "bytes": 2233,
+      "sha256": "f8fc2ee13182b320db2ae6c6f22d600da3eef44befd5b5f8818fc5153316d13d",
+      "git_blob": "bb902dafbd4e892cff985fbf84b3a995886e60a3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/CONFIG.json",
+      "bytes": 517,
+      "sha256": "9cbd1169ece1596bdb310602f2b2f0311318cee08cb5c5c25ae7a050778655dc",
+      "git_blob": "d8c16d07cadee711de25696c91c7b8fd39afc46a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md",
+      "bytes": 2311,
+      "sha256": "32af42b1955eaed915f2c12fedb12815f782f45099762b8c6f96f19dd763a760",
+      "git_blob": "642650ea2aa3bded42aeeb888ffecfaf9e3b97ff"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md",
+      "bytes": 3039,
+      "sha256": "19cb118270b46a013ca54f7d296fb26745501ce3a6212d8a5b1e6063324dbba2",
+      "git_blob": "70934dadca9b0e21aa190fbca7f58744b1be9e60"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/DISCOVERY_READY.json",
+      "bytes": 434,
+      "sha256": "cf8b2d64f6afe36097fcdf759f7f792530a4e4da23a398bea914d8aef6296ae8",
+      "git_blob": "73498995448e2aacc24c1200ceb2bdcf8dbde224"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/FINAL_REVIEWS.md",
+      "bytes": 2288,
+      "sha256": "033b2d19f7e52d01cbb848b9969d90d4905ae91935a6cb9615dc598db0d2044b",
+      "git_blob": "2a99dba9cc78e2c4203e5624bbd908b453acf704"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/FIXED_MATH.md",
+      "bytes": 2052,
+      "sha256": "7e673e8949cfd5afe24449166d23776da5223c2eb0b57857300f7ac703fda6c7",
+      "git_blob": "4f0c902cc07ae3a79c48ab902c4e965a02bd770b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md",
+      "bytes": 5337,
+      "sha256": "b038887d289546d9429bb70325e7f44a83c898bd18b87a38366b92928102f861",
+      "git_blob": "1b5e8fcf2fc0f78b85f4dbcc5fea7358f8177c92"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/NAVIGATION_AND_CUSTODY.md",
+      "bytes": 1835,
+      "sha256": "d32afae04df2e319bc3692e56c0a908730e31324a3e1f7c3c8eb1fb79735ef32",
+      "git_blob": "302f357e592ab3c1fe3e760681a5e1e5ff86a186"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/ORIGINALS.json",
+      "bytes": 36870,
+      "sha256": "deaf559ed3fc9a40745d57091274d3abd2a636ed2b06dd2598a8f420a1273e7b",
+      "git_blob": "203f38c0d391818bd02e61b23d4a260c1c52bb06"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/OUTER-PREPARE-001.json",
+      "bytes": 443,
+      "sha256": "847b76e1e78c7dcfb58c632ea7f35bab544c57b0e954814fa8e4a6b0a5a18f3f",
+      "git_blob": "498890c179b8d2ff998ddaf1639ddfeca4af02e8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/OUTER-QUALIFY-001.json",
+      "bytes": 443,
+      "sha256": "7024050482fb9c7254ceb8ca8578438bb36552bea306fd6433e41306838cf884",
+      "git_blob": "a60c11d8e1cd1f50e772e82da372dab8539057a6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/OUTER-SCIENCE.json",
+      "bytes": 457,
+      "sha256": "7d845caeef1aa66df2a74ba10654bbb1d5ffcbbff45c09b567f6a35c670ae76f",
+      "git_blob": "69d75fa15a0c1e2f5f683a36cb6234a1af96afda"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md",
+      "bytes": 11131,
+      "sha256": "451f0647b9ab32e634abae622e12086e4bc3587eb3632c59f14bb68309c5d8fe",
+      "git_blob": "cfda47978765eb9b7187c168e451f7b134d0fc5d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/CONFIG.json",
+      "bytes": 80,
+      "sha256": "df30122482cb7ef6009ea64dec22253c33361c07d6e6e371e3ce153545593ec7",
+      "git_blob": "e16df0e99680a87a6133eba8611ebca8a5b0920b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/CONTROLLER.json",
+      "bytes": 135,
+      "sha256": "c0280619b6d573f8f2a8f44dd76dccbb35d863531691db8c3a1c7330416b1584",
+      "git_blob": "314fe5f76598ab7cca82b6e987f60d1913d238ee"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/fixed-001/admission.json",
+      "bytes": 184,
+      "sha256": "1c41e9834e61e81e7c51186e4190bab3dbceab4b863f5fc00b5fca421e5f136d",
+      "git_blob": "a4e6e1a12a54d0c8fe41fec15217dd75082552dc"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/fixed-001/archive.json",
+      "bytes": 676,
+      "sha256": "09af033082a86fce78e24d853f3560ca124181e347a1f6eb8f2e323622c1620d",
+      "git_blob": "4018c64be7c97cd9a2ade0fc31f05a947774709f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/fixed-001/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "99253eb287fc1ee1f24c7407bd2b779dece7819820ecdc63c78cff8409ca8447",
+      "git_blob": "07c7268e581a4096a9e052216696cf1ab13143ed"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/fixed-001/receipt.json",
+      "bytes": 647,
+      "sha256": "d63cbb8d1eba35db43184dc88aea31cc91bff80ed96bff025682a9252fbbca59",
+      "git_blob": "c75e2af3fe93942c7c1b9d53fdf8742c6e85c781"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/fixed-001/RESULT.json",
+      "bytes": 1954,
+      "sha256": "430de8cbbb5b827ec28052eb4c5081677aee2d857e116a67ba8f7e8fc0ac2999",
+      "git_blob": "0f073216585b3198c0b5e5f2bef15ce5ecf6e366"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/FREEZE.json",
+      "bytes": 27876,
+      "sha256": "802a708ebb47161370e9d8448518fda28427fe339a0cb9ae4a78e486638c365d",
+      "git_blob": "37ee3ec628ab9ce0e6ab48cea0f8164d116cf62d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/interrupted-001/admission.json",
+      "bytes": 190,
+      "sha256": "dbfb7f675c2d1a44d5fd2cefdce8ad0a06dbcc24076f1683b496d8651f57767f",
+      "git_blob": "5555a51652d73978f7413676f3f9b754a4a1ec28"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/interrupted-001/archive.json",
+      "bytes": 615,
+      "sha256": "e1833aa81a7aed120f0dec9921b1e3c5a065e9f82a53592ca865fe6d461ffe4b",
+      "git_blob": "50aa52badf00b07971a47c40b9f7db292b4baaf9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/interrupted-001/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "9d55a45058ea669b86c0f6953f570be6a8aeefc167dc4284c3b46cdd35d55050",
+      "git_blob": "1336cda4929a8f0f76c206fa15af02801fd8265b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/interrupted-001/unsealed.json",
+      "bytes": 19,
+      "sha256": "d5db858c90642b55e171e6e3fd7b88ab59724fa6e7e73c511a20a5206343637d",
+      "git_blob": "ae805b5f6e7c2a1c2397ee5d869eb7521bf95ea7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/ORIGINALS.json",
+      "bytes": 7110,
+      "sha256": "00a2400a0f41df9ee14d50eafde9db0aaf4d6a4894b8e8860a29ced680be6a23",
+      "git_blob": "7f42eaf6546a59ef0a37346d8dcb63570917f00c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/PREPARATION.json",
+      "bytes": 141,
+      "sha256": "e7e096f4196b96106ec3fce43406514bcc5b7520a2e3ae24622f7a3172a728c2",
+      "git_blob": "b88e70d698cfc21704b65fc2536f05876d2b5a84"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/QUALIFIED.json",
+      "bytes": 357,
+      "sha256": "f90f4c4a0a3eca29f4952c757ab81c3f805701e8612c5d4cccd7ff6e6841ac91",
+      "git_blob": "70c480a469be70aa156bfedcd7deaffa8cf034ce"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/qualification-001/stale-001/archive.json",
+      "bytes": 1841,
+      "sha256": "2e8ee6491a0fd767e8904964cad9f81434187c95b03b00049d4f70a2f616b62d",
+      "git_blob": "3086622d8e423676c2867887ba21954fb4ef0944"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/REGISTRATION.md",
+      "bytes": 5829,
+      "sha256": "c92540d25415d34b45b6f021cd0ad8894d6ca1fa364ead1b72b7f43940db63fa",
+      "git_blob": "46f7f18fae2723e433db09ac5fca5eccae88fa2c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/ROSTER_AUDIT.json",
+      "bytes": 212,
+      "sha256": "baa861492532421afaae2891393a2e432f1aaa9592790f4a7c7d774121cdb449",
+      "git_blob": "704cd6605d3af27aa07020cae8ddc6903f83be65"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/CONFIG.json",
+      "bytes": 517,
+      "sha256": "9cbd1169ece1596bdb310602f2b2f0311318cee08cb5c5c25ae7a050778655dc",
+      "git_blob": "d8c16d07cadee711de25696c91c7b8fd39afc46a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/CONTROLLER.json",
+      "bytes": 5118,
+      "sha256": "33ba316a41d78ac94ba0e30c5b75c1e84be7ca1a434b9bc8151994904ba45955",
+      "git_blob": "363e0426cac20416a39710df09ef2311faa2819f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/FREEZE.json",
+      "bytes": 28114,
+      "sha256": "9724cfc37fb58a7f01f1df5799a239de336e157cd8e30377ddfd9b5354168c90",
+      "git_blob": "3c0fd7e23bf9928eab8ad9e8f96671966c3cbc97"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/ORIGINALS.json",
+      "bytes": 36870,
+      "sha256": "deaf559ed3fc9a40745d57091274d3abd2a636ed2b06dd2598a8f420a1273e7b",
+      "git_blob": "203f38c0d391818bd02e61b23d4a260c1c52bb06"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/admission.json",
+      "bytes": 186,
+      "sha256": "3fd5d935f3be44f7db22aeb473971fdb540b0368f7744e48e3d8eb65d10b4dcc",
+      "git_blob": "a40a41575e3bb977cedc3dd61879c8a22792d7eb"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/archive.json",
+      "bytes": 672,
+      "sha256": "3ad09a89185849c98209832d942effb64379029a7fe7c5badd2a4d5c12b2fe3a",
+      "git_blob": "eaf54c6e7e21f3764bdb99a8a1e59b5f8d653170"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/AUDIT.json",
+      "bytes": 385,
+      "sha256": "172600f15d535efc67cb57a01a1797a781921259d8a22839957b7edbc39cdb63",
+      "git_blob": "45ab4350679b66f8fb863c8c44d1f85d7889fa17"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/CASE.json",
+      "bytes": 334,
+      "sha256": "dcc9a7fdf73cea2e8fa40f2a99814bdc0b7ddded383324e6b5dd820d7f335ef6",
+      "git_blob": "b55218669c414e8877967ac26724798863d20df0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "6a24bc8dcc2744da6ffb02cd40d5a8fdc37d9ea3b5a969650c090f8aa0c1b551",
+      "git_blob": "59aa480ac2f7bd3593b62bb34a7fdb8eb926c756"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/receipt.json",
+      "bytes": 646,
+      "sha256": "05f77c2f9911438fdc1e4d9ad034d4fc8dc26efd0157202253f6d353f13be37d",
+      "git_blob": "ba35c832858c07136a12a1c5c47de910b10a02c8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e1/RESULT.json",
+      "bytes": 1587,
+      "sha256": "4b79c0d829ffb72ce2603060b208466dbe906a3f3543ec62feac9d3348952436",
+      "git_blob": "b01f7bb189061d40d428c52565873085ba6099a1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/admission.json",
+      "bytes": 185,
+      "sha256": "a7696ffe52f112c7ab84b487cbd8cb78f1d031548247115ae1af35e5d5d29737",
+      "git_blob": "984bb021cadb8868106374238e16aff7d0da86a6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/archive.json",
+      "bytes": 677,
+      "sha256": "36aee543b9b0a0da44de6f57ba9e757777756bf2303a288f729067ca7504d7c4",
+      "git_blob": "41830a795db9c2002e4ae10dd996bca4d2151703"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/AUDIT.json",
+      "bytes": 385,
+      "sha256": "a8f39f723e5e50d7e3b00aecf838dc3e5475b94e227d68d924f2d5ae96e5462b",
+      "git_blob": "43fb363e1aee4ce7bb65550c217781d60b74c39a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/CASE.json",
+      "bytes": 338,
+      "sha256": "6ffb52dd5d1ad2a03b69b0f3abbcb76af16a211e7919591da7390116b2c1f5d9",
+      "git_blob": "003312ce9c6c024a37d48afb37740219705c9120"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/native-admission-observations.json",
+      "bytes": 297,
+      "sha256": "0f25e965dee0fcf47a319afd79d5f7dc88d206df205ee2861fdc4962f9a98af2",
+      "git_blob": "ec17d7858935b0b1eedfc5291a102d0f5d306b29"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/receipt.json",
+      "bytes": 643,
+      "sha256": "ec4fb60e07346f62869196739f7ddde4a28adb11ae501418c98f6cc93c2d3017",
+      "git_blob": "4e3968164b781c64042a5a28d246ea2d3badfac1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e2/RESULT.json",
+      "bytes": 1585,
+      "sha256": "23833eed19d2de7fec9dbecf24589c1ce5117c820b39d080a539b60b4e68e2e2",
+      "git_blob": "2e85780719595ea92c130e73a6c632c17a5788c6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/admission.json",
+      "bytes": 186,
+      "sha256": "37f448b2ae0566c1db93499868e6b5726939759ec662bbc30656c0b434aae401",
+      "git_blob": "5836089727a0803840338406ce49598778ade5df"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/archive.json",
+      "bytes": 673,
+      "sha256": "3ccec89fe7291cb5d7720b629349a26bc97729897d8d8a131d57737749ec4bb2",
+      "git_blob": "918b4f23b4f617fc6ffba90b5f377b8d2aac67f4"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/AUDIT.json",
+      "bytes": 385,
+      "sha256": "cca8ca27ed0914058fc6143eb65f9905709ef2e803f382811a772aa2ae055ce5",
+      "git_blob": "f68a2e2d138059dcd20a6771564f57d2fa8ed9c9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/CASE.json",
+      "bytes": 329,
+      "sha256": "62b5e344192103a655fc6bd007cc96bf96e4b07e784129d89a408fe369ff2e0d",
+      "git_blob": "c9ffb2320f8030c2a1deeb87cdee9b161529e259"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "893918b2926f1d1f5287724b78b09532ca0397a7b74f8fe80600ae8e80f79091",
+      "git_blob": "e1dd20caf87d4804c40f9a37e267647acd3baa16"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/receipt.json",
+      "bytes": 646,
+      "sha256": "b1d875712ba95abbd919a862733498d3ca2187767c513623483059408dfa6c01",
+      "git_blob": "bdb05d469b6287c4bff65cb7ba9117589ef7d80c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-1-e3/RESULT.json",
+      "bytes": 1589,
+      "sha256": "6e037deddbf0cd1edc462530cf2f1d5d1299da4d5cd6a40d8c62df8869f8686d",
+      "git_blob": "54eb59fec20b7dc52ee545f5b2c59854b5196d23"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/admission.json",
+      "bytes": 186,
+      "sha256": "745f05730dd0541e385777a3ae5f52c4da58350981a8f407a6bec6c3d87bdf37",
+      "git_blob": "d8415cc938bb205f124dcaa749ae40dd83f44ff8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/archive.json",
+      "bytes": 678,
+      "sha256": "913c52d7b5024db5492acf12c6847d1f6093d5c1b75ae1be5a459c22aad89793",
+      "git_blob": "976f6e9827b664174c764dfeed9fdc89148f0c07"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/AUDIT.json",
+      "bytes": 568,
+      "sha256": "d10463bc8d3818a4a9297bc2c6304c4a1f7ea12454038fdd42de10e75bc38e11",
+      "git_blob": "25c59e6f6ffae1952b96ad424e266361ae219a3a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/CASE.json",
+      "bytes": 339,
+      "sha256": "4138886b90ccc95c00ec1662c7b839b80b6e55cf303761b8a89a37bd3cc6c7cf",
+      "git_blob": "ec7f6ebf87fa0114e17a07ba5f9c807488a159cd"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "cbabba18632db59686aeac60c6d56c5e44033053e68f189fe6d4567bc39b2b8e",
+      "git_blob": "574f93854c3d322b65dc5c888f927493d3fddc0f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/receipt.json",
+      "bytes": 647,
+      "sha256": "04ed64b17ebfccfe1c74b60fe3573dd839557541f00a495160193bd94479c669",
+      "git_blob": "b7fbca3c8b8a1fc273f3df9a0d0c4f217be10064"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e1/RESULT.json",
+      "bytes": 2442,
+      "sha256": "e5a9eadd1ef277da5818cb531271e212955dc964ed1226e489a2889f73a8fea8",
+      "git_blob": "0793c953e49888ac54f9970508d80a5fd568d130"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/admission.json",
+      "bytes": 186,
+      "sha256": "435996f32621670c55678a9fe5b7d81036064255bc9da49cbd48166165adf95c",
+      "git_blob": "ce62dfa67ab418e515b76d22adfd21a15fba166b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/archive.json",
+      "bytes": 678,
+      "sha256": "333341dfcaffcdb4e6bad868154f55c154dfef6f8c8dc836e49f906e54e1f490",
+      "git_blob": "df4b0041f4c9fbe6bf0eff19b56bd0a0de049b00"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/AUDIT.json",
+      "bytes": 564,
+      "sha256": "86abc195ec4f167a323f792f455431f2279526b65c3dc82a53e15f02f44e5a5e",
+      "git_blob": "706111148fa50850b294b8986ec8494b766b186c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/CASE.json",
+      "bytes": 338,
+      "sha256": "674ada8be05e44678ce0d213998bf912b1f5dd1ce985f2b8b924277fe7a42472",
+      "git_blob": "582ccc326827d2c4811f161d0a5a8184bc76ec0a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "686425036b06eb551b542bf0085d4cdd82b8552ebf557fdccb7f5e93a3f45e43",
+      "git_blob": "c7acc4b3dbda45c4df8a0ff555c3ba70f5f08171"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/receipt.json",
+      "bytes": 647,
+      "sha256": "0156e8592d90131bb25ad5a9b00cf412d5b2e97c0f28bfc4c1541fee009eb643",
+      "git_blob": "557eef3b3b2cb1b06e38f91aa6eed3c23c55f792"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e2/RESULT.json",
+      "bytes": 2433,
+      "sha256": "3728e4f24a8e82e05c8260c0e637df2dea47949540e5441565ad3c61827f635f",
+      "git_blob": "65315eb1aa8e86481b9d662386a621b7185d6cb2"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/admission.json",
+      "bytes": 185,
+      "sha256": "a102d1c5b6ebad8c262888a0fe3503b9499244c37faf8498a811101b4df31f42",
+      "git_blob": "6042688116cad08f8941ba8627df199365149da9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/archive.json",
+      "bytes": 672,
+      "sha256": "bcbd39dbe8d3eb85e3cfc3040a7b967e72d3853fd7b1288f51f70488c502addc",
+      "git_blob": "78e2db414acec38eeab97a1829ed4af597cece5a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/AUDIT.json",
+      "bytes": 564,
+      "sha256": "6f9544f5435b75db53147cbf606159cb9034ee31a866a576c880975bd51eeb30",
+      "git_blob": "200ef259bcbcb8c5f36cc57a0a67604dd2548abd"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/CASE.json",
+      "bytes": 339,
+      "sha256": "02116a3059eb0114901ae1db35ffc34a492371040f0ae597ba046d4c7ccc899a",
+      "git_blob": "7770eb66315341a47f95b8f28ded116b694c0088"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/native-admission-observations.json",
+      "bytes": 294,
+      "sha256": "a96cdc625bce1187c4ac4e581aa0a77495c07a2d50d2f79f7227d3b8273940ca",
+      "git_blob": "f50ac79b40777fd3d4bef94264eee5fc08eeab0f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/receipt.json",
+      "bytes": 642,
+      "sha256": "d863afd848e67aff99d0f75acd609f1afbbe057d6131a03500895c75213d727a",
+      "git_blob": "460828044c92ce1ee980ad87643429d21206c381"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C1-2-e3/RESULT.json",
+      "bytes": 2431,
+      "sha256": "c099bc6771fd0816db9bce9e9af0d8e30fdec03ca018524fc3304cf9b30b56ef",
+      "git_blob": "67993cf7c69dc8260773b3aef16562e708147461"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/admission.json",
+      "bytes": 186,
+      "sha256": "fa0bbd6f37b71fe8a62256ffd41c2e2f39f8272c3f5cf8a54117e00174b8f4ea",
+      "git_blob": "a3da63aa444abab85d36211a714c5fbe6787b9a9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/archive.json",
+      "bytes": 678,
+      "sha256": "9a1a6f1dd32dfc088ee2744a04d12474022b88255d6c9386c4b213198c3d27a7",
+      "git_blob": "374dae575c27d3fa328a055dd7c0b59049a2fa25"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/AUDIT.json",
+      "bytes": 389,
+      "sha256": "5c25eb2900e564e2d40c2c58f4188410ebb54a127ccf1709e7b1db726cd25a46",
+      "git_blob": "436e5f8fd810b70f5b6573b715595d1c813b08c2"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/CASE.json",
+      "bytes": 333,
+      "sha256": "a296d3a28cc3fd4a5a13f238cd7265080eb99628190da6aa5b70ce36c90866e7",
+      "git_blob": "7ee716020306ac19be1c5453ed5a45b0eca59f52"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "fa05b5f48c314b83148fe9fadfb290250a0457f6b0aa6e78ff93d279772c8516",
+      "git_blob": "86ccd6fa7f2d66d0e6f146d33fb970cc9a71df98"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/receipt.json",
+      "bytes": 647,
+      "sha256": "72ea68225f92bd5408a84373fd26786e6c4567e490efaec43b503fa8d2901118",
+      "git_blob": "ed549ed56eab2f31c528e31462b42bd5e997987c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e1/RESULT.json",
+      "bytes": 1660,
+      "sha256": "b563408e8690aa97bfbbdfd664dd2709536cd1fae7186c868acee5ab3fc49a22",
+      "git_blob": "10ede52503af0cce1596dab6a4fc999328d24a88"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/admission.json",
+      "bytes": 186,
+      "sha256": "74f932b4ecd5c19e42a8d7437371895269ca0d7bdbcbd329d5c50cb2bbcfc9d3",
+      "git_blob": "800542d839f61d86aad45f0cbe56a282588fefca"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/archive.json",
+      "bytes": 678,
+      "sha256": "2e1698654c2189e4ee7e8bfd0cca8b685d454f26ff063ad00fa4ec31e18b8eef",
+      "git_blob": "a00dd1dfdef5eb7a0dfbcd0ab71c3b8fdcc82478"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/AUDIT.json",
+      "bytes": 567,
+      "sha256": "97dfa45e9436872b191b09c31780db5fa10cf41d4fe033424d659ff929c0bb58",
+      "git_blob": "94501d9ebe0f8a56889daaa8ebaf8c2acea3f51f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/CASE.json",
+      "bytes": 337,
+      "sha256": "f35fcc67858651699b3fa68fad78a9cb3636c469a682b68129f3d1f12b3a6ea2",
+      "git_blob": "53f81bd28e28b0d6608ed99e40cbb2b0e0c107b9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "f2d473b637712424799c69fcabd2272deb993aa8e5e59fbba46d1dafdf2e3fb5",
+      "git_blob": "8eaa240d2a092e473e1d669fb00d0eff52ec5935"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/receipt.json",
+      "bytes": 644,
+      "sha256": "04e06ed44c7dfe285aabc418058e319b2e8cde2d8be4b598dc6d3c6dc156ad2e",
+      "git_blob": "d6c8bb1ff66729ed4f420640daf07756cac7daf7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e2/RESULT.json",
+      "bytes": 2444,
+      "sha256": "7e43c64e51b910991f15f00af56854f057e6419ac9bb109c5ebc10b4dd41564f",
+      "git_blob": "c49df1e8a75b86dda89e4c5c69044ccb53d30588"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/admission.json",
+      "bytes": 186,
+      "sha256": "766eb412f64d892e1089dd08b55331de3b6ecdd8344fafeca18b908875832396",
+      "git_blob": "6e643dd3a81794f1eb4934c70de4df22bdb09da7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/archive.json",
+      "bytes": 678,
+      "sha256": "3ccb616c84fa51c4fa7215cb6f78850302383361e990fefb8201f7fba7107126",
+      "git_blob": "64f9c72c3bf3c95e93898a34485791be68b5df47"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/AUDIT.json",
+      "bytes": 567,
+      "sha256": "5fe15220d4f97f818d5b489be36b895d2677a2f92274719f5ff51a1b35984db3",
+      "git_blob": "6d8bd2e2820991f9624c06400075c9c0ef091aae"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/CASE.json",
+      "bytes": 339,
+      "sha256": "493667bf88b693a8f0272fb5ebf4a2fb00bd18146bf63f0e7fa6fb581cfa40fb",
+      "git_blob": "4b7f8e4308397869b4a2efd3649907238344656d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "a4949560591830c3a3bcee4e95e51adfcd859dd8e1a693971f5bbba102d6744a",
+      "git_blob": "b404488d094a8707e81fda195cd367572a2119c3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/receipt.json",
+      "bytes": 646,
+      "sha256": "b309dd95e48e943f373504cc53ae5334adc1f680ec17c7cd20bd82a4647db4b8",
+      "git_blob": "9fb01c50943ec4be6197c0e87d5edea3524bfedf"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e3/RESULT.json",
+      "bytes": 2442,
+      "sha256": "6f22025684320d053b42880d847db09aba4e4a41eb80392a74286e6c2d008711",
+      "git_blob": "6d0cfc8cde5657b7f847f4162bac8eaeec4ff00c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/admission.json",
+      "bytes": 186,
+      "sha256": "b1a6590ce3103434afe15fa95aa0353602f9740f0f6f398d9bd5bb3658f71c38",
+      "git_blob": "24301348eb20c0122229b47cc7f591e21e3fe758"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/archive.json",
+      "bytes": 678,
+      "sha256": "7d189baa895c325f0a7a3e14b2de89dc54f36999bf1e808b29b9c7ee269b7834",
+      "git_blob": "a2a5e16b2363dcb53b0d3d6561407e723eeb87ea"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/AUDIT.json",
+      "bytes": 567,
+      "sha256": "c09cdd34e298f494757070840e957a5de52391e456270fbf4daad505a0b03b64",
+      "git_blob": "fa08d2290006a5e31d9ee246104279bae58c932b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/CASE.json",
+      "bytes": 339,
+      "sha256": "166b39f8cd925a69e38f75922be8f8df8b446d968232afc616e5ee05321f8e40",
+      "git_blob": "dc9fd2a613c07d88b1185b4b7b5b30999c1d8b0f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "aadf196a4c9ad1de830983b28f9f6ef2c04724ff63d93a9ec471a3ac0f091ffc",
+      "git_blob": "9454e09e29dda2c5f0213f5cca8c267c04b6b1c6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/receipt.json",
+      "bytes": 646,
+      "sha256": "0e0ccb773166354fd754d74f724a708056e119234030c3a146f99bea8d7e5ed5",
+      "git_blob": "bb13c22e66636cf364a884a780620da74d5ea3b0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e4/RESULT.json",
+      "bytes": 2442,
+      "sha256": "fe206e3d9f2ef0f2be4b6cf7399b27efdd2fcf35a7d83e1a6064dd8f9880a1ff",
+      "git_blob": "4c72d1650b5405e566174104cb7088dd392ee5fa"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/admission.json",
+      "bytes": 186,
+      "sha256": "a02ba7d1bc09378b72b7f86e22dba810ed20800d61b048378df3f30ce6c4bff4",
+      "git_blob": "485b9c3eabb1dc71fa5d539533d8a5d7e2bb274f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/archive.json",
+      "bytes": 673,
+      "sha256": "71aedb841a1a55a4bbed1cb75cb9bdfa7b7babd6fea62d837f09ca43dc80fdd2",
+      "git_blob": "1de769d3f2f2030ff748f6d331b4e7f366e9a4e8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/AUDIT.json",
+      "bytes": 567,
+      "sha256": "1a4db0343893f7aecf4885a3fc23ac24f75a037faed5e7354ebbc17675a49f1f",
+      "git_blob": "22fbc9a658da4f08c90b00fd91f9101203447fb3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/CASE.json",
+      "bytes": 336,
+      "sha256": "73a76233695e9ef2bb5afa2699cf1ef5c4bfa1ef9eb7fa3c62f8f3aaae7888bb",
+      "git_blob": "e314924e140332d5df65ed5bdf87f043cdf30720"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "20d884f4ef064c40dac582af9e43618fbea5e2022b1542466863a07ec94f60c1",
+      "git_blob": "01d0434852f3491a90065985b57654638b95b3ec"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/receipt.json",
+      "bytes": 645,
+      "sha256": "0fa13235f16ea90161fa062e749bf89667f5f37c80cdab0e86c211d914536c00",
+      "git_blob": "356388f033a367800b8dd965381100f343461e91"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-1-e5/RESULT.json",
+      "bytes": 2442,
+      "sha256": "ffebb0565d82b5a2a068d0c9f08e8fbac52f8cc5d0ef1772f903892bdb686cbb",
+      "git_blob": "8147eb5c7b8185b16afbf301ab08a550ea55d634"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/admission.json",
+      "bytes": 186,
+      "sha256": "d32beec4104d444c0103925c0b09c90c8d4694e8c849f36fd026892e650f7327",
+      "git_blob": "4d2e7641e3acc70e11502a0d9941e88db386dbb1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/archive.json",
+      "bytes": 673,
+      "sha256": "b104acf2c541ac662850158d12cbdfc6e7c6d7995e0caba0e489c1c109fb2a57",
+      "git_blob": "73a91e567017fec4822fdcd858f805dd81b1df90"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/AUDIT.json",
+      "bytes": 388,
+      "sha256": "3794b20c7c2336e02b83f9acce7c56cf97c3decf36791cb8636d864cac951bd9",
+      "git_blob": "5042c990d469e035f1dfbb36d10d5c6d7cfb48ad"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/CASE.json",
+      "bytes": 334,
+      "sha256": "27ce83ebea17b574b080d52fe5c1cc8597d776cbd46becc0fffc6aee43a1867e",
+      "git_blob": "4d39ca3554b0b00eb9987a06b6d9b8312e990a0b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "eaf3fa344abd71bf4f8aadf8911f31c4b0396e29e0bc75c7a98663d05d0892df",
+      "git_blob": "6fb65a50a652900be40dc07925f549ecf8944398"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/receipt.json",
+      "bytes": 646,
+      "sha256": "c6939e296b0882b2bfe5d678972d4b864226a7fa7c0670d77d7977e015f8d39b",
+      "git_blob": "c2071c39e02c495f19e28973d2131eeb14602880"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e1/RESULT.json",
+      "bytes": 1787,
+      "sha256": "6491f9e9ba8b37b33bd08d84f0190bc3c1435d74a85cdc313623e44270d470fe",
+      "git_blob": "20623e652f9a8c03a1b6da16ff0d8db63dacb74d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/admission.json",
+      "bytes": 186,
+      "sha256": "db859eeeca07388a8e88b75519dd89c51a873ca9dd62671e884c7e64a7e0f28e",
+      "git_blob": "a793e32debe64ab358f6edc3ae996f4efc4a6527"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/archive.json",
+      "bytes": 678,
+      "sha256": "28ae9f6a0dddfed02bfaa02b7c6df5523d8bd363e1bcac2754732d9bde17ef68",
+      "git_blob": "41414ce8c4e6aba80605099b6199fc8463375ad2"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/AUDIT.json",
+      "bytes": 568,
+      "sha256": "27f7725787f13f1007f45c301fd885617a35fa3f43ce0918fe995749316f2c94",
+      "git_blob": "3508822b0e1671067c6cfedeaa89bd5e977220e4"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/CASE.json",
+      "bytes": 339,
+      "sha256": "2520e290b90bb473553536515c2fc82562ded27338371cedcb49710eda6b8c61",
+      "git_blob": "52dd0b3634f735642436bcd5b8a57ad7b9a76685"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "ff7a3f64645c47d879ae34382106b0c2b2a148d96f90f2ee3b1d0fa5785f3b48",
+      "git_blob": "fd7c6375f30a9fbef142ddd75b466d8419a13a4d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/receipt.json",
+      "bytes": 646,
+      "sha256": "20c37a6e39040f6a77bcc2dc53e914672a4a3108dc6245718c3a8c91b562b7bc",
+      "git_blob": "6c46d529799d4bc1258d2805ecf7cee370d872f9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e2/RESULT.json",
+      "bytes": 2672,
+      "sha256": "f6d867a28ff0496d1f4e4f6b097e935b05cb206418b2e2c7a6f33d5b142b1484",
+      "git_blob": "fdf1f7a837f46b9a38df9ec278da80657fd31141"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/admission.json",
+      "bytes": 186,
+      "sha256": "f163921048cc10c2038f1573f3b765822013d2d98d2b0ac92015034c562d603c",
+      "git_blob": "92b8cd95980bc36868161e8308b31bfcd379fa77"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/archive.json",
+      "bytes": 678,
+      "sha256": "e49b162e201f76adbd00a9580b4febfc355314c71dcf224c44db3cec3fc7e381",
+      "git_blob": "8e44e1aa69ea9248ec16d5e5ee44777d1ce07eaa"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/AUDIT.json",
+      "bytes": 395,
+      "sha256": "b6ee9f2535b6e5727a6e08197f839b54171bcf7c6ee646336d9a2e485e0ef4e2",
+      "git_blob": "2b7787ad154157afe3f388cbd147e8f56e38e4a5"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/CASE.json",
+      "bytes": 338,
+      "sha256": "ec0c5a119829c2a227264c360d25dead1eaa4a90c9533b7dfaaab89968807612",
+      "git_blob": "f177f38687e3080ebdde590e5d87e0fb82d54341"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "b29c024f73f815696ad82c10b78a5785b010bfd28fb910b52f8c1f4d9ef3d28d",
+      "git_blob": "ecf3513b8abcc19a36086814eb2808ece753c0eb"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/receipt.json",
+      "bytes": 647,
+      "sha256": "85a078831d4e52dc4c7cc91c62c20d75a865e6201303103b453f154e4b742f7d",
+      "git_blob": "edfb06f6bef06fa137d94b59934b457b7764ab74"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e3/RESULT.json",
+      "bytes": 1808,
+      "sha256": "cca8555147b06732d86492255414fee5d348ec87f064b9033ebd9d18d5325345",
+      "git_blob": "921d75af434da0d74149e2ec5cb29bed1087a617"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/admission.json",
+      "bytes": 186,
+      "sha256": "3044bb46b169a61a40fa5a3c3d7da55e7c3318c968e828914392b83f3510056e",
+      "git_blob": "f486a1a11c29aec75245ecb8c846d1fb3cfeb908"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/archive.json",
+      "bytes": 672,
+      "sha256": "b6e82fa750df8fe66f5a7eec145689e5765d3ad36d8903b7bcd1b96c6c7d0dd7",
+      "git_blob": "5810dc2554b9044001b93c8181091c8b262a603e"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/AUDIT.json",
+      "bytes": 570,
+      "sha256": "033e90ba38921bd887dc28f551d9aa1dd193818ea5bb19f24db42f4ac78c9094",
+      "git_blob": "b9dd0e286e1b70f7df150e33039b3d2458de5424"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/CASE.json",
+      "bytes": 337,
+      "sha256": "e522d59e58303890adc373ae25b5a93b8d096d4ae2218088d33b086c55e62442",
+      "git_blob": "34feab41d55ad4c8142b9c800f5a0e9f9a910a8f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "2c76a1599763303a4da8333afac6ea6a9a9ae1fcc9f2cd50de247f8109b5db22",
+      "git_blob": "589406c390bcb3254e250930f02f0294bf38f51b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/receipt.json",
+      "bytes": 646,
+      "sha256": "028776d4663335e40feda107cf2cdc762d963740c3823d9782559534934a47ef",
+      "git_blob": "544c21118f95b1a8d6821afe32c05b7c42d727b3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e4/RESULT.json",
+      "bytes": 2688,
+      "sha256": "8922d199dc79744b9871440ef832cc8009bd1506135b48a379d0621b317c192e",
+      "git_blob": "09491fba7efcb27e7dd0801b10c2ae30fe572cd7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/admission.json",
+      "bytes": 186,
+      "sha256": "60cc87c0066c994b42bc49df477ffba65a49abb0217ccc9e0359729fc2c662ea",
+      "git_blob": "7a399ff8352ecfacd7712913a89c64d298de2fa6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/archive.json",
+      "bytes": 678,
+      "sha256": "4f25276100c82d24126a4f6515958377fa7abc854acbc9bc2eef628b661cad64",
+      "git_blob": "721363eeae3f6158c76d55a6adbb62e332c27b95"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/AUDIT.json",
+      "bytes": 570,
+      "sha256": "2ef782e69c3a33960a876988a5ec8ba4ec645d15edda796cd4b753316ff20e0b",
+      "git_blob": "8d203f2171b07a47872978d012e394755d01f785"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/CASE.json",
+      "bytes": 338,
+      "sha256": "35711ce5621822a357943460e3294d4e75ad08d3d3754366ee18a2674f47ae58",
+      "git_blob": "ecb730407374074df671521ac3cc41a12148d3a9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "e41a4fa0b62a04ff7daa2494895b3ddf84f0d20cdbdbfc7220d74373ed76d11d",
+      "git_blob": "84bcacd39d4df3e69f8db3c6419753a943153195"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/receipt.json",
+      "bytes": 645,
+      "sha256": "d546649c45bc90c7c67849b1a6c6d9bf1f1d71d10f0e8d15db52cce5628fe620",
+      "git_blob": "3466017c638661c16524486e57f72080f6fcf3e4"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C2-2-e5/RESULT.json",
+      "bytes": 2688,
+      "sha256": "34faa14c152241350392eff8f76b504a5b58b0510514cfe6d72e38b02671f0fb",
+      "git_blob": "dfc57374c0abb3e98f85b2994c0250649a066ceb"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/admission.json",
+      "bytes": 186,
+      "sha256": "512b309fb9389ffde55575b104ea4c7ed4661c313e0f9f269217d11336d36fc9",
+      "git_blob": "c1c8b5bae787f45175dca0c73fb54c7cca000b02"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/archive.json",
+      "bytes": 677,
+      "sha256": "5d7d6aeb4b269a42afde518f3ec4dfbcebc397b480f383833de4a86aa1efe84b",
+      "git_blob": "12bac0dc95f222403578c95a8a1641d5cc2d9aeb"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/AUDIT.json",
+      "bytes": 385,
+      "sha256": "596144d750bdd2239b7493786eed042605b58776c0fb98cd2ff67f0265537d3e",
+      "git_blob": "d83ce9947c04e86edfaae75788e4ed889f883b59"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/CASE.json",
+      "bytes": 338,
+      "sha256": "d9fa14949df4618f4e0f8b09dd8dac00b811d44d0b4b41c6c4ccc370ac20b1d7",
+      "git_blob": "bd343b02794311046bd3e983663b309398998cf3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "28fa32de5c06e2a22f3acfd525a03b6bf541960e393d2c6c73b5f1498c394b4f",
+      "git_blob": "877873d33cb34819780494e4d191fdc228b4230b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/receipt.json",
+      "bytes": 644,
+      "sha256": "b564f0287f4eaaf13ae9de8de12cb9ec34fb64efcd4544e9d783490d57b44dbb",
+      "git_blob": "90a101ae549457c64f9099a8c76ee4d951592feb"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e1/RESULT.json",
+      "bytes": 1604,
+      "sha256": "64d29ebb1bdbc4aba5c1026dca114dce27b0405c0d6da583685603386ce6824a",
+      "git_blob": "0acc2e741f07c27d519f0bd26743d9fdd349bee1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/admission.json",
+      "bytes": 186,
+      "sha256": "822513446e973958badd210d81a680915775ec1be8215f85d68d427794f4a0f6",
+      "git_blob": "4c36e105dc4c2224571a6d1daef0f3a98724bea5"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/archive.json",
+      "bytes": 673,
+      "sha256": "bba8196d47042ddc065085d8ac345b5868fe280022a8e932df24109ab03c9a88",
+      "git_blob": "385ea86b35c016431a12d2f0bd4a80f033331d00"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/AUDIT.json",
+      "bytes": 385,
+      "sha256": "7d06e0ff14ab624b206cea008eeb9a781691582e815fc88636968cdd9fa15b61",
+      "git_blob": "ef0c178d7e01f558cde9b5b851aa60054dd62a0f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/CASE.json",
+      "bytes": 339,
+      "sha256": "c63f89c48a36dc9442975001ba41eaa19800b8edceda69d699ab3a1f61598b76",
+      "git_blob": "fc3af25d2350c170f927eaf926446599bc376650"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "9260dcb036df3aa492678fca4e94ea3e1e863a44245abc3b6c9ad673ff11363c",
+      "git_blob": "211d00f68e90c4b017aab153a7b9aec79c1176cd"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/receipt.json",
+      "bytes": 646,
+      "sha256": "a2261350c7b2b897fe54935aab9b225b6029b11e9a1826be5ee00e3a263a9414",
+      "git_blob": "ab2a55576d5649a508d23c977765800651e68011"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e2/RESULT.json",
+      "bytes": 1606,
+      "sha256": "7520eaefdc1b4c2d047230ba26c256a207f27ed09a83b59949be3256289327f3",
+      "git_blob": "cb2ef3b8e2a2d01fed73295f9821cefb7a36a4f2"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/admission.json",
+      "bytes": 186,
+      "sha256": "6df89f850d1e4bd47824565860b8d4f629463ec6f3ee016360d4e6864db09be8",
+      "git_blob": "62d9a170bf7080407bf097e1eed0ccb671cd6bdc"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/archive.json",
+      "bytes": 673,
+      "sha256": "9a0968b0f068441bd9bff54e1ec644ee0a71392f142362a596216f49baeaa404",
+      "git_blob": "a9f18c50ac3fa599fcec38147c24917533ee3714"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/AUDIT.json",
+      "bytes": 385,
+      "sha256": "e69f1eb45dc43982da5ff5076d7214d2d4ab2041405deb3fad61f11735083175",
+      "git_blob": "3fb17a6b89c2d9431ba925270d8780d0e43253b7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/CASE.json",
+      "bytes": 333,
+      "sha256": "5fda79f055d84eb8404ae442b041835a539f2a6c3001debb5a366ea9cb8ff03e",
+      "git_blob": "d23089da1fb603ba909f1be49c2538507d0fc6b7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "afffa31468f213d5f1b955cc2f0b78fdb3fe001fda2ea41f33199ecd5a8f927c",
+      "git_blob": "f1b4f3f65525a49e7acc1b4157718a07fe9d1e75"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/receipt.json",
+      "bytes": 647,
+      "sha256": "ac6a87bb7adc5326a1034f8908e8921e5c0827c26d146facafe537e7e2c5b38a",
+      "git_blob": "f42cca1d57b15d8d2acdf3d2479ebd5c81bbece8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e3/RESULT.json",
+      "bytes": 1605,
+      "sha256": "fd34de96aae529291ffe2ba8617b3f3fdeb1d15062fb4b70a0a607cf9761538d",
+      "git_blob": "6dcb0ca8eee60eef2420aa66f927a1f1769bcf79"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/admission.json",
+      "bytes": 186,
+      "sha256": "03e2b08ab69eed3e5c3b54499b0470191e0755dd100e5b1081963de3495e2cfc",
+      "git_blob": "6774fb5562382216f6a62547d9fdc472022e4a56"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/archive.json",
+      "bytes": 678,
+      "sha256": "25b93830ba92d0de93210be51094e39dc98004bdea75d2a03877130b225d0d53",
+      "git_blob": "f267d2f2952fb0c05e8d401a75fa965cb2a28d60"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/AUDIT.json",
+      "bytes": 559,
+      "sha256": "3b83d6ef562dd0ce5c4d6db4ff84cbaf7d904d6e33c072eb0131e59993177f75",
+      "git_blob": "1ad8782d6d6256fda818434d63d10db99db901e7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/CASE.json",
+      "bytes": 338,
+      "sha256": "ba5841b1ab6c8f0b0b7005cc32373bf820bf5d4d068edfffa79f30347a4db311",
+      "git_blob": "eaa72948685bdd39933bbab90cdf4d861387143a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "10ceacb60570436aad9ee98b0ad9d4306c018a8efda34194719e6f90ff48f74a",
+      "git_blob": "40f1d1cae6c3cf9eee8923b3e4aa47628cf938c8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/receipt.json",
+      "bytes": 646,
+      "sha256": "b00cc3a11ee83840f882ac3e994c6a2cf5a66ee49899e7cbc8683ee18a297190",
+      "git_blob": "8651a845f032c87b593fb5552ae4d42920a2c780"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e4/RESULT.json",
+      "bytes": 2349,
+      "sha256": "041d5ccfe5a8cf352780f830372c73031872f04fdd3b9c5010a98146e1782fbb",
+      "git_blob": "25df45d79f88bd9d67202dd2f832cd3aba9490c0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/admission.json",
+      "bytes": 186,
+      "sha256": "f8eb2a937ebb6a73f4adf2b0e59410467086ceb026379e2095c82e11fe19c92a",
+      "git_blob": "b8ca2ad52c47614fab3fe3d5f0803e65b32aca58"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/archive.json",
+      "bytes": 678,
+      "sha256": "a26419abe44ba56163ee26a5acf14e7ec4f946e1ac03dd8f11e3538ef64ed32e",
+      "git_blob": "1487377cca50e0805d1dd22379d8c0e43951e687"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/AUDIT.json",
+      "bytes": 385,
+      "sha256": "19781e4efe02b52f4f7f89f7b20e2d70955dfd3fd252ba632cbacd8e1fd8e945",
+      "git_blob": "7d10093a0aa7e3bee4cfa055e822e4df8f5b6c32"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/CASE.json",
+      "bytes": 339,
+      "sha256": "74f3c6abd34e6f99c48dd1807ea323b2501f0bc41c1cb59ce5f0b63895daa3d0",
+      "git_blob": "c8fdb7bc5bac1f04484d145ed1a655dbb23fee41"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "8d4db944183236a6a70841c67e072e600ad0fa6edc485055f5ec30a8b2fc31e3",
+      "git_blob": "f10776a1119474174ef2025565a77a00c7fdbf47"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/receipt.json",
+      "bytes": 646,
+      "sha256": "c5e3134a556479b1c590205788718cb4dc8cbf58e944b7797b91ebb4c8db8140",
+      "git_blob": "2f2825c772029d467de9d90776457ce2ab444500"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-1-e5/RESULT.json",
+      "bytes": 1605,
+      "sha256": "688b887a7c52bca2fabd01842b5523f8936b35e96a34ca12626c04d778695114",
+      "git_blob": "ee20e79b21d81d3aa8d9f8fdd1d5258d42591872"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/admission.json",
+      "bytes": 186,
+      "sha256": "575e256d8e8da527dc01bff58796860b495a8d9e7b394ac7940bbdb0c346462a",
+      "git_blob": "166d0d2fe05ecc98fe13125f69b7f6015725a3ec"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/archive.json",
+      "bytes": 672,
+      "sha256": "52a2bc17c879dc801860058b0a045feddafd82c9ca33bd4a755bb9628b7869d7",
+      "git_blob": "e9a320f5ad4915d6c306981c69ef0d4e52650eb7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/AUDIT.json",
+      "bytes": 568,
+      "sha256": "05465e70f4af41f408b3232809d8129cc3c80a9677f50aa015d82ed7f9835580",
+      "git_blob": "6a9cecf5ca217281c407b7c219f4228adf53fac1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/CASE.json",
+      "bytes": 335,
+      "sha256": "a1cfa3b7427f05bd8842a62d542debaa6922f4f028aebce03f48acaf50620071",
+      "git_blob": "62ee776c7c8ec217329998fa63a5e55d70e712a9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "b40968b4b7bbc825745b770fb1394de6f5834b538c579257e104bc9ea1ef3d1f",
+      "git_blob": "61262ae1ea6d7bbece64fe9a3e4d3f904c1d077c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/receipt.json",
+      "bytes": 647,
+      "sha256": "a7ca8fa09ef56ebaea29f56d2468939a4bf351e151ec14e55337c1d608d1ba7d",
+      "git_blob": "4d05b93bd4a2ea829f5f5bbd509b17a8e9d5018c"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e1/RESULT.json",
+      "bytes": 2796,
+      "sha256": "bc6b6dcfa50db1b50925657a89ee148b90dabd2bc17413b35e03dc207c13fae5",
+      "git_blob": "d6e03fe1d128c663abab1b20d27b0a7262530c50"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/admission.json",
+      "bytes": 186,
+      "sha256": "72a1bb8f034fff1a28aab89d71c40142c1f8feac2d8b3505563f7ad705bca39b",
+      "git_blob": "91465f796708c61aa8187cae666bb3cbb12e8175"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/archive.json",
+      "bytes": 678,
+      "sha256": "1ffaaeacd027f8e4b67ca2a7c042d7b528adc5e7756ef6e69ab7a6d2a1ee7cf0",
+      "git_blob": "b985c17cd211a100fbc4aa770fe371b09e29f284"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/AUDIT.json",
+      "bytes": 576,
+      "sha256": "ad7eeab518f23d59a3770d95a8b7be3da3ff75bce0b90dc768a5b7e1342ba83f",
+      "git_blob": "c944c965f8e107c0ebe040191db4235f4eaebfb9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/CASE.json",
+      "bytes": 337,
+      "sha256": "023f6fb4cffd55ea1132137e32940ff9cd40af6660d6b30bd00b38deeb5ea9d2",
+      "git_blob": "c2cd7fa7201040e29fc0e2a406f301a52e746827"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "049dec87aa24edfefb0b52eb54171ea52ff560ea598ad60886e8c728c091078a",
+      "git_blob": "637203f2b88b4e4e204f3e3de86986fb84241c79"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/receipt.json",
+      "bytes": 645,
+      "sha256": "1d2c4fe0426338e7f48da81c9077c62a7c561a91a1a0b386d68230cea486145c",
+      "git_blob": "9ce99374bb95d88c831a0027ea19b6a1aa0a8a88"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e2/RESULT.json",
+      "bytes": 2804,
+      "sha256": "d839b5d467b7610f09d1bbe0678dc005eb9d9a691ade76db16918afdc92a49d2",
+      "git_blob": "b226fb4e2b83e55fdf7c6eba2dd21ddd8336d858"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/admission.json",
+      "bytes": 186,
+      "sha256": "a957dcbc5b81b98340ad9be642cac64d870b82f8fdaa0dec72fd755851ad416c",
+      "git_blob": "816b91146276bbbf87369741ef1c577a20e07584"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/archive.json",
+      "bytes": 678,
+      "sha256": "610f134799d837e569c3244aa73d8e0004224785088f3677a6226cd68ab7c6bb",
+      "git_blob": "6d9facaf834a2a560e2ddf2f85ec1e19a9145a33"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/AUDIT.json",
+      "bytes": 572,
+      "sha256": "92b12cc0e608b8710c8c0df5c700c6a4a41a80d97ac5c39e13f877c9c0fb6304",
+      "git_blob": "4a37674e4b7441aa276e4febf13eb397cd9d3044"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/CASE.json",
+      "bytes": 340,
+      "sha256": "4847f2229cd7da157b88a5e20e673fd66d39b67323ec51545d7261ba877e974e",
+      "git_blob": "e2fbfc18c453242e267e309cacd8184996162ee7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "1eda1b2df269b6d36cc541931c27b9b054952ebdfb905bc9ebc1e6ca9303f5a3",
+      "git_blob": "a14b13348b0e2cffc50149136b1f6e1c55dc6e01"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/receipt.json",
+      "bytes": 647,
+      "sha256": "fdce1c04cd3ff7ff0c00c24c5b3e00a892b9e12f09a621b0400cab2a95e33f2f",
+      "git_blob": "766c4ef97dd6f5e3ceece2d3fdbe701abdf98306"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e3/RESULT.json",
+      "bytes": 2807,
+      "sha256": "90bdf971fb22cdbb187bbb4655b03e2d845d3d010ec94cda0265e1a2dd896b8a",
+      "git_blob": "4992d86aa1b41188995dc44676f64581c7eba58d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/admission.json",
+      "bytes": 186,
+      "sha256": "8586bb2e8cb9c646a6d13eb743ce9ad54a2a3c3b388cc4a0aa8ed0021f1d99c6",
+      "git_blob": "825dcdcfe0598b0032fa7ffb6e8c68d5e74ba00e"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/archive.json",
+      "bytes": 680,
+      "sha256": "93ea27ac0fbe32f23c30119b4681ee1c99d0f67f990ba80195f75a395288d765",
+      "git_blob": "df48789e4e3c2127e41d5149497c6d0f98fd3a16"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/AUDIT.json",
+      "bytes": 396,
+      "sha256": "3b066cf7b433cca085a9e0496cbab1c61092379ec0f61b6caba18ae608124c8a",
+      "git_blob": "fa18a1ded189741ffa6555ac1129f59023637085"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/CASE.json",
+      "bytes": 337,
+      "sha256": "700b337897df1dbd1e0f330f25b9477dc2314b60d17034453401dd64fd241608",
+      "git_blob": "2eb754ad51bddd253141a6e8fc4a363c75a6a616"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "2c3349430619ecbc29a87f13aabc30f6cf218db2a051b1fefec9309ef1d1e94d",
+      "git_blob": "f07cf3d3769859974842b048e0302e36da1c47ae"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/receipt.json",
+      "bytes": 647,
+      "sha256": "4d0aab3b8f9d40d9dfe86209feab369ef917232223b8cb5a51f5e5a64d221f1d",
+      "git_blob": "368cfac081692818749c283c0162f56401e44a91"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e4/RESULT.json",
+      "bytes": 1890,
+      "sha256": "d041ffc66c491159867ef3cfd5dfa07fb17c793b832c05bd4822784fd3cc4a75",
+      "git_blob": "85313cb4bee72c6db8523bd08d1eccad7e9882db"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/admission.json",
+      "bytes": 186,
+      "sha256": "38fb816d92981ad05d6ab3d30a555a26c41144d452c75ae304f7642550b59f61",
+      "git_blob": "320f9bf158bc2d575b2757761182e196f9c8216a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/archive.json",
+      "bytes": 678,
+      "sha256": "a7521f652d78fa90eb160fea29069b0be2478d8b894849efc08b63ec03b9bf24",
+      "git_blob": "75216867947f4df20c75d682eeae3de3f4d689b7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/AUDIT.json",
+      "bytes": 571,
+      "sha256": "421274a7e22b07afed537849b07b54cf5529850ad80b11e933431991a8a98e55",
+      "git_blob": "0d007376a6958d7e180bc89e3625c93e470d3b25"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/CASE.json",
+      "bytes": 338,
+      "sha256": "a9fb38aa7a8127361050a126ea838daba84a1392cf53ceeb0f60e6e5d4ed4ab0",
+      "git_blob": "c975250660b4ea958359b9e916f95a95cbb61710"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "aab8a26844f7c9dafa1ef343ae2a20b57433e26fb6e4da4b05a0497221eaff14",
+      "git_blob": "e914cdd2f40eb175f5d645f871cb37723d337567"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/receipt.json",
+      "bytes": 646,
+      "sha256": "a7a7534d87ecdd2766375d9cdfe5e1fda399851b108030bf0b2b658221622faa",
+      "git_blob": "d7e054c316eaa6881097a3bc18b0959067d98008"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C3-2-e5/RESULT.json",
+      "bytes": 2855,
+      "sha256": "d4ef8ed67f738e3ba5bb84436302a6b848e20793ca0bf8cd276899b1364b960a",
+      "git_blob": "314daf7097ed3dc89402ef6368b4b441c711186f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/admission.json",
+      "bytes": 186,
+      "sha256": "a3175ad0f58183f19158b6d8991ec63b1d6f9c73953628bd52e3b55ab6487277",
+      "git_blob": "332f5b66f562b378ba3e99a85280d860dd8148b3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/archive.json",
+      "bytes": 673,
+      "sha256": "8a0991cb84c02dc823eb845f6076376adf7a6440b0ffdf028e1b9cc425d64796",
+      "git_blob": "11755846161a7716460d3d4212b187db763f3494"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/AUDIT.json",
+      "bytes": 563,
+      "sha256": "6aec0b9b442da6fb48cb54f0cba11e3e479515395bc298052b9b1ab09623ff03",
+      "git_blob": "59d8c7ec4536b905019badfb7cebea792af08ee5"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/CASE.json",
+      "bytes": 330,
+      "sha256": "04c1887de31fd46c086cc4a334484c077cb36a5fa3ed7010e54464470cbb6cbc",
+      "git_blob": "fb94a04748df07f0ab55774340c993ddcf1ad2a8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "0a6db12b0d51c9a820abd1f623507c16ed71db0f8570c3daa6a9a980abef933b",
+      "git_blob": "7d9068b38899db4e790db56fd2afff9efb19a301"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/receipt.json",
+      "bytes": 646,
+      "sha256": "7fa83556d0a51373cd2cd25f49cc26a081370fb8aedef14fa3011f5c1e320152",
+      "git_blob": "5f90ab26b8797cc58857e7f5661f8fd428906304"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e1/RESULT.json",
+      "bytes": 2546,
+      "sha256": "c00224703bf339f3365755f1029b80dfc6f05c804e0d970438d265b8e4b936ac",
+      "git_blob": "bf73beb44bc57b66992d320e7e2e6ea4ac1b8829"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/admission.json",
+      "bytes": 186,
+      "sha256": "1906ad3790fa72c10ca9dbf16412c5961a1753d222df5b7e9d04be3f064657a9",
+      "git_blob": "7c96462baa030f9909199c01c3cd0fa5cb020430"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/archive.json",
+      "bytes": 678,
+      "sha256": "c71a8c203de3c871db3b715c0a1749eef01aeded87f8c9abbb09bea6844befdf",
+      "git_blob": "f1b234f10f0c428582d863b5e640b627dce90ad0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/AUDIT.json",
+      "bytes": 383,
+      "sha256": "dff3a59a728426c4a3f6a43c8254853d868b405f5eee92ee5f68cb30eee8a43c",
+      "git_blob": "2c8688cc7c60e29afedb902aaa5cd7bc02136228"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/CASE.json",
+      "bytes": 339,
+      "sha256": "3816ff5bb1357472a0c82d750278970bd8ea73aeb21faf4bedcce8402cda0ab9",
+      "git_blob": "9bf6dd542f2c4ec0eaede3fe87fe353425d3a432"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "ad0cfde8a55ee33fce47e6f8976ecb3abd9ea49c47119ae9590bb2a8c2a9219e",
+      "git_blob": "86f540cb88e4192a905d717a08fd47b3bc626f6a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/receipt.json",
+      "bytes": 647,
+      "sha256": "d7096ef5e75f8bf8d936277a7d9cd8498902afb735ca89e8f2716ed10324b6b0",
+      "git_blob": "9c4f8fd48671119f5dba3b444ecabcf2d72453d1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e2/RESULT.json",
+      "bytes": 1717,
+      "sha256": "ad6c8479ee279f3a99e8c149119e2c02b999e7c801e77c40fd55881be53da73f",
+      "git_blob": "bd450afab0afe5acf6b24f12edd1ee8a02949447"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/admission.json",
+      "bytes": 186,
+      "sha256": "5dcc87650bdf77c07234b1e515e34d9173743fc134813c8f1fe0f1f6b2963cac",
+      "git_blob": "539a91d101404fa333447fad02783cf8e09d5078"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/archive.json",
+      "bytes": 678,
+      "sha256": "48b6b33a8e60ac6c1ebe11011f5afee1df1b151b9bf5b7a60ce878f9a03608a3",
+      "git_blob": "ffabe15daee6d2bb4d1dda01b222670b1634a6e1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/AUDIT.json",
+      "bytes": 387,
+      "sha256": "55acfebe56f16c2ff40e7812ebdf2da342752e68c9a2e0711dab4551efef8332",
+      "git_blob": "a21bd00a283a200f91319d5a653f1a6acff4c4bc"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/CASE.json",
+      "bytes": 338,
+      "sha256": "1d2a385f4845ff192273f816b4267782409bcd322b6bbe7956d562b160c7613c",
+      "git_blob": "e2bdb17ae5b21e592a14f7502179f18a06f13e78"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "ac6858772147ee895821f4fd497f0d6e9e996d8a2ddc78eedeaf16980b7e9096",
+      "git_blob": "8fa164f1045f4d5a490d1d2b5e62bd3fe4aeca82"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/receipt.json",
+      "bytes": 643,
+      "sha256": "ff920b1ea09175a10308b5e0475b66de654034581e348a684f1a16035d709bcc",
+      "git_blob": "d7d5d5a3208cb4652b11e23ae9085dd116d6aa6d"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e3/RESULT.json",
+      "bytes": 1717,
+      "sha256": "468538c04c58441b1c95c15ba6e1fb5218cc3642146f59567e2edd328ae1f450",
+      "git_blob": "260594cb98de94a63844baeda383745e7c32b58b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/admission.json",
+      "bytes": 185,
+      "sha256": "a609f76a01b50f05069b1a16450691f2b92ae88bb444d8fc2d8e357bc16c1433",
+      "git_blob": "2b6d596a7b44406b6c86a30b40beebbce6951685"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/archive.json",
+      "bytes": 675,
+      "sha256": "413d3d63b342e65e4887dcb7b04da189fde6311283dfbeae2e3b8e11f05189af",
+      "git_blob": "d359f0e5fa394da1fe7e650f35a59a177ebf47ce"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/AUDIT.json",
+      "bytes": 563,
+      "sha256": "2c3d1605f21c19bc7a5c0d47cc5f0524787bf1a89299f22511025cacc12d08da",
+      "git_blob": "0f360209c43f65f4e47e26929a03a76164b86663"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/CASE.json",
+      "bytes": 339,
+      "sha256": "5d1caec69d9bc0a521ae4fb672abdf228a3e1f20e7c857524bdf1a2f34634b6e",
+      "git_blob": "edf19803c6c538fa8656e313f2a5407094a32e46"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/native-admission-observations.json",
+      "bytes": 297,
+      "sha256": "55d72a3778e11522ce9afb16a120f97bd9adb4bfffe3faaffe1e3f7fff8a74a8",
+      "git_blob": "1abf7d4aecbaac1973a5ba8e5ab62a6b1090b502"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/receipt.json",
+      "bytes": 646,
+      "sha256": "1f40bcf5b2b339975be9cf00ecbcd9a4d3041cac6f14c46e57f830529c05808d",
+      "git_blob": "f1a3272f130ec396a04bec9e0d1d6a58140cb434"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e4/RESULT.json",
+      "bytes": 2544,
+      "sha256": "7717ff52c730a1445621d3763c95ff2dd6c3ee7516e3f39aeaa070cef9add57f",
+      "git_blob": "8ac68a27f7adffb0314ecb5caff1f4445e5fe2e7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/admission.json",
+      "bytes": 186,
+      "sha256": "ef01362893df787d711542f736e69e771f72d22b75bdf7a0dae2e2e5df3abe8f",
+      "git_blob": "714f1733ad1316a48e7f3125844616ac682fcf14"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/archive.json",
+      "bytes": 673,
+      "sha256": "0eef349f16bc763096498ddcf6ad2dbd8423c84732b84c3d52213f054f457307",
+      "git_blob": "757e72490126754c904130cf81a8d3e85e262163"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/AUDIT.json",
+      "bytes": 563,
+      "sha256": "a0ac7820d9725115b08744e7aaefc0dfcdd113999c719b8f2fdab6b312d63392",
+      "git_blob": "4b55cc9efd185f1010ce29effa0d34dc31e08e76"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/CASE.json",
+      "bytes": 332,
+      "sha256": "e0379d334d8bef6cf145c8bde124263507016d7d050c5f3abb51b7dca7c8fadd",
+      "git_blob": "fb8911bf5d0d251d6f2dd82f593fa8c1717312d6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "7752e07b98e8b3b70bed25f86f978f89ba3ee966c53b7a0c7146d940e684f046",
+      "git_blob": "95f7f8d824eed939495c2d0bd858634dccf615b0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/receipt.json",
+      "bytes": 643,
+      "sha256": "6a04a4ed672a736d75a1240b3b1cd44ba8fb402c4ff967aa4c94aca9e9f8a092",
+      "git_blob": "a645842a85856d11ad452671f30a47ec9ac6461f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e5/RESULT.json",
+      "bytes": 2547,
+      "sha256": "c0bf00e233bbae9c804823bf4628df640d5507c1bd38343822a9f6de8836327f",
+      "git_blob": "bb145a2bcf6784dc87020abde93ae5a63a024f03"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/admission.json",
+      "bytes": 186,
+      "sha256": "362197e3b66465bc58d72a7e3797fa27011410276ea3c48b77ac33fa9c945eb3",
+      "git_blob": "d0bae7065ef6d0b1091971ea08af4a916642eb40"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/archive.json",
+      "bytes": 677,
+      "sha256": "9b17f4dcda8f12c46ae98255ece1929c728ff179e7f53c1147af486fe31de851",
+      "git_blob": "95146ba97640d6711c4fef558e6305646702cc24"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/AUDIT.json",
+      "bytes": 567,
+      "sha256": "d69b37fd7342ee480816be818e3e3f8b5b880dc462e64aaf9b6018dbebe4a9b6",
+      "git_blob": "1468f31d5e2f9ebc35275d38a8b2a4bd850227a7"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/CASE.json",
+      "bytes": 339,
+      "sha256": "02adc86e8706f3f2e23511930929d6be70f283ac35ffbfc91355a266c0ec0d2d",
+      "git_blob": "060b2f812fcdebf60918fa65ae3665b225d3fc87"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "514e909b6572044392996dce8e89222a49167fae7850bba165836f2240b43fae",
+      "git_blob": "b3420573df6e7935361c5c734a678e06ee9d6f6b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/receipt.json",
+      "bytes": 645,
+      "sha256": "5f675c010edbd2e76810d380e54613ab45c6dd7f85238bd5350dedd98a74bce5",
+      "git_blob": "9e2ecc915cc330cf10fb28a51be48460a95a00f6"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-1-e6/RESULT.json",
+      "bytes": 2546,
+      "sha256": "51ac5ca1cb0fc29491da7df478fbbdebd0109af9a1401603c8f26d9f776355db",
+      "git_blob": "be29e939ff5257d1a12f1997c6e5eb7ea8dba813"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/admission.json",
+      "bytes": 186,
+      "sha256": "9ef340302b11bfb266427b2980527f132e7aea2aa97f576703ec214e4ce90b48",
+      "git_blob": "b6393f2bfee7c073672c69c49382e754f08e3aa0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/archive.json",
+      "bytes": 685,
+      "sha256": "f03ccd7563e80045c1d174ef0f0a570f2037430ac399fe2b39c551109b27dd0f",
+      "git_blob": "7f9cc75d053046cf83d75c88a62f82503beb8aad"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/AUDIT.json",
+      "bytes": 33,
+      "sha256": "18d93392e70b7b1039aa7f6119cbedcbbeeaf1dc6469e1bc870f32560f39eb31",
+      "git_blob": "774f8a79f88263a2987a6422bbf491d1478f37f0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/CASE.json",
+      "bytes": 336,
+      "sha256": "b27b2f907abe1c357f0cf657fe3f3fc6d473ca53a7c9590ff03192e306b090a8",
+      "git_blob": "e79598ca584baedb604ff0a2e8923ac2c890a5c1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "384e5738dd74179302a7793c61fdd59e254546acd124f92b1ac68708cd96a705",
+      "git_blob": "b469e99ce5cac6e36a7b2223cf8453ac780d1d07"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/receipt.json",
+      "bytes": 647,
+      "sha256": "80691627a653d686148f8adbafbfa88356aa54c2cdc0754cc9f8826f754ad0af",
+      "git_blob": "7e38efcab378a68d98eeddc45bc509e400d88add"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e1/RESULT.json",
+      "bytes": 665,
+      "sha256": "5739c0621fe0d238d19812b8a9cd0eeba89f6180afe549162e866d2e217d549f",
+      "git_blob": "ba98921230b69092894a368db1a55facd74764dc"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/admission.json",
+      "bytes": 186,
+      "sha256": "8e94270ac7f03c3e1ec2bc5cfd31fdde48b718e1ea04c0a295d68772acda2be9",
+      "git_blob": "3f1df1383a5af97fdc396f801e979d0cfe290a40"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/archive.json",
+      "bytes": 682,
+      "sha256": "25a7878f019651d8d3d431b94a94cea23f14c636cc935864d576dbe8be92b7af",
+      "git_blob": "70c95499553f7f8e24a7c371aaf38599f5ef9bb0"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/AUDIT.json",
+      "bytes": 391,
+      "sha256": "c3bedd7c328199c20cc7a60671da6530b6dbd84c1fc5019bee3aa95af236e9ca",
+      "git_blob": "e128af70b7ba02f453afa59d304b9f0da0b641e8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/CASE.json",
+      "bytes": 338,
+      "sha256": "d202978e2e77d42dea65dbb263e6ab46e04d0cd767fc6bb3752dad617e573b80",
+      "git_blob": "1c72304a12a35914ea792d6bb29ccdbcabbbf565"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "97f8cadf40670e856d9de4eb323e72a7cd9cd9de23ed7ff8fe7475982a6f5b1b",
+      "git_blob": "ba952f80df838a0c6029f382f8600f5cc2c5556e"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/receipt.json",
+      "bytes": 646,
+      "sha256": "8adca5abac609fbfa3a05708db63a785acab69e03e107e0fdb75ec474520ab95",
+      "git_blob": "4795dec5d172400a2a5521e68c5c4e36494a4420"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e2/RESULT.json",
+      "bytes": 1929,
+      "sha256": "0e31deee07001cf7f7308ce27c89d72e6714108515a24c33fd90538b1d1f4abe",
+      "git_blob": "2a55c3afae8641be04cb14e23a475389a4a2fde3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/admission.json",
+      "bytes": 186,
+      "sha256": "96570ad0a321c642e517ed73c04d44ac08fdefaf4a12803865bc5c60d7e2fafc",
+      "git_blob": "8621419ac7e73d9f2c2bd2f492cce609ead925d1"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/archive.json",
+      "bytes": 679,
+      "sha256": "5c71197ef65f3dce39cd3e61d531d0251c17c1710a92d819d3bdc62ca0df1cbd",
+      "git_blob": "b1dbd38a60a999f1ee84594766dc0136b9e3f734"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/AUDIT.json",
+      "bytes": 391,
+      "sha256": "c181c68481b96aaf7cfe1453e60ca8973344b2329c74b4c35799c295ac051d86",
+      "git_blob": "f28b3e3d554a1f5a5395e05fbfbe52127dcc9df9"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/CASE.json",
+      "bytes": 337,
+      "sha256": "305d6abe7081036d18b1c918d025082da0da6383eabe1cf78699f3c326b62cf9",
+      "git_blob": "a9e1a49aa0af2adceac6e82e17b81a848732099b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "bc9096daa2ef5efd401d7bbacb1be6832b51d797c05adca259a6b43c24bc3d41",
+      "git_blob": "1a01359b4109a940a5881eb4d83e6be1d3d3139a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/receipt.json",
+      "bytes": 647,
+      "sha256": "01778d60c31fa4333ef7c83d24dbf8e960811b5c3f6f80f7b486a7ea128cdb26",
+      "git_blob": "d90a365a4d41b6fc6ba49ee16336a2f476342199"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e3/RESULT.json",
+      "bytes": 1925,
+      "sha256": "18c736939ae392ed3839c07cf341fada6f1ae274e1b4a461f99d1e877b85b47a",
+      "git_blob": "4ce2670729ea0b0b1e9476a5ecaa37dc890c1938"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/admission.json",
+      "bytes": 186,
+      "sha256": "30a662dc72fbe72fcd713767549d2907aa4e593d3add2bc98c23e34b0a04ccb4",
+      "git_blob": "d2b010e91e70c74fb93665188ae0a9be5b008438"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/archive.json",
+      "bytes": 681,
+      "sha256": "dd2f1f694a55722f03477811f850a0afe0b3627146cb87000c162f3f185602a4",
+      "git_blob": "e41d9c979893b2c435ec514438d753bfdb54925b"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/AUDIT.json",
+      "bytes": 396,
+      "sha256": "1ac04b63e3941ce7250ec8226007df5653d8c0fc3fe73f09285d48ea12000402",
+      "git_blob": "6eb2bc3dd56b233ee653a00d1a78b7717508efc8"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/CASE.json",
+      "bytes": 337,
+      "sha256": "fa6f65ba8137efda857bf28491ff95bbf2885d4c288ab334532fc94cd64a72fd",
+      "git_blob": "37381e1add968e0920727f9425a691e1b7d41736"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "66dd6da8a6c5ee28c3fc8ace64192ae90ccb2af093f844a7f87b5fbc760d4355",
+      "git_blob": "2dc8b6810cd658bd029e2fe744cdd7c62aa2d7a3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/receipt.json",
+      "bytes": 646,
+      "sha256": "15e863db914ffdd1a60a4755f54a17bc66ae1458334930583a8e7691bc5eb231",
+      "git_blob": "b492621a390278ca22dc9cad275008bc16f30a56"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e4/RESULT.json",
+      "bytes": 1936,
+      "sha256": "8d1c635eb79d26245b590ce65332792398fcbeacc4bf4988aff6230fb4771f93",
+      "git_blob": "47f5a86ffaa0a39a3eed7b7438c0dbe0d751b8fe"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/admission.json",
+      "bytes": 186,
+      "sha256": "f8eb2a937ebb6a73f4adf2b0e59410467086ceb026379e2095c82e11fe19c92a",
+      "git_blob": "b8ca2ad52c47614fab3fe3d5f0803e65b32aca58"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/archive.json",
+      "bytes": 687,
+      "sha256": "af8aaedbbb4f85f70c96dd52b2a318e80a11683878084ee90a2c976b142ac153",
+      "git_blob": "d3ecbe8a741b27d1de08dffcd0d13a2dd8671737"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/AUDIT.json",
+      "bytes": 33,
+      "sha256": "89c11e1f390f6cac14dba4d9a04fbf9f396794a832c7800e06b11bf4344cb594",
+      "git_blob": "1789c47504dc82f23d1cf5967a7dc92419749c5a"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/CASE.json",
+      "bytes": 338,
+      "sha256": "8f9941b0889084ea8e2823cc4a771da446de0ba5aff591c76300fc35d2d0afd2",
+      "git_blob": "e8fdc50759919c9d4eb3e43cc70353d82b23a180"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "b687afbcb08e297319ac0ef4aed6ab156b577a05915c77c047d5df0b5179a392",
+      "git_blob": "b3a1cff72086c9d80fe9d228c8be9d96dd5cc24f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/receipt.json",
+      "bytes": 646,
+      "sha256": "5049639c280c9633ea9e18c1a57688a1b3bd839ba142816c6c7e07fce3aff0d7",
+      "git_blob": "19dc9d97f00b222023ce75513aa67bba1ede8797"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e5/RESULT.json",
+      "bytes": 711,
+      "sha256": "93929dfcdfa22e76efbba3aa5658e0a7c0325fb728b99ae10a822756946af27c",
+      "git_blob": "74cfa5c764fde707602eeeb965deee39e82cece3"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/admission.json",
+      "bytes": 186,
+      "sha256": "0ddbd439734fff08d3567cbd543a3a848acf6ebbaf0b2391599eaee9360a5739",
+      "git_blob": "06f637b3e92f195d38580bd4fb11f09e6900c6bd"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/archive.json",
+      "bytes": 683,
+      "sha256": "9d59a8811611e5b1edcebeef3d386998f9c21f1f2baecb95c5af72a448e7c92f",
+      "git_blob": "e151ac8643878f1da58881c9eabce9ab4ad5b346"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/AUDIT.json",
+      "bytes": 396,
+      "sha256": "526471393bb18e3a6348f4886d36637d772a5bba23c72c91ce41ec5a199460b7",
+      "git_blob": "a28bbc68e251055dc288641760731b02f30358cf"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/CASE.json",
+      "bytes": 338,
+      "sha256": "3a64732c8171a8c471b659b2bd9bc55f646fea157cbcaf91e8ebe5f9d85d1808",
+      "git_blob": "b94938a91ee846736563e07bd74fd031392fd40f"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "84dc5e0b476d71e9f76119cd645a2cb9edbcdaabff36f4170a5aae5c65718c28",
+      "git_blob": "251d8ec7c0efe8c36a44f9574547cc9ff43c5852"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/receipt.json",
+      "bytes": 648,
+      "sha256": "0940d3dafb5bd5a7a0985dcab2212f1a93dedabd25be82b3659aa1ae83b3eeff",
+      "git_blob": "4b033e4b9fdffe2d7a2333f5356e0dafc8c08e95"
+    },
+    {
+      "path": "evidence/validation/D310_CORE_EDGE_SPLIT/science-001/science-C4-2-e6/RESULT.json",
+      "bytes": 1943,
+      "sha256": "88264e532e4fab26f813483311158285d72cd213e9448881ad9eec0eef85e4d0",
+      "git_blob": "566d77f7366cbeae2cb0fdcf309fd16cafdc0e60"
+    },
+    {
+      "path": "handoffs/CODEX-20261202-d310-core-edge-split.md",
+      "bytes": 3445,
+      "sha256": "dc051c98e1d9abe10c78ad76daebed511205598e4a257d44ead9e6540020a376",
+      "git_blob": "bbe63fc4803ad08832f7ba7f7950bc6fc84bfd50"
+    },
+    {
+      "path": "research/d310_core_edge_split/audit.py",
+      "bytes": 8997,
+      "sha256": "6dabdabc6a476e84f128744fbf0664a1a054cae4a03b3963940b5a858a5da851",
+      "git_blob": "d6427c4cecd4c6df48a342ed57c56511b3831185"
+    },
+    {
+      "path": "research/d310_core_edge_split/cohort.py",
+      "bytes": 3669,
+      "sha256": "0b200710af5db25b6cca82f112756bbb41fcff9e9967fc4b42865ef4a5a46d62",
+      "git_blob": "4aea1d8c48bf1fc6370bdcf097b0725f274f9c5b"
+    },
+    {
+      "path": "research/d310_core_edge_split/fixed.py",
+      "bytes": 3655,
+      "sha256": "239a539fff3da9c856d55a9e4a39843e05bbcb6c0817a2137fd899c422bcab98",
+      "git_blob": "cf74c7e793a62c44caeb18e0b03dd8e29352227f"
+    },
+    {
+      "path": "research/d310_core_edge_split/run.py",
+      "bytes": 20291,
+      "sha256": "92d3120b2164ab71e3088d526d68127aa6c24ee026cf3920c5146506003bc1d0",
+      "git_blob": "1e19a7f71268958c34f47b29ce643f4aafe165f6"
+    },
+    {
+      "path": "research/d310_core_edge_split/split.py",
+      "bytes": 10774,
+      "sha256": "701107358013c80cffcfc0ad578a9a3d3a808d63e704be593656bc30f9f221cf",
+      "git_blob": "f18a9278d22e7be49a793013ce138c29406d8976"
+    }
+  ]
+}

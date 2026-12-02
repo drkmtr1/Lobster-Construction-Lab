@@ -1820,3 +1820,7 @@ The Owner-authorized symbolic work supplies exact common-center exchanges with D
 ## D309 Director acceptance and D310 intake
 
 The Director accepts the exact D309 exchanges, structural refinements, unchanged threshold, all-support magnitude reduction and independent symbolic Y4 original/reversal and growth interface. Historical Y4 remains INCOMPLETE. C02 KEEP r4/v35. Once this separate acceptance is published and verified, D310 alone tests core-edge contraction and independently compatible adaptive split reconstruction. [D309 acceptance](../evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md) · [D310 decision](../evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md).
+
+## D310 exact contraction and bounded split closeout
+
+After separate verified D309 acceptance, the two D310 gates passed and the sole 38-stream Discovery tranche ran. Strict contraction, exact split and compatible terminal-path sweep await Director review. Thirty-six edges have both first-positive and full-failure records, nineteen have an audited restricted-versus-full contrast, and two C4-2 streams remain resource INCOMPLETE. No certified residual-domain refutation, new ordinary scope or universal compatibility. No repair, rerun or Certification. C02 KEEP r4/v35. [Single decision](../evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md) · [Closeout](../evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md).

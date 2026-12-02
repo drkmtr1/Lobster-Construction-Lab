@@ -2,9 +2,11 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D310 core-edge contraction and adaptive split lift, the sole authorized task after separate D309 acceptance readback.
+**Current objective:** D310 Development and bounded Discovery closed, awaiting independent Director C01/S04 review.
 
 ## Checkpoints and authority
+
+- **Pending D310 closeout:** Reviewed strict core-edge contraction and exact conditional split. Thirty-six actual edges give both a positive and a complete local failure in Discovery, with 19 contrasts and two C4-2 INCOMPLETE streams. Results remain provisional. Separate D309 acceptance 2587154287c81bf55a3f11a260e8dd7f8b9eb453 was published and verified first. [D310 proofs](evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Closeout](evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d310-core-edge-split.md).
 
 - **Latest Director acceptance:** [D309 acceptance](evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md). The all-support finite magnitude reduction at fixed core size uses named common-center exchanges and the retained P3 ordinary bypass. The new by-hand Y4-y-base witness is separate from historical Y4 INCOMPLETE. D308 acceptance was separately published at 1019c541c830db2534ddfe26517920cb063823a0 before D309 research. [D309 proofs](evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Closeout](evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d309-common-center-exchange.md).
 
@@ -35,4 +37,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After separate acceptance readback, execute only the [gated D310 packet](evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md).**
+**Independent Director C01/S04 review of D310.**

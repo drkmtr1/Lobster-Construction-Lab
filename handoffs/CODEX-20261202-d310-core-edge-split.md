@@ -1,0 +1,17 @@
+# Continuity handoff — D310 core-edge contraction and adaptive split
+
+December 2, 2026, Pacific/Honolulu. Development and one bounded Discovery tranche. [Lobster-Construction-Lab main](https://github.com/drkmtr1/Lobster-Construction-Lab). The parent 2587154287c81bf55a3f11a260e8dd7f8b9eb453 records the separately published D309 acceptance, directly above 92b46d169078353efafcd4aaffeba60fd3fa75ad. Resolve this handoff's containing commit in Git and verify live main. C02 KEEP revision 4/v35. External Project settings remain Owner-controlled. Preserve the malformed capture ref. [Acceptance and intake](../evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md).
+
+## Scientific scope
+
+Independently reviewed symbolic findings await Director disposition. Any actual core edge contracts to a lobster with exactly one fewer core edge. An adaptive gap and two-host release give an exact named split from a compatible graceful quotient. A D290 sweep supplies a compatible independent terminal-path quotient on that already ordinary domain. The inductive bottleneck is selecting a compatible quotient labeling on arbitrary branching cores. D309's exact all-support finite magnitude reduction remains accepted. The unresolved ordinary complement is still outside the entire accepted supplier union. [Decision](../evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md) · [Proof](../evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md).
+
+Discovery started all 38 streams on eight actual originals. Thirty-six edges retain both a full lift and a complete local failure from different quotient labels. Nineteen retained contrasts have complete restricted failure with a full lift on the same quotient. Seven originals show both outcomes at every actual edge. C4-2 e1 and e5 stopped before yielding any graceful quotient at their event cap and remain INCOMPLETE. The other streams intentionally left their remaining quotient suffixes unvisited. All computational findings remain PROVISIONAL. No exhaustion, certified residual-domain H_R falsifier, ordinary nongracefulness or universal H_E supply. D308 Y4 and all earlier outcomes retain their historical dispositions. [Literal roster](../evidence/validation/D310_CORE_EDGE_SPLIT/ORIGINALS.json) · [Interpretation](../evidence/validation/D310_CORE_EDGE_SPLIT/INTERPRETATION.md).
+
+## Admission, custody and publication
+
+Read-only independent mathematical and implementation reviews, executed fixed/native admission, and independently implemented direct subset audit of retained records passed. The audit checked 1,904 differences by retained role. All Jobs drained. Raw observations and account include both resource caps and receipt-write tails. Zero repair, rerun, additional stage or Certification. Four ledgers, roadmap, selection and live state reconciled. Final generated-view checks and protected publication verification accompany this handoff. [Admission](../evidence/validation/D310_CORE_EDGE_SPLIT/ADMISSION_REVIEWS.md) · [Review](../evidence/validation/D310_CORE_EDGE_SPLIT/FINAL_REVIEWS.md) · [Audit](../evidence/validation/D310_CORE_EDGE_SPLIT/AUDIT_SUMMARY.json) · [Account](../evidence/validation/D310_CORE_EDGE_SPLIT/ACCOUNTING.md) · [Manifest](../evidence/validation/D310_CORE_EDGE_SPLIT/MANIFEST.json) · [Custody](../evidence/validation/D310_CORE_EDGE_SPLIT/NAVIGATION_AND_CUSTODY.md) · [STATE](../STATE.md).
+
+## One next action
+
+Independent Director C01/S04 review of D310.

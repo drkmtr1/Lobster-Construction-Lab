@@ -1,0 +1,11 @@
+# D310 closeout
+
+D309 acceptance first published and verified at 2587154287c81bf55a3f11a260e8dd7f8b9eb453. The Director issued exact D309 symbolic acceptance. Historical D308 Y4 remains INCOMPLETE, and earlier provisional dispositions retain their original scopes. [Acceptance](D309_ACCEPTANCE.md).
+
+The independently reviewed symbolic result gives a strict actual-core contraction reducing s by one, exact ordered-pair/equal-inventory reconstruction with released physical pendants, and a necessary and sufficient unaffected-gap collision test. Terminal path cores have independent compatible quotient selection via D290. The high/zero port reflection criterion supplies a separate exact local test. Independent compatible selection on arbitrary branching cores remains unresolved. [Proofs](PROOFS.md) · [Single decision](DECISION.md).
+
+The bounded Discovery run supplies 36 audited full positives, 36 complete local full failures, and 19 restricted-negative/full-positive contrasts on 38 actual contraction edges. Seven originals have a local quotient-label failure at every actual edge, along with successes on those same edges. Four C4-2 edges also have both outcomes. Its two other edges remain INCOMPLETE before any quotient witness. Thirty-six early stops left unvisited tails. This is evidence of genuine quotient-label sensitivity. A compatible independently selectable quotient is a weaker, still open requirement for structural induction on the ordinary residual. No exact residual-domain H_R refutation, global exhaustion, new ordinary coverage claim or certified negative. [Interpretation](INTERPRETATION.md) · [Audit](AUDIT_SUMMARY.json).
+
+Separate mathematical and implementation reviews, raw nested admission, fixed controls, exact ordinal identities, unchanged original-target checks, final read-only audit and accounted lifecycle are archived. No H04 repair or science rerun. C02 KEEP revision 4/v35. External Project settings remain Owner-controlled. [Admission](ADMISSION_REVIEWS.md) · [Review](FINAL_REVIEWS.md) · [Account](ACCOUNTING.md) · [Manifest](MANIFEST.json) · [Handoff](../../../handoffs/CODEX-20261202-d310-core-edge-split.md).
+
+Sole terminal action: independent Director C01/S04 review of D310.
