@@ -1,0 +1,32 @@
+{
+  "checks": "literal independent sources, P4, pair, midpoint, lifecycle and receipt accounting",
+  "worker": {
+    "events": 299855,
+    "input_bytes": 18716612,
+    "output_bytes": 2407,
+    "receipt_write_events": 11,
+    "protected_calls": 3
+  },
+  "cost_controls": {
+    "before": {
+      "moves": 125,
+      "events": 3555,
+      "generated": 53
+    },
+    "after-transfer": {
+      "moves": 125,
+      "events": 3041,
+      "generated": 32
+    }
+  },
+  "status": "PASS",
+  "metrics": {
+    "input_bytes": 9009,
+    "events": 450,
+    "states": 8,
+    "weights": 37,
+    "endpoints": 1
+  },
+  "cpu_seconds": 0.0,
+  "wall_seconds": 0.009794200072064996
+}

@@ -1,8 +1,8 @@
 # Lobster Construction Lab — live state
 
-**Updated:** December 1, 2026, Pacific/Honolulu.
+**Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D301 acceptance and D302 intake.
+**Current objective:** Preserve the D302 transfer-renewal closeout for independent Director review.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Verify publication of D301 acceptance, then register the Owner-forwarded D302 campaign.** D301's exact symbolic claims and Discovery custody are accepted, with every computational outcome still PROVISIONAL. [Acceptance](evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md) · [Erratum](evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCOUNTING_ERRATUM.md). C02 KEEP revision 3/v34.
+**Independent Director C01/S04 review of D302.** The packet closed with two provisional transfer-only S histories, nine INCOMPLETE goals and an independently reviewed odd-total core-A theorem. There was no scientific renewal success, repair or rerun. D301 acceptance and its separate accounting erratum remain published at `88436106e7d25abc3c29478e21c2c533e6b11e5a`. [D302 handoff](handoffs/CODEX-20261202-d302-transfer-renewal.md) · [Closeout](evidence/validation/D302_TRANSFER_RENEWAL/CLOSEOUT.md).

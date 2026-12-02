@@ -1,0 +1,116 @@
+{
+  "provisional": {
+    "A": {
+      "status": "INCOMPLETE",
+      "reason": "generated",
+      "goals": {
+        "A14": "PROVISIONAL",
+        "A23": "INCOMPLETE",
+        "A32": "PROVISIONAL",
+        "A41": "INCOMPLETE"
+      },
+      "counters": {
+        "events": 34675179,
+        "generated": 100000,
+        "expanded": 2139,
+        "moves": 942378,
+        "cpu_seconds": 9.828125,
+        "wall_seconds": 9.900862899958156
+      },
+      "worker": {
+        "events": 34968238,
+        "input_bytes": 18741662,
+        "output_bytes": 4563,
+        "receipt_write_events": 11,
+        "protected_calls": 4
+      },
+      "expanded_by_seed": {
+        "L": 1,
+        "S": 2138
+      },
+      "histories": {
+        "A14": {
+          "depth": 4,
+          "classification": "T_ONLY_S",
+          "renewals": 0,
+          "max_collision": 0
+        },
+        "A32": {
+          "depth": 5,
+          "classification": "T_ONLY_S",
+          "renewals": 0,
+          "max_collision": 0
+        }
+      }
+    },
+    "B": {
+      "status": "INCOMPLETE",
+      "reason": "moves",
+      "goals": {
+        "B14": "INCOMPLETE",
+        "B23": "INCOMPLETE",
+        "B32": "INCOMPLETE",
+        "B41": "INCOMPLETE"
+      },
+      "counters": {
+        "events": 42975636,
+        "generated": 99737,
+        "expanded": 1553,
+        "moves": 1000000,
+        "cpu_seconds": 11.109375,
+        "wall_seconds": 11.160104199894704
+      },
+      "worker": {
+        "events": 43268613,
+        "input_bytes": 18738299,
+        "output_bytes": 1195,
+        "receipt_write_events": 11,
+        "protected_calls": 0
+      },
+      "expanded_by_seed": {
+        "L": 1,
+        "S": 1552
+      },
+      "histories": {}
+    },
+    "C": {
+      "status": "INCOMPLETE",
+      "reason": "moves",
+      "goals": {
+        "C12": "INCOMPLETE",
+        "C21": "INCOMPLETE",
+        "C30": "INCOMPLETE"
+      },
+      "counters": {
+        "events": 43850018,
+        "generated": 97216,
+        "expanded": 932,
+        "moves": 1000000,
+        "cpu_seconds": 11.046875,
+        "wall_seconds": 11.060707099968567
+      },
+      "worker": {
+        "events": 44143027,
+        "input_bytes": 18738275,
+        "output_bytes": 1175,
+        "receipt_write_events": 11,
+        "protected_calls": 0
+      },
+      "expanded_by_seed": {
+        "L": 1,
+        "S": 931
+      },
+      "histories": {}
+    }
+  },
+  "status": "PASS",
+  "metrics": {
+    "input_bytes": 95881,
+    "events": 3128,
+    "states": 17,
+    "weights": 237,
+    "endpoints": 2
+  },
+  "cpu_seconds": 0.03125,
+  "wall_seconds": 0.02078809996601194
+}

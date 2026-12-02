@@ -1747,3 +1747,7 @@ Use the exact original-size capacity contrast and separate executed D.1 admissio
 ## D301 Director acceptance and D302 intake
 
 Accept the exact symbolic scopes and provisional Discovery closeout. Record the completed-worker event presentation correction separately. Preserve D301's frozen tree and all earlier scopes. C02 KEEP revision 3/v34. Verify acceptance before D302 admission. [Acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md) · [Erratum](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCOUNTING_ERRATUM.md).
+
+## D302 executed the single restricted source/renewal Discovery batch
+
+After independent scope/readiness review and native fixed qualification, use both frozen auxiliary seeds under one case cap on each of A/B/C. Preserve two provisional A histories, all nine INCOMPLETE goals and the one separately reviewed symbolic odd-total A T-only classification. Stop without retuning, a secondary family, repair, rerun or Certification. C02 KEEP baseline revision 3 and v34. [Registration](../evidence/validation/D302_TRANSFER_RENEWAL/REGISTRATION.md) · [Closeout](../evidence/validation/D302_TRANSFER_RENEWAL/CLOSEOUT.md).
