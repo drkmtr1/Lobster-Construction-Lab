@@ -1,10 +1,12 @@
 # Experiments, verification, and recovery
 
+**Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under [baseline revision 3](LCL_DIRECTOR_POLICY_BASELINE.md) and the [prospective supplement](RESEARCH_GOVERNANCE_REV3.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This documentation update adds no software capability or qualification.
+
 ## Commands
 
-Run from the project root, using its environment's Python. Below `python` means `.\.venv\Scripts\python.exe` on Windows or `.venv/bin/python` on Linux.
+Run from the project root, using its environment's Python. For these existing commands, `python` means `.\.venv\Scripts\python.exe` on Windows or `.venv/bin/python` on Linux.
 
-For read-only intake use the [context protocol](CONTEXT_PROTOCOL.md). The construction, demo, solver and pilot examples below describe capabilities. Execute them only as applicable under the current task's authority and limits.
+For read-only intake use the [context protocol](CONTEXT_PROTOCOL.md). The construction, demo, solver and pilot examples below describe capabilities. Execute them only under the current packet's authority, mode-specific admission and limits. A material source outage blocks the affected execution under E02. The [context protocol](CONTEXT_PROTOCOL.md#3-hybrid-reliability) describes the non-executing provisional-note exception.
 
 ```text
 python -m lcl doctor
@@ -59,7 +61,7 @@ Case IDs hash exact parameters, including physical ordering and the chosen inter
 
 ## Cancellation and resume
 
-Resume at **case boundaries**. The starter does not serialize an unfinished DFS stack, DP layer or SMT solver. Completed attempts remain valid evidence. Any retry or resume needs current packet authority, a matching manifest and the applicable [v17 reliability](RESEARCH_RELIABILITY.md) and recovery controls. Retain both attempts under their exact identities.
+Resume at **case boundaries**. The starter does not serialize an unfinished DFS stack, DP layer or SMT solver. Completed attempts remain valid evidence. Any retry or resume needs current packet authority, a matching manifest and the applicable [reliability v17](RESEARCH_RELIABILITY.md), [prospective supplement](RESEARCH_GOVERNANCE_REV3.md) and registered recovery controls. Stay within the shared remaining allowance. A checkpoint does not renew spent resources. Retain both attempts under their exact identities.
 
 ```text
 python -m lcl pilot configs/b2_pilot.json --resume runs/b2-EXACT-DIRECTORY

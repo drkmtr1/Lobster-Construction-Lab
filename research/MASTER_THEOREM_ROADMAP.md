@@ -2,7 +2,9 @@
 
 **Purpose:** explain what remains between the accepted results and the universal objective, and how a completed investigation changes the next research decision.
 
-**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [D275 disposition](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [Active v27 reconciliation](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md) · [Historical v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
+**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [D275 disposition](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [Historical v27 reconciliation](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md) · [Historical v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
+
+**Current policy sources:** [Director baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Project instructions v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) · [Prospective execution supplement](../docs/RESEARCH_GOVERNANCE_REV3.md). This roadmap guides the required live-source decision gate and grants no scientific authority.
 
 ## 1. The objective and what would finish it
 

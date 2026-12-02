@@ -18,7 +18,9 @@ For an existing checkout, start with [AGENTS.md](AGENTS.md), [STATE.md](STATE.md
 
 The [master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) connects accepted results and open obligations to the universal goal. The [research selection worksheet](docs/RESEARCH_SELECTION.md) explains how a completed result changes the next decision. Both are source-linked navigation; `STATE.md` retains the sole live action.
 
-The core needs no third-party Python packages. Use 64-bit CPython 3.12 or 3.13. The original release validation used Linux/Python 3.12. Later Windows execution evidence has its own recorded scopes.
+Current research uses [Director baseline revision 3](docs/LCL_DIRECTOR_POLICY_BASELINE.md), the [prospective execution supplement](docs/RESEARCH_GOVERNANCE_REV3.md) and the repository copy of [Project instructions v34](chatgpt_project/PROJECT_INSTRUCTIONS.md). The active packet defines the mode, admitted environment and authority.
+
+The standard-library core uses 64-bit CPython 3.12 or 3.13. The original release validation used Linux/Python 3.12. Later Windows execution evidence has its own recorded scopes.
 
 ## What works now
 

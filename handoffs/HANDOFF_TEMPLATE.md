@@ -1,17 +1,19 @@
 # OpenChamber checkpoint: OC-YYYYMMDD-short-id
 
 **Review status:** PENDING_CODEX_REVIEW  
-**Task ID:**  
+**Packet or finite campaign ID, current branch/stage and declared mode:**
 **Local working tree / branch:**  
 **Last accepted base commit or tag:**  
 **OpenChamber checkpoint commit (resolve from Git after commit; see continuity protocol):**
 **OpenChamber session/model (if known):**  
 **Completion date and time zone:**
 
+Use the [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [prospective supplement](../docs/RESEARCH_GOVERNANCE_REV3.md) and [OpenChamber handoff protocol](../docs/OPENCHAMBER_HANDOFF.md). Identify an internal checkpoint or terminal handoff. An internal checkpoint can advance only through an authorized gate with the shared budget and review prerequisites satisfied.
+
 ## Precise mathematical target and restrictions
 
 - Original named profile/graph and source identity:
-- Claim or candidate, parameter domain and assumptions:
+- Exact claim or bounded Discovery uncertainty, scope, deliverable and assumptions:
 - Physical root/port/branch order/alpha constraints:
 - Supplier, consumer or exploratory status:
 
@@ -19,7 +21,7 @@
 
 - Commands/scripts and exact configuration:
 - Environment/dependency versions:
-- Time, node, memory, output, concurrency budgets:
+- Attempt and shared campaign limits, actual charges, review dependencies and remaining repair/rerun allowance:
 - Complete / incomplete / interrupted status and reasons:
 
 ## Evidence and independent checks
@@ -46,7 +48,7 @@
 ## Scoped result and next action
 
 - Result and scope (not a universal claim unless actually proved):
-- Remaining proof or reproduction obligation:
+- Remaining proof or reproduction obligation, provisional status and promotion requirements:
 - Proposed review disposition (Codex decides): PENDING_CODEX_REVIEW
 - Exactly one next action:
 

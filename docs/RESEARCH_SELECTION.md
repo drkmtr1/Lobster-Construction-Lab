@@ -1,18 +1,22 @@
 # Research selection and closeout worksheet
 
-This document makes the existing S02–S07 and C01 duties usable at each research decision. It adds no research authority, policy amendment, automatic scheduler or separate status ledger. [STATE](../STATE.md) owns exactly one current action; [DECISIONS](../research/DECISIONS.md) records consequential choices; the [master theorem roadmap](../research/MASTER_THEOREM_ROADMAP.md) explains their relationship to the universal objective.
+**Current governing route.** Apply [baseline revision 3](LCL_DIRECTOR_POLICY_BASELINE.md), [Project instructions v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) and the [prospective execution supplement](RESEARCH_GOVERNANCE_REV3.md). The Director owns strategic selection. One authorized finite packet or campaign may contain competing hypotheses, bounded Discovery questions and conditional stages under §D.2.
 
-The governing sources are the Owner-adopted [revision-2 baseline](../evidence/validation/LCL_ROADMAP_001/POLICY_BASELINE_REV2.md), the [Owner-supplied v25 text](../evidence/validation/LCL_ROADMAP_001/PROJECT_INSTRUCTIONS_V25.md), [AGENTS](../AGENTS.md), [reliability v17](RESEARCH_RELIABILITY.md) and the live records. These source copies record the November 30, 2026 documentation checkpoint. Later Owner instructions and later authoritative dispositions must be reconciled before reuse.
+This document makes the existing S02–S07 and C01 duties usable at each research decision. It adds no research authority, policy amendment, automatic scheduler or separate status ledger. [STATE](../STATE.md) owns one current packet or campaign action; [DECISIONS](../research/DECISIONS.md) records consequential choices; the [master theorem roadmap](../research/MASTER_THEOREM_ROADMAP.md) explains their relationship to the universal objective.
+
+The historical November 30, 2026 documentation checkpoint used the Owner-adopted [revision-2 baseline](../evidence/validation/LCL_ROADMAP_001/POLICY_BASELINE_REV2.md), the [Owner-supplied v25 text](../evidence/validation/LCL_ROADMAP_001/PROJECT_INSTRUCTIONS_V25.md), [AGENTS](../AGENTS.md), [reliability v17](RESEARCH_RELIABILITY.md) and the live records. Later Owner instructions and later authoritative dispositions must be reconciled before reuse.
 
 ## 1. What happens when an investigation finishes
+
+Perform E02's direct GitHub gate before the affected Director decision. Retrieve live [STATE](../STATE.md), [AGENTS](../AGENTS.md), the [roadmap](../research/MASTER_THEOREM_ROADMAP.md) and this worksheet at the verified checkpoint. Reconcile applicable ledgers, primary proofs, evidence and the latest handoff. A missing material source stops the affected decision; only the baseline's source-independent, non-executing provisional-note exception applies.
 
 1. **Establish the reviewed result.** Read the actual argument, exact domain, evidence, independent reviews and later corrections. Perform C01: ACCEPT, REVISE or REJECT each consequential claim at its precise scope; distinguish direct checks from reported or unavailable checks. A successful program run or push does not accept mathematics.
 2. **Update authoritative coverage.** Record changed findings, failures, obligations and decisions in their existing ledgers. Preserve historical restrictions and incomplete outcomes. Update capability metadata beside the affected authoritative record; do not create another editable claim database.
 3. **Determine the theorem effect.** Which MT obligation was discharged, narrowed or bypassed? What exact infinite domain was added? What previously conditional theorem now has its required inputs? Which restrictions remain? The answer can be "no coverage change; useful finite diagnostic" or "maintenance only."
-4. **Reassess when required.** Before selecting a successor, apply S04 after a major theorem, at most three related tasks, repeated restricted failure, stalled coverage or missing supply. At a major transition read the full relevant portfolio, including pinned MDL, Bounded Search and applicable primary literature. An index or search miss does not establish absence.
+4. **Reassess when required.** Before selecting a successor, apply S04 after a major theorem, at most three related tasks, branches or stages counted together, repeated restricted failure, stalled coverage or missing supply. At a major transition read the full relevant portfolio, including pinned MDL, Bounded Search and applicable primary literature. An index or search miss does not establish absence.
 5. **Compare candidate obligations.** Consider the critical gap, retained suppliers, intrinsic versus imposed obstacles and credible alternative architectures. Explain why the selected obligation advances the universal objective. Do not choose merely because its D number follows the last one.
 6. **Prepare one complete packet when permissible.** Include its full copy-ready prompt in the same Director response, with reconciliation/acceptance synchronization as its first gate if needed. Include the generalization bridge, remaining gap and exit criterion. Preparing the packet does not launch it. Honor active execution, explicit holds, unsafe/exhausted recovery and material blockers.
-7. **Preserve the boundary.** Reconcile the sole action in STATE and the handoff under actual authority. Refresh and check generated navigation after source text is final. Stop at the authorized task boundary. [Knowledge lifecycle](KNOWLEDGE_PROTOCOL.md#durable-checkpoint); [continuity](REPOSITORY_CONTINUITY.md).
+7. **Preserve the boundary.** Reconcile the sole action in STATE and the handoff under actual authority. Refresh and check generated navigation after source text is final. Continue only through preselected, Owner-authorized §D.2 gates with actual dependencies, budgets and reviews satisfied. An unmet gate, S04 trigger, new strategic choice or terminal boundary stops the affected execution. [Knowledge lifecycle](KNOWLEDGE_PROTOCOL.md#durable-checkpoint); [continuity](REPOSITORY_CONTINUITY.md).
 
 ## 2. Choosing between candidates
 
@@ -24,7 +28,7 @@ Use the following comparison qualitatively. It is an explanation of S03, not a n
 | What does it enable? | Supplies actual inputs to retained consumers, closes a complete domain, or gives an exact reduction. |
 | Is the obstacle intrinsic? | The required condition follows from ordinary gracefulness or the target; otherwise compare other ports, cuts, states, pairings, directions and decompositions. |
 | What is already known? | Exact matching against accepted supplier domains, earlier obstructions and applicable primary literature; ordinary coverage, interface utility and novelty remain distinct. |
-| Can the investigation discriminate? | A clear proposed claim and falsifier; a positive, negative or incomplete outcome each has a stated effect on the roadmap. |
+| Can the investigation discriminate? | In Development or Certification, state the claim, falsifier and roadmap effects. Discovery may start with a bounded uncertainty, competing approaches, possible useful outcomes, a deliverable and an exit. Record what the actual outcome teaches. |
 | Is there a better route? | Direct construction, joint blocks, relabeling, exact reconstruction, or an existence proof may bypass the current architecture. |
 | Why is a family being studied? | It develops/tests a reusable result for a named broader theorem and has an exit criterion. |
 
@@ -35,7 +39,7 @@ Computational cost alone does not veto a promising mathematical method. Bounded 
 Use this in the existing task materials or append the completed decision to DECISIONS. The blank form is not an execution packet.
 
 ```text
-Decision / task identity:
+Decision / packet or finite campaign ID, current stage and branch identities:
 Source checkpoint and exact Owner authority:
 Current STATE action and active-execution check:
 Reviewed claims and precise ACCEPT / REVISE / REJECT scope:
@@ -49,7 +53,13 @@ Ordinary coverage versus required compatible interface:
 Restriction tested or removed; intrinsic versus imposed:
 Alternatives considered and why selected / rejected / deferred:
 
-Selected bounded obligation and expected reusable mathematical result:
+Declared mode(s) and mode-specific admission:
+Selected bounded obligation or Discovery uncertainty, relevance and expected reusable deliverable:
+Campaign branches or bounded generation rule, owners, isolated outputs and stage/depth/concurrency limits:
+Preselected transitions, objective predicates, actual authority and required independent reviews/Director acceptance:
+Per-attempt and shared aggregate budgets, accounting owner and audit/publication reserve:
+Three independently reviewed and separately budgeted shared repair reserves and at most one qualifying invalidation rerun:
+Provisional results, outstanding checks and conditions for promotion:
 Generalization bridge to the larger theorem:
 Remaining gap even after success:
 Positive outcome -> roadmap effect:
@@ -67,21 +77,21 @@ Exactly one next action, matching STATE:
 
 ## 4. Packet completeness
 
-For a selected action, supply a concrete prompt, not the blank worksheet above. It should state the accepted checkpoint; exact objective; premises and derivations; original topology and parameter domain; changed assumptions; retained overlaps; controls; independent mathematical and implementation review as applicable; authority; all applicable per-attempt and aggregate limits; deliverables; recovery and STOP. Follow S06's approximate length targets without removing needed premises or safeguards.
+For a selected action, supply a complete copy-ready prompt under S06. It includes the accepted checkpoint; precise claim or bounded Discovery uncertainty; available premises and derivations; original topology and parameter domain; changed assumptions and retained results; independent controls and reviews; mode, authority and budgets; deliverables, generalization bridge, remaining gap and explicit exit. A campaign also declares its bounded menu or generation rule, owners, stage/branch limits, measurable transitions, dependency and reassessment triggers, and terminal conditions.
 
-A future hybrid packet must budget preparation, validation, scientific execution and recovery explicitly. Include the following **three distinct repair reserves**, each independently reviewed, under the overall cap. Repository v17's historical default is not rewritten by this prospective Owner requirement.
+A future hybrid packet or campaign, **including Discovery**, budgets each of the following phases. Its numerical ceilings and allowance apply across all branches, stages and modes without reset, and the three repair reserves are separately budgeted and independently reviewed.
 
 | Phase | Packet must specify |
 |---|---|
-| Preparation and validation | Actual inputs, source/config/runtime identity, original-target freeze, executed positive/adverse and lifecycle checks, reviewers and limits. |
-| Initial scientific attempt | Frozen question; worker/case/order/node/state/CPU/wall/byte caps; admission and raw evidence. |
-| Repair reserve 1 | Its own cap, reproducing regression, separate review, fresh identity/refreeze and renewed admission. |
+| Preparation and validation | Actual original inputs and source/config/runtime identities. Discovery uses D.1's limited executed admission, separate scope/readiness reviews and retained provisional status. For computational evidence intended for reliance in Development or Certification, use full H03 and applicable independent audits. Purely symbolic certification needs independent proof review and no computational harness. |
+| Initial scientific attempt | Bounded Discovery envelope or frozen falsifiable claim, as appropriate. Record exact computational inputs before use; state permitted methods, worker/case/order/node/state/CPU/GPU/wall/memory/output caps as applicable, admission and raw results. |
+| Repair reserve 1 | Its own cap, original evidence, reproducing regression, independent review, refreeze and fresh identity/admission. |
 | Repair reserve 2 | Its own cap and the same preservation/review/admission duties. |
 | Repair reserve 3 | Its own cap and the same preservation/review/admission duties. |
-| Qualifying scientific rerun | **At most one after invalidation**, only when independently requalified and within remaining authority and aggregate limits; count uncertain releases. |
-| Aggregate including audit/publication | Numerical totals and accounting ownership across all phases, failed attempts and unmeasured-failure reserves; no silent expansion. |
+| Qualifying scientific rerun | **At most one shared after invalidation**, only with explicit authority, independent requalification and remaining capacity. Count uncertain releases. |
+| Aggregate including audit/publication | Numerical totals, accounting owner, per-branch/stage and shared limits, failed and unmeasured-failure reserves, checkpoints and partial closeout. |
 
-Repair reserves are not three additional scientific reruns. Preserve original bytes and statuses. A resource-limited INCOMPLETE is not automatically a defect. Stop on exhausted allowance, unsafe recovery, contradiction or an unqualified out-of-scope change. Documentation/link checks do not qualify a hybrid scientific path.
+Promotion is a distinct evidence event under D.1. A provisional idea may be established by independent proof. A retained witness needs qualified independent original/certificate verification, and an exhaustion or negative needs a qualified complete method and independent corroboration or proof. A first qualified Certification execution requires explicit scope and budget. It neither conceals an invalidated rerun nor renews recovery accounting. Preserve the original exploratory record and distinguish resource INCOMPLETE from a defect. Documentation/link checks provide no scientific qualification. Stop at unmet or terminal gates, exhausted allowance, contradiction or unsafe recovery.
 
 ## 5. Historical worked decision at the roadmap checkpoint
 

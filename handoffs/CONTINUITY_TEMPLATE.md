@@ -1,11 +1,13 @@
 # Continuity handoff: task ID
 
-- Time and bounded scope:
+- Time, declared mode and bounded packet/campaign scope (or administrative scope):
 - Repository, branch and handoff path:
 - Parent/base commit and last accepted research checkpoint:
 - Checkpoint commit: resolve the commit containing this handoff via Git; report its SHA and verified remote ref in the external handoff or a later receipt.
 - Working-tree changes or excluded artifacts, hashes and availability:
 - Synchronization: VERIFIED / PARTIAL / BLOCKED; evidence and verification time (only assert what was actually verified):
+
+Use the [current baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [prospective supplement](../docs/RESEARCH_GOVERNANCE_REV3.md) for newly authorized work. Record the authorized stage boundary, independent review and promotion state where applicable. Preserve older packet contracts.
 
 ## Research status
 
@@ -18,7 +20,7 @@
 
 ## Work and checks
 
-- Changes, commands, limits, results and independent review:
+- Changes, commands, per-attempt and shared aggregate limits, results and independent review:
 - Publication/rights and secret review; any missing artifacts:
 - Remote branch and baseline tag verification:
 

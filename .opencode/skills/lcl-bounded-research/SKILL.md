@@ -1,12 +1,14 @@
 ---
 name: LCL Bounded Research
-description: Run one precise, bounded Lobster Construction Lab mathematical construction or falsification task using current STATE.md and independently checked original-graph evidence.
+description: Work within one authorized Lobster Construction Lab packet or finite campaign using the declared research mode, live authority and exact original-graph evidence.
 ---
 
-# Skill: a bounded LCL task
+# Skill: a bounded LCL packet or campaign
 
-Follow `docs/CONTEXT_PROTOCOL.md` using `AGENTS.md`, live `STATE.md`, the authorized task, `docs/OPENCHAMBER_HANDOFF.md` and the actual relevant proofs and source passages. Confirm that the current task is not already completed in a later accepted checkpoint.
+Follow `docs/CONTEXT_PROTOCOL.md` using `AGENTS.md`, live `STATE.md`, the authorized task, `docs/OPENCHAMBER_HANDOFF.md` and the actual relevant proofs and source passages. Read `docs/LCL_DIRECTOR_POLICY_BASELINE.md` and `docs/RESEARCH_GOVERNANCE_REV3.md`. Confirm the current action, accepted checkpoint and exact authority before work. D300 and older packets keep their original terms.
 
-Specify the exact named graph, branch identities, actual edges, physical ports, root/alpha/domain restrictions, both unused inventories, target claim and stopping condition. Run only the task's declared bounds; do not automatically extend budgets. Save complete commands, input/config/source identities, witnesses and independent verifier output. A restricted negative is not nongracefulness; finite witnesses are not independent all-parameter suppliers. Preserve incomplete results and unsuccessful hypotheses.
+Declare Discovery, Development or Certification. Discovery may start with a bounded uncertainty and its theorem connection, deliverable and exit. For computations record exact named targets or a bounded generator and each actual input before use, incidences, ports, restrictions and both inventories as applicable. Apply mode-specific executed admission and report the actual inputs, commands, source/config/runtime, budgets, raw outcomes and checks. Keep Discovery results provisional. Preserve incomplete results and unsuccessful hypotheses and report restricted negatives at their actual scope.
 
-Before promoting a formula, prove its range, distinctness, actual-edge difference partition, boundary/continuation and quantified domain. For semantics, pruning, symmetry, completeness or checker modifications require separate reviewer scrutiny. Conclude via `@lcl-handoff` or follow `docs/OPENCHAMBER_HANDOFF.md`; leave exactly one next action. Use `docs/KNOWLEDGE_PROTOCOL.md` for scoped discovery and source inspection before consequential science.
+Use the finite packet's mode, branch and stage limits. A future hybrid packet or campaign, including Discovery, carries three separately budgeted, independently reviewed repair reserves and at most one qualifying scientific rerun after invalidation across all stages, branches and modes. Do not reset budgets. Record delegated gate decisions before following preselected authorized stages. Unmet gates, new strategic choices and S04 triggers return to the Director.
+
+Promote only under §D.1, preserving original exploratory records and requiring the appropriate independent proof or qualified original-target check. Exhaustion or negatives require a qualified complete method and independent corroboration or proof. Prove any claimed formula's range, distinctness, original-edge partition, continuation and complete domain. Semantics, pruning, symmetry, completeness and checker modifications require separate review. Use `@lcl-handoff` or `docs/OPENCHAMBER_HANDOFF.md` at internal checkpoints and closeout. Keep one authoritative action and stop at terminal or unresolved gates. Use `docs/KNOWLEDGE_PROTOCOL.md` for scoped discovery and source inspection before consequential science.

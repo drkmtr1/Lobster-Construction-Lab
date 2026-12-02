@@ -827,3 +827,13 @@ evidence/validation/D300_RESERVED_LAYER/** -text
 research/D300_RESERVED_LAYER.md -text
 research/d300_reserved_layer/** -text
 handoffs/CODEX-20261201-d300-reserved-layer.md -text
+
+# LCL policy revision 3 sources and exact-byte evidence
+docs/LCL_DIRECTOR_POLICY_BASELINE.md -text
+docs/RESEARCH_GOVERNANCE_REV3.md -text
+chatgpt_project/PROJECT_INSTRUCTIONS.md -text
+evidence/validation/LCL_POLICY_REV3/** -text
+# Preserve source whitespace in the supplied package and pre-edit snapshots.
+evidence/validation/LCL_POLICY_REV3/package/** -whitespace
+evidence/validation/LCL_POLICY_REV3/pre-edit/** -whitespace
+evidence/validation/LCL_POLICY_REV3/REPOSITORY_INTEGRATION.diff -whitespace

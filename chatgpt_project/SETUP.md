@@ -3,13 +3,13 @@
 **Name:** Lobster Construction Lab  
 **Description:** Research independently supplied graceful constructions and repeatable transitions for lobster trees, with a separate Codex workspace for exact algorithms and reproducible evidence.
 
-This folder preserves the original v0.1.0 manual setup pack. That delivery did not create a native Project. The snapshot files did not synchronize with later repository changes.
+This folder originally shipped as the v0.1.0 manual setup pack. That delivery did not create a native Project. Repository copies and external Project settings and uploads do not synchronize automatically.
 
 ## Historical snapshots and current intake
 
-[`PROJECT_INSTRUCTIONS.md`](PROJECT_INSTRUCTIONS.md), [`UPLOAD_CONTEXT.md`](UPLOAD_CONTEXT.md) and [`KICKOFF.md`](KICKOFF.md) are historical starter snapshots. Their task directions and synchronization language belong to that release. Preserve them as records. [`PACK_METADATA.json`](PACK_METADATA.json) describes the historical 8,000-character design budget; it makes no claim about a product limit.
+For current setup, use the full [Director baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), the exact [Project instructions v34](PROJECT_INSTRUCTIONS.md), the [prospective execution supplement](../docs/RESEARCH_GOVERNANCE_REV3.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). The Owner directed the amendment. Only the Owner applies Project settings or replaces uploaded sources. That external application is not independently verified by this repository synchronization.
 
-Use the current [context protocol](../docs/CONTEXT_PROTOCOL.md) and a fresh repository-generated handoff for research work. Bring the relevant actual sources and evidence with it. Only the Owner's actual adoption establishes external Project instructions. This repository maintenance neither adopts a proposed Director baseline nor changes Project settings. Repository synchronization follows [repository continuity](../docs/REPOSITORY_CONTINUITY.md).
+The [initial upload context](UPLOAD_CONTEXT.md), [initial kickoff](KICKOFF.md) and [pack metadata](PACK_METADATA.json) describe the historical starter release. The metadata's relative instruction filename and count refer to the [original 6,454-character text in the archived setup pack](../evidence/validation/LCL_POLICY_REV3/pre-edit/chatgpt_project/PROJECT_INSTRUCTIONS.md), not the live v34 copy. The historical design budget makes no claim about a product limit. Use a current handoff and verify live authority before any research. [Repository continuity](../docs/REPOSITORY_CONTINUITY.md).
 
 ## ChatGPT and Codex responsibilities
 
@@ -19,6 +19,6 @@ The two folders do not automatically synchronize merely because they share a nam
 
 ## Suggested task packet
 
-Specify: objective ID; exact original graph family/domain; existing baseline; proposed input/output state; restrictions; proof obligation; files to change; declared runtime/case/node/state/output caps; independent checker/comparison; what counts as success; what would falsify the claim; and the expected handoff files. Use the live state rather than asking each session to rediscover the entire history.
+Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) for a complete packet. State the declared mode, exact claim or bounded Discovery uncertainty, original inputs and restrictions, generalization bridge, deliverables, independent checks, actual authority, shared recovery and resource limits, and exit. A finite campaign also requires authorized branch and stage gates. The Director retrieves the four live sources at the applicable decision gate.
 
 Do not paste credentials into either workspace. Private upstream source links require the user's existing authorized GitHub access; the ZIP includes curated mathematical excerpts for offline continuity.

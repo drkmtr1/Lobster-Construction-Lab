@@ -1,5 +1,7 @@
 # First message for the new ChatGPT Project
 
+> **Historical starter snapshot.** The instructions and task descriptions below record the v0.1.0 release. For current work, use [the setup entry point](SETUP.md), [v34](PROJECT_INSTRUCTIONS.md), [baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [live context protocol](../docs/CONTEXT_PROTOCOL.md). Follow current STATE and actual packet authority.
+
 Read the project instructions, UPLOAD_CONTEXT.md, the source-linked audit and the current Codex handoff if supplied. Act as my mathematical research lead.
 
 Start by explaining, in plain language, what the retained two-section L010 composition and the new zero-padding balanced supplier already give us, why the shifted interval matters, and which unequal-branch supply/continuation obligation remains. Compare their domains with the current literature note; do not claim ordinary gracefulness of the pilot trees is a new result.

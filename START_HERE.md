@@ -8,7 +8,7 @@ Extract the ZIP so that `AGENTS.md` and `00_SETUP.cmd` are directly inside:
 C:\Users\Will\Projects\Lobster_Construction_Lab
 ```
 
-Your existing MDL folders can remain where they are. The original ZIP had no remote configured. A synchronized LCL checkout uses the canonical remote in [repository continuity](docs/REPOSITORY_CONTINUITY.md). An existing checkout starts with [live intake](docs/CONTEXT_PROTOCOL.md). The setup, demo and pilot sections below describe capabilities and require applicable authority before execution.
+Your existing MDL folders can remain where they are. The original ZIP had no remote configured. A synchronized LCL checkout uses the canonical remote in [repository continuity](docs/REPOSITORY_CONTINUITY.md). An existing checkout starts with [live intake](docs/CONTEXT_PROTOCOL.md). The setup, demo and pilot sections below describe existing capabilities. Run them only under the relevant authority and admission. [Baseline revision 3](docs/LCL_DIRECTOR_POLICY_BASELINE.md) and the [prospective supplement](docs/RESEARCH_GOVERNANCE_REV3.md) govern future authorized work, including qualification of task-specific alternatives.
 
 ## 2. Use an existing compatible Python
 
@@ -81,7 +81,7 @@ In the desktop app choose Codex and open the extracted local folder. The officia
 
 Give Codex this first message:
 
-> Read AGENTS.md and the compact live state. Follow docs/CONTEXT_PROTOCOL.md and inspect the actual task-dependent sources. Apply the declared bounded scope, preserve the original target, distinguish restricted failures from nongracefulness, and report changed assumptions with evidence paths. Synchronize only LCL under docs/REPOSITORY_CONTINUITY.md, and stop at the task boundary.
+> Read AGENTS.md and the compact live state. Follow docs/CONTEXT_PROTOCOL.md and inspect the actual task-dependent sources. Apply the declared bounded scope, preserve the original target, distinguish restricted failures from nongracefulness, and report changed assumptions with evidence paths. Apply the revision-3 mode and any preselected, authorized stage gates. Synchronize only LCL under docs/REPOSITORY_CONTINUITY.md, and stop at the terminal boundary or any unresolved gate.
 
 Codex uses the actual local files. The ChatGPT Project provides the research conversation and uploaded context; exchanging a message alone does not synchronize its uploads with this directory. Follow `chatgpt_project/SETUP.md`.
 
