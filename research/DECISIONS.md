@@ -1796,3 +1796,7 @@ The single D306 decision retained the expected scoped mathematical contribution 
 ## D306 Director acceptance and D307 intake
 
 Accept D306 selected-host growth, marked pairing, independent bands, singleton determinant, finite full-positive magnitude reduction and conditional N1–N4 at exact scope. All four bases remain provisional. Accept fixed Repair 1 at exact audit scope. D307 alone addresses structural barriers and affine realizability. C02 KEEP r4/v35. [D306 acceptance](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md) · [D307 decision](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md).
+
+## D307 structural affine closeout
+
+The independently reviewed scoped proof and actual fixed admission satisfied D.2 for the preselected X1–X4 Discovery batch. All four first witnesses and their literal checks remain provisional, with unvisited systems preserved. No scientific cap, defect repair, rerun, Certification or new strategy. C02 KEEP r4/v35. Preserve the accepted ordinary union, separate barrier limits and every historical scope. Sole next action is Director C01/S04 review of D307. [Single decision](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md) · [Admission](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md).

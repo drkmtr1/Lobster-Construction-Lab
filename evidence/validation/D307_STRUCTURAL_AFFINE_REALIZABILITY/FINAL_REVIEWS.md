@@ -1,0 +1,11 @@
+# D307 independent final reviews
+
+## Mathematical interpretation — PASS
+
+Reviewer d307_math inspected actual retained equations and evaluated all four on their literal T=512 slices. Recomputed weight lists in frozen retained edge order: X1 (23,978,1001,1024,491,487), X2 (2,1020,1022,1024,510,511,509), X3 (4,1016,1020,1024,2,508,509,507), X4 (4,1012,1020,1024,2,1016,506,509,511,510). Each is the exact retained positive palette. All nonroot pendants in these specimens were central. Cuts 188/20/36/52 have the literal empty masks. Independently computed the pair overheads, thresholds and fixed quotas, including both buffer stages for X4's three host face. The single batch interpretation is confined to the four conditional orthants. Neither the X1/X2 observed widths nor the first returned root establishes optimality, uniqueness, ordinary coverage or a general benefit of the fixed leaf. The arbitrary residual remains. At most 20 CPU seconds, 8 MiB reads and 250,000 events reserved for this final read-only review, no writes, checkers or searches.
+
+## Implementation and archive — PASS
+
+Reviewer d307_impl verified the actual science freeze 4cf8c9c33f34dced17176379a96a2ad35b4449d4d32f78f617c33b786f78ab12 and independent result audit 058a084da92e261c4d82800764382b5bb018ca66e3739c6f0d031b2c0d8bd64e. Independently rehashed 53 source and 106 runtime files and method, readiness, fixed identity, original freeze, four native archives and each sealed set of bound raw outputs. Recomputed 31 retained edge equations and four exact rational receipts, eight actual independent original/reversal labelings, 8,194 differences, 4,078 named leaf receipts, four empty masks and thresholds without altering fixed quotas. All nine root branches advanced and no whole root traversal exhausted. None of the four faces hit any local or shared cap. Each native Job drained. Counter totals, final write tail, disjoint bootstrap CPU and actual peaks matched. Up to 45 CPU seconds, 30 MiB reads and 750,000 events reserved for final readback; no writes, solver/checker replay or launches.
+
+Both passes are independent of authorship of the integrated code and proof, and leave scientific acceptance with the Director. [Exact reviewed proof](PROOFS.md) · [Admission](ADMISSION_REVIEWS.md) · [Independent audit](AUDIT_RESULTS.json) · [Closeout](CLOSEOUT.md).

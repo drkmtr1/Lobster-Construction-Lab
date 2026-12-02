@@ -5157,3 +5157,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D307 structural barrier reduction and width-independent affine realizability
+
+**Independently reviewed, pending Director C01/S04.** On an actual caterpillar core, D306 marked eligibility for two or more growers is exactly the existence of two growers in one component after deleting inactive even-degree vertices analytically. The magnitude reduction covers barrier-free supports and otherwise bounds the number of potentially large coordinates per component. Prescribed retained trees admit a pure-zero-seam base with a marked high grow host exactly when a finite signed affine system has positive low coordinates and no unavoidable same-class collision. A determinant bound supplies finite width whenever such a base exists. The P3 endpoint-only obstruction holds at both positive parities and retains its independent ordinary bypass. X1–X4 remain PROVISIONAL exact formal and literal inputs, with conditional growth at their particular fixed quotas. [Proofs](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/PROOFS.md) · [Closeout](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D307-BARRIER-AFFINE-SEAM",
+  "investigations":["D307"],
+  "kind":"standalone-supplier",
+  "status":"pending",
+  "title":"Marked structural barriers and width-independent affine seam decision",
+  "aliases":["pure zero anchor","barrier-separated quota reduction","signed affine kernel","Fourier-Motzkin"],
+  "mechanism":"Find actual grow hosts connected without inactive even-degree vertices; separately decide specified retained counts using finite signed slope ownership and exact rational feasibility.",
+  "input":"Actual nonleaf caterpillar core, growing support and parities, exact fixed quotas; for affine realizability an actual root and every retained nonroot leaf name and count.",
+  "topology":"Arbitrary actual caterpillar cores of lobsters; exact barrier components are analytical and preserve the original graph.",
+  "domain":"Exact D306 local marked grammar, barrier-free fixed-size magnitude reduction and pure-zero-seam feasibility on one specified retained tree and grow set.",
+  "ports":"Actual zero root, actual marked high grow host, distinct signed actual edge-to-vertex ownership and exact seam.",
+  "resources":"Two exact positive palettes, rational nullspace and strict low cone, collision-free class offsets, determinant finite width, literal root fill and selected folded growth.",
+  "output":"Finite magnitude residual or separated face, plus an exact finite affine decision at supplied retained counts and conditional same-face growth.",
+  "exclusion":"P3 endpoint-only support cannot have a high marked endpoint at either parity in this band architecture. No arbitrary retained-count selection, core-size bound or certified computational negative. X1 through X4 stay provisional.",
+  "dependencies":["K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION","K-D304-FOLDED-COLUMN-GROWTH","K-D301-RESIDUAL-RESOURCE-PATHS"],
+  "compatibility":[],
+  "primary":["evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/PROOFS.md"],
+  "disposition":["research/FINDINGS.md::## D307 structural barrier reduction and width-independent affine realizability","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/AUDIT_RESULTS.json"],
+  "navigation":["evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md","handoffs/CODEX-20261202-d307-structural-affine-realizability.md"],
+  "supersedes":[]
+}
+```

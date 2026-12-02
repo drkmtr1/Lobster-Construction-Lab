@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D307 structural barrier reduction and width-independent affine realizability.
+**Current objective:** D307 closed, awaiting independent Director C01/S04 review.
 
 ## Checkpoints and authority
 
-- **Latest accepted science:** D306 at 838a95e541fdb362daf214764157e453eed2a168 was Director-accepted at exact scope. [D306 acceptance](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md). All four N face certificates remain PROVISIONAL. Fixed Repair 1 retained, no scientific rerun or Certification. [Closeout](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d306-sparse-preserving-growth.md).
+- **Pending D307 closeout:** Independently reviewed barrier criterion, finite magnitude reduction and exact affine feasibility at prescribed counts. Four X bases remain PROVISIONAL. No repairs, caps, scientific rerun or Certification. [Closeout](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d307-structural-affine-realizability.md).
+
+- **Latest accepted science:** D306 at 838a95e541fdb362daf214764157e453eed2a168 was Director-accepted at exact scope in separate checkpoint ce562da266ed083da4838fb0021f54c038f5d769. [D306 acceptance](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md). All four N face certificates remain PROVISIONAL. Fixed Repair 1 retained, no scientific rerun or Certification. [Closeout](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d306-sparse-preserving-growth.md).
 
 - **Earlier accepted science:** D305 at `ba91233c2716dfce62c76dd4f3e9a087b8645a8e`, separately accepted at `e58549f51a550b54bfdb6da9f4839ae87ac7b230`, with four provisional affine certificates and retained fixed repair. [Acceptance](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md).
 
@@ -29,4 +31,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**D307 only.** Verify separate D306 acceptance publication, then independently review and admit the finite D307 campaign. [Decision](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md).
+**Independent Director C01/S04 review of D307.**
