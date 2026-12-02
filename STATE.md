@@ -83,6 +83,8 @@
 
 The [master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) links exact domains and structural gaps. The [selection worksheet](docs/RESEARCH_SELECTION.md) implements the Director's reassessment and packet duties. [Historical roadmap handoff](handoffs/CODEX-20261130-lcl-roadmap-001.md).
 
+LCL-ROADMAP-002 consolidates [MT-01–15](research/MASTER_THEOREM_ROADMAP.md#b-current-mathematical-position) and [strategic alternatives](research/MASTER_THEOREM_ROADMAP.md#e-competing-proof-architectures), and preserves the [exact pre-edit documents and relocation map](evidence/validation/LCL_ROADMAP_002/RELOCATION.md). The maintenance is documentation-only. [Maintenance handoff](handoffs/CODEX-20261202-lcl-roadmap-002.md).
+
 Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D266` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
 
 [Pre-refactor STATE.md bytes](evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md) preserve all prior state dispositions as recorded at the separate acceptance checkpoint. [Raw SHA-256 and byte count](evidence/validation/LCL_CONTEXT_OPT_001/BASELINE.json). The archive is historical. The four authoritative ledgers remain [findings](research/FINDINGS.md), [failed hypotheses](research/FAILED_HYPOTHESES.md), [proof obligations](research/PROOF_OBLIGATIONS.md) and [decisions](research/DECISIONS.md).

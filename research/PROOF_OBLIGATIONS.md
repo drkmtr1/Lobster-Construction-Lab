@@ -2,6 +2,10 @@
 
 This file defines the mathematical duties behind [RESEARCH_PLAN.md](../docs/RESEARCH_PLAN.md). It preserves the independently recalculated baseline corollary and path-consumer argument, and specifies the obligations for a future broader supplier. It does not replace the project's authoritative theorem or finding status records. Source IDs refer to [SOURCES.md](../docs/SOURCES.md).
 
+For the stable MT-01–15 navigation, use the [current roadmap position](MASTER_THEOREM_ROADMAP.md#b-current-mathematical-position), [ordinary coverage and remaining complement](MASTER_THEOREM_ROADMAP.md#c-accepted-coverage-and-remaining-complement) and [route-dependent conditions](MASTER_THEOREM_ROADMAP.md#d-dependencies-and-bottlenecks). The roadmap consolidates these duties and their primary references. Each original obligation and disposition below retains its scope.
+
+For [D267's compatible mixed kernels](#d267-compatible-mixed-parity-kernels-at-heights-1013), the later [Director acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md) controls the adaptive even-packet scope despite the historical pending phrase in the original text. The compatible mixed-kernel duty remains open.
+
 ## 1. Quantified supplier target
 
 Specify a nonempty infinite set

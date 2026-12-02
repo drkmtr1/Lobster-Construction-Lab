@@ -1,0 +1,749 @@
+diff --git a/STATE.md b/STATE.md
+index ebcc5bf..2f576a2 100644
+--- a/STATE.md
++++ b/STATE.md
+@@ -83,6 +83,8 @@
+ 
+ The [master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) links exact domains and structural gaps. The [selection worksheet](docs/RESEARCH_SELECTION.md) implements the Director's reassessment and packet duties. [Historical roadmap handoff](handoffs/CODEX-20261130-lcl-roadmap-001.md).
+ 
++LCL-ROADMAP-002 consolidates [MT-01–15](research/MASTER_THEOREM_ROADMAP.md#b-current-mathematical-position) and [strategic alternatives](research/MASTER_THEOREM_ROADMAP.md#e-competing-proof-architectures), and preserves the [exact pre-edit documents and relocation map](evidence/validation/LCL_ROADMAP_002/RELOCATION.md). The maintenance is documentation-only. [Maintenance handoff](handoffs/CODEX-20261202-lcl-roadmap-002.md).
++
+ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable proofs and ledger passages. `python -m lcl context --task D266` adds indexed references. `python -m lcl capabilities` opens partial property-based discovery. Inspect actual premises and use direct search for uncurated material. `python -m lcl lookup "keyword" --source` reads live sources. `python -m lcl context --full` retrieves the complete archived state and all four ledgers.
+ 
+ [Pre-refactor STATE.md bytes](evidence/validation/LCL_CONTEXT_OPT_001/STATE_PRE_REFACTOR.md) preserve all prior state dispositions as recorded at the separate acceptance checkpoint. [Raw SHA-256 and byte count](evidence/validation/LCL_CONTEXT_OPT_001/BASELINE.json). The archive is historical. The four authoritative ledgers remain [findings](research/FINDINGS.md), [failed hypotheses](research/FAILED_HYPOTHESES.md), [proof obligations](research/PROOF_OBLIGATIONS.md) and [decisions](research/DECISIONS.md).
+diff --git a/docs/RESEARCH_SELECTION.md b/docs/RESEARCH_SELECTION.md
+index 6658ed0..eced03f 100644
+--- a/docs/RESEARCH_SELECTION.md
++++ b/docs/RESEARCH_SELECTION.md
+@@ -1,220 +1,84 @@
+ # Research selection and closeout worksheet
+ 
+-**Current governing route.** Apply [baseline revision 3](LCL_DIRECTOR_POLICY_BASELINE.md), [Project instructions v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) and the [prospective execution supplement](RESEARCH_GOVERNANCE_REV3.md). The Director owns strategic selection. One authorized finite packet or campaign may contain competing hypotheses, bounded Discovery questions and conditional stages under §D.2.
++The Director selects research and issues C01 dispositions under [baseline revision 3](LCL_DIRECTOR_POLICY_BASELINE.md), [Project v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) and the [prospective supplement](RESEARCH_GOVERNANCE_REV3.md). This worksheet makes those duties usable with the [master theorem roadmap](../research/MASTER_THEOREM_ROADMAP.md). It does not authorize a task, alter a protected requirement or create a status ledger. One authorized task or finite campaign lives in [STATE](../STATE.md). Record consequential choices in the existing [DECISIONS ledger](../research/DECISIONS.md) or task materials and link them.
+ 
+-This document makes the existing S02–S07 and C01 duties usable at each research decision. It adds no research authority, policy amendment, automatic scheduler or separate status ledger. [STATE](../STATE.md) owns one current packet or campaign action; [DECISIONS](../research/DECISIONS.md) records consequential choices; the [master theorem roadmap](../research/MASTER_THEOREM_ROADMAP.md) explains their relationship to the universal objective.
++<a id="1-what-happens-when-an-investigation-finishes"></a>
++## 1. From live sources to a scoped decision
+ 
+-The historical November 30, 2026 documentation checkpoint used the Owner-adopted [revision-2 baseline](../evidence/validation/LCL_ROADMAP_001/POLICY_BASELINE_REV2.md), the [Owner-supplied v25 text](../evidence/validation/LCL_ROADMAP_001/PROJECT_INSTRUCTIONS_V25.md), [AGENTS](../AGENTS.md), [reliability v17](RESEARCH_RELIABILITY.md) and the live records. Later Owner instructions and later authoritative dispositions must be reconciled before reuse.
++The following is a decision sequence, not a prescribed mathematical architecture. Reassessment can cut across it when an S04 trigger occurs.
+ 
+-## 1. What happens when an investigation finishes
++1. **Reconcile the live position.** At each E02 Director intake, completed handoff, reassessment and before selecting research or corrective work, directly retrieve and read live [STATE](../STATE.md), [AGENTS](../AGENTS.md), the [roadmap](../research/MASTER_THEOREM_ROADMAP.md) and this worksheet from GitHub. Verify the checkpoint and reconcile authoritative ledgers, exact primary arguments, evidence and handoffs. A material missing source stops the affected decision. Only E02's self-contained, provisional, non-executing notes independent of the unavailable source may continue. [Context and source continuity](CONTEXT_PROTOCOL.md).
++2. **Locate the obligation and residual.** Read the relevant MT rows and exact supplier domains. Distinguish the universal original complement from a registered residual and from unsupplied compatible inputs. Check whether an ordinary bypass already covers the original. Preserve historic restrictions and incomplete attempts.
++3. **Inspect dependencies and alternatives.** Compare independently available operands, unsupplied interfaces, exact topology and resource constraints. Distinguish intrinsic requirements from choices such as bands, rank, orientation, phase or a fixed log. Compare credible direct, constructive, reduction-based and nonconstructive routes. Use the full relevant local/pinned/primary-literature portfolio at major transitions. [Roadmap dependencies and competing architectures](../research/MASTER_THEOREM_ROADMAP.md#d-dependencies-and-bottlenecks).
++4. **Choose the highest-leverage justified obligation when permitted.** Explain expected theorem-level contribution, generalization bridge, gap and exit. Compare universal relevance, removal of restrictions, discharged dependencies, tractability, alternatives and what each possible outcome would teach. A Discovery uncertainty can be useful without a mature conjecture. Counts or forecasted success alone do not select a strategy. [Qualitative comparison](../research/MASTER_THEOREM_ROADMAP.md#f-strategic-priorities-and-research-opportunities).
++5. **State the permissible packet and gated transition.** Apply the worksheet below and S06/D.1–D.4. In the same Director response provide the complete copy-ready prompt for each permissible selected action, with any required source/acceptance synchronization first. Preparation is separate from launch. If no packet is permissible, state the actual hold, unmet gate or other applicable blocker. Existing Owner authority covers only its specified gates and stages.
++6. **Review, reconcile and reassess.** Review the actual argument, evidence and independent checks. Under C01 the Director records ACCEPT/REVISE/REJECT with exact domain and contribution; an execution report or push is not acceptance. Compare actual results with anticipated effects, including no ordinary coverage or undecided scope. Update findings, failures, obligations and decisions first, then refresh the roadmap, STATE, handoff and affected navigation. Include one next action. Apply S04 **before** further selection after a major theorem, at most three related tasks/branches/stages, repeated restricted failure, stalled coverage or missing supply. No renaming, maintenance or stage transition resets that cadence. [Knowledge lifecycle](KNOWLEDGE_PROTOCOL.md#durable-checkpoint) · [Continuity](REPOSITORY_CONTINUITY.md).
+ 
+-Perform E02's direct GitHub gate before the affected Director decision. Retrieve live [STATE](../STATE.md), [AGENTS](../AGENTS.md), the [roadmap](../research/MASTER_THEOREM_ROADMAP.md) and this worksheet at the verified checkpoint. Reconcile applicable ledgers, primary proofs, evidence and the latest handoff. A missing material source stops the affected decision; only the baseline's source-independent, non-executing provisional-note exception applies.
++<a id="2-choosing-between-candidates"></a>
++## 2. Modes and evidence boundaries
+ 
+-1. **Establish the reviewed result.** Read the actual argument, exact domain, evidence, independent reviews and later corrections. Perform C01: ACCEPT, REVISE or REJECT each consequential claim at its precise scope; distinguish direct checks from reported or unavailable checks. A successful program run or push does not accept mathematics.
+-2. **Update authoritative coverage.** Record changed findings, failures, obligations and decisions in their existing ledgers. Preserve historical restrictions and incomplete outcomes. Update capability metadata beside the affected authoritative record; do not create another editable claim database.
+-3. **Determine the theorem effect.** Which MT obligation was discharged, narrowed or bypassed? What exact infinite domain was added? What previously conditional theorem now has its required inputs? Which restrictions remain? The answer can be "no coverage change; useful finite diagnostic" or "maintenance only."
+-4. **Reassess when required.** Before selecting a successor, apply S04 after a major theorem, at most three related tasks, branches or stages counted together, repeated restricted failure, stalled coverage or missing supply. At a major transition read the full relevant portfolio, including pinned MDL, Bounded Search and applicable primary literature. An index or search miss does not establish absence.
+-5. **Compare candidate obligations.** Consider the critical gap, retained suppliers, intrinsic versus imposed obstacles and credible alternative architectures. Explain why the selected obligation advances the universal objective. Do not choose merely because its D number follows the last one.
+-6. **Prepare one complete packet when permissible.** Include its full copy-ready prompt in the same Director response, with reconciliation/acceptance synchronization as its first gate if needed. Include the generalization bridge, remaining gap and exit criterion. Preparing the packet does not launch it. Honor active execution, explicit holds, unsafe/exhausted recovery and material blockers.
+-7. **Preserve the boundary.** Reconcile the sole action in STATE and the handoff under actual authority. Refresh and check generated navigation after source text is final. Continue only through preselected, Owner-authorized §D.2 gates with actual dependencies, budgets and reviews satisfied. An unmet gate, S04 trigger, new strategic choice or terminal boundary stops the affected execution. [Knowledge lifecycle](KNOWLEDGE_PROTOCOL.md#durable-checkpoint); [continuity](REPOSITORY_CONTINUITY.md).
++Apply H01's targeted hybrid discovery at genuine bottlenecks after architectural challenge. Exhausting all symbolic possibilities is unnecessary. Arithmetic crosswalks and fixed verification are separate from discovery. Resource costs inform planning under actual authority; they do not alone veto scientific promise.
+ 
+-## 2. Choosing between candidates
+-
+-Use the following comparison qualitatively. It is an explanation of S03, not a numeric scoring rule or a new mandatory ranking policy.
+-
+-| Question | Evidence that makes a candidate useful |
++| Mode or use | Admission and result |
+ |---|---|
+-| Which universal restriction does it address? | Removes a structural/parity/interface assumption or provides a proved bridge from a residual domain. |
+-| What does it enable? | Supplies actual inputs to retained consumers, closes a complete domain, or gives an exact reduction. |
+-| Is the obstacle intrinsic? | The required condition follows from ordinary gracefulness or the target; otherwise compare other ports, cuts, states, pairings, directions and decompositions. |
+-| What is already known? | Exact matching against accepted supplier domains, earlier obstructions and applicable primary literature; ordinary coverage, interface utility and novelty remain distinct. |
+-| Can the investigation discriminate? | In Development or Certification, state the claim, falsifier and roadmap effects. Discovery may start with a bounded uncertainty, competing approaches, possible useful outcomes, a deliverable and an exit. Record what the actual outcome teaches. |
+-| Is there a better route? | Direct construction, joint blocks, relabeling, exact reconstruction, or an existence proof may bypass the current architecture. |
+-| Why is a family being studied? | It develops/tests a reusable result for a named broader theorem and has an exit criterion. |
+-
+-Computational cost alone does not veto a promising mathematical method. Bounded computation is used under H01–H05 when a genuine bottleneck calls for structural discovery. Arithmetic crosswalks and fixed verification are not discovery. Infrastructure work is justified by the mathematical or evidence risk it resolves.
+-
+-## 3. Decision-record template
+-
+-Use this in the existing task materials or append the completed decision to DECISIONS. The blank form is not an execution packet.
+-
+-```text
+-Decision / packet or finite campaign ID, current stage and branch identities:
+-Source checkpoint and exact Owner authority:
+-Current STATE action and active-execution check:
+-Reviewed claims and precise ACCEPT / REVISE / REJECT scope:
+-Directly inspected / reported / unavailable checks:
+-
+-Universal obligation(s): MT-__ ; authoritative obligation / claim IDs:
+-Exact original domain and remaining complement:
+-Accepted suppliers and primary sources considered:
+-Later corrections and historical limitations retained:
+-Ordinary coverage versus required compatible interface:
+-Restriction tested or removed; intrinsic versus imposed:
+-Alternatives considered and why selected / rejected / deferred:
+-
+-Declared mode(s) and mode-specific admission:
+-Selected bounded obligation or Discovery uncertainty, relevance and expected reusable deliverable:
+-Campaign branches or bounded generation rule, owners, isolated outputs and stage/depth/concurrency limits:
+-Preselected transitions, objective predicates, actual authority and required independent reviews/Director acceptance:
+-Per-attempt and shared aggregate budgets, accounting owner and audit/publication reserve:
+-Three independently reviewed and separately budgeted shared repair reserves and at most one qualifying invalidation rerun:
+-Provisional results, outstanding checks and conditions for promotion:
+-Generalization bridge to the larger theorem:
+-Remaining gap even after success:
+-Positive outcome -> roadmap effect:
+-Restricted negative / falsification -> roadmap effect:
+-INCOMPLETE -> scope retained and diagnostic decision:
+-Exit criterion and STOP:
+-S04 trigger and portfolio depth used:
+-
+-Complete task packet location and same-response prompt:
+-Or exact reason no permissible packet can be prepared:
+-C02: KEEP / UPDATE NEEDED; classification and evidence if changed:
+-Authoritative records changed and generated navigation checks:
+-Exactly one next action, matching STATE:
+-```
+-
+-## 4. Packet completeness
+-
+-For a selected action, supply a complete copy-ready prompt under S06. It includes the accepted checkpoint; precise claim or bounded Discovery uncertainty; available premises and derivations; original topology and parameter domain; changed assumptions and retained results; independent controls and reviews; mode, authority and budgets; deliverables, generalization bridge, remaining gap and explicit exit. A campaign also declares its bounded menu or generation rule, owners, stage/branch limits, measurable transitions, dependency and reassessment triggers, and terminal conditions.
+-
+-A future hybrid packet or campaign, **including Discovery**, budgets each of the following phases. Its numerical ceilings and allowance apply across all branches, stages and modes without reset, and the three repair reserves are separately budgeted and independently reviewed.
+-
+-| Phase | Packet must specify |
+-|---|---|
+-| Preparation and validation | Actual original inputs and source/config/runtime identities. Discovery uses D.1's limited executed admission, separate scope/readiness reviews and retained provisional status. For computational evidence intended for reliance in Development or Certification, use full H03 and applicable independent audits. Purely symbolic certification needs independent proof review and no computational harness. |
+-| Initial scientific attempt | Bounded Discovery envelope or frozen falsifiable claim, as appropriate. Record exact computational inputs before use; state permitted methods, worker/case/order/node/state/CPU/GPU/wall/memory/output caps as applicable, admission and raw results. |
+-| Repair reserve 1 | Its own cap, original evidence, reproducing regression, independent review, refreeze and fresh identity/admission. |
+-| Repair reserve 2 | Its own cap and the same preservation/review/admission duties. |
+-| Repair reserve 3 | Its own cap and the same preservation/review/admission duties. |
+-| Qualifying scientific rerun | **At most one shared after invalidation**, only with explicit authority, independent requalification and remaining capacity. Count uncertain releases. |
+-| Aggregate including audit/publication | Numerical totals, accounting owner, per-branch/stage and shared limits, failed and unmeasured-failure reserves, checkpoints and partial closeout. |
+-
+-Promotion is a distinct evidence event under D.1. A provisional idea may be established by independent proof. A retained witness needs qualified independent original/certificate verification, and an exhaustion or negative needs a qualified complete method and independent corroboration or proof. A first qualified Certification execution requires explicit scope and budget. It neither conceals an invalidated rerun nor renews recovery accounting. Preserve the original exploratory record and distinguish resource INCOMPLETE from a defect. Documentation/link checks provide no scientific qualification. Stop at unmet or terminal gates, exhausted allowance, contradiction or unsafe recovery.
+-
+-## 5. Historical worked decision at the roadmap checkpoint
+-
+-**Source:** `4093cc7164fcd80c61c2e8fbdb2a6569b4de28eb`. D271 is accepted; D272's [handoff](../handoffs/CODEX-20261130-d272-support-separated.md) and claims remain pending. Its reported evidence and symbolic claims have been read for scope in the roadmap task; this is not a completed C01 scientific acceptance audit.
+-
+-- **Obligations:** MT-06 registered arbitrary-positive quota coverage and MT-07 compatible reduction/reconstruction.
+-- **Accepted starting point:** D266 odd coverage; D267 conditional mixed reduction; D270 exact allocation/growth; D271 dense ordinary supply and its separate compatible subdomains.
+-- **Pending proposed contribution:** D272's componentwise support budget and physical selector in the exact separated count/magnitude domain; two compatible restricted applications.
+-- **Gap:** universal sparse registered supply, universal compatible kernels and universal coverage of nonregistered geometries remain open; some nonregistered families already have accepted suppliers. Do not count D272 as accepted when forming the residual.
+-- **Decision now:** finish Director review of D272. A successor scientific choice is not made by this documentation task. The [review continuation packet](../tasks/LCL_D272_DIRECTOR_REVIEW.md) is prepared for that existing action, not released as a new investigation.
+-- **After a scoped acceptance:** reassess whether a general support/coverage reduction or exact alternate construction has the strongest bridge to R minus accepted coverage. Do not select another sparse family without that bridge.
+-- **C02:** KEEP v25. The roadmap implements existing dependency-first and reassessment duties; it changes no protected requirement, research priority or Project setting.
+-
+-The Director's D272 acceptance resolves this historical example. Active v26 adds the live-source decision gate. The Director accepted D276 at its exact four-type magnitude and grouping scopes. The Director accepted D277 with complete compatible odd-interior supply at arbitrary right-flank magnitude. The Director accepted D278 with independent two-even terminal absorption for exact quantified cones and registered lifted words. Its clipped moment gives a precise unmarked sparse architectural limit. The Director accepted D279 in its exact insertion, transport, budget, conditional supply and restricted source scopes. Its parity-changing continuation, componentwise budgets and actual D278 bypass support reassessment at the exact supplied domains. Keep the physical selector, independent return/cap premises and remaining complement distinct. [D279 handoff](../handoffs/CODEX-20261130-d279-two-axis-skew.md). [D278 handoff](../handoffs/CODEX-20261130-d278-terminal-defect-absorption.md). Assess the remaining physical groupings, other flank parity and ordinary or compatible bypasses for MT-06/07 separately from that supplied domain. [D277 handoff](../handoffs/CODEX-20261130-d277-parity-flexible-exterior.md). [D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md) · [Active v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [D276 handoff](../handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md)
+-
+-## 6. What to report to the Owner
+-
+-Lead with what changed mathematically and its exact domain. A useful explanation is:
+-
+-> This result closes obligation ___ on domain ___, removes restriction ___, and enables ___ through the proved interface ___. The remaining complement is ___. We select ___ because it addresses that complement or a broader structural restriction. Its positive, negative and incomplete outcomes would change the roadmap as follows: ___.
+-
+-For maintenance, state that the work improves navigation/continuity and does not add a theorem. Include the complete permissible follow-on prompt in the same response, or identify the specific active-task, authority, safety, recovery or material-source exception. Do not require an extra Owner turn simply to draft an otherwise permissible prompt.
+-
+-### D280 accepted closeout
+-
+-Reassess the exact signed-carry, independent completion and growth domains separately. The all-zero and sole-positive original theorem and wider zero caps advance MT-09 even though the exact total-seven returning slice is exhausted. Preserve the restricted census, actual named side conditions, selected unbounded growth and remaining renewal/source gaps. The separate [D280 acceptance](../evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md) records the exact disposition and forwarded D281 task. [D280 handoff](../handoffs/CODEX-20261130-d280-signed-rounding.md).
+-
+-### D281 accepted closeout
+-
+-Assess rank-preserving label bands, actual sibling and port capacity and independence from the same seed. The star obstruction and exact antichain bound the pure mask approach. Coupled growth and other edge orders remain precise alternatives, with arbitrary compatible seed supply still open. The Director accepted these exact scopes and the Owner forwarded D282. [Acceptance](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md) · [D281 handoff](../handoffs/CODEX-20261130-d281-sibling-inflation.md).
+-
+-### D282 accepted closeout
+-
+-C01/S04 accepts the affine block theorem, superincreasing one-slot obstruction and complete 324-profile magnitude union in their exact scopes. The forwarded D283 investigates compatible structural attachments to these magnitude chambers. [Acceptance](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md). Distinguish the weighted template certificates and physical transfer from a general structural decomposition. Preserve D281's exact exclusions and all earlier scopes. [Proof](../research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
+-
+-### D283 accepted closeout
+-
+-C01/S04 accepted the exact affine compatibility, reusable nonextreme suppliers and coupled spine renewal. D284 is forwarded to investigate adaptive bank-compatible cores. [Acceptance](../evidence/validation/D284_DORMANT_BANKS/D283_ACCEPTANCE.md). Distinguish these mechanisms from the frozen interleaving outcomes and ordinary gracefulness. The 44 restricted representative exhaustions inform the adaptive-order gap. Scope and next action remain with the Director. [Proof](../research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).
+-
+-### D284 accepted closeout
+-
+-C01/S04 accepted the exact dormant-bank gluing theorem, its unbounded constructive and obstruction domains, and the closed 546-chamber registered union. D285 is forwarded to investigate repeatable actual structural packets. [Acceptance](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md). Keep the old-order exclusions at their original predicate and distinguish the new core supply from universal compatibility. [Proof](../research/D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).
+-
+-### D285 accepted closeout
+-
+-C01/S04 accepted the whole-packet affine theorem, three-copy criterion, typed dictionary scope, nine constructive types and exact exclusions. The Owner forwarded D286 to test finite arithmetic spectrum certificates without hereditary edge order. The finite certificate does not supply every compatible core or a universal decomposition. [Proof](../research/D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](../handoffs/CODEX-20261201-d285-structural-packets.md) · [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
+-
+-### D286 accepted closeout
+-
+-C01/S04 accepted the exact marked-copy certificate, integer bound, supplied domains and singleton-core obstruction. Only fixed validation ran. The Owner forwarded D287 for actual variable-length spines and grammar coverage, with arbitrary structural supply still open. [Proof](../research/D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md) · [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
+-
+-### D287 accepted closeout
+-
+-C01/S04 accepted the marked-connector integer certificate, projected structural coverage, alternate initial B construction and literal B obstruction. No discovery ran. The Owner forwarded D288 for paired smaller-tree reconstruction. [Proof](../research/D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Handoff](../handoffs/CODEX-20261201-d287-whole-spine.md) · [Acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
+-
+-### D288 accepted closeout
+-
+-The symbolic quotient-star obstruction closes the conditional science gate. The theorem delivers exact actual pairing, joint free-mate allocation and unbounded scoped suppliers. The proposed profiles remain unvisited as scientific predicates. D288 is Director-accepted at exact scope. Owner forwarding authorizes D289 only. [Proof](../research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](../handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
+-
+-### D289 accepted closeout
++| Discovery, including provisional exploratory computation in Development | Bound the uncertainty, actual inputs or finite adaptive envelope, resource/stop controls and deliverable. Apply all D.1 executed Discovery requirements, including relevant positive/adverse checking, separate scope/readiness reviews, identity, raw custody, H04 accounting and explicit deferred checks. Outputs remain PROVISIONAL. |
++| Development for scientific reliance | State the exact claim, topology/assumptions and possible discriminating outcomes. For relied-on computation use full H03 with applicable independent audits. A self-contained proof independently reviewed can establish a conjecture without replaying its exploration. |
++| Certification | Apply M01–M05/E01/C01 with independent proof review. Computational evidence also requires full H03, frozen originals, unchanged exact-target checking, separate reviews and independent audit. A symbolic proof requires no execution harness. |
+ 
+-The three registered existence questions were solved by symbolic hand constructions. The fixed-only qualification and one reviewed repair preserve exact evidence, and the unbounded internal-sibling obstruction and split supply settle the intended architectural discriminator. D289 is Director-accepted at exact scope. D290 alone is authorized. [Proof](../research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](../handoffs/CODEX-20261201-d289-recursive-pairing.md) · [Acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
++Promotion is a distinct evidence event. A retained positive needs qualified independent original/certificate verification; an exhaustion or negative additionally needs complete qualified method and independent corroboration or proof. Explicitly scope and budget a first qualified Certification execution. It cannot disguise an invalidated rerun or reset shared recovery accounting. Keep the earlier provisional evidence unchanged. A resource-limited INCOMPLETE remains unresolved and is not a defect. [Baseline D.1/H03–H05](LCL_DIRECTOR_POLICY_BASELINE.md) · [Supplement](RESEARCH_GOVERNANCE_REV3.md).
+ 
+-### D290 accepted closeout
++<a id="3-decision-record-template"></a>
++<a id="4-packet-completeness"></a>
++## 3. One operational worksheet
+ 
+-The local phase rule and unbounded arbitrary-direct caterpillar supplier passed independent review. One qualified bounded investigation supplied every registered lobster of orders 7–10. General numerical component assembly remains open. D290 is Director-accepted at exact scope. D291 alone is authorized. [Proof](../research/D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](../handoffs/CODEX-20261201-d290-adaptive-phase.md) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
++Use one record in existing decision or packet materials, with source links. Record whatever depth the applicable mode and decision require. The blank fields grant no authority.
+ 
+-### D291 accepted closeout
+-
+-Exact lane-gap tests, constructive sweep bypasses and signed renewal passed separate review. The frozen residual classification is complete at its exact bounds. Universal complete ancestry remains open. D291 is Director-accepted at exact scope. D292 alone is authorized. [Proof](../research/D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md) · [Acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+-
+-### D292 accepted closeout
+-
+-The exact arbitrary-width and simultaneous affine criteria passed separate review. Two unbounded all-seed obstruction families resolve the universal fixed all-parent test negatively, including four registered kernels with independent full seed histories. Fixed qualification passed. The other 37 registered predicates were unvisited after the symbolic stop, and general adaptive magnitude reconstruction remains open. D293 alone is authorized. [Proof](../research/D292_ARBITRARY_WIDTH_RENEWAL.md) · [Handoff](../handoffs/CODEX-20261201-d292-width-renewal.md). [Acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).
+-
+-### D293 accepted closeout
+-
+-Compact initialization and reversible component moves passed independent review. The quantified double-star repair needs a cut-weight reassignment. The bounded packet supplied eight histories and stopped at the first case ceiling, preserving one incomplete and six unvisited predicates and no architecture exclusion. Universal reachability remains open. D294 alone is authorized. [Proof](../research/D293_COMPACT_EXACT_SPECTRUM.md) · [Handoff](../handoffs/CODEX-20261201-d293-compact-spectrum.md). [Acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
+-
+-### D294 accepted closeout
+-
+-The exact allocator, independent infinite suppliers and endpoint limitations passed separate mathematical review. One reviewed pre-science repair passed fresh qualification. The bounded release verified one source-compatible exchange and stopped at the capped independent traversal, with one incomplete and four unvisited predicates. Universal mixed-quota selection remains open. D295 alone is authorized. [Proof](../research/D294_CORE_SPECTRUM_EXCHANGE.md) · [Handoff](../handoffs/CODEX-20261201-d294-core-spectrum.md). [Acceptance](../evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
+-
+-### D295 accepted closeout
+-
+-Exact pooled residue-layer allocation and quantified independent supplies passed separate mathematical review. The original-level path-core obstruction settled the dense core-only question negatively, and fixed-only qualification passed. All six scientific targets remain unvisited. D296 alone is authorized. [Proof](../research/D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](../handoffs/CODEX-20261201-d295-residue-layers.md). [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
+-
+-### D296 accepted closeout
+-
+-The exact finite-width theorem, independent constructions and both registered symbolic exclusions passed independent review. Literal fixed table and pump checks passed under native qualification. Neither registered pump search was started. Universal affine-template supply remains open. D297 alone is authorized. [Proof](../research/D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](../handoffs/CODEX-20261201-d296-affine-strips.md). [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+-
+-### D297 accepted closeout
+-
+-The selected problem was independent root-consistent initialization and quantitative mixed-quota reconstruction. Separate reviews support the determinant and ordered quota guarantees on their exact domains. Fixed qualification and the single bounded release completed all five compact predicates positively, each at L=b. The compact hypothesis remains open outside the proved domains. The remaining universal complement is the nondominant and structural portion outside the certified ordinary union. The Director accepted these scopes and forwarded D298 alone. [Proof](../research/D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md) · [Handoff](../handoffs/CODEX-20261201-d297-consistent-bases.md).
+-
+-### D298 accepted closeout
+-
+-The selected problem was independent two-extreme supply and exact joint quota capacity. The symbolic theorem and fixed originals passed separate reviews and qualification. The one bounded release closed all 3,617 arithmetic profiles positively. The certified lengths transfer to the stated divisible-distance profiles, and the unrestricted mixed-distance assertion and original complement remain open. [Proof](../research/D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Registration](../evidence/validation/D298_TWO_EXTREME_PACKING/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d298-two-extreme-packing.md).
+-
+-The Director accepted those exact scopes and forwarded D299 alone. [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
+-
+-### D299 accepted closeout
+-
+-The selected problem was independent nonadjacent marked height and exact distributed sum-pair capacity. Separate reviews, fixed qualification and the independent audit passed. All five bounded compact predicates are positive at L=b. Both universal half-height questions and the original complement remain open. [Proof](../research/D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Registration](../evidence/validation/D299_MARKED_SUM_PAIRS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d299-marked-sum-pairs.md).
+-
+-The Director accepted the exact D299 scopes and forwarded D300 alone. [Acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+-
+-### D300 accepted proof-first closeout
+-
+-The upper-only relaxation settled the all-color implication with one reserved layer. Independent fixed qualification and literal archive audit passed; no scientific start or rerun. Exit at the quantified fractional domain, with the exact prior-supplier complement and open base-selection obligations retained. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). [Registration](../evidence/validation/D300_RESERVED_LAYER/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+-
+-### D301 coordinated campaign closeout, accepted provisional custody
+-
+-The bounded Discovery question tested actual quota-adaptive placement at the original size, followed by one reviewed nonlookup selector and untouched holdouts. The exact endpoint-rule obstruction advances diagnosis of the MT-03/04 placement bottleneck without claiming a new ordinary domain. No retuning or new strategic stage was released. [Worksheet](../evidence/validation/D301_RESIDUAL_PATHS/SELECTION_WORKSHEET.md) · [Handoff](../handoffs/CODEX-20261201-d301-residual-paths.md).
+-
+-Director C01/S04 accepts the exact symbolic scope and provisional custody. The separately reviewed portfolio selects independent source and transfer renewal in the forwarded D302 packet. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).
+-
+-### D302 independent source and transfer renewal, bounded closeout
+-
+-The selected uncertainty compared independent exact-spectrum auxiliary sources and actual transfer/renewal with fixed-block selector repair and unselected direct/grammar alternatives. Executed D.1 transitioned to one Discovery batch on A/B/C. Both observed solutions transfer only from S. A reviewed symbolic parity classification extends those transfers on the same geometry and odd-total domain. A generated-state limit and two move limits ended the three case evaluations. The general source-to-original reachability and structural extension obligations stay open. The finite packet exited to sole independent Director review. [Worksheet and sources](../evidence/validation/D302_TRANSFER_RENEWAL/SELECTION_AND_PROOFS.md) · [Reviews](../evidence/validation/D302_TRANSFER_RENEWAL/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D302_TRANSFER_RENEWAL/CLOSEOUT.md).
+-
+-Director C01/S04 accepted the exact proofs and provisional custody. The sole forwarded D303 campaign tests parity-guided core-spectrum exchange and exact simultaneous pendant reconstruction. [Director acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
+-
+-### D303 independent core edits and exact residual allocation
+-
+-Selected a direct geometric/quotas interface at the original size in place of whole-auxiliary histories, supplied banks and fixed quota endpoints. The separate accepted D302 record preceded D303's independently reviewed Stage 1 and the singleton fixed repair. Stage 2 returned five provisional endpoints, a quantified odd-total core-A parity slice and the still-open arbitrary-core geometry/allocator coupling. A/B reached two-cut positives while C/D/E had upper strata unvisited. Selection ends at the sole Director review. [Decision and comparison](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/SELECTION_AND_PROOFS.md) · [Closeout](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).
++| Field | What to record |
++|---|---|
++| Live gate and authority | Task/campaign ID and current stage, verified checkpoint and four sources, applicable Owner authorization, live STATE, actual writer/active execution, dependencies and unsafe or unavailable checks. Mark directly verified, reported and unavailable observations separately. |
++| Exact mathematical position | MT obligations, actual original topology and independent parameters, accepted starting premises/primary sources/corrections, union of ordinary domains and exact applicable residual, separate compatible operands and pending claims. |
++| Comparison and decision | Intrinsic versus imposed obstacle, credible alternatives, universal relevance/leverage, downstream duties, tractability, architectural freedom and information gain. State the Director's scope, rationale and reason alternatives were advanced, deferred or bypassed. |
++| Anticipated contribution | Exact claim/falsifier or bounded Discovery uncertainty, S07 bridge, expected reusable output, remaining gap even after success and exit. Explain positive, restricted negative and INCOMPLETE effects where they are meaningful. For a historic forecast without a record, use “not recorded.” |
++| Mode and actual method | Declared modes, exact derived premises, original names/incidences, permitted representations/pruning and checking route. Freeze actual inputs, sources/config/runtime/import and dependency identities as applicable, methods, worker roles, seed/nondeterminism and fresh output identities. State mode-specific executed controls, separate reviews, independent evidence and claims left provisional. |
++| Finite campaign control | Menu or bounded generation rule, isolated artifact owners and one integrator, branch/attempt and aggregate limits, maximum stages/depth/concurrency, checkpoint and archive paths, independently checkable transition predicates and required reviews/Director acceptance. The executor may take only actually satisfied, preselected Owner-authorized D.2 transitions. Unmet gates, new strategy, contradiction or unsafe/exhausted recovery stop affected work. |
++| Resource account and repair | Allocate preparation, validation, initial science, audit/publication, conservative unmeasured failures and partial closeout before release. State actual per-attempt/branch/stage and shared numerical worker/case/order/node/state/CPU/wall/memory/input/output limits and GPU/device limits where applicable, witnesses to enforcement, and disjoint accounting owner. Future hybrid packets, including Discovery, carry **three independently reviewed, separately budgeted defect-only reserves**, and **at most one shared qualifying scientific rerun after invalidation** with explicit authority and fresh admission. Retain failed bytes, reproduce/sweep defects, independently review the minimal same-question fix, re-execute affected checks, refreeze and re-admit. Count uncertain releases. No resetting clocks/counters across branches, stages or modes. |
++| Actual reviewed effect | C01 decision for each exact claim, original scope, actual restrictions removed or retained, downstream duties discharged/bypassed, reusable mechanism, still-open residual and disposition. Keep the anticipated effect distinct. Report provisional, incomplete, unvisited, restricted negative or finite positives precisely, with raw custody, promotion conditions and independent proofs/checks. |
++| Closeout | Record actual exit and STOP, S04 cadence/triggers and portfolio depth, C02 KEEP or UPDATE NEEDED under P01–P05, reconciled ledgers and roadmap/capability/STATE, generated checks, evidence and handoff. Record one next action matching STATE. If a new action is permissible, link the full same-response S06 prompt with scope, derivations, controls, authority, budgets/recovery, deliverables and STOP. |
++
++<a id="5-historical-worked-decision-at-the-roadmap-checkpoint"></a>
++<a id="6-what-to-report-to-the-owner"></a>
++## 4. Historical examples and current boundary
++
++The [linked intake worksheet](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md) preserves the D272 worked example and subsequent closeout examples in their original historical context. The [relocation crosswalk](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) links those scopes and later dispositions. Preserve the distinction between conditionally enabled research, an actual executed result and a Director-accepted theorem.
++
++At this maintenance checkpoint D303 is closed pending independent Director C01/S04. The five audited certificates keep provisional status, and D302's exact symbolic acceptance and earlier incomplete results are unchanged. The roadmap comparison selects no further research. The maintenance changed documentation and navigation without any mathematical outcome or governance change. [Live STATE](../STATE.md) · [D303 handoff](../handoffs/CODEX-20261202-d303-core-spectrum-exchange.md).
++
++<details>
++<summary>Legacy investigation anchors</summary>
++
++- <a id="d280-accepted-closeout"></a>[D280 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d280-accepted-closeout)
++- <a id="d281-accepted-closeout"></a>[D281 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d281-accepted-closeout)
++- <a id="d282-accepted-closeout"></a>[D282 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d282-accepted-closeout)
++- <a id="d283-accepted-closeout"></a>[D283 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d283-accepted-closeout)
++- <a id="d284-accepted-closeout"></a>[D284 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d284-accepted-closeout)
++- <a id="d285-accepted-closeout"></a>[D285 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d285-accepted-closeout)
++- <a id="d286-accepted-closeout"></a>[D286 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d286-accepted-closeout)
++- <a id="d287-accepted-closeout"></a>[D287 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d287-accepted-closeout)
++- <a id="d288-accepted-closeout"></a>[D288 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d288-accepted-closeout)
++- <a id="d289-accepted-closeout"></a>[D289 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d289-accepted-closeout)
++- <a id="d290-accepted-closeout"></a>[D290 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d290-accepted-closeout)
++- <a id="d291-accepted-closeout"></a>[D291 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d291-accepted-closeout)
++- <a id="d292-accepted-closeout"></a>[D292 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d292-accepted-closeout)
++- <a id="d293-accepted-closeout"></a>[D293 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d293-accepted-closeout)
++- <a id="d294-accepted-closeout"></a>[D294 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d294-accepted-closeout)
++- <a id="d295-accepted-closeout"></a>[D295 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d295-accepted-closeout)
++- <a id="d296-accepted-closeout"></a>[D296 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d296-accepted-closeout)
++- <a id="d297-accepted-closeout"></a>[D297 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d297-accepted-closeout)
++- <a id="d298-accepted-closeout"></a>[D298 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d298-accepted-closeout)
++- <a id="d299-accepted-closeout"></a>[D299 accepted closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d299-accepted-closeout)
++- <a id="d300-accepted-proof-first-closeout"></a>[D300 accepted proof-first closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d300-accepted-proof-first-closeout)
++- <a id="d301-coordinated-campaign-closeout-accepted-provisional-custody"></a>[D301 coordinated campaign closeout, accepted provisional custody](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d301-coordinated-campaign-closeout-accepted-provisional-custody)
++- <a id="d302-independent-source-and-transfer-renewal-bounded-closeout"></a>[D302 independent source and transfer renewal, bounded closeout](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d302-independent-source-and-transfer-renewal-bounded-closeout)
++- <a id="d303-independent-core-edits-and-exact-residual-allocation"></a>[D303 independent core edits and exact residual allocation](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d303-independent-core-edits-and-exact-residual-allocation)
++
++</details>
+diff --git a/research/DECISIONS.md b/research/DECISIONS.md
+index 22bfd1d..5e7aa4f 100644
+--- a/research/DECISIONS.md
++++ b/research/DECISIONS.md
+@@ -1759,3 +1759,7 @@ Accept D302's exact proofs and provisional custody. Keep the fixed P4 result sep
+ ## D303 finite core-only exchange batch and closeout
+ 
+ Freeze literal A23/B23/C30/D/E, independently verify L/S and original identities, and release fair prospective unchanged/one/two-cut streams only after D.1. Use a separately reviewed minimal singleton-boundary fixed repair and retain the failed bytes. Preserve five provisional endpoints and unvisited upper strata, one independently reviewed quantified core-A exchange and no authoritative computational negative. Stop without rerun, Certification or any additional family. C02 KEEP revision 3/v34. [Registration](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/REGISTRATION.md) · [Closeout](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).
++
++## LCL-ROADMAP-002 strategic roadmap and selection maintenance
++
++At source checkpoint `dc93bdbf0cc0560288f8c8797f7de92e4a45361b`, the Owner authorized documentation maintenance to consolidate MT-01–15 by mathematical domain and dependencies, preserve competing architectures and historical scopes, and make Director selection usable through one worksheet. Keep the source ledgers and live authority distinct from the roadmap. Archive the exact pre-edit documents and retain old entry points or give explicit relocation. The D302 symbolic acceptance, nine incomplete outcomes and D303's five provisional certificates and pending C01/S04 remain unchanged. The maintenance was not a research stage or cadence reset and selects no successor. C02 KEEP baseline revision 3, Project v34 and the prospective supplement; keep reliability v17 as recorded. [Strategic roadmap](MASTER_THEOREM_ROADMAP.md) · [Worksheet](../docs/RESEARCH_SELECTION.md) · [Archive and crosswalk](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) · [Actual validation and independent review](../evidence/validation/LCL_ROADMAP_002/VALIDATION.md).
+diff --git a/research/MASTER_THEOREM_ROADMAP.md b/research/MASTER_THEOREM_ROADMAP.md
+index d2a94f5..677af50 100644
+--- a/research/MASTER_THEOREM_ROADMAP.md
++++ b/research/MASTER_THEOREM_ROADMAP.md
+@@ -1,269 +1,172 @@
+ # Master theorem roadmap
+ 
+-**Purpose:** explain what remains between the accepted results and the universal objective, and how a completed investigation changes the next research decision.
++**Strategic snapshot.** This view reconciles the accepted portfolio at `dc93bdbf0cc0560288f8c8797f7de92e4a45361b`. D302 is accepted at its exact symbolic scope, with computational custody provisional. D303 awaits independent Director C01/S04 and its five original certificates remain provisional. [D302 acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md) · [D303 handoff](../handoffs/CODEX-20261202-d303-core-spectrum-exchange.md) · [Live STATE](../STATE.md).
+ 
+-**Source checkpoints:** D273 at `bb5b636df01f1b4b709ee4f6de426dbfcbad0558`, with separate Director acceptance at `59bda01ed0696d5636075f07ccadbb8def67f023`. D274 is Director-accepted at its [exact scope](../evidence/validation/D275_MIXED_PACKETS/D274_ACCEPTANCE.md). [D273 disposition](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md) · [D275 disposition](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [Live STATE](../STATE.md) · [Historical v27 reconciliation](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md) · [Historical v26](../evidence/validation/D273_SHARED_ROW_PARITY/PROJECT_INSTRUCTIONS_V26.md) · [Selection worksheet](../docs/RESEARCH_SELECTION.md)
++Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) to turn an obligation into a Director decision. The roadmap supplies navigation and comparisons. Authority comes from the Owner and live task records; primary proofs and the topic ledgers own the exact mathematical position. [AGENTS](../AGENTS.md) · [Director baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Project v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) · [Prospective supplement](../docs/RESEARCH_GOVERNANCE_REV3.md).
+ 
+-**Current policy sources:** [Director baseline revision 3](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Project instructions v34](../chatgpt_project/PROJECT_INSTRUCTIONS.md) · [Prospective execution supplement](../docs/RESEARCH_GOVERNANCE_REV3.md). This roadmap guides the required live-source decision gate and grants no scientific authority.
++<a id="1-the-objective-and-what-would-finish-it"></a>
++## A. Universal objective
+ 
+-## 1. The objective and what would finish it
+-
+-For every finite original lobster tree \(T=(V,E)\), with \(m=|E|\), prove the existence of a bijection
++For every finite original lobster tree \(T=(V,E)\), with \(m=|E|\), prove that there exists a bijection
+ 
+ \[
+-f:V\longrightarrow\{0,\ldots,m\},\qquad
+-\{|f(u)-f(v)|:uv\in E\}=\{1,\ldots,m\}.
++f:V\longrightarrow\{0,\ldots,m\}
++\quad\text{such that the actual edge differences } |f(u)-f(v)|,\ uv\in E,
++\quad\text{are exactly }1,\ldots,m\text{ once each}.
+ \]
+ 
+-Each edge difference must occur once. Alternatively, rigorously exhibit one original lobster for which no such labeling exists. A restricted construction failure does not supply that counterexample. The singleton is included. These are the mission and exact-target standards in [AGENTS](../AGENTS.md) and [the mathematical specification](../docs/MATHEMATICS.md).
+-
+-A universal existence proof, a terminating construction, or an exact reduction to established theorems can finish the mathematical objective. Efficiency, a single formula, final alpha structure, a prescribed root label, a particular port, S2/P3, matching, and a fixed deletion scheme are not additional requirements. If a construction route is chosen, its independent supply, compatibility, structural coverage and termination must all be established. [Architecture audit](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md)
+-
+-The operative quantifier is **for every original, there exists a proved successful choice**. It is not necessary to make every arbitrary placement, witnessing spine or deletion log work. When a route selects a log, however, it must restore that actual log and the named original exactly.
+-
+-## 2. How the proof obligations fit together
+-
+-The MT identifiers below are stable navigation IDs introduced by LCL-ROADMAP-001. They identify obligations and comparison axes, not accepted theorem IDs. The order is flexible: one theorem may discharge several obligations; an alternative proof may bypass an entire architecture.
++The singleton is included. The alternative is a rigorously established original lobster for which no such labeling exists. Constructive proofs, nonconstructive existence proofs and exact reductions are admissible. A proof using choices must establish a successful choice for every original in its domain. It may choose a spine, representation or reduction and relabel intermediate objects when justified. Keep the named original and its incidences through the argument. Ordinary gracefulness imposes no alpha cut, fixed root or intermediate state. [M01–M05 and S07](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Mathematical specification](../docs/MATHEMATICS.md).
+ 
+-```mermaid
+-flowchart TD
+-    G["Universal objective"] --> P["Proof for every original"]
+-    G --> N["Rigorous nongraceful original"]
+-    P --> X["Direct existence or exact reduction"]
+-    P --> C["Constructive route"]
+-    C --> S["Independent starting supply"]
+-    C --> A["Compatible assembly and termination"]
+-    C --> D["Coverage of every structure"]
+-    D --> R["Registered four-section coverage"]
+-    D --> W["Remaining section words and geometries"]
+-```
++<a id="2-how-the-proof-obligations-fit-together"></a>
++<a id="foundations-and-local-supply"></a>
++<a id="structural-coverage-and-universal-closure"></a>
++## B. Current mathematical position
+ 
+-The two edges out of the objective, and the two approaches below the positive proof, are alternatives. The three duties below the constructive route must hold jointly if that route is used. Closing the registered four-section domain alone does not imply coverage of all section words.
++The fifteen stable MT identifiers are obligations and comparison axes. Status applies to the duty and stated domain. See [coverage](#c-accepted-coverage-and-remaining-complement) for the supplier union and [dependencies](#d-dependencies-and-bottlenecks) for route-specific conditions. Each row summarizes accepted capabilities and open scope. The pending contribution is listed separately.
+ 
+-### Foundations and local supply
+-
+-| ID | Obligation | Evidence-linked position at the checkpoint | Completion criterion or permissible bypass |
+-|---|---|---|---|
+-| MT-01 | Exact representation of an arbitrary original lobster | The profile convention and elementary witnessing-spine argument describe every finite lobster; software accepts named graphs/profiles. [Specification](../docs/MATHEMATICS.md#2-profiles-and-physical-identities); [D207](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md#audit-basis-and-completion-standard). | Every target and transformation retains an exact correspondence of original vertices and edges. Representability does not prove labelability or an admissible construction decomposition. |
+-| MT-02 | Independent original-target verification | Independent checking is implemented and has scoped validation evidence. [Checker](../lcl/verify.py); [validation](../evidence/validation/VALIDATION_REPORT.md). This is not a formal proof that all software is defect-free. | Every claimed certificate is checked against the caller-retained original; symbolic claims receive their required proof/review. Preserve independence for future changes. |
+-| MT-03 | Independent parameterized suppliers | Numerous infinite-domain suppliers exist under different premises. [Supplier inventory](D207_SUPPLIER_INVENTORY.md); [findings](FINDINGS.md). | Supply every operand required by the selected universal route from its actual inputs, without assuming a successful whole-target solution. A direct proof can bypass component suppliers. |
+-| MT-04 | Joint allocation of labels and differences | R226-style consumers, D270's complete reflected formulation and D271's dense constructions provide distinct partial capabilities. [D270](D270_GENERAL_REFLECTED_ALLOCATION.md); [D271](D271_PARITY_COMPLETE_LOCAL_SHELLS.md). | Prove simultaneous resource feasibility and the named physical lift over the claimed domain. A formulation, finite magnitude reduction or matching vocabulary alone is insufficient. |
+-| MT-05 | Positive-odd coverage in the registered geometry | **Accepted in that geometry:** D266 with D251/D252/D255/D236 supplies registered heights h≥10. [D266](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md); [acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md). | Preserve the closed registered odd obligation. Broader all-odd geometries belong to MT-08–10; do not reopen ordinary coverage just to obtain another formula. |
+-| MT-06 | Arbitrary positive quotas and parity in the registered geometry | **Partial:** D266 and D221 cover the respective registered homogeneous parities. D271 supplies all quotas ≥57. D272 supplies its separated sparse and sparse-flank domains. [D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). | Prove independent supply or exact reduction for every residual registered positive profile, or establish an ordinary counterexample. |
+-| MT-07 | Reduction and exact reconstruction | D267 reduces eligible mixed profiles to bounded-height compatible kernels, with quotas still unbounded; D268–271 supply conditional transports and some operands. [D267](D267_EVEN_RETURNING_PACKETS.md); [D268](D268_PARITY_ADAPTIVE_RECONSTRUCTION.md). | For a chosen reduction, independently supply the kernel and all required interfaces, then restore the selected original exactly. A complete direct ordinary supplier can bypass this obligation for its domain. |
+-
+-### Structural coverage and universal closure
+-
+-| ID | Obligation | Evidence-linked position at the checkpoint | Completion criterion or permissible bypass |
+-|---|---|---|---|
+-| MT-08 | Arbitrary branch multiplicities and distributions | Existing families already have unbounded center counts; their arrangements and coupled premises remain restricted. [D207 axis comparison](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md#coverage-by-mathematical-axis); [D271](D271_PARITY_COMPLETE_LOCAL_SHELLS.md). | Admit arbitrary independent counts and quota vectors at all relevant sections, jointly with other structural choices; unbounded h in a four-section theorem is insufficient. |
+-| MT-09 | Direct leaves, zero quotas and empty sections | There are retained constructors and terminal-free continuation results in exact domains. [Specification](../docs/MATHEMATICS.md#4-implemented-construction-domains); [supplier inventory](D207_SUPPLIER_INVENTORY.md). | Handle `[0]` as an actual direct leaf and `[]` as an actual spine section in arbitrary allowed combinations; prove any insertion/removal reconstruction. Padding a target is insufficient. |
+-| MT-10 | Arbitrary finite spine words and admissible decomposition | Representation is available; a universal decomposition into independently compatible supplied pieces is open. Some arbitrary-length families are already supplied. [D207](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md). | For every original section word, exhibit an admitted decomposition or direct method covering it, including boundary/small cases. Separate coverage of individual axes does not establish their combinations. |
+-| MT-11 | Universal independent initialization | Supplied seeds exist within particular architectures; no general initialization theorem is recorded. [Supplier inventory](D207_SUPPLIER_INVENTORY.md). | For each original assigned to the chosen route, construct its required initial data independently. A direct existence theorem can bypass algorithmic initialization. |
+-| MT-12 | Universal composition or continuation | Retained consumers work on supplied compatible operands, including ordinary and alpha components. [D207 compatibility matrix](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md#supplier-to-consumer-compatibility-matrix). | Prove that the actual output of one stage satisfies the next stage's full label, difference and physical-interface contract, or use a proved joint/relabeling alternative. |
+-| MT-13 | Closure and termination of the chosen route | Established in restricted constructions; universal applicability remains open. [Proof obligations](PROOF_OBLIGATIONS.md). | Prove closure for every admitted step, cover terminal/base cases, and provide a well-founded termination argument where an algorithm/reduction requires one. A separate nonconstructive existence proof need not supply an algorithm. |
+-| MT-14 | Complete universal theorem or counterexample | **Open in this project's accepted portfolio.** [Live state](../STATE.md); [proof obligations](PROOF_OBLIGATIONS.md). | A complete argument quantifies over every finite original lobster, or a rigorously verified original has no ordinary graceful labeling. No unsupplied antecedent or unclassified residual may be hidden in the proof. |
+-| MT-15 | Independent final audit and useful formalization | Existing separate reviews concern scoped results. [AGENTS](../AGENTS.md). | Audit the final argument and dependencies independently. Formalize stable consequential results where useful; formalization is not an extra condition on mathematical truth or a substitute for coverage. |
+-
+-### Dependency crosswalk
+-
+-| Target obligation | Dependencies in the indicated route | Alternative or bypass |
++| ID and status | Obligation and completion criterion | Accepted position, remaining complement and alternatives |
+ |---|---|---|
+-| MT-03/04 suppliers and joint allocation | Exact target/interface description from MT-01; independently justified operands and simultaneous resource identities. | A different supplier may avoid a particular allocation language. |
+-| MT-06 registered positive coverage | Union of accepted MT-05 and other supplied domains, plus a proof covering the exact residual. | Direct ordinary supply, or MT-07 with fully supplied compatible kernels; these are alternative routes. |
+-| MT-07 reduction route | A lawful reduction **and** independent reduced inputs **and** all required return/cap interfaces **and** exact reconstruction/termination. | A direct complete ordinary theorem for the original avoids this route. |
+-| MT-08/09/10 structural coverage | Simultaneous coverage of arbitrary multiplicities, distributions, leaves, empties and section words in one applicable theorem or a proved union. | A general existence/reduction theorem can subsume separate axis lemmas. |
+-| MT-11/12/13 constructive closure | Independent initialization **and** jointly compatible steps **and** complete structural applicability **and** a well-founded finish. | A nonconstructive existence proof need not implement this chain. |
+-| MT-14 universal conclusion | Complete target-domain coverage with every premise of the chosen proof supplied; all actual original identities retained. | A rigorously established ordinary nongraceful original resolves the alternate mission. |
+-| MT-15 final audit | The complete proof and its actual dependency/evidence chain. MT-02 supports certificate checking throughout. | Formalization is optional; independent scientific audit remains the project goal. |
+-
+-These are logical dependency descriptions, not assignments. No circular claim is closed by citing a consumer whose missing input is the very supplier being sought.
++| MT-01 · Established | Represent each actual original lobster and preserve its names and incidences through transformations. | A witnessing spine gives the exact section representation, including the singleton, named direct leaves and empty sections. Other exact graph representations are valid. Representability leaves labelability and compatible decomposition open. [Specification](../docs/MATHEMATICS.md#2-profiles-and-physical-identities) · [Architecture audit](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md#audit-basis-and-completion-standard). |
++| MT-02 · Established for verification infrastructure | Independently verify a claimed certificate on the caller-retained original and independently review symbolic proofs and dependencies. | The original-target checker and scoped validation are available. Preserve that independence and exact target. The final mathematical audit is MT-15. [Checker](../lcl/verify.py) · [Validation](../evidence/validation/VALIDATION_REPORT.md). |
++| MT-03 · Partially supplied | Supply each parameterized operand of an applied route independently of a solved target. | Infinite ordinary suppliers, exact auxiliary starts and several paired or reservoir interfaces exist. Arbitrary quota-dependent compatible inputs and coupled structural choices are unsupplied. Direct ordinary or nonconstructive arguments can bypass component supply. [Supplier inventory](D207_SUPPLIER_INVENTORY.md) · [D302 acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md). |
++| MT-04 · Conditional and partially supplied | Prove joint feasibility of the label and difference resources and exact host/port reconstruction. | R226/R232, D270, D294–D296 and D300 give exact consumers or certificates under their stated inputs. D300 rounds exact color totals with one added layer at sufficient original capacity. Unsupplied placements, palettes and capacities prevent broader application. A joint existence proof or alternate representation may avoid these consumers. [R226](../references/upstream/mdl/N226_R226_two_host_completion.md) · [R232](../references/upstream/mdl/N232_R232_joint_allocation.md) · [D270](D270_GENERAL_REFLECTED_ALLOCATION.md) · [D300 acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). |
++| MT-05 · Established in its registered domain | Supply all positive-odd quotas in the registered four-section geometry and literal reversals. | D266 and D251/D252/D255/D236 cover the registered odd domain throughout h≥10. Preserve its closure and earlier fixed-menu statuses. Other all-odd geometries belong to MT-08–10. [Proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md) · [Acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md). |
++| MT-06 · Partially supplied | Supply every positive quota vector of the registered four-section geometry or resolve the original by an exact alternate argument. | Homogeneous parity, dense and selected sparse/mixed cases are supplied. The registered ordinary remainder in §C includes distributions and flanks outside applicable results. MT-07 is optional and an independent ordinary bypass counts on its proven domain. [D221](INDEPENDENT_ALL_EVEN_MARKED_SUPPLY.md) · [D271 acceptance](../evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md) · [D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). |
++| MT-07 · Structural reductions established and reconstruction conditional or restricted | For a reduction used, independently supply the reduced instance and required interfaces, lift the actual log and terminate. | D267 reduces eligible mixed profiles to bounded-height targets with unbounded magnitudes. D289 constructs a smaller actual lobster on arbitrary originals. D292 gives parity-minimal pendant reduction. General numerical/cap compatibility for the restored original is open. Direct ordinary supply bypasses the reduction. [D267 acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md) · [D289 acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md) · [D292 acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md). |
++| MT-08 · Partially supplied | Cover arbitrary independent branch multiplicities, distributions and magnitude vectors jointly at all relevant sections. | Unbounded branch counts in particular arrangements and the closed D282/D284 magnitude registries are genuine supply. Coupled structural choices are open beyond the exact menus. D289/D302 help with arbitrary structure while leaving compatible quota supply open. [D207 axes](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md#coverage-by-mathematical-axis) · [D282 acceptance](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md) · [D284 acceptance](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md). |
++| MT-09 · Partially supplied | Cover actual direct leaves, zero quotas and empty sections in arbitrary combinations, preserving any insertion or removal. | D280 supplies registered all-zero and sole-positive originals and scoped zero caps. D282–D284 include direct/empty structures within their menus. D290 supplies arbitrary direct-leaf counts on caterpillars. General mixed structures remain open. [D280 proof](D280_SIGNED_ROUNDING_TRANSPORT.md#4-physical-assignment-and-direct-leaves) · [D280 acceptance](../evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md) · [D290 acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md). |
++| MT-10 · Partially supplied | Cover every actual finite spine word, including boundaries, by a proved decomposition or direct method. | D283 supplies specified unlimited continuations. D286–D287 certify supplied rank programs and structural languages with exact restricted suppliers. General independent compatibility on arbitrary mixed words remains open. A direct theorem can subsume word decomposition. [D283](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [D287 acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md). |
++| MT-11 · Arbitrary-topology initialization established for specified starts | Independently construct the initial data required by the chosen route for every original assigned to it. | D293 initializes every lobster with compact exact-spectrum potentials. D297 independently initializes every actual consistent parity base with an explicit bound. D302 supplies L/S auxiliary caterpillars on arbitrary cores. Repair, original-size capacity and reachability are open. Direct existence can bypass algorithmic initialization. [D293 acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md) · [D297 acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md) · [D302 acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md). |
++| MT-12 · Conditional and partially supplied | Prove jointly that each output supplies the next stage's actual interfaces or prove a joint alternative. | D267–D279 return/cap mechanisms, D285–D287 compatible repeatability and D289–D292 split/gap/renewal operate under exact inputs. Arbitrary selectable operands and stable return compatibility remain open. [Compatibility audit](D207_INDEPENDENT_SUPPLIER_ARCHITECTURE.md#supplier-to-consumer-compatibility-matrix) · [D285 acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md) · [D291 acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md). |
++| MT-13 · Established in restricted constructions | Cover bases and prove closure and well-founded termination when the chosen route iterates. | Several exact reconstructions terminate on their admitted inputs. Finite state bounds do not supply positive reachability. General closure remains open. A nonconstructive proof needs no algorithmic termination. [D289](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [D293](D293_COMPACT_EXACT_SPECTRUM.md) · [Obligations](PROOF_OBLIGATIONS.md). |
++| MT-14 · Open | Prove the universal conclusion in §A or rigorously exclude every ordinary labeling of one exact original lobster. | Neither mission outcome is in the accepted portfolio. Discharge every premise for each original in a proof's claimed scope. [STATE](../STATE.md) · [Obligations](PROOF_OBLIGATIONS.md). |
++| MT-15 · Open at universal scope | Independently audit the complete argument and its actual dependencies; formalize stable results where useful. | Scoped independent reviews exist. The final audit awaits MT-14's full argument, with MT-02 supporting exact certificates. Formalization remains optional. [AGENTS](../AGENTS.md) · [Baseline M05 and C01](../docs/LCL_DIRECTOR_POLICY_BASELINE.md). |
++
++**Pending D303, affecting MT-03/04 and the conditional MT-07/08–13 bridge.** The independently reviewed cut-parity identity, abstract at-most-two weight repair, anchored exchange/colored allocation and quantified swapped-S core-A argument await Director disposition. The last completes the specified placement exactly for even α with positive α,β, odd sum and β≥3. Five audited original certificates remain PROVISIONAL and the two-cut strata for C/D/E were unvisited. There is no D303 entry in the accepted coverage union. [Proof and Development](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/DEVELOPMENT.md) · [Closeout](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).
++
++<a id="3-exact-coverage-of-the-present-research-domain"></a>
++## C. Accepted coverage and remaining complement
++
++Let \(U\) be the relevant original universe, globally all finite lobsters. Let \(C_i\) be the exact domains of applicable accepted ordinary suppliers, keeping each theorem's topology, quota, operand and lift hypotheses. The ordinary residual relative to this portfolio is \(U\setminus\bigcup_i C_i\). This is a set description. It gives no effective classifier for the global residual or for all mixed registered profiles. A failure of one recipe eliminates choices in that recipe and leaves other suppliers to be checked. [Findings](FINDINGS.md) · [Exclusions and corrections](FAILED_HYPOTHESES.md) · [Supplier inventory](D207_SUPPLIER_INVENTORY.md).
++
++**Registered four-section domain \(\mathcal R\).** The profile has one positive-quota branch at each actual flank, an even left interior count ℓ≥2 and odd right interior count j≥3, with ℓ+j=2h−3 and h≥10. All quotas are positive and literal reversals are included. This h measures the roster. The spine still has four sections. The ordinary residual here is \(\mathcal R\setminus\bigcup_i(C_i\cap\mathcal R)\). [Exact geometry](D271_PARITY_COMPLETE_LOCAL_SHELLS.md#universal-ordinary-theorem-in-the-registered-geometry).
++
++| Domain | Accepted ordinary supply or exact bounded closure | Compatibility and residual limits |
++|---|---|---|
++| Elementary and structural domains | Singleton, edge and caterpillar construction, including arbitrary direct leaves on caterpillars, plus selected unbounded path, nested-star, double-star and corona domains. [D290](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [D284](D284_DORMANT_BANK_COMPATIBILITY.md) · [D293](D293_COMPACT_EXACT_SPECTRUM.md) · [D294](D294_CORE_SPECTRUM_EXCHANGE.md) · [D295](D295_RESIDUE_LAYER_INFLATION.md). | Apply the exact structural and quota premises. The [literature register](../docs/LOBSTER_LITERATURE_REGISTER.md) records external scope and access limits. Ordinary supply on a graph does not imply fixed ports or repair ancestry. |
++| Homogeneous and dense \(\mathcal R\) | All-positive-odd by D266 and predecessors, all-positive-even by D221, and all R originals with every quota ≥57 by D271. Exact role-cost tests can strengthen a sufficient threshold. [Odd](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md) · [Even](INDEPENDENT_ALL_EVEN_MARKED_SUPPLY.md) · [Dense](D271_PARITY_COMPLETE_LOCAL_SHELLS.md). | The domains overlap. D271's anchored-core moment at 57 and canonical-cap parity tests at 34 are separate compatibility theorems. The thresholds do not exclude smaller originals. |
++| Sparse/mixed \(\mathcal R\) and related zero/direct cases | Selected physical selectors, odd-remainder and cap bypasses from exact D272–D279 scopes. D280 supplies registered all-zero and sole-positive originals at the actual branch counts. [D272](D272_SUPPORT_SEPARATED_ALLOCATION.md) · [Scope links](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) · [D280](D280_SIGNED_ROUNDING_TRANSPORT.md). | Include a mixed original only when the applicable direct construction or actual side pairing, cap and return inputs are supplied. Crowded or support-poor roles, gap magnitudes, unavailable groupings and flank conditions require comparison against the union. Zero/direct or empty cases beyond R are separate. |
++| Closed magnitude registries | D282's 324-profile magnitude union and D283/D284's 546-chamber union are closed at their registered geometry and exact transfer premises. [D282 acceptance](../evidence/validation/D283_AFFINE_ATTACHMENTS/D282_ACCEPTANCE.md) · [D284 acceptance](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md). | Preserve historical restricted menus and later adaptive bypasses. These unions do not classify arbitrary multiplicities, mixed words or general compatible templates. |
++| Arbitrary cores with sufficient numerical resources | D297's root-reserve and even-pair domains, D298's eligible adjacent extreme reservoirs, D299's marked-height/distributed capacity and D300's fixed-cell fractional capacity plus one layer supply exact originals under their bounds. [D297](D297_ROOT_CONSISTENT_PARITY_BASES.md#3-exact-mixed-quota-completion-and-sharper-order) · [D298](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [D299](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [D300](D300_RESERVED_LAYER.md#2-named-reconstruction-at-the-actual-original-size). | Require independently supplied bases and actual original capacity. D300 uses m≥2L(P+2) at positive demand; K=0 uses unscaled completion only when L≤m. Compactness and universal half-height remain open, as do nondominant, sparse/dispersed and structural choices beyond the other accepted suppliers. |
+ 
+-## 3. Exact coverage of the present research domain
++<a id="the-precise-d272-qualification"></a>
++D272's main physical selector needs an integer Q≥1, both flanks ≥57+2Q and every interior quota either ≤Q or ≥57+2Q. With sparse counts sL,sR the bounds are sL≤(ℓ−2)/2, sR≤(j−3)/2 and sL+sR≤W(h), where W=0 below 27 and W=1+floor((h−27)/6) otherwise. Its numerical roster requires separated shifted indices and omissions and the exact moment. Flank and core/cap theorems have separate premises. [D272 §§2–4](D272_SUPPORT_SEPARATED_ALLOCATION.md#2-isolated-holes-on-both-complete-rosters) · [Acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md).
+ 
+-Let **R** denote the registered positive four-section originals with both actual flank branches, h≥10, even left interior count ℓ≥2, odd right interior count j≥3, and ℓ+j=2h−3, with the corresponding literal reversals. Here **h measures this roster, not arbitrary spine length**. These premises come from the [D271 ordinary theorem](D271_PARITY_COMPLETE_LOCAL_SHELLS.md#universal-ordinary-theorem-in-the-registered-geometry).
++**Independent compatible interfaces.** D267's returning-packet/log supply reaches h*=10–13 with at most 25 centers and unbounded magnitudes within its structural admission. Independently available odd-remainder and D275–D279 grouping, carry and cap domains enable scoped lifts. D285–D287 give repeatability and structural-language tests on supplied actual programs, including D287's alternate initial B followed by arbitrary A. These interfaces do not independently supply all inputs on the ordinary residual. [D267](D267_EVEN_RETURNING_PACKETS.md) · [D276](D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md) · [D287](D287_WHOLE_SPINE_RANK_GRAMMARS.md).
+ 
+-Let **C** be the union of exact domains of applicable **accepted** results, after checking their premises and later dispositions. The remaining registered ordinary question is **R minus C**. Pending claims are recorded separately; they are not silently subtracted from the accepted residual. A target outside C is unresolved by those results, not proved nongraceful.
++**Conditional reconstruction.** Balanced components, affine/colored allocation, residual paths and split indices implement actual input-to-output contracts. Original coverage requires independent supply of the premises and the named lift. [D288](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [D294](D294_CORE_SPECTRUM_EXCHANGE.md) · [D296](D296_NONUNIFORM_AFFINE_STRIPS.md) · [D301](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md).
+ 
+-| Result | What can be used | What cannot be inferred |
+-|---|---|---|
+-| D266 and predecessors — accepted | All-positive-odd ordinary coverage throughout R, with the stated exact reconstruction results. [Proof](D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md); [acceptance](../evidence/validation/D267_EVEN_PACKETS/D266_ACCEPTANCE.md). | All odd lobster structures; closure of every historical standalone cap or role assignment. |
+-| D267 — accepted | Adaptive same-side returning packets; eligible h≥14 profiles reduce to compatible h*=10–13 kernels with at most 25 centers. [Proof](D267_EVEN_RETURNING_PACKETS.md); [acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md). | A finite list of trees or bounded quotas; unconditional supply of every mixed kernel. |
+-| D270 — accepted | Exact reflected allocation language, finite magnitude reductions under their premises and independent growth/anchored/cap mechanisms. [Proof](D270_GENERAL_REFLECTED_ALLOCATION.md); [acceptance](../evidence/validation/D271_PARITY_SHELLS/D270_ACCEPTANCE.md). | Positivity of every representative; universal physical coverage; preservation-compatible return through every mixed log. |
+-| D271 — accepted | Direct ordinary supply throughout R when every quota is ≥57. Anchored cores need their moment condition and bound 57; canonical caps need their exact parity conditions and bound 34. Use the exact per-role cost tests where better. [Proof](D271_PARITY_COMPLETE_LOCAL_SHELLS.md); [acceptance](../evidence/validation/D272_SUPPORT_SEPARATED/D271_ACCEPTANCE.md). | Necessity of either bound; rejection below a bound; automatic transport from an ordinary labeling. |
+-| D272 — accepted | Componentwise support budgeting, the separated sparse selector, sparse-flank domain, and scoped compatible applications. [Proof](D272_SUPPORT_SEPARATED_ALLOCATION.md) · [acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). | Universal sparse coverage or unconditional compatible reduction. |
+-| D273 — accepted | Exact odd-width shared-row consumer, A/B pinned rays and fixed-placement collision restrictions. [Proof](D273_SIMULTANEOUS_SHARED_ROW_PARITY.md) · [acceptance](../evidence/validation/D274_JOINT_ROW_PARITY/D273_ACCEPTANCE.md). | General marked donor supply or D267 returning compatibility. |
+-| D274 — accepted | Abstract four-singleton correction, exact simultaneous consumer, conditional manufacture of midpoint pins, and two ordinary h=10 role-vector rays. [Proof](D274_JOINT_ROW_PARITY.md). | Simultaneous feasibility from parity alone, uniform low-cost seed/bridge supply, or a compatible return. |
+-| D275 — accepted | Independent mixed returning packets under the canonical parity and dense or exact sparse budgets. Four sparse physical types admit individual variation of either endpoint of one pair. Independently supplied packet logs can clear actual parity defects and reconstruct via the odd remainder. [Proof](D275_MIXED_RETURNING_PACKETS.md). | Arbitrary sparse mixed packet magnitudes, a universally available deletion grouping, or compatible supply of general mixed kernels. |
+-| D276 — accepted | All positive magnitudes in the four selected mixed parity types have adaptive named S2 return. 213 normalized words use joint marks and four use exact alternate growth. An exact grouping criterion for the independently supplied menu gives named parity-defect deletion without D275's sparse magnitude restrictions. [Proof](D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md). | Universal two-even packets, even flanks, every physical side grouping, general mixed kernels or arbitrary lobster shapes. |
+-| D277 — accepted | Independent all-height compatible odd-interior supply with odd left flank and arbitrary right flank. Exact side-count selection extends the five available packet groups into this remainder. [Proof](../research/D277_PARITY_FLEXIBLE_EXTERIOR.md). | Other flank parity, unavailable defect grouping, general mixed kernels and other geometries. |
+-| D278 — accepted | Exact two-even unit-high caps, 233 lifted physical arms and exact selected side/log reconstruction. No outgoing cap pins. [Proof](../research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md). | Fifteen marked-normalization residuals, the two-view unmarked sparse obstruction, separately supplied actual cores, other parity/geometry. |
+-
+-### The precise D272 qualification
+-
+-Its main accepted physical selector chooses Q≥1, requires both flanks ≥57+2Q, and requires **every interior quota to be either ≤Q or ≥57+2Q**. If sL and sR count sparse interior names, it also requires
++**Finite certificates and restricted exclusions.** D290's 186 registered positive lobster predicates and D291's full bounded gap histories retain their exact domains. D298's 3,617 positives are indexed arithmetic profiles with the stated divisible-distance transfer. D292 fixed all-parent, D295 proper core-only stride and D301 fixed placement obstructions diagnose their respective restrictions. [Outcome crosswalk](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) · [Failures](FAILED_HYPOTHESES.md).
+ 
+-\[
+-s_L\le(\ell-2)/2,\qquad s_R\le(j-3)/2,\qquad s_L+s_R\le W(h),
+-\]
++**Provisional and unfinished outcomes.** Preserve D292's four symbolic kernel exclusions and 37 unvisited; D293's eight histories, one incomplete and six unvisited; D294's capped dense predicate and four unvisited; D295's six unvisited and D296's two registered shifted-placement exclusions with no pump search. D301's 24 Discovery certificates and six holdouts retain provisional custody. D302 has two provisional T-only histories and nine incomplete goals even where D303 supplied later provisional certificates. All five D303 certificates remain provisional. [Historical progression](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md) · [D301 acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md) · [D302 acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md) · [D303 closeout](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).
+ 
+-where W(h)=0 for h<27 and W(h)=1+floor((h−27)/6) otherwise. The accepted proof gives a lawful separated placement in that count domain. Its numerical roster theorem requires sparse shifted indices in [6,M−2], mutual distance at least five across both role types, distance at least five from both structural omissions λ and μ, and the exact moment condition, where M=h for preservation and M=h−1 for exchange. Its flank and compatible core/cap theorems have their own hypotheses. [D272 §§2–4](D272_SUPPORT_SEPARATED_ALLOCATION.md#2-isolated-holes-on-both-complete-rosters)
++<a id="dependency-crosswalk"></a>
++## D. Dependencies and bottlenecks
+ 
+-The remaining questions include inadequate support budgets, crowded sparse roles, deficient parity span, flank or compulsory cases and absent compatible reconstruction. Reconcile each against the union of applicable accepted suppliers. A long sparse run in one numerical placement obstructs that recipe only.
++The intrinsic duties are actual original identity and exact ordinary labelability on the proof's full original domain (MT-01/14), or unrestricted exclusion of an actual original. MT-02/15 govern independent checks. The remaining dependencies apply where the chosen theorem uses them. One proof may discharge several at once.
+ 
+-## 4. The critical decision after a result is solved
+-
+-The Director accepted D276 with complete adaptive magnitude supply for the four mixed types. MT-03/04 gain independent exact returning operands. MT-06/07 gain the physical odd-remainder route under the exact available-packet grouping and side conditions. The Director accepted D277 at the complete compatible odd-interior remainder with arbitrary positive right flank. It extends MT-03/04 through indexed exterior supply and MT-06/07 through exact selectable parity-defect logs. The Director accepted D278 at its exact two-even cap cones and lifted selected words for MT-03/04, and conditional last-defect absorption for MT-06/07. [D278 proof](../research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md) · [D278 handoff](../handoffs/CODEX-20261130-d278-terminal-defect-absorption.md). The Director accepted D279 in its exact scopes. [Acceptance](../evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md). It proves parity-changing skew continuation and exact reservoir steering at genuine independently supplied cuts. This adds a conditional all-height MT-06 supplier and a compatible MT-07 odd-total fresh extension after an even canonical stage. MT-03/04 gain the exact two-palette operations and indexed transport. General source availability, insufficient reservoirs, noncanonical interfaces and broader profiles remain open. [D279 proof](D279_PARITY_CHANGING_SKEW.md) · [D279 handoff](../handoffs/CODEX-20261130-d279-two-axis-skew.md). [D278 acceptance](../evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md). Even left flank and nonselectable mixed-interior cases require separate supply or bypass. [D277 acceptance](../evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md). [D277 proof](../research/D277_PARITY_FLEXIBLE_EXTERIOR.md) · [D277 handoff](../handoffs/CODEX-20261130-d277-parity-flexible-exterior.md). [D276 acceptance](../evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md) [D275 acceptance](../evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/D275_ACCEPTANCE.md) · [D276 handoff](../handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md) · [Live STATE](../STATE.md)
+-
+-| Reviewed outcome | Effect on the roadmap | Next decision |
++| Route-level obligation | AND dependencies where used | OR alternatives and present bottleneck |
+ |---|---|---|
+-| D272 accepted in its stated domains | Add only those exact domains/mechanisms to accepted coverage; MT-06 and MT-07 remain partial. | Identify the residual after all prior suppliers and exact costs. Compare a general support/reduction theorem with an exact alternative architecture. |
+-| D272 needs a material correction | Keep affected claims pending; retain any independently accepted unaffected results at their exact scope. | Address the specific proof/interface defect within explicit authority; do not promote the proposed domain. |
+-| Every original in R becomes directly supplied | Close MT-06 ordinary coverage in R. Historical restricted failures remain historical. | Reassess MT-08–13 and select the most consequential structural restriction. Do not keep solving ordinary subfamilies of R merely to extend the catalog. |
+-| Every selected reduced kernel is graceful, but its required interface is missing | Ordinary kernel existence is established; MT-07 remains conditional. | Prove compatible reconstruction or use an exact direct bypass. |
+-| An architecture is refuted | Retire that architecture at the proved restriction. The original may still be graceful. | Compare alternative ports, cuts, representations, decompositions, directions and reductions before another repair. |
+-| An attempt is resource-limited INCOMPLETE | No negative theorem follows; retain audited positives. | Diagnose the precise representation/coverage problem under H05; do not retry or expand limits automatically. |
++| Registered ordinary quotas (MT-05/06) | Apply a supplier's topology and capacity together with named recovery. The odd obligation is closed in its registered domain. | Direct ordinary supply OR compatible reduction and lift OR exact alternate argument on the ordinary residual. Already-covered originals need a distinct wider theorem or interface purpose to justify more work. |
++| Smaller-tree or packet continuation (MT-03/07/12/13) | Admissible reduction AND independently supplied reduced operands AND compatible resource/physical interfaces AND exact restoration and finish. | D267/D289/D292 discharge structural steps in their scopes. Independently compatible returning cores, caps or successors remain a shared bottleneck. A direct or joint construction can avoid the log. |
++| Original-size geometry and allocation (MT-03/04/11) | Independent start or core AND realizable geometry within the original size AND exact joint label, difference and host allocation. | D293/D297/D302 supply different independent starts. Capacity theorems with actual bases, a direct joint proof and a route avoiding those states are alternatives. Co-develop geometry and allocation when each depends on the other. |
++| Arbitrary structural assembly (MT-08–13) | Joint structural coverage AND independent local/global resources AND composition and termination if the method iterates. | Compatible structural languages OR an exact reduction to supplied structures OR direct existence. Verifying a supplied program, covering magnitudes, and selecting independently compatible programs are separate duties. |
++| Final resolution (MT-14/15) | Either full coverage with every premise supplied or exact unrestricted exclusion. Independently audit the actual proof and evidence. | An accepted union with proved empty complement, one universal theorem or an exact reduction can settle existence. A proved nongraceful original settles the alternate mission. |
+ 
+-Successor priority comes from the remaining universal obligation, not the latest D number. A result that removes a whole restriction, supplies several existing consumers, or proves a complete reduction can outrank many additional finite witnesses. This is reasoned comparison, not an automatic numerical score.
++**Shared bottleneck.** Several accepted consumers need independent inputs that satisfy simultaneous structural and numerical constraints. Ranks, parity lanes, banks and matching encode exact reconstruction under different input contracts; none chooses all of its own inputs. Fixed bands, weights, root or phase, source sweep, common quotient, hereditary order, alpha cut and strict descent constrain particular recipes. An ordinary proof can avoid them. [Open duties](PROOF_OBLIGATIONS.md) · [Architectural failures](FAILED_HYPOTHESES.md).
+ 
+-## 5. Candidate proof routes and their exit criteria
++<a id="5-candidate-proof-routes-and-their-exit-criteria"></a>
++## E. Competing proof architectures
+ 
+-These routes are alternatives or complementary tools, not compulsory stages or an authorized backlog.
+-
+-| Route | Why it could advance the goal | What would discharge its target | What triggers reassessment |
++| Architecture | Available inputs and established capabilities | Restrictions and unresolved dependency | Universal relevance and exit or bypass |
+ |---|---|---|---|
+-| General sparse allocation or support reduction | Could close R minus C without enumerating more isolated families. | Every residual registered original admits some independently supplied allocation, with a proved physical selector and full parameter coverage. | Support demand, parity or reachability remains an imposed obstacle without a credible general bridge. |
+-| Compatible reduced kernels | Could combine D267's unbounded-height reduction with a complete kernel supplier. | For every original assigned to this route, some selected reduced kernel and all exact restore/cap inputs are independently supplied and the chosen log lifts. | Ordinary kernel solutions repeatedly fail the required return; compare direct construction rather than strengthening interfaces indefinitely. |
+-| Direct ordinary construction or exact alternate reduction | May bypass S2, cap parity or particular packet interfaces. | A full quantified labeling/existence argument or exact reduction with all antecedents supplied. | The new representation merely restates existence or changes the target without reconstruction. |
+-| General section assembly | Extends beyond the registered four sections to arbitrary multiplicities, direct leaves, empties and words. | Independent initialization, admissible decomposition, joint interface supply, closure and termination for every assigned original. | Separate component feasibility does not imply joint supply; reassess architecture. |
+-| Rigorous nongraceful original | Would resolve the alternate universal mission. | An exact lobster target and a justified exclusion of all ordinary labelings, independently checked. | Only a fixed port/cut/skeleton/alpha encoding fails, or computation remains incomplete. |
+-
+-Read the [pinned supplier inventory](D207_SUPPLIER_INVENTORY.md), [source register](../docs/SOURCES.md), [literature register](../docs/LOBSTER_LITERATURE_REGISTER.md), primary proofs and corrections at a major transition. This roadmap makes no fresh literature-priority claim and is not an exhaustive current literature review.
+-
+-## 6. Use and maintenance
+-
+-At each consequential closeout, update the affected authoritative ledger first, then this navigation view, following [the selection worksheet](../docs/RESEARCH_SELECTION.md) and [knowledge protocol](../docs/KNOWLEDGE_PROTOCOL.md). Record the exact accepted domain, the obligation discharged or bypassed, newly available downstream inputs, remaining restrictions, alternatives and the reason for one selected action. A later bypass does not rewrite an earlier incomplete experiment.
+-
+-Reassess before selecting a successor after a major theorem, at most three related tasks, repeated restricted failure, stalled coverage or missing supply. These triggers implement existing S04; they do not introduce a new governance threshold. Preserve S07's generalization bridge, remaining gap and exit criterion in every task.
+-
+-Once an ordinary domain is covered, a further task in it needs a distinct reusable interface or broader theorem purpose. Progress reports should name the infinite domain, restriction removed, reusable mechanism or important obstruction, while keeping finite verification and infrastructure work separate. No percentage-to-proof or number of remaining investigations can be justified from this map.
+-
+-### Sources and authority
+-
+-- [STATE](../STATE.md): current objective, scientific status and sole action.
+-- [FINDINGS](FINDINGS.md), [FAILED_HYPOTHESES](FAILED_HYPOTHESES.md), [PROOF_OBLIGATIONS](PROOF_OBLIGATIONS.md), [DECISIONS](DECISIONS.md): authoritative topic records.
+-- [AGENTS](../AGENTS.md), [context intake](../docs/CONTEXT_PROTOCOL.md), [repository continuity](../docs/REPOSITORY_CONTINUITY.md): repository execution and evidence rules.
+-- [Revision-2 baseline snapshot](../evidence/validation/LCL_ROADMAP_001/POLICY_BASELINE_REV2.md) and [Owner-supplied v25 snapshot](../evidence/validation/LCL_ROADMAP_001/PROJECT_INSTRUCTIONS_V25.md): exact sources used for this documentation task; copies do not change Project settings or repository reliability v17.
+-- [Implementation handoff](../handoffs/CODEX-20261130-lcl-roadmap-001.md): reviewed scope, validation and continuation boundary.
+-
+-### D280 accepted signed carry and direct-leaf bridge
+-
+-MT-03/04 gain exact carry and vacancy conditions under bounded signed correction. MT-06/07 gain a selected two-even return and explicit unbounded odd-fresh growth using genuine retained post-return skews. MT-09 gains ordinary all-zero and sole-positive coverage at registered branch counts and actual direct-leaf cap variants. The Director accepted the exact scopes. The remaining complement includes other mover/roster conditions, general mixed compatible kernels, arbitrary zero profiles, absent sections and other spine words. [D280 proof](D280_SIGNED_ROUNDING_TRANSPORT.md) · [Handoff](../handoffs/CODEX-20261130-d280-signed-rounding.md).
+-
+-### D281 accepted global sibling compression
+-
+-MT-03/04/08/09 gain exact rank-preserving leaf-block restoration at actual one/two representative groups with unchanged spine geometry and direct leaves. MT-11/12/13 gain conditional initialization, port balance and finite reconstruction. The singleton-star proof excludes the universal pure independent approach. Effective projected monoids, broader edge ordering and supplied compatible decompositions remain distinct. [D281 proof](D281_SIBLING_KERNEL_INFLATION.md) · [Handoff](../handoffs/CODEX-20261130-d281-sibling-inflation.md) · [Separate acceptance](../evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md).
+-
+-### D282 accepted weighted-block reconstruction
+-
+-MT-03/04/08/09 gain a finite affine representation per bounded split model and independent quota supply across the full 324 registered parity-compressed profiles, including genuine direct leaves and empty sections. MT-11/12/13 gain the constructive finite union and exact reconstruction there. The strengthened one-slot obstruction motivates adaptive split counts. Independent general structural templates, compatible composition and initialization/closure remain open. [Proof](D282_WEIGHTED_BLOCK_RECONSTRUCTION.md) · [Handoff](../handoffs/CODEX-20261130-d282-weighted-blocks.md).
+-
+-### D283 accepted affine structural extension
+-
+-MT-03/04 gain an exact affine attachment and old-gap test. MT-08/09/10 gain new actual structure with independent magnitudes, arbitrary finite direct-leaf or empty-section tails from extreme hosts and coupled genuine-center renewal. MT-11/12/13 gain the conditional composition, retraction and named recovery. General ports, independent arbitrary occupied sections and compatible decomposition/closure remain open. [Proof](D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](../handoffs/CODEX-20261201-d283-affine-attachments.md).
+-
+-### D284 accepted simultaneous bank compatibility
+-
+-MT-03/04/08/09/10 gain independent simultaneous bank selection and arbitrary-size constructive path and nested-star families. MT-11/12/13 gain a finite exact selector and actual reconstruction from compatible reduced cores. Adaptive P variants close the 44 D283 residual representatives, yielding the 546-chamber registered union. General residual choices, structural supply and decomposition/closure are still open. [Proof](D284_DORMANT_BANK_COMPATIBILITY.md) · [Handoff](../handoffs/CODEX-20261201-d284-dormant-banks.md).
+-
+-### D285 accepted structural repeatability
+-
+-MT-03/04/08/09/10/11/12/13 gain a finite certificate for arbitrary repetitions of independently compatible rooted packets, with independent growth and exact named reconstruction. Nine nonsingleton odd-pair types are supplied. The one-arm, singleton-core unit-pair and heterogeneous precedence obstructions separate the interface from ordinary coverage. The other 14 exhaustions are confined to the registered contexts, orders, splits and directions. General actual core supply, heterogeneous dictionaries, decomposition and initialization/closure remain open. [Proof](D285_STRUCTURAL_PACKET_REPEATABILITY.md) · [Handoff](../handoffs/CODEX-20261201-d285-structural-packets.md).
+-
+-The Director accepted these exact scopes. D286 tests spectrum certification without hereditary edge order. [Acceptance](../evidence/validation/D286_RANK_PROGRAMS/D285_ACCEPTANCE.md).
++| Direct ordinary, exact reduction or nonconstructive existence | Exact original representation and independently supplied ordinary domains. N240 gives a full-incidence counting language. [Inventory](D207_SUPPLIER_INVENTORY.md) · [Pinned N240](../references/upstream/mdl/N240_resource_algebra_counting.md). | Exact encodings and counts do not prove positivity; independently feasible resource projections can conflict. External results retain their graph hypotheses. | A direct proof can bypass port, ancestry and algorithm requirements. Exit at positivity or an exact theorem over every assigned original; reconsider if a new representation only restates existence. |
++| Physical reduction and recursive or packet reconstruction | D267 logs and odd/selected mixed operands, D289 actual smaller lobsters and split-index extraction, D290/D291 phase and lane tests and bounded supplied histories. [D267](D267_EVEN_RETURNING_PACKETS.md) · [D289](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [D291](D291_ADAPTIVE_PARITY_LANE_GAPS.md). | Requires independently compatible caps, cores, lanes or mates. D288's quotient-star and D292's fixed all-parent counterexamples exclude exact architectural claims. Ordinary smaller-tree existence does not supply a lift. [D288 acceptance](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md) · [D292 acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md). | Can reduce structure noncircularly. Exit with complete named lift of selected logs throughout the domain, or bypass a missing interface with an independent original supplier. |
++| Weighted blocks, packet dictionaries and structural languages | D281–D284 exact magnitude and attachment interfaces with registered supply; D285–D287 actual program certification, repetition and inclusion. [D281](D281_SIBLING_KERNEL_INFLATION.md) · [D284](D284_DORMANT_BANK_COMPATIBILITY.md) · [D287](D287_WHOLE_SPINE_RANK_GRAMMARS.md). | Pure singleton, one-slot and fixed homogeneous or literal program failures restrict exact menus. General independent program selection and mixed-word composition are open. | Could quantify over arbitrary spines. Exit with complete structural inclusion and compatible resources, or a precise projected residual and alternate supplied class. The finite certificate consumes a supplied program. |
++| Compact spectrum repair, auxiliary transfer or direct placement | D293 universal compact initializer; D302 independent L/S and exact T/R; D294 supplied-bank allocation; D301 exact residual paths. [D293](D293_COMPACT_EXACT_SPECTRUM.md) · [D294](D294_CORE_SPECTRUM_EXCHANGE.md) · [D301](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [D302 acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md). | Fixed core, fixed magnitude, fixed bands and frozen endpoint/within-block limits have distinct proofs. D302's bounded sampling leaves renewal open. D303 anchored exchange awaits Director review. | Can avoid prior bank ownership or intermediate gracefulness. Exit with a proved geometric selector and exact allocation or a terminating repair route. Direct supply can bypass a restricted start or history. |
++| Arithmetic layers, affine templates and reservoirs | Independent graceful/consistent bases under exact premises; D295/D296 finite quota languages; D297–D300 pair, reservoir, distributed and rounded capacities. [D295](D295_RESIDUE_LAYER_INFLATION.md) · [D296](D296_NONUNIFORM_AFFINE_STRIPS.md) · [D297–D300 capacity domains](#c-accepted-coverage-and-remaining-complement). | D295 excludes proper core-only progression on the four-multiple path core for quotas (Q−1,1), Q≥s. D296's two fixed shifted placements fail. Base geometry, compactness, height and actual capacity leave nondominant mixed quotas unresolved. | Controls independently varying magnitudes when bases fit. Exit with independent original-size supply on a quantified residual, proved union bypass or exact geometry/capacity limitation. |
++| Rigorous ordinary counterexample | Exact named target, unrestricted necessity argument and independent proof or qualified exhaustion. [M01–M05](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Failure ledger](FAILED_HYPOTHESES.md). | Restricted cuts, states, final alpha and capped cases cannot rule out all ordinary assignments. | A complete unrestricted exclusion resolves the alternate mission. If only the architecture fails, retain its scope and compare ordinary bypasses. |
+ 
+-### D286 accepted nonhereditary spectrum certification
++## F. Strategic priorities and research opportunities
+ 
+-MT-03/04/08/09/10/11/12/13 gain an exact finite test for actual arbitrary packet words and independent affine magnitudes without enforcing hereditary difference order. The supplied dictionaries cover unbounded count and stated independent magnitudes. The three registered fixed homogeneous singleton-core independent chambers are analytically excluded. Unrestricted adaptive programs, arbitrary core selection and actual spine decomposition remain open. [Proof](D286_NONHEREDITARY_RANK_PROGRAMS.md) · [Handoff](../handoffs/CODEX-20261201-d286-rank-programs.md).
++**Director status.** The last recorded completed selection chose D303's core-only exchange and joint reconstruction after the D302 limit. That campaign is closed with review pending. The qualitative comparisons below are Codex navigation for review, unordered and without a new adopted priority or task. [Director decision](DECISIONS.md#d302-director-acceptance-and-d303-intake) · [D302 acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
+ 
+-The Director accepted these exact scopes. D287 addresses variable-length actual spines and structural-language coverage. [Acceptance](../evidence/validation/D287_WHOLE_SPINE/D286_ACCEPTANCE.md).
++| Candidate obligation | Universal relevance and generalization leverage | Dependencies and tractability | Architectural freedom and information gain | Remaining gap and exit |
++|---|---|---|---|---|
++| Independent geometry and allocation · MT-03/04/11 | Addresses actual-size supply on arbitrary cores with independently varying quotas. | Exact residual and parity tests can guide symbolic or bounded Discovery; a geometric supplier must do more than produce a larger finite menu. | A necessary condition or exact joint supplier separates a real constraint from a failed placement rule. Alternative coordinates and direct existence remain open. | A scoped selector can leave wider quota or shape cases. Exit with quantified independent supply, an exact bypass or a useful scoped obstruction. D303 input may be used as accepted only after its review. |
++| Compatible reduction and numerical lift · MT-07/12/13 | A successful lift could apply retained structural reductions to many originals. | Independently compatible reduced operands, actual ports and inventory recovery are needed. Pose a numerical compatibility question on a lawful chosen log or state. | A failure identifies a particular missing compatibility condition and can justify changing the state or taking a direct ordinary route. | Other orientations and structural choices may remain. Exit with exact compatible coverage and termination, or a proved structural/numerical limitation. |
++| Coverage of arbitrary words and section choices · MT-08/09/10 | Addresses the structural complement left by closed magnitude registries. | Actual connector and projected inclusion tests can help once independent operands exist. Bounded Discovery is meaningful when the compatibility law is unknown. | Compare richer structures and representations without requiring a particular dictionary. A projected residual identifies missing programs rather than nongraceful originals. | A restricted grammar may leave magnitudes or joint structure. Exit at proved combined structural supply or explicit missing inputs with a defensible bypass. |
++| Ordinary bypass and independent positivity · MT-03/04/06/14 | Can close a quantified part of the true residual or avoid a recurrent architecture entirely. | Compare exact accepted domains before proposing sparse supply, capacity or a new existence argument. Counting and representation alone leave positivity open. | Allows nonconstructive proof and alternate reductions. Useful negative evidence identifies whether an intrinsic duty or a chosen state caused failure. | Exit with an exact ordinary contribution, exhaustive applicable reduction, or precisely unresolved complement and reason to pivot. Universal coverage and final audit remain separate. |
+ 
+-### D287 accepted variable-spine certification
++Use the [one worksheet](../docs/RESEARCH_SELECTION.md) to record the actual comparison when a decision is permissible. No scores or automatic succession.
+ 
+-MT-03/04/08/09/10/11/12/13 gain a finite certificate for supplied rank programs with actual connector edges, regular structural phases and independent magnitudes, and a projected inclusion test. Alternate initial B followed by arbitrary A is a supplied heterogeneous domain. The literal B fixed-class obstruction and the exact projected residual separate further supplier selection from verification. Universal decomposition, arbitrary mixed words and complete magnitude coverage remain open. [Proof](D287_WHOLE_SPINE_RANK_GRAMMARS.md) · [Handoff](../handoffs/CODEX-20261201-d287-whole-spine.md).
++<a id="4-the-critical-decision-after-a-result-is-solved"></a>
++## G. Research decision and outcome crosswalk
+ 
+-The Director accepted these exact scopes. D288 addresses actual smaller-tree reduction and independent free-mate reconstruction. [Acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md).
++Compare the **anticipated** contribution with the **actual reviewed** result. A result can supply an interface, diagnose a restriction or retain useful provisional evidence without adding ordinary coverage. Consult the [per-investigation links to decisions, proofs, dispositions and archived scope](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) for precise historic premises and outcomes. Record an anticipated effect as **not recorded** when the source lacks it.
+ 
+-### D288 accepted paired quotient reconstruction
+-
+-MT-03/04/07/08/09/10/11/12/13 gain an actual smaller-tree construction and exact joint supply criterion for recovering arbitrary available sibling resources. Odd dilation and genuine-only sweeps give infinite supplied domains. Hub-only even auxiliary stars have an exact constructive cycle criterion. The one-extra obstruction disproves universal auxiliary-caterpillar supply and separates compatible auxiliary selection from ordinary graceful labeling. General singleton supply, arbitrary auxiliary compatibility and universal original coverage remain open. [Proof](D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](../handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance](../evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
+-
+-### D289 accepted universal recursive contraction
+-
+-MT-03/04/07/08/09/10/11/12/13 gain unconditional smaller-lobster structural reduction and exact two-lane numerical reconstruction. An internal-sibling family separates split supply from every common quotient and full eligible release. Unit-arm hubs, even-direct spines, moving extremes and dilation give actual unbounded interfaces. Universal compatible supply remains the bottleneck. [Proof](D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](../handoffs/CODEX-20261201-d289-recursive-pairing.md) · [Acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
+-
+-### D290 accepted adaptive rooted phase compatibility
+-
+-MT-03/04/07/08/09/10/11/12/13 gain exact all-log structural phase selection and a direct caterpillar supplier at arbitrary direct-leaf counts. Forced parity components and their even-weight inventories define the remaining general numerical selection. The 186 positive order-7–10 lobster cases are complete at their bounded exact predicate. Universal compatible labeling and general numerical component synthesis remain open. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](../handoffs/CODEX-20261201-d290-adaptive-phase.md) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+-
+-### D291 accepted adaptive parity-lane gap reconstruction
+-
+-MT-03/04/07/08/09/10/11/12/13 gain exact numerical continuation and quantified actual pair histories on retained sweeps and fixed sign and extreme ports. The full D290 bounded registry has complete histories through 159 independent bypasses and 27 residual witnesses. The remaining uncertainty is the independently guaranteed simultaneous vacancy and actual parent sequence for universal reconstruction. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md) · [Acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+-
+-### D292 accepted exact independent-width criterion and structural obstruction
+-
+-MT-03/04/07/08/09/11/12/13 gain an exact parity-minimal structural reduction, conditional named all-width reconstruction and independently renewable caterpillar sweep interfaces. Even corona stars and odd subdivided stars exclude universal fixed all-parent renewal, despite complete seed histories. No universal magnitude closure follows. Remaining S07 work requires compatible supply on unbounded kernels under an alternative numerical interface. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md) · [Dispositions](../evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json) · [Handoff](../handoffs/CODEX-20261201-d292-width-renewal.md). [Acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).
+-
+-### D293 accepted compact full-spectrum initialization and bounded repair
+-
+-MT-03/04/07/08/09/10/11/12/13 gain a compact independent full-original exact-spectrum initializer on every lobster and exact reversible repair without parity lanes or an intermediate graceful subtree. Stars and double stars have complete compact-source repair, and the fixed-core and fixed-magnitude obstructions locate numerical restrictions that cannot be kept. Eight finite histories add exact witnesses at the new interface. The first case cap leaves one incomplete and six unvisited. The outstanding S07 step is independently guaranteed bounded repair or alternate numerical reconstruction on arbitrary original cores. [Proof](D293_COMPACT_EXACT_SPECTRUM.md) · [Handoff](../handoffs/CODEX-20261201-d293-compact-spectrum.md). [Acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
+-
+-### D294 accepted direct core-spectrum exchange
+-
+-MT-03/04/07/08/09/10/11/12/13 gain exact conditional direct reconstruction via adaptive high banks and low exchanges, without intermediate ancestry. Independent double-star and unit-corona supplies and last-bank extreme renewal give exact infinite domains. Coarse inventory, fixed endpoint and source-order exclusions delimit the architecture. One new source-compatible endpoint was audited. The capped dense predicate remains incomplete after primary exhaustion, and four exact predicates are unvisited. The S07 complement is joint placement and exchange supply for unbounded mixed-quota cores. [Proof](D294_CORE_SPECTRUM_EXCHANGE.md) · [Handoff](../handoffs/CODEX-20261201-d294-core-spectrum.md). [Acceptance](../evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
+-
+-### D295 accepted residue-layer magnitude reduction
+-
+-MT-03/04/07/08/09/10/11/12/13 gain exact scaled-base colored layer allocation and a finite magnitude test conditional on the independently graceful named base, with constructive double-star, uniform and reservoir domains. The unbounded path-core obstruction disproves universal dense core-only progression. Wider-base selection and alternate mixed-quota reconstruction remain the S07 complement. Discovery closed symbolically and all six registered targets remain unvisited. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Handoff](../handoffs/CODEX-20261201-d295-residue-layers.md). [Acceptance](../evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md).
+-
+-### D296 accepted finite-width affine quota languages
+-
+-MT-03/04/07/08/09/10/11/12/13 gain exact stable signed-fold allocation and effective fixed-template semilinearity. A nonuniform path family bypasses the D295 proper-progression restriction on its stated magnitude progression. Shifted midpoint reservoirs and independently repeatable maximum-host walks enlarge quantified domains. Both registered shifted pump predicates fail by a forced label collision. The S07 complement is independently available template selection on arbitrary cores and mixed quotas. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](../handoffs/CODEX-20261201-d296-affine-strips.md). [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+-
+-### D297 accepted root-consistent parity bases
+-
+-For MT-03/04/07/08/09/10/11/12/13, consistency initializes every actual parity base independently, with determinant-bounded integer labels. One sufficient selected root reserve permits all independently varied nonroot quotas under the explicit bound, including zero quotas and retained named odd leaves. The S07 bridge is equal-palette pair restoration on arbitrary physical cores. Every registered bounded base reached the optimum L=b. General linear compact supply remains open, and nondominant original quotas outside the proved supplier union still require an exact construction. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Audit](../evidence/validation/D297_CONSISTENT_BASES/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d297-consistent-bases.md).
+-
+-The Director accepted these scopes, including all five registered positives. D298 alone is forwarded to investigate two adjacent reservoirs and exact indexed packing. [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).
+-
+-### D298 accepted two-extreme shared-reservoir supply
+-
+-For MT-03/04/07/08/09/10/11/12/13, independently place any eligible actual adjacent reservoirs at the extreme consistent labels. Reconstruct the original with named paired packets whenever the scale, colored matching and actual residual quotas meet the proved joint bounds. The S07 bridge gives additive base overhead and quantitative shared reserve capacity at arbitrary actual core structure. The exact 3,617-profile result and its divisible-distance transfer supply their arithmetic domains. General mixed packing, compactness and uncovered actual quota and structural patterns remain open. [Proof](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Audit](../evidence/validation/D298_TWO_EXTREME_PACKING/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d298-two-extreme-packing.md).
+-
+-D299 alone is forwarded to test nonadjacent marked heights and distributed allocation. [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
+-
+-### D299 accepted nonadjacent marked heights
+-
+-MT-03/04/07/08/09/10/11/12/13 gain independently supplied determinant-bounded marks on arbitrary actual cores and exact distributed pair allocation with no adjacency requirement. The S07 bridge is a height threshold and paired capacity with actual even remainders, independently variable quotas and exact named restoration. The compact registry and symbolic subdomains give their exact supplied scopes. Universal half-height, compact supply and the sparse or dispersed quota complement remain open. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Audit](../evidence/validation/D299_MARKED_SUM_PAIRS/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d299-marked-sum-pairs.md).
+-
+-D300 is the sole forwarded task. It targets MT-04 with a fractional capacity and one extra layer on a supplied base. [D299 acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).
+-
+-### D300 accepted exact all-color rounding
+-
+-MT-04 gains a sharp one-layer rounding guarantee for arbitrary-color fractional endpoint capacity. MT-03/07/08–13 use the result through the exact named reconstruction at the actual capacity. It has no adjacency, marked-height or compactness requirement on the supplied consistent base. The S07 bridge ends at the stated fractional-capacity domain and prior supplier union. The unresolved original complement and universal questions are retained. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). [Proof](D300_RESERVED_LAYER.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+-
+-### D301 adaptive placement and resource paths, accepted symbolic scope
+-
+-MT-03/04 distinguish independently supplying core positions at the actual original size from colored reconstruction on a supplied placement. D301 keeps zero-quota core roots eligible and exposes exact forced-tail and missing high-weight failures. The frozen block-end grammar is obstructed on core A for both independent magnitudes. The broader original supplier and structural transition remain open, with all bounded outcomes provisional. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Development](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md) · [Handoff](../handoffs/CODEX-20261201-d301-residual-paths.md).
+-
+-Director accepted the exact symbolic scope and provisional custody. D302 is the Owner-forwarded transfer-renewal packet after acceptance verification. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).
+-
+-### D302 auxiliary sources and transfer renewal, accepted symbolic scope
+-
+-MT-03/04 gains an independently swept caterpillar source on each actual nonleaf core and a conditional exact transfer/isometry interface allowing intermediate coordinate collisions. The core-A S-only parity slice is quantitatively supplied by physical transfers. Two bounded A histories are provisional and nine registered goals are incomplete. No new ordinary domain is claimed. The structural and terminating reachability demands on arbitrary original quotas remain open for MT-07/08–13. [Proof](../evidence/validation/D302_TRANSFER_RENEWAL/SELECTION_AND_PROOFS.md) · [Symbolic Development](../evidence/validation/D302_TRANSFER_RENEWAL/DEVELOPMENT.md) · [Handoff](../handoffs/CODEX-20261202-d302-transfer-renewal.md).
+-
+-The Director accepted this exact mathematical scope and provisional custody, and selected D303 core-spectrum exchange for a specified finite campaign. [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
+-
+-### D303 anchored core-spectrum exchange, pending Director review
+-
+-MT-03/04 gains the actual cut-parity identity, two-weight abstract parity feasibility and exact simultaneous original reconstruction from a supplied placement. An independently reviewed two-cut S ownership swap supplies the positive odd-total core-A even-α slice with β≥3. Five provisional originals are diagnosed without D302 ancestry or fixed banks. MT-07/08–13 still need independent compatible geometry and quotas for arbitrary cores; neither finite coverage nor the parity screen settles that step. [Proofs](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/SELECTION_AND_PROOFS.md) · [Development](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/DEVELOPMENT.md) · [Handoff](../handoffs/CODEX-20261202-d303-core-spectrum-exchange.md).
++| Consequential change and MT target | Original question and accepted starting point → intended bridge | Actual result, remaining gap and exit |
++|---|---|---|
++| Registered supply and compatible kernels · MT-03/04/05/06/07 | Use the actual four-section geometry, independently supplied seeds and exact ports to cover independent magnitudes; use the reduced-height lift where compatible. | Odd R is closed. Dense and selected sparse or mixed supply and cap/return mechanisms apply on their exact premises. General compatible mixed kernels remain. Preserve old fixed-menu outcomes. [Coverage](#c-accepted-coverage-and-remaining-complement) · [D267 acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md) · [D272 acceptance](../evidence/validation/D273_SHARED_ROW_PARITY/D272_ACCEPTANCE.md). |
++| Structural expansion · MT-08/09/10/12/13 | On supplied blocks/packets, ask whether independent magnitudes and connectors survive additional structure. | D282/D284 closed exact registries. D285–D287 give repeatability and language mechanisms with exact restrictions. Exit from closed registries toward independent structural inputs or proved bypasses. [D284 acceptance](../evidence/validation/D285_STRUCTURAL_PACKETS/D284_ACCEPTANCE.md) · [D287 acceptance](../evidence/validation/D288_PAIRED_REDUCTION/D287_ACCEPTANCE.md). |
++| Contraction and numerical lift · MT-03/04/07/11/12/13 | Replace original-leaf pairing by actual recursive reduction, then test independent numerical returns. | D289 resolves actual smaller-lobster structure. D290/D291 supply exact tests and bounded histories; D292 refutes universal fixed renewal on its originals. Compatible lifts remain the duty. [D289 acceptance](../evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md) · [D292 acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md). |
++| Independent starts and actual capacities · MT-03/04/11 | Use an independently initialized exact-spectrum, consistent or affine base to supply complete original quotas. | General starts, restricted repairs and exact allocation theorems apply on their premises. Endpoint, progression and shifted-template exclusions delimit the recipes. Actual mixed original-size supply remains. [D293 acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md) · [D300 acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). |
++| D301 · MT-03/04 | At actual original size, compare quota-adaptive core proposals and joint residual paths. The held-out gate required a frozen nonlookup selector after Discovery. | Exact residual consumer and core-A selector obstruction accepted. All 24 Discovery certificates and six holdout outcomes keep provisional custody. Exit at the frozen challenge without retuning. The later within-block deduction retains its own scope. [Decision](DECISIONS.md#d301-staged-selection-and-stopped-after-the-frozen-challenge) · [Acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md). |
++| D302 · MT-03/04, conditional MT-07/08–13 | From independent auxiliary caterpillar sweeps, test actual target-quota reachability by transfer and renewal. A scoped history, precise restriction or bounded INCOMPLETE could diagnose availability. | L/S, T/R, P4 and odd-total A T-only symbolic scopes accepted. A14/A32 provisional, nine incomplete, no scientific R success. Exit at the bounded experiment; arbitrary reachability remains open. [Decision](DECISIONS.md#d302-director-acceptance-and-d303-intake) · [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md). |
++| D303 · MT-03/04, conditional MT-07/08–13 | From the established independent L/S construction, edit up to two actual core cuts and attempt exact original-size leaf allocation. A quantified supply or scoped obstruction could clarify geometry and quotas jointly; a cap would retain uncertainty. | Five provisional certificates, a separately reviewed odd-total core-A exchange and one fixed-only singleton repair. D303 closed its finite campaign with independent Director disposition pending. [Decision](DECISIONS.md#d303-finite-core-only-exchange-batch-and-closeout) · [Handoff](../handoffs/CODEX-20261202-d303-core-spectrum-exchange.md). |
++
++## H. Strategic reassessment
++
++**Latest documented completed Director selection.** D302's C01/S04 reviewed `33bd0cff433db4dc959c67e7c2786b84b9c2c20d` and was separately published at `ec1d015bf7e057b8072e4b52133ce6d60ac11ad5`. It accepted the scoped source and move mathematics and provisional custody, recognized the heuristic limit, and selected D303's original-size core exchange and exact simultaneous allocation. This separates independent geometry proposals from whole-auxiliary trajectories. The earlier detailed portfolio reassessment reviewed D301 at `65259603b77160bfb7a67d38cdcfbeb02c3805bf`. It compared repair, direct placement, ranked/affine templates, exact capacities and the relevant pinned portfolio. [D302 decision](DECISIONS.md#d302-director-acceptance-and-d303-intake) · [D301 portfolio](../evidence/validation/D302_TRANSFER_RENEWAL/director_package/D301_PORTFOLIO_REASSESSMENT.md) · [D303 comparison](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/SELECTION_AND_PROOFS.md).
++
++**Retained choices.** The frozen D301 block-end selector and its within-block variant are retired at their proved scopes. Enlarging or replaying D302's restricted traversal was not selected. Its independent starts and exact identities remain usable. D303 advanced the bounded direct discriminator; arbitrary-structure assembly, other placement rules and nonconstructive alternatives remain available for comparison. Joint geometric and quota supply remains unresolved.
++
++**Cadence and pending gate.** The related recorded progression is D301's Development, Discovery and frozen held-out/closeout progression, D302's Development/admission and Discovery/closeout, and D303's Development/admission and Discovery/closeout. The previous Director reviews are linked above and in §G. D303's independent C01/S04 remains pending. Count related tasks, branches and stages together under S04; renaming a route, moving through an internal stage or maintenance does not reset the count. Reassess before selection after a major theorem, at most three related tasks/branches/stages, repeated restricted failure, stalled coverage or missing supply. Read the full relevant portfolio at major transitions through the direct four-source gate. [S04 and E02](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Sole current action](../STATE.md).
++
++<a id="6-use-and-maintenance"></a>
++<a id="sources-and-authority"></a>
++## I. Historical progression and source ownership
++
++Retrieve chronology when needed. The [linked pre-maintenance roadmap](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md) preserves the historical claims, headings and policy distinctions with rebased navigation. The [relocation crosswalk](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) maps old headings and investigation records to their historical and current destinations. [Exact pre-edit bytes and identities](../evidence/validation/LCL_ROADMAP_002/SOURCE_CHECKPOINT.json) remain separate. A later bypass leaves the earlier incomplete evidence and actual restrictions in place.
++
++Use [STATE](../STATE.md) for the one live action, [FINDINGS](FINDINGS.md) for dispositions, [FAILED_HYPOTHESES](FAILED_HYPOTHESES.md) for limiting claims, [PROOF_OBLIGATIONS](PROOF_OBLIGATIONS.md) for duties and [DECISIONS](DECISIONS.md) for rationale and authority. Update affected authoritative records before this navigation view. Reconcile primary premises and later dispositions at each real decision. [Context](../docs/CONTEXT_PROTOCOL.md) · [Knowledge protocol](../docs/KNOWLEDGE_PROTOCOL.md) · [Continuity](../docs/REPOSITORY_CONTINUITY.md) · [Historical LCL-ROADMAP-001 handoff](../handoffs/CODEX-20261130-lcl-roadmap-001.md).
++
++<details>
++<summary>Legacy investigation anchors</summary>
++
++- <a id="d280-accepted-signed-carry-and-direct-leaf-bridge"></a>[D280 accepted signed carry and direct-leaf bridge](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d280-accepted-signed-carry-and-direct-leaf-bridge)
++- <a id="d281-accepted-global-sibling-compression"></a>[D281 accepted global sibling compression](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d281-accepted-global-sibling-compression)
++- <a id="d282-accepted-weighted-block-reconstruction"></a>[D282 accepted weighted-block reconstruction](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d282-accepted-weighted-block-reconstruction)
++- <a id="d283-accepted-affine-structural-extension"></a>[D283 accepted affine structural extension](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d283-accepted-affine-structural-extension)
++- <a id="d284-accepted-simultaneous-bank-compatibility"></a>[D284 accepted simultaneous bank compatibility](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d284-accepted-simultaneous-bank-compatibility)
++- <a id="d285-accepted-structural-repeatability"></a>[D285 accepted structural repeatability](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d285-accepted-structural-repeatability)
++- <a id="d286-accepted-nonhereditary-spectrum-certification"></a>[D286 accepted nonhereditary spectrum certification](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d286-accepted-nonhereditary-spectrum-certification)
++- <a id="d287-accepted-variable-spine-certification"></a>[D287 accepted variable-spine certification](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d287-accepted-variable-spine-certification)
++- <a id="d288-accepted-paired-quotient-reconstruction"></a>[D288 accepted paired quotient reconstruction](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d288-accepted-paired-quotient-reconstruction)
++- <a id="d289-accepted-universal-recursive-contraction"></a>[D289 accepted universal recursive contraction](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d289-accepted-universal-recursive-contraction)
++- <a id="d290-accepted-adaptive-rooted-phase-compatibility"></a>[D290 accepted adaptive rooted phase compatibility](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d290-accepted-adaptive-rooted-phase-compatibility)
++- <a id="d291-accepted-adaptive-parity-lane-gap-reconstruction"></a>[D291 accepted adaptive parity-lane gap reconstruction](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d291-accepted-adaptive-parity-lane-gap-reconstruction)
++- <a id="d292-accepted-exact-independent-width-criterion-and-structural-obstruction"></a>[D292 accepted exact independent-width criterion and structural obstruction](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d292-accepted-exact-independent-width-criterion-and-structural-obstruction)
++- <a id="d293-accepted-compact-full-spectrum-initialization-and-bounded-repair"></a>[D293 accepted compact full-spectrum initialization and bounded repair](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d293-accepted-compact-full-spectrum-initialization-and-bounded-repair)
++- <a id="d294-accepted-direct-core-spectrum-exchange"></a>[D294 accepted direct core-spectrum exchange](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d294-accepted-direct-core-spectrum-exchange)
++- <a id="d295-accepted-residue-layer-magnitude-reduction"></a>[D295 accepted residue-layer magnitude reduction](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d295-accepted-residue-layer-magnitude-reduction)
++- <a id="d296-accepted-finite-width-affine-quota-languages"></a>[D296 accepted finite-width affine quota languages](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d296-accepted-finite-width-affine-quota-languages)
++- <a id="d297-accepted-root-consistent-parity-bases"></a>[D297 accepted root-consistent parity bases](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d297-accepted-root-consistent-parity-bases)
++- <a id="d298-accepted-two-extreme-shared-reservoir-supply"></a>[D298 accepted two-extreme shared-reservoir supply](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d298-accepted-two-extreme-shared-reservoir-supply)
++- <a id="d299-accepted-nonadjacent-marked-heights"></a>[D299 accepted nonadjacent marked heights](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d299-accepted-nonadjacent-marked-heights)
++- <a id="d300-accepted-exact-all-color-rounding"></a>[D300 accepted exact all-color rounding](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d300-accepted-exact-all-color-rounding)
++- <a id="d301-adaptive-placement-and-resource-paths-accepted-symbolic-scope"></a>[D301 adaptive placement and resource paths, accepted symbolic scope](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d301-adaptive-placement-and-resource-paths-accepted-symbolic-scope)
++- <a id="d302-auxiliary-sources-and-transfer-renewal-accepted-symbolic-scope"></a>[D302 auxiliary sources and transfer renewal, accepted symbolic scope](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d302-auxiliary-sources-and-transfer-renewal-accepted-symbolic-scope)
++- <a id="d303-anchored-core-spectrum-exchange-pending-director-review"></a>[D303 anchored core-spectrum exchange, pending Director review](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d303-anchored-core-spectrum-exchange-pending-director-review)
++
++</details>
+diff --git a/research/PROOF_OBLIGATIONS.md b/research/PROOF_OBLIGATIONS.md
+index 022bfd9..d10aa30 100644
+--- a/research/PROOF_OBLIGATIONS.md
++++ b/research/PROOF_OBLIGATIONS.md
+@@ -2,6 +2,10 @@
+ 
+ This file defines the mathematical duties behind [RESEARCH_PLAN.md](../docs/RESEARCH_PLAN.md). It preserves the independently recalculated baseline corollary and path-consumer argument, and specifies the obligations for a future broader supplier. It does not replace the project's authoritative theorem or finding status records. Source IDs refer to [SOURCES.md](../docs/SOURCES.md).
+ 
++For the stable MT-01–15 navigation, use the [current roadmap position](MASTER_THEOREM_ROADMAP.md#b-current-mathematical-position), [ordinary coverage and remaining complement](MASTER_THEOREM_ROADMAP.md#c-accepted-coverage-and-remaining-complement) and [route-dependent conditions](MASTER_THEOREM_ROADMAP.md#d-dependencies-and-bottlenecks). The roadmap consolidates these duties and their primary references. Each original obligation and disposition below retains its scope.
++
++For [D267's compatible mixed kernels](#d267-compatible-mixed-parity-kernels-at-heights-1013), the later [Director acceptance](../evidence/validation/D268_PARITY_SKELETON/D267_ACCEPTANCE.md) controls the adaptive even-packet scope despite the historical pending phrase in the original text. The compatible mixed-kernel duty remains open.
++
+ ## 1. Quantified supplier target
+ 
+ Specify a nonempty infinite set
