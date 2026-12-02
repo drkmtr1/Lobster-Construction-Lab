@@ -4889,7 +4889,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D298 two-extreme consistent bases and colored distance packing
 
-**Independently reviewed, pending Director disposition.** On any actual parity base with eligible adjacent hosts, branch scaling and exact determinants supply the chosen root at zero and its actual neighbor at the maximum L, with `L≤floor(sqrt(5^b))`. Equal-palette packets restore actual nonreservoir pairs through either reservoir. Exact tail, complement and quota tests, and shortest-mode or selected-mode matching reserves, supply the stated all-core capacity domain without one majority-quota host. All 3,617 short-distance profiles at the five registered lengths have literal certificates. Smaller counts at those lengths and the stated divisible-distance rescalings are also supplied. The unrestricted mixed-distance theorem and general compact bound remain open. [Proof](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Dispositions](../evidence/validation/D298_TWO_EXTREME_PACKING/science-release-001/science-001/DISPOSITIONS.json).
+**Director accepted at exact scope.** On any actual parity base with eligible adjacent hosts, branch scaling and exact determinants supply the chosen root at zero and its actual neighbor at the maximum L, with `L≤floor(sqrt(5^b))`. Equal-palette packets restore actual nonreservoir pairs through either reservoir. Exact tail, complement and quota tests, and shortest-mode or selected-mode matching reserves, supply the stated all-core capacity domain without one majority-quota host. All 3,617 short-distance profiles at the five registered lengths have literal certificates. Smaller counts at those lengths and the stated divisible-distance rescalings are also supplied. The unrestricted mixed-distance theorem and general compact bound remain open. [Proof](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Dispositions](../evidence/validation/D298_TWO_EXTREME_PACKING/science-release-001/science-001/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
 
 ```lcl-capability
 {
@@ -4897,7 +4897,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D298-TWO-EXTREME-CONSISTENT-PACKING",
   "investigations":["D298"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"Two-extreme consistent bases and exact shared-reservoir reconstruction",
   "aliases":["adjacent reservoirs","complement-pair packets","colored distance matching","paired-column capacity"],
   "mechanism":"Order actual independent consistent branches to prescribe both extremes, then allocate disjoint ROOT and MAX packets using exact distance-path reserves.",
@@ -4911,7 +4911,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES"],
   "compatibility":[],
   "primary":["research/D298_TWO_EXTREME_CONSISTENT_PACKING.md::## 1. Independent adjacent-extreme supply","research/D298_TWO_EXTREME_CONSISTENT_PACKING.md::## 2. Exact shared reservoirs","research/D298_TWO_EXTREME_CONSISTENT_PACKING.md::## 3. Quantified packing and quota supply","research/D298_TWO_EXTREME_CONSISTENT_PACKING.md::## 5. Named controls and exact bounded result"],
-  "disposition":["research/FINDINGS.md::## D298 two-extreme consistent bases and colored distance packing","evidence/validation/D298_TWO_EXTREME_PACKING/science-release-001/science-001/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D298 two-extreme consistent bases and colored distance packing","evidence/validation/D298_TWO_EXTREME_PACKING/science-release-001/science-001/DISPOSITIONS.json","evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d298-two-extreme-packing.md","evidence/validation/D298_TWO_EXTREME_PACKING/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[]
 }

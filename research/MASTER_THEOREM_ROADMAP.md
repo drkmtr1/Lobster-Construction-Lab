@@ -234,6 +234,8 @@ For MT-03/04/07/08/09/10/11/12/13, consistency initializes every actual parity b
 
 The Director accepted these scopes, including all five registered positives. D298 alone is forwarded to investigate two adjacent reservoirs and exact indexed packing. [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).
 
-### D298 two-extreme shared-reservoir supply pending Director disposition
+### D298 accepted two-extreme shared-reservoir supply
 
 For MT-03/04/07/08/09/10/11/12/13, independently place any eligible actual adjacent reservoirs at the extreme consistent labels. Reconstruct the original with named paired packets whenever the scale, colored matching and actual residual quotas meet the proved joint bounds. The S07 bridge gives additive base overhead and quantitative shared reserve capacity at arbitrary actual core structure. The exact 3,617-profile result and its divisible-distance transfer supply their arithmetic domains. General mixed packing, compactness and uncovered actual quota and structural patterns remain open. [Proof](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Audit](../evidence/validation/D298_TWO_EXTREME_PACKING/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d298-two-extreme-packing.md).
+
+D299 alone is forwarded to test nonadjacent marked heights and distributed allocation. [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).

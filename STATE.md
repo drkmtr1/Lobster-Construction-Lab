@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Independent Director C01/S04 review of D298.
+**Current objective:** D299 nonadjacent consistent heights and distributed sum-pair allocation.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D298.** The two-extreme base, named packet restoration and sufficient shared-reservoir theorems passed separate review. All 3,617 registered arithmetic profiles were certified and the fixed original/reversal audits passed. The unrestricted mixed-distance conjecture, D297 compactness and the uncovered original quota and structural complement remain open. D297 acceptance was separately published at `5327b1b707d697c3cd8d260405e6f0eddfd2b415`. [D298 proof](research/D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Handoff](handoffs/CODEX-20261201-d298-two-extreme-packing.md) · [D297 acceptance](evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).
+**D299 nonadjacent consistent heights and distributed sum-pair allocation.** D298 is Director-accepted at `7f78626394e65759433246b78f3759cac6c65e39` at its exact proved and bounded scopes. D297 compactness and D298's unrestricted packing conjecture remain open. D299 alone is authorized. [D298 acceptance](evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
