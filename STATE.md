@@ -2,13 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D309 symbolic Development closed, awaiting independent Director C01/S04 review.
+**Current objective:** D310 core-edge contraction and adaptive split lift, the sole authorized task after separate D309 acceptance readback.
 
 ## Checkpoints and authority
 
-- **Pending D309 closeout:** The all-support finite magnitude reduction at fixed core size uses named common-center exchanges and the retained P3 ordinary bypass. The new by-hand Y4-y-base witness is separate from historical Y4 INCOMPLETE. D308 acceptance was separately published at 1019c541c830db2534ddfe26517920cb063823a0 before D309 research. [D309 proofs](evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Closeout](evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d309-common-center-exchange.md).
+- **Latest Director acceptance:** [D309 acceptance](evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md). The all-support finite magnitude reduction at fixed core size uses named common-center exchanges and the retained P3 ordinary bypass. The new by-hand Y4-y-base witness is separate from historical Y4 INCOMPLETE. D308 acceptance was separately published at 1019c541c830db2534ddfe26517920cb063823a0 before D309 research. [D309 proofs](evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Closeout](evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d309-common-center-exchange.md).
 
-- **Latest Director acceptance:** D308 independent missing-maximum, distant bridge, fixed quotas, unchanged bound and exact common-center reduction accepted. [Acceptance](evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md). Y1 provisional literal, Y2/Y3 provisional formal-only and Y4 INCOMPLETE at the shared row cap. [Closeout](evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md).
+- **Earlier Director acceptance:** D308 independent missing-maximum, distant bridge, fixed quotas, unchanged bound and exact common-center reduction accepted. [Acceptance](evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md). Y1 provisional literal, Y2/Y3 provisional formal-only and Y4 INCOMPLETE at the shared row cap. [Closeout](evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md).
 
 - **Earlier accepted science:** D307 at a582041fbcdc2c4249e92f3c166d730c6fa54e21 was Director-accepted at exact scope in separate checkpoint 2f5616bbda32cdbdb31d62a0f4cd31f61a21e631. [D307 acceptance](evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/D307_ACCEPTANCE.md). Four X bases remain PROVISIONAL. No repairs, caps, scientific rerun or Certification. [Closeout](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d307-structural-affine-realizability.md).
 
@@ -35,4 +35,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D309.**
+**After separate acceptance readback, execute only the [gated D310 packet](evidence/validation/D310_CORE_EDGE_SPLIT/DECISION.md).**

@@ -1,0 +1,11 @@
+# D309 Director acceptance and D310 intake
+
+The Director ACCEPTS D309 at `92b46d169078353efafcd4aaffeba60fd3fa75ad`, directly above the published D308 acceptance `1019c541c830db2534ddfe26517920cb063823a0`, at the following exact scopes.
+
+- Independent named common-center exchanges, including the degree-four double-barrier and degree-two odd-child refinements, with the D307 determinant width bound and unchanged D306 selected-growth threshold. The P3 mixed-band obstruction and its independent ordinary caterpillar bypass both persist.
+- All-support finite magnitude reduction. For each fixed actual nonleaf-core size s, any original with max(q)≥L_(s+1) is graceful. The finite residual at each s, unbounded core size and the ordinary complement of the full accepted supplier union remain.
+- The independent symbolic Y4-y-base original and frozen reversal at m=1024, width 27, pure seam 108 and threshold (0,1193,1,1,1,1,1) in actual x,y,z,a,b,c,d order. The original D308 Y4 execution remains INCOMPLETE at its exact shared-row cap, with the interrupted system and 867,924 unvisited types preserved. Y1 remains PROVISIONAL literal and Y2/Y3 PROVISIONAL formal-only. Preserve all earlier dispositions.
+
+D310 intake directly retrieved the four E02 files from GitHub and matched their blobs to the verified live main and local checkpoint. The sole worktree was clean. A local process inspection showed no matching concurrent writer/research process, and both historical run locks permitted an exclusive read. The 8/65/66/90 D309/D308/D307/D306 artifact counts, raw SHA-256, lengths and Git blobs match, as do eight protected blobs. Baseline tag object fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d and peel 36ea1603602491bf3c1c5b81ed4c23aaa2210e70 match local and remote. Read-only upstream heads match 858a8c1fcfda87ba40bb1adee498a6131504a803 and e48b94eec4091b4fe189e325cab2eda464409943. Preserve the malformed local capture ref.
+
+C02 KEEP operative revision 4 and repository v35. External settings remain Owner-controlled. Owner-forwarded D310 alone may proceed, after separate acceptance publication and readback, under the issued two-stage gates and limits. [D309 proof](../D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [D309 closeout](../D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md) · [D310 decision](DECISION.md).

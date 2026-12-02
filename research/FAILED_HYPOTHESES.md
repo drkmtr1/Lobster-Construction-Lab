@@ -1805,3 +1805,5 @@ The Director accepted the exact common-center reduction and preserved the interr
 ## D309 exact exchange limits and bypasses
 
 The first four-neighbor seed using an ordinary E witness at d cannot cover the degree-four case with two leaf growers and two inactive even-degree nonleaf neighbors. The extra reserved child and second grow-host pendant exchange supplies that case symbolically. In the original degree-two seed w1=a,w2=2a, an odd ordinary count at w2 forces a repeated a under the last-half rule. The extra-child seed replaces those low roots by distinct dyadic classes and closes the palette. Neither limitation excludes the original. D307's all-parity endpoint-only P3 mixed-band seam obstruction survives with the independent ordinary sweep. No computational negative or changed historical Y4 disposition. [D309 proof](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md).
+
+Director acceptance retains the original seed limits, the P3 architecture exclusion, its ordinary bypass and the historical Y4 INCOMPLETE. [D309 acceptance](../evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md).

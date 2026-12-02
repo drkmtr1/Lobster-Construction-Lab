@@ -5220,7 +5220,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D309 common-center exchanges and all-support finite magnitude reduction
 
-**Symbolic Development, pending independent Director C01/S04 disposition.** Exact named common-center exchanges supply independently selected growth on every such face other than the accepted P3 architectural exclusion, which has the independent ordinary D290 sweep. The degree-four double-barrier and degree-two odd-child extensions close the gaps in the initial seeds without increasing retained quotas or the uniform D306 bound. Combined with D306–D308, every original with fixed core size s and any quota ≥L_(s+1) has ordinary supply, for every support. The finite-at-each-s residual, unbounded core size and the ordinary complement of the accepted supplier union remain. D309 also derives a separate by-hand witness for Y4-y-base and its frozen reversal and exact selected growth interface at width 27. D308 Y4 remains historically INCOMPLETE. [Proofs](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Literal Y4](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md).
+**Director-accepted at exact symbolic scope.** Exact named common-center exchanges supply independently selected growth on every such face other than the accepted P3 architectural exclusion, which has the independent ordinary D290 sweep. The degree-four double-barrier and degree-two odd-child extensions close the gaps in the initial seeds without increasing retained quotas or the uniform D306 bound. Combined with D306–D308, every original with fixed core size s and any quota ≥L_(s+1) has ordinary supply, for every support. The finite-at-each-s residual, unbounded core size and the ordinary complement of the accepted supplier union remain. D309 also derives a separate by-hand witness for Y4-y-base and its frozen reversal and exact selected growth interface at width 27. D308 Y4 remains historically INCOMPLETE. [Proofs](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Literal Y4](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md).
 
 ```lcl-capability
 {
@@ -5228,7 +5228,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D309-COMMON-CENTER-MAGNITUDE",
   "investigations":["D309"],
   "kind":"standalone-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"Common-center exchanges and all-support finite magnitude reduction",
   "aliases":["four-neighbor exchange","degree-two center exchange","common center fixed quota","all-support magnitude reduction"],
   "mechanism":"Exact named seed ownership and paired-child completion produce pure zero seams for selected growth; a D290 ordinary bypass handles the P3 seam exception.",
@@ -5242,7 +5242,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D304-FOLDED-COLUMN-GROWTH","K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY","K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION","K-D307-BARRIER-AFFINE-SEAM","K-D308-NONLOCAL-SUBTREE-BRIDGE"],
   "compatibility":[],
   "primary":["evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md","evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md"],
-  "disposition":["research/FINDINGS.md::## D309 common-center exchanges and all-support finite magnitude reduction","evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D309 common-center exchanges and all-support finite magnitude reduction","evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md","evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md","handoffs/CODEX-20261202-d309-common-center-exchange.md"],
   "supersedes":[]
 }
