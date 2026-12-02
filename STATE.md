@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** Preserve the D303 core-spectrum exchange closeout for independent Director review.
+**Current objective:** D304 folded-column insertion and independent multi-quota growth.
 
 ## Checkpoints and authority
 
@@ -91,4 +91,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D303.** The bounded campaign closed with five provisional original certificates, one independently reviewed quantified core-A exchange theorem, one fixed singleton repair and zero scientific reruns or Certification. D302's exact symbolic acceptance and provisional custody were published separately at `ec1d015bf7e057b8072e4b52133ce6d60ac11ad5`. Its nine INCOMPLETE outcomes remain historical. [D303 handoff](handoffs/CODEX-20261202-d303-core-spectrum-exchange.md) · [D303 closeout](evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).
+**D304 only.** After separate publication and verification of D303's Director acceptance, independently challenge the folded-column growth proof and complete fixed D.1 admission before any of the four registered searches. D303's accepted symbolic scopes and fixed repair retain their exact boundaries, all five certificates remain PROVISIONAL, and D302's nine INCOMPLETE dispositions are unchanged. [Director acceptance](evidence/validation/D304_FOLDED_COLUMN_GROWTH/D303_ACCEPTANCE.md) · [D303 handoff](handoffs/CODEX-20261202-d303-core-spectrum-exchange.md).

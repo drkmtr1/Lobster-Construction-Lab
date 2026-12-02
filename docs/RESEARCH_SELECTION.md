@@ -51,7 +51,7 @@ Use one record in existing decision or packet materials, with source links. Reco
 
 The [linked intake worksheet](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md) preserves the D272 worked example and subsequent closeout examples in their original historical context. The [relocation crosswalk](../evidence/validation/LCL_ROADMAP_002/RELOCATION.md) links those scopes and later dispositions. Preserve the distinction between conditionally enabled research, an actual executed result and a Director-accepted theorem.
 
-At this maintenance checkpoint D303 is closed pending independent Director C01/S04. The five audited certificates keep provisional status, and D302's exact symbolic acceptance and earlier incomplete results are unchanged. The roadmap comparison selects no further research. The maintenance changed documentation and navigation without any mathematical outcome or governance change. [Live STATE](../STATE.md) · [D303 handoff](../handoffs/CODEX-20261202-d303-core-spectrum-exchange.md).
+The historical examples retain the originally recorded states. The Director has since accepted D303 at exact symbolic and fixed-repair scope, keeping all five certificates provisional. D304 alone is the Owner-forwarded Development/Discovery campaign after separate verification, with accepted inputs, actual gated stages and the independent review requirements in force. [Live STATE](../STATE.md) · [D303 acceptance](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/D303_ACCEPTANCE.md).
 
 <details>
 <summary>Legacy investigation anchors</summary>

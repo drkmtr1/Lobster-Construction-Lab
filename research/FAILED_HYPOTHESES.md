@@ -1767,6 +1767,8 @@ The all-high L seed has no first T move for any actual supplied core because all
 
 The Director accepted these scoped barriers and the provisional custody. One L expansion per case was a heuristic limitation. [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
 
-## D303 fixed-spectrum and fixed-coordinate parity barriers, pending Director review
+## D303 fixed-spectrum and fixed-coordinate parity barriers, accepted at exact symbolic scope
 
 At odd m a given assignment of actual core-edge magnitudes fixes the marked sum regardless of signs and rooting. For canonical S on core A, even α with odd total precludes all exact completions at those coordinates and every realization retaining the same actual core-weight ownership. The explicit two-cut swap supplies a different placement for its β≥3 even-α slice. Swapped coordinates exclude odd α by their own parity. The P3 fixed control passes parity but fails the forced high tail, and provisional E's unchanged S passes coarse screens but fails the exact allocation. Thus parity correction alone supplies neither actual geometry nor a quota completion. No certified computational negative or ordinary exclusion was released. [Cut scope](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/SELECTION_AND_PROOFS.md) · [Exchanged placement](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/DEVELOPMENT.md).
+
+The Director accepted the exact symbolic scope and provisional custody. The narrower D302 historical incomplete predicates retain their scope. [Acceptance](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/D303_ACCEPTANCE.md).
