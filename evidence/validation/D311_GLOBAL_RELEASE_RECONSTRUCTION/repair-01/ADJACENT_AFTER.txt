@@ -1,0 +1,16 @@
+exit=1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys,os; sys.path.insert(0,os.getcwd()); from types import SimpleNamespace as NS; from research.d311_global_release.regression import outside_rows; print(outside_rows(NS(tick=lambda _: None,meter=NS(named=0)),3))
+                                                                                                                                                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\regression.py", line 16, in outside_rows
+    return oracle.audit_witness(row,stream,item,receipt,budget)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\oracle.py", line 67, in audit_witness
+    require(host==witness["core"] and [label[u],label[v]]==list(witness["pair"]) and
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            all(host[h]==f[h]+(f[h]>=p) for h in host if h not in (u,v)),"audit prescribed geometry")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\oracle.py", line 51, in require
+    raise ValueError(msg)
+ValueError: audit prescribed geometry

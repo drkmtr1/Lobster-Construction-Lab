@@ -1,0 +1,17 @@
+# Continuity handoff — D311 global release and endpoint reconstruction
+
+December 2, 2026, Pacific/Honolulu. Development and one bounded Discovery tranche with identity-bound recovery. [Lobster-Construction-Lab main](https://github.com/drkmtr1/Lobster-Construction-Lab). Parent 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef is the separately published exact D310 acceptance directly above 3d22a7cf6b2aedb7588c9c4fcb45af90cf93d1f8. Locate this handoff's containing commit and read back live main. C02 KEEP revision 4/v35. External Project settings remain Owner-controlled. [Acceptance](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md).
+
+## Reviewed scope and unresolved compatibility
+
+The independent proof gives the exact global split projection, parity and unaffected-core gap screens, endpoint defect bound and colored alternating decomposition. Literal terminal-port relays and an independently supplied root-zero reservoir give exact conditional lift and output renewal on their stated capacities. An independently graceful fixed path quotient can fail all global gaps on one actual edge, and a different fixed path split requires an interior gap. The ordinary residual is still outside the exact accepted supplier union. Arbitrary branch-compatible projection or controlled exchange selection/return remains open. [Decision](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md) · [Proof](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md).
+
+Discovery completed exact paired checks on all 72 preserved operands, generating zero quotient candidates. Global release rescued 21 of 36 prior local failures, 15 remain provisional joint failures, and 12 of all 57 liftable operands require an interior gap. The matched independent audit verifies old force releases, blocked outside rows, exact revised minima and 86 endpoint decompositions. Prior statuses and all 19 archived contrast aliases retain their exact scope. D310's two capped streams and D308 Y4 are still INCOMPLETE. [Interpretation](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md) · [Per-input summary](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/AUDIT_SUMMARY.json).
+
+## Recovery, archive and publication
+
+Both independent admission reviews are retained. Repair 1 corrected two shadowed audit binders in fixed admission. Repair 2 corrected the atomic admission publication before the exact continuation. After sealing three audited input dispositions and failing the fourth launch before its computation gate, the controller preserved the three completed inputs, continued 68 unstarted inputs and spent the sole qualifying invalidation rerun on that one failed fourth key. No audited completion replayed. All Jobs drained, all final predicates completed without a science resource cap, and computation remains PROVISIONAL. No Certification. Archive bytes, protected refs, navigation and actual resource summaries are linked. [Final review](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/FINAL_REVIEWS.md) · [Accounting](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/ACCOUNTING.md) · [Manifest](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/MANIFEST.json) · [Custody](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/NAVIGATION_AND_CUSTODY.md) · [STATE](../STATE.md).
+
+## One next action
+
+Independent Director C01/S04 review of D311.

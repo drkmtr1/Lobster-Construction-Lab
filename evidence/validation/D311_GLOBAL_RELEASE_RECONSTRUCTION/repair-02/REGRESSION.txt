@@ -1,0 +1,10 @@
+exit=1
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\admission.py", line 61, in controls
+    publish(final,{"value":17},observed)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\admission.py", line 11, in publish
+    link(pending,destination)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'evidence\\validation\\D311_GLOBAL_RELEASE_RECONSTRUCTION\\repair-02\\illustration\\admission.json.pending' -> 'evidence\\validation\\D311_GLOBAL_RELEASE_RECONSTRUCTION\\repair-02\\illustration\\admission.json'

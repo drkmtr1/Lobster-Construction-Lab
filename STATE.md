@@ -2,9 +2,11 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D311 global release and bounded-defect core reconstruction, the sole authorized task after separate D310 acceptance readback.
+**Current objective:** D311 Development and the bounded Discovery tranche closed, awaiting independent Director C01/S04 review.
 
 ## Checkpoints and authority
+
+- **Pending D311 closeout:** Reviewed global projected release, endpoint defect and scoped terminal renewal. All 72 provisional operands completed. Of 36 prior local failures, 21 lift globally and 15 retain joint failures despite admissible core geometry. Twelve globally liftable cases need interior gaps. Two scoped repairs consumed, with one exact pre-computation invalidation rerun and no replay of earlier audited successes. D310 acceptance was published first at 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef. [Proof](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Closeout](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d311-global-release.md).
 
 - **Latest Director acceptance:** [D310 acceptance](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md). Reviewed strict core-edge contraction and exact conditional split. Thirty-six actual edges give both a positive and a complete local failure in Discovery, with 19 contrasts and two C4-2 INCOMPLETE streams. Results remain provisional. Separate D309 acceptance 2587154287c81bf55a3f11a260e8dd7f8b9eb453 was published and verified first. [D310 proofs](evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Closeout](evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d310-core-edge-split.md).
 
@@ -37,4 +39,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After separate acceptance readback, execute only the [gated D311 packet](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md).**
+**Independent Director C01/S04 review of D311.**

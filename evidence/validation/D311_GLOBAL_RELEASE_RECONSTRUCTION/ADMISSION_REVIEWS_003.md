@@ -1,0 +1,13 @@
+# D311 corrected continuation admission
+
+## Mathematical scope — continuing PASS
+
+The separate D311 mathematical review passed the actual proof F85FA3DE8B2204EB571B947E128DEB18CF407AC9BFC67A466BA9E522A25F6987, exact primary and oracle geometry, retention, matching and disjoint fixed controls. Repair 1 restored the exact reviewed audit meanings. Repair 2 changes only atomic admission and immutable continuation routing plus its fixed control. The exact mathematical operand and proof remain unchanged. [Original reviews](ADMISSION_REVIEWS.md) · [Repair 1](repair-01/REVIEW_AND_DISPOSITION.md) · [Repair 2 independent scope](repair-02/REVIEW_AND_DISPOSITION.md).
+
+## Implementation readiness — PASS for exact 003
+
+Independent read-only reviewer /root/d311_readiness checked 47 repository sources and 99 runtime files, 9,351,072 bytes, the bound recovery plan, exact old disposition and all 72 frozen original/ordinal identities. 003 fixed original/config bytes equal 001 and 002. Three exact inner archive chains and their raw hashes verified. All 21 matched fixed groups passed including the deterministic direct-visibility race reproducer, nonreplacing native closed-file publication (value 17 stays when replacement 19 is attempted), both prior binder regressions, wrong target, literal P6 exact outside minimum one, parallel cycles and capped minimum controls. Stale refused and native interrupted branch remained unpromoted. Prepare/qualify outer lifetime 1/4, active zero. Native combined CPU 0.5625/2.03125 seconds and observed disjoint bootstrap zero. Freeze bc1b3e74322014bfb0d5939c0e233aaa9c96df49306bf1f9b01423d629150a27 and qualified d1841c84ac59efdc83f37f4d1af88158a0803641d45418e792411cf371345468. No reviewer's execution. [Fresh native records](OUTER-QUALIFY-003.json) · [Executed fixtures](qualification-003/fixed-003/RESULT.json).
+
+## Exact bounded continuation release
+
+Three audited successes remain in science-001 and are never replayed. The fourth C1-1-e2-positive did not receive the computation gate. Charge it as a full uncertain initial start, preserve its failed admission and invalidate that launch under the exact first/only qualifying same-question invalidation allowance. The 68 never-started initial input keys may continue once. The combined native controller is constrained to the reduced envelope and continuous initial phase endpoint. Recovery binds the exact order, hashes and scope. No source revisions affect the registered mathematics or old results. Two defect reserves used, third unused. No additional stage, Certification, policy change or new scientific subject. C02 KEEP.

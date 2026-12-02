@@ -1,0 +1,18 @@
+exit=1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys,os; sys.path.insert(0,os.getcwd()); from types import SimpleNamespace as NS; from research.d311_global_release.regression import outside_rows; print(outside_rows(NS(tick=lambda _: None,meter=NS(named=0))))
+                                                                                                                                                                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\regression.py", line 16, in outside_rows
+    return oracle.audit_witness(row,stream,item,receipt,meter)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\oracle.py", line 83, in audit_witness
+    require(witness["retained"]==retention and witness["blocked"]==len(source)-len(old_valid) and
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            witness["outside_changed"]==len(source)-retention and
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            witness["additional"]==len(old_valid)-retention,"audit literal retention score")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\oracle.py", line 51, in require
+    raise ValueError(msg)
+ValueError: audit literal retention score

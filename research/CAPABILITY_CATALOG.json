@@ -8171,6 +8171,60 @@
       "title": "Universal actual core-edge contraction and adaptive split",
       "topology": "Every actual lobster with a nonempty nonleaf-core edge set. Terminal path cores have an independent compatible sweep."
     },
+    "K-D311-GLOBAL-RELEASE-ENDPOINT": {
+      "aliases": [
+        "global core projection",
+        "pendant release",
+        "bounded augmenting paths",
+        "root-zero terminal reservoir"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
+        "K-D309-COMMON-CENTER-MAGNITUDE"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D311 global projected release and bounded endpoint repair",
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5281",
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md"
+      ],
+      "domain": "Exact global conditional split, endpoint deficiency and displacement, explicit reflected and root-zero terminal supplies under capacity.",
+      "exclusion": "Deficiency does not bound path lengths or required cycles. Arbitrary branching compatibility is open. All 72 completed computational predicates are provisional.",
+      "id": "K-D311-GLOBAL-RELEASE-ENDPOINT",
+      "input": "Literal original lobster, selected actual contraction and an independently supplied quotient core projection.",
+      "investigations": [
+        "D311"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Preserve only transported unchanged actual core coordinates and recover exact pendant counts by a colored perfect matching.",
+      "navigation": [
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md",
+        "handoffs/CODEX-20261202-d311-global-release.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md",
+        "handoffs/CODEX-20261202-d311-global-release.md"
+      ],
+      "origin": "research/FINDINGS.md:5285",
+      "output": "Named original and reversal at each passing state, with exact optimization under complete paired accounting.",
+      "ports": "Actual split endpoints, unchanged actual core hosts and their original pendant pools.",
+      "primary": [
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md",
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md",
+        "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md"
+      ],
+      "resources": "Both exact unused alphabets, colored edges and endpoint old partial matching.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Global projected release and bounded endpoint repair",
+      "topology": "All actual core-edge contractions, with separate terminal-port sufficient domains."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9237,9 +9291,25 @@
       "sha256_lf": "451f0647b9ab32e634abae622e12086e4bc3587eb3632c59f14bb68309c5d8fe",
       "utf8_lf_bytes": 11131
     },
+    "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md": {
+      "sha256_lf": "f8b75b94a01e150aa1fa57ec9c7469220901469b0afdebbb97318697f2488ffc",
+      "utf8_lf_bytes": 2360
+    },
     "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md": {
       "sha256_lf": "9b92bf7546dc3e40261d564cb7eb6619f2a3e7a20331d38d831553c806031fb5",
       "utf8_lf_bytes": 1565
+    },
+    "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md": {
+      "sha256_lf": "433f43c656e733a3b95436562c75cba83cf2454822dcdb901413618f98a00ba1",
+      "utf8_lf_bytes": 2772
+    },
+    "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md": {
+      "sha256_lf": "d12568f00585890040730d6fbe5d8364086308997e243bf68045fbce368ce86b",
+      "utf8_lf_bytes": 5755
+    },
+    "evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md": {
+      "sha256_lf": "f85fa3de8b2204eb571b947e128deb18cf407ac9bfc67a466ba9e522a25f6987",
+      "utf8_lf_bytes": 14233
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9456,6 +9526,10 @@
     "handoffs/CODEX-20261202-d310-core-edge-split.md": {
       "sha256_lf": "dc051c98e1d9abe10c78ad76daebed511205598e4a257d44ead9e6540020a376",
       "utf8_lf_bytes": 3445
+    },
+    "handoffs/CODEX-20261202-d311-global-release.md": {
+      "sha256_lf": "9893f8d83b22737ddd14a5a50e472733ef53fd71b35a344720777ba234f54ac9",
+      "utf8_lf_bytes": 3449
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9818,16 +9892,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "e20ca18b049dfc470d48ccf56e72bfd3bc359fb301b6449358ff681cf6addcab",
-      "utf8_lf_bytes": 399915
+      "sha256_lf": "ecab808710efa27b5fc0a73e4940a2d2d5dd13f3175a0607abd687188ca79d5f",
+      "utf8_lf_bytes": 400792
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "b2a6c3b9173c3b57269a01740a54bdc048ecb4c8addf985bd0df4f6d24a93a4a",
-      "utf8_lf_bytes": 208425
+      "sha256_lf": "f49cf49377d1cf13d4ecc543c8bf6610723fd4499ecc39c1c0839dc5c362f07b",
+      "utf8_lf_bytes": 209259
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "66486ee31dd9a18727d8be901cc8e6163d147473159a76430a5e9d9de7ec519f",
-      "utf8_lf_bytes": 556435
+      "sha256_lf": "7e454d536454abdc2d07b6fac5a5d7bba3f06af2ae859dbc7ca6270dc6b0bef7",
+      "utf8_lf_bytes": 559315
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9898,8 +9972,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "415dfb93355454820f6da647600fae966c7583a55752f46ca08093490e934f56",
-      "utf8_lf_bytes": 238998
+      "sha256_lf": "7b77d4527b23f08b49734321be8d57a0a04b11b258f83776415170708e322099",
+      "utf8_lf_bytes": 239739
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

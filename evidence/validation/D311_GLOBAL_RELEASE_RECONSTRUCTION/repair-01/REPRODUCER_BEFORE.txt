@@ -1,0 +1,12 @@
+exit=1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys,os; sys.path.insert(0,os.getcwd()); from types import SimpleNamespace; from research.d311_global_release.regression import outside_rows; print(outside_rows(SimpleNamespace(tick=lambda _: None,named=0)))
+                                                                                                                                                              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\regression.py", line 16, in outside_rows
+    return oracle.audit_witness(row,stream,item,receipt,meter)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d311_global_release\oracle.py", line 61, in audit_witness
+    budget.meter.named += 2
+    ^^^^^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'meter'

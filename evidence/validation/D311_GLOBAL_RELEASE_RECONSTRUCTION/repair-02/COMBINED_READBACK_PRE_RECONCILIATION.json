@@ -1,0 +1,3569 @@
+{
+  "status": "PASS",
+  "mode": "PROVISIONAL Discovery",
+  "quotient_candidates": 0,
+  "outcomes": {
+    "negative": {
+      "inputs": 36,
+      "complete": 36,
+      "all positive": 21,
+      "all minimum 1": 9,
+      "endpoint positive": 17,
+      "endpoint minimum 3": 6,
+      "interior required": 4,
+      "interior improves optimum": 4,
+      "all minimum 2": 7,
+      "endpoint minimum 2": 3,
+      "endpoint minimum 1": 5,
+      "endpoint joint infeasible": 19,
+      "all joint infeasible": 15,
+      "all minimum 5": 1,
+      "endpoint minimum 5": 1,
+      "endpoint minimum 4": 2,
+      "all minimum 3": 3,
+      "all minimum 4": 1
+    },
+    "positive": {
+      "inputs": 36,
+      "complete": 36,
+      "all positive": 36,
+      "all minimum 0": 36,
+      "endpoint positive": 28,
+      "endpoint minimum 1": 3,
+      "interior required": 8,
+      "interior improves optimum": 6,
+      "endpoint minimum 0": 22,
+      "endpoint joint infeasible": 8,
+      "endpoint minimum 5": 1,
+      "endpoint minimum 2": 2
+    }
+  },
+  "audit_metrics": {
+    "literal_certificate_pairs": 371,
+    "literal_differences": 7384,
+    "endpoint_witnesses": 86,
+    "path_components": 231,
+    "cycle_components": 9,
+    "max_defect": 5,
+    "max_path_length": 9,
+    "max_cycle_length": 4,
+    "nonzero_endpoint_additional": 42
+  },
+  "counters": {
+    "primary": {
+      "gaps": 786,
+      "pairs": 36612,
+      "generated": 42404,
+      "expanded": 42404,
+      "allocations": 763,
+      "events": 5218587
+    },
+    "audit": {
+      "gaps": 786,
+      "pairs": 36612,
+      "generated": 118550,
+      "expanded": 118550,
+      "allocations": 918,
+      "events": 14590403
+    }
+  },
+  "account": {
+    "events": 43357865,
+    "input_bytes": 1367716059,
+    "output_bytes": 1063898,
+    "job_cpu_seconds": 63.71875,
+    "bootstrap_cpu_seconds": 0.15625,
+    "wall_seconds": 69.72446990001481,
+    "peak_commit": [
+      24596480,
+      41697280
+    ],
+    "max_case": {
+      "events": 1836050,
+      "input_bytes": 18913918,
+      "output_bytes": 30207,
+      "cpu_seconds": 1.328125,
+      "wall_seconds": 1.41146549989935
+    }
+  },
+  "starts": {
+    "initial": 72,
+    "failed_before_computation": 1,
+    "qualifying_invalidation": 1,
+    "completed": 72
+  },
+  "distinct_complete_projections": 69,
+  "inputs": [
+    {
+      "key": "C1-1-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C1-1-e1",
+      "archive": "science-001/science-C1-1-e1-negative",
+      "result_sha256": "d710462baa5a7099ca3a36b4ecb1be81dcb440b42d07d3b2053176a7ea9da17a",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 182,
+        "parity_valid": 54,
+        "feasible": 9,
+        "minimum": 1,
+        "best_gap": 1
+      },
+      "all_choice": {
+        "gap": 1,
+        "pair": [
+          5,
+          1
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 44,
+        "parity_valid": 10,
+        "feasible": 1,
+        "minimum": 3,
+        "best_gap": 7
+      },
+      "endpoint_choice": {
+        "gap": 7,
+        "pair": [
+          6,
+          4
+        ],
+        "retained": 0,
+        "blocked": 2,
+        "additional": 1,
+        "outside_changed": 3,
+        "defect": 3
+      },
+      "case": {
+        "events": 388566,
+        "input_bytes": 18842903,
+        "output_bytes": 12114,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.8987030999269336
+      }
+    },
+    {
+      "key": "C1-1-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C1-1-e1",
+      "archive": "science-001/science-C1-1-e1-positive",
+      "result_sha256": "f56de250f840a3db809e4f6498d7332db0dcab48c2fd25943e1758a101740650",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 182,
+        "parity_valid": 54,
+        "feasible": 9,
+        "minimum": 0,
+        "best_gap": 6
+      },
+      "all_choice": {
+        "gap": 6,
+        "pair": [
+          6,
+          4
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 44,
+        "parity_valid": 10,
+        "feasible": 1,
+        "minimum": 1,
+        "best_gap": 7
+      },
+      "endpoint_choice": {
+        "gap": 7,
+        "pair": [
+          6,
+          4
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 2
+      },
+      "case": {
+        "events": 388460,
+        "input_bytes": 18842383,
+        "output_bytes": 11939,
+        "cpu_seconds": 0.875,
+        "wall_seconds": 0.9546598000451922
+      }
+    },
+    {
+      "key": "C1-1-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C1-1-e2",
+      "archive": "science-001/science-C1-1-e2-negative",
+      "result_sha256": "dde3159bca0e017bcd591463dcf33f3da83a25501b51b6ab2dd51d51abf22e8c",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 182,
+        "parity_valid": 54,
+        "feasible": 9,
+        "minimum": 1,
+        "best_gap": 1
+      },
+      "all_choice": {
+        "gap": 1,
+        "pair": [
+          5,
+          1
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 44,
+        "parity_valid": 10,
+        "feasible": 1,
+        "minimum": 3,
+        "best_gap": 7
+      },
+      "endpoint_choice": {
+        "gap": 7,
+        "pair": [
+          6,
+          4
+        ],
+        "retained": 0,
+        "blocked": 2,
+        "additional": 1,
+        "outside_changed": 3,
+        "defect": 3
+      },
+      "case": {
+        "events": 388506,
+        "input_bytes": 18842900,
+        "output_bytes": 12112,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9395681000314653
+      }
+    },
+    {
+      "key": "C1-1-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C1-1-e2",
+      "archive": "science-002/science-C1-1-e2-positive",
+      "result_sha256": "e61ca921f993ffc9ca8f6ba91d13fc19abb772261d3b2bddb9fc66a97b535f25",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 182,
+        "parity_valid": 54,
+        "feasible": 9,
+        "minimum": 0,
+        "best_gap": 6
+      },
+      "all_choice": {
+        "gap": 6,
+        "pair": [
+          6,
+          4
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 44,
+        "parity_valid": 10,
+        "feasible": 1,
+        "minimum": 1,
+        "best_gap": 7
+      },
+      "endpoint_choice": {
+        "gap": 7,
+        "pair": [
+          6,
+          4
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 2
+      },
+      "case": {
+        "events": 388666,
+        "input_bytes": 18859195,
+        "output_bytes": 11958,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.9114556000567973
+      }
+    },
+    {
+      "key": "C1-1-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 5,
+      "stream": "C1-1-e3",
+      "archive": "science-002/science-C1-1-e3-negative",
+      "result_sha256": "c62e943d882fe4ad1a21dce67e20adffdf142b2e85566af415ac42b55207a054",
+      "merged_release": 2,
+      "outside": 2,
+      "all": {
+        "distinct_core": 180,
+        "parity_valid": 84,
+        "feasible": 4,
+        "minimum": 2,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          6
+        ],
+        "retained": 0,
+        "blocked": 1,
+        "additional": 1,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 42,
+        "parity_valid": 42,
+        "feasible": 2,
+        "minimum": 2,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          6
+        ],
+        "retained": 0,
+        "blocked": 1,
+        "additional": 1,
+        "outside_changed": 2,
+        "defect": 3
+      },
+      "case": {
+        "events": 389617,
+        "input_bytes": 18859771,
+        "output_bytes": 12157,
+        "cpu_seconds": 0.8125,
+        "wall_seconds": 0.9227196000283584
+      }
+    },
+    {
+      "key": "C1-1-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C1-1-e3",
+      "archive": "science-002/science-C1-1-e3-positive",
+      "result_sha256": "ce37bc2cb34bd82e1595eb58433012df5e7f4e7decbeabe22b433ccfd89d807f",
+      "merged_release": 2,
+      "outside": 2,
+      "all": {
+        "distinct_core": 180,
+        "parity_valid": 84,
+        "feasible": 4,
+        "minimum": 0,
+        "best_gap": 7
+      },
+      "all_choice": {
+        "gap": 7,
+        "pair": [
+          6,
+          0
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 42,
+        "parity_valid": 42,
+        "feasible": 2,
+        "minimum": 0,
+        "best_gap": 7
+      },
+      "endpoint_choice": {
+        "gap": 7,
+        "pair": [
+          6,
+          0
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 386648,
+        "input_bytes": 18859374,
+        "output_bytes": 12035,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.8681125999428332
+      }
+    },
+    {
+      "key": "C1-2-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 31,
+      "stream": "C1-2-e1",
+      "archive": "science-002/science-C1-2-e1-negative",
+      "result_sha256": "4e87a2cff2c0bb28d820c3093fc6df1fd68c65c5ab401a7dbcc85471f3a6c8a2",
+      "merged_release": 3,
+      "outside": 2,
+      "all": {
+        "distinct_core": 296,
+        "parity_valid": 130,
+        "feasible": 19,
+        "minimum": 1,
+        "best_gap": 8
+      },
+      "all_choice": {
+        "gap": 8,
+        "pair": [
+          2,
+          8
+        ],
+        "retained": 1,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 63,
+        "parity_valid": 37,
+        "feasible": 7,
+        "minimum": 1,
+        "best_gap": 8
+      },
+      "endpoint_choice": {
+        "gap": 8,
+        "pair": [
+          2,
+          8
+        ],
+        "retained": 1,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 4
+      },
+      "case": {
+        "events": 520064,
+        "input_bytes": 18884814,
+        "output_bytes": 20512,
+        "cpu_seconds": 0.78125,
+        "wall_seconds": 0.9017209999728948
+      }
+    },
+    {
+      "key": "C1-2-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C1-2-e1",
+      "archive": "science-002/science-C1-2-e1-positive",
+      "result_sha256": "3fb62eeb7f46382bb03353af20d3321797599c75fe18f19d077d6ee4e52cac88",
+      "merged_release": 3,
+      "outside": 2,
+      "all": {
+        "distinct_core": 296,
+        "parity_valid": 158,
+        "feasible": 17,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          7,
+          0
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 62,
+        "parity_valid": 38,
+        "feasible": 5,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          8,
+          0
+        ],
+        "retained": 1,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 4
+      },
+      "case": {
+        "events": 535480,
+        "input_bytes": 18885107,
+        "output_bytes": 20610,
+        "cpu_seconds": 0.703125,
+        "wall_seconds": 0.7518377000233158
+      }
+    },
+    {
+      "key": "C1-2-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 33,
+      "stream": "C1-2-e2",
+      "archive": "science-002/science-C1-2-e2-negative",
+      "result_sha256": "d76417caddcf48f4597801340cc26ee804e008a04dc1ac80ba49f0c4cfa91a97",
+      "merged_release": 2,
+      "outside": 3,
+      "all": {
+        "distinct_core": 290,
+        "parity_valid": 136,
+        "feasible": 34,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          5
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 70,
+        "parity_valid": 36,
+        "feasible": 7,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          5
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 3
+      },
+      "case": {
+        "events": 575887,
+        "input_bytes": 18888128,
+        "output_bytes": 21618,
+        "cpu_seconds": 0.8125,
+        "wall_seconds": 0.8909031000221148
+      }
+    },
+    {
+      "key": "C1-2-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C1-2-e2",
+      "archive": "science-002/science-C1-2-e2-positive",
+      "result_sha256": "924cb0e12cb22cd2f7a2b645b67829ca2366ae30387337ace6c17319349d37da",
+      "merged_release": 2,
+      "outside": 3,
+      "all": {
+        "distinct_core": 300,
+        "parity_valid": 150,
+        "feasible": 6,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 70,
+        "parity_valid": 35,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 480829,
+        "input_bytes": 18871444,
+        "output_bytes": 16047,
+        "cpu_seconds": 0.8125,
+        "wall_seconds": 0.9648686998989433
+      }
+    },
+    {
+      "key": "C1-2-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 33,
+      "stream": "C1-2-e3",
+      "archive": "science-002/science-C1-2-e3-negative",
+      "result_sha256": "6bd363837990bec5badc8c46c23e1af87713370d9488cb9d2055fff214f15563",
+      "merged_release": 2,
+      "outside": 3,
+      "all": {
+        "distinct_core": 290,
+        "parity_valid": 136,
+        "feasible": 34,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          5
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 70,
+        "parity_valid": 36,
+        "feasible": 7,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          5
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 3
+      },
+      "case": {
+        "events": 575984,
+        "input_bytes": 18888127,
+        "output_bytes": 21616,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9498843000037596
+      }
+    },
+    {
+      "key": "C1-2-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C1-2-e3",
+      "archive": "science-002/science-C1-2-e3-positive",
+      "result_sha256": "9fdd6eba06a10a5fd27ed57159bb15a6d11a39fb80bebb46b3e06fe05fe198f0",
+      "merged_release": 2,
+      "outside": 3,
+      "all": {
+        "distinct_core": 300,
+        "parity_valid": 150,
+        "feasible": 6,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 70,
+        "parity_valid": 35,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 480023,
+        "input_bytes": 18871441,
+        "output_bytes": 16055,
+        "cpu_seconds": 0.734375,
+        "wall_seconds": 0.8553538999985904
+      }
+    },
+    {
+      "key": "C2-1-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C2-1-e1",
+      "archive": "science-002/science-C2-1-e1-negative",
+      "result_sha256": "dd22c858bb76c3ee1518208aafc5b3c46fa720a02bd4694ae7a0f9aec253b8b8",
+      "merged_release": 0,
+      "outside": 4,
+      "all": {
+        "distinct_core": 117,
+        "parity_valid": 50,
+        "feasible": 2,
+        "minimum": 2,
+        "best_gap": 7
+      },
+      "all_choice": {
+        "gap": 7,
+        "pair": [
+          7,
+          0
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 1,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 24,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 378092,
+        "input_bytes": 18845433,
+        "output_bytes": 7379,
+        "cpu_seconds": 0.703125,
+        "wall_seconds": 0.8067601000657305
+      }
+    },
+    {
+      "key": "C2-1-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 5,
+      "stream": "C2-1-e1",
+      "archive": "science-002/science-C2-1-e1-positive",
+      "result_sha256": "696a5f2a4779aaf323f8a09fa807a5a0ba4684af5dc7f87d6036dbc2085ff9af",
+      "merged_release": 0,
+      "outside": 4,
+      "all": {
+        "distinct_core": 83,
+        "parity_valid": 35,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 9
+      },
+      "all_choice": {
+        "gap": 9,
+        "pair": [
+          9,
+          0
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 20,
+        "parity_valid": 20,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 9
+      },
+      "endpoint_choice": {
+        "gap": 9,
+        "pair": [
+          9,
+          0
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 0
+      },
+      "case": {
+        "events": 367930,
+        "input_bytes": 18845261,
+        "output_bytes": 7327,
+        "cpu_seconds": 0.8125,
+        "wall_seconds": 0.8699669999768957
+      }
+    },
+    {
+      "key": "C2-1-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C2-1-e2",
+      "archive": "science-002/science-C2-1-e2-negative",
+      "result_sha256": "f3ed51bd0483fa2b5a237f0f4aa296a148ada0008dae974009cb513f0be28934",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 61,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 6,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 358840,
+        "input_bytes": 18840005,
+        "output_bytes": 5573,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9156349999830127
+      }
+    },
+    {
+      "key": "C2-1-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C2-1-e2",
+      "archive": "science-002/science-C2-1-e2-positive",
+      "result_sha256": "cbef3a395ad9d438381eed079d11cf49b614def9e3b002b2f1834646b33f1b0e",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 105,
+        "parity_valid": 54,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          0,
+          7
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 20,
+        "parity_valid": 7,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379396,
+        "input_bytes": 18847562,
+        "output_bytes": 8096,
+        "cpu_seconds": 0.828125,
+        "wall_seconds": 0.8964618999743834
+      }
+    },
+    {
+      "key": "C2-1-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C2-1-e3",
+      "archive": "science-002/science-C2-1-e3-negative",
+      "result_sha256": "f4dc6facbe0d7a1c88c6c78bd88e2e70595909be4cbd1e31c7dd2e205d6094db",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 61,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 6,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 359138,
+        "input_bytes": 18840005,
+        "output_bytes": 5565,
+        "cpu_seconds": 0.6875,
+        "wall_seconds": 0.8112606999929994
+      }
+    },
+    {
+      "key": "C2-1-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C2-1-e3",
+      "archive": "science-002/science-C2-1-e3-positive",
+      "result_sha256": "82a3162f21d13b5ba8cfe3d71e58475a680884e3ef7ae39d236f8c7566a8cf4a",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 105,
+        "parity_valid": 54,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          0,
+          7
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 20,
+        "parity_valid": 7,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379745,
+        "input_bytes": 18847561,
+        "output_bytes": 8086,
+        "cpu_seconds": 0.78125,
+        "wall_seconds": 0.8866554000414908
+      }
+    },
+    {
+      "key": "C2-1-e4-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C2-1-e4",
+      "archive": "science-002/science-C2-1-e4-negative",
+      "result_sha256": "66e22668287521792ee00918620fead196a65c0b31ff3b2161599374f835fc09",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 61,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 6,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 358718,
+        "input_bytes": 18840015,
+        "output_bytes": 5580,
+        "cpu_seconds": 0.828125,
+        "wall_seconds": 0.9072492000414059
+      }
+    },
+    {
+      "key": "C2-1-e4-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C2-1-e4",
+      "archive": "science-002/science-C2-1-e4-positive",
+      "result_sha256": "555818b2b1a1c8e0613a1069cfce0243f9d9494df442acef9686024f5b440ac6",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 105,
+        "parity_valid": 54,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          0,
+          7
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 20,
+        "parity_valid": 7,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 378844,
+        "input_bytes": 18847563,
+        "output_bytes": 8089,
+        "cpu_seconds": 0.765625,
+        "wall_seconds": 0.8813596999971196
+      }
+    },
+    {
+      "key": "C2-1-e5-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C2-1-e5",
+      "archive": "science-002/science-C2-1-e5-negative",
+      "result_sha256": "1d91c6fbb23eb0ea39b1759cff9e7f5cfebd6120293309151d29e37002005acc",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 61,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 6,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 359062,
+        "input_bytes": 18840002,
+        "output_bytes": 5566,
+        "cpu_seconds": 0.765625,
+        "wall_seconds": 0.8418888000305742
+      }
+    },
+    {
+      "key": "C2-1-e5-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C2-1-e5",
+      "archive": "science-002/science-C2-1-e5-positive",
+      "result_sha256": "019f3be9c023122ec59afa390e9f0706bad43df26967949d1bae433507f23d1b",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 105,
+        "parity_valid": 54,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          0,
+          7
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 20,
+        "parity_valid": 7,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379233,
+        "input_bytes": 18847558,
+        "output_bytes": 8094,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.8823093000100926
+      }
+    },
+    {
+      "key": "C2-2-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C2-2-e1",
+      "archive": "science-002/science-C2-2-e1-negative",
+      "result_sha256": "56a4f3b7e709e23a951d2661945b378ac1c56ded4e10ae31805d7affd376321f",
+      "merged_release": 1,
+      "outside": 5,
+      "all": {
+        "distinct_core": 271,
+        "parity_valid": 142,
+        "feasible": 8,
+        "minimum": 5,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          8,
+          1
+        ],
+        "retained": 0,
+        "blocked": 3,
+        "additional": 2,
+        "outside_changed": 5
+      },
+      "endpoint": {
+        "distinct_core": 42,
+        "parity_valid": 20,
+        "feasible": 1,
+        "minimum": 5,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          8,
+          1
+        ],
+        "retained": 0,
+        "blocked": 3,
+        "additional": 2,
+        "outside_changed": 5,
+        "defect": 4
+      },
+      "case": {
+        "events": 615314,
+        "input_bytes": 18874769,
+        "output_bytes": 17166,
+        "cpu_seconds": 0.859375,
+        "wall_seconds": 0.934627000009641
+      }
+    },
+    {
+      "key": "C2-2-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 9,
+      "stream": "C2-2-e1",
+      "archive": "science-002/science-C2-2-e1-positive",
+      "result_sha256": "acefbb6417feed3818f834bd55478ad52c4da5b13e4a41c326da9746ee082dbe",
+      "merged_release": 1,
+      "outside": 5,
+      "all": {
+        "distinct_core": 251,
+        "parity_valid": 131,
+        "feasible": 14,
+        "minimum": 0,
+        "best_gap": 5
+      },
+      "all_choice": {
+        "gap": 5,
+        "pair": [
+          5,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 40,
+        "parity_valid": 22,
+        "feasible": 1,
+        "minimum": 5,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          8,
+          1
+        ],
+        "retained": 0,
+        "blocked": 3,
+        "additional": 2,
+        "outside_changed": 5,
+        "defect": 4
+      },
+      "case": {
+        "events": 578789,
+        "input_bytes": 18869385,
+        "output_bytes": 15364,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.8897305999416858
+      }
+    },
+    {
+      "key": "C2-2-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 5,
+      "stream": "C2-2-e2",
+      "archive": "science-002/science-C2-2-e2-negative",
+      "result_sha256": "3f121f037f19e92e0ec835a32af63bfba07c26588e81ea16d1c5013cc2b719f5",
+      "merged_release": 1,
+      "outside": 5,
+      "all": {
+        "distinct_core": 498,
+        "parity_valid": 227,
+        "feasible": 86,
+        "minimum": 1,
+        "best_gap": 1
+      },
+      "all_choice": {
+        "gap": 1,
+        "pair": [
+          2,
+          6
+        ],
+        "retained": 4,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 82,
+        "parity_valid": 33,
+        "feasible": 5,
+        "minimum": 3,
+        "best_gap": 11
+      },
+      "endpoint_choice": {
+        "gap": 11,
+        "pair": [
+          9,
+          6
+        ],
+        "retained": 2,
+        "blocked": 3,
+        "additional": 0,
+        "outside_changed": 3,
+        "defect": 4
+      },
+      "case": {
+        "events": 1175537,
+        "input_bytes": 18910032,
+        "output_bytes": 28914,
+        "cpu_seconds": 1.046875,
+        "wall_seconds": 1.1583261999767274
+      }
+    },
+    {
+      "key": "C2-2-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C2-2-e2",
+      "archive": "science-002/science-C2-2-e2-positive",
+      "result_sha256": "5dd489e3e1ca17989c353311b214ff71e8a84c9ab9789bee7210a30d4ff11f82",
+      "merged_release": 1,
+      "outside": 5,
+      "all": {
+        "distinct_core": 513,
+        "parity_valid": 278,
+        "feasible": 100,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 79,
+        "parity_valid": 16,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 1148242,
+        "input_bytes": 18889595,
+        "output_bytes": 22108,
+        "cpu_seconds": 0.984375,
+        "wall_seconds": 1.1356619999278337
+      }
+    },
+    {
+      "key": "C2-2-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 45,
+      "stream": "C2-2-e3",
+      "archive": "science-002/science-C2-2-e3-negative",
+      "result_sha256": "3317c87175f720533db5dbe746ac9ed7f2cfb8d53180f57f0555516a958a2a33",
+      "merged_release": 2,
+      "outside": 4,
+      "all": {
+        "distinct_core": 312,
+        "parity_valid": 271,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 43,
+        "parity_valid": 43,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 647162,
+        "input_bytes": 18860264,
+        "output_bytes": 12324,
+        "cpu_seconds": 0.890625,
+        "wall_seconds": 0.9951960000908002
+      }
+    },
+    {
+      "key": "C2-2-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C2-2-e3",
+      "archive": "science-002/science-C2-2-e3-positive",
+      "result_sha256": "39cfb462d1f19cc3e3d448bcff81a647c690035ff9de5bd052769717e781c19b",
+      "merged_release": 2,
+      "outside": 4,
+      "all": {
+        "distinct_core": 350,
+        "parity_valid": 176,
+        "feasible": 4,
+        "minimum": 0,
+        "best_gap": 11
+      },
+      "all_choice": {
+        "gap": 11,
+        "pair": [
+          10,
+          0
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 61,
+        "parity_valid": 61,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 11
+      },
+      "endpoint_choice": {
+        "gap": 11,
+        "pair": [
+          10,
+          0
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 600336,
+        "input_bytes": 18872330,
+        "output_bytes": 16351,
+        "cpu_seconds": 0.9375,
+        "wall_seconds": 1.031434700009413
+      }
+    },
+    {
+      "key": "C2-2-e4-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C2-2-e4",
+      "archive": "science-002/science-C2-2-e4-negative",
+      "result_sha256": "b8b8b86c7bce4ad898b5afb51e54945b645a55944682eea358c3522a933152c9",
+      "merged_release": 2,
+      "outside": 4,
+      "all": {
+        "distinct_core": 335,
+        "parity_valid": 152,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 58,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 613469,
+        "input_bytes": 18860612,
+        "output_bytes": 12444,
+        "cpu_seconds": 0.96875,
+        "wall_seconds": 0.9952919000061229
+      }
+    },
+    {
+      "key": "C2-2-e4-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 13,
+      "stream": "C2-2-e4",
+      "archive": "science-002/science-C2-2-e4-positive",
+      "result_sha256": "0d19056982b58cc2c979680ccba964415da9f7b3da76b1df843c23e52eaab4f2",
+      "merged_release": 2,
+      "outside": 4,
+      "all": {
+        "distinct_core": 291,
+        "parity_valid": 124,
+        "feasible": 12,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          11
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 47,
+        "parity_valid": 21,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          11
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 570799,
+        "input_bytes": 18876119,
+        "output_bytes": 17608,
+        "cpu_seconds": 0.859375,
+        "wall_seconds": 0.9675474000396207
+      }
+    },
+    {
+      "key": "C2-2-e5-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C2-2-e5",
+      "archive": "science-002/science-C2-2-e5-negative",
+      "result_sha256": "76e2e0c8a16ed786d553251a358be5e3f52364ee205af8d2bd3148b6c5a4729e",
+      "merged_release": 2,
+      "outside": 4,
+      "all": {
+        "distinct_core": 335,
+        "parity_valid": 152,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 58,
+        "parity_valid": 24,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 613589,
+        "input_bytes": 18860614,
+        "output_bytes": 12447,
+        "cpu_seconds": 0.9375,
+        "wall_seconds": 0.9945691000903025
+      }
+    },
+    {
+      "key": "C2-2-e5-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 13,
+      "stream": "C2-2-e5",
+      "archive": "science-002/science-C2-2-e5-positive",
+      "result_sha256": "d500b7eaea8fa01b9b52fc3a5db67207d7c7ce0a2767e644cef8401fb8178c99",
+      "merged_release": 2,
+      "outside": 4,
+      "all": {
+        "distinct_core": 291,
+        "parity_valid": 124,
+        "feasible": 12,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          11
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 47,
+        "parity_valid": 21,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          11
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 570162,
+        "input_bytes": 18876126,
+        "output_bytes": 17618,
+        "cpu_seconds": 0.90625,
+        "wall_seconds": 0.9949808999663219
+      }
+    },
+    {
+      "key": "C3-1-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C3-1-e1",
+      "archive": "science-002/science-C3-1-e1-negative",
+      "result_sha256": "64f3c91ae0a9b21b8e5e2c0f42031802bf6dc2e6f816e8771a8b1731df096777",
+      "merged_release": 0,
+      "outside": 3,
+      "all": {
+        "distinct_core": 62,
+        "parity_valid": 40,
+        "feasible": 6,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          6,
+          0
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 15,
+        "parity_valid": 10,
+        "feasible": 1,
+        "minimum": 1,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          6,
+          0
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 0,
+        "outside_changed": 1,
+        "defect": 1
+      },
+      "case": {
+        "events": 363643,
+        "input_bytes": 18850095,
+        "output_bytes": 8931,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.904120699968189
+      }
+    },
+    {
+      "key": "C3-1-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 4,
+      "stream": "C3-1-e1",
+      "archive": "science-002/science-C3-1-e1-positive",
+      "result_sha256": "765cc25722c4046d3253b358e19bac93facc6fe90bbdb72493006f28e7c3c563",
+      "merged_release": 0,
+      "outside": 3,
+      "all": {
+        "distinct_core": 57,
+        "parity_valid": 34,
+        "feasible": 9,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          4,
+          0
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 9,
+        "feasible": 2,
+        "minimum": 2,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          4,
+          1
+        ],
+        "retained": 1,
+        "blocked": 2,
+        "additional": 0,
+        "outside_changed": 2,
+        "defect": 2
+      },
+      "case": {
+        "events": 367828,
+        "input_bytes": 18853674,
+        "output_bytes": 10130,
+        "cpu_seconds": 0.828125,
+        "wall_seconds": 0.9155338000273332
+      }
+    },
+    {
+      "key": "C3-1-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C3-1-e2",
+      "archive": "science-002/science-C3-1-e2-negative",
+      "result_sha256": "923f6fdd0f97819d82e17baef974fca58997e58970d06a6722eef5408f88a7ba",
+      "merged_release": 0,
+      "outside": 3,
+      "all": {
+        "distinct_core": 64,
+        "parity_valid": 37,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 17,
+        "parity_valid": 10,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 347680,
+        "input_bytes": 18840067,
+        "output_bytes": 5596,
+        "cpu_seconds": 0.90625,
+        "wall_seconds": 0.9335367000894621
+      }
+    },
+    {
+      "key": "C3-1-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C3-1-e2",
+      "archive": "science-002/science-C3-1-e2-positive",
+      "result_sha256": "adfb04bf36607cb9861f9985166af117e917b778246ed7bdc44a4f77a56d5d1a",
+      "merged_release": 0,
+      "outside": 3,
+      "all": {
+        "distinct_core": 67,
+        "parity_valid": 39,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 8
+      },
+      "all_choice": {
+        "gap": 8,
+        "pair": [
+          8,
+          0
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 11,
+        "parity_valid": 8,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 8
+      },
+      "endpoint_choice": {
+        "gap": 8,
+        "pair": [
+          8,
+          0
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 0
+      },
+      "case": {
+        "events": 351489,
+        "input_bytes": 18843640,
+        "output_bytes": 6788,
+        "cpu_seconds": 0.828125,
+        "wall_seconds": 0.8579273999202996
+      }
+    },
+    {
+      "key": "C3-1-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C3-1-e3",
+      "archive": "science-002/science-C3-1-e3-negative",
+      "result_sha256": "d351364089efd24fcccaa0c08f0910aeccee8bb2503410f415a003231b10df00",
+      "merged_release": 1,
+      "outside": 2,
+      "all": {
+        "distinct_core": 78,
+        "parity_valid": 31,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 7,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 348037,
+        "input_bytes": 18840910,
+        "output_bytes": 5876,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.8898460000054911
+      }
+    },
+    {
+      "key": "C3-1-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 2,
+      "stream": "C3-1-e3",
+      "archive": "science-002/science-C3-1-e3-positive",
+      "result_sha256": "be8197b8be3e8a9c5f365bc6ed2e34ef537f82337f25b38bb5b8c4dec0bc167f",
+      "merged_release": 1,
+      "outside": 2,
+      "all": {
+        "distinct_core": 91,
+        "parity_valid": 64,
+        "feasible": 6,
+        "minimum": 0,
+        "best_gap": 8
+      },
+      "all_choice": {
+        "gap": 8,
+        "pair": [
+          8,
+          4
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 19,
+        "parity_valid": 8,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 8
+      },
+      "endpoint_choice": {
+        "gap": 8,
+        "pair": [
+          8,
+          4
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 369876,
+        "input_bytes": 18852398,
+        "output_bytes": 9706,
+        "cpu_seconds": 0.6875,
+        "wall_seconds": 0.8117549000307918
+      }
+    },
+    {
+      "key": "C3-1-e4-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 3,
+      "stream": "C3-1-e4",
+      "archive": "science-002/science-C3-1-e4-negative",
+      "result_sha256": "6f6aa616584c5a8b4c4e2e989a6a6c53ba46a3bc9ef1f4f9af4ed2eab880f784",
+      "merged_release": 1,
+      "outside": 2,
+      "all": {
+        "distinct_core": 40,
+        "parity_valid": 26,
+        "feasible": 1,
+        "minimum": 2,
+        "best_gap": 8
+      },
+      "all_choice": {
+        "gap": 8,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 0,
+        "blocked": 2,
+        "additional": 0,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 7,
+        "parity_valid": 5,
+        "feasible": 1,
+        "minimum": 2,
+        "best_gap": 8
+      },
+      "endpoint_choice": {
+        "gap": 8,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 0,
+        "blocked": 2,
+        "additional": 0,
+        "outside_changed": 2,
+        "defect": 3
+      },
+      "case": {
+        "events": 346933,
+        "input_bytes": 18842911,
+        "output_bytes": 6535,
+        "cpu_seconds": 0.8125,
+        "wall_seconds": 0.9002650000620633
+      }
+    },
+    {
+      "key": "C3-1-e4-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C3-1-e4",
+      "archive": "science-002/science-C3-1-e4-positive",
+      "result_sha256": "091d6aad48ec3439280c9796895f4703f3c9b001875b2f16a9709ef1f4f93876",
+      "merged_release": 1,
+      "outside": 2,
+      "all": {
+        "distinct_core": 37,
+        "parity_valid": 20,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 7,
+        "parity_valid": 5,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          8
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 350978,
+        "input_bytes": 18844427,
+        "output_bytes": 7052,
+        "cpu_seconds": 0.765625,
+        "wall_seconds": 0.8424262999324128
+      }
+    },
+    {
+      "key": "C3-1-e5-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C3-1-e5",
+      "archive": "science-002/science-C3-1-e5-negative",
+      "result_sha256": "320b34718c558829c907af1c0121f6c588158a15858967adf5162aeb4d01a92b",
+      "merged_release": 1,
+      "outside": 2,
+      "all": {
+        "distinct_core": 78,
+        "parity_valid": 31,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 7,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 347624,
+        "input_bytes": 18840915,
+        "output_bytes": 5878,
+        "cpu_seconds": 0.78125,
+        "wall_seconds": 0.8769635999342427
+      }
+    },
+    {
+      "key": "C3-1-e5-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 2,
+      "stream": "C3-1-e5",
+      "archive": "science-002/science-C3-1-e5-positive",
+      "result_sha256": "d464800b7e15c2dbfa30d8bcac620b2d27cbb69d9a732554c259dc2ebc5eeea3",
+      "merged_release": 1,
+      "outside": 2,
+      "all": {
+        "distinct_core": 91,
+        "parity_valid": 64,
+        "feasible": 6,
+        "minimum": 0,
+        "best_gap": 8
+      },
+      "all_choice": {
+        "gap": 8,
+        "pair": [
+          8,
+          4
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 19,
+        "parity_valid": 8,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 8
+      },
+      "endpoint_choice": {
+        "gap": 8,
+        "pair": [
+          8,
+          4
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 370794,
+        "input_bytes": 18852398,
+        "output_bytes": 9705,
+        "cpu_seconds": 0.859375,
+        "wall_seconds": 0.9159850000869483
+      }
+    },
+    {
+      "key": "C3-2-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C3-2-e1",
+      "archive": "science-002/science-C3-2-e1-negative",
+      "result_sha256": "01aefac7b50edb81c546136a22147353732ec340283df261b69dc918f744ec37",
+      "merged_release": 1,
+      "outside": 6,
+      "all": {
+        "distinct_core": 316,
+        "parity_valid": 96,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 34,
+        "parity_valid": 18,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 627638,
+        "input_bytes": 18858887,
+        "output_bytes": 11861,
+        "cpu_seconds": 0.953125,
+        "wall_seconds": 1.0407058999408036
+      }
+    },
+    {
+      "key": "C3-2-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 9,
+      "stream": "C3-2-e1",
+      "archive": "science-002/science-C3-2-e1-positive",
+      "result_sha256": "9208088b6d9543a0d87e8b0cdf3029e88910bcd2455fda3b4092e2741885c35e",
+      "merged_release": 1,
+      "outside": 6,
+      "all": {
+        "distinct_core": 432,
+        "parity_valid": 190,
+        "feasible": 11,
+        "minimum": 0,
+        "best_gap": 12
+      },
+      "all_choice": {
+        "gap": 12,
+        "pair": [
+          0,
+          10
+        ],
+        "retained": 6,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 65,
+        "parity_valid": 30,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 12
+      },
+      "endpoint_choice": {
+        "gap": 12,
+        "pair": [
+          0,
+          10
+        ],
+        "retained": 6,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 1003322,
+        "input_bytes": 18882239,
+        "output_bytes": 19658,
+        "cpu_seconds": 1.15625,
+        "wall_seconds": 1.1741088000126183
+      }
+    },
+    {
+      "key": "C3-2-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C3-2-e2",
+      "archive": "science-002/science-C3-2-e2-negative",
+      "result_sha256": "03746890bc4abc9980fe804b405c24b4d8ce667151b4995784a14baf17014a34",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 326,
+        "parity_valid": 131,
+        "feasible": 8,
+        "minimum": 2,
+        "best_gap": 12
+      },
+      "all_choice": {
+        "gap": 12,
+        "pair": [
+          7,
+          0
+        ],
+        "retained": 3,
+        "blocked": 2,
+        "additional": 0,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 47,
+        "parity_valid": 27,
+        "feasible": 3,
+        "minimum": 2,
+        "best_gap": 12
+      },
+      "endpoint_choice": {
+        "gap": 12,
+        "pair": [
+          7,
+          0
+        ],
+        "retained": 3,
+        "blocked": 2,
+        "additional": 0,
+        "outside_changed": 2,
+        "defect": 4
+      },
+      "case": {
+        "events": 727088,
+        "input_bytes": 18882516,
+        "output_bytes": 19750,
+        "cpu_seconds": 0.890625,
+        "wall_seconds": 1.0121718000154942
+      }
+    },
+    {
+      "key": "C3-2-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 5,
+      "stream": "C3-2-e2",
+      "archive": "science-002/science-C3-2-e2-positive",
+      "result_sha256": "e44d4b0383911450797d76b752b366da4c8d5641c728210ca0d84c42474c7014",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 326,
+        "parity_valid": 131,
+        "feasible": 8,
+        "minimum": 0,
+        "best_gap": 12
+      },
+      "all_choice": {
+        "gap": 12,
+        "pair": [
+          7,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 47,
+        "parity_valid": 27,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 12
+      },
+      "endpoint_choice": {
+        "gap": 12,
+        "pair": [
+          7,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 724122,
+        "input_bytes": 18881385,
+        "output_bytes": 19367,
+        "cpu_seconds": 0.9375,
+        "wall_seconds": 1.0067981000756845
+      }
+    },
+    {
+      "key": "C3-2-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 9,
+      "stream": "C3-2-e3",
+      "archive": "science-002/science-C3-2-e3-negative",
+      "result_sha256": "2f23d9e7676520e9e8635d06d8e3068e967ff865f54fd65acd0e240f463b9218",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 558,
+        "parity_valid": 282,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 82,
+        "parity_valid": 47,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 1363610,
+        "input_bytes": 18877387,
+        "output_bytes": 18039,
+        "cpu_seconds": 1.21875,
+        "wall_seconds": 1.2930521999951452
+      }
+    },
+    {
+      "key": "C3-2-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C3-2-e3",
+      "archive": "science-002/science-C3-2-e3-positive",
+      "result_sha256": "62a5c2603e1e23a46c34d2748eb0117e8cf69aba2c1dfbe16e1837f45e05a22d",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 517,
+        "parity_valid": 261,
+        "feasible": 5,
+        "minimum": 0,
+        "best_gap": 5
+      },
+      "all_choice": {
+        "gap": 5,
+        "pair": [
+          10,
+          3
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 75,
+        "parity_valid": 44,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 1142285,
+        "input_bytes": 18883997,
+        "output_bytes": 20244,
+        "cpu_seconds": 1.078125,
+        "wall_seconds": 1.1767174999695271
+      }
+    },
+    {
+      "key": "C3-2-e4-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 225,
+      "stream": "C3-2-e4",
+      "archive": "science-002/science-C3-2-e4-negative",
+      "result_sha256": "d04486a28f5e4f0fedb0b12640c2d0c827778dc720611e1756c0a2c8fa28cb22",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 488,
+        "parity_valid": 371,
+        "feasible": 17,
+        "minimum": 1,
+        "best_gap": 9
+      },
+      "all_choice": {
+        "gap": 9,
+        "pair": [
+          0,
+          10
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 1,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 80,
+        "parity_valid": 38,
+        "feasible": 1,
+        "minimum": 4,
+        "best_gap": 12
+      },
+      "endpoint_choice": {
+        "gap": 12,
+        "pair": [
+          0,
+          12
+        ],
+        "retained": 1,
+        "blocked": 0,
+        "additional": 4,
+        "outside_changed": 4,
+        "defect": 2
+      },
+      "case": {
+        "events": 1644255,
+        "input_bytes": 18894804,
+        "output_bytes": 23846,
+        "cpu_seconds": 1.328125,
+        "wall_seconds": 1.3237850000150502
+      }
+    },
+    {
+      "key": "C3-2-e4-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C3-2-e4",
+      "archive": "science-002/science-C3-2-e4-positive",
+      "result_sha256": "309e4ffaaa3e458f487aa860a8bff8e9e26008a9c33211f330a0bca6998aa731",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 460,
+        "parity_valid": 362,
+        "feasible": 11,
+        "minimum": 0,
+        "best_gap": 12
+      },
+      "all_choice": {
+        "gap": 12,
+        "pair": [
+          11,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 66,
+        "parity_valid": 33,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 12
+      },
+      "endpoint_choice": {
+        "gap": 12,
+        "pair": [
+          11,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 1443418,
+        "input_bytes": 18894305,
+        "output_bytes": 23680,
+        "cpu_seconds": 1.140625,
+        "wall_seconds": 1.1952705000294372
+      }
+    },
+    {
+      "key": "C3-2-e5-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1369,
+      "stream": "C3-2-e5",
+      "archive": "science-002/science-C3-2-e5-negative",
+      "result_sha256": "ff7ae88300898a500ea9b3d77cc6942849356792b979c935a103f0b8ec8caeab",
+      "merged_release": 3,
+      "outside": 4,
+      "all": {
+        "distinct_core": 574,
+        "parity_valid": 325,
+        "feasible": 19,
+        "minimum": 1,
+        "best_gap": 12
+      },
+      "all_choice": {
+        "gap": 12,
+        "pair": [
+          0,
+          12
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 1,
+        "outside_changed": 1
+      },
+      "endpoint": {
+        "distinct_core": 87,
+        "parity_valid": 47,
+        "feasible": 4,
+        "minimum": 1,
+        "best_gap": 12
+      },
+      "endpoint_choice": {
+        "gap": 12,
+        "pair": [
+          0,
+          12
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 1,
+        "outside_changed": 1,
+        "defect": 3
+      },
+      "case": {
+        "events": 1836050,
+        "input_bytes": 18913918,
+        "output_bytes": 30207,
+        "cpu_seconds": 1.28125,
+        "wall_seconds": 1.41146549989935
+      }
+    },
+    {
+      "key": "C3-2-e5-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C3-2-e5",
+      "archive": "science-002/science-C3-2-e5-positive",
+      "result_sha256": "5667a80dfefcad033cadd0f9bbeb059f8c6a433e9bb45b27f39b3a38dd16eea3",
+      "merged_release": 3,
+      "outside": 4,
+      "all": {
+        "distinct_core": 446,
+        "parity_valid": 174,
+        "feasible": 13,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          12
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 69,
+        "parity_valid": 29,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          12
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 3
+      },
+      "case": {
+        "events": 918575,
+        "input_bytes": 18889999,
+        "output_bytes": 22238,
+        "cpu_seconds": 1.0,
+        "wall_seconds": 1.0743154000956565
+      }
+    },
+    {
+      "key": "C4-1-e1-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-1-e1",
+      "archive": "science-002/science-C4-1-e1-negative",
+      "result_sha256": "0e91c2f295af3a86a11bce0097f65d6199d34a2e915cbf37d64d894ba32208c1",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 88,
+        "parity_valid": 59,
+        "feasible": 1,
+        "minimum": 2,
+        "best_gap": 6
+      },
+      "all_choice": {
+        "gap": 6,
+        "pair": [
+          8,
+          0
+        ],
+        "retained": 1,
+        "blocked": 1,
+        "additional": 1,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 8,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379504,
+        "input_bytes": 18844067,
+        "output_bytes": 6931,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9311121999053285
+      }
+    },
+    {
+      "key": "C4-1-e1-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 5,
+      "stream": "C4-1-e1",
+      "archive": "science-002/science-C4-1-e1-positive",
+      "result_sha256": "0165f4c8c27d53fac804140c5936b62eb5d87990ae0e863662d418456d1f994c",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 110,
+        "parity_valid": 43,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          10,
+          1
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 17,
+        "parity_valid": 9,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          10,
+          1
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 383086,
+        "input_bytes": 18851568,
+        "output_bytes": 9361,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9656136999838054
+      }
+    },
+    {
+      "key": "C4-1-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-1-e2",
+      "archive": "science-002/science-C4-1-e2-negative",
+      "result_sha256": "b0fa16e6a4f9f8af55d9f0ce943eb95dd071b0a34e0c85f38ec557b3ab5ce0a2",
+      "merged_release": 0,
+      "outside": 4,
+      "all": {
+        "distinct_core": 61,
+        "parity_valid": 36,
+        "feasible": 2,
+        "minimum": 3,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          4
+        ],
+        "retained": 1,
+        "blocked": 3,
+        "additional": 0,
+        "outside_changed": 3
+      },
+      "endpoint": {
+        "distinct_core": 9,
+        "parity_valid": 5,
+        "feasible": 1,
+        "minimum": 3,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          4
+        ],
+        "retained": 1,
+        "blocked": 3,
+        "additional": 0,
+        "outside_changed": 3,
+        "defect": 3
+      },
+      "case": {
+        "events": 375226,
+        "input_bytes": 18847185,
+        "output_bytes": 7959,
+        "cpu_seconds": 0.8125,
+        "wall_seconds": 0.9057744999881834
+      }
+    },
+    {
+      "key": "C4-1-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 9,
+      "stream": "C4-1-e2",
+      "archive": "science-002/science-C4-1-e2-positive",
+      "result_sha256": "f60113dff80aa5b32d84d0da1b3dbddbe27653299355167da228b0d9f6db8b54",
+      "merged_release": 0,
+      "outside": 4,
+      "all": {
+        "distinct_core": 60,
+        "parity_valid": 30,
+        "feasible": 5,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          0,
+          4
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 10,
+        "parity_valid": 6,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379876,
+        "input_bytes": 18848045,
+        "output_bytes": 8254,
+        "cpu_seconds": 0.75,
+        "wall_seconds": 0.8133457000367343
+      }
+    },
+    {
+      "key": "C4-1-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-1-e3",
+      "archive": "science-002/science-C4-1-e3-negative",
+      "result_sha256": "4bb48d3c2fb0860dd1629789af9abdbc9d8a689df4af4ec89aed7ca2a5db639d",
+      "merged_release": 0,
+      "outside": 4,
+      "all": {
+        "distinct_core": 61,
+        "parity_valid": 36,
+        "feasible": 2,
+        "minimum": 3,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          4,
+          0
+        ],
+        "retained": 1,
+        "blocked": 3,
+        "additional": 0,
+        "outside_changed": 3
+      },
+      "endpoint": {
+        "distinct_core": 9,
+        "parity_valid": 5,
+        "feasible": 1,
+        "minimum": 3,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          4,
+          0
+        ],
+        "retained": 1,
+        "blocked": 3,
+        "additional": 0,
+        "outside_changed": 3,
+        "defect": 3
+      },
+      "case": {
+        "events": 374923,
+        "input_bytes": 18847186,
+        "output_bytes": 7961,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9153227000497282
+      }
+    },
+    {
+      "key": "C4-1-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 9,
+      "stream": "C4-1-e3",
+      "archive": "science-002/science-C4-1-e3-positive",
+      "result_sha256": "fcc99b44be3ffbfedd43f8fd0c9dd3cc62850ab9ea5e676daab66cbd4c817575",
+      "merged_release": 0,
+      "outside": 4,
+      "all": {
+        "distinct_core": 60,
+        "parity_valid": 30,
+        "feasible": 5,
+        "minimum": 0,
+        "best_gap": 4
+      },
+      "all_choice": {
+        "gap": 4,
+        "pair": [
+          4,
+          0
+        ],
+        "retained": 4,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 10,
+        "parity_valid": 6,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379447,
+        "input_bytes": 18848047,
+        "output_bytes": 8259,
+        "cpu_seconds": 0.890625,
+        "wall_seconds": 0.9146692999638617
+      }
+    },
+    {
+      "key": "C4-1-e4-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-1-e4",
+      "archive": "science-002/science-C4-1-e4-negative",
+      "result_sha256": "883a3f25682148196695791c84ccbf1a199d1aeb4b04b5d4a3471b57df3d5639",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 88,
+        "parity_valid": 59,
+        "feasible": 1,
+        "minimum": 2,
+        "best_gap": 6
+      },
+      "all_choice": {
+        "gap": 6,
+        "pair": [
+          0,
+          8
+        ],
+        "retained": 1,
+        "blocked": 1,
+        "additional": 1,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 8,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379788,
+        "input_bytes": 18844065,
+        "output_bytes": 6930,
+        "cpu_seconds": 0.890625,
+        "wall_seconds": 0.9493284999625757
+      }
+    },
+    {
+      "key": "C4-1-e4-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 5,
+      "stream": "C4-1-e4",
+      "archive": "science-002/science-C4-1-e4-positive",
+      "result_sha256": "74aa87b82bf56c758d146f6ca2de8118745d1018ab8dd3081941254cb30d00f0",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 110,
+        "parity_valid": 43,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          10
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 17,
+        "parity_valid": 9,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          10
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 382886,
+        "input_bytes": 18851382,
+        "output_bytes": 9367,
+        "cpu_seconds": 0.921875,
+        "wall_seconds": 0.9775559999980032
+      }
+    },
+    {
+      "key": "C4-1-e5-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-1-e5",
+      "archive": "science-002/science-C4-1-e5-negative",
+      "result_sha256": "2a4b26fa34f5c40167debb55a1191e0bb3aab41a5538cecf9e85d904c927a1fe",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 88,
+        "parity_valid": 59,
+        "feasible": 1,
+        "minimum": 2,
+        "best_gap": 6
+      },
+      "all_choice": {
+        "gap": 6,
+        "pair": [
+          0,
+          8
+        ],
+        "retained": 1,
+        "blocked": 1,
+        "additional": 1,
+        "outside_changed": 2
+      },
+      "endpoint": {
+        "distinct_core": 13,
+        "parity_valid": 8,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 379358,
+        "input_bytes": 18844065,
+        "output_bytes": 6928,
+        "cpu_seconds": 0.875,
+        "wall_seconds": 0.8986440000589937
+      }
+    },
+    {
+      "key": "C4-1-e5-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 5,
+      "stream": "C4-1-e5",
+      "archive": "science-002/science-C4-1-e5-positive",
+      "result_sha256": "f8a984e1ca30b1dc934ca9893c78cb804bdac47df36337dcdcbe94c8f1fa435c",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 110,
+        "parity_valid": 43,
+        "feasible": 3,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          10
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 17,
+        "parity_valid": 9,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          10
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 383535,
+        "input_bytes": 18851373,
+        "output_bytes": 9365,
+        "cpu_seconds": 0.78125,
+        "wall_seconds": 0.8297782998997718
+      }
+    },
+    {
+      "key": "C4-1-e6-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-1-e6",
+      "archive": "science-002/science-C4-1-e6-negative",
+      "result_sha256": "be00d25341d4d533e7fb14207508e2a86bf82e17553133964aadd53774024373",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 65,
+        "parity_valid": 45,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 15,
+        "parity_valid": 9,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 371618,
+        "input_bytes": 18840848,
+        "output_bytes": 5845,
+        "cpu_seconds": 0.875,
+        "wall_seconds": 0.9442036999389529
+      }
+    },
+    {
+      "key": "C4-1-e6-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 7,
+      "stream": "C4-1-e6",
+      "archive": "science-002/science-C4-1-e6-positive",
+      "result_sha256": "54291e86cc9d8e2413b9214830bd8885a80896516f6087ed0b51ca3b967aafda",
+      "merged_release": 1,
+      "outside": 3,
+      "all": {
+        "distinct_core": 48,
+        "parity_valid": 34,
+        "feasible": 5,
+        "minimum": 0,
+        "best_gap": 3
+      },
+      "all_choice": {
+        "gap": 3,
+        "pair": [
+          0,
+          8
+        ],
+        "retained": 3,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 10,
+        "parity_valid": 6,
+        "feasible": 1,
+        "minimum": 2,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          8
+        ],
+        "retained": 1,
+        "blocked": 2,
+        "additional": 0,
+        "outside_changed": 2,
+        "defect": 3
+      },
+      "case": {
+        "events": 383131,
+        "input_bytes": 18850989,
+        "output_bytes": 9237,
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.890583899919875
+      }
+    },
+    {
+      "key": "C4-2-e2-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 1,
+      "stream": "C4-2-e2",
+      "archive": "science-002/science-C4-2-e2-negative",
+      "result_sha256": "e417381091428b802337a97b95f3b439ac3d931e3587e02cb92ecbd15c55255b",
+      "merged_release": 1,
+      "outside": 6,
+      "all": {
+        "distinct_core": 277,
+        "parity_valid": 235,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 31,
+        "parity_valid": 31,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 954661,
+        "input_bytes": 18858286,
+        "output_bytes": 11671,
+        "cpu_seconds": 0.671875,
+        "wall_seconds": 0.7125835000770167
+      }
+    },
+    {
+      "key": "C4-2-e2-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 89,
+      "stream": "C4-2-e2",
+      "archive": "science-002/science-C4-2-e2-positive",
+      "result_sha256": "9f8a15d97790ee30f1479cacda9049dbec46c42220e8fb67452bf77447228af1",
+      "merged_release": 1,
+      "outside": 6,
+      "all": {
+        "distinct_core": 248,
+        "parity_valid": 216,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "all_choice": {
+        "gap": 13,
+        "pair": [
+          0,
+          13
+        ],
+        "retained": 6,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 36,
+        "parity_valid": 36,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "endpoint_choice": {
+        "gap": 13,
+        "pair": [
+          0,
+          13
+        ],
+        "retained": 6,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 1026708,
+        "input_bytes": 18861621,
+        "output_bytes": 12779,
+        "cpu_seconds": 0.359375,
+        "wall_seconds": 0.38759360008407384
+      }
+    },
+    {
+      "key": "C4-2-e3-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 33,
+      "stream": "C4-2-e3",
+      "archive": "science-002/science-C4-2-e3-negative",
+      "result_sha256": "1a360af74b47f2b664038a80157cc45740a7806f4a290400ad1e673539aab751",
+      "merged_release": 1,
+      "outside": 6,
+      "all": {
+        "distinct_core": 345,
+        "parity_valid": 295,
+        "feasible": 4,
+        "minimum": 4,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          13
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 3,
+        "outside_changed": 4
+      },
+      "endpoint": {
+        "distinct_core": 55,
+        "parity_valid": 55,
+        "feasible": 2,
+        "minimum": 4,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          0,
+          13
+        ],
+        "retained": 2,
+        "blocked": 1,
+        "additional": 3,
+        "outside_changed": 4,
+        "defect": 2
+      },
+      "case": {
+        "events": 1102562,
+        "input_bytes": 18881464,
+        "output_bytes": 19398,
+        "cpu_seconds": 0.5625,
+        "wall_seconds": 0.6432902999222279
+      }
+    },
+    {
+      "key": "C4-2-e3-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C4-2-e3",
+      "archive": "science-002/science-C4-2-e3-positive",
+      "result_sha256": "63c1c4426d65c6acc849f2c42753aa1014d54842acc4eebb1daa64ae351c3a18",
+      "merged_release": 1,
+      "outside": 6,
+      "all": {
+        "distinct_core": 179,
+        "parity_valid": 85,
+        "feasible": 6,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "all_choice": {
+        "gap": 13,
+        "pair": [
+          0,
+          13
+        ],
+        "retained": 6,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 22,
+        "parity_valid": 22,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "endpoint_choice": {
+        "gap": 13,
+        "pair": [
+          0,
+          13
+        ],
+        "retained": 6,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 1
+      },
+      "case": {
+        "events": 587072,
+        "input_bytes": 18865577,
+        "output_bytes": 14094,
+        "cpu_seconds": 0.84375,
+        "wall_seconds": 0.9359967999625951
+      }
+    },
+    {
+      "key": "C4-2-e4-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 137,
+      "stream": "C4-2-e4",
+      "archive": "science-002/science-C4-2-e4-negative",
+      "result_sha256": "c323709a18371957fa57185e9eec180450bbfa1fa5f03b259cfc3c63bc389035",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 353,
+        "parity_valid": 257,
+        "feasible": 6,
+        "minimum": 3,
+        "best_gap": 0
+      },
+      "all_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          11
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 3,
+        "outside_changed": 3
+      },
+      "endpoint": {
+        "distinct_core": 32,
+        "parity_valid": 32,
+        "feasible": 1,
+        "minimum": 3,
+        "best_gap": 0
+      },
+      "endpoint_choice": {
+        "gap": 0,
+        "pair": [
+          1,
+          11
+        ],
+        "retained": 2,
+        "blocked": 0,
+        "additional": 3,
+        "outside_changed": 3,
+        "defect": 2
+      },
+      "case": {
+        "events": 1151028,
+        "input_bytes": 18880086,
+        "output_bytes": 18936,
+        "cpu_seconds": 0.96875,
+        "wall_seconds": 1.117095399997197
+      }
+    },
+    {
+      "key": "C4-2-e4-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C4-2-e4",
+      "archive": "science-002/science-C4-2-e4-positive",
+      "result_sha256": "6b55ec9144c3cba2c5ad14331ed7ea1b59d6b7533f178e5bf1062958b1b63fb8",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 259,
+        "parity_valid": 217,
+        "feasible": 7,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "all_choice": {
+        "gap": 13,
+        "pair": [
+          13,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 33,
+        "parity_valid": 33,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "endpoint_choice": {
+        "gap": 13,
+        "pair": [
+          13,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 819399,
+        "input_bytes": 18874937,
+        "output_bytes": 17223,
+        "cpu_seconds": 0.921875,
+        "wall_seconds": 1.0322327999165282
+      }
+    },
+    {
+      "key": "C4-2-e6-negative",
+      "status": "complete",
+      "role": "negative",
+      "ordinal": 161,
+      "stream": "C4-2-e6",
+      "archive": "science-002/science-C4-2-e6-negative",
+      "result_sha256": "0d78d6fd0f7cd59be2225b9546c7e31135252bcaf9d85cd3b4ab4b56251b51d3",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 231,
+        "parity_valid": 159,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "endpoint": {
+        "distinct_core": 26,
+        "parity_valid": 26,
+        "feasible": 0,
+        "minimum": null,
+        "best_gap": null
+      },
+      "case": {
+        "events": 699270,
+        "input_bytes": 18854477,
+        "output_bytes": 10394,
+        "cpu_seconds": 0.859375,
+        "wall_seconds": 0.9746553000295535
+      }
+    },
+    {
+      "key": "C4-2-e6-positive",
+      "status": "complete",
+      "role": "positive",
+      "ordinal": 1,
+      "stream": "C4-2-e6",
+      "archive": "science-002/science-C4-2-e6-positive",
+      "result_sha256": "2fc84f0b1afa6bccc28b152a315045813f8eab2cc017d12a7632c86f182b796f",
+      "merged_release": 2,
+      "outside": 5,
+      "all": {
+        "distinct_core": 337,
+        "parity_valid": 293,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "all_choice": {
+        "gap": 13,
+        "pair": [
+          13,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0
+      },
+      "endpoint": {
+        "distinct_core": 43,
+        "parity_valid": 43,
+        "feasible": 1,
+        "minimum": 0,
+        "best_gap": 13
+      },
+      "endpoint_choice": {
+        "gap": 13,
+        "pair": [
+          13,
+          0
+        ],
+        "retained": 5,
+        "blocked": 0,
+        "additional": 0,
+        "outside_changed": 0,
+        "defect": 2
+      },
+      "case": {
+        "events": 984134,
+        "input_bytes": 18869247,
+        "output_bytes": 15320,
+        "cpu_seconds": 0.9375,
+        "wall_seconds": 1.0379862000700086
+      }
+    }
+  ]
+}
