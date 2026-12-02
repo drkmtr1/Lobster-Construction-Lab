@@ -1808,3 +1808,7 @@ The Director accepts the exact D307 barrier, finite magnitude, affine, determina
 ## D308 nonlocal bridge and common-center closeout
 
 Independent mathematical and executed implementation gates admitted only the preselected four-face complement. The result is an independent bridge and exact scoped magnitude reduction awaiting Director disposition, plus provisional Y1 literal and Y2/Y3 formal-only with Y4 resource INCOMPLETE. Retain the actual Y4 cap, in-flight system and unvisited types. No defect repair, invalidation, rerun, Certification, extra counts or new strategy. C02 KEEP r4/v35. Sole next action is independent Director C01/S04 review of D308. [Single decision](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md) · [Admission](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md).
+
+## D308 Director acceptance and D309 symbolic intake
+
+The Director accepts D308's exact missing-maximum, distant bridge, quota preservation, bound and common-center reduction. Y1 remains provisional literal, Y2/Y3 provisional formal-only and Y4 INCOMPLETE. C02 KEEP r4/v35. After separate verified publication, D309 alone may develop and independently review common-center exchanges symbolically. [Acceptance](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md) · [Single decision](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md).

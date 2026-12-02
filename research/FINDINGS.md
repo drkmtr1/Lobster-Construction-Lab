@@ -5190,7 +5190,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D308 nonlocal consistent-subtree bridges and common-center reduction
 
-**Independent review passed. Director C01/S04 disposition pending.** An independent missing-maximum middle subtree and three exact edge differences supply a marked high host across separated actual paths of length at least three, using the same D306 quota bound and preserving all fixed quotas and physical names. The existing magnitude recurrence now leaves a finite residual or a common inactive even-degree center shared by all remaining growing hosts. A possible nongraceful original with at least two large coordinates has those hosts in this common-center configuration. Y1 remains provisional literal, Y2/Y3 provisional formal-only, and Y4 INCOMPLETE at the shared elimination-row cap. Arbitrary common-center supply, the finite residual, unbounded core size and the remaining ordinary complement are open. [Proofs](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/PROOFS.md) · [Closeout](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md).
+**Director-accepted at the exact symbolic scope.** An independent missing-maximum middle subtree and three exact edge differences supply a marked high host across separated actual paths of length at least three, using the same D306 quota bound and preserving all fixed quotas and physical names. The existing magnitude recurrence now leaves a finite residual or a common inactive even-degree center shared by all remaining growing hosts. A possible nongraceful original with at least two large coordinates has those hosts in this common-center configuration. Y1 remains provisional literal, Y2/Y3 provisional formal-only, and Y4 INCOMPLETE at the shared elimination-row cap. Arbitrary common-center supply, the finite residual, unbounded core size and the remaining ordinary complement are open. [Proofs](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/PROOFS.md) · [Closeout](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -5198,7 +5198,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D308-NONLOCAL-SUBTREE-BRIDGE",
   "investigations":["D308"],
   "kind":"standalone-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"Nonlocal consistent-subtree bridge and common-center reduction",
   "aliases":["missing maximum subtree","physical three-edge bridge","common inactive center","distance-three separated growers"],
   "mechanism":"Construct the actual middle subtree with independently equal positive inventories minus its maximum. Insert three exact bridge weights to close both palettes and recover a marked high growth port.",
@@ -5212,7 +5212,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D304-FOLDED-COLUMN-GROWTH","K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION","K-D307-BARRIER-AFFINE-SEAM"],
   "compatibility":[],
   "primary":["evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/PROOFS.md"],
-  "disposition":["research/FINDINGS.md::## D308 nonlocal consistent-subtree bridges and common-center reduction","evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md","evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D308 nonlocal consistent-subtree bridges and common-center reduction","evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md","evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/AUDIT_RESULTS.json","evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md","handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md"],
   "supersedes":[]
 }
