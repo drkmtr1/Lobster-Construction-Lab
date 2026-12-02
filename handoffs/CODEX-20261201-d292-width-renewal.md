@@ -1,0 +1,9 @@
+# D292 handoff — Independent Director C01/S04 review
+
+D292 proves exact fixed-layout arbitrary-width criteria for one parent and simultaneous independent widths at multiple parents. A supplied program extends the exact named D291 seed history at every unit increment, including zero-width faces. Parity-minimal compression retains the actual nonleaf core and preserves witnessing-spine eligibility under restoration. Retained caterpillar sweeps have independent simultaneous programs at their actual nonleaf spine hosts. [Proof](../research/D292_ARBITRARY_WIDTH_RENEWAL.md).
+
+The proposed universal fixed all-parent program fails on two unbounded kernel families. Every eligible-root compatible seed of an even corona star has an obstructed marked arm, even with unit lane reflections. The odd subdivided-star proof covers the declared unreflected program, including the minimal order-seven case. The actual four registered kernels have independent ordinary graceful constructions and complete D291 histories. These obstructions leave universal adaptive reconstruction and general independent magnitude supply open. [Proof and scopes](../research/D292_ARBITRARY_WIDTH_RENEWAL.md#4-two-all-seed-obstruction-families).
+
+The review audited the frozen 41-key crosswalk, four symbolic exclusions and 37 unvisited predicates. Fixed qualification and the archive audit passed. There was no scientific launch, repair or rerun. D291 acceptance was published separately at `3be46337a00bcd7494c3c768d2b931d257a546b9`. [Dispositions](../evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json) · [Reviews and accounting](../evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md) · [Artifact manifest](../evidence/validation/D292_WIDTH_RENEWAL/MANIFEST.json).
+
+**Sole next action:** Independent Director C01/S04 review of D292.

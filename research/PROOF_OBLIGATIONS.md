@@ -1718,3 +1718,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D291 remaining numeric recursive continuation
 
 **Director accepted at exact scope.** Exact per-step tests and independent sweep and port renewals establish full gap ancestry on the specified classes. All remaining registered D290 cases are audited positives. A general induction still needs a legal actual sequence whose simultaneous vacancies and surviving even edge order are independently guaranteed, or an alternate reconstruction beyond the gap restriction. Deepest-first structural feasibility alone does not choose such a sequence. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md) · [Acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+
+## D292 remaining independent magnitude reconstruction
+
+**Pending Director disposition.** Parity-minimal reduction, the exact simultaneous certificate and the retained caterpillar growth supplier discharge their stated scoped obligations. Universal fixed-layout all-parent supply is false. A general magnitude reduction must allow an alternate compatible layout or numerical construction beyond this fixed program and independently supply it on all required unbounded core structures. The universal full-history question of D291 and the general joint numerical phase question of D290 remain open at their prior scopes. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md) · [Handoff](../handoffs/CODEX-20261201-d292-width-renewal.md).

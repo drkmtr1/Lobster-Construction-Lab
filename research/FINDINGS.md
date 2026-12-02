@@ -4706,3 +4706,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D291_ADAPTIVE_PARITY_LANE_GAPS.md::## 1. Exact gap transition","research/D291_ADAPTIVE_PARITY_LANE_GAPS.md::## 2. Independent bypasses at unbounded order","research/D291_ADAPTIVE_PARITY_LANE_GAPS.md::## 4. Exact completed disposition and continuation gap"]
 }
 ```
+
+## D292 arbitrary-width parity-lane renewal
+
+**Independently reviewed, pending Director disposition.** Single-host renewal under a fixed gap pair is exactly width-one success plus outward signed odd conditions. At multiple actual hosts, the one-axis checks, outward foreign coefficients and exact affine prefix rows in both spectra characterize simultaneous independent renewal. Stable actual names give complete D291 history extension at every increment. Parity-minimal compression preserves the nonleaf core and witnessing-spine eligibility. Retained caterpillar sweeps supply independent growth at all actual nonleaf spine hosts. Two unbounded noncaterpillar kernel families exclude universal fixed all-parent supply. The four registered symbolic exclusions all have independently supplied ordinary labels and complete D291 histories. The other 37 registered predicates are unvisited. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md) · [Dispositions](../evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json) · [Reviews](../evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D292"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D292 arbitrary-width parity-lane renewal","evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d292-width-renewal.md","evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D292-ARBITRARY-WIDTH-LANE-RENEWAL",
+  "kind":"reconstruction",
+  "title":"Exact arbitrary-width and simultaneous parity-lane block renewal",
+  "aliases":["parity-minimal kernel","outward odd signed slope","all-parent leaf renewal","two-lane affine spectrum"],
+  "mechanism":"Keep two actual phase lane orders and certify independent width blocks by outward signs and exact spectrum prefix equations.",
+  "input":"Actual named graceful seed and its complete pair history, actual marked hosts and a fixed block program.",
+  "topology":"Sibling-leaf restoration at fixed named parents. Caterpillar sweeps supply their nonleaf spine hosts.",
+  "domain":"Exact conditional all-width criteria and nonleaf-core reduction, with two unbounded all-seed obstruction families to universal fixed all-parent supply.",
+  "ports":"Actual retained root and parent identities, two lane gaps per marked parent, and exact within-gap order.",
+  "resources":"Both phase palettes, same-phase half-weights, opposite-phase odd ranks, and stable leaf identities.",
+  "output":"Exact graceful expansion for all nonnegative independent widths, with complete D291 history extension for each coordinate order.",
+  "exclusion":"Even corona stars and odd subdivided stars exclude the declared universal fixed all-parent program. Four registered proofs and 37 unvisited predicates. Adaptive reconstruction remains open.",
+  "dependencies":["K-D291-ADAPTIVE-PARITY-LANE-GAPS"],
+  "primary":["research/D292_ARBITRARY_WIDTH_RENEWAL.md::## 1. Single-host theorem","research/D292_ARBITRARY_WIDTH_RENEWAL.md::## 2. Exact simultaneous all-width certificate","research/D292_ARBITRARY_WIDTH_RENEWAL.md::## 4. Two all-seed obstruction families"]
+}
+```

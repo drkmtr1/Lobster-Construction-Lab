@@ -1718,3 +1718,7 @@ The Director accepted these exact D284 restrictions and the independent adaptive
 ## D291 gap failure of particular compatible labelings
 
 **Director accepted at exact scope.** P4 with the specified gaps repeats an odd weight. The demonstrated compatible corona lift of quotient labels (1,4,0,2,3) fails every first gap retraction of that labeling. Its actual original is supplied by the constructive quotient sweep. The 27 residual original predicates all supplied, so there is no original-level exclusion. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Dispositions](../evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+
+## D292 universal fixed all-parent parity-lane renewal
+
+**Falsified in the declared architecture, pending Director disposition.** Every even corona star with a core of order at least four has an obstructed marked parent in every eligible-root compatible labeling. This unit obstruction also permits lane reflections. Every odd subdivided star with at least three arms excludes the fixed unreflected program. The order-seven case needs both inventories and has a direct odd collision. Both families have independent ordinary labels and complete gap histories. Four frozen predicates are excluded by proof, with 37 unvisited. Universal adaptive magnitude reconstruction remains open. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md#4-two-all-seed-obstruction-families) · [Dispositions](../evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json).

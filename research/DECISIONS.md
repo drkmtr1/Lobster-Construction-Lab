@@ -1647,3 +1647,9 @@ The D291 bounded investigation retained exactly the 27 residual keys after 159 i
 ## D291 Director acceptance and D292 authority
 
 The Director accepts D291 at its exact mathematical, bounded and qualification scopes. D292 alone is authorized, with active v28, adopted revision 2 and reliability v17. [Director disposition](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+
+## D292 arbitrary-width paired lane blocks
+
+Test the exact all-width affine certificate and parity-minimal kernel interface. Consume only exact bound prior histories, and use the independent inverse and complete lane-word decisions only after qualified primary exhaustion. [Registration](../evidence/validation/D292_WIDTH_RENEWAL/REGISTRATION.md).
+
+The two all-seed obstruction families settle the universal fixed-program question without traversal. Freeze the exact 41-kernel registration, record the four symbolic dispositions and leave the other 37 unvisited. Release fixed qualification and independent read-only verification only. Retain universal adaptive magnitude reconstruction as open and leave the next research choice to the Director. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md) · [Dispositions](../evidence/validation/D292_WIDTH_RENEWAL/DISPOSITIONS.json) · [Accounting](../evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md).

@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D292 arbitrary-width parity-lane renewal and universal magnitude reduction.
+**Current objective:** Independent Director review of the published D292 arbitrary-width parity-lane renewal and magnitude reduction.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D292 arbitrary-width parity-lane renewal and universal magnitude reduction.** [Acceptance and authority](evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D292.** The exact arbitrary-width and affine simultaneous renewal theorems, structural parity-minimal reduction and caterpillar growth are reviewed and pending Director disposition. Two unbounded obstruction families exclude universal fixed all-parent renewal, with four exact registered exclusions and 37 unvisited predicates. Universal adaptive magnitude reconstruction remains open. D291 acceptance was published separately at `3be46337a00bcd7494c3c768d2b931d257a546b9`. [Proof](research/D292_ARBITRARY_WIDTH_RENEWAL.md) · [Handoff](handoffs/CODEX-20261201-d292-width-renewal.md) · [D291 acceptance](evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).

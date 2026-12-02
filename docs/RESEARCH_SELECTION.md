@@ -152,3 +152,7 @@ The local phase rule and unbounded arbitrary-direct caterpillar supplier passed 
 ### D291 accepted closeout
 
 Exact lane-gap tests, constructive sweep bypasses and signed renewal passed separate review. The frozen residual classification is complete at its exact bounds. Universal complete ancestry remains open. D291 is Director-accepted at exact scope. D292 alone is authorized. [Proof](../research/D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md) · [Acceptance](../evidence/validation/D292_WIDTH_RENEWAL/D291_ACCEPTANCE.md).
+
+### D292 closeout pending Director review
+
+The exact arbitrary-width and simultaneous affine criteria passed separate review. Two unbounded all-seed obstruction families resolve the universal fixed all-parent test negatively, including four registered kernels with independent full seed histories. Fixed qualification passed. The other 37 registered predicates were unvisited after the symbolic stop, and general adaptive magnitude reconstruction remains open. The next action is independent Director C01/S04 review of D292. [Proof](../research/D292_ARBITRARY_WIDTH_RENEWAL.md) · [Handoff](../handoffs/CODEX-20261201-d292-width-renewal.md).

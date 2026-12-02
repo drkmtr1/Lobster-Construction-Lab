@@ -114,3 +114,7 @@ The fixed qualified initial release re-exercised the accepted D288 token order, 
 ## D291 fixed regression follow-through
 
 Both-order recurrence controls exercised the exact singleton/edge distinction. The actual invalid-incidence, root and menu guards, old order, syntax, helper, alias and JSON controls, native full drain, no-replace archive collision and stale binding passed. Independent pre-freeze review caught a draft reversed base-order expression and checked the corrected production paths on both parities. No failed D291 attempt or repair reserve. [Fixed controls](../evidence/validation/D291_LANE_GAPS/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Review](../evidence/validation/D291_LANE_GAPS/REVIEWS_AND_ACCOUNTING.md).
+
+## D292 fixed regression follow-through
+
+The fixed-only native release exercised signed inward folds, equal-gap foreign interference, empty lanes, zero widths, actual host and historical retraction checks, exact stale binding, same-length and malformed receipts, archive collision and controlled interruption with complete drain. The worker and independent archive auditor preserve the exact immutable sources and original names used. No unexpected execution defect or repair reserve arose. [Raw fixed controls](../evidence/validation/D292_WIDTH_RENEWAL/fixed-release-001/fixed-001/REGRESSIONS.json) · [Reviews](../evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md).
