@@ -182,3 +182,7 @@ The selected problem was independent root-consistent initialization and quantita
 The selected problem was independent two-extreme supply and exact joint quota capacity. The symbolic theorem and fixed originals passed separate reviews and qualification. The one bounded release closed all 3,617 arithmetic profiles positively. The certified lengths transfer to the stated divisible-distance profiles, and the unrestricted mixed-distance assertion and original complement remain open. [Proof](../research/D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Registration](../evidence/validation/D298_TWO_EXTREME_PACKING/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d298-two-extreme-packing.md).
 
 The Director accepted those exact scopes and forwarded D299 alone. [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
+
+### D299 closeout for Director C01/S04
+
+The selected problem was independent nonadjacent marked height and exact distributed sum-pair capacity. Separate reviews, fixed qualification and the independent audit passed. All five bounded compact predicates are positive at L=b. Both universal half-height questions and the original complement remain open. [Proof](../research/D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Registration](../evidence/validation/D299_MARKED_SUM_PAIRS/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d299-marked-sum-pairs.md).

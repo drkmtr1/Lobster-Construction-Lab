@@ -1717,3 +1717,9 @@ Stop after complete registered classification and independent audit. One qualifi
 ## D298 Director acceptance and D299 authority
 
 The Director accepts D298 at its exact proved and bounded scopes. Preserve earlier dispositions, D297 compactness and D298's unrestricted packing conjecture. D299 alone is authorized. The invalid local capture ref is preserved and does not block verified branch custody. Direct Project settings readback is unavailable. The Director reports readable v32, v33 is proposed, and v28 remains the last confirmed Owner-adopted repository record. [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
+
+## D299 nonadjacent height and exact sum-pair registration
+
+Use the marked-path quantitative fallback on actual parity bases and exact partial integer matching across separate residue rows. The wider-base and endpoint constructions handle distinct cases without extending the prior proofs beyond their premises. Universal half-height remains unresolved after symbolic review. Limit discovery to the five forwarded compact predicates with exact frozen bases and full original/reversal reconstruction. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Registration](../evidence/validation/D299_MARKED_SUM_PAIRS/REGISTRATION.md).
+
+Stop after the five compact positives and independent reconstruction audit. Every first palette attained L=b and its actual marked threshold. One qualified release, no adverse scientific start, unresolved case, repair or rerun. General half-height, compactness and the uncovered original domain remain open. Submit D299 for independent Director C01/S04 review. [Handoff](../handoffs/CODEX-20261201-d299-marked-sum-pairs.md).

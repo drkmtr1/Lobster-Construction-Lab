@@ -4916,3 +4916,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D299 marked consistent height and distributed sum pairs
+
+**Independently reviewed, pending Director disposition.** On any actual parity base place the selected root at zero and the chosen other host at height at least `2^(−(h−1))L`, with a branching-sensitive threshold and explicit determinant cap. Integral partial two-row allocation with exact color demands reconstructs actual nonroot pairs and the root residual. The exact two-rank and saturated single-layer cases refine assignment capacity. A sharp above-half obstruction concerns consistent bases. All five registered compact half-height cases attained L=b and admit exact full original and reverse reconstruction. Universal half-height and its compact form remain open. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Dispositions](../evidence/validation/D299_MARKED_SUM_PAIRS/science-release-001/science-001/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D299-MARKED-CONSISTENT-SUM-PAIRS",
+  "investigations":["D299"],
+  "kind":"reconstruction",
+  "status":"pending",
+  "title":"Nonadjacent consistent height and exact distributed sum-pair allocation",
+  "aliases":["marked height","dyadic path bound","anti-diagonal quotas","pooled partial matching"],
+  "mechanism":"Construct a marked consistent branch with dyadic control, preserve the height by exact determinants, and allocate colored pairs on distinct indexed rows.",
+  "input":"Actual parity base on a nonleaf core, selected distinct positive-quota hosts, exact actual even remainders and an admitted scale.",
+  "topology":"Arbitrary actual lobster cores with distinct marks at the stated numerical capacities.",
+  "domain":"Distance-sensitive and unary-sensitive independent base bounds, integral layer equivalence, exact two-rank and saturation supply, sufficient ordered and dispersed quotas, and five optimal compact positives.",
+  "ports":"Actual root zero, any marked nonroot host, and each actual nonroot pair parent.",
+  "resources":"Equal occupied positive spectra, separate left and right residue rows, exact color counts and unused root palette.",
+  "output":"Exact named graceful original and terminating reconstruction over the supplied quota union.",
+  "exclusion":"Strictly above half can fail at a three-vertex marked path. Prefix capacity alone is insufficient. Universal half-height and its compact form remain open.",
+  "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D298-TWO-EXTREME-CONSISTENT-PACKING"],
+  "compatibility":[],
+  "primary":["research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 1. Independent marked height","research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 3. Exact distributed sum-pair allocation","research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 4. Capacity bounds and obstructions","research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 6. Exact compact registry and residual"],
+  "disposition":["research/FINDINGS.md::## D299 marked consistent height and distributed sum pairs","evidence/validation/D299_MARKED_SUM_PAIRS/science-release-001/science-001/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d299-marked-sum-pairs.md","evidence/validation/D299_MARKED_SUM_PAIRS/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[]
+}
+```

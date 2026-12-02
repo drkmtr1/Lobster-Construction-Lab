@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D299 nonadjacent consistent heights and distributed sum-pair allocation.
+**Current objective:** Independent Director C01/S04 review of D299.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D299 nonadjacent consistent heights and distributed sum-pair allocation.** D298 is Director-accepted at `7f78626394e65759433246b78f3759cac6c65e39` at its exact proved and bounded scopes. D297 compactness and D298's unrestricted packing conjecture remain open. D299 alone is authorized. [D298 acceptance](evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D299.** The marked-height determinant fallback and distributed integer allocation passed separate review. All five genuine compact predicates attained L=b and all reconstructed originals and reversals passed independent audit. Universal half-height, compactness and the original complement outside proved quotas remain open. D298 acceptance was separately published at `3c177f60b0fece5746ebef81cdc78ce8120f1bff`. [Proof](research/D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Handoff](handoffs/CODEX-20261201-d299-marked-sum-pairs.md) · [D298 acceptance](evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
