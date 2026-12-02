@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Independent Director C01/S04 review of D297.
+**Current objective:** D298 two-extreme consistent bases and colored distance-pair packing.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D297.** The exact determinant bound and named dominant-quota reconstruction passed independent review. All five bounded bases attained `L=b`, and the ten expanded original and reversal certificates passed. Universal compact consistency and the nondominant complement remain open. D296 acceptance was separately published at `e7d3d90f42ae5a8b4a5f9ac9d3d0a20a889ca65b`, with its two unvisited pump traversals and all historical dispositions preserved. [D297 proof](research/D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Handoff](handoffs/CODEX-20261201-d297-consistent-bases.md) · [D296 acceptance](evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
+**D298 two-extreme consistent bases and colored distance-pair packing.** D297 is Director-accepted at `0c826695f717fa96def3515dbc2a9c2e39584557`, including the five exact compact positives. Universal compact consistency and the nondominant complement remain open. Preserve all historical dispositions. D298 alone is authorized. [D297 acceptance](evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).

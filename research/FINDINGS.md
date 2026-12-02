@@ -4859,7 +4859,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D297 root-consistent parity bases and mixed-quota reconstruction
 
-**Independently reviewed, pending Director disposition.** Superdock’s qualitative existence theorem supplies consistency at any actual designated vertex. Exact tight-row determinants yield an independent bound `L≤floor(sqrt(5^b))≤5^s` on the parity base. At any selected positive-quota host, scale when necessary, restore even nonroot remainders with equal-palette reflected pairs at their own hosts, then consume the remaining common inventory at zero. The stated uniform and ordered sharper thresholds supply exact mixed quotas on every core with enough leaves at the selected root. A root-end caterpillar sweep and every star core supply compact bases at `L=b` under the respective premises. All five registered bases reached `L=b` and the actual reconstructed originals and reversals passed independent audit. The universal compact bound and nondominant complement remain open. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Dispositions](../evidence/validation/D297_CONSISTENT_BASES/science-release-001/science-001/DISPOSITIONS.json).
+**Director accepted at exact scope.** Superdock’s qualitative existence theorem supplies consistency at any actual designated vertex. Exact tight-row determinants yield an independent bound `L≤floor(sqrt(5^b))≤5^s` on the parity base. At any selected positive-quota host, scale when necessary, restore even nonroot remainders with equal-palette reflected pairs at their own hosts, then consume the remaining common inventory at zero. The stated uniform and ordered sharper thresholds supply exact mixed quotas on every core with enough leaves at the selected root. A root-end caterpillar sweep and every star core supply compact bases at `L=b` under the respective premises. All five registered bases reached `L=b` and the actual reconstructed originals and reversals passed independent audit. The universal compact bound and nondominant complement remain open. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Dispositions](../evidence/validation/D297_CONSISTENT_BASES/science-release-001/science-001/DISPOSITIONS.json) · [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).
 
 ```lcl-capability
 {
@@ -4867,7 +4867,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D297-ROOT-CONSISTENT-PARITY-BASES",
   "investigations":["D297"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"Quantified root-consistent parity base and mixed-quota reconstruction",
   "aliases":["equal positive palette","consistent labeling","determinant bound","dominant quota"],
   "mechanism":"Independently supply a consistent parity base, bound the maximum by tight-row determinants, and restore actual even remainders with reflected pairs before the zero-host append.",
@@ -4881,7 +4881,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D293-COMPACT-EXACT-SPECTRUM","K-D296-NONUNIFORM-AFFINE-STRIPS"],
   "compatibility":[],
   "primary":["research/D297_ROOT_CONSISTENT_PARITY_BASES.md::## 2. Exact determinant fallback","research/D297_ROOT_CONSISTENT_PARITY_BASES.md::## 3. Exact mixed-quota completion and sharper order","research/D297_ROOT_CONSISTENT_PARITY_BASES.md::## 5. Registered compact-consistency results"],
-  "disposition":["research/FINDINGS.md::## D297 root-consistent parity bases and mixed-quota reconstruction","evidence/validation/D297_CONSISTENT_BASES/science-release-001/science-001/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D297 root-consistent parity bases and mixed-quota reconstruction","evidence/validation/D297_CONSISTENT_BASES/science-release-001/science-001/DISPOSITIONS.json","evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d297-consistent-bases.md","evidence/validation/D297_CONSISTENT_BASES/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[]
 }

@@ -228,6 +228,8 @@ MT-03/04/07/08/09/10/11/12/13 gain exact scaled-base colored layer allocation an
 
 MT-03/04/07/08/09/10/11/12/13 gain exact stable signed-fold allocation and effective fixed-template semilinearity. A nonuniform path family bypasses the D295 proper-progression restriction on its stated magnitude progression. Shifted midpoint reservoirs and independently repeatable maximum-host walks enlarge quantified domains. Both registered shifted pump predicates fail by a forced label collision. The S07 complement is independently available template selection on arbitrary cores and mixed quotas. [Proof](D296_NONUNIFORM_AFFINE_STRIPS.md) · [Handoff](../handoffs/CODEX-20261201-d296-affine-strips.md). [Acceptance](../evidence/validation/D297_CONSISTENT_BASES/D296_ACCEPTANCE.md).
 
-### D297 root-consistent parity bases pending Director disposition
+### D297 accepted root-consistent parity bases
 
 For MT-03/04/07/08/09/10/11/12/13, consistency initializes every actual parity base independently, with determinant-bounded integer labels. One sufficient selected root reserve permits all independently varied nonroot quotas under the explicit bound, including zero quotas and retained named odd leaves. The S07 bridge is equal-palette pair restoration on arbitrary physical cores. Every registered bounded base reached the optimum L=b. General linear compact supply remains open, and nondominant original quotas outside the proved supplier union still require an exact construction. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Audit](../evidence/validation/D297_CONSISTENT_BASES/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d297-consistent-bases.md).
+
+The Director accepted these scopes, including all five registered positives. D298 alone is forwarded to investigate two adjacent reservoirs and exact indexed packing. [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).
