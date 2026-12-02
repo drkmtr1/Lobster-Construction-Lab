@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Independent Director review of the published D293 compact exact-spectrum reconstruction and component isometries.
+**Current objective:** D294 core-spectrum exchange and forced-sign component allocation.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D293.** The full-original compact initializer, reversible bounded component moves, double-star repair and fixed-magnitude limitations passed independent review and await Director disposition. The registered release yielded eight audited histories, one incomplete case at its event ceiling and six unvisited cases. Universal bounded reachability remains open. D292 acceptance was published separately at `420bc46ceded5b4471372a40775266ae21a3eb42`; its four symbolic exclusions and 37 unvisited cases remain intact. [Proof](research/D293_COMPACT_EXACT_SPECTRUM.md) · [Handoff](handoffs/CODEX-20261201-d293-compact-spectrum.md) · [D292 acceptance](evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).
+**D294 core-spectrum exchange and forced-sign component allocation.** D293 is Director-accepted at `13748f2481268be1df1eebfab074d4d34c5c19af` in its exact theorem, obstruction and eight finite-history scopes. One INCOMPLETE and six UNVISITED persist. D294 alone is authorized. [D293 acceptance](evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).

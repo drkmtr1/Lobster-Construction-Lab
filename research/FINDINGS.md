@@ -4739,15 +4739,15 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D293 compact exact-spectrum reconstruction
 
-**Independently reviewed, pending Director disposition.** An independent nonleaf-caterpillar sweep and grouped original pendant weights give every actual lobster an injective potential assignment with exact edge spectrum and span at most (m+s). One- or two-cut component isometries give an exact reversible transition at the fixed cap. Every compact double star is repaired in one two-cut move, and any successful repair of its compact source must reassign an edge magnitude. A path-sum condition gives a more general fixed-magnitude obstruction. One qualified release yielded eight literal histories, one incomplete case at its event ceiling, and six unvisited cases. Universal bounded reachability remains open. [Proof](D293_COMPACT_EXACT_SPECTRUM.md) · [Exact dispositions](../evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
+**Director accepted at exact scope.** An independent nonleaf-caterpillar sweep and grouped original pendant weights give every actual lobster an injective potential assignment with exact edge spectrum and span at most (m+s). One- or two-cut component isometries give an exact reversible transition at the fixed cap. Every compact double star is repaired in one two-cut move, and any successful repair of its compact source must reassign an edge magnitude. A path-sum condition gives a more general fixed-magnitude obstruction. One qualified release yielded eight literal histories, one incomplete case at its event ceiling, and six unvisited cases. Universal bounded reachability remains open. [Proof](D293_COMPACT_EXACT_SPECTRUM.md) · [Exact dispositions](../evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D293"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D293 compact exact-spectrum reconstruction","evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D293 compact exact-spectrum reconstruction","evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json","evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d293-compact-spectrum.md","evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D293-COMPACT-EXACT-SPECTRUM",

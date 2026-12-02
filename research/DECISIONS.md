@@ -1663,3 +1663,7 @@ The Director accepts D292 at exact theorem, supplier, obstruction and qualificat
 Initialize the actual full lobster from a graceful labeling of its nonleaf caterpillar. Move one or two cut components while preserving the full spectrum and original edges. This removes restrictions on physical phase and fixed low spectrum attachment. Test the compact seed scope, reversible transitions, a quantified two-host repair and the independently bounded 15 named predicates. [Registration](../evidence/validation/D293_COMPACT_SPECTRUM/REGISTRATION.md).
 
 The fixed and independent audits qualified the single release under D280 containment. Preserve eight exact successful histories. Stop at the first registered per-case ceiling on the enlarged order-11 subdivided star and retain six unvisited predicates. There was no defect or rerun. Preserve the quantified compact double-star repair and weight-reassignment obstruction, with universal reachability still open. [Accounting and exact statuses](../evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md).
+
+## D293 Director acceptance and D294 authority
+
+The Director accepts D293 at its exact scopes and preserves the capped and unvisited predicates. D294 alone is authorized under the last confirmed v28, adopted revision 2 and reliability v17. v29 remains proposed. [Director acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
