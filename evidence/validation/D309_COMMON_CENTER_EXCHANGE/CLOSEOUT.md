@@ -1,0 +1,11 @@
+# D309 symbolic closeout
+
+D308 acceptance was recorded and published first at commit 1019c541c830db2534ddfe26517920cb063823a0, directly above the reviewed D308 checkpoint. D309 developed the issued symbolic exchanges only. A separate mathematical reviewer passed the exact proof and Y4 bytes. Director disposition remains pending. [Acceptance](D308_ACCEPTANCE.md) · [Decision](DECISION.md) · [Independent review](INDEPENDENT_REVIEW.md).
+
+The named common-center theorem covers degree at least six, all degree-four cases including two inactive even-degree nonleaf side neighbors, and degree two with at least one nonleaf grow endpoint. It preserves literal fixed quotas, independent growing parities, b_R≤5s+P, D307's width bound and the D306 A(s,P) threshold. The three-vertex endpoint-only class keeps its exact D307 architectural obstruction and independently graceful D290 bypass. Combined with D306–D308, at fixed s every original with any quota ≥L_(s+1) is independently graceful across all supports. The remaining magnitudes at each s form a finite residual without an asserted decision, bound on core size, or complete ordinary classification. [Proofs](PROOFS.md).
+
+The separate by-hand Y4-y-base proof supplies the literal original and reversal at m=1024, with B=27, pure cut 108 and exact selected growth threshold (0,1193,1,1,1,1). D308 Y4 remains INCOMPLETE at 5,000,000 rows, with its interrupted system and 867,924 unvisited types. Y1 stays PROVISIONAL literal and Y2/Y3 PROVISIONAL formal-only. All frozen source bytes and earlier dispositions are retained. [New Y4 argument](Y4_SYMBOLIC.md) · [Historical closeout](../D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md).
+
+Zero scientific workers, runs, nodes, experiments, numerical search, certificate replay, repairs, reruns, accelerator use or Certification. Only administrative source/identity, Git, document and navigation operations. The preliminary and final proof review were within the two-round limit. H04 computational reserves do not apply. C02 KEEP revision 4/v35. External Project settings remain Owner-controlled. [Accounting and custody](NAVIGATION_AND_CUSTODY.md) · [Handoff](../../../handoffs/CODEX-20261202-d309-common-center-exchange.md).
+
+Sole terminal action: independent Director C01/S04 review of D309.

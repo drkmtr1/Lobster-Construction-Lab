@@ -2,9 +2,11 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D309 symbolic Development is the sole authorized task after separate D308 acceptance readback.
+**Current objective:** D309 symbolic Development closed, awaiting independent Director C01/S04 review.
 
 ## Checkpoints and authority
+
+- **Pending D309 closeout:** The all-support finite magnitude reduction at fixed core size uses named common-center exchanges and the retained P3 ordinary bypass. The new by-hand Y4-y-base witness is separate from historical Y4 INCOMPLETE. D308 acceptance was separately published at 1019c541c830db2534ddfe26517920cb063823a0 before D309 research. [D309 proofs](evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Closeout](evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d309-common-center-exchange.md).
 
 - **Latest Director acceptance:** D308 independent missing-maximum, distant bridge, fixed quotas, unchanged bound and exact common-center reduction accepted. [Acceptance](evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md). Y1 provisional literal, Y2/Y3 provisional formal-only and Y4 INCOMPLETE at the shared row cap. [Closeout](evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md).
 
@@ -33,4 +35,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After separate acceptance readback, complete only the [D309 symbolic exchange packet](evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md).**
+**Independent Director C01/S04 review of D309.**

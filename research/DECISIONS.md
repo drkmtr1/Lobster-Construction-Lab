@@ -1812,3 +1812,7 @@ Independent mathematical and executed implementation gates admitted only the pre
 ## D308 Director acceptance and D309 symbolic intake
 
 The Director accepts D308's exact missing-maximum, distant bridge, quota preservation, bound and common-center reduction. Y1 remains provisional literal, Y2/Y3 provisional formal-only and Y4 INCOMPLETE. C02 KEEP r4/v35. After separate verified publication, D309 alone may develop and independently review common-center exchanges symbolically. [Acceptance](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md) · [Single decision](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md).
+
+## D309 symbolic exchange closeout
+
+The Owner-authorized symbolic work supplies exact common-center exchanges with D306 bounds and the existing ordinary P3 sweep. The combined all-support finite magnitude reduction and independent literal Y4 witness await Director disposition. D308 Y4 remains INCOMPLETE. Zero scientific execution, replay, repair, rerun or Certification. C02 KEEP r4/v35. The broader finite residual and structural question return to independent Director C01/S04 review. [Single decision](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md) · [Closeout](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md).

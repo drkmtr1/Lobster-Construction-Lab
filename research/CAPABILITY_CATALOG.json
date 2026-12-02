@@ -8057,6 +8057,63 @@
       "title": "Nonlocal consistent-subtree bridge and common-center reduction",
       "topology": "Arbitrary actual caterpillar cores including zero barriers and fixed off-path subtrees."
     },
+    "K-D309-COMMON-CENTER-MAGNITUDE": {
+      "aliases": [
+        "four-neighbor exchange",
+        "degree-two center exchange",
+        "common center fixed quota",
+        "all-support magnitude reduction"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D304-FOLDED-COLUMN-GROWTH",
+        "K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY",
+        "K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION",
+        "K-D307-BARRIER-AFFINE-SEAM",
+        "K-D308-NONLOCAL-SUBTREE-BRIDGE"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D309 common-center exchanges and all-support finite magnitude reduction",
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5221",
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md"
+      ],
+      "domain": "Common-center selected growth above unchanged A(s,P), or ordinary P3 bypass; combined ordinary supply when some actual quota reaches L_(s+1).",
+      "exclusion": "D307 P3 architectural exclusion persists; no finite magnitude residual decision or bound on core size. The separate Y4 literal proof leaves its historical Discovery INCOMPLETE.",
+      "id": "K-D309-COMMON-CENTER-MAGNITUDE",
+      "input": "Actual nonleaf caterpillar core, exact fixed quotas off the grow set, and positive growing parities.",
+      "investigations": [
+        "D309"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Exact named seed ownership and paired-child completion produce pure zero seams for selected growth; a D290 ordinary bypass handles the P3 seam exception.",
+      "navigation": [
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md",
+        "handoffs/CODEX-20261202-d309-common-center-exchange.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md",
+        "handoffs/CODEX-20261202-d309-common-center-exchange.md"
+      ],
+      "origin": "research/FINDINGS.md:5225",
+      "output": "Exact named ordinary labelings on the stated domain and an effective finite magnitude residual for every support at fixed s.",
+      "ports": "Actual zero grow root, opposite high grow buffer, named reserved core or pendant children.",
+      "primary": [
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md",
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md",
+        "evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md"
+      ],
+      "resources": "Exact positive seed palettes, dyadic classes, signed affine ownership, pure zero seam and selected guarded growth.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Common-center exchanges and all-support finite magnitude reduction",
+      "topology": "Arbitrary actual caterpillar core with growers at neighbors of one inactive even-degree center; combined reduction across all cores at each fixed size."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9083,9 +9140,25 @@
       "sha256_lf": "d0885d9d03e782a9ed8776138b10b9b903711020f366ef800419f8b72543e2b1",
       "utf8_lf_bytes": 13689
     },
+    "evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md": {
+      "sha256_lf": "bb8efc6680c9c8bd9d98f5e9c19310b651ed41fd06baea49cf7f96fcd9a2a46f",
+      "utf8_lf_bytes": 2293
+    },
     "evidence/validation/D309_COMMON_CENTER_EXCHANGE/D308_ACCEPTANCE.md": {
       "sha256_lf": "b1dc76d2fef680999d296d66a14e5264974046bd3895f0fab551170309ad6d08",
       "utf8_lf_bytes": 1750
+    },
+    "evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md": {
+      "sha256_lf": "f56798782542968aaf96010507bbc7c46efbeba6685436384b3e501358ffb726",
+      "utf8_lf_bytes": 5170
+    },
+    "evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md": {
+      "sha256_lf": "4650de48a2233fa95bb6f364be64f6df08e843993b6a86ebcb50f35c5df37b3e",
+      "utf8_lf_bytes": 21640
+    },
+    "evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md": {
+      "sha256_lf": "33f45cbd8e2774bddb5a4497eeaa85173eac432833affc7ee74b74cd5543977f",
+      "utf8_lf_bytes": 4039
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9294,6 +9367,10 @@
     "handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md": {
       "sha256_lf": "24e179a4b86ba336975c250c5fca2b2a7cc71f380bdba3bf21b4b8fcdb7d1086",
       "utf8_lf_bytes": 3935
+    },
+    "handoffs/CODEX-20261202-d309-common-center-exchange.md": {
+      "sha256_lf": "d005d5aba4dbcfb350b6564f540d554bc066ed9c25dcd1475efa65b4d5505e00",
+      "utf8_lf_bytes": 2837
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9656,16 +9733,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "e1c4ec52b2028e8dc29ea81341a9abac3db720cfb29490c0b4d44fd46e44045e",
-      "utf8_lf_bytes": 397248
+      "sha256_lf": "e1952e3e57cd3e83045000257eddc8b25936dbde92ac1757ef11da46978d17a6",
+      "utf8_lf_bytes": 397899
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "f76360462fbffc7e3fbde73f2278277ac5af7aae4b983e5ec0e5718252dc87ca",
-      "utf8_lf_bytes": 206216
+      "sha256_lf": "2985c55f2aa94b383b40f52c000e34df512fa973957abf08a83c8a844511f57b",
+      "utf8_lf_bytes": 207029
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "0ab54aed1632cacc1bb9ddc89970c2213ea2e85bdb81b9a773c0c565389cc6f1",
-      "utf8_lf_bytes": 550030
+      "sha256_lf": "4238fb5594b36a4dd49b8f9b06f8711d790dd69d49efa1368b8c7c1f9a60bbd5",
+      "utf8_lf_bytes": 553367
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9736,8 +9813,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "1c5e84cdbb05ccc39b61a8be98e8dc571ccb344bd3672b0b3b980e79d38e113c",
-      "utf8_lf_bytes": 237023
+      "sha256_lf": "bb99e01c5c4b3e3c7160f16728d71ebb230ec24bc63e06311cfe318122bd49d2",
+      "utf8_lf_bytes": 237761
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

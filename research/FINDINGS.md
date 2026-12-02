@@ -5217,3 +5217,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D309 common-center exchanges and all-support finite magnitude reduction
+
+**Symbolic Development, pending independent Director C01/S04 disposition.** Exact named common-center exchanges supply independently selected growth on every such face other than the accepted P3 architectural exclusion, which has the independent ordinary D290 sweep. The degree-four double-barrier and degree-two odd-child extensions close the gaps in the initial seeds without increasing retained quotas or the uniform D306 bound. Combined with D306–D308, every original with fixed core size s and any quota ≥L_(s+1) has ordinary supply, for every support. The finite-at-each-s residual, unbounded core size and the ordinary complement of the accepted supplier union remain. D309 also derives a separate by-hand witness for Y4-y-base and its frozen reversal and exact selected growth interface at width 27. D308 Y4 remains historically INCOMPLETE. [Proofs](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Literal Y4](../evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D309-COMMON-CENTER-MAGNITUDE",
+  "investigations":["D309"],
+  "kind":"standalone-supplier",
+  "status":"pending",
+  "title":"Common-center exchanges and all-support finite magnitude reduction",
+  "aliases":["four-neighbor exchange","degree-two center exchange","common center fixed quota","all-support magnitude reduction"],
+  "mechanism":"Exact named seed ownership and paired-child completion produce pure zero seams for selected growth; a D290 ordinary bypass handles the P3 seam exception.",
+  "input":"Actual nonleaf caterpillar core, exact fixed quotas off the grow set, and positive growing parities.",
+  "topology":"Arbitrary actual caterpillar core with growers at neighbors of one inactive even-degree center; combined reduction across all cores at each fixed size.",
+  "domain":"Common-center selected growth above unchanged A(s,P), or ordinary P3 bypass; combined ordinary supply when some actual quota reaches L_(s+1).",
+  "ports":"Actual zero grow root, opposite high grow buffer, named reserved core or pendant children.",
+  "resources":"Exact positive seed palettes, dyadic classes, signed affine ownership, pure zero seam and selected guarded growth.",
+  "output":"Exact named ordinary labelings on the stated domain and an effective finite magnitude residual for every support at fixed s.",
+  "exclusion":"D307 P3 architectural exclusion persists; no finite magnitude residual decision or bound on core size. The separate Y4 literal proof leaves its historical Discovery INCOMPLETE.",
+  "dependencies":["K-D304-FOLDED-COLUMN-GROWTH","K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY","K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION","K-D307-BARRIER-AFFINE-SEAM","K-D308-NONLOCAL-SUBTREE-BRIDGE"],
+  "compatibility":[],
+  "primary":["evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md","evidence/validation/D309_COMMON_CENTER_EXCHANGE/Y4_SYMBOLIC.md"],
+  "disposition":["research/FINDINGS.md::## D309 common-center exchanges and all-support finite magnitude reduction","evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D309_COMMON_CENTER_EXCHANGE/DECISION.md","handoffs/CODEX-20261202-d309-common-center-exchange.md"],
+  "supersedes":[]
+}
+```
