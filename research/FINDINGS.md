@@ -4777,7 +4777,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "investigations":["D294"],
   "status":"pending",
   "compatibility":[],
-  "disposition":["research/FINDINGS.md::## D294 core-spectrum exchange and forced-sign components","evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D294 core-spectrum exchange and forced-sign components","evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json","evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d294-core-spectrum.md","evidence/validation/D294_CORE_SPECTRUM/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[],
   "id":"K-D294-CORE-SPECTRUM-EXCHANGE",

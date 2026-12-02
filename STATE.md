@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Independent Director review of the published D294 core-spectrum exchange and forced-sign component allocation.
+**Current objective:** D295 residue-layer inflation and pooled quota circulation.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D294.** The exact component allocator, quantified double-star and unit-corona suppliers, extreme last-bank renewal and stated endpoint limitations passed independent review and await Director disposition. One source-compatible endpoint was audited. The independent traversal for `[[4,5,6]]` hit its cap after primary exhaustion, leaving one INCOMPLETE and four unvisited. General mixed-quota selection remains open. D293 acceptance was published separately at `cea6be6382ed6ed9927a24b14994d1d08efb1bd7`, preserving all historical outcomes. [Proof](research/D294_CORE_SPECTRUM_EXCHANGE.md) · [Handoff](handoffs/CODEX-20261201-d294-core-spectrum.md) · [D293 acceptance](evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
+**D295 residue-layer inflation and pooled quota circulation.** D294 is Director-accepted at `1e5ab2675dfd48dcc68b69488df75a255466b84d` at its exact scopes. Preserve the INCOMPLETE case, four UNVISITED cases, one pre-science repair and zero reruns or exclusions. D295 alone is authorized. [D294 acceptance](evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md).
