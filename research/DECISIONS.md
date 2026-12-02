@@ -1800,3 +1800,7 @@ Accept D306 selected-host growth, marked pairing, independent bands, singleton d
 ## D307 structural affine closeout
 
 The independently reviewed scoped proof and actual fixed admission satisfied D.2 for the preselected X1–X4 Discovery batch. All four first witnesses and their literal checks remain provisional, with unvisited systems preserved. No scientific cap, defect repair, rerun, Certification or new strategy. C02 KEEP r4/v35. Preserve the accepted ordinary union, separate barrier limits and every historical scope. Sole next action is Director C01/S04 review of D307. [Single decision](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md) · [Admission](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md).
+
+## D307 Director acceptance and D308 intake
+
+The Director accepts the exact D307 barrier, finite magnitude, affine, determinant and P3 results and provisional X1–X4 custody. D308 alone studies independent distant nonlocal bridges and the bounded common-center complement. C02 KEEP r4/v35. [D307 acceptance](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/D307_ACCEPTANCE.md) · [D308 decision](../evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/DECISION.md).

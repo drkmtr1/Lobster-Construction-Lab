@@ -5160,7 +5160,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D307 structural barrier reduction and width-independent affine realizability
 
-**Independently reviewed, pending Director C01/S04.** On an actual caterpillar core, D306 marked eligibility for two or more growers is exactly the existence of two growers in one component after deleting inactive even-degree vertices analytically. The magnitude reduction covers barrier-free supports and otherwise bounds the number of potentially large coordinates per component. Prescribed retained trees admit a pure-zero-seam base with a marked high grow host exactly when a finite signed affine system has positive low coordinates and no unavoidable same-class collision. A determinant bound supplies finite width whenever such a base exists. The P3 endpoint-only obstruction holds at both positive parities and retains its independent ordinary bypass. X1–X4 remain PROVISIONAL exact formal and literal inputs, with conditional growth at their particular fixed quotas. [Proofs](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/PROOFS.md) · [Closeout](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md).
+**Director accepted at exact scope.** On an actual caterpillar core, D306 marked eligibility for two or more growers is exactly the existence of two growers in one component after deleting inactive even-degree vertices analytically. The magnitude reduction covers barrier-free supports and otherwise bounds the number of potentially large coordinates per component. Prescribed retained trees admit a pure-zero-seam base with a marked high grow host exactly when a finite signed affine system has positive low coordinates and no unavoidable same-class collision. A determinant bound supplies finite width whenever such a base exists. The P3 endpoint-only obstruction holds at both positive parities and retains its independent ordinary bypass. X1–X4 remain PROVISIONAL exact formal and literal inputs, with conditional growth at their particular fixed quotas. [Proofs](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/PROOFS.md) · [Closeout](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -5168,7 +5168,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D307-BARRIER-AFFINE-SEAM",
   "investigations":["D307"],
   "kind":"standalone-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"Marked structural barriers and width-independent affine seam decision",
   "aliases":["pure zero anchor","barrier-separated quota reduction","signed affine kernel","Fourier-Motzkin"],
   "mechanism":"Find actual grow hosts connected without inactive even-degree vertices; separately decide specified retained counts using finite signed slope ownership and exact rational feasibility.",
@@ -5182,7 +5182,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION","K-D304-FOLDED-COLUMN-GROWTH","K-D301-RESIDUAL-RESOURCE-PATHS"],
   "compatibility":[],
   "primary":["evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/PROOFS.md"],
-  "disposition":["research/FINDINGS.md::## D307 structural barrier reduction and width-independent affine realizability","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D307 structural barrier reduction and width-independent affine realizability","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/CLOSEOUT.md","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/AUDIT_RESULTS.json","evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/D307_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md","handoffs/CODEX-20261202-d307-structural-affine-realizability.md"],
   "supersedes":[]
 }
