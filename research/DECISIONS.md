@@ -1755,3 +1755,7 @@ After independent scope/readiness review and native fixed qualification, use bot
 ## D302 Director acceptance and D303 intake
 
 Accept D302's exact proofs and provisional custody. Keep the fixed P4 result separate from the two provisional T-only S histories, and retain all nine incomplete outcomes. D303 tests a direct independent core exchange and simultaneous residual consumer at the original size. Publish this acceptance before D303 admission. C02 KEEP revision 3/v34. [Acceptance](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
+
+## D303 finite core-only exchange batch and closeout
+
+Freeze literal A23/B23/C30/D/E, independently verify L/S and original identities, and release fair prospective unchanged/one/two-cut streams only after D.1. Use a separately reviewed minimal singleton-boundary fixed repair and retain the failed bytes. Preserve five provisional endpoints and unvisited upper strata, one independently reviewed quantified core-A exchange and no authoritative computational negative. Stop without rerun, Certification or any additional family. C02 KEEP revision 3/v34. [Registration](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/REGISTRATION.md) · [Closeout](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).

@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D303 parity-guided core-spectrum exchange and simultaneous original reconstruction.
+**Current objective:** Preserve the D303 core-spectrum exchange closeout for independent Director review.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D303 only.** After separate D302 acceptance publication is verified, complete D303's independently reviewed Development and executed D.1 admission before any registered Discovery search. D302 has accepted symbolic scope and provisional custody. A14 and A32 remain PROVISIONAL and the other nine goals INCOMPLETE. [D302 acceptance](evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md) · [Original D302 handoff](handoffs/CODEX-20261202-d302-transfer-renewal.md).
+**Independent Director C01/S04 review of D303.** The bounded campaign closed with five provisional original certificates, one independently reviewed quantified core-A exchange theorem, one fixed singleton repair and zero scientific reruns or Certification. D302's exact symbolic acceptance and provisional custody were published separately at `ec1d015bf7e057b8072e4b52133ce6d60ac11ad5`. Its nine INCOMPLETE outcomes remain historical. [D303 handoff](handoffs/CODEX-20261202-d303-core-spectrum-exchange.md) · [D303 closeout](evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md).

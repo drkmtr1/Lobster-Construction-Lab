@@ -5036,3 +5036,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D303 parity-guided core-spectrum exchange and simultaneous reconstruction
+
+**Independently reviewed, Director disposition pending.** The original degree parity reorganizes as an exact sum of magnitudes of physically marked cuts plus a root term. An odd marked sum admits an abstract parity repair on at most two core edges. From the independent L/S cores, anchored one/two-cut signed placements followed by exact simultaneous colored quotas give an original-size consumer. A23, B23, C30, D and E have audited provisional endpoints. The quantified core-A exchange swaps `m−2,m−1` on actual S cuts and completes exactly for even α on the positive odd-total domain with β≥3. No general geometric or quota-selection theorem follows. [Cut proofs and strategy](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/SELECTION_AND_PROOFS.md) · [Quantified proof](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/DEVELOPMENT.md) · [Independent audit](../evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/AUDIT_RESULTS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D303-PARITY-CORE-SPECTRUM-EXCHANGE",
+  "investigations":["D303"],
+  "kind":"reconstruction",
+  "status":"pending",
+  "title":"Parity-guided named core exchange and exact host quotas",
+  "aliases":["marked cut parity","anchored two-cut spectrum swap","core A even alpha","simultaneous colored reconstruction"],
+  "mechanism":"Integrate signed replacement edge weights between anchored actual core components and fill both residual palettes by a host-colored bijection.",
+  "input":"Actual nonleaf caterpillar core, original host quotas, independently swept L/S placements and actual chosen one or two cuts.",
+  "topology":"Arbitrary actual lobster cores for the parity identity and conditional consumer; named core A for the quantified constructive exchange.",
+  "domain":"Exact cut parity and abstract distinct spectral repair; restricted anchored geometry and exact simultaneous reconstruction. Core A, positive alpha,beta with odd sum and beta at least three, supplies the exchanged fixed placement exactly for even alpha. Five finite certificates remain provisional.",
+  "ports":"Retain the fixed core names and the seed zero component; each residual arc preserves its literal actual host and leaf name.",
+  "resources":"Distinct original-size labels and weights, chosen marked edge weights, and exact separate host quotas.",
+  "output":"A parity identity and spectral correction, a conditional original consumer and a quantified independent actual core-A two-cut supply.",
+  "exclusion":"At odd m the same assigned magnitudes cannot change marked parity by signs alone. Unchanged S with even alpha and odd total has no actual completion; exchanged S with odd alpha on the stated domain cannot complete. No general cut-menu or ordinary exclusion.",
+  "dependencies":["K-D302-CATERPILLAR-TRANSFER-RENEWAL","K-D301-RESIDUAL-RESOURCE-PATHS"],
+  "compatibility":[],
+  "primary":["evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/SELECTION_AND_PROOFS.md","evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/DEVELOPMENT.md"],
+  "disposition":["research/FINDINGS.md::## D303 parity-guided core-spectrum exchange and simultaneous reconstruction","evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/AUDIT_RESULTS.json"],
+  "navigation":["handoffs/CODEX-20261202-d303-core-spectrum-exchange.md","evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/CLOSEOUT.md"],
+  "supersedes":[]
+}
+```

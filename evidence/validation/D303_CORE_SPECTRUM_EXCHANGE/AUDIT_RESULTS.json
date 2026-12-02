@@ -1,0 +1,549 @@
+{
+  "provisional": {
+    "A": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "literal original supplied",
+      "counters": {
+        "events": 210825,
+        "proposals": 9294,
+        "allocations": 74,
+        "generated": 4030,
+        "expanded": 4030,
+        "cpu_seconds": 0.296875,
+        "wall_seconds": 0.2996821999549866
+      },
+      "worker": {
+        "events": 504538,
+        "input_bytes": 18782231,
+        "output_bytes": 5099,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 1.578125,
+        "native_wall": 1.826752100023441,
+        "peak_process": 22040576
+      },
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 180,
+            "done": true,
+            "outcomes": {
+              "parity": 148,
+              "tail": 6,
+              "coordinates": 20,
+              "no colored allocation": 2,
+              "duplicate": 2,
+              "extreme": 2
+            }
+          },
+          "S": {
+            "proposed": 180,
+            "done": true,
+            "outcomes": {
+              "parity": 148,
+              "coordinates": 26,
+              "no colored allocation": 3,
+              "duplicate": 3
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 4466,
+            "done": false,
+            "outcomes": {
+              "parity": 2528,
+              "tail": 52,
+              "coordinates": 1768,
+              "duplicate": 47,
+              "no colored allocation": 39,
+              "extreme": 32
+            }
+          },
+          "S": {
+            "proposed": 4466,
+            "done": false,
+            "outcomes": {
+              "parity": 2528,
+              "coordinates": 1803,
+              "duplicate": 105,
+              "no colored allocation": 29,
+              "supplied": 1
+            }
+          }
+        }
+      },
+      "retained_distinct": 74,
+      "exchange": {
+        "source": "S",
+        "cuts": [
+          1,
+          4
+        ],
+        "old": [
+          9,
+          11,
+          13,
+          10,
+          12
+        ],
+        "weights": [
+          9,
+          12,
+          13,
+          10,
+          11
+        ]
+      }
+    },
+    "B": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "literal original supplied",
+      "counters": {
+        "events": 560261,
+        "proposals": 22136,
+        "allocations": 36,
+        "generated": 10126,
+        "expanded": 10126,
+        "cpu_seconds": 0.625,
+        "wall_seconds": 0.6343247001059353
+      },
+      "worker": {
+        "events": 854004,
+        "input_bytes": 18782376,
+        "output_bytes": 5245,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 2.03125,
+        "native_wall": 2.2163864999311045,
+        "peak_process": 22732800
+      },
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 264,
+            "done": true,
+            "outcomes": {
+              "parity": 224,
+              "coordinates": 25,
+              "tail": 12,
+              "extreme": 3
+            }
+          },
+          "S": {
+            "proposed": 264,
+            "done": true,
+            "outcomes": {
+              "parity": 224,
+              "coordinates": 32,
+              "tail": 8
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 10803,
+            "done": false,
+            "outcomes": {
+              "parity": 5856,
+              "tail": 448,
+              "coordinates": 4380,
+              "extreme": 85,
+              "no colored allocation": 17,
+              "duplicate": 17
+            }
+          },
+          "S": {
+            "proposed": 10803,
+            "done": false,
+            "outcomes": {
+              "parity": 5776,
+              "coordinates": 4958,
+              "tail": 24,
+              "extreme": 8,
+              "no colored allocation": 18,
+              "duplicate": 18,
+              "supplied": 1
+            }
+          }
+        }
+      },
+      "retained_distinct": 36,
+      "exchange": {
+        "source": "S",
+        "cuts": [
+          1,
+          5
+        ],
+        "old": [
+          13,
+          15,
+          12,
+          11,
+          14,
+          16
+        ],
+        "weights": [
+          13,
+          16,
+          12,
+          11,
+          14,
+          4
+        ]
+      }
+    },
+    "C": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "literal original supplied",
+      "counters": {
+        "events": 2479,
+        "proposals": 20,
+        "allocations": 2,
+        "generated": 17,
+        "expanded": 17,
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.006377800018526614
+      },
+      "worker": {
+        "events": 296214,
+        "input_bytes": 18780945,
+        "output_bytes": 3815,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 1.296875,
+        "native_wall": 1.4794701000209898,
+        "peak_process": 22740992
+      },
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 9,
+            "done": false,
+            "outcomes": {
+              "parity": 5,
+              "tail": 1,
+              "coordinates": 2,
+              "no colored allocation": 1
+            }
+          },
+          "S": {
+            "proposed": 9,
+            "done": false,
+            "outcomes": {
+              "parity": 8,
+              "supplied": 1
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          },
+          "S": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          }
+        }
+      },
+      "retained_distinct": 2,
+      "exchange": {
+        "source": "S",
+        "cuts": [
+          0
+        ],
+        "old": [
+          11,
+          14,
+          15,
+          18,
+          13,
+          12,
+          17,
+          16
+        ],
+        "weights": [
+          2,
+          14,
+          15,
+          18,
+          13,
+          12,
+          17,
+          16
+        ]
+      }
+    },
+    "D": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "literal original supplied",
+      "counters": {
+        "events": 3362,
+        "proposals": 14,
+        "allocations": 1,
+        "generated": 25,
+        "expanded": 25,
+        "cpu_seconds": 0.015625,
+        "wall_seconds": 0.004229300073347986
+      },
+      "worker": {
+        "events": 297125,
+        "input_bytes": 18780988,
+        "output_bytes": 3858,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 1.421875,
+        "native_wall": 1.633208699990064,
+        "peak_process": 22917120
+      },
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "parity": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 6,
+            "done": false,
+            "outcomes": {
+              "parity": 4,
+              "coordinates": 2
+            }
+          },
+          "S": {
+            "proposed": 6,
+            "done": false,
+            "outcomes": {
+              "parity": 4,
+              "coordinates": 1,
+              "supplied": 1
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          },
+          "S": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          }
+        }
+      },
+      "retained_distinct": 1,
+      "exchange": {
+        "source": "S",
+        "cuts": [
+          0
+        ],
+        "old": [
+          12,
+          15,
+          16,
+          18,
+          20,
+          14,
+          13,
+          19,
+          17
+        ],
+        "weights": [
+          1,
+          15,
+          16,
+          18,
+          20,
+          14,
+          13,
+          19,
+          17
+        ]
+      }
+    },
+    "E": {
+      "status": "PROVISIONAL_SUPPLIED",
+      "reason": "literal original supplied",
+      "counters": {
+        "events": 39700,
+        "proposals": 208,
+        "allocations": 8,
+        "generated": 391,
+        "expanded": 391,
+        "cpu_seconds": 0.078125,
+        "wall_seconds": 0.08530909998808056
+      },
+      "worker": {
+        "events": 333501,
+        "input_bytes": 18781659,
+        "output_bytes": 4527,
+        "receipt_write_events": 11,
+        "protected_calls": 2,
+        "native_cpu": 1.4375,
+        "native_wall": 1.665663899970241,
+        "peak_process": 22417408
+      },
+      "strata": {
+        "0": {
+          "L": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "tail": 1
+            }
+          },
+          "S": {
+            "proposed": 1,
+            "done": true,
+            "outcomes": {
+              "no colored allocation": 1
+            }
+          }
+        },
+        "1": {
+          "L": {
+            "proposed": 103,
+            "done": false,
+            "outcomes": {
+              "tail": 10,
+              "coordinates": 43,
+              "parity": 48,
+              "extreme": 1,
+              "no colored allocation": 1
+            }
+          },
+          "S": {
+            "proposed": 103,
+            "done": false,
+            "outcomes": {
+              "duplicate": 9,
+              "coordinates": 40,
+              "parity": 48,
+              "no colored allocation": 5,
+              "supplied": 1
+            }
+          }
+        },
+        "2": {
+          "L": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          },
+          "S": {
+            "proposed": 0,
+            "done": false,
+            "outcomes": {}
+          }
+        }
+      },
+      "retained_distinct": 8,
+      "exchange": {
+        "source": "S",
+        "cuts": [
+          2
+        ],
+        "old": [
+          12,
+          14,
+          15,
+          18,
+          19,
+          21,
+          13,
+          17,
+          16,
+          20
+        ],
+        "weights": [
+          12,
+          14,
+          1,
+          18,
+          19,
+          21,
+          13,
+          17,
+          16,
+          20
+        ]
+      }
+    }
+  },
+  "status": "PASS",
+  "metrics": {
+    "input_bytes": 112962,
+    "events": 3531,
+    "source_differences": 126,
+    "exchanges": 5,
+    "named_labelings": 10,
+    "named_differences": 176
+  },
+  "cpu_seconds": 0.03125,
+  "wall_seconds": 0.059086899971589446
+}

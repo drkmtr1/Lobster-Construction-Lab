@@ -1,0 +1,114 @@
+{
+  "worker": {
+    "events": 295760,
+    "input_bytes": 18796177,
+    "output_bytes": 9548,
+    "receipt_write_events": 11,
+    "protected_calls": 26,
+    "native_cpu": 1.375,
+    "native_wall": 1.599299699999392,
+    "peak_process": 23019520
+  },
+  "fixed_fixture_groups": 26,
+  "schedule": {
+    "0": {
+      "L": {
+        "proposed": 1,
+        "done": true,
+        "outcomes": {
+          "parity": 1
+        }
+      },
+      "S": {
+        "proposed": 1,
+        "done": true,
+        "outcomes": {
+          "parity": 1
+        }
+      }
+    },
+    "1": {
+      "L": {
+        "proposed": 5,
+        "done": false,
+        "outcomes": {
+          "parity": 4,
+          "supplied": 1
+        }
+      },
+      "S": {
+        "proposed": 4,
+        "done": false,
+        "outcomes": {
+          "parity": 4
+        }
+      }
+    },
+    "2": {
+      "L": {
+        "proposed": 0,
+        "done": false,
+        "outcomes": {}
+      },
+      "S": {
+        "proposed": 0,
+        "done": false,
+        "outcomes": {}
+      }
+    }
+  },
+  "fixed_costs": {
+    "P4": {
+      "events": 96,
+      "proposals": 0,
+      "allocations": 1,
+      "generated": 3,
+      "expanded": 3
+    },
+    "A12fixed": {
+      "events": 538,
+      "proposals": 0,
+      "allocations": 1,
+      "generated": 7,
+      "expanded": 7
+    },
+    "P5root": {
+      "events": 121,
+      "proposals": 0,
+      "allocations": 1,
+      "generated": 3,
+      "expanded": 3
+    },
+    "Star": {
+      "events": 107,
+      "proposals": 0,
+      "allocations": 1,
+      "generated": 4,
+      "expanded": 4
+    },
+    "Edge": {
+      "events": 30,
+      "proposals": 0,
+      "allocations": 1,
+      "generated": 1,
+      "expanded": 1
+    },
+    "Singleton": {
+      "events": 14,
+      "proposals": 0,
+      "allocations": 1,
+      "generated": 1,
+      "expanded": 1
+    }
+  },
+  "status": "PASS",
+  "metrics": {
+    "input_bytes": 50752,
+    "events": 1127,
+    "named_labelings": 26,
+    "named_differences": 94,
+    "exchanges": 3
+  },
+  "cpu_seconds": 0.0,
+  "wall_seconds": 0.05674080003518611
+}
