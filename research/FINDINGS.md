@@ -5069,7 +5069,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D304 folded-column insertion and independent multi-quota growth
 
-**Pending Director review.** The independently checked construction starts with an actual named exact completion on fixed mixed endpoint bands and an exact pure anchor seam. Insertion and direct or buffered recoloring supply independent even growth above an explicit fixed overhead vector in one parity/support class. Both outer seams survive guarded insertion. Universal fixed-band seam supply fails on the even endpoint-only P3 class, which retains ordinary gracefulness by D301. B/D/E/H supplied four provisional base/seam certificates. None supplies arbitrary initial bases or changes accepted ordinary coverage. [Proof](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md) · [Renewal](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/SEAM_RENEWAL.md) · [Closeout](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md).
+**Director accepted the exact symbolic scope and provisional custody.** The independently checked construction starts with an actual named exact completion on fixed mixed endpoint bands and an exact pure anchor seam. Insertion and direct or buffered recoloring supply independent even growth above an explicit fixed overhead vector in one parity/support class. Both outer seams survive guarded insertion. Universal fixed-band seam supply fails on the even endpoint-only P3 class, which retains ordinary gracefulness by D301. B/D/E/H supplied four provisional base/seam certificates. None supplies arbitrary initial bases or changes accepted ordinary coverage. [Proof](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md) · [Renewal](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/SEAM_RENEWAL.md) · [Closeout](../evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md) · [D304 acceptance](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/D304_ACCEPTANCE.md).
 
 ```lcl-capability
 {
@@ -5077,7 +5077,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D304-FOLDED-COLUMN-GROWTH",
   "investigations":["D304"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"Pure folded-column seam and independent even quota growth",
   "aliases":["pure anchor crossing mask","two-lane column insertion","buffered same-type recoloring","fixed parity and support growth orthant"],
   "mechanism":"Splice the exact pure anchor crossing pattern. Use direct opposite-host pairs or a buffer to recolor both label lanes without changing the two difference targets.",
@@ -5091,7 +5091,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D296-NONUNIFORM-AFFINE-STRIPS","K-D301-RESIDUAL-RESOURCE-PATHS"],
   "compatibility":[],
   "primary":["evidence/validation/D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md","evidence/validation/D304_FOLDED_COLUMN_GROWTH/SEAM_RENEWAL.md"],
-  "disposition":["research/FINDINGS.md::## D304 folded-column insertion and independent multi-quota growth","evidence/validation/D304_FOLDED_COLUMN_GROWTH/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D304 folded-column insertion and independent multi-quota growth","evidence/validation/D304_FOLDED_COLUMN_GROWTH/AUDIT_RESULTS.json","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/D304_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261202-d304-folded-column-growth.md","evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md"],
   "supersedes":[]
 }
