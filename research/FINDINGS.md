@@ -4976,3 +4976,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D301 quota-adaptive core placement and residual resource paths
+
+**Pending Director C01/S04.** At a supplied actual core placement, an exact residual bijection decomposes into at most s directed resource paths and exact host-colored cycles. The positive-K capacity bounds separate the registered cohort from the canonical D299/D300 gates. The independently supplied P3 family excludes every fixed endpoint band at large magnitudes. Novel ordinary coverage is not claimed. All six Discovery evaluations returned four provisional placements; all six holdouts returned no witness on the single frozen selector. The separate symbolic Development argument excludes that selector on actual core A throughout independent α,β≥2. Other placements and ordinary suppliers remain open or retained at their exact scope. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Development](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md) · [Audit](../evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D301-RESIDUAL-RESOURCE-PATHS",
+  "investigations":["D301"],
+  "kind":"reconstruction",
+  "status":"pending",
+  "title":"Named residual resource paths and limits of quota block ends",
+  "aliases":["directed palette paths","exact core positions","quota-adaptive placement","forced high tail"],
+  "mechanism":"A supplied core fixes label and difference vacancies. An exact host-colored allocation decomposes into paths between their symmetric difference and cycles on the overlap.",
+  "input":"Actual named nonleaf core and original quotas at the actual size, with a supplied injective placement containing a core zero and distinct original core differences.",
+  "topology":"Arbitrary actual nonleaf caterpillar cores and named pendants for the conditional consumer.",
+  "domain":"Fixed-core allocation equivalence, forced high-tail screen, and exact P3 fixed-band and core A selector obstructions. Discovery outputs are provisional.",
+  "ports":"Actual zero core vertex may have zero quota; each arc retains its actual physical host.",
+  "resources":"Both unused palettes and exact per-host quotas, paths from S minus A to A minus S, and cycles on their overlap.",
+  "output":"Named exact original reconstruction for any supplied feasible allocation and exact limitations on two placement hypotheses.",
+  "exclusion":"P3 unequal quotas refute fixed-width bands. Core A with independent alpha,beta at least two excludes the declared canonical sweep block-end selector only.",
+  "dependencies":["K-D300-ALL-COLOR-RESERVED-LAYER"],
+  "compatibility":[],
+  "primary":["research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md::## Capacity obstruction and starting formulation","research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md::## Fixed endpoint-band obstruction on an independently supplied original","evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md"],
+  "disposition":["research/FINDINGS.md::## D301 quota-adaptive core placement and residual resource paths","evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json"],
+  "navigation":["handoffs/CODEX-20261201-d301-residual-paths.md","evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md"],
+  "supersedes":[]
+}
+```

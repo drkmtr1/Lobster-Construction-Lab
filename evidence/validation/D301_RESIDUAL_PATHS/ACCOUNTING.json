@@ -1,0 +1,343 @@
+{
+  "status": "PASS",
+  "discovery_evaluations": 6,
+  "selector_holdout_evaluations": 6,
+  "unrestricted_diagnostics": 0,
+  "analytical_screens": "Non-search arithmetic over the already generated placements. First applicable necessary test recorded; remaining joint returns are provisional.",
+  "case_rows": [
+    {
+      "stage": "discovery",
+      "case": "A22",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 677,
+      "events": 32908,
+      "generated": 1032,
+      "expanded": 1032,
+      "cpu_seconds": 0.03125,
+      "wall_seconds": 0.02618160005658865,
+      "provisional_observations": 4,
+      "zero_quota_hosts": 2,
+      "analytical_screens": {},
+      "worker": {
+        "input_bytes": 18843825,
+        "output_bytes": 3734,
+        "metered_events": 327605,
+        "protected_checks": 8
+      }
+    },
+    {
+      "stage": "discovery",
+      "case": "A23",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 1316,
+      "events": 65223,
+      "generated": 1924,
+      "expanded": 1924,
+      "cpu_seconds": 0.046875,
+      "wall_seconds": 0.050730800023302436,
+      "provisional_observations": 4,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {},
+      "worker": {
+        "input_bytes": 18844053,
+        "output_bytes": 3962,
+        "metered_events": 359942,
+        "protected_checks": 8
+      }
+    },
+    {
+      "stage": "discovery",
+      "case": "A32",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 2074,
+      "events": 98218,
+      "generated": 2946,
+      "expanded": 2946,
+      "cpu_seconds": 0.0625,
+      "wall_seconds": 0.07066820003092289,
+      "provisional_observations": 4,
+      "zero_quota_hosts": 2,
+      "analytical_screens": {},
+      "worker": {
+        "input_bytes": 18844041,
+        "output_bytes": 3950,
+        "metered_events": 392937,
+        "protected_checks": 8
+      }
+    },
+    {
+      "stage": "discovery",
+      "case": "B22",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 749,
+      "events": 38567,
+      "generated": 1031,
+      "expanded": 1031,
+      "cpu_seconds": 0.03125,
+      "wall_seconds": 0.029798800009302795,
+      "provisional_observations": 4,
+      "zero_quota_hosts": 2,
+      "analytical_screens": {},
+      "worker": {
+        "input_bytes": 18844502,
+        "output_bytes": 4411,
+        "metered_events": 333332,
+        "protected_checks": 8
+      }
+    },
+    {
+      "stage": "discovery",
+      "case": "B23",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 1426,
+      "events": 85280,
+      "generated": 2018,
+      "expanded": 2018,
+      "cpu_seconds": 0.0625,
+      "wall_seconds": 0.06405899999663234,
+      "provisional_observations": 4,
+      "zero_quota_hosts": 1,
+      "analytical_screens": {},
+      "worker": {
+        "input_bytes": 18844725,
+        "output_bytes": 4638,
+        "metered_events": 380069,
+        "protected_checks": 8
+      }
+    },
+    {
+      "stage": "discovery",
+      "case": "B32",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 1524,
+      "events": 93350,
+      "generated": 2149,
+      "expanded": 2149,
+      "cpu_seconds": 0.0625,
+      "wall_seconds": 0.0695382000412792,
+      "provisional_observations": 4,
+      "zero_quota_hosts": 1,
+      "analytical_screens": {},
+      "worker": {
+        "input_bytes": 18844723,
+        "output_bytes": 4632,
+        "metered_events": 388139,
+        "protected_checks": 8
+      }
+    },
+    {
+      "stage": "holdout",
+      "case": "A33",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 6,
+      "events": 660,
+      "generated": 10,
+      "expanded": 10,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.0005370998987928033,
+      "provisional_observations": 0,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {
+        "forced_tail_exceeds_quota": 2,
+        "absent_available_difference": 4
+      },
+      "worker": {
+        "input_bytes": 18845137,
+        "output_bytes": 1338,
+        "metered_events": 295179,
+        "protected_checks": 0
+      }
+    },
+    {
+      "stage": "holdout",
+      "case": "A42",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 6,
+      "events": 642,
+      "generated": 10,
+      "expanded": 10,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.0005171999800950289,
+      "provisional_observations": 0,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {
+        "forced_tail_exceeds_quota": 2,
+        "absent_available_difference": 4
+      },
+      "worker": {
+        "input_bytes": 18845134,
+        "output_bytes": 1338,
+        "metered_events": 295161,
+        "protected_checks": 0
+      }
+    },
+    {
+      "stage": "holdout",
+      "case": "B24",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 6,
+      "events": 1718,
+      "generated": 18,
+      "expanded": 18,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.001442900043912232,
+      "provisional_observations": 0,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {
+        "forced_tail_exceeds_quota": 2,
+        "parity_mismatch": 2,
+        "absent_available_difference": 2
+      },
+      "worker": {
+        "input_bytes": 18845196,
+        "output_bytes": 1399,
+        "metered_events": 296247,
+        "protected_checks": 0
+      }
+    },
+    {
+      "stage": "holdout",
+      "case": "B33",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 6,
+      "events": 1350,
+      "generated": 14,
+      "expanded": 14,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.0010967999696731567,
+      "provisional_observations": 0,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {
+        "forced_tail_exceeds_quota": 2,
+        "remaining_joint_allocation_return": 2,
+        "absent_available_difference": 2
+      },
+      "worker": {
+        "input_bytes": 18845198,
+        "output_bytes": 1400,
+        "metered_events": 295879,
+        "protected_checks": 0
+      }
+    },
+    {
+      "stage": "holdout",
+      "case": "C0",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 6,
+      "events": 1036,
+      "generated": 10,
+      "expanded": 10,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.0008079999824985862,
+      "provisional_observations": 0,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {
+        "forced_tail_exceeds_quota": 2,
+        "absent_available_difference": 4
+      },
+      "worker": {
+        "input_bytes": 18845288,
+        "output_bytes": 1487,
+        "metered_events": 295585,
+        "protected_checks": 0
+      }
+    },
+    {
+      "stage": "holdout",
+      "case": "C1",
+      "status": "BOUNDED_OBSERVATION",
+      "placements": 4,
+      "events": 1677,
+      "generated": 13,
+      "expanded": 13,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.00133350002579391,
+      "provisional_observations": 0,
+      "zero_quota_hosts": 0,
+      "analytical_screens": {
+        "absent_available_difference": 2,
+        "remaining_joint_allocation_return": 2
+      },
+      "worker": {
+        "input_bytes": 18845148,
+        "output_bytes": 1349,
+        "metered_events": 296222,
+        "protected_checks": 0
+      }
+    }
+  ],
+  "outer": {
+    "PREPARE": {
+      "cpu_seconds": 0.3125,
+      "wall_seconds": 0.6096133000683039,
+      "commit": [
+        22511616,
+        22511616
+      ],
+      "lifetime": 1,
+      "active": 0,
+      "bootstrap": {
+        "events": 6,
+        "input_bytes": 0,
+        "output_bytes": 0,
+        "named_evaluations": 0,
+        "cpu_seconds": 0.0,
+        "wall_seconds": 0.6096246000379324
+      }
+    },
+    "QUALIFY": {
+      "cpu_seconds": 1.109375,
+      "wall_seconds": 1.2967733000405133,
+      "commit": [
+        22581248,
+        38207488
+      ],
+      "lifetime": 4,
+      "active": 0,
+      "bootstrap": {
+        "events": 13,
+        "input_bytes": 0,
+        "output_bytes": 0,
+        "named_evaluations": 0,
+        "cpu_seconds": 0.0,
+        "wall_seconds": 1.2967817999888211
+      }
+    },
+    "DISCOVERY": {
+      "cpu_seconds": 3.375,
+      "wall_seconds": 3.757389900041744,
+      "commit": [
+        22790144,
+        38969344
+      ],
+      "lifetime": 7,
+      "active": 0,
+      "bootstrap": {
+        "events": 39,
+        "input_bytes": 0,
+        "output_bytes": 0,
+        "named_evaluations": 0,
+        "cpu_seconds": 0.015625,
+        "wall_seconds": 3.7573982999892905
+      }
+    },
+    "HOLDOUTS": {
+      "cpu_seconds": 2.828125,
+      "wall_seconds": 3.3357656999723986,
+      "commit": [
+        22921216,
+        38772736
+      ],
+      "lifetime": 7,
+      "active": 0,
+      "bootstrap": {
+        "events": 35,
+        "input_bytes": 0,
+        "output_bytes": 0,
+        "named_evaluations": 0,
+        "cpu_seconds": 0.0,
+        "wall_seconds": 3.335774500039406
+      }
+    }
+  }
+}

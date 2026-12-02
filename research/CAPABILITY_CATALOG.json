@@ -7605,6 +7605,61 @@
       "title": "All-color fractional sum-pair allocation with one reserved layer",
       "topology": "Arbitrary original lobster structure at the stated base and fractional-capacity premises."
     },
+    "K-D301-RESIDUAL-RESOURCE-PATHS": {
+      "aliases": [
+        "directed palette paths",
+        "exact core positions",
+        "quota-adaptive placement",
+        "forced high tail"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D300-ALL-COLOR-RESERVED-LAYER"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D301 quota-adaptive core placement and residual resource paths",
+        "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:4980",
+        "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json"
+      ],
+      "domain": "Fixed-core allocation equivalence, forced high-tail screen, and exact P3 fixed-band and core A selector obstructions. Discovery outputs are provisional.",
+      "exclusion": "P3 unequal quotas refute fixed-width bands. Core A with independent alpha,beta at least two excludes the declared canonical sweep block-end selector only.",
+      "id": "K-D301-RESIDUAL-RESOURCE-PATHS",
+      "input": "Actual named nonleaf core and original quotas at the actual size, with a supplied injective placement containing a core zero and distinct original core differences.",
+      "investigations": [
+        "D301"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "A supplied core fixes label and difference vacancies. An exact host-colored allocation decomposes into paths between their symmetric difference and cycles on the overlap.",
+      "navigation": [
+        "handoffs/CODEX-20261201-d301-residual-paths.md",
+        "evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md"
+      ],
+      "navigation_locators": [
+        "handoffs/CODEX-20261201-d301-residual-paths.md",
+        "evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md"
+      ],
+      "origin": "research/FINDINGS.md:4984",
+      "output": "Named exact original reconstruction for any supplied feasible allocation and exact limitations on two placement hypotheses.",
+      "ports": "Actual zero core vertex may have zero quota; each arc retains its actual physical host.",
+      "primary": [
+        "research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md::## Capacity obstruction and starting formulation",
+        "research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md::## Fixed endpoint-band obstruction on an independently supplied original",
+        "evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md"
+      ],
+      "primary_locators": [
+        "research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md:3",
+        "research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md:11",
+        "evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md"
+      ],
+      "resources": "Both unused palettes and exact per-host quotas, paths from S minus A to A minus S, and cycles on their overlap.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Named residual resource paths and limits of quota block ends",
+      "topology": "Arbitrary actual nonleaf caterpillar cores and named pendants for the conditional consumer."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -8475,9 +8530,21 @@
       "sha256_lf": "d31853cc009278e924d3a76eac99d3adea3b4cccab049e25c2907f33fe62e47f",
       "utf8_lf_bytes": 2199
     },
+    "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json": {
+      "sha256_lf": "034749142b1aa902f8f3d477a2c4369f3afddb6ad82c247176196c20bc365f83",
+      "utf8_lf_bytes": 1198
+    },
+    "evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md": {
+      "sha256_lf": "330f0d9c688d5626c38179ed34efec9256ab0d26d952b20710fb561a94e11241",
+      "utf8_lf_bytes": 7142
+    },
     "evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md": {
       "sha256_lf": "032f4ce2adb46fb9ad720d0bac823598e0aa1e975d48c5b9e17f680c90a2e0c5",
       "utf8_lf_bytes": 2334
+    },
+    "evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md": {
+      "sha256_lf": "55a63d8556d85b98f4dafe26d5ecf5e3f78d2c591e17a535e63f41b3caa37eb9",
+      "utf8_lf_bytes": 4472
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -8654,6 +8721,10 @@
     "handoffs/CODEX-20261201-d300-reserved-layer.md": {
       "sha256_lf": "4e1db02f646b7503bb398a1a1941c2cf8c11847146e345a9e13745aa120b8796",
       "utf8_lf_bytes": 2369
+    },
+    "handoffs/CODEX-20261201-d301-residual-paths.md": {
+      "sha256_lf": "83c7f4b8a2be5998037a1dcb55599932fe1c11f1cbce305cee8c72d111760905",
+      "utf8_lf_bytes": 2786
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9011,17 +9082,21 @@
       "sha256_lf": "8bac97635d010dca585f94b7717f0e624d2aee5cb7200ee4082b886a35fe79f3",
       "utf8_lf_bytes": 13631
     },
+    "research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md": {
+      "sha256_lf": "9fe89d4e894926237544799fabb3890584cd6766444d565e5b075a81c4a0c47d",
+      "utf8_lf_bytes": 6770
+    },
     "research/DECISIONS.md": {
-      "sha256_lf": "3e81633bf2f0082a5ee300c6f9cd39add06b690cf47edf84bb6ee8c139fd10fd",
-      "utf8_lf_bytes": 384385
+      "sha256_lf": "90b83fbe70e2dad0ce8ea23681a791db8c0feab5c140bea0bbff3239c20375d1",
+      "utf8_lf_bytes": 385199
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "e2335d5641e93becb473a96f8ce287ee752917c725eb9f7c296e5e9a42565f7c",
-      "utf8_lf_bytes": 196993
+      "sha256_lf": "da37628a1eb17a8ffc17bf9a949d3dddb2efa3831898921a8977c5be04a39eaa",
+      "utf8_lf_bytes": 197692
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "f7017a52f8606520555f922e10bc55d7e9747ef99cfbf193d5c42edfab5a3b44",
-      "utf8_lf_bytes": 521845
+      "sha256_lf": "59737e9405141bfcbb3034764549efaadedc66b1cd057788211fd5276e514188",
+      "utf8_lf_bytes": 525060
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9092,8 +9167,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "6cde93b4f7694a3c0b7b3714224c68caf5af7bdd2fbfac94e8e84063cc9d35f7",
-      "utf8_lf_bytes": 228251
+      "sha256_lf": "d219802a6cdb1aa4d816582c8d3f7fd8296577d3b72d8a36b64455e8010553d4",
+      "utf8_lf_bytes": 228979
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

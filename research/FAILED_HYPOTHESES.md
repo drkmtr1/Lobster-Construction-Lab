@@ -1754,3 +1754,7 @@ On the actual path r–w–t with additional base leaves confined to t, the root
 ## D300 fixed allocation obstructions
 
 Ranks 4 and 8 with three requests each pass all prescribed nested-prefix and subset-moment screens and fail the one-layer predicate. The independently checked Li–Liu–Yao matrix supplies rational capacity one for six colors. Four forced largest-edge cases give a complete one-layer integral exclusion. The exact fixed cell optimum is two, witnessed by the distinct C120 reconstruction plan. Neither result excludes ordinary gracefulness of its original or a different consistent base. [Proof](D300_RESERVED_LAYER.md) · [Fixed audit](../evidence/validation/D300_RESERVED_LAYER/ARCHIVE_AUDIT.json).
+
+## D301 fixed endpoint bands and exact block-end selector limits
+
+For the ordinary supplied P3 original with quotas (2n,0,3n), any fixed endpoint band B fails for sufficiently large n, specifically n>B²+3B+2 in the proof. The separately reviewed Development argument excludes the exact canonical sweep block-end selector on core A for all independent α,β≥2 by forced high-tail quota or missing m−2. Neither is ordinary nongracefulness. B/C returned no witness on the frozen lists and remain provisional diagnostics, with no certified computational negative. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Selector proof scope](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md).

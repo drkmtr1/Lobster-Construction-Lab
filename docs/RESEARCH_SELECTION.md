@@ -202,3 +202,7 @@ The Director accepted the exact D299 scopes and forwarded D300 alone. [Acceptanc
 ### D300 accepted proof-first closeout
 
 The upper-only relaxation settled the all-color implication with one reserved layer. Independent fixed qualification and literal archive audit passed; no scientific start or rerun. Exit at the quantified fractional domain, with the exact prior-supplier complement and open base-selection obligations retained. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). [Registration](../evidence/validation/D300_RESERVED_LAYER/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
+
+### D301 coordinated campaign closeout, pending review
+
+The bounded Discovery question tested actual quota-adaptive placement at the original size, followed by one reviewed nonlookup selector and untouched holdouts. The exact endpoint-rule obstruction advances diagnosis of the MT-03/04 placement bottleneck without claiming a new ordinary domain. No retuning or new strategic stage was released. [Worksheet](../evidence/validation/D301_RESIDUAL_PATHS/SELECTION_WORKSHEET.md) · [Handoff](../handoffs/CODEX-20261201-d301-residual-paths.md).

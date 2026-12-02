@@ -1739,3 +1739,7 @@ The Owner directed baseline revision 3 and the corresponding v34 instructions an
 ## D300 Director disposition and revision-3 application
 
 Accept D300 at the exact rounding, fixed-cell optimum, named reconstruction, fractional screen and fixed control scopes. Preserve the broader open original complement and D300's prior terms. Owner confirms the external Project application of revision 3 and v34; repository deployment was verified separately and no settings readback was performed. C02 KEEP. Publish the acceptance before registering D301. [Acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md).
+
+## D301 staged selection and stopped after the frozen challenge
+
+Use the exact original-size capacity contrast and separate executed D.1 admission. Find provisional structurally varied core placements only on the six Discovery inputs, then test a single reviewed and immutable nonlookup selector on the six unused originals. All six holdouts returned without a witness. Preserve the 24 literal provisional receipts and the exact independently reviewed core A obstruction; no retuning, unrestricted diagnostics, Certification, repairs or reruns. Remaining stages terminate at Director review. [Registration](../evidence/validation/D301_RESIDUAL_PATHS/REGISTRATION.md) · [Gate](../evidence/validation/D301_RESIDUAL_PATHS/SELECTOR_FREEZE.json) · [Closeout](../evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md).
