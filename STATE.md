@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D294 core-spectrum exchange and forced-sign component allocation.
+**Current objective:** Independent Director review of the published D294 core-spectrum exchange and forced-sign component allocation.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D294 core-spectrum exchange and forced-sign component allocation.** D293 is Director-accepted at `13748f2481268be1df1eebfab074d4d34c5c19af` in its exact theorem, obstruction and eight finite-history scopes. One INCOMPLETE and six UNVISITED persist. D294 alone is authorized. [D293 acceptance](evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D294.** The exact component allocator, quantified double-star and unit-corona suppliers, extreme last-bank renewal and stated endpoint limitations passed independent review and await Director disposition. One source-compatible endpoint was audited. The independent traversal for `[[4,5,6]]` hit its cap after primary exhaustion, leaving one INCOMPLETE and four unvisited. General mixed-quota selection remains open. D293 acceptance was published separately at `cea6be6382ed6ed9927a24b14994d1d08efb1bd7`, preserving all historical outcomes. [Proof](research/D294_CORE_SPECTRUM_EXCHANGE.md) · [Handoff](handoffs/CODEX-20261201-d294-core-spectrum.md) · [D293 acceptance](evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).

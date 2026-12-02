@@ -4766,3 +4766,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D293_COMPACT_EXACT_SPECTRUM.md::## 1. Compact initialization and the unavoidable core change","research/D293_COMPACT_EXACT_SPECTRUM.md::## 2. Exact component moves, endpoint predicate and quotient","research/D293_COMPACT_EXACT_SPECTRUM.md::## 3. Quantified repair on arbitrary double stars"]
 }
 ```
+
+## D294 core-spectrum exchange and forced-sign components
+
+**Independently reviewed, pending Director disposition.** Exact component balance characterizes assignment of the given bank and low-exchange tokens to unused labels. The strong forced-sign, parity and residue tests have an unbounded fixed-placement coarse-balance counterexample. Arbitrary double stars and all unit coronas of caterpillar cores have independent supply. Extreme last-bank hosts permit unbounded growth at the supplied site. Uniform larger quotas give graceful endpoints excluded for every bank order, and unit star coronas give exact direct-only endpoints. The six-target release verified one source-compatible exchange, one incomplete dense case and four unvisited cases. General adaptive mixed-quota supply remains open. [Proof](D294_CORE_SPECTRUM_EXCHANGE.md) · [Dispositions](../evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D294"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D294 core-spectrum exchange and forced-sign components","evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d294-core-spectrum.md","evidence/validation/D294_CORE_SPECTRUM/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D294-CORE-SPECTRUM-EXCHANGE",
+  "kind":"reconstruction",
+  "title":"Direct core-spectrum exchange with exact reflected-label component allocation",
+  "aliases":["forced sign","reflected-label components","adaptive high banks","core spectrum exchange"],
+  "mechanism":"Form ordered consecutive high banks, exchange each core-owned high entry for a missing low weight, and assign actual pendant tokens by exact reflected-label components.",
+  "input":"The actual original and nonleaf core, an injective final core placement with distinct edge magnitudes, actual positive-parent bank order and low partition.",
+  "topology":"Arbitrary actual lobster for the conditional allocation theorem. Arbitrary double stars and unit coronas of arbitrary caterpillar cores for independent supply.",
+  "domain":"Exact allocation on all residual labels. Source-order and direct bypass distinctions, extreme last-bank leaf growth, and one audited registered endpoint.",
+  "ports":"Actual named positive-quota core hosts, their final labels, the bank order and a supplied extreme last-bank host for growth.",
+  "resources":"Unused actual labels, fixed high bank ownership, complementary low exchanges, reflected token options and component balances.",
+  "output":"An ordinary graceful named original whenever each full token component balances, with source compatibility independently classified.",
+  "exclusion":"Coarse parity/residue balance does not decide allocation. Some supplied endpoints fit no bank order or no graceful source order. General original-level selection remains unresolved.",
+  "dependencies":["K-D293-COMPACT-EXACT-SPECTRUM"],
+  "primary":["research/D294_CORE_SPECTRUM_EXCHANGE.md::## 1. Exact exchange and physical reconstruction","research/D294_CORE_SPECTRUM_EXCHANGE.md::## 2. Forced signs and exact limits of coarse inventories","research/D294_CORE_SPECTRUM_EXCHANGE.md::## 3. Quantified suppliers"]
+}
+```

@@ -122,3 +122,7 @@ The fixed-only native release exercised signed inward folds, equal-gap foreign i
 ## D293 fixed regression follow-through
 
 Fixed qualification independently replayed the pinned N159 signs and modular cut correction, N225's ten moves and plateau escape, nested component placements, cut inverses, exact source and named reversal bindings, stale admission, receipt variants, counter refusal and controlled interruption. Prior order, helper, alias and malformed syntax controls remained bound. The science cap was a genuine resource stop. No recovery allowance was used. [Fixed results](../evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Reviews](../evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md).
+
+## D294 residual-set parameter binding
+
+The old independent allocation call omitted its already-computed R argument. The literal unequal/zero-quota fixed fixture reproduced the post-admission TypeError before scientific qualification. Its exact failed files are preserved. The independently reviewed fix passes R to the proper endpoint slot, and the same named test passed both engines and reversal checks under a new fixed identity. The science adverse case hit an event cap without a new defect. [Diagnosis and limits](../evidence/validation/D294_CORE_SPECTRUM/REPAIR_001.md) · [Exact failure](../evidence/validation/D294_CORE_SPECTRUM/fixed-release-001/fixed-001/supervisor-failure.json) · [Executed regression](../evidence/validation/D294_CORE_SPECTRUM/fixed-release-002/fixed-001/CONTROL_RESULTS.json).

@@ -1,0 +1,9 @@
+# D294 handoff — Independent Director C01/S04 review
+
+D294 proves exact reflected-label component allocation with forced signs, parity and residue tests. It gives independent arbitrary-quota double-star exchanges, unit-corona exchanges on arbitrary caterpillar cores, and renewable growth at an admitted extreme last-bank host. The symbolic obstructions distinguish coarse inventory failure, fixed endpoint nonrepresentation and lack of a source-compatible order. They leave the general all-choice problem on original mixed-quota trees open. [Proof](../research/D294_CORE_SPECTRUM_EXCHANGE.md).
+
+The six-target release verified one source-compatible endpoint for `subdivided-9+arm`, preserving D293's original INCOMPLETE move predicate. On `[[4,5,6]]`, the primary exhausted and the independent engine hit its 32M-event ceiling. It remains INCOMPLETE and the latter four are unvisited. The repaired qualification and independent fixed and scientific archives passed. One pre-science repair was used, with failed bytes preserved, and there was one scientific release. [Dispositions](../evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json) · [Independent audit](../evidence/validation/D294_CORE_SPECTRUM/ARCHIVE_AUDIT.json) · [Repair, reviews and accounting](../evidence/validation/D294_CORE_SPECTRUM/REVIEWS_AND_ACCOUNTING.md) · [Manifest](../evidence/validation/D294_CORE_SPECTRUM/MANIFEST.json).
+
+D293 acceptance was published separately at `cea6be6382ed6ed9927a24b14994d1d08efb1bd7`. D292's four symbolic exclusions and 37 unvisited cases and all D293 statuses were kept. Current authority is the last confirmed v28 with adopted revision 2 and reliability v17. [Acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
+
+**Sole next action:** Independent Director C01/S04 review of D294.

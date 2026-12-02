@@ -1667,3 +1667,9 @@ The fixed and independent audits qualified the single release under D280 contain
 ## D293 Director acceptance and D294 authority
 
 The Director accepts D293 at its exact scopes and preserves the capped and unvisited predicates. D294 alone is authorized under the last confirmed v28, adopted revision 2 and reliability v17. v29 remains proposed. [Director acceptance](../evidence/validation/D294_CORE_SPECTRUM/D293_ACCEPTANCE.md).
+
+## D294 core-spectrum exchange and forced-sign components
+
+Select actual core labels and bank order directly, keeping actual high bank ownership except for core-spectrum exchanges. Compare exact reflected-label components and an independent assignment matching. Preserve D293's local-move scope and test only the six registered named graphs. [Registration](../evidence/validation/D294_CORE_SPECTRUM/REGISTRATION.md).
+
+Preserve the pre-science fixed failure and the separately reviewed residual-argument repair. One qualified release found a source-compatible endpoint for `subdivided-9+arm`; it was not a D293 history. Stop at the first binding adverse ceiling on `[[4,5,6]]`, retaining the primary exhaustion separately from that case's INCOMPLETE disposition and keeping the four subsequent originals unvisited. [Reviews and accounting](../evidence/validation/D294_CORE_SPECTRUM/REVIEWS_AND_ACCOUNTING.md).
