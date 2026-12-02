@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** Independent Director C01/S04 review of D299.
+**Current objective:** D300 exact all-color supply with one reserved allocation layer.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D299.** The marked-height determinant fallback and distributed integer allocation passed separate review. All five genuine compact predicates attained L=b and all reconstructed originals and reversals passed independent audit. Universal half-height, compactness and the original complement outside proved quotas remain open. D298 acceptance was separately published at `3c177f60b0fece5746ebef81cdc78ce8120f1bff`. [Proof](research/D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Handoff](handoffs/CODEX-20261201-d299-marked-sum-pairs.md) · [D298 acceptance](evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
+**D300 exact all-color supply with one reserved allocation layer.** D299 is Director-accepted at `e627dfe2eaac86c7773e36764fb3582af6d7ca2f` at its exact proved and finite scopes. Universal half-height, compact half-height and universal gracefulness remain open. D300 alone is authorized for symbolic proof and fixed qualification. [D299 acceptance](evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).

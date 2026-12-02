@@ -240,6 +240,8 @@ For MT-03/04/07/08/09/10/11/12/13, independently place any eligible actual adjac
 
 D299 alone is forwarded to test nonadjacent marked heights and distributed allocation. [Acceptance](../evidence/validation/D299_MARKED_SUM_PAIRS/D298_ACCEPTANCE.md).
 
-### D299 nonadjacent marked heights pending Director disposition
+### D299 accepted nonadjacent marked heights
 
 MT-03/04/07/08/09/10/11/12/13 gain independently supplied determinant-bounded marks on arbitrary actual cores and exact distributed pair allocation with no adjacency requirement. The S07 bridge is a height threshold and paired capacity with actual even remainders, independently variable quotas and exact named restoration. The compact registry and symbolic subdomains give their exact supplied scopes. Universal half-height, compact supply and the sparse or dispersed quota complement remain open. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Audit](../evidence/validation/D299_MARKED_SUM_PAIRS/ARCHIVE_AUDIT.json) · [Handoff](../handoffs/CODEX-20261201-d299-marked-sum-pairs.md).
+
+D300 is the sole forwarded task. It targets MT-04 with a fractional capacity and one extra layer on a supplied base. [D299 acceptance](../evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md).

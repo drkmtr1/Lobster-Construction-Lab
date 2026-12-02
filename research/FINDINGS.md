@@ -4769,13 +4769,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D294 core-spectrum exchange and forced-sign components
 
-**Independently reviewed, pending Director disposition.** Exact component balance characterizes assignment of the given bank and low-exchange tokens to unused labels. The strong forced-sign, parity and residue tests have an unbounded fixed-placement coarse-balance counterexample. Arbitrary double stars and all unit coronas of caterpillar cores have independent supply. Extreme last-bank hosts permit unbounded growth at the supplied site. Uniform larger quotas give graceful endpoints excluded for every bank order, and unit star coronas give exact direct-only endpoints. The six-target release verified one source-compatible exchange, one incomplete dense case and four unvisited cases. General adaptive mixed-quota supply remains open. [Proof](D294_CORE_SPECTRUM_EXCHANGE.md) · [Dispositions](../evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
+**Director accepted at exact scope.** Exact component balance characterizes assignment of the given bank and low-exchange tokens to unused labels. The strong forced-sign, parity and residue tests have an unbounded fixed-placement coarse-balance counterexample. Arbitrary double stars and all unit coronas of caterpillar cores have independent supply. Extreme last-bank hosts permit unbounded growth at the supplied site. Uniform larger quotas give graceful endpoints excluded for every bank order, and unit star coronas give exact direct-only endpoints. The six-target release verified one source-compatible exchange, one incomplete dense case and four unvisited cases. General adaptive mixed-quota supply remains open. [Proof](D294_CORE_SPECTRUM_EXCHANGE.md) · [Dispositions](../evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D294"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
   "disposition":["research/FINDINGS.md::## D294 core-spectrum exchange and forced-sign components","evidence/validation/D294_CORE_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json","evidence/validation/D295_RESIDUE_LAYERS/D294_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d294-core-spectrum.md","evidence/validation/D294_CORE_SPECTRUM/REVIEWS_AND_ACCOUNTING.md"],
@@ -4799,13 +4799,13 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D295 residue-layer inflation and pooled quota circulation
 
-**Independently reviewed, pending Director disposition.** Scaled independently graceful actual bases have exact colored paired-row and self-row allocations and a forced zero-host tail. Integer regular bipartite decomposition gives an exact finite profile description at fixed base and designated ranks. Explicit cycles yield independent reservoir supply for all-even nonzero quotas on arbitrary support and stated mixed quotas on the full set. Arbitrary double stars and uniform coronas are supplied. Four-multiple path cores with endpoint quotas Q−1,1 exclude all proper core-only strides for every Q≥s, despite independent ordinary supply. Six fixed lifts passed qualification and all six scientific predicates remain unvisited. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Dispositions](../evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json).
+**Director accepted at exact scope.** Scaled independently graceful actual bases have exact colored paired-row and self-row allocations and a forced zero-host tail. Integer regular bipartite decomposition gives an exact finite profile description at fixed base and designated ranks. Explicit cycles yield independent reservoir supply for all-even nonzero quotas on arbitrary support and stated mixed quotas on the full set. Arbitrary double stars and uniform coronas are supplied. Four-multiple path cores with endpoint quotas Q−1,1 exclude all proper core-only strides for every Q≥s, despite independent ordinary supply. Six fixed lifts passed qualification and all six scientific predicates remain unvisited. [Proof](D295_RESIDUE_LAYER_INFLATION.md) · [Dispositions](../evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json).
 
 ```lcl-capability
 {
   "schema":1,
   "investigations":["D295"],
-  "status":"pending",
+  "status":"accepted",
   "compatibility":[],
   "disposition":["research/FINDINGS.md::## D295 residue-layer inflation and pooled quota circulation","evidence/validation/D295_RESIDUE_LAYERS/DISPOSITIONS.json","evidence/validation/D296_AFFINE_STRIPS/D295_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d295-residue-layers.md","evidence/validation/D295_RESIDUE_LAYERS/REVIEWS_AND_ACCOUNTING.md"],
@@ -4919,7 +4919,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D299 marked consistent height and distributed sum pairs
 
-**Independently reviewed, pending Director disposition.** On any actual parity base place the selected root at zero and the chosen other host at height at least `2^(−(h−1))L`, with a branching-sensitive threshold and explicit determinant cap. Integral partial two-row allocation with exact color demands reconstructs actual nonroot pairs and the root residual. The exact two-rank and saturated single-layer cases refine assignment capacity. A sharp above-half obstruction concerns consistent bases. All five registered compact half-height cases attained L=b and admit exact full original and reverse reconstruction. Universal half-height and its compact form remain open. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Dispositions](../evidence/validation/D299_MARKED_SUM_PAIRS/science-release-001/science-001/DISPOSITIONS.json).
+**Director accepted at exact scope.** On any actual parity base place the selected root at zero and the chosen other host at height at least `2^(−(h−1))L`, with a branching-sensitive threshold and explicit determinant cap. Integral partial two-row allocation with exact color demands reconstructs actual nonroot pairs and the root residual. The exact two-rank and saturated single-layer cases refine assignment capacity. A sharp above-half obstruction concerns consistent bases. All five registered compact half-height cases attained L=b and admit exact full original and reverse reconstruction. Universal half-height and its compact form remain open. [Proof](D299_MARKED_CONSISTENT_SUM_PAIRS.md) · [Dispositions](../evidence/validation/D299_MARKED_SUM_PAIRS/science-release-001/science-001/DISPOSITIONS.json).
 
 ```lcl-capability
 {
@@ -4927,7 +4927,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D299-MARKED-CONSISTENT-SUM-PAIRS",
   "investigations":["D299"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"Nonadjacent consistent height and exact distributed sum-pair allocation",
   "aliases":["marked height","dyadic path bound","anti-diagonal quotas","pooled partial matching"],
   "mechanism":"Construct a marked consistent branch with dyadic control, preserve the height by exact determinants, and allocate colored pairs on distinct indexed rows.",
@@ -4941,7 +4941,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D298-TWO-EXTREME-CONSISTENT-PACKING"],
   "compatibility":[],
   "primary":["research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 1. Independent marked height","research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 3. Exact distributed sum-pair allocation","research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 4. Capacity bounds and obstructions","research/D299_MARKED_CONSISTENT_SUM_PAIRS.md::## 6. Exact compact registry and residual"],
-  "disposition":["research/FINDINGS.md::## D299 marked consistent height and distributed sum pairs","evidence/validation/D299_MARKED_SUM_PAIRS/science-release-001/science-001/DISPOSITIONS.json"],
+  "disposition":["research/FINDINGS.md::## D299 marked consistent height and distributed sum pairs","evidence/validation/D299_MARKED_SUM_PAIRS/science-release-001/science-001/DISPOSITIONS.json","evidence/validation/D300_RESERVED_LAYER/D299_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d299-marked-sum-pairs.md","evidence/validation/D299_MARKED_SUM_PAIRS/REVIEWS_AND_ACCOUNTING.md"],
   "supersedes":[]
 }
