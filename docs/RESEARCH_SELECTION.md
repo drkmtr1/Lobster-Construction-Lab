@@ -176,3 +176,7 @@ The exact finite-width theorem, independent constructions and both registered sy
 ### D297 accepted closeout
 
 The selected problem was independent root-consistent initialization and quantitative mixed-quota reconstruction. Separate reviews support the determinant and ordered quota guarantees on their exact domains. Fixed qualification and the single bounded release completed all five compact predicates positively, each at L=b. The compact hypothesis remains open outside the proved domains. The remaining universal complement is the nondominant and structural portion outside the certified ordinary union. The Director accepted these scopes and forwarded D298 alone. [Proof](../research/D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md) · [Handoff](../handoffs/CODEX-20261201-d297-consistent-bases.md).
+
+### D298 closeout for Director C01/S04
+
+The selected problem was independent two-extreme supply and exact joint quota capacity. The symbolic theorem and fixed originals passed separate reviews and qualification. The one bounded release closed all 3,617 arithmetic profiles positively. The certified lengths transfer to the stated divisible-distance profiles, and the unrestricted mixed-distance assertion and original complement remain open. [Proof](../research/D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Registration](../evidence/validation/D298_TWO_EXTREME_PACKING/REGISTRATION.md) · [Handoff](../handoffs/CODEX-20261201-d298-two-extreme-packing.md).

@@ -1707,3 +1707,9 @@ Stop after the five primary positives and independent reconstruction audit. Each
 ## D297 Director acceptance and D298 authority
 
 The Director accepts D297 at its exact proved scopes and preserves its five compact positives and all prior dispositions. Universal compact consistency remains open. The same bad local capture ref was observed by a read-only targeted lookup. It limits automatic maintenance, while the verified branch ancestry, objects and publication refs remain usable. D298 alone is authorized. Direct Project settings readback is unavailable. The Director reports readable v31, v32 is proposed, and v28 remains the last confirmed Owner-adopted record. [Acceptance](../evidence/validation/D298_TWO_EXTREME_PACKING/D297_ACCEPTANCE.md).
+
+## D298 shared reservoirs and exact short-distance discriminator
+
+Use an independently ordered two-extreme consistent base and complement pairs at two actual adjacent reservoirs. Select exact shortest-mode or per-distance capacity before bounded tests. The symbolic branch and packet arguments establish the general sufficient domains. A separate arithmetic question tests the stronger saturated capacity for mixed distances. Freeze only the specified five L values, run independent fixed controls and gate every scientific traversal on exact source and native qualification. Keep all older ordinary and restricted dispositions. [Proof](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Registration](../evidence/validation/D298_TWO_EXTREME_PACKING/REGISTRATION.md).
+
+Stop after complete registered classification and independent audit. One qualified release supplied all 3,617 exact profiles. No scientific adverse start, exclusion, resource stop, repair or rerun. Use the certified residue transfer only under its stated divisibility premises. The stronger mixed-distance conjecture remains open. Submit D298 for Director C01/S04. [Handoff](../handoffs/CODEX-20261201-d298-two-extreme-packing.md).

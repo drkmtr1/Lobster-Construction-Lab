@@ -1742,3 +1742,7 @@ The Director accepted these exact D284 restrictions and the independent adaptive
 ## D297 exact capacity limit for a supplied scale
 
 If a supplied base of maximum L is to retain its chosen scaled labels in an original alphabet `[0,m]`, then `dL≤m` is necessary for that placement. The fixed adverse fixture enforces this boundary. A different base, scale or ordinary construction may succeed. All five registered compact predicates are positive, with no adopted exclusion of any compact predicate. [Proof](D297_ROOT_CONSISTENT_PARITY_BASES.md) · [Controls](../evidence/validation/D297_CONSISTENT_BASES/fixed-release-001/fixed-001/CONTROL_RESULTS.json).
+
+## D298 prescribed port, reservoir and first-choice restrictions
+
+On equal positive palettes zero must be adjacent to the maximum. A fixed scaled base forces its high tail at zero and the stated residual completion convention requires its actual reservoir budgets. An indexed first-fit rule using minimum available distance options fails for `12:3,4,4,6`, although the exact registered predicate is positive after changing one choice. At L=3K, K+1 requests of distance K cannot be packed because the distance graph has exactly K three-vertex paths. This fixes the repeated-distance capacity limit. The unrestricted short-distance bound at K≤floor(L/3) remains open and there is no ordinary exclusion. [Proof](D298_TWO_EXTREME_CONSISTENT_PACKING.md) · [Raw L12 evidence](../evidence/validation/D298_TWO_EXTREME_PACKING/science-release-001/science-001/L12.json).
