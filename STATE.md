@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D301 closeout pending independent Director review.
+**Current objective:** D301 acceptance and D302 intake.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**Independent Director C01/S04 review of D301.** Six Discovery and six frozen-selector holdout evaluations completed. The 24 named Discovery receipts are provisional; no holdout gave a certificate. The separately reviewed exact block-end obstruction on core A covers every independent α,β≥2 at that selector's scope. Preserve D300 acceptance and all prior open ordinary and structural duties. No repairs, reruns or Certification. C02 KEEP revision 3/v34. [D301 handoff](handoffs/CODEX-20261201-d301-residual-paths.md) · [D300 acceptance](evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md).
+**Verify publication of D301 acceptance, then register the Owner-forwarded D302 campaign.** D301's exact symbolic claims and Discovery custody are accepted, with every computational outcome still PROVISIONAL. [Acceptance](evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md) · [Erratum](evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCOUNTING_ERRATUM.md). C02 KEEP revision 3/v34.

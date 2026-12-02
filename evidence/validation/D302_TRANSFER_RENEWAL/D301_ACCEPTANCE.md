@@ -1,0 +1,11 @@
+# D301 Director C01 acceptance
+
+**ACCEPT exact symbolic scopes** at `65259603b77160bfb7a67d38cdcfbeb02c3805bf`, immediate parent `33aadd20f5846f54ab6dd917a78db3b999464051`. Accepted at a supplied named placement are exact quota-colored residual reconstruction, path/cycle decomposition, the forced high tail and zero-quota adjacency necessity. Accept the P3 fixed endpoint-band obstruction with the independent ordinary labeling, the canonical positive-remainder layer-capacity implications, and the exact frozen core-A selector obstruction for all independent integers alpha,beta≥2. The stronger within-block obstruction is separately attributed as a later Director review deduction. It is not inserted into the frozen D301 history.
+
+**ACCEPT Discovery custody and closeout.** All 24 Discovery certificates from six evaluations and all six unchanged holdout outcomes remain PROVISIONAL. The Director independently checked 108 manifested artifacts, 41 frozen sources, seven protected identities, 48 transported labelings, 680 differences and 208 colored arcs. No H03 Certification, search replay or native Windows execution was done by the Director readback. No ordinary nongracefulness, completeness, universal placement, structural closure or new ordinary coverage follows.
+
+This intake matched remote main and the four current source blobs, all 108 raw manifested identities and seven protected blobs, accepted ancestry, local/live baseline tag and peel, and read-only upstream pins. One clean worktree and no active research process were observed; both historical lock markers were unheld. Retain the existing capture-ref limitation without editing refs. The attached Director package is archived byte-for-byte. Its script is preserved, not run.
+
+The separate [accounting erratum](D301_ACCOUNTING_ERRATUM.md) corrects completed-worker totals to 2,182,084 and 1,774,333 while preserving raw snapshots and every frozen D301 byte. C02 KEEP baseline revision 3 and Project v34. Owner-confirmed Project deployment stands; no machine readback, policy or settings change. Publish and verify this acceptance before D302 execution.
+
+[Director disposition](director_package/D301_DIRECTOR_REVIEW.md) · [Independent readback](director_package/D301_INDEPENDENT_EVIDENCE_CHECK.json) · [D301 original handoff](../../../handoffs/CODEX-20261201-d301-residual-paths.md).

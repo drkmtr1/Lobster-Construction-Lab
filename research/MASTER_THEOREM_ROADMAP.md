@@ -252,6 +252,8 @@ D300 is the sole forwarded task. It targets MT-04 with a fractional capacity and
 
 MT-04 gains a sharp one-layer rounding guarantee for arbitrary-color fractional endpoint capacity. MT-03/07/08–13 use the result through the exact named reconstruction at the actual capacity. It has no adjacency, marked-height or compactness requirement on the supplied consistent base. The S07 bridge ends at the stated fractional-capacity domain and prior supplier union. The unresolved original complement and universal questions are retained. [Director acceptance](../evidence/validation/D301_RESIDUAL_PATHS/D300_ACCEPTANCE.md). [Proof](D300_RESERVED_LAYER.md) · [Handoff](../handoffs/CODEX-20261201-d300-reserved-layer.md).
 
-### D301 adaptive placement and resource paths, pending review
+### D301 adaptive placement and resource paths, accepted symbolic scope
 
 MT-03/04 distinguish independently supplying core positions at the actual original size from colored reconstruction on a supplied placement. D301 keeps zero-quota core roots eligible and exposes exact forced-tail and missing high-weight failures. The frozen block-end grammar is obstructed on core A for both independent magnitudes. The broader original supplier and structural transition remain open, with all bounded outcomes provisional. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Development](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md) · [Handoff](../handoffs/CODEX-20261201-d301-residual-paths.md).
+
+Director accepted the exact symbolic scope and provisional custody. D302 is the Owner-forwarded transfer-renewal packet after acceptance verification. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).

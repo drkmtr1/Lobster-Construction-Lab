@@ -7618,11 +7618,13 @@
       ],
       "disposition": [
         "research/FINDINGS.md::## D301 quota-adaptive core placement and residual resource paths",
-        "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json"
+        "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json",
+        "evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md"
       ],
       "disposition_locators": [
         "research/FINDINGS.md:4980",
-        "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json"
+        "evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json",
+        "evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md"
       ],
       "domain": "Fixed-core allocation equivalence, forced high-tail screen, and exact P3 fixed-band and core A selector obstructions. Discovery outputs are provisional.",
       "exclusion": "P3 unequal quotas refute fixed-width bands. Core A with independent alpha,beta at least two excludes the declared canonical sweep block-end selector only.",
@@ -7655,7 +7657,7 @@
         "evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md"
       ],
       "resources": "Both unused palettes and exact per-host quotas, paths from S minus A to A minus S, and cycles on their overlap.",
-      "status": "pending",
+      "status": "accepted",
       "supersedes": [],
       "title": "Named residual resource paths and limits of quota block ends",
       "topology": "Arbitrary actual nonleaf caterpillar cores and named pendants for the conditional consumer."
@@ -8546,6 +8548,10 @@
       "sha256_lf": "55a63d8556d85b98f4dafe26d5ecf5e3f78d2c591e17a535e63f41b3caa37eb9",
       "utf8_lf_bytes": 4472
     },
+    "evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md": {
+      "sha256_lf": "7d26bac06eadfd252a1fdbe704709f4cb277e187f47b00b99acd377c18e9c0a0",
+      "utf8_lf_bytes": 2361
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -9087,16 +9093,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "90b83fbe70e2dad0ce8ea23681a791db8c0feab5c140bea0bbff3239c20375d1",
-      "utf8_lf_bytes": 385199
+      "sha256_lf": "3d6dc55847f13ceb03ac558ca246bf46522948b320231355a51442341b075a14",
+      "utf8_lf_bytes": 385667
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "da37628a1eb17a8ffc17bf9a949d3dddb2efa3831898921a8977c5be04a39eaa",
-      "utf8_lf_bytes": 197692
+      "sha256_lf": "ff6e1ef38372069d56bb8bfea052b715fb99dc5c780f95ef760383e1e5a17e1b",
+      "utf8_lf_bytes": 197944
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "59737e9405141bfcbb3034764549efaadedc66b1cd057788211fd5276e514188",
-      "utf8_lf_bytes": 525060
+      "sha256_lf": "5e940e1f7827e235881186dd56781b3fb8c9c9b6cda0e3b44fa0ef2a7020629d",
+      "utf8_lf_bytes": 525184
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9167,8 +9173,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "d219802a6cdb1aa4d816582c8d3f7fd8296577d3b72d8a36b64455e8010553d4",
-      "utf8_lf_bytes": 228979
+      "sha256_lf": "36b687821e8122e6ba5e47970071298eedf2a408be9c00ea38c24751c76ee9aa",
+      "utf8_lf_bytes": 229199
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

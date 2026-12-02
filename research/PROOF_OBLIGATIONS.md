@@ -1758,3 +1758,5 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D301 independent placement and disjoint resources remain open
 
 The exact named core consumer and residual path/cycle structure do not supply compatible inputs. MT-03/04 still needs independent placement and simultaneous resource partitions that survive independent magnitude and actual structural changes beyond the canonical block-end choices. The precise ordinary complement stays outside the prior accepted supplier union. Eight provisional zero-quota root receipts illustrate the retained representation freedom only. MT-07/08–13 remain conditional. [Selection](../evidence/validation/D301_RESIDUAL_PATHS/SELECTION_WORKSHEET.md) · [Exact Development scope](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md).
+
+Director accepted the exact consumer and restricted obstructions. Independent core placement and structural extension remain open. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).

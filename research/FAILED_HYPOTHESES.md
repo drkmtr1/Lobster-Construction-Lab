@@ -1758,3 +1758,5 @@ Ranks 4 and 8 with three requests each pass all prescribed nested-prefix and sub
 ## D301 fixed endpoint bands and exact block-end selector limits
 
 For the ordinary supplied P3 original with quotas (2n,0,3n), any fixed endpoint band B fails for sufficiently large n, specifically n>B²+3B+2 in the proof. The separately reviewed Development argument excludes the exact canonical sweep block-end selector on core A for all independent α,β≥2 by forced high-tail quota or missing m−2. Neither is ordinary nongracefulness. B/C returned no witness on the frozen lists and remain provisional diagnostics, with no certified computational negative. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Selector proof scope](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md).
+
+Director accepted these exact symbolic obstructions. The separately attributed review deduction also rejects interior choices inside the same core-A quota blocks. [Director acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md).

@@ -4979,7 +4979,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D301 quota-adaptive core placement and residual resource paths
 
-**Pending Director C01/S04.** At a supplied actual core placement, an exact residual bijection decomposes into at most s directed resource paths and exact host-colored cycles. The positive-K capacity bounds separate the registered cohort from the canonical D299/D300 gates. The independently supplied P3 family excludes every fixed endpoint band at large magnitudes. Novel ordinary coverage is not claimed. All six Discovery evaluations returned four provisional placements; all six holdouts returned no witness on the single frozen selector. The separate symbolic Development argument excludes that selector on actual core A throughout independent α,β≥2. Other placements and ordinary suppliers remain open or retained at their exact scope. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Development](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md) · [Audit](../evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json).
+**Director accepted at exact symbolic scope. Computational outcomes remain PROVISIONAL.** At a supplied actual core placement, an exact residual bijection decomposes into at most s directed resource paths and exact host-colored cycles. The positive-K capacity bounds separate the registered cohort from the canonical D299/D300 gates. The independently supplied P3 family excludes every fixed endpoint band at large magnitudes. Novel ordinary coverage is not claimed. All six Discovery evaluations returned four provisional placements; all six holdouts returned no witness on the single frozen selector. The separate symbolic Development argument excludes that selector on actual core A throughout independent α,β≥2. Other placements and ordinary suppliers remain open or retained at their exact scope. [Proof](D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md) · [Development](../evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md) · [Audit](../evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json).
 
 ```lcl-capability
 {
@@ -4987,7 +4987,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D301-RESIDUAL-RESOURCE-PATHS",
   "investigations":["D301"],
   "kind":"reconstruction",
-  "status":"pending",
+  "status":"accepted",
   "title":"Named residual resource paths and limits of quota block ends",
   "aliases":["directed palette paths","exact core positions","quota-adaptive placement","forced high tail"],
   "mechanism":"A supplied core fixes label and difference vacancies. An exact host-colored allocation decomposes into paths between their symmetric difference and cycles on the overlap.",
@@ -5001,7 +5001,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D300-ALL-COLOR-RESERVED-LAYER"],
   "compatibility":[],
   "primary":["research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md::## Capacity obstruction and starting formulation","research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md::## Fixed endpoint-band obstruction on an independently supplied original","evidence/validation/D301_RESIDUAL_PATHS/DEVELOPMENT.md"],
-  "disposition":["research/FINDINGS.md::## D301 quota-adaptive core placement and residual resource paths","evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D301 quota-adaptive core placement and residual resource paths","evidence/validation/D301_RESIDUAL_PATHS/AUDIT_RESULTS.json","evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261201-d301-residual-paths.md","evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md"],
   "supersedes":[]
 }

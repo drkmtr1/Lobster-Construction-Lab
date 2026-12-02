@@ -1,0 +1,407 @@
+{
+  "accounting_erratum": {
+    "reason": "Receipt events are measured before own final write; completed worker total adds ten per receipt.",
+    "receipt_rows": [
+      {
+        "case": "A22",
+        "completed_worker_events": 327615,
+        "final_write_events": 10,
+        "receipt_bytes": 581,
+        "receipt_snapshot_events": 327605,
+        "stage": "discovery"
+      },
+      {
+        "case": "B22",
+        "completed_worker_events": 333342,
+        "final_write_events": 10,
+        "receipt_bytes": 584,
+        "receipt_snapshot_events": 333332,
+        "stage": "discovery"
+      },
+      {
+        "case": "A32",
+        "completed_worker_events": 392947,
+        "final_write_events": 10,
+        "receipt_bytes": 583,
+        "receipt_snapshot_events": 392937,
+        "stage": "discovery"
+      },
+      {
+        "case": "B32",
+        "completed_worker_events": 388149,
+        "final_write_events": 10,
+        "receipt_bytes": 584,
+        "receipt_snapshot_events": 388139,
+        "stage": "discovery"
+      },
+      {
+        "case": "A23",
+        "completed_worker_events": 359952,
+        "final_write_events": 10,
+        "receipt_bytes": 584,
+        "receipt_snapshot_events": 359942,
+        "stage": "discovery"
+      },
+      {
+        "case": "B23",
+        "completed_worker_events": 380079,
+        "final_write_events": 10,
+        "receipt_bytes": 585,
+        "receipt_snapshot_events": 380069,
+        "stage": "discovery"
+      },
+      {
+        "case": "A33",
+        "completed_worker_events": 295189,
+        "final_write_events": 10,
+        "receipt_bytes": 582,
+        "receipt_snapshot_events": 295179,
+        "stage": "holdout"
+      },
+      {
+        "case": "A42",
+        "completed_worker_events": 295171,
+        "final_write_events": 10,
+        "receipt_bytes": 582,
+        "receipt_snapshot_events": 295161,
+        "stage": "holdout"
+      },
+      {
+        "case": "B33",
+        "completed_worker_events": 295889,
+        "final_write_events": 10,
+        "receipt_bytes": 583,
+        "receipt_snapshot_events": 295879,
+        "stage": "holdout"
+      },
+      {
+        "case": "B24",
+        "completed_worker_events": 296257,
+        "final_write_events": 10,
+        "receipt_bytes": 581,
+        "receipt_snapshot_events": 296247,
+        "stage": "holdout"
+      },
+      {
+        "case": "C0",
+        "completed_worker_events": 295595,
+        "final_write_events": 10,
+        "receipt_bytes": 580,
+        "receipt_snapshot_events": 295585,
+        "stage": "holdout"
+      },
+      {
+        "case": "C1",
+        "completed_worker_events": 296232,
+        "final_write_events": 10,
+        "receipt_bytes": 582,
+        "receipt_snapshot_events": 296222,
+        "stage": "holdout"
+      }
+    ],
+    "repair_reserve_consumed": false,
+    "rerun_needed": false,
+    "scientific_effect": "none"
+  },
+  "archived_runtime_identities_not_reexecuted": 103,
+  "case_rows": [
+    {
+      "case": "A22",
+      "necessary_screens": {},
+      "placements": 677,
+      "provisional_certificates": 4,
+      "stage": "discovery"
+    },
+    {
+      "case": "B22",
+      "necessary_screens": {},
+      "placements": 749,
+      "provisional_certificates": 4,
+      "stage": "discovery"
+    },
+    {
+      "case": "A32",
+      "necessary_screens": {},
+      "placements": 2074,
+      "provisional_certificates": 4,
+      "stage": "discovery"
+    },
+    {
+      "case": "B32",
+      "necessary_screens": {},
+      "placements": 1524,
+      "provisional_certificates": 4,
+      "stage": "discovery"
+    },
+    {
+      "case": "A23",
+      "necessary_screens": {},
+      "placements": 1316,
+      "provisional_certificates": 4,
+      "stage": "discovery"
+    },
+    {
+      "case": "B23",
+      "necessary_screens": {},
+      "placements": 1426,
+      "provisional_certificates": 4,
+      "stage": "discovery"
+    },
+    {
+      "case": "A33",
+      "necessary_screens": {
+        "absent_available_difference": 4,
+        "forced_tail_exceeds_quota": 2
+      },
+      "placements": 6,
+      "provisional_certificates": 0,
+      "stage": "holdout"
+    },
+    {
+      "case": "A42",
+      "necessary_screens": {
+        "absent_available_difference": 4,
+        "forced_tail_exceeds_quota": 2
+      },
+      "placements": 6,
+      "provisional_certificates": 0,
+      "stage": "holdout"
+    },
+    {
+      "case": "B33",
+      "necessary_screens": {
+        "absent_available_difference": 2,
+        "forced_tail_exceeds_quota": 2,
+        "remaining_joint_allocation_return": 2
+      },
+      "placements": 6,
+      "provisional_certificates": 0,
+      "stage": "holdout"
+    },
+    {
+      "case": "B24",
+      "necessary_screens": {
+        "absent_available_difference": 2,
+        "forced_tail_exceeds_quota": 2,
+        "parity_mismatch": 2
+      },
+      "placements": 6,
+      "provisional_certificates": 0,
+      "stage": "holdout"
+    },
+    {
+      "case": "C0",
+      "necessary_screens": {
+        "absent_available_difference": 4,
+        "forced_tail_exceeds_quota": 2
+      },
+      "placements": 6,
+      "provisional_certificates": 0,
+      "stage": "holdout"
+    },
+    {
+      "case": "C1",
+      "necessary_screens": {
+        "absent_available_difference": 2,
+        "remaining_joint_allocation_return": 2
+      },
+      "placements": 4,
+      "provisional_certificates": 0,
+      "stage": "holdout"
+    }
+  ],
+  "certificate_counts": {
+    "discovery": {
+      "arcs": 208,
+      "certificates": 24,
+      "cycles": 42,
+      "differences": 680,
+      "labelings": 48,
+      "paths": 59,
+      "zero_quota_hosts": 8
+    },
+    "fixed": {
+      "arcs": 35,
+      "certificates": 6,
+      "cycles": 24,
+      "differences": 96,
+      "labelings": 12,
+      "paths": 1,
+      "zero_quota_hosts": 1
+    },
+    "holdout": {}
+  },
+  "checkpoint": "65259603b77160bfb7a67d38cdcfbeb02c3805bf",
+  "checks": {
+    "accounting literal recorded counters": 12,
+    "accounting provisional observations": 12,
+    "actual quota host roster": 42,
+    "actual stored core positions": 30,
+    "adverse path unreleased": 2,
+    "all leaves covered exactly": 42,
+    "archived combined outer lifecycle caps": 4,
+    "archived native CPU correspondence": 15,
+    "archived native process caps": 15,
+    "archived same-worker admission": 13,
+    "archived terminal worker lifetime": 15,
+    "audit byte/time limit": 345,
+    "audit file limit": 345,
+    "complete archive subtree": 3,
+    "completed worker counters below tighter caps": 12,
+    "directed component continuity": 126,
+    "directed residual path endpoints": 60,
+    "distinct stored successful positions": 12,
+    "entire frozen holdout target domain": 1,
+    "exact host color quotas": 30,
+    "exact input and output ports": 30,
+    "exact registered twelve originals": 1,
+    "exact six completed stage releases": 2,
+    "existing holdout screen crosswalk": 1,
+    "fixed and science originals disjoint": 1,
+    "fixed selector actually recorded": 1,
+    "four discovery and zero holdout certificates": 12,
+    "frozen exact stage partition": 2,
+    "frozen original byte seal": 3,
+    "frozen source exact identity": 41,
+    "immutable native archive binding": 15,
+    "independent fixed literal totals": 1,
+    "independent provisional literal totals": 1,
+    "independent written cohort reconstruction": 12,
+    "interrupted output remains unpromoted": 1,
+    "literal colored pendant incidence": 30,
+    "literal named leaf pool": 258,
+    "literal original digests": 42,
+    "literal protected calls and lifetime case limits": 12,
+    "manifest connector blob": 1,
+    "manifest exact bytes and connector blob": 108,
+    "native receipt digest": 13,
+    "nonempty stored component": 126,
+    "only existing distinct held-out proposals": 6,
+    "original connected": 42,
+    "original order": 42,
+    "outer accounting exact correspondence": 4,
+    "path defect count": 30,
+    "physical original core": 42,
+    "physical reversed spine": 42,
+    "pinned checkpoint": 1,
+    "pre-holdout selector dependency": 4,
+    "pre-holdout selector fixed scope": 1,
+    "protected file unchanged": 7,
+    "published archive has no unmanifested files": 1,
+    "qualification and separate readiness gate": 1,
+    "readiness exact dependency": 5,
+    "receipt actual bytes": 39,
+    "recorded science counters below caps": 12,
+    "registered order and canonical capacity exclusion": 12,
+    "released receipt exact roster": 13,
+    "residual cycle closure": 66,
+    "row leaf pool agrees": 258,
+    "same admitted original and process": 13,
+    "same named provisional result": 12,
+    "same qualified closure across stages": 3,
+    "same-original reversal bijection": 42,
+    "separate exact inventories": 30,
+    "simple original edges": 42,
+    "sole post-run proof citation correction": 1,
+    "stage execution gates sealed": 2,
+    "stale rejection before admission": 1,
+    "stored exact spectrum": 30,
+    "stored original bijection": 30,
+    "transported reverse spectrum": 30,
+    "typed physical colored arcs": 126,
+    "unique JSON keys": 1522
+  },
+  "cpu_seconds": 0.026142472999999992,
+  "frozen_sources": 41,
+  "input_bytes_read": 1348362,
+  "input_files_read": 345,
+  "local_runtime": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+  },
+  "manifest_artifacts": 108,
+  "mode_preserved": "Discovery; this readback is not Certification and does not certify software negatives",
+  "necessary_screens_over_existing_proposals": {
+    "absent_available_difference": 18,
+    "forced_tail_exceeds_quota": 10,
+    "parity_mismatch": 2,
+    "remaining_joint_allocation_return": 4
+  },
+  "outer_archived_observations": [
+    {
+      "cpu_seconds": 0.3125,
+      "final_active": 0,
+      "lifetime": 1,
+      "peak_commit": [
+        22511616,
+        22511616
+      ],
+      "phase": "PREPARE",
+      "wall_seconds": 0.6096133000683039
+    },
+    {
+      "cpu_seconds": 1.109375,
+      "final_active": 0,
+      "lifetime": 4,
+      "peak_commit": [
+        22581248,
+        38207488
+      ],
+      "phase": "QUALIFY",
+      "wall_seconds": 1.2967733000405133
+    },
+    {
+      "cpu_seconds": 3.375,
+      "final_active": 0,
+      "lifetime": 7,
+      "peak_commit": [
+        22790144,
+        38969344
+      ],
+      "phase": "DISCOVERY",
+      "wall_seconds": 3.757389900041744
+    },
+    {
+      "cpu_seconds": 2.828125,
+      "final_active": 0,
+      "lifetime": 7,
+      "peak_commit": [
+        22921216,
+        38772736
+      ],
+      "phase": "HOLDOUTS",
+      "wall_seconds": 3.3357656999723986
+    }
+  ],
+  "protected_files": 7,
+  "stage_counters": {
+    "discovery": {
+      "completed_worker_events": 2182084,
+      "evaluations": 6,
+      "events": 413546,
+      "expanded": 11100,
+      "final_write_events": 60,
+      "generated": 11100,
+      "input_bytes": 113065869,
+      "output_bytes": 25327,
+      "placements": 7766,
+      "protected_checks": 48,
+      "receipt_snapshot_events": 2182024
+    },
+    "holdout": {
+      "completed_worker_events": 1774333,
+      "evaluations": 6,
+      "events": 7083,
+      "expanded": 75,
+      "final_write_events": 60,
+      "generated": 75,
+      "input_bytes": 113071101,
+      "output_bytes": 8311,
+      "placements": 34,
+      "protected_checks": 0,
+      "receipt_snapshot_events": 1774273
+    }
+  },
+  "status": "PASS_WITH_NONBLOCKING_ACCOUNTING_ERRATUM",
+  "wall_seconds": 0.02766424800029199
+}

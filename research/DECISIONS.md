@@ -1743,3 +1743,7 @@ Accept D300 at the exact rounding, fixed-cell optimum, named reconstruction, fra
 ## D301 staged selection and stopped after the frozen challenge
 
 Use the exact original-size capacity contrast and separate executed D.1 admission. Find provisional structurally varied core placements only on the six Discovery inputs, then test a single reviewed and immutable nonlookup selector on the six unused originals. All six holdouts returned without a witness. Preserve the 24 literal provisional receipts and the exact independently reviewed core A obstruction; no retuning, unrestricted diagnostics, Certification, repairs or reruns. Remaining stages terminate at Director review. [Registration](../evidence/validation/D301_RESIDUAL_PATHS/REGISTRATION.md) · [Gate](../evidence/validation/D301_RESIDUAL_PATHS/SELECTOR_FREEZE.json) · [Closeout](../evidence/validation/D301_RESIDUAL_PATHS/CLOSEOUT.md).
+
+## D301 Director acceptance and D302 intake
+
+Accept the exact symbolic scopes and provisional Discovery closeout. Record the completed-worker event presentation correction separately. Preserve D301's frozen tree and all earlier scopes. C02 KEEP revision 3/v34. Verify acceptance before D302 admission. [Acceptance](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCEPTANCE.md) · [Erratum](../evidence/validation/D302_TRANSFER_RENEWAL/D301_ACCOUNTING_ERRATUM.md).
