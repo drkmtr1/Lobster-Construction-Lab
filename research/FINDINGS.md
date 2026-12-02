@@ -5099,7 +5099,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D305 independent consistent-band initialization and structural support
 
-**Pending Director review.** Named paired children give a mixed-band consistent base and an exact zero-anchor seam wherever an active root has an eligible actual child. The explicit dense threshold F(s) therefore suffices for arbitrary independent full-positive quotas on an arbitrary actual core, with separate support/parity thresholds under the same eligibility rule. The forced high tail also implies adjacency of actual zero and maximum-core vertices, including cases with H<m. All four noneligible science supports J/K/L/M supplied provisional affine bases; their scale transfer is conditional on the actual supplied formal palettes. [Proofs](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md) · [Audit](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json) · [Closeout](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
+**Director accepted the exact mathematical scope and provisional custody.** Named paired children give a mixed-band consistent base and an exact zero-anchor seam wherever an active root has an eligible actual child. The explicit dense threshold F(s) therefore suffices for arbitrary independent full-positive quotas on an arbitrary actual core, with separate support/parity thresholds under the same eligibility rule. The forced high tail also implies adjacency of actual zero and maximum-core vertices, including cases with H<m. All four noneligible science supports J/K/L/M supplied provisional affine bases; their scale transfer is conditional on the actual supplied formal palettes. [Proofs](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md) · [Audit](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json) · [Closeout](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md) · [D305 acceptance](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md).
 
 ```lcl-capability
 {
@@ -5107,7 +5107,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY",
   "investigations":["D305"],
   "kind":"standalone-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"Independent consistent bands and zero-anchor seams on eligible supports",
   "aliases":["finite rational dyadic grid","structural high child eligibility","dense all-positive threshold","separate affine palettes","maximum-core adjacency"],
   "mechanism":"Choose actual high children recursively and pair actual children for equal label and weight resources. Complete exact unused palettes at zero and apply accepted D304.",
@@ -5121,7 +5121,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D304-FOLDED-COLUMN-GROWTH","K-D301-RESIDUAL-RESOURCE-PATHS"],
   "compatibility":[],
   "primary":["evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/SCALE_LIFT.md"],
-  "disposition":["research/FINDINGS.md::## D305 independent consistent-band initialization and structural support","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D305 independent consistent-band initialization and structural support","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json","evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md"],
   "navigation":["handoffs/CODEX-20261202-d305-consistent-band-supply.md","evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md"],
   "supersedes":[]
 }

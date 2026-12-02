@@ -7843,11 +7843,13 @@
       ],
       "disposition": [
         "research/FINDINGS.md::## D305 independent consistent-band initialization and structural support",
-        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json"
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json",
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md"
       ],
       "disposition_locators": [
         "research/FINDINGS.md:5100",
-        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json"
+        "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/AUDIT_RESULTS.json",
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md"
       ],
       "domain": "Independent even growth above explicit support/parity thresholds. Uniform F(s) for full-positive supports. Four noneligible affine certificates are provisional.",
       "exclusion": "The recursive rule does not apply when every active host is a core leaf and all inactive internal degrees are even. This is a restriction of the selector. General noneligible and sparse support supply remain open.",
@@ -7878,7 +7880,7 @@
         "evidence/validation/D305_CONSISTENT_BAND_SUPPLY/SCALE_LIFT.md"
       ],
       "resources": "Distinct formal positive palettes, bounded rational grid, two separated endpoint bands, delayed integral midpoints, and equal leftover palettes at zero.",
-      "status": "pending",
+      "status": "accepted",
       "supersedes": [],
       "title": "Independent consistent bands and zero-anchor seams on eligible supports",
       "topology": "Any actual nontrivial lobster core satisfying the eligible-root support rule. Full-positive support always satisfies it."
@@ -8849,6 +8851,10 @@
       "sha256_lf": "02b0b2c197c7d414c575115b6650248c84c59b3cb24f6ec65f0bfb6458744f9b",
       "utf8_lf_bytes": 1662
     },
+    "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md": {
+      "sha256_lf": "f7843e9ebb062a915ec33437bf30ffe602743b2408bcd8493da1cf7a87f958ca",
+      "utf8_lf_bytes": 2565
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -9406,16 +9412,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "9a5d15d8440fdd14136f1546091dd6b0859e7adbc7b3a393edc2002d84377ede",
-      "utf8_lf_bytes": 392590
+      "sha256_lf": "ae721ab974389756215ce635757ca235846b4a5e172b2d70cb6578da14524aa1",
+      "utf8_lf_bytes": 393154
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "346dded32ebd568d60af66369cb19f40fec85f8db4748709f50e4d1e46f5c9a8",
-      "utf8_lf_bytes": 202275
+      "sha256_lf": "60ffa387aaf689dc708ffc9fc8e682dc3fa3f563a5ab51b2d53bde65729ca37b",
+      "utf8_lf_bytes": 202361
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "a479bb28c9275d27e3235753656acf8a7b932d7ea80df2789983edd49abd4a92",
-      "utf8_lf_bytes": 539037
+      "sha256_lf": "236ce3fa6eb5fb755a4ec05867f02bc135f76d430c4cdb83c49437591e139168",
+      "utf8_lf_bytes": 539250
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9486,8 +9492,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "82a25384284d72bf276347278b9a21684aeb1d4bb32712902ac4e326895a2e5a",
-      "utf8_lf_bytes": 233824
+      "sha256_lf": "8011680871675916232ea6b0455469a09d03321e6361d9ca820ca3d8e4afd46d",
+      "utf8_lf_bytes": 234063
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

@@ -2,9 +2,11 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** Preserve the completed D305 consistent-band campaign for independent Director review.
+**Current objective:** D306 sparse-preserving growth and finite magnitude reduction.
 
 ## Checkpoints and authority
+
+- **Latest accepted science:** D305 at `ba91233c2716dfce62c76dd4f3e9a087b8645a8e`, with four provisional affine certificates and retained fixed repair. [Acceptance](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md).
 
 - **Published D304 closeout:** `b7cb86283a63aba5ea003837a47390532915615d`. The Director accepts the exact symbolic scope and provisional custody. [Acceptance](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/D304_ACCEPTANCE.md). Its issued contract remains revision 3/v34 and the then-operative supplement. [Handoff](handoffs/CODEX-20261202-d304-folded-column-growth.md) · [Closeout](evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md).
 - **Prior accepted science:** D303 at `dc93bdbf0cc0560288f8c8797f7de92e4a45361b`, separately accepted at `43a71f0f5a14f040bd0daf6804d65e39b06e4c8f` within its exact symbolic and fixed-repair scopes. The five endpoints remain provisional. D302's nine historical INCOMPLETE outcomes retain their original predicates. [Director acceptance](evidence/validation/D304_FOLDED_COLUMN_GROWTH/D303_ACCEPTANCE.md) · [D302 disposition](evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
@@ -17,7 +19,7 @@ The objective remains exact ordinary gracefulness for every finite lobster, or r
 
 D304's reviewed folded-column proof requires an independent compatible named base, mixed active endpoint bands and an exact pure seam. Its guarded construction supplies growth above an explicit overhead at fixed support and parity. The Director accepted the exact even endpoint-only P3 fixed-band seam obstruction. All four B/D/E/H base/seam certificates remain PROVISIONAL. Initial geometry and seam selection, sparse quotas, unsupported supports/parities, unbounded offsets and arbitrary spine structure remain open. D304's acceptance adds no ordinary domain. [Proof and exact limit](evidence/validation/D304_FOLDED_COLUMN_GROWTH/SELECTION_AND_PROOFS.md) · [Audit](evidence/validation/D304_FOLDED_COLUMN_GROWTH/AUDIT_RESULTS.json).
 
-D305's independently reviewed physical-pair theorem supplies a first base and zero-anchor seam on eligible supports, with explicit F(s) for full-positive arbitrary cores. J/K/L/M remain PROVISIONAL. Their affine scale transfer is conditional, and sparse quotas and arbitrary noneligible support remain unresolved. [Proofs](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md) · [Closeout](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
+D305's Director-accepted physical-pair theorem supplies a first base and zero-anchor seam on eligible supports, with explicit F(s) for full-positive arbitrary cores. J/K/L/M remain PROVISIONAL. Their affine scale transfer is conditional, and sparse quotas and arbitrary noneligible support remain unresolved. [Proofs](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md) · [Closeout](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
 
 ## Retrieval and historical custody
 
@@ -25,4 +27,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D305.** The proof and four provisional certificates are ready for scoped review. D304 acceptance was separately published at `eeb4318a2a5bb70089b792b11b4a1ca99a4a7f80`. No successor is authorized. [D305 handoff](handoffs/CODEX-20261202-d305-consistent-band-supply.md) · [Exact closeout](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
+**D306 only.** After separate D305 acceptance publication/readback, execute the marked-growth proof challenge and affected fixed admission for the bounded four-face complement. [Acceptance](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md) · [Single decision](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md).

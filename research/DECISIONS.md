@@ -1783,3 +1783,7 @@ Accept D304's supplied-base growth, guarded seams, exact fixed-band P3 obstructi
 ## D305 bounded complement and terminal review
 
 Follow the single [D305 decision](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/DECISION.md). Execute only the frozen affine J/K/L/M batch after independent fixed Repair 1 and repaired admission. Keep all four positives provisional, the scope proof independently reviewed and pending Director acceptance, and the one affine interpretation conditional. Preserve the failed fixed attempt and exact unaffected source closure. No scientific rerun or Certification. C02 KEEP r4/v35. [Closeout](../evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
+
+## D305 Director acceptance and D306 intake
+
+Accept D305's exact eligible independent construction, dense bound, adjacency, affine consumer/scale transfer and fixed Repair 1. Retain J/K/L/M and all prior provisional and incomplete dispositions. D306 alone studies selected sparse-preserving quota growth and finite magnitude reduction with bounded complementary faces. C02 KEEP r4/v35. [D305 acceptance](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md) · [D306 decision](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md).
