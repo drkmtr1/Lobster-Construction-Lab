@@ -7885,6 +7885,61 @@
       "title": "Independent consistent bands and zero-anchor seams on eligible supports",
       "topology": "Any actual nontrivial lobster core satisfying the eligible-root support rule. Full-positive support always satisfies it."
     },
+    "K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION": {
+      "aliases": [
+        "marked high child dynamic program",
+        "fixed actual quota",
+        "finite magnitude residual",
+        "pure zero seam"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D304-FOLDED-COLUMN-GROWTH",
+        "K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D306 selected-host growth and effective full-positive magnitude reduction",
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md",
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/AUDIT_RESULTS.json"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5131",
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md",
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/AUDIT_RESULTS.json"
+      ],
+      "domain": "Explicit grow orthants with literal fixed quotas and a computable finite per-core-size magnitude residual for full-positive support.",
+      "exclusion": "No universal supply, bound on core size or classification of the finite residual. Noneligible zero faces and other offset regimes remain. D304 fixed-band P3 obstruction retained.",
+      "id": "K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION",
+      "input": "An actual nonleaf caterpillar core, exact quotas off the grow set, and prescribed positive grow parities. A nontrivial selected-host construction requires the exact marked criterion.",
+      "investigations": [
+        "D306"
+      ],
+      "kind": "standalone-supplier",
+      "mechanism": "Construct marked physical child witnesses and independent consistent bands, then insert only selected-host D304 blocks. Freeze small coordinates with an explicit monotone threshold.",
+      "navigation": [
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md",
+        "handoffs/CODEX-20261202-d306-sparse-preserving-growth.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md",
+        "handoffs/CODEX-20261202-d306-sparse-preserving-growth.md"
+      ],
+      "origin": "research/FINDINGS.md:5135",
+      "output": "Named independent supplier on the admitted faces and a finite magnitude reduction on each full-positive core size. Four provisional complement inputs.",
+      "ports": "Actual zero root, growing opposite buffer, physical retained and remaining leaf names, exact zero-anchor pure seam.",
+      "primary": [
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/PROOFS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/PROOFS.md"
+      ],
+      "resources": "Separate exact positive palettes; finite dyadic rational grids, delayed actual pendant midpoints and disjoint folded-column blocks.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Selected-host growth and effective full-positive magnitude reduction",
+      "topology": "Arbitrary actual lobster core with full-positive support, or a fixed support face satisfying marked pairing. A singleton grow set uses the separate retained-tree determinant supplier."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -8851,9 +8906,25 @@
       "sha256_lf": "02b0b2c197c7d414c575115b6650248c84c59b3cb24f6ec65f0bfb6458744f9b",
       "utf8_lf_bytes": 1662
     },
+    "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/AUDIT_RESULTS.json": {
+      "sha256_lf": "6fa44b33d82d94f5ce197b595838bb05f1658d6c9e3a2d8afb99125b05e03d62",
+      "utf8_lf_bytes": 4389
+    },
+    "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md": {
+      "sha256_lf": "5fa6ae9ea1c7151e02c05a42ac5bd6726d987692e35305a66d2b53277c3cb986",
+      "utf8_lf_bytes": 5949
+    },
     "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md": {
       "sha256_lf": "f7843e9ebb062a915ec33437bf30ffe602743b2408bcd8493da1cf7a87f958ca",
       "utf8_lf_bytes": 2565
+    },
+    "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md": {
+      "sha256_lf": "eff9dd651724a59c7eb5b8a8706f7680303c70c9a080a6ab93e55d20b26c5cec",
+      "utf8_lf_bytes": 3847
+    },
+    "evidence/validation/D306_SPARSE_PRESERVING_GROWTH/PROOFS.md": {
+      "sha256_lf": "16f597dafc87d3e1fd2c1a3bd56b0a4a5dd26565443369fc6b5d0b9c873807ec",
+      "utf8_lf_bytes": 15121
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9050,6 +9121,10 @@
     "handoffs/CODEX-20261202-d305-consistent-band-supply.md": {
       "sha256_lf": "5ba045f43523502da3a3eef1d14f7239ea19e5896a8f6b8f7c8c1b0cc1fb3fbd",
       "utf8_lf_bytes": 3301
+    },
+    "handoffs/CODEX-20261202-d306-sparse-preserving-growth.md": {
+      "sha256_lf": "0c6fdab83e5ccdb833ff6f55627f3542802a48c07bcf9ce82925da43f1bb1113",
+      "utf8_lf_bytes": 4161
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9412,16 +9487,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "ae721ab974389756215ce635757ca235846b4a5e172b2d70cb6578da14524aa1",
-      "utf8_lf_bytes": 393154
+      "sha256_lf": "a23c222b4ed66fd98728bd87050d7504136e167cd4778ff7e8f789c8ac9e19f8",
+      "utf8_lf_bytes": 394031
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "60ffa387aaf689dc708ffc9fc8e682dc3fa3f563a5ab51b2d53bde65729ca37b",
-      "utf8_lf_bytes": 202361
+      "sha256_lf": "f4afcf70298320959b1e12d59b9b528ca687b458333ab6de6abdd79163bd47ac",
+      "utf8_lf_bytes": 203556
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "236ce3fa6eb5fb755a4ec05867f02bc135f76d430c4cdb83c49437591e139168",
-      "utf8_lf_bytes": 539250
+      "sha256_lf": "3bf2cb1d86dc5cb96b9b2364ecbda87b704cc6e63fcc005245e4993e2adf8697",
+      "utf8_lf_bytes": 542721
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9492,8 +9567,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "8011680871675916232ea6b0455469a09d03321e6361d9ca820ca3d8e4afd46d",
-      "utf8_lf_bytes": 234063
+      "sha256_lf": "311d509727e0efb76fe4b2f0fa765ac229a10950b61840d8b532a80ecf20be72",
+      "utf8_lf_bytes": 234980
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

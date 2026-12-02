@@ -1787,3 +1787,8 @@ Follow the single [D305 decision](../evidence/validation/D305_CONSISTENT_BAND_SU
 ## D305 Director acceptance and D306 intake
 
 Accept D305's exact eligible independent construction, dense bound, adjacency, affine consumer/scale transfer and fixed Repair 1. Retain J/K/L/M and all prior provisional and incomplete dispositions. D306 alone studies selected sparse-preserving quota growth and finite magnitude reduction with bounded complementary faces. C02 KEEP r4/v35. [D305 acceptance](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md) · [D306 decision](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md).
+
+
+## D306 selected-host reduction and bounded closeout
+
+The single D306 decision retained the expected scoped mathematical contribution and ran only the preselected N1–N4 complement after fixed admission and separate S04/D.2 review. The independent F112 audit correction used one fixed repair reserve with fresh affected admission. All four scientifically supplied named bases remain provisional; no scientific cap, invalidation, rerun or Certification arose. Preserve every historical restriction and the unresolved original complement. C02 KEEP r4/v35. Sole next action is independent Director C01/S04 review of D306. [Single decision](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md) · [Admission](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md).

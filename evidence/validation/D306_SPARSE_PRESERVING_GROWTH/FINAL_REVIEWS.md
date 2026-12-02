@@ -1,0 +1,11 @@
+# D306 independent outcome reviews
+
+## Mathematical interpretation — PASS at scoped proof/interpretation boundary
+
+Reviewer d306_math inspected the four actual results and independent archive report (SHA-256 6fa44b33d82d94f5ce197b595838bb05f1658d6c9e3a2d8afb99125b05e03d62). Recomputed actual core magnitudes, all 30 nonroot arcs and equal closures, the four root counts, restricted block overheads and threshold vectors. The only quantified interpretation retained is the four conditional selected-face orthants in the closeout. There is no new accepted ordinary coverage or general noneligible selector. The infinite structural and bounded full-positive residuals remain. All four cases stopped at first positive under unsaturated streams. No cap, computational negative or changed strategy. Reviewed readings are covered by the final reserve of at most 15 CPU seconds, 8 MiB input and 250,000 events for this reviewer, zero output files, controls or science.
+
+## Archive and implementation — PASS
+
+Reviewer d306_impl independently read the sealed worker originals, archives, readiness/source/runtime bindings, raw admissions and receipts. Matched all 50 source and 106 runtime identities and all four face archive/receipt/output bindings, then recomputed 2,564 actual differences across eight named original/reversal graphs. Independently checked 1,216 root and 30 nonroot receipts, literal early and late defect pivots with separate palettes, four exact empty seams and marked threshold vectors, including no fixed quota changes. Every registered root received offset attempts and none of the admitted offset traversals exhausted. N2-v6 and N3-v7/N3-a0 had no allocation call. One worker per inner Job, complete native drain, bounds and post-write receipt accounting matched. Review readbacks used no new solver/checker invocation or repository writes. Final reserve suballocation at most 30 CPU seconds, 25 MiB input and 500,000 events, zero writes.
+
+The two reviews were separate from authorship and confirm the exact retained evidence and argument. Director C01/S04 disposition remains pending. [Readiness](ADMISSION_REVIEWS.md) · [Independent machine audit](AUDIT_RESULTS.json) · [Results](CLOSEOUT.md).

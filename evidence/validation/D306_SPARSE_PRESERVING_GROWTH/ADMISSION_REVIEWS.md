@@ -1,0 +1,22 @@
+# D306 independent admission reviews
+
+## Mathematical scope — PASS
+
+Separate read-only reviewer d306_math checked the actual derived D304 splice, D305 grid invariant, marked E/P equivalence and actual witness propagation, independent named supply, F96/F97/F112 counts, D297 singleton determinant coverage, A(s,P) and finite residual tower, the eleven root discriminators, affine stability and exact allowed palette, and the restricted P3 obstruction. The reviewer challenged the draft, corrected a source link and presentation and distinguished permitted roots from eligible roots before final readback. The corrected proof SHA-256 is 16f597dafc87d3e1fd2c1a3bd56b0a4a5dd26565443369fc6b5d0b9c873807ec and the registration SHA-256 is 9753417d069c5a30c747bd342c036f08b734044c7c4978ebf826fbd2c241c572. This is the expected scoped theorem. The preselected noneligible complement stays meaningful, without a changed premise, contradiction, additional strategy or intervening S04 stop. The review neither accepts mathematics for the Director nor substitutes for D.1. The reviewer wrote no repository files and launched no science.
+
+## Implementation readiness — PASS after Repair 1
+
+Separate read-only reviewer d306_impl inspected the actual D305 exact affine allocator and required tagged callbacks, D304 splice and old-name invariants and D280 Windows supervisor. Reviewed actual source, frozen per-root graphs, 2,048-stream maximum, 12-frame allocation maximum, resource checks, complete local defect branching, shared root/type scheduling, direct and buffered insertions and separate archive verification. Pre-freeze challenge required a literal old-name check, not quota agreement; the old mappings are explicitly preserved and independently audited.
+
+Native 001 prepare/qualification executed fixed positive, adverse and lifecycle scenarios. Its separate sealed-byte audit exposed an F112 diagnostic expectation defect. No scientific release occurred. Reviewed the original failure, scope sweep, executed reproducer, exact source diffs, minimal correction with affected-only re-admission inside the repair case allowance and preserved initial bytes. No scientific source, operands or limits changed. [Repair 1](repair-01/REPAIR.md).
+
+Fresh native 002 prepare/qualification and fixed audit passed. Reviewer independently rehashed 50 source and 106 runtime identities totaling 9,785,662 bytes. Matched fresh outer lifecycle, all three archive digests, all fixed output/admission bindings and F112 whole literal equality between 001 and 002. Phase-bound scope F112-only plus a fresh lifecycle including stale refused input, malformed/altered sealed bindings, nonreplacement, interrupted unsealed output and full drain. The audit read unaffected 001 arithmetic and fixed affine tests from their sealed records. The executed independent fixed auditor checked 14 exact original/reversal labelings and all 1,686 actual edge differences. No independent reviewer launched a solver or wrote repository sources.
+
+- Fresh fixed freeze: 2f66c2370e273fba9d0252c17ad8b2c0fa83e5a744b0f6c798566568b2dacdbf.
+- Independent fixed audit: b74b7d5aba3126ae6566afe75dc7e227554dbd2f9e0e8bd8ef1b661a3dd1e940.
+- Exact prelabel originals: 9f23a4941bef31be5d98b699af84a0cf3dfb637d5c4e37f06acf5d304136265a.
+- Exact method: d2600de0a491bb3a4c8efdfe515c5fc705dc8895a6d7a3879ea1fa059b6e88b5.
+
+The prior supervisor, exact checker and Python runtime are used from the already qualified project-local Windows path. Applicability is to the same native process membership, source-only repository imports, explicit runtime binding, controller/worker commitment, exact integer arithmetic and named checker contract. The changed sources and actual execution path passed the bound fixed controls above. Job user-time enforcement and sampled combined user/kernel observations are distinct. Coverage does not assert H03 Certification. [Qualification](qualification-002/QUALIFIED.json) · [Native qualification](OUTER-QUALIFY-002.json) · [Independent roster](AUDIT_ROSTER.json) · [Independent fixed audit](AUDIT_FIXED.json).
+
+D.2 transition: a single initial Discovery batch may use only N1–N4, sequentially, under the existing cap and retained closeout reserve. The checked proof and frozen cohort are within the anticipated scope. No other branch, new purpose or Certification is released. Any changed binding, unmet gate or actual S04 trigger stops affected work.
