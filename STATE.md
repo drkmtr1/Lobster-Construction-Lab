@@ -2,13 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D306 closed, awaiting independent Director C01/S04 review.
+**Current objective:** D307 structural barrier reduction and width-independent affine realizability.
 
 ## Checkpoints and authority
 
-- **Pending D306 closeout:** Independent selected-host growth and a full-positive finite magnitude reduction were reviewed. All four N face certificates remain PROVISIONAL. Fixed Repair 1 retained, no scientific rerun or Certification. [Closeout](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d306-sparse-preserving-growth.md).
+- **Latest accepted science:** D306 at 838a95e541fdb362daf214764157e453eed2a168 was Director-accepted at exact scope. [D306 acceptance](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md). All four N face certificates remain PROVISIONAL. Fixed Repair 1 retained, no scientific rerun or Certification. [Closeout](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d306-sparse-preserving-growth.md).
 
-- **Latest accepted science:** D305 at `ba91233c2716dfce62c76dd4f3e9a087b8645a8e`, separately accepted at `e58549f51a550b54bfdb6da9f4839ae87ac7b230`, with four provisional affine certificates and retained fixed repair. [Acceptance](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md).
+- **Earlier accepted science:** D305 at `ba91233c2716dfce62c76dd4f3e9a087b8645a8e`, separately accepted at `e58549f51a550b54bfdb6da9f4839ae87ac7b230`, with four provisional affine certificates and retained fixed repair. [Acceptance](evidence/validation/D306_SPARSE_PRESERVING_GROWTH/D305_ACCEPTANCE.md).
 
 - **Published D304 closeout:** `b7cb86283a63aba5ea003837a47390532915615d`. The Director accepts the exact symbolic scope and provisional custody. [Acceptance](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/D304_ACCEPTANCE.md). Its issued contract remains revision 3/v34 and the then-operative supplement. [Handoff](handoffs/CODEX-20261202-d304-folded-column-growth.md) · [Closeout](evidence/validation/D304_FOLDED_COLUMN_GROWTH/CLOSEOUT.md).
 - **Prior accepted science:** D303 at `dc93bdbf0cc0560288f8c8797f7de92e4a45361b`, separately accepted at `43a71f0f5a14f040bd0daf6804d65e39b06e4c8f` within its exact symbolic and fixed-repair scopes. The five endpoints remain provisional. D302's nine historical INCOMPLETE outcomes retain their original predicates. [Director acceptance](evidence/validation/D304_FOLDED_COLUMN_GROWTH/D303_ACCEPTANCE.md) · [D302 disposition](evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/D302_ACCEPTANCE.md).
@@ -29,4 +29,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D306.**
+**D307 only.** Verify separate D306 acceptance publication, then independently review and admit the finite D307 campaign. [Decision](evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md).

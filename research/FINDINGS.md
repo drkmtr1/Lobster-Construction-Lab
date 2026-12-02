@@ -5130,7 +5130,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D306 selected-host growth and effective full-positive magnitude reduction
 
-**Independent scope and originals reviewed, pending Director C01/S04.** D304 insertion restricted to selected hosts keeps every other quota and old name. A two-state marked physical-child criterion supplies a consistent mixed-band base and first pure seam wherever it holds. Every full-positive core satisfies it for any grow set of size at least two. The separate retained-tree determinant supplier handles a singleton growing set. Thus any possible nongraceful full-positive original with s core edges has all quotas below the explicit computable L_(s+1). Core size, the finite per-size residuals and arbitrary zero-quota faces remain open. N1–N4 have independently audited PROVISIONAL affine bases, used only as conditional operands on their exact fixed faces. No accepted ordinary domain or general noneligible selector follows. [Proofs](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/PROOFS.md) · [Closeout](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md).
+**Director accepted the exact mathematical scope and provisional custody.** D304 insertion restricted to selected hosts keeps every other quota and old name. A two-state marked physical-child criterion supplies a consistent mixed-band base and first pure seam wherever it holds. Every full-positive core satisfies it for any grow set of size at least two. The separate retained-tree determinant supplier handles a singleton growing set. Thus any possible nongraceful full-positive original with s core edges has all quotas below the explicit computable L_(s+1). Core size, the finite per-size residuals and arbitrary zero-quota faces remain open. N1–N4 have independently audited PROVISIONAL affine bases, used only as conditional operands on their exact fixed faces. The exact proved D306 suppliers are accepted. The provisional bases do not supply a general noneligible selector. [D306 acceptance](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md) · [Proofs](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/PROOFS.md) · [Closeout](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -5138,7 +5138,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D306-SELECTED-GROWTH-MAGNITUDE-REDUCTION",
   "investigations":["D306"],
   "kind":"standalone-supplier",
-  "status":"pending",
+  "status":"accepted",
   "title":"Selected-host growth and effective full-positive magnitude reduction",
   "aliases":["marked high child dynamic program","fixed actual quota","finite magnitude residual","pure zero seam"],
   "mechanism":"Construct marked physical child witnesses and independent consistent bands, then insert only selected-host D304 blocks. Freeze small coordinates with an explicit monotone threshold.",
@@ -5152,7 +5152,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D297-ROOT-CONSISTENT-PARITY-BASES","K-D304-FOLDED-COLUMN-GROWTH","K-D305-INDEPENDENT-CONSISTENT-BAND-SUPPLY"],
   "compatibility":[],
   "primary":["evidence/validation/D306_SPARSE_PRESERVING_GROWTH/PROOFS.md"],
-  "disposition":["research/FINDINGS.md::## D306 selected-host growth and effective full-positive magnitude reduction","evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md","evidence/validation/D306_SPARSE_PRESERVING_GROWTH/AUDIT_RESULTS.json"],
+  "disposition":["research/FINDINGS.md::## D306 selected-host growth and effective full-positive magnitude reduction","evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md","evidence/validation/D306_SPARSE_PRESERVING_GROWTH/AUDIT_RESULTS.json","evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md","handoffs/CODEX-20261202-d306-sparse-preserving-growth.md"],
   "supersedes":[]
 }

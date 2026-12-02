@@ -1792,3 +1792,7 @@ Accept D305's exact eligible independent construction, dense bound, adjacency, a
 ## D306 selected-host reduction and bounded closeout
 
 The single D306 decision retained the expected scoped mathematical contribution and ran only the preselected N1–N4 complement after fixed admission and separate S04/D.2 review. The independent F112 audit correction used one fixed repair reserve with fresh affected admission. All four scientifically supplied named bases remain provisional; no scientific cap, invalidation, rerun or Certification arose. Preserve every historical restriction and the unresolved original complement. C02 KEEP r4/v35. Sole next action is independent Director C01/S04 review of D306. [Single decision](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/DECISION.md) · [Admission](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D306_SPARSE_PRESERVING_GROWTH/CLOSEOUT.md).
+
+## D306 Director acceptance and D307 intake
+
+Accept D306 selected-host growth, marked pairing, independent bands, singleton determinant, finite full-positive magnitude reduction and conditional N1–N4 at exact scope. All four bases remain provisional. Accept fixed Repair 1 at exact audit scope. D307 alone addresses structural barriers and affine realizability. C02 KEEP r4/v35. [D306 acceptance](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/D306_ACCEPTANCE.md) · [D307 decision](../evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/DECISION.md).
