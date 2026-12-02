@@ -118,3 +118,7 @@ Both-order recurrence controls exercised the exact singleton/edge distinction. T
 ## D292 fixed regression follow-through
 
 The fixed-only native release exercised signed inward folds, equal-gap foreign interference, empty lanes, zero widths, actual host and historical retraction checks, exact stale binding, same-length and malformed receipts, archive collision and controlled interruption with complete drain. The worker and independent archive auditor preserve the exact immutable sources and original names used. No unexpected execution defect or repair reserve arose. [Raw fixed controls](../evidence/validation/D292_WIDTH_RENEWAL/fixed-release-001/fixed-001/REGRESSIONS.json) · [Reviews](../evidence/validation/D292_WIDTH_RENEWAL/REVIEWS_AND_ACCOUNTING.md).
+
+## D293 fixed regression follow-through
+
+Fixed qualification independently replayed the pinned N159 signs and modular cut correction, N225's ten moves and plateau escape, nested component placements, cut inverses, exact source and named reversal bindings, stale admission, receipt variants, counter refusal and controlled interruption. Prior order, helper, alias and malformed syntax controls remained bound. The science cap was a genuine resource stop. No recovery allowance was used. [Fixed results](../evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Reviews](../evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md).

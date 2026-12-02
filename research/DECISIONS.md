@@ -1657,3 +1657,9 @@ The two all-seed obstruction families settle the universal fixed-program questio
 ## D292 Director acceptance and D293 authority
 
 The Director accepts D292 at exact theorem, supplier, obstruction and qualification scopes. The fixed all-parent universal condition is rejected, and the closed D292 scientific gate remains closed. D293 alone is authorized with active v28, baseline revision 2 and reliability v17. [Director acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).
+
+## D293 full-spectrum component-isometry reconstruction
+
+Initialize the actual full lobster from a graceful labeling of its nonleaf caterpillar. Move one or two cut components while preserving the full spectrum and original edges. This removes restrictions on physical phase and fixed low spectrum attachment. Test the compact seed scope, reversible transitions, a quantified two-host repair and the independently bounded 15 named predicates. [Registration](../evidence/validation/D293_COMPACT_SPECTRUM/REGISTRATION.md).
+
+The fixed and independent audits qualified the single release under D280 containment. Preserve eight exact successful histories. Stop at the first registered per-case ceiling on the enlarged order-11 subdivided star and retain six unvisited predicates. There was no defect or rerun. Preserve the quantified compact double-star repair and weight-reassignment obstruction, with universal reachability still open. [Accounting and exact statuses](../evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md).

@@ -1,0 +1,319 @@
+{
+  "schema": "lcl.d293.manifest.v1",
+  "acceptance_parent": "420bc46ceded5b4471372a40775266ae21a3eb42",
+  "accepted_D292": "a4bd875dee04db2a9c75b747b2fbbfd638902c4f",
+  "acceptance": {
+    "path": "evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md",
+    "bytes": 2039,
+    "sha256": "fd56f0ea5dcdcbfe7491c1d042119fbb6735b351a2d0f2f689b0a26263c7e7cc",
+    "git_blob": "f188faf03253f52232e32d84b87d7bb10363a6a9"
+  },
+  "D292_manifest_sha256": "9d9990ef50e7b48a30cab45754719df7fd0ae438ffd17a7bfc7707ff0523e9e1",
+  "protected_blobs": {
+    "AGENTS.md": "2c0c40d9641b918b98c341025bbfebbc0f3b7c08",
+    "docs/RESEARCH_RELIABILITY.md": "9707a9d551103c1437e4d0e99f762c6924667441",
+    "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "research/d280_signed_rounding/supervisor.py": "758c48fed85dcd29f4f59651c526e1c20cd8c458"
+  },
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "fixed_freeze_sha256": "b83efbae5219ef86728aca882ba43a8213ac2622a41777379cc5717c8d6251ea",
+  "fixed_qualification_sha256": "6a4e19e21d572c739ef78e52cca8f25d6307b1ac620a2f738ef1bcceb5d68d4b",
+  "fixed_independent_audit_sha256": "902ce7ae3788cfdc6a60bc62c2f1a88ff0f40c38d6a3d26197215cc8dfe43243",
+  "registry_sha256": "b6e6cf9c4db0c2ea1d3063ddde08570a7ff396218dd82ed6cd84d6e895ffef4d",
+  "scientific_freeze_sha256": "baa1376bac9964326e3d174df69a456113e1360276af8e6389fbf106e1e48393",
+  "scientific_originals_sha256": "b6e6cf9c4db0c2ea1d3063ddde08570a7ff396218dd82ed6cd84d6e895ffef4d",
+  "source_bindings": 57,
+  "runtime_bindings": 99,
+  "registered_targets": 15,
+  "positive_histories": 8,
+  "stage_views": 48.0,
+  "stage_differences": 406.0,
+  "moves": 40.0,
+  "incomplete": 1,
+  "unvisited": 6,
+  "architectural_exclusions": 0,
+  "fixed_protected_checker_calls": 12,
+  "scientific_protected_checker_calls": 16,
+  "scientific_releases": 1,
+  "scientific_primary_starts": 9,
+  "scientific_adverse_starts": 0,
+  "scientific_reruns": 0,
+  "repair_reserves_consumed": 0,
+  "artifacts": [
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/ARCHIVE_AUDIT.json",
+      "bytes": 1817,
+      "sha256": "01fd74639e604cca1cbe98a176ff5290fe2f833ee2d93f7e80a88570110b97b8",
+      "git_blob": "e8177f84ea2fc085c3baf5bd06f423b50428031c"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/archive_audit.py",
+      "bytes": 12500,
+      "sha256": "23df0196f50fb9aad52b03b8d20584c68a74894609d2ec5f03ccf68ba836724e",
+      "git_blob": "044ba273e5a4b6b614fc8cf3f986424775ed3303"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/FIXED_AUDIT.json",
+      "bytes": 300,
+      "sha256": "902ce7ae3788cfdc6a60bc62c2f1a88ff0f40c38d6a3d26197215cc8dfe43243",
+      "git_blob": "6476eea355f4b5e75e70480d8edd733df2128cf6"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/admission.json",
+      "bytes": 182,
+      "sha256": "78cfb48724563facc0dc06221c1ef7ca58045bb6324436dd827c79afbcf4c389",
+      "git_blob": "2520f80bbeada8ecec1b66f022119011ae3e04fc"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/archive.json",
+      "bytes": 669,
+      "sha256": "2485e8c410c18c6970bf76b149ef4e6f243def61acfb697822480744b60d857b",
+      "git_blob": "6c3c6d94f3a51100ed709107d311a77e8c95f3b9"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/CONTROL_RESULTS.json",
+      "bytes": 1204,
+      "sha256": "27db5458255d2cf02eef54dcbe0264017d20875eba5e7493a46f4acbb6ae0e7e",
+      "git_blob": "939b00869d1cbb1de168f2be743be72a1806b341"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/native-admission-observations.json",
+      "bytes": 293,
+      "sha256": "fbb32feb8f1e20410a042d7956512fa83fd406e54fc0ba9cebb084fe8c2de236",
+      "git_blob": "2a27f9a5b962ed61dec7260abca878fe2ec3eec3"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/receipt.json",
+      "bytes": 791,
+      "sha256": "c1ccab87635b9646fe30c4ff3694c43f464274276610d4edc31bf7c2d2372210",
+      "git_blob": "816634da6e63325747fbb3f511cba7a84ca79513"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/fixed-001/REGRESSIONS.json",
+      "bytes": 122,
+      "sha256": "369ed6fa223e721f24b5f45bd2b1957376da8e5e4825e03648dec1cc885b45b7",
+      "git_blob": "c16f360e2d97e6647b8ba62b1eb2b8646465b49b"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/FREEZE.json",
+      "bytes": 31182,
+      "sha256": "b83efbae5219ef86728aca882ba43a8213ac2622a41777379cc5717c8d6251ea",
+      "git_blob": "5ea413e2c95f4e7af15fa8f7b157e51179fb890f"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/interrupted-001/admission.json",
+      "bytes": 190,
+      "sha256": "1e2efe1101d01ee21a2461be54b26584dc38078a9f68e55f772cbf5016941d30",
+      "git_blob": "61d273e2e6ab6cef696a9141a14b7e49c8f3cccd"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/interrupted-001/archive.json",
+      "bytes": 613,
+      "sha256": "38f359ac507d97c7d2fe1664175db40df62651d0ecdcdf6c5688591488166cce",
+      "git_blob": "859b60c7106796fb4e4770497ee94d2b47e5757b"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/interrupted-001/native-admission-observations.json",
+      "bytes": 295,
+      "sha256": "0e70a1c7f7ef0807a4876f2a320432618c6200b5d5fe09a71bec7b54e6833a79",
+      "git_blob": "6b996e6801d54d5986790629675b54ce9268db09"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/interrupted-001/unsealed.json",
+      "bytes": 19,
+      "sha256": "d5db858c90642b55e171e6e3fd7b88ab59724fa6e7e73c511a20a5206343637d",
+      "git_blob": "ae805b5f6e7c2a1c2397ee5d869eb7521bf95ea7"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/ORIGINALS.json",
+      "bytes": 6657,
+      "sha256": "fbfd45eeae7e04a74694063d71478c3610eea049cf711c8240dbb2a5c95c872e",
+      "git_blob": "c37683782018258aa7a8f633f4ef93f2e47e3e42"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/PREPARATION.json",
+      "bytes": 137,
+      "sha256": "f6c7bb0518905540137f9a4c48a5bd0ee9cae8e5ecaabc641843e8a03f6b9078",
+      "git_blob": "f7453bd9554b1acd33c4458df6bf77201eb0fa13"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/QUALIFIED.json",
+      "bytes": 466,
+      "sha256": "6a4e19e21d572c739ef78e52cca8f25d6307b1ac620a2f738ef1bcceb5d68d4b",
+      "git_blob": "be33b5bed2e8aa153c5c4b947358145f61b675f3"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/REGISTRY.json",
+      "bytes": 25008,
+      "sha256": "b6e6cf9c4db0c2ea1d3063ddde08570a7ff396218dd82ed6cd84d6e895ffef4d",
+      "git_blob": "b9b31b7e740059e54dbf90030178a6a4586c2678"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/fixed-release-001/stale-001/archive.json",
+      "bytes": 2071,
+      "sha256": "268858d69a001044497b229a9845b6f693aa1fad53e914fa75a33c5ef2029972",
+      "git_blob": "c9c5767cb2de671219be34be96b821a24855e769"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/NAVIGATION.json",
+      "bytes": 373,
+      "sha256": "bcf8afd2fef308f14ddf05547d61dc54a805f1e6b7b4f0fb0ed6285d4a58ea3b",
+      "git_blob": "0e4d6f5e01eee2e0e75b952d67899132d912ad13"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/REGISTRATION.md",
+      "bytes": 3243,
+      "sha256": "7ec2f7e3e2f8949847a3d7836031351d6e08e1c75f3eba0b66339885a158818e",
+      "git_blob": "23ff1c6111f1fa09ac21de752e347f9c15c9fd1c"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md",
+      "bytes": 6649,
+      "sha256": "7a62182ac932f522f0bd7e88c08b878017e5853e32f9b0ffe5aec0cd13f91bb2",
+      "git_blob": "75bbb9708c41d71178b0772312ac60f302ff0665"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/CONTROLLER.json",
+      "bytes": 137,
+      "sha256": "91faf9e60ec4af1bd8f650db6d2ed45f6f11d5d29546ee7a6da443ffe8474944",
+      "git_blob": "5131472151878861b4dc4bac7c843a15b46c1e04"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/FREEZE.json",
+      "bytes": 31306,
+      "sha256": "baa1376bac9964326e3d174df69a456113e1360276af8e6389fbf106e1e48393",
+      "git_blob": "9dfb0ccd26eca42bf88af660830ec1bae51ece60"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/ORIGINALS.json",
+      "bytes": 25008,
+      "sha256": "b6e6cf9c4db0c2ea1d3063ddde08570a7ff396218dd82ed6cd84d6e895ffef4d",
+      "git_blob": "b9b31b7e740059e54dbf90030178a6a4586c2678"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/admission.json",
+      "bytes": 186,
+      "sha256": "5498cdafe39a25a834b7c6e90e45e9529d7310664c1986b1d99c8447c93cd793",
+      "git_blob": "90dd5ea5c4fd38960c4e161b2940f00abc866a11"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/archive.json",
+      "bytes": 680,
+      "sha256": "5f23374cf39c90ca6aa0f84c2c2be2006d84205bb1267a4bb6a729cac4e369e1",
+      "git_blob": "ec7f717a5ec34f03e0ed283d42bea963c3a78d8e"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/corona-8.json",
+      "bytes": 412,
+      "sha256": "0b0b144d9d045eeb0ad6d1be838a9b5ddba9f71cc43000af14f9759d2fd5e5c5",
+      "git_blob": "32c367f35a923a5bb0ecc831bba42689a57635c7"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/corona-8+arm.json",
+      "bytes": 438,
+      "sha256": "0747a798b709e1216372d15f6cce4a9bf31cc8e05cc6e7a7d1ee05163540d26e",
+      "git_blob": "4e080c5247fe8d08d7c46c0ff6572c3fd4319fcb"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/corona-8+hub.json",
+      "bytes": 437,
+      "sha256": "c8334d5508e8abc01cc8c1d48e6e2c409d8b3bfaeff1677d4c392b8690394ac3",
+      "git_blob": "dcb1fc25eb32bc0d8f34067f7989cc3718714e6a"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/corona-8+two-arms.json",
+      "bytes": 755,
+      "sha256": "ceaaa1ddd634f05fdb394ce9d638492576af5b7da4a52ccb1f55419f710425d9",
+      "git_blob": "f25c83314e41a68ba4f682957c747679e210737b"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/native-admission-observations.json",
+      "bytes": 295,
+      "sha256": "2638c578c148be4638fe5bc7d3fbcfd3df5f0d8a2fb46a2be74471bfec3efb68",
+      "git_blob": "70a7add8bfc0cfe410b73ddab2d57a797ab7d038"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json",
+      "bytes": 744,
+      "sha256": "da3d457be8b8dd67ab1f4fa97f87bf199d5276b79b33859f9706940f6a2355f5",
+      "git_blob": "586a9f2469d11df0a0805f3fc1138b738f7de6c7"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/receipt.json",
+      "bytes": 2423,
+      "sha256": "ac71e6950bf6bbd35044daa327501ef7e996761309b962ba0b85dce2f2bfb4fe",
+      "git_blob": "488cf5cbfb5b2541082127a44f35b64fa7afb262"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/subdivided-7.json",
+      "bytes": 692,
+      "sha256": "1f0ecbe19efd075d67c7c486007c373e2e7a696313044c3a8e5043c26f2d53d4",
+      "git_blob": "96a923a203818b23cf22b1a8611c7bb2079c2d2d"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/subdivided-7+arm.json",
+      "bytes": 555,
+      "sha256": "df3a345d775be0be3bbded0059909111b9348197148e19f7e8d9dc4575a36851",
+      "git_blob": "092ab44c0b3f9079e6844c2bcd3c2cd4415ad8b9"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/subdivided-7+two-arms.json",
+      "bytes": 598,
+      "sha256": "e826b45bb84dcdece23783ec2f8523f652ea79e81e980ffc6c8547e34d043f89",
+      "git_blob": "08fdb1921effdda37d6ac5ca034746c7318e8c74"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/subdivided-9.json",
+      "bytes": 615,
+      "sha256": "e8e7afad3b3439c76901ac9e2a997a260915b6a7c90fbef57adce7cb6d70a30d",
+      "git_blob": "1cab473ec61881cc65bd9ef900d0864c10c21ea9"
+    },
+    {
+      "path": "evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/subdivided-9+arm.json",
+      "bytes": 227,
+      "sha256": "ebb4376aeb9a03f03a267e2978d41ef1c390bb347b467bb5baf6d9c44020ba66",
+      "git_blob": "5e6baca01cb7f72ce6d18433fd3f3e134ac5a2f4"
+    },
+    {
+      "path": "handoffs/CODEX-20261201-d293-compact-spectrum.md",
+      "bytes": 2007,
+      "sha256": "baaa33cc7e9d89b76fe143636ac1e46a48d4b0eebc2bfa6820b0af395ffb1f40",
+      "git_blob": "a4be9a7c4e12d70e002cbfb80d0d67cfe48c51a0"
+    },
+    {
+      "path": "research/D293_COMPACT_EXACT_SPECTRUM.md",
+      "bytes": 14350,
+      "sha256": "c233c519cde2d83344a16057042f690de4c47efd134dec5fa28c187a6f781c60",
+      "git_blob": "af7a0910e6384a8751d75b65c0c9e9765397339b"
+    },
+    {
+      "path": "research/d293_compact_spectrum/fixed.py",
+      "bytes": 6271,
+      "sha256": "6f21c2fe30cb42666a0f5e2e3d75ce01dafaa706bca6bd6dd49c936f0aeac3bd",
+      "git_blob": "751fd7f93cb35b0827bf9afd543cc085f8558607"
+    },
+    {
+      "path": "research/d293_compact_spectrum/model.py",
+      "bytes": 11764,
+      "sha256": "d6e8db8e8c81ac05c9df7c89ee0a7fa2a457bd077ef352c7b9d170fcd0d1b313",
+      "git_blob": "9e3255fc9ae091d9d0a85d540b5098ef26241f1b"
+    },
+    {
+      "path": "research/d293_compact_spectrum/run.py",
+      "bytes": 14961,
+      "sha256": "2a8fc29aa1f374dc195ba774a1611b773203dd9bd86ae41188d844dc41b9cdae",
+      "git_blob": "ef9d9c7f8b2dcb0341a22b0426fb9c3dfa6308ca"
+    },
+    {
+      "path": "research/d293_compact_spectrum/search.py",
+      "bytes": 8381,
+      "sha256": "bc9556eb52326d304983abf90d4e9f12e030bef25d06cfeff23fa43eacbad212",
+      "git_blob": "0293783412aedfad61b9f030bbb43c71174a4832"
+    }
+  ]
+}

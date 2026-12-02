@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D293 compact exact-spectrum reconstruction and component isometries.
+**Current objective:** Independent Director review of the published D293 compact exact-spectrum reconstruction and component isometries.
 
 ## Checkpoints and authority
 
@@ -89,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D293 compact exact-spectrum reconstruction and component isometries.** D292 is Director-accepted at its exact scopes at `a4bd875dee04db2a9c75b747b2fbbfd638902c4f`. The universal fixed all-parent architecture is rejected. Four symbolic exclusions and 37 unvisited predicates are preserved. D293 alone is authorized. [D292 acceptance](evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D293.** The full-original compact initializer, reversible bounded component moves, double-star repair and fixed-magnitude limitations passed independent review and await Director disposition. The registered release yielded eight audited histories, one incomplete case at its event ceiling and six unvisited cases. Universal bounded reachability remains open. D292 acceptance was published separately at `420bc46ceded5b4471372a40775266ae21a3eb42`; its four symbolic exclusions and 37 unvisited cases remain intact. [Proof](research/D293_COMPACT_EXACT_SPECTRUM.md) · [Handoff](handoffs/CODEX-20261201-d293-compact-spectrum.md) · [D292 acceptance](evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).

@@ -4736,3 +4736,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D292_ARBITRARY_WIDTH_RENEWAL.md::## 1. Single-host theorem","research/D292_ARBITRARY_WIDTH_RENEWAL.md::## 2. Exact simultaneous all-width certificate","research/D292_ARBITRARY_WIDTH_RENEWAL.md::## 4. Two all-seed obstruction families"]
 }
 ```
+
+## D293 compact exact-spectrum reconstruction
+
+**Independently reviewed, pending Director disposition.** An independent nonleaf-caterpillar sweep and grouped original pendant weights give every actual lobster an injective potential assignment with exact edge spectrum and span at most (m+s). One- or two-cut component isometries give an exact reversible transition at the fixed cap. Every compact double star is repaired in one two-cut move, and any successful repair of its compact source must reassign an edge magnitude. A path-sum condition gives a more general fixed-magnitude obstruction. One qualified release yielded eight literal histories, one incomplete case at its event ceiling, and six unvisited cases. Universal bounded reachability remains open. [Proof](D293_COMPACT_EXACT_SPECTRUM.md) · [Exact dispositions](../evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D293"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D293 compact exact-spectrum reconstruction","evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d293-compact-spectrum.md","evidence/validation/D293_COMPACT_SPECTRUM/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D293-COMPACT-EXACT-SPECTRUM",
+  "kind":"reconstruction",
+  "title":"Compact exact-spectrum initialization and reversible component-isometry repair",
+  "aliases":["exact spectrum potentials","compact nonleaf core","bounded two-cut repair","edge-magnitude reassignment"],
+  "mechanism":"Independently label the actual nonleaf caterpillar and allocate consecutive high pendant weight groups, then apply component isometries and cut-weight allocation at a fixed span cap.",
+  "input":"The actual original lobster and an independently supplied graceful labeling of its actual nonleaf caterpillar, or the singleton or edge base.",
+  "topology":"Arbitrary actual lobster original for initialization; any actual tree supports the component move algebra. Full successful compact repair is supplied for stars and double stars and eight frozen predicates.",
+  "domain":"Exact span m+s bound, fixed-core and scoped fixed-magnitude obstructions, and reversible repair with one or two actual cuts.",
+  "ports":"Actual original leaf parents, cut endpoints and their retained graph components.",
+  "resources":"Original integer potential palette, all original edge magnitudes, cut-weight permutation and local isometries.",
+  "output":"An independently constructible compact exact-spectrum state, and an ordinary graceful original whenever an exact legal repair history reaches span m.",
+  "exclusion":"The contiguous low-spectrum core cannot be kept with multiple actual leaf parents. Compact double stars cannot finish under magnitude-preserving moves. Universal bounded reachability remains open.",
+  "dependencies":["K-D290-ADAPTIVE-RECURSIVE-PHASE-COMPATIBILITY"],
+  "primary":["research/D293_COMPACT_EXACT_SPECTRUM.md::## 1. Compact initialization and the unavoidable core change","research/D293_COMPACT_EXACT_SPECTRUM.md::## 2. Exact component moves, endpoint predicate and quotient","research/D293_COMPACT_EXACT_SPECTRUM.md::## 3. Quantified repair on arbitrary double stars"]
+}
+```

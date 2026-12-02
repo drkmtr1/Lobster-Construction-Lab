@@ -1722,3 +1722,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D292 remaining independent magnitude reconstruction
 
 **Director accepted at exact scope.** Parity-minimal reduction, the exact simultaneous certificate and the retained caterpillar growth supplier discharge their stated scoped obligations. Universal fixed-layout all-parent supply is false. A general magnitude reduction must allow an alternate compatible layout or numerical construction beyond this fixed program and independently supply it on all required unbounded core structures. The universal full-history question of D291 and the general joint numerical phase question of D290 remain open at their prior scopes. [Proof](D292_ARBITRARY_WIDTH_RENEWAL.md) · [Handoff](../handoffs/CODEX-20261201-d292-width-renewal.md). [Acceptance](../evidence/validation/D293_COMPACT_SPECTRUM/D292_ACCEPTANCE.md).
+
+## D293 remaining compact-spectrum reachability
+
+**Pending Director disposition.** Independent compact full-original initialization, exact bounded move semantics and double-star repair are supplied. The remaining universal numerical duty is a constructively available legal path from some compact source to span (m) on every original lobster, or alternate reconstruction. The capped and unvisited named predicates give no exclusion. The D292 37 unvisited predicates remain separately untouched. [Proof and exact domains](D293_COMPACT_EXACT_SPECTRUM.md) · [Dispositions](../evidence/validation/D293_COMPACT_SPECTRUM/science-release-001/science-001/RAW_DISPOSITIONS.json).
