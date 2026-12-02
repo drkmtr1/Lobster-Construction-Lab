@@ -4676,3 +4676,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "primary":["research/D290_ADAPTIVE_RECURSIVE_PHASE.md::## 1. Exact local phase theorem","research/D290_ADAPTIVE_RECURSIVE_PHASE.md::## 2. Forced components and numerical constraints","research/D290_ADAPTIVE_RECURSIVE_PHASE.md::## 3. Independent all-caterpillar supplier and renewal"]
 }
 ```
+
+## D291 adaptive parity-lane gap reconstruction
+
+**Pending independent Director review.** Exact lane-gap insertion preserves the order of surviving even edges and has an unreflected odd-rank shift/swap normal form. Actual sibling excess is exact. All retained caterpillar and genuine-only constructive sweeps have gap ancestry. Signed zero-host path renewal works in either order, supplying arbitrary unit-arm hubs. All 27 residuals have exact histories; the 159 independent crosswalk bypasses complete D290's bounded 186 originals. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Dispositions](../evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json).
+
+```lcl-capability
+{
+  "schema":1,
+  "investigations":["D291"],
+  "status":"pending",
+  "compatibility":[],
+  "disposition":["research/FINDINGS.md::## D291 adaptive parity-lane gap reconstruction","evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json"],
+  "navigation":["handoffs/CODEX-20261201-d291-lane-gaps.md","evidence/validation/D291_LANE_GAPS/REVIEWS_AND_ACCOUNTING.md"],
+  "supersedes":[],
+  "id":"K-D291-ADAPTIVE-PARITY-LANE-GAPS",
+  "kind":"reconstruction",
+  "title":"Exact parity-lane gap renewal and complete actual pair histories",
+  "aliases":["gap ancestry","odd-rank swaps","even edge order","signed root zero renewal","sibling excess"],
+  "mechanism":"Apply independent reflections and one fresh gap in each phase lane, then allocate the exact even and odd vacancies to the actual restored pair.",
+  "input":"Actual legal terminal pair and compatible graceful predecessor for a step, or a supplied constructive sweep or signed port for complete ancestry.",
+  "topology":"Actual rooted terminal pair histories, including internal siblings and nondeepest retractions; quantified caterpillars, genuine-only quotients and unit-arm hubs.",
+  "domain":"Exact step criterion and renewal theorems, complete bounded D290 registry via 159 bypasses and 27 residual histories.",
+  "ports":"Actual root identity and even phase, permitted pair host, lane gaps and orientations, and signed zero or specified extreme ports.",
+  "resources":"Both phase label inventories, actual edge incidences, ordered surviving even weights and joint odd-weight vacancies.",
+  "output":"A named graceful enlarged graph when the exact vacancies match; complete ancestry on the explicitly supplied classes.",
+  "exclusion":"A particular compatible labeling can fail every first gap retraction. General complete ancestry for all original lobsters remains open.",
+  "dependencies":["K-D290-ADAPTIVE-RECURSIVE-PHASE-COMPATIBILITY","K-D289-RECURSIVE-SPLIT-INDEX-RECONSTRUCTION"],
+  "primary":["research/D291_ADAPTIVE_PARITY_LANE_GAPS.md::## 1. Exact gap transition","research/D291_ADAPTIVE_PARITY_LANE_GAPS.md::## 2. Independent bypasses at unbounded order","research/D291_ADAPTIVE_PARITY_LANE_GAPS.md::## 4. Exact completed disposition and continuation gap"]
+}
+```

@@ -203,3 +203,7 @@ MT-03/04/07/08/09/10/11/12/13 gain unconditional smaller-lobster structural redu
 ### D290 accepted adaptive rooted phase compatibility
 
 MT-03/04/07/08/09/10/11/12/13 gain exact all-log structural phase selection and a direct caterpillar supplier at arbitrary direct-leaf counts. Forced parity components and their even-weight inventories define the remaining general numerical selection. The 186 positive order-7–10 lobster cases are complete at their bounded exact predicate. Universal compatible labeling and general numerical component synthesis remain open. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](../handoffs/CODEX-20261201-d290-adaptive-phase.md) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+
+### D291 pending adaptive parity-lane gap reconstruction
+
+MT-03/04/07/08/09/10/11/12/13 gain exact numerical continuation and quantified actual pair histories on retained sweeps and fixed sign and extreme ports. The full D290 bounded registry has complete histories through 159 independent bypasses and 27 residual witnesses. The remaining uncertainty is the independently guaranteed simultaneous vacancy and actual parent sequence for universal reconstruction. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md).

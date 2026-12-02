@@ -110,3 +110,7 @@ The Director accepted the exact token-order erratum and repair at D289 closeout.
 ## D290 binding and fixed regression follow-through
 
 The fixed qualified initial release re-exercised the accepted D288 token order, D287 syntax and actual invalid peel host, native qualification, path aliases, exact counter, stale admission, same-size altered receipt and no-replace publication collision. The implementation review caught a draft gap tying science to the source/runtime actually qualified, and exact equality was added before fixed freeze. There were no failed D290 runs or consumed repair reserves. [Controls](../evidence/validation/D290_ADAPTIVE_PHASE/fixed-release-001/fixed-001/REGRESSIONS.json) · [Reviews](../evidence/validation/D290_ADAPTIVE_PHASE/REVIEWS_AND_ACCOUNTING.md).
+
+## D291 fixed regression follow-through
+
+Both-order recurrence controls exercised the exact singleton/edge distinction. The actual invalid-incidence, root and menu guards, old order, syntax, helper, alias and JSON controls, native full drain, no-replace archive collision and stale binding passed. Independent pre-freeze review caught a draft reversed base-order expression and checked the corrected production paths on both parities. No failed D291 attempt or repair reserve. [Fixed controls](../evidence/validation/D291_LANE_GAPS/fixed-release-001/fixed-001/CONTROL_RESULTS.json) · [Review](../evidence/validation/D291_LANE_GAPS/REVIEWS_AND_ACCOUNTING.md).

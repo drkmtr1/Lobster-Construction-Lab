@@ -2,7 +2,7 @@
 
 **Updated:** December 1, 2026, Pacific/Honolulu.
 
-**Current objective:** D291 adaptive parity-lane gap reconstruction.
+**Current objective:** D291 adaptive parity-lane gap reconstruction. Proof and completed bounded evidence are pending independent Director review.
 
 ## Checkpoints and authority
 
@@ -52,6 +52,7 @@
 - **Director-accepted D288 at a4f8f44378631383f38465b5ca5b2a3fcf8540cd:** exact paired reduction and free-mate allocation, odd dilation and independently supplied genuine-only sweeps. A quotient-star family disproves universal paired-caterpillar supply, while the exact hub cycle tests supply the admitted star cases. Fixed qualifications and named audits passed. No scientific release, repair or rerun. D287 acceptance is separately published at `67d50e0c8e70aee073e61eedbc6d2efb00286d2b`. [Proof](research/D288_PAIRED_STRUCTURAL_REDUCTION.md) · [Handoff](handoffs/CODEX-20261201-d288-paired-reduction.md) · [Acceptance and D289 authority](evidence/validation/D289_RECURSIVE_PAIRING/D288_ACCEPTANCE.md).
 - **Director-accepted D289 at 1b3c21ffdf12de130827a6c23fd72e835fb76fa9:** universal actual recursive contraction, exact split-index and pendant-release restoration, an unbounded common-index obstruction and split supplier, and fixed certificates for P1–P3. One isolated fixed repair passed after a token-order erratum in D288. No scientific release or rerun. D288 acceptance was separately published at `2f445cf6bb6112942f44ee4f8e84a44925d9e0a0`. [Proof](research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md) · [Handoff](handoffs/CODEX-20261201-d289-recursive-pairing.md) · [Acceptance and D290 authority](evidence/validation/D290_ADAPTIVE_PHASE/D289_ACCEPTANCE.md).
 - **Director-accepted D290 at f5f0308960aed95a56d92db656bebea36ed24726:** exact adaptive local phases, actual forced-cut component inventories, all-caterpillar supply and zero-root renewal. All 186 registered lobsters of orders 7–10 supplied at an eligible root. Universal numerical closure remains open. D289 acceptance was separately published at `8b4a3a0dc39bdc979cade52f2cadda9b19176f8b`. [Proof](research/D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](handoffs/CODEX-20261201-d290-adaptive-phase.md) · [Acceptance and D291 authority](evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+- **Pending D291:** exact parity-lane gaps and excess, complete caterpillar and genuine-only sweep histories, signed zero-host path renewal and 27 bounded residual histories. Universal complete gap ancestry remains open. D290 acceptance published separately at `a3e67a6cd29dc4fa19cb0a73864ae8beaeb1c29b`. [Proof](research/D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](handoffs/CODEX-20261201-d291-lane-gaps.md).
 
 - **Director-accepted D283 at 66bfee04dd644e65d3a2808b2848735a94052a0a:** exact affine structural attachment and prefix signatures, zero-width retraction, independent extreme and selected nonextreme supply, and coupled renewed spine extension. The fixed-menu result is 115 supplied and 44 jointly exhausted representative chambers, transferring to 396 supplied and 150 restricted named chambers. [Proof](research/D283_AFFINE_STRUCTURE_ATTACHMENT.md) · [Handoff](handoffs/CODEX-20261201-d283-affine-attachments.md).
 
@@ -88,4 +89,4 @@ Use [compact intake](docs/CONTEXT_PROTOCOL.md), then inspect actual applicable p
 
 ## One next action
 
-**D291 adaptive parity-lane gap reconstruction.** [Acceptance and authority](evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D291.** [Scoped handoff](handoffs/CODEX-20261201-d291-lane-gaps.md).

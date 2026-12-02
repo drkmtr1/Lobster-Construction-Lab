@@ -148,3 +148,7 @@ The three registered existence questions were solved by symbolic hand constructi
 ### D290 accepted closeout
 
 The local phase rule and unbounded arbitrary-direct caterpillar supplier passed independent review. One qualified bounded investigation supplied every registered lobster of orders 7–10. General numerical component assembly remains open. D290 is Director-accepted at exact scope. D291 alone is authorized. [Proof](../research/D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](../handoffs/CODEX-20261201-d290-adaptive-phase.md) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+
+### D291 pending Director review
+
+Exact lane-gap tests, constructive sweep bypasses and signed renewal passed separate review. The frozen residual classification is complete at its exact bounds. Universal complete ancestry remains open. Independent C01/S04 review is the sole next action. [Proof](../research/D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md).

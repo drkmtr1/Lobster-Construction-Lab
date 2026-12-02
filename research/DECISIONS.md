@@ -1637,3 +1637,9 @@ D290 completed its one qualified scientific release. Independent suppliers disch
 ## D290 Director acceptance and D291 authority
 
 The Director accepts D290 at its exact scientific and qualification scopes. D291 alone is authorized, with active v28 and retained adopted revision 2 and reliability v17. [Director disposition](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+
+## D291 adaptive parity-lane gaps
+
+Replace arbitrary selection of full predecessor labels by complete witnessed numeric gap ancestry. Use the exact lane test, independent inverse exhaustion and 27 frozen residual originals only. Symbolic caterpillar and genuine-only supplies bypass their entire domains. [Registration](../evidence/validation/D291_LANE_GAPS/REGISTRATION.md).
+
+The D291 bounded investigation retained exactly the 27 residual keys after 159 independent bypasses. One symbolic hub and 26 exact forward starts supplied all residual histories. The audit verifies these finite cases; the signed renewal and two-port scopes supply the quantified advance. No negative, repair, extra traversal or rerun. [Reviews and accounting](../evidence/validation/D291_LANE_GAPS/REVIEWS_AND_ACCOUNTING.md).

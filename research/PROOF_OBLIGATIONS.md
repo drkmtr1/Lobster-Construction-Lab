@@ -1714,3 +1714,7 @@ Director accepted within the exact scopes. The signed span matrix gives an effec
 ## D290 remaining joint numerical phase supply
 
 **Director accepted at exact scope.** Adaptive structural phase compatibility is exact and every actual caterpillar supplies compatible labels. All registered lobster originals of orders 7–10 have audited witnesses. For larger lobsters, the explicit unsupplied obligation is joint placement of occupied parity index sets with each odd-cut component's required even-weight reserves and the actual connecting and odd spectra. Exact per-component balances are necessary inventories. They do not independently produce general numerical labels. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Handoff](../handoffs/CODEX-20261201-d290-adaptive-phase.md) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+
+## D291 remaining numeric recursive continuation
+
+**Pending independent Director review.** Exact per-step tests and independent sweep and port renewals establish full gap ancestry on the specified classes. All remaining registered D290 cases are audited positives. A general induction still needs a legal actual sequence whose simultaneous vacancies and surviving even edge order are independently guaranteed, or an alternate reconstruction beyond the gap restriction. Deepest-first structural feasibility alone does not choose such a sequence. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Handoff](../handoffs/CODEX-20261201-d291-lane-gaps.md).

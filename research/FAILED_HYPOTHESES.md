@@ -1714,3 +1714,7 @@ The Director accepted these exact D284 restrictions and the independent adaptive
 ## D290 graceful labels need not realize a recursive phase
 
 **Director accepted at exact scope.** The displayed alpha graceful P6 labeling has an opposite edge on an even/even cut, and all eligible roots reject it. The same actual original independently supplies a compatible alternating-extreme witness. The bounded registry has no original-level phase obstruction. Prior D288 and D289 restrictions and accepted dispositions keep their exact scopes. [Proof](D290_ADAPTIVE_RECURSIVE_PHASE.md) · [Raw dispositions](../evidence/validation/D290_ADAPTIVE_PHASE/science-release-001/science-001/RAW_DISPOSITIONS.json) · [Acceptance](../evidence/validation/D291_LANE_GAPS/D290_ACCEPTANCE.md).
+
+## D291 gap failure of particular compatible labelings
+
+**Pending independent Director review.** P4 with the specified gaps repeats an odd weight. The demonstrated compatible corona lift of quotient labels (1,4,0,2,3) fails every first gap retraction of that labeling. Its actual original is supplied by the constructive quotient sweep. The 27 residual original predicates all supplied, so there is no original-level exclusion. [Proof](D291_ADAPTIVE_PARITY_LANE_GAPS.md) · [Dispositions](../evidence/validation/D291_LANE_GAPS/DISPOSITIONS.json).
