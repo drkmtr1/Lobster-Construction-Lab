@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** The Director accepts D317 at its exact symbolic scope and rejects universal balanced alpha-forest availability at the proved scope. All four D317 original predicates stay unvisited and unreleased. D318 alone is authorized after separate verification of D317 acceptance. [D317 acceptance](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md) · [D317 closeout](evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md).
+**Current disposition:** D318 completed independent symbolic review and one admitted four-original tranche, pending independent Director C01/S04 review. Six I and four R endpoints remain provisional, including two strict H3 rescues after primary-only I nonfindings. Exact fixed-map and overlay limitations preserve the ordinary residual. All D317 original predicates remain unvisited and unreleased. [D318 closeout](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md) · [D318 handoff](handoffs/CODEX-20261202-d318-cyclic-quotient-geometry.md).
 
 ## Checkpoints and authority
 
@@ -51,4 +51,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying separate D317 acceptance publication, execute only the Owner-authorized D318 packet.**
+**Independent Director C01/S04 review of D318.**

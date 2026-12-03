@@ -1,0 +1,17 @@
+# Exact D318 bounded outcome
+
+The four named originals yielded eight selected maps and 16 exact independently graceful quotient sources. Each selected map supplied its first two complement-inequivalent sources. All 32 I/R predicates reached a sealed terminal disposition. No primary cap, incomplete or unvisited geometry remained. All evidence stays PROVISIONAL. [Frozen originals](ORIGINALS.json) · [Exact literal and accounting audit](FINAL_AUDIT.json).
+
+| Original | I positives / primary nonfindings | R positives / primary nonfindings | I frames with even geometry | R frames with even geometry | Discriminator |
+|---|---:|---:|---:|---:|---|
+| H1 | 2 / 2 | 2 / 2 | 4 | 4 | Both maps have even geometries. Only map 1 yields full witnesses. Frames 2 and 3 have both I and R. |
+| H3 | 0 / 4 | 2 / 2 | 4 | 4 | Frames 0 and 1 are strict same-frame R rescues after primary-only I nonfindings. Frames 2 and 3 have strict zero-exchange first even geometries with no full R witness. |
+| H5 | 1 / 3 | 0 / 4 | 1 | 0 | On map 0 both sources give z index 2. Only the second supplies I, showing the singleton index alone does not select the outcome. |
+| H6 | 3 / 1 | 0 / 4 | 3 | 2 | Unpinned I positives at frames 0, 1 and 2. Both extreme base weights occupy the short lane in frame 3. |
+| Total | 6 / 10 | 4 / 12 | 12 | 10 | 2 strict same-frame rescues, 4 unpinned odd-order I positives. |
+
+The eight odd-order source frames were all unpinned. Their singleton indices in frame order were H5 (2,2,3,4) for maximum 8, H6 (4,4,6,3) for maximum 9. The H6 frame 3 fixed-source impossibility follows additionally from the proved short-lane extreme rule. Every full R witness changes complementary even ownership. In H1 the exchanged pair is {3,5}, and in H3 the pairs are {1,7}, {2,6}, {3,5}. There is no zero-exchange R full witness in the retained scope. [H1](science-001/science-H1/RESULT.json) · [H3](science-001/science-H3/RESULT.json) · [H5](science-001/science-H5/RESULT.json) · [H6](science-001/science-H6/RESULT.json).
+
+I emitted 11,498 exact even geometries including 11,492 literal odd failures. R emitted 11,281 exact even geometries including 11,277 literal odd failures and 3,066 paired-exchange rejections before those retained geometries. These are counted work within the registered sources and menus. Both H3 rescues already had ample I even geometries, 2,304 and 1,536 in their primary nonfinding traversals. The observed rescue is exact joint odd compatibility after exchanges on those sources, rather than absence of even geometry. Other retained frames fail earlier at occupancy or even compatibility. The ten I and twelve R completed primary nonfindings have no separately exhausted independent whole-frame audit. The direct short-lane impossibility above is a separate fixed-source mathematical deduction. [Audit and counters](FINAL_AUDIT.json).
+
+The mathematical advance is exact independent structural information about possible quotient overlays, paired circular geometry and the all-source limitation on a named connected short-lane map, with a demonstrable alternate-map rescue. The bounded observations show that cyclic freedom can affect compatibility for a fixed independently supplied quotient and that an extreme singleton pin is not necessary for literal reconstruction. General independent joint selection across original structure, map, ordinary source and odd ranks remains open. There is no change to ordinary coverage or accepted D309 magnitude scope. [Symbolic limit](SOURCE_LIMITS.md) · [Proof](PROOFS.md).

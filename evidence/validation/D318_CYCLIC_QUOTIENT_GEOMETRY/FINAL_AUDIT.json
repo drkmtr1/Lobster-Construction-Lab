@@ -1,0 +1,3355 @@
+{
+  "scope": "direct graph, quotient and actual literal witness arithmetic and disjoint native receipt audit; no search replay",
+  "status": "PASS",
+  "starts": 4,
+  "frames": 16,
+  "counts": {
+    "quotient_sources": 16,
+    "I_positives": 6,
+    "R_positives": 4,
+    "R_rescues": 2,
+    "I_first_even": 12,
+    "R_first_even": 10,
+    "R_first_even_zero_exchange": 2,
+    "R_positive_zero_exchange": 0,
+    "unpinned_odd_I_positives": 4,
+    "original_difference_checks": 320
+  },
+  "menu_status": {
+    "I/PROVISIONAL_PRIMARY_NONFINDING": 10,
+    "R/PROVISIONAL_PRIMARY_NONFINDING": 12,
+    "I/PROVISIONAL_POSITIVE": 6,
+    "R/PROVISIONAL_POSITIVE": 4
+  },
+  "counters": {
+    "matching": 206,
+    "maps": 8,
+    "frames": 16,
+    "trials": 911713,
+    "generated": 143085,
+    "expanded": 140447
+  },
+  "predicate_counts": {
+    "I/short_overflow": 102,
+    "I/occupancy_rejections": 201439,
+    "I/paired_rejections": 0,
+    "I/deduplicated": 866,
+    "I/excluded_I": 0,
+    "I/odd_failures": 11492,
+    "I/even_geometries": 11498,
+    "R/short_overflow": 102,
+    "R/occupancy_rejections": 464504,
+    "R/paired_rejections": 3066,
+    "R/deduplicated": 866,
+    "R/excluded_I": 12480,
+    "R/odd_failures": 11277,
+    "R/even_geometries": 11281
+  },
+  "case_event_shares": {
+    "Q": 1938319,
+    "I": 18295653,
+    "R": 28633642,
+    "audit": 3175754,
+    "lifecycle": 1363332
+  },
+  "case_totals": {
+    "events": 53406700,
+    "input_bytes": 75620847,
+    "output_bytes": 89735,
+    "case_cpu": 9.078125,
+    "case_wall": 9.87730370007921
+  },
+  "parent_already_in_controller": {
+    "events": 2802.0,
+    "input_bytes": 172412,
+    "output_bytes": 5477
+  },
+  "worker_receipt_tails": {
+    "events": 44.0,
+    "bytes": 2590
+  },
+  "actual_science_plus_bootstrap": {
+    "events": 53556135.0,
+    "input_bytes": 85128659,
+    "output_bytes": 138123,
+    "cpu_seconds": 9.609375,
+    "wall_seconds": 10.45067829999607,
+    "peak_commit_bytes": [
+      24514560,
+      41504768
+    ]
+  },
+  "cases": {
+    "H1": {
+      "result": "37679136fc30fc9d792331f1c1bb80b89c348d1286ce3cc9f2739ea6dc27d03a",
+      "receipt": {
+        "cpu_seconds": 2.515625,
+        "wall_seconds": 2.78499820001889,
+        "events": 17762944,
+        "input_bytes": 18918067,
+        "output_bytes": 26717
+      },
+      "counters": {
+        "matching": 139,
+        "maps": 2,
+        "frames": 4,
+        "trials": 292916,
+        "generated": 47941,
+        "expanded": 47305
+      },
+      "maps": [
+        {
+          "digest": "4938dec9aba1443f088c9fed2dac367487cbbbd1e2d7a9f193f8971ba1499a0b",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        },
+        {
+          "digest": "61b591c6d791c6506201d4f4573976bb8f578434aedbb5961b875d02577131ff",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "map": 0,
+          "singleton_index": null,
+          "quotient_digest": "4938dec9aba1443f088c9fed2dac367487cbbbd1e2d7a9f193f8971ba1499a0b",
+          "quotient_differences": [
+            2,
+            1,
+            3,
+            5,
+            6,
+            4,
+            7
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 41548,
+            "events": 2774639,
+            "even_geometries": 1728,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 82528,
+            "events": 4107105,
+            "even_geometries": 1728,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 6,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 7,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 5,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 3,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 1,
+                  "base": 7
+                }
+              ],
+              "exchanges": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ],
+              "nonliteral_components": 3
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "map": 0,
+          "singleton_index": null,
+          "quotient_digest": "4938dec9aba1443f088c9fed2dac367487cbbbd1e2d7a9f193f8971ba1499a0b",
+          "quotient_differences": [
+            3,
+            1,
+            2,
+            5,
+            6,
+            4,
+            7
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 41548,
+            "events": 2774639,
+            "even_geometries": 1728,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 82528,
+            "events": 4107105,
+            "even_geometries": 1728,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 5,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 7,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 6,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 3,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 1,
+                  "base": 7
+                }
+              ],
+              "exchanges": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ],
+              "nonliteral_components": 3
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "map": 1,
+          "singleton_index": null,
+          "quotient_digest": "61b591c6d791c6506201d4f4573976bb8f578434aedbb5961b875d02577131ff",
+          "quotient_differences": [
+            7,
+            1,
+            5,
+            3,
+            6,
+            2,
+            4
+          ],
+          "I": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 16233,
+            "events": 1097353,
+            "even_geometries": 665,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:0",
+                      "s:1"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "s:3"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:0"
+                    ],
+                    "actual": 5,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:1"
+                    ],
+                    "actual": 3,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "b:4:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  }
+                ],
+                "exchanges": [],
+                "nonliteral_components": 0
+              },
+              "odd_ranks": [
+                1,
+                3,
+                0,
+                2,
+                5,
+                7,
+                6,
+                4
+              ],
+              "literal_differences": [
+                [
+                  14,
+                  13,
+                  2,
+                  9,
+                  15,
+                  10,
+                  6,
+                  12,
+                  11,
+                  5,
+                  4,
+                  1,
+                  3,
+                  8,
+                  7
+                ],
+                [
+                  9,
+                  2,
+                  13,
+                  14,
+                  8,
+                  7,
+                  5,
+                  4,
+                  1,
+                  3,
+                  12,
+                  11,
+                  15,
+                  10,
+                  6
+                ]
+              ]
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 5025,
+            "events": 274391,
+            "even_geometries": 89,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:0"
+                  ],
+                  "actual": 3,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:1"
+                  ],
+                  "actual": 5,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                }
+              ],
+              "exchanges": [
+                3,
+                5
+              ],
+              "nonliteral_components": 1
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:0",
+                      "s:1"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "s:3"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:0"
+                    ],
+                    "actual": 3,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:1"
+                    ],
+                    "actual": 5,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "b:4:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  }
+                ],
+                "exchanges": [
+                  3,
+                  5
+                ],
+                "nonliteral_components": 1
+              },
+              "odd_ranks": [
+                1,
+                3,
+                0,
+                2,
+                5,
+                7,
+                6,
+                4
+              ],
+              "literal_differences": [
+                [
+                  14,
+                  13,
+                  2,
+                  9,
+                  15,
+                  6,
+                  10,
+                  12,
+                  11,
+                  5,
+                  4,
+                  1,
+                  3,
+                  8,
+                  7
+                ],
+                [
+                  9,
+                  2,
+                  13,
+                  14,
+                  8,
+                  7,
+                  5,
+                  4,
+                  1,
+                  3,
+                  12,
+                  11,
+                  15,
+                  6,
+                  10
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "map": 1,
+          "singleton_index": null,
+          "quotient_digest": "61b591c6d791c6506201d4f4573976bb8f578434aedbb5961b875d02577131ff",
+          "quotient_differences": [
+            7,
+            1,
+            3,
+            5,
+            6,
+            2,
+            4
+          ],
+          "I": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 16141,
+            "events": 1091122,
+            "even_geometries": 661,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:0"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:0",
+                      "s:1"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "s:3"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:0"
+                    ],
+                    "actual": 3,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:1"
+                    ],
+                    "actual": 5,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "b:4:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  }
+                ],
+                "exchanges": [],
+                "nonliteral_components": 0
+              },
+              "odd_ranks": [
+                1,
+                3,
+                0,
+                2,
+                5,
+                7,
+                6,
+                4
+              ],
+              "literal_differences": [
+                [
+                  14,
+                  13,
+                  2,
+                  9,
+                  15,
+                  6,
+                  10,
+                  12,
+                  11,
+                  5,
+                  4,
+                  1,
+                  3,
+                  8,
+                  7
+                ],
+                [
+                  9,
+                  2,
+                  13,
+                  14,
+                  8,
+                  7,
+                  5,
+                  4,
+                  1,
+                  3,
+                  12,
+                  11,
+                  15,
+                  6,
+                  10
+                ]
+              ]
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 4933,
+            "events": 268160,
+            "even_geometries": 85,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:0"
+                  ],
+                  "actual": 5,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "b:0:0",
+                    "l:0:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                }
+              ],
+              "exchanges": [
+                3,
+                5
+              ],
+              "nonliteral_components": 1
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:0",
+                      "s:1"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "s:3"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:0"
+                    ],
+                    "actual": 5,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "b:0:0",
+                      "l:0:0:1"
+                    ],
+                    "actual": 3,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "b:4:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  }
+                ],
+                "exchanges": [
+                  3,
+                  5
+                ],
+                "nonliteral_components": 1
+              },
+              "odd_ranks": [
+                1,
+                3,
+                0,
+                2,
+                5,
+                7,
+                6,
+                4
+              ],
+              "literal_differences": [
+                [
+                  14,
+                  13,
+                  2,
+                  9,
+                  15,
+                  10,
+                  6,
+                  12,
+                  11,
+                  5,
+                  4,
+                  1,
+                  3,
+                  8,
+                  7
+                ],
+                [
+                  9,
+                  2,
+                  13,
+                  14,
+                  8,
+                  7,
+                  5,
+                  4,
+                  1,
+                  3,
+                  12,
+                  11,
+                  15,
+                  10,
+                  6
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "H3": {
+      "result": "967fb769d077b6a35514f02d86f6c4839e9001f2247e787b5705e8f452d4da15",
+      "receipt": {
+        "cpu_seconds": 3.140625,
+        "wall_seconds": 3.2563917000079527,
+        "events": 20817373,
+        "input_bytes": 18907477,
+        "output_bytes": 23197
+      },
+      "counters": {
+        "matching": 15,
+        "maps": 2,
+        "frames": 4,
+        "trials": 332916,
+        "generated": 55688,
+        "expanded": 55076
+      },
+      "maps": [
+        {
+          "digest": "eba3a92f38a2f81f8b1f1ce11cdc36807943c60d38eac87c7bed8c9f66bffdd6",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        },
+        {
+          "digest": "123281a2e5cfa152ff3a875501b316d7d8e136c32babbb5a585ad62ca52fd1c2",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "map": 0,
+          "singleton_index": null,
+          "quotient_digest": "eba3a92f38a2f81f8b1f1ce11cdc36807943c60d38eac87c7bed8c9f66bffdd6",
+          "quotient_differences": [
+            2,
+            4,
+            7,
+            1,
+            3,
+            5,
+            6
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 45970,
+            "events": 3410303,
+            "even_geometries": 2304,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "s:5"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 35433,
+            "events": 1732580,
+            "even_geometries": 658,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 6,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "s:5"
+                  ],
+                  "actual": 1,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 7,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 5,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 3,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 6
+                }
+              ],
+              "exchanges": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ],
+              "nonliteral_components": 3
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:0",
+                      "s:1"
+                    ],
+                    "actual": 6,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "s:3"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "s:5"
+                    ],
+                    "actual": 1,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:1"
+                    ],
+                    "actual": 7,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 5,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:0"
+                    ],
+                    "actual": 3,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 2,
+                    "base": 6
+                  }
+                ],
+                "exchanges": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  6,
+                  7
+                ],
+                "nonliteral_components": 3
+              },
+              "odd_ranks": [
+                2,
+                6,
+                1,
+                0,
+                5,
+                3,
+                4,
+                7
+              ],
+              "literal_differences": [
+                [
+                  12,
+                  11,
+                  8,
+                  3,
+                  2,
+                  13,
+                  14,
+                  15,
+                  10,
+                  5,
+                  9,
+                  6,
+                  7,
+                  4,
+                  1
+                ],
+                [
+                  2,
+                  3,
+                  8,
+                  11,
+                  12,
+                  6,
+                  7,
+                  4,
+                  1,
+                  10,
+                  5,
+                  9,
+                  13,
+                  14,
+                  15
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "map": 0,
+          "singleton_index": null,
+          "quotient_digest": "eba3a92f38a2f81f8b1f1ce11cdc36807943c60d38eac87c7bed8c9f66bffdd6",
+          "quotient_differences": [
+            2,
+            4,
+            6,
+            1,
+            3,
+            5,
+            7
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 30718,
+            "events": 2285579,
+            "even_geometries": 1536,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "s:5"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 24087,
+            "events": 1202049,
+            "even_geometries": 465,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 6,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "s:5"
+                  ],
+                  "actual": 2,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 7,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 5,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 3,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 1,
+                  "base": 7
+                }
+              ],
+              "exchanges": [
+                1,
+                2,
+                3,
+                5,
+                6,
+                7
+              ],
+              "nonliteral_components": 3
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:0",
+                      "s:1"
+                    ],
+                    "actual": 6,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "s:3"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "s:5"
+                    ],
+                    "actual": 2,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:1"
+                    ],
+                    "actual": 7,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 5,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:0"
+                    ],
+                    "actual": 3,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 1,
+                    "base": 7
+                  }
+                ],
+                "exchanges": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  6,
+                  7
+                ],
+                "nonliteral_components": 3
+              },
+              "odd_ranks": [
+                2,
+                5,
+                1,
+                0,
+                6,
+                3,
+                4,
+                7
+              ],
+              "literal_differences": [
+                [
+                  12,
+                  11,
+                  8,
+                  5,
+                  4,
+                  13,
+                  14,
+                  15,
+                  10,
+                  3,
+                  9,
+                  6,
+                  7,
+                  2,
+                  1
+                ],
+                [
+                  4,
+                  5,
+                  8,
+                  11,
+                  12,
+                  6,
+                  7,
+                  2,
+                  1,
+                  10,
+                  3,
+                  9,
+                  13,
+                  14,
+                  15
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "map": 1,
+          "singleton_index": null,
+          "quotient_digest": "123281a2e5cfa152ff3a875501b316d7d8e136c32babbb5a585ad62ca52fd1c2",
+          "quotient_differences": [
+            5,
+            4,
+            3,
+            7,
+            6,
+            1,
+            2
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 26970,
+            "events": 1837455,
+            "even_geometries": 1152,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "b:1:0",
+                    "l:1:0:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 66236,
+            "events": 3581653,
+            "even_geometries": 1728,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "b:1:0",
+                    "l:1:0:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 1
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "map": 1,
+          "singleton_index": null,
+          "quotient_digest": "123281a2e5cfa152ff3a875501b316d7d8e136c32babbb5a585ad62ca52fd1c2",
+          "quotient_differences": [
+            5,
+            4,
+            3,
+            7,
+            6,
+            2,
+            1
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 26970,
+            "events": 1837455,
+            "even_geometries": 1152,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "b:1:0",
+                    "l:1:0:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 66236,
+            "events": 3581653,
+            "even_geometries": 1728,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:0",
+                    "s:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "s:3"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "b:1:0",
+                    "l:1:0:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 1
+            }
+          }
+        }
+      ]
+    },
+    "H5": {
+      "result": "a38afba14bbe4139752fc6767c3ebb34fa066b2da492d546ba7fe330e85df485",
+      "receipt": {
+        "cpu_seconds": 1.296875,
+        "wall_seconds": 1.5504263000329956,
+        "events": 3334301,
+        "input_bytes": 18883157,
+        "output_bytes": 15079
+      },
+      "counters": {
+        "matching": 20,
+        "maps": 2,
+        "frames": 4,
+        "trials": 62820,
+        "generated": 9415,
+        "expanded": 8799
+      },
+      "maps": [
+        {
+          "digest": "aab3ffc71234ee83db62e7cc17db58f98180aff65f21a8c9dacb4634dee1222f",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        },
+        {
+          "digest": "4133704353e38fb35ee40a44a6fbcf1c248a4125f0aced58aed941423fe54bb9",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "map": 0,
+          "singleton_index": 2,
+          "quotient_digest": "aab3ffc71234ee83db62e7cc17db58f98180aff65f21a8c9dacb4634dee1222f",
+          "quotient_differences": [
+            5,
+            4,
+            7,
+            8,
+            6,
+            2,
+            1,
+            3
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 172,
+            "events": 39621,
+            "even_geometries": 0
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 648,
+            "events": 62093,
+            "even_geometries": 0
+          }
+        },
+        {
+          "frame": 1,
+          "map": 0,
+          "singleton_index": 2,
+          "quotient_digest": "aab3ffc71234ee83db62e7cc17db58f98180aff65f21a8c9dacb4634dee1222f",
+          "quotient_differences": [
+            5,
+            4,
+            8,
+            7,
+            6,
+            2,
+            1,
+            3
+          ],
+          "I": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 9104,
+            "events": 798662,
+            "even_geometries": 533,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:1",
+                    "s:2"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "s:4"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:0"
+                  ],
+                  "actual": 8,
+                  "base": 8
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:0"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:1",
+                    "b:1:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "b:3:0",
+                    "l:3:0:1"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:4",
+                    "b:4:0"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:1",
+                      "s:2"
+                    ],
+                    "actual": 5,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "s:4"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:0"
+                    ],
+                    "actual": 8,
+                    "base": 8
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:0"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:1",
+                      "b:1:1"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:0"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "b:3:0",
+                      "l:3:0:1"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "s:4",
+                      "b:4:0"
+                    ],
+                    "actual": 3,
+                    "base": 3
+                  }
+                ],
+                "exchanges": [],
+                "nonliteral_components": 0
+              },
+              "odd_ranks": [
+                0,
+                6,
+                7,
+                3,
+                1,
+                2,
+                4,
+                5
+              ],
+              "literal_differences": [
+                [
+                  15,
+                  10,
+                  3,
+                  8,
+                  1,
+                  16,
+                  9,
+                  14,
+                  13,
+                  11,
+                  12,
+                  4,
+                  7,
+                  2,
+                  6,
+                  5
+                ],
+                [
+                  1,
+                  8,
+                  3,
+                  10,
+                  15,
+                  6,
+                  5,
+                  4,
+                  7,
+                  2,
+                  14,
+                  13,
+                  11,
+                  12,
+                  16,
+                  9
+                ]
+              ]
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 19152,
+            "events": 684481,
+            "even_geometries": 0
+          }
+        },
+        {
+          "frame": 2,
+          "map": 1,
+          "singleton_index": 3,
+          "quotient_digest": "4133704353e38fb35ee40a44a6fbcf1c248a4125f0aced58aed941423fe54bb9",
+          "quotient_differences": [
+            2,
+            3,
+            6,
+            8,
+            7,
+            5,
+            4,
+            1
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 170,
+            "events": 39419,
+            "even_geometries": 0
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 178,
+            "events": 40507,
+            "even_geometries": 0
+          }
+        },
+        {
+          "frame": 3,
+          "map": 1,
+          "singleton_index": 4,
+          "quotient_digest": "4133704353e38fb35ee40a44a6fbcf1c248a4125f0aced58aed941423fe54bb9",
+          "quotient_differences": [
+            2,
+            5,
+            6,
+            8,
+            7,
+            3,
+            1,
+            4
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 170,
+            "events": 39419,
+            "even_geometries": 0
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 178,
+            "events": 40507,
+            "even_geometries": 0
+          }
+        }
+      ]
+    },
+    "H6": {
+      "result": "6bc481f2d93f18b1ba6930460cd72b9852379645f949e841e9a474f08cc34633",
+      "receipt": {
+        "cpu_seconds": 2.125,
+        "wall_seconds": 2.2854875000193715,
+        "events": 11492082,
+        "input_bytes": 18912146,
+        "output_bytes": 24742
+      },
+      "counters": {
+        "matching": 32,
+        "maps": 2,
+        "frames": 4,
+        "trials": 223061,
+        "generated": 30041,
+        "expanded": 29267
+      },
+      "maps": [
+        {
+          "digest": "4d22a67976cb06bb80b4c20601da37edd4a7a485856c2b72439a26f436b96dd9",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        },
+        {
+          "digest": "9f737277220f3a01a01cb802caf7611197e7af72e96d0142b4b67ac7fbd491ec",
+          "unavailable_slots": 0,
+          "map_status": "TWO_SOURCES",
+          "source_count": 2
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "map": 0,
+          "singleton_index": 4,
+          "quotient_digest": "4d22a67976cb06bb80b4c20601da37edd4a7a485856c2b72439a26f436b96dd9",
+          "quotient_differences": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            4,
+            9,
+            7,
+            2
+          ],
+          "I": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 215,
+            "events": 50631,
+            "even_geometries": 1,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:1",
+                    "s:2"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "s:4"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "b:2:0"
+                  ],
+                  "actual": 8,
+                  "base": 8
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 9,
+                  "base": 9
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:5",
+                    "b:5:0"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:1",
+                      "s:2"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "s:4"
+                    ],
+                    "actual": 3,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:0"
+                    ],
+                    "actual": 5,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:1"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "b:2:0"
+                    ],
+                    "actual": 8,
+                    "base": 8
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 9,
+                    "base": 9
+                  },
+                  {
+                    "edge": [
+                      "b:3:1",
+                      "l:3:1:1"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:5",
+                      "b:5:0"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  }
+                ],
+                "exchanges": [],
+                "nonliteral_components": 0
+              },
+              "odd_ranks": [
+                2,
+                0,
+                6,
+                5,
+                3,
+                8,
+                1,
+                4,
+                7
+              ],
+              "literal_differences": [
+                [
+                  13,
+                  2,
+                  17,
+                  6,
+                  5,
+                  10,
+                  7,
+                  12,
+                  11,
+                  1,
+                  16,
+                  15,
+                  8,
+                  18,
+                  9,
+                  14,
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  6,
+                  17,
+                  2,
+                  13,
+                  4,
+                  3,
+                  8,
+                  18,
+                  9,
+                  14,
+                  16,
+                  15,
+                  10,
+                  7,
+                  12,
+                  11,
+                  1
+                ]
+              ]
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 85844,
+            "events": 4234997,
+            "even_geometries": 1536,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:1",
+                    "s:2"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "s:4"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "b:2:0"
+                  ],
+                  "actual": 2,
+                  "base": 8
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 9,
+                  "base": 9
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:5",
+                    "b:5:0"
+                  ],
+                  "actual": 8,
+                  "base": 2
+                }
+              ],
+              "exchanges": [
+                2,
+                8
+              ],
+              "nonliteral_components": 2
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "map": 0,
+          "singleton_index": 4,
+          "quotient_digest": "4d22a67976cb06bb80b4c20601da37edd4a7a485856c2b72439a26f436b96dd9",
+          "quotient_differences": [
+            1,
+            3,
+            6,
+            5,
+            8,
+            4,
+            9,
+            7,
+            2
+          ],
+          "I": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 215,
+            "events": 50631,
+            "even_geometries": 1,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:1",
+                    "s:2"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "s:4"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:0"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "b:2:0"
+                  ],
+                  "actual": 8,
+                  "base": 8
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 9,
+                  "base": 9
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:5",
+                    "b:5:0"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:1",
+                      "s:2"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "s:4"
+                    ],
+                    "actual": 3,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:0"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:1"
+                    ],
+                    "actual": 5,
+                    "base": 5
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "b:2:0"
+                    ],
+                    "actual": 8,
+                    "base": 8
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 9,
+                    "base": 9
+                  },
+                  {
+                    "edge": [
+                      "b:3:1",
+                      "l:3:1:1"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:5",
+                      "b:5:0"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  }
+                ],
+                "exchanges": [],
+                "nonliteral_components": 0
+              },
+              "odd_ranks": [
+                2,
+                0,
+                6,
+                3,
+                5,
+                8,
+                1,
+                4,
+                7
+              ],
+              "literal_differences": [
+                [
+                  13,
+                  2,
+                  17,
+                  6,
+                  5,
+                  12,
+                  11,
+                  10,
+                  7,
+                  1,
+                  16,
+                  15,
+                  8,
+                  18,
+                  9,
+                  14,
+                  4,
+                  3
+                ],
+                [
+                  5,
+                  6,
+                  17,
+                  2,
+                  13,
+                  4,
+                  3,
+                  8,
+                  18,
+                  9,
+                  14,
+                  16,
+                  15,
+                  12,
+                  11,
+                  10,
+                  7,
+                  1
+                ]
+              ]
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 85844,
+            "events": 4234997,
+            "even_geometries": 1536,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:1",
+                    "s:2"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "s:4"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:0"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "b:2:0"
+                  ],
+                  "actual": 2,
+                  "base": 8
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 9,
+                  "base": 9
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:5",
+                    "b:5:0"
+                  ],
+                  "actual": 8,
+                  "base": 2
+                }
+              ],
+              "exchanges": [
+                2,
+                8
+              ],
+              "nonliteral_components": 2
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "map": 1,
+          "singleton_index": 6,
+          "quotient_digest": "9f737277220f3a01a01cb802caf7611197e7af72e96d0142b4b67ac7fbd491ec",
+          "quotient_differences": [
+            1,
+            7,
+            4,
+            3,
+            2,
+            8,
+            9,
+            6,
+            5
+          ],
+          "I": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 1225,
+            "events": 117162,
+            "even_geometries": 37,
+            "first_even": {
+              "weights": [
+                {
+                  "edge": [
+                    "s:1",
+                    "s:2"
+                  ],
+                  "actual": 1,
+                  "base": 1
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "s:4"
+                  ],
+                  "actual": 7,
+                  "base": 7
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:0"
+                  ],
+                  "actual": 4,
+                  "base": 4
+                },
+                {
+                  "edge": [
+                    "s:0",
+                    "b:0:1"
+                  ],
+                  "actual": 3,
+                  "base": 3
+                },
+                {
+                  "edge": [
+                    "b:0:1",
+                    "l:0:1:1"
+                  ],
+                  "actual": 2,
+                  "base": 2
+                },
+                {
+                  "edge": [
+                    "s:2",
+                    "b:2:0"
+                  ],
+                  "actual": 8,
+                  "base": 8
+                },
+                {
+                  "edge": [
+                    "s:3",
+                    "b:3:1"
+                  ],
+                  "actual": 9,
+                  "base": 9
+                },
+                {
+                  "edge": [
+                    "b:3:1",
+                    "l:3:1:1"
+                  ],
+                  "actual": 6,
+                  "base": 6
+                },
+                {
+                  "edge": [
+                    "s:5",
+                    "b:5:0"
+                  ],
+                  "actual": 5,
+                  "base": 5
+                }
+              ],
+              "exchanges": [],
+              "nonliteral_components": 0
+            },
+            "full": {
+              "even": {
+                "weights": [
+                  {
+                    "edge": [
+                      "s:1",
+                      "s:2"
+                    ],
+                    "actual": 1,
+                    "base": 1
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "s:4"
+                    ],
+                    "actual": 7,
+                    "base": 7
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:0"
+                    ],
+                    "actual": 4,
+                    "base": 4
+                  },
+                  {
+                    "edge": [
+                      "s:0",
+                      "b:0:1"
+                    ],
+                    "actual": 3,
+                    "base": 3
+                  },
+                  {
+                    "edge": [
+                      "b:0:1",
+                      "l:0:1:1"
+                    ],
+                    "actual": 2,
+                    "base": 2
+                  },
+                  {
+                    "edge": [
+                      "s:2",
+                      "b:2:0"
+                    ],
+                    "actual": 8,
+                    "base": 8
+                  },
+                  {
+                    "edge": [
+                      "s:3",
+                      "b:3:1"
+                    ],
+                    "actual": 9,
+                    "base": 9
+                  },
+                  {
+                    "edge": [
+                      "b:3:1",
+                      "l:3:1:1"
+                    ],
+                    "actual": 6,
+                    "base": 6
+                  },
+                  {
+                    "edge": [
+                      "s:5",
+                      "b:5:0"
+                    ],
+                    "actual": 5,
+                    "base": 5
+                  }
+                ],
+                "exchanges": [],
+                "nonliteral_components": 0
+              },
+              "odd_ranks": [
+                2,
+                0,
+                3,
+                7,
+                8,
+                1,
+                6,
+                5,
+                4
+              ],
+              "literal_differences": [
+                [
+                  13,
+                  2,
+                  17,
+                  14,
+                  11,
+                  8,
+                  3,
+                  6,
+                  1,
+                  4,
+                  16,
+                  15,
+                  5,
+                  18,
+                  7,
+                  12,
+                  10,
+                  9
+                ],
+                [
+                  11,
+                  14,
+                  17,
+                  2,
+                  13,
+                  10,
+                  9,
+                  5,
+                  18,
+                  7,
+                  12,
+                  16,
+                  15,
+                  8,
+                  3,
+                  6,
+                  1,
+                  4
+                ]
+              ]
+            }
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 11148,
+            "events": 407113,
+            "even_geometries": 0
+          }
+        },
+        {
+          "frame": 3,
+          "map": 1,
+          "singleton_index": 3,
+          "quotient_digest": "9f737277220f3a01a01cb802caf7611197e7af72e96d0142b4b67ac7fbd491ec",
+          "quotient_differences": [
+            1,
+            7,
+            5,
+            4,
+            2,
+            9,
+            8,
+            6,
+            3
+          ],
+          "I": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 250,
+            "events": 51563,
+            "even_geometries": 0
+          },
+          "R": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 620,
+            "events": 74251,
+            "even_geometries": 0
+          }
+        }
+      ]
+    }
+  }
+}

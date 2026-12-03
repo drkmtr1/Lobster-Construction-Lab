@@ -1843,3 +1843,8 @@ The D311 disposition retains every reviewed conditional limit, all 72 provisiona
 ## D317 conditional even initialization and odd ownership
 
 **Director-accepted at exact symbolic scope.** MT-03/04/07/08/09/10/11/12/13 gains exact even supply under the proved alpha and shell-count premises and an exact odd quotient consumer for supplied geometry. The sharp monochromatic obstruction excludes general alpha operands on the two-terminal-arm family even before alternation. Some different independent initializer or exact proof is still required for arbitrary structure. Independently compatible odd ownership and MT-14 remain open. D309's reduction and the exact residual outside the accepted ordinary union are unchanged. [Proof](../evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md).
+
+
+## D318 compatible ordinary quotient and circular lift
+
+**Independently reviewed; pending Director C01/S04.** MT-03/04/07/08/09/10/11/12/13 gains named quotient fibers, exact complementary cyclic geometry tests and a stronger fixed-map source boundary. A smaller lobster follows under the D312 structural construction, but its existence or ordinary labeling does not supply a compatible map, source and literal cross geometry. The two bounded strict cyclic rescues and four unpinned odd-order I witnesses do not provide arbitrary selection or discharge MT-14. Preserve D309 and the unchanged ordinary residual. [Proof](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/PROOFS.md) · [Source limits](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/SOURCE_LIMITS.md).

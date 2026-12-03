@@ -1852,3 +1852,8 @@ On actual lobsters consisting of A two-terminal arms at a hub, any balanced K-cr
 
 
 The Director accepts this exact D317 symbolic exclusion, and all four D317 scientific predicates remain unvisited. [Acceptance](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).
+
+
+## D318 arbitrary forest overlays and fixed-map all-source cyclic failure
+
+The balanced forests of a named caterpillar can force every incidence-tree overlay to have three long pendant interiors, excluding a lobster quotient for those supplied phases. On a separate corona-plus-singleton family the exact connected short-lane condition excludes every graceful quotient source on the fixed map when the even terminal parameter is not divisible by three. An alternative actual map gives an independent full lift. The obstruction includes named extensions selecting the failed map lexicographically, and leaves existential compatible map selection open. Ten I and twelve R computational nonfindings remain primary-only on retained sources. Pending Director review. [Proof and scope](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/SOURCE_LIMITS.md) · [Outcome](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/INTERPRETATION.md).

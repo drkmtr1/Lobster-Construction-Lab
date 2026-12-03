@@ -1892,3 +1892,8 @@ After separate verified D316 acceptance, two independent mathematical reviews co
 ## D317 Director acceptance and D318 authority
 
 The Director accepts D317's exact symbolic scope and rejects universal balanced alpha-forest availability at the proved scope. H1/H3/H5/H6 stay UNVISITED / NOT RELEASED under D317. D318 alone is Owner-authorized following separate verified acceptance publication. C02 KEEP revision 4/v35. [Acceptance](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).
+
+
+## D318 bounded closeout and terminal review
+
+Separate D317 acceptance was published and read back first. D318 independently reviewed exact quotient, circular geometry, literal inverse and overlay scopes and a quantified fixed-map all-source limit. Since varying-map compatibility remained open, independently approved D.1 admitted the single four-original tranche. Eight maps and sixteen sources sealed, with six I and four R provisional endpoints. H3 gives two strict same-frame rescues and four odd-order I endpoints use unpinned sources across H5/H6. Preserve exact primary-only nonfindings and all original historical predicates. No primary caps, repairs, rerun or Certification. Sole next action independent Director C01/S04 review of D318. [Single decision](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/DECISION.md) · [Closeout](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md).

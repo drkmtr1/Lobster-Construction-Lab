@@ -1,0 +1,9 @@
+# Continuity handoff — D318 ordinary quotients and circular reconstruction
+
+December 2, 2026, Pacific/Honolulu. Parent d9fa2c9e506f6002625b600007feb36d85d5197d is the separate verified D317 Director acceptance. The checkpoint for this handoff is its containing commit. C02 KEEP revision 4/v35. [D317 acceptance](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).
+
+D318 proved the exact circular complement rules and conditional odd inverse on actual maps, the tree overlay equivalence, a sufficient lobster overlay and an obstruction on arbitrary balanced phases. Connected short-lane even supply requires and is supplied by a root-zero graceful labeling at the actual port. A sharp family excludes all sources on a fixed map with explicit alternate-map supply. Arbitrary jointly compatible selection remains open. [Proof](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/PROOFS.md) · [Source limits](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/SOURCE_LIMITS.md).
+
+One admitted tranche sealed four originals, eight actual maps and 16 independently audited graceful sources. There are six provisional I and four provisional R witnesses, with H3/0 and H3/1 strict same-frame cyclic rescues after primary-only I nonfindings. Four odd-order I witnesses use unpinned sources. The remaining ten I and twelve R predicates are primary-only nonfindings, with no primary caps or unvisited frames. No repair, scientific rerun or Certification. All historical D317 and earlier outcomes remain unchanged. [Closeout](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md) · [Interpretation](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/INTERPRETATION.md) · [Manifest](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/MANIFEST.json) · [Live STATE](../STATE.md).
+
+**Sole next action: independent Director C01/S04 review of D318.**

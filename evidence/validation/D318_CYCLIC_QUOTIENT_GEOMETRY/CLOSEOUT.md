@@ -1,0 +1,9 @@
+# D318 completed bounded closeout
+
+The Director's D317 acceptance was separately published and verified before D318 work, with the D317 qualification and Discovery scopes still unvisited. D318 independently reviewed named half-order quotients, exact complementary circular geometry and the modular quotient consumer. It characterized tree overlays, a sufficient alternating-path lobster overlay and a structural obstruction to arbitrary-phase lobster overlays. For a connected short-lane map it characterized even cyclic availability by the actual port-zero condition, with a sharp infinite all-source obstruction and an independent alternate-map rescue. It also classified every quotient source on the fully subdivided-star family. [D317 acceptance](D317_ACCEPTANCE.md) · [Proof](PROOFS.md) · [Exact source limits](SOURCE_LIMITS.md).
+
+The one admitted tranche sealed four graph-only originals, eight maps and 16 sources. Six I and four R witnesses are provisional and checked on the literal originals and reversals. H3/0 and H3/1 are strict R same-frame rescues after completed primary-only I nonfindings. Four odd-order I positives came from unpinned sources. Ten I and twelve R primary-only nonfindings retain their exact frames. No primary INCOMPLETE, unvisited source geometry, repair, scientific rerun, invalidation or Certification occurred. [Independent review](INDEPENDENT_REVIEW.md) · [Exact outcomes](INTERPRETATION.md) · [Resource and custody account](ACCOUNTING.md).
+
+Compatible independent map, quotient source and odd rank selection remain open on arbitrary structure. The ordinary residual and all D309 and historical scopes remain unchanged. C02 KEEP revision 4/v35. External settings remain Owner-controlled. [Manifest](MANIFEST.json) · [Handoff](../../../handoffs/CODEX-20261202-d318-cyclic-quotient-geometry.md).
+
+**Sole next action: independent Director C01/S04 review of D318.**
