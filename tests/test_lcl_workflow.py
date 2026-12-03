@@ -1,5 +1,6 @@
 """Administrative synthetic controls, never scientific qualification evidence."""
 import copy
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -20,8 +21,9 @@ class TestWorkflow(unittest.TestCase):
         for path in workflow.SOURCES:
             dest = self.root / path
             dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_text(f"# Synthetic {path} — revision 87\n\nExact synthetic text.\n", encoding="utf-8")
-        (self.root / "STATE.md").write_text("# Synthetic live state\n\n## One next action\n\nHOLD: synthetic review required.\n", encoding="utf-8")
+            dest.write_bytes(f"# Synthetic {path} — revision 87\n\nExact synthetic text.\n".encode("utf-8"))
+        (self.root / "STATE.md").write_bytes(
+            b"# Synthetic live state\n\n## One next action\n\nHOLD: synthetic review required.\n")
         template = self.root / workflow.TEMPLATE
         template.parent.mkdir(parents=True, exist_ok=True)
         template.write_bytes((Path(__file__).parents[1] / workflow.TEMPLATE).read_bytes())
@@ -38,8 +40,9 @@ class TestWorkflow(unittest.TestCase):
                        "events": copy.deepcopy(self.fixture["events"])}
         self.save_ledger()
 
-    def git(self, *args):
-        return subprocess.run(["git", "-C", str(self.root), *args], check=True, capture_output=True, timeout=10)
+    def git(self, *args, root=None):
+        return subprocess.run(["git", "-C", str(root or self.root), *args],
+                              check=True, capture_output=True, timeout=10)
 
     def save_packet(self):
         (self.root / "packet.json").write_text(json.dumps(self.packet), encoding="utf-8")
@@ -61,6 +64,64 @@ class TestWorkflow(unittest.TestCase):
         (self.root / "AGENTS.md").write_text("Uncommitted changed instructions")
         self.assertIn("AGENTS.md", workflow.status(self.root)["modified_governing_sources"])
         self.assertNotIn("Uncommitted changed instructions", workflow.context(self.root, "HEAD"))
+
+    def test_protected_checkout_bytes_in_lf_and_crlf_repositories(self):
+        attributes = Path(__file__).parents[1] / ".gitattributes"
+        (self.root / attributes.name).write_bytes(attributes.read_bytes())
+        archive = "evidence/validation/LCL_WORKFLOW_TRANSITION/"
+        protected = {name: (self.root / name).read_bytes() for name in workflow.SOURCES}
+        snapshots = {
+            archive + "prior/STATE.md": b"Historical snapshot\r\n",
+            archive + "pre-integration/STATE.md": b"Later snapshot\n",
+            archive + "INTEGRATION_CHANGES.patch": b"Exact patch bytes\n",
+        }
+        for name, contents in snapshots.items():
+            path = self.root / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(contents)
+        protected.update(snapshots)
+        control = "unprotected-checkout-control.txt"
+        (self.root / control).write_bytes(b"End of line control\n")
+        self.git("add", "--", attributes.name, control, *snapshots)
+        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+                 "commit", "-qm", "Byte-preservation fixture")
+
+        for autocrlf, ending in (("false", b"\n"), ("true", b"\r\n")):
+            with self.subTest(autocrlf=autocrlf), tempfile.TemporaryDirectory() as temp:
+                checkout = Path(temp) / "checkout"
+                self.git("clone", "--quiet", "--local", "--no-checkout", "-c", f"core.autocrlf={autocrlf}",
+                         str(self.root), str(checkout))
+                self.git("checkout", "--quiet", "--detach", "HEAD", root=checkout)
+                self.assertEqual((checkout / control).read_bytes(), b"End of line control" + ending)
+                self.assertEqual(self.git("status", "--short", root=checkout).stdout, b"")
+                commit = workflow.checkpoint(checkout)
+                for name, expected in protected.items():
+                    self.assertEqual(workflow.blob(checkout, commit, name), expected, name)
+                    self.assertEqual((checkout / name).read_bytes(), expected, name)
+                self.assertEqual(workflow.status(checkout)["modified_governing_sources"], [])
+
+                packet = copy.deepcopy(self.packet)
+                packet.update(source_checkpoint=commit, sources=workflow.source_bindings(checkout, commit))
+                (checkout / "packet.json").write_bytes(json.dumps(packet).encode("utf-8"))
+                workflow.packet_check(checkout, "packet.json")
+                (checkout / "AGENTS.md").write_bytes(b"Changed operative policy\n")
+                self.assertEqual(workflow.status(checkout)["modified_governing_sources"], ["AGENTS.md"])
+                with self.assertRaisesRegex(workflow.InvalidRecord, "stale current source: AGENTS.md"):
+                    workflow.packet_check(checkout, "packet.json")
+                workflow.packet_check(checkout, "packet.json", historical=True)
+                self.assertEqual(workflow.source_bindings(checkout, commit), packet["sources"])
+
+                name = archive + "prior/STATE.md"
+                for contents in (snapshots[name], b"Historical snapshot\n"):
+                    (checkout / name).write_bytes(contents)
+                    entry = workflow.manifest(checkout, [name])["entries"][0]
+                    self.assertEqual(entry, {"path": name, "bytes": len(contents),
+                                             "sha256": hashlib.sha256(contents).hexdigest()})
+                (checkout / "STATE.md").unlink()
+                with self.assertRaises(FileNotFoundError):
+                    workflow.status(checkout)
+                with self.assertRaises(FileNotFoundError):
+                    workflow.packet_check(checkout, "packet.json")
 
     def test_draft_generation_uses_actual_headings_and_cannot_pass_lint(self):
         draft = workflow.packet_new(self.root, "HEAD", "SYNTHETIC", True)

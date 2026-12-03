@@ -1,0 +1,105 @@
+diff --git a/.gitattributes b/.gitattributes
+index 0b3e10c..a1d20e7 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -956,0 +957,23 @@ research/d316_residual/** -text
++
++# Administrative workflow source bindings compare raw checkout bytes with Git blobs.
++# The Director baseline and Project mirror already have byte-preservation rules above.
++/STATE.md -text
++/AGENTS.md -text
++/research/MASTER_THEOREM_ROADMAP.md -text
++/docs/RESEARCH_SELECTION.md -text
++/docs/RESEARCH_EXECUTION.md -text
++
++# Byte-addressed workflow snapshots and the manifests and diffs that bind the reviews.
++/evidence/validation/LCL_WORKFLOW_TRANSITION/prior/** -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/pre-integration/** -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/PRE_EDIT_MANIFEST.json -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/PRE_INTEGRATION_MANIFEST.json -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/SOURCE_IDENTITIES.json -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/FINAL_SOURCE_IDENTITIES.json -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/EXACT_CHANGES.patch -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/INTEGRATION_CHANGES.patch -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/RECONCILIATION_CHANGES.patch -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/RECONCILIATION.md -text
++/evidence/validation/LCL_WORKFLOW_TRANSITION/INDEPENDENT_REVIEW.md -text
++/evidence/validation/LCL_WORKFLOW_WINDOWS_BYTE_IDENTITY/** -text
++/handoffs/CODEX-20261202-workflow-windows-byte-identity.md -text
+diff --git a/tests/test_lcl_workflow.py b/tests/test_lcl_workflow.py
+index a098e65..0ae32c4 100644
+--- a/tests/test_lcl_workflow.py
++++ b/tests/test_lcl_workflow.py
+@@ -2,0 +3 @@ import copy
++import hashlib
+@@ -23,2 +24,3 @@ class TestWorkflow(unittest.TestCase):
+-            dest.write_text(f"# Synthetic {path} — revision 87\n\nExact synthetic text.\n", encoding="utf-8")
+-        (self.root / "STATE.md").write_text("# Synthetic live state\n\n## One next action\n\nHOLD: synthetic review required.\n", encoding="utf-8")
++            dest.write_bytes(f"# Synthetic {path} — revision 87\n\nExact synthetic text.\n".encode("utf-8"))
++        (self.root / "STATE.md").write_bytes(
++            b"# Synthetic live state\n\n## One next action\n\nHOLD: synthetic review required.\n")
+@@ -41,2 +43,3 @@ class TestWorkflow(unittest.TestCase):
+-    def git(self, *args):
+-        return subprocess.run(["git", "-C", str(self.root), *args], check=True, capture_output=True, timeout=10)
++    def git(self, *args, root=None):
++        return subprocess.run(["git", "-C", str(root or self.root), *args],
++                              check=True, capture_output=True, timeout=10)
+@@ -64,0 +68,58 @@ class TestWorkflow(unittest.TestCase):
++    def test_protected_checkout_bytes_in_lf_and_crlf_repositories(self):
++        attributes = Path(__file__).parents[1] / ".gitattributes"
++        (self.root / attributes.name).write_bytes(attributes.read_bytes())
++        archive = "evidence/validation/LCL_WORKFLOW_TRANSITION/"
++        protected = {name: (self.root / name).read_bytes() for name in workflow.SOURCES}
++        snapshots = {
++            archive + "prior/STATE.md": b"Historical snapshot\r\n",
++            archive + "pre-integration/STATE.md": b"Later snapshot\n",
++            archive + "INTEGRATION_CHANGES.patch": b"Exact patch bytes\n",
++        }
++        for name, contents in snapshots.items():
++            path = self.root / name
++            path.parent.mkdir(parents=True, exist_ok=True)
++            path.write_bytes(contents)
++        protected.update(snapshots)
++        control = "unprotected-checkout-control.txt"
++        (self.root / control).write_bytes(b"End of line control\n")
++        self.git("add", "--", attributes.name, control, *snapshots)
++        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
++                 "commit", "-qm", "Byte-preservation fixture")
++
++        for autocrlf, ending in (("false", b"\n"), ("true", b"\r\n")):
++            with self.subTest(autocrlf=autocrlf), tempfile.TemporaryDirectory() as temp:
++                checkout = Path(temp) / "checkout"
++                self.git("clone", "--quiet", "--local", "--no-checkout", "-c", f"core.autocrlf={autocrlf}",
++                         str(self.root), str(checkout))
++                self.git("checkout", "--quiet", "--detach", "HEAD", root=checkout)
++                self.assertEqual((checkout / control).read_bytes(), b"End of line control" + ending)
++                self.assertEqual(self.git("status", "--short", root=checkout).stdout, b"")
++                commit = workflow.checkpoint(checkout)
++                for name, expected in protected.items():
++                    self.assertEqual(workflow.blob(checkout, commit, name), expected, name)
++                    self.assertEqual((checkout / name).read_bytes(), expected, name)
++                self.assertEqual(workflow.status(checkout)["modified_governing_sources"], [])
++
++                packet = copy.deepcopy(self.packet)
++                packet.update(source_checkpoint=commit, sources=workflow.source_bindings(checkout, commit))
++                (checkout / "packet.json").write_bytes(json.dumps(packet).encode("utf-8"))
++                workflow.packet_check(checkout, "packet.json")
++                (checkout / "AGENTS.md").write_bytes(b"Changed operative policy\n")
++                self.assertEqual(workflow.status(checkout)["modified_governing_sources"], ["AGENTS.md"])
++                with self.assertRaisesRegex(workflow.InvalidRecord, "stale current source: AGENTS.md"):
++                    workflow.packet_check(checkout, "packet.json")
++                workflow.packet_check(checkout, "packet.json", historical=True)
++                self.assertEqual(workflow.source_bindings(checkout, commit), packet["sources"])
++
++                name = archive + "prior/STATE.md"
++                for contents in (snapshots[name], b"Historical snapshot\n"):
++                    (checkout / name).write_bytes(contents)
++                    entry = workflow.manifest(checkout, [name])["entries"][0]
++                    self.assertEqual(entry, {"path": name, "bytes": len(contents),
++                                             "sha256": hashlib.sha256(contents).hexdigest()})
++                (checkout / "STATE.md").unlink()
++                with self.assertRaises(FileNotFoundError):
++                    workflow.status(checkout)
++                with self.assertRaises(FileNotFoundError):
++                    workflow.packet_check(checkout, "packet.json")
++

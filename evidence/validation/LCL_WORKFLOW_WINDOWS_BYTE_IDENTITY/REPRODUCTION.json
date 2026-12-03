@@ -1,0 +1,118 @@
+{
+  "tests": 7,
+  "failures": 4,
+  "errors": 3,
+  "git_status_ignoring_untracked_fixture_metadata": "clean in all seven",
+  "records": [
+    {
+      "test": "test_independent_review_wall_deadline_and_attempt_identity_findings",
+      "original_and_reproduced_outcome": "FAIL",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "packet_check rejected CRLF STATE.md against its LF frozen blob before the intended assertion"
+    },
+    {
+      "test": "test_ledger_identity_manifest_path_and_exclusive_output",
+      "original_and_reproduced_outcome": "FAIL",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "packet_check rejected CRLF STATE.md against its LF frozen blob before the intended assertion"
+    },
+    {
+      "test": "test_per_attempt_caps_cannot_be_reset_by_splitting_charge_events",
+      "original_and_reproduced_outcome": "FAIL",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "packet_check rejected CRLF STATE.md against its LF frozen blob before the intended assertion"
+    },
+    {
+      "test": "test_shared_accounting_uses_sum_peak_and_one_elapsed_clock",
+      "original_and_reproduced_outcome": "ERROR",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "packet_check rejected CRLF STATE.md against its LF frozen blob before the intended assertion"
+    },
+    {
+      "test": "test_stale_current_source_blocked_but_frozen_history_preserved",
+      "original_and_reproduced_outcome": "ERROR",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "packet_check rejected CRLF STATE.md against its LF frozen blob before the intended assertion"
+    },
+    {
+      "test": "test_status_and_exact_bundle_preserve_hold_and_committed_sources",
+      "original_and_reproduced_outcome": "FAIL",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "status compared seven CRLF fixture files to LF blobs"
+    },
+    {
+      "test": "test_unknown_actuals_are_never_zero_or_available_allowance",
+      "original_and_reproduced_outcome": "ERROR",
+      "mismatch_was_crlf_only_in": [
+        "STATE.md",
+        "AGENTS.md",
+        "research/MASTER_THEOREM_ROADMAP.md",
+        "docs/RESEARCH_SELECTION.md",
+        "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+        "docs/RESEARCH_EXECUTION.md",
+        "chatgpt_project/PROJECT_INSTRUCTIONS.md"
+      ],
+      "first_failing_gate": "packet_check rejected CRLF STATE.md against its LF frozen blob before the intended assertion"
+    }
+  ],
+  "local_exact_output": [
+    {
+      "path": "reproduction.stdout.txt",
+      "bytes": 13157,
+      "sha256": "914e7fb0e0b1b963a2f40a4f5549d368cbf354761110b872275d47b28b58f1e6"
+    },
+    {
+      "path": "reproduction.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
