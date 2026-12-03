@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D318 completed independent symbolic review and one admitted four-original tranche, pending independent Director C01/S04 review. Six I and four R endpoints remain provisional, including two strict H3 rescues after primary-only I nonfindings. Exact fixed-map and overlay limitations preserve the ordinary residual. All D317 original predicates remain unvisited and unreleased. [D318 closeout](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md) · [D318 handoff](handoffs/CODEX-20261202-d318-cyclic-quotient-geometry.md).
+**Current disposition:** The Director accepts D318 at its exact symbolic scope and accepts provisional custody only. The D318 positives and primary-only nonfindings and all D317 unvisited predicates retain their recorded scopes. D319 alone is authorized after separate verification of D318 acceptance. [D318 acceptance](evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md) · [D318 closeout](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D317 symbolic scope. [Director acceptance](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).
+- **Latest Director acceptance:** D318 symbolic scope. [Director acceptance](evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D317 symbolic scope. [Director acceptance](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** D316 symbolic and fixed-repair scope. [Director acceptance](evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md).
 
@@ -51,4 +53,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D318.**
+**After verifying separate D318 acceptance publication, execute only the Owner-authorized D319 packet.**

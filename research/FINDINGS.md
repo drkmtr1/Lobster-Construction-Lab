@@ -5497,7 +5497,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D318 ordinary quotient and complementary cyclic geometry
 
-**Independently reviewed; pending Director C01/S04.** An independently graceful named D312 quotient supplies base even ownership. Circular component actions preserve the complete even inventory exactly through paired complementary retentions or exchanges and literal lane occupancy. A modular tree inverse plus actual odd-sum checks gives the conditional consumer. Bipartite incidence trees characterize forest overlays, with an alternating-path lobster supplier and an exact arbitrary-phase limitation. Connected short-lane cyclic even supply is equivalent to a graceful zero-port on the actual short component. A quantified family excludes every source on a fixed map while supplying an alternate map. Six I and four R endpoints stay provisional, including two strict same-frame rescues. [Proof](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/PROOFS.md) · [Exact source limits](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/SOURCE_LIMITS.md) · [Outcome](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/INTERPRETATION.md).
+**Director-accepted at exact symbolic scope.** An independently graceful named D312 quotient supplies base even ownership. Circular component actions preserve the complete even inventory exactly through paired complementary retentions or exchanges and literal lane occupancy. A modular tree inverse plus actual odd-sum checks gives the conditional consumer. Bipartite incidence trees characterize forest overlays, with an alternating-path lobster supplier and an exact arbitrary-phase limitation. Connected short-lane cyclic even supply is equivalent to a graceful zero-port on the actual short component. A quantified family excludes every source on a fixed map while supplying an alternate map. Six I and four R endpoints stay provisional, including two strict same-frame rescues. [Proof](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/PROOFS.md) · [Exact source limits](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/SOURCE_LIMITS.md) · [Outcome](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/INTERPRETATION.md).
 
 ```lcl-capability
 {
@@ -5505,7 +5505,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D318-CYCLIC-HALF-ORDER-QUOTIENT",
   "investigations":["D318"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Ordinary half-order quotient and complementary cyclic reconstruction",
   "aliases":["complementary even exchanges","short-lane zero port","balanced forest overlay","modular odd inverse"],
   "mechanism":"Project actual same-phase edges bijectively to a smaller named quotient. Use simultaneous paired half-weight exchanges under component dihedral actions, then test exact odd ranks on actual cross-edge ports.",
@@ -5519,7 +5519,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE","K-D315-INDEPENDENT-ODD-GEOMETRY","K-D316-ODD-MOMENT-PAIRING","K-D317-EVEN-FOREST-ODD-QUOTIENT"],
   "compatibility":[],
   "primary":["evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/PROOFS.md","evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/SOURCE_LIMITS.md"],
-  "disposition":["research/FINDINGS.md::## D318 ordinary quotient and complementary cyclic geometry","evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D318 ordinary quotient and complementary cyclic geometry","evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md","evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/DECISION.md","handoffs/CODEX-20261202-d318-cyclic-quotient-geometry.md"],
   "supersedes":[]
 }

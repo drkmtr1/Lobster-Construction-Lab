@@ -1897,3 +1897,8 @@ The Director accepts D317's exact symbolic scope and rejects universal balanced 
 ## D318 bounded closeout and terminal review
 
 Separate D317 acceptance was published and read back first. D318 independently reviewed exact quotient, circular geometry, literal inverse and overlay scopes and a quantified fixed-map all-source limit. Since varying-map compatibility remained open, independently approved D.1 admitted the single four-original tranche. Eight maps and sixteen sources sealed, with six I and four R provisional endpoints. H3 gives two strict same-frame rescues and four odd-order I endpoints use unpinned sources across H5/H6. Preserve exact primary-only nonfindings and all original historical predicates. No primary caps, repairs, rerun or Certification. Sole next action independent Director C01/S04 review of D318. [Single decision](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/DECISION.md) · [Closeout](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md).
+
+
+## D318 Director acceptance and D319 authority
+
+The Director accepts D318 at its exact symbolic scope and all ten positives and 22 primary-only nonfindings at provisional custody scope. The independently compatible selector remains open. D319 alone is Owner-authorized after separate verified publication. C02 KEEP revision 4/v35. [Acceptance](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md).
