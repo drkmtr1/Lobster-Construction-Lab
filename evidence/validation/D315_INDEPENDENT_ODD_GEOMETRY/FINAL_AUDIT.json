@@ -1,0 +1,1257 @@
+{
+  "status": "PASS literal named audit and receipt custody; provisional",
+  "totals": {
+    "source_objects": 47,
+    "runtime_objects": 99,
+    "sealed_cases": 8,
+    "sealed_payloads": 24,
+    "verifier_calls": 14,
+    "literal_edge_differences": 182,
+    "phase_events": 69459374.0,
+    "phase_input_bytes": 160324080.0,
+    "phase_output_bytes": 122973.0,
+    "independent_native_cpu": 23.34375
+  },
+  "cases": [
+    {
+      "id": "G1",
+      "order": 12,
+      "frames": 4,
+      "C_status": "AUDITED_PROVISIONAL_REGISTERED_NONFINDING",
+      "T_status": "PROVISIONAL_POSITIVE",
+      "C_frames": [
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "TRAVERSED",
+        "PROVISIONAL_POSITIVE",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_interrupted": null,
+      "T_is_global_C_complement": false,
+      "findings": {
+        "T": {
+          "frame": 1,
+          "k": 5,
+          "turn": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "starts_E": [
+            0,
+            1,
+            4,
+            3,
+            5
+          ],
+          "starts_O": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "orders": [
+            [
+              0,
+              1,
+              3,
+              2,
+              4
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "gaps": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.0
+            ]
+          ],
+          "owner": "connector",
+          "edge": [
+            "s:3",
+            "b:3:0"
+          ],
+          "isolates": 1,
+          "odd": 6,
+          "signed": [
+            4,
+            2,
+            3,
+            5
+          ],
+          "same_frame_rescue": true
+        }
+      },
+      "C_tried": 128,
+      "T_tried": 49,
+      "C_allocation_failures": 112,
+      "T_allocation_failures": 48,
+      "lifecycle_events": 295996,
+      "events": {
+        "C": 140240,
+        "T": 1085616,
+        "audit": 384396
+      },
+      "counts": {
+        "matching": 10,
+        "surplus": 9,
+        "frames": 4,
+        "trials": 35787,
+        "generated": 11403,
+        "expanded": 11403,
+        "allocations": 2
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.0,
+          "wall": 0.007089899969287217
+        },
+        "T": {
+          "cpu": 0.109375,
+          "wall": 0.11865190009120852
+        },
+        "audit": {
+          "cpu": 0.03125,
+          "wall": 0.009733699960634112
+        }
+      },
+      "case": {
+        "cpu_seconds": 0.59375,
+        "wall_seconds": 0.6322219999274239,
+        "events": 1906248,
+        "input_bytes": 18841725,
+        "output_bytes": 4964
+      },
+      "result_sha256": "e51a197700d209e37b3d01688042b28c7a96d07ead641397dc56fa5451061b2d",
+      "archive_sha256": "009b2eea56f066c3e57663982b982815cd9fb92ac2cdc32f91edb4495d2335bf"
+    },
+    {
+      "id": "G2",
+      "order": 13,
+      "frames": 2,
+      "C_status": "PROVISIONAL_POSITIVE",
+      "T_status": "PROVISIONAL_POSITIVE",
+      "C_frames": [
+        "PROVISIONAL_POSITIVE",
+        "UNVISITED"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "PROVISIONAL_POSITIVE",
+        "UNVISITED"
+      ],
+      "T_interrupted": null,
+      "T_is_global_C_complement": true,
+      "findings": {
+        "C": {
+          "frame": 0,
+          "k": 6,
+          "turn": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "starts_E": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "starts_O": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "orders": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "gaps": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1.0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0
+            ]
+          ],
+          "owner": "isolate",
+          "edge": [
+            "b:0:0",
+            "l:0:0:1"
+          ],
+          "isolates": 1,
+          "odd": 6,
+          "signed": [
+            4,
+            2,
+            5,
+            3,
+            1
+          ],
+          "same_frame_rescue": null
+        },
+        "T": {
+          "frame": 0,
+          "k": 6,
+          "turn": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "starts_E": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "starts_O": [
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "orders": [
+            [
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            [
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ]
+          ],
+          "gaps": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0
+            ]
+          ],
+          "owner": "isolate",
+          "edge": [
+            "b:0:0",
+            "l:0:0:1"
+          ],
+          "isolates": 1,
+          "odd": 6,
+          "signed": [
+            -4,
+            -2,
+            -5,
+            -3,
+            -1
+          ],
+          "same_frame_rescue": false
+        }
+      },
+      "C_tried": 1,
+      "T_tried": 129,
+      "C_allocation_failures": 0,
+      "T_allocation_failures": 128,
+      "lifecycle_events": 296024,
+      "events": {
+        "C": 1755,
+        "T": 8551873,
+        "audit": 215512
+      },
+      "counts": {
+        "matching": 12,
+        "surplus": 5,
+        "frames": 2,
+        "trials": 343780,
+        "generated": 80399,
+        "expanded": 80399,
+        "allocations": 4
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.0,
+          "wall": 0.0001740000443533063
+        },
+        "T": {
+          "cpu": 1.890625,
+          "wall": 1.9110782000934705
+        },
+        "audit": {
+          "cpu": 0.0,
+          "wall": 0.002318199840374291
+        }
+      },
+      "case": {
+        "cpu_seconds": 2.296875,
+        "wall_seconds": 2.3998917000135407,
+        "events": 9065164,
+        "input_bytes": 18843153,
+        "output_bytes": 5432
+      },
+      "result_sha256": "cb91967078bf69a0a5789436946af40add8d3a048fcd384f46ccb69c9758c573",
+      "archive_sha256": "055227793f3a0c56dd3294953f45e3c58ae0c9f6735c024206ccc0d464fbeac1"
+    },
+    {
+      "id": "G3",
+      "order": 15,
+      "frames": 4,
+      "C_status": "AUDITED_PROVISIONAL_REGISTERED_NONFINDING",
+      "T_status": "INCOMPLETE",
+      "C_frames": [
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "STARTED",
+        "UNVISITED",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_interrupted": {
+        "cap": "trials",
+        "phase": "T",
+        "where": {
+          "stream": "T",
+          "frame": 0,
+          "reflected": true,
+          "reflection_mask": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "corners": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "starts_prefix": [
+            7,
+            2,
+            6,
+            4
+          ],
+          "next_even_start": 5
+        }
+      },
+      "T_is_global_C_complement": false,
+      "findings": {},
+      "C_tried": 256,
+      "T_tried": 448,
+      "C_allocation_failures": 192,
+      "T_allocation_failures": 448,
+      "lifecycle_events": 295956,
+      "events": {
+        "C": 324288,
+        "T": 11266629,
+        "audit": 732355
+      },
+      "counts": {
+        "matching": 34,
+        "surplus": 13,
+        "frames": 4,
+        "trials": 500000,
+        "generated": 113684,
+        "expanded": 113684,
+        "allocations": 0
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.03125,
+          "wall": 0.04983049992006272
+        },
+        "T": {
+          "cpu": 3.71875,
+          "wall": 3.8007498000515625
+        },
+        "audit": {
+          "cpu": 0.0625,
+          "wall": 0.03303860011510551
+        }
+      },
+      "case": {
+        "cpu_seconds": 4.609375,
+        "wall_seconds": 4.7631896999664605,
+        "events": 12619228,
+        "input_bytes": 18839825,
+        "output_bytes": 4330
+      },
+      "result_sha256": "bc2f8ead31d31629b7fc1c68bfc613a53e05b6b40049cf90f19ce3bfa858c591",
+      "archive_sha256": "43340fc0b446f5cf59a2a596fcf9d38b76c3b0e8401bdd988939d3508c91d53e"
+    },
+    {
+      "id": "G4",
+      "order": 16,
+      "frames": 4,
+      "C_status": "AUDITED_PROVISIONAL_REGISTERED_NONFINDING",
+      "T_status": "INCOMPLETE",
+      "C_frames": [
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "STARTED",
+        "UNVISITED",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_interrupted": {
+        "cap": "trials",
+        "phase": "T",
+        "where": {
+          "stream": "T",
+          "frame": 0,
+          "reflected": true,
+          "reflection_mask": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "corners": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "starts_prefix": [
+            0,
+            6,
+            2,
+            3
+          ],
+          "next_even_start": 4
+        }
+      },
+      "T_is_global_C_complement": false,
+      "findings": {},
+      "C_tried": 512,
+      "T_tried": 0,
+      "C_allocation_failures": 512,
+      "T_allocation_failures": 0,
+      "lifecycle_events": 295960,
+      "events": {
+        "C": 795136,
+        "T": 13034810,
+        "audit": 1324238
+      },
+      "counts": {
+        "matching": 15,
+        "surplus": 9,
+        "frames": 4,
+        "trials": 500000,
+        "generated": 107329,
+        "expanded": 107329,
+        "allocations": 0
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.0625,
+          "wall": 0.08966399997007102
+        },
+        "T": {
+          "cpu": 4.03125,
+          "wall": 4.128952199942432
+        },
+        "audit": {
+          "cpu": 0.078125,
+          "wall": 0.056650000042282045
+        }
+      },
+      "case": {
+        "cpu_seconds": 4.96875,
+        "wall_seconds": 5.109939499991015,
+        "events": 15450144,
+        "input_bytes": 18840116,
+        "output_bytes": 4428
+      },
+      "result_sha256": "7e111039bf61bc5fb69b04f172d0db0a26dfbf6549c112ef399fe8a81bbaaa7b",
+      "archive_sha256": "cb4d605ab596c3e556dd0755abc3fe13665634304a64d4fd301de472ca98960e"
+    },
+    {
+      "id": "G5",
+      "order": 15,
+      "frames": 4,
+      "C_status": "AUDITED_PROVISIONAL_REGISTERED_NONFINDING",
+      "T_status": "INCOMPLETE",
+      "C_frames": [
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "STARTED",
+        "UNVISITED",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_interrupted": {
+        "cap": "trials",
+        "phase": "T",
+        "where": {
+          "stream": "T",
+          "frame": 0,
+          "reflected": true,
+          "reflection_mask": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "corners": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "starts_prefix": [
+            0,
+            7,
+            4,
+            1
+          ],
+          "next_even_start": 2
+        }
+      },
+      "T_is_global_C_complement": false,
+      "findings": {},
+      "C_tried": 256,
+      "T_tried": 384,
+      "C_allocation_failures": 256,
+      "T_allocation_failures": 384,
+      "lifecycle_events": 295956,
+      "events": {
+        "C": 363008,
+        "T": 11415718,
+        "audit": 737394
+      },
+      "counts": {
+        "matching": 34,
+        "surplus": 15,
+        "frames": 4,
+        "trials": 500000,
+        "generated": 114531,
+        "expanded": 114531,
+        "allocations": 0
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.046875,
+          "wall": 0.04477689997293055
+        },
+        "T": {
+          "cpu": 3.125,
+          "wall": 3.165718699921854
+        },
+        "audit": {
+          "cpu": 0.03125,
+          "wall": 0.035538700059987605
+        }
+      },
+      "case": {
+        "cpu_seconds": 3.8125,
+        "wall_seconds": 3.8967377999797463,
+        "events": 12812076,
+        "input_bytes": 18839822,
+        "output_bytes": 4330
+      },
+      "result_sha256": "9115890c4ebb1fda195836fde01ea788fc22e11e41e53a41c74c96b66959b127",
+      "archive_sha256": "5acd4323d591083ea50ac6eb9cde9ec53b7d3f97917f2058d5a419b519ce4f73"
+    },
+    {
+      "id": "G6",
+      "order": 15,
+      "frames": 2,
+      "C_status": "AUDITED_PROVISIONAL_REGISTERED_NONFINDING",
+      "T_status": "INCOMPLETE",
+      "C_frames": [
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "STARTED",
+        "UNVISITED"
+      ],
+      "T_interrupted": {
+        "cap": "trials",
+        "phase": "T",
+        "where": {
+          "stream": "T",
+          "frame": 0,
+          "reflected": true,
+          "reflection_mask": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "corners": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "starts_prefix": [
+            0,
+            7,
+            1,
+            4,
+            3
+          ],
+          "next_even_start": 7
+        }
+      },
+      "T_is_global_C_complement": false,
+      "findings": {},
+      "C_tried": 256,
+      "T_tried": 128,
+      "C_allocation_failures": 256,
+      "T_allocation_failures": 128,
+      "lifecycle_events": 295916,
+      "events": {
+        "C": 371968,
+        "T": 11733691,
+        "audit": 710007
+      },
+      "counts": {
+        "matching": 14,
+        "surplus": 5,
+        "frames": 2,
+        "trials": 500000,
+        "generated": 104292,
+        "expanded": 104292,
+        "allocations": 0
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.046875,
+          "wall": 0.044210099964402616
+        },
+        "T": {
+          "cpu": 3.5,
+          "wall": 3.57838410011027
+        },
+        "audit": {
+          "cpu": 0.03125,
+          "wall": 0.031498400028795004
+        }
+      },
+      "case": {
+        "cpu_seconds": 4.359375,
+        "wall_seconds": 4.535409900010563,
+        "events": 13111582,
+        "input_bytes": 18837955,
+        "output_bytes": 3709
+      },
+      "result_sha256": "c414c2870af319e3c129186990b681363f98abd38d233cae2af9daf0b9b6adbb",
+      "archive_sha256": "0c27139c73c2d949d69e1c8ce0ffe7bbe8624144d41a46532ce677d9a352f7db"
+    },
+    {
+      "id": "G7",
+      "order": 14,
+      "frames": 4,
+      "C_status": "PROVISIONAL_POSITIVE",
+      "T_status": "PROVISIONAL_POSITIVE",
+      "C_frames": [
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "AUDITED_PROVISIONAL_NEGATIVE",
+        "PROVISIONAL_POSITIVE"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "TRAVERSED",
+        "PROVISIONAL_POSITIVE",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_interrupted": null,
+      "T_is_global_C_complement": false,
+      "findings": {
+        "C": {
+          "frame": 3,
+          "k": 5,
+          "turn": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "starts_E": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ],
+          "starts_O": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "orders": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "gaps": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1.0
+            ]
+          ],
+          "owner": "connector",
+          "edge": [
+            "s:3",
+            "b:3:0"
+          ],
+          "isolates": 2,
+          "odd": 7,
+          "signed": [
+            2,
+            5,
+            1,
+            6
+          ],
+          "same_frame_rescue": null
+        },
+        "T": {
+          "frame": 1,
+          "k": 5,
+          "turn": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "starts_E": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ],
+          "starts_O": [
+            0,
+            1,
+            5,
+            4,
+            6
+          ],
+          "orders": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              2,
+              4
+            ]
+          ],
+          "gaps": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0.0
+            ]
+          ],
+          "owner": "connector",
+          "edge": [
+            "s:3",
+            "b:3:0"
+          ],
+          "isolates": 2,
+          "odd": 7,
+          "signed": [
+            1,
+            5,
+            3,
+            6
+          ],
+          "same_frame_rescue": true
+        }
+      },
+      "C_tried": 194,
+      "T_tried": 25,
+      "C_allocation_failures": 161,
+      "T_allocation_failures": 24,
+      "lifecycle_events": 296072,
+      "events": {
+        "C": 208398,
+        "T": 1235542,
+        "audit": 664309
+      },
+      "counts": {
+        "matching": 34,
+        "surplus": 24,
+        "frames": 4,
+        "trials": 43446,
+        "generated": 13114,
+        "expanded": 13114,
+        "allocations": 4
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.015625,
+          "wall": 0.023183199926279485
+        },
+        "T": {
+          "cpu": 0.28125,
+          "wall": 0.3124219999881461
+        },
+        "audit": {
+          "cpu": 0.03125,
+          "wall": 0.02892660000361502
+        }
+      },
+      "case": {
+        "cpu_seconds": 1.078125,
+        "wall_seconds": 1.1528150999220088,
+        "events": 2404321,
+        "input_bytes": 18845355,
+        "output_bytes": 6173
+      },
+      "result_sha256": "188309121062a5399d5a8f3760d23eca592cc1935facee34b8180c9f9fbcbcaa",
+      "archive_sha256": "e938f7482009e893526a7fea7d9efff7647b7c5d22a1c3750cde38c63e016ce1"
+    },
+    {
+      "id": "G8",
+      "order": 16,
+      "frames": 4,
+      "C_status": "PROVISIONAL_POSITIVE",
+      "T_status": "PROVISIONAL_POSITIVE",
+      "C_frames": [
+        "PROVISIONAL_POSITIVE",
+        "UNVISITED",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_unreflected": [
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED",
+        "TRAVERSED"
+      ],
+      "T_reflected": [
+        "PROVISIONAL_POSITIVE",
+        "UNVISITED",
+        "UNVISITED",
+        "UNVISITED"
+      ],
+      "T_interrupted": null,
+      "T_is_global_C_complement": false,
+      "findings": {
+        "C": {
+          "frame": 0,
+          "k": 7,
+          "turn": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "starts_E": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "starts_O": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "orders": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          ],
+          "gaps": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0
+            ]
+          ],
+          "owner": "connector",
+          "edge": [
+            "s:0",
+            "b:0:0"
+          ],
+          "isolates": 1,
+          "odd": 8,
+          "signed": [
+            5,
+            2,
+            7,
+            4,
+            3,
+            1
+          ],
+          "same_frame_rescue": null
+        },
+        "T": {
+          "frame": 0,
+          "k": 7,
+          "turn": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "starts_E": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            6,
+            7
+          ],
+          "starts_O": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            5,
+            7
+          ],
+          "orders": [
+            [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ]
+          ],
+          "gaps": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.0
+            ]
+          ],
+          "owner": "connector",
+          "edge": [
+            "s:0",
+            "b:0:0"
+          ],
+          "isolates": 1,
+          "odd": 8,
+          "signed": [
+            6,
+            3,
+            7,
+            4,
+            2,
+            1
+          ],
+          "same_frame_rescue": false
+        }
+      },
+      "C_tried": 1,
+      "T_tried": 1,
+      "C_allocation_failures": 0,
+      "T_allocation_failures": 0,
+      "lifecycle_events": 296088,
+      "events": {
+        "C": 2201,
+        "T": 1275430,
+        "audit": 365480
+      },
+      "counts": {
+        "matching": 29,
+        "surplus": 9,
+        "frames": 4,
+        "trials": 40435,
+        "generated": 8720,
+        "expanded": 8720,
+        "allocations": 4
+      },
+      "regions": {
+        "C": {
+          "cpu": 0.0,
+          "wall": 0.0002631000243127346
+        },
+        "T": {
+          "cpu": 0.25,
+          "wall": 0.25351720000617206
+        },
+        "audit": {
+          "cpu": 0.0,
+          "wall": 0.004655399941839278
+        }
+      },
+      "case": {
+        "cpu_seconds": 0.859375,
+        "wall_seconds": 1.0098476000130177,
+        "events": 1939199,
+        "input_bytes": 18846127,
+        "output_bytes": 6424
+      },
+      "result_sha256": "d1ead7cfbcaec45a89338920263d5c004939f9453a5c7486abd48bea78543800",
+      "archive_sha256": "cfc73c6f92ff17aafcbb80cc99c10181d4d1df6894c399fba687dd7a6bd03288"
+    }
+  ]
+}

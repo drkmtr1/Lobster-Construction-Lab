@@ -5400,3 +5400,34 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+
+## D315 independent odd-component packing and signed even reconstruction
+
+**Independently reviewed, pending Director disposition.** Independently reflect the D314 odd sum intervals and pack the resulting two lanes in distinct orders, preserving every odd weight. Signed actual connector differences integrate to relative block coordinates with an exact integer anchor interval and translation-independent overlap. The remaining named isolate assignment is exact and conditional. Odd maximum connectors, strict reflected-star reconstruction, perfect-boundary limitations and a central-seam geometry move have exact scopes. In the admitted eight-case diagnostic C has three provisional positives and five audited registered nonfindings. T has four provisional positives and four trial INCOMPLETE. G1/G7 rescue completed C-negative frames and G2 is a named complement of C. Arbitrary even supply stays open. [Proof](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md) · [Interpretation](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D315-INDEPENDENT-ODD-GEOMETRY",
+  "investigations":["D315"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Separate odd-component packing and signed connector inverse",
+  "aliases":["independent lane orders","reflected sum intervals","integer anchor interval","strict C to T geometry"],
+  "mechanism":"Reflect selected odd intervals independently, pack literal double-star blocks in each lane, then integrate proposed signed actual connector differences and allocate exact remaining named slot resources.",
+  "input":"Named phase-balanced genuine matching, actual surplus roles, independent mirrored sum intervals and compatible even connector/host data for a complete lift.",
+  "topology":"All finite tree matched double-star odd components; selected lobster backbone sweeps for the bounded comparison.",
+  "domain":"Exact geometry and inverse, signed reconstruction, genuine odd maximum connector, scoped reflected-star lift and eight provisional comparisons.",
+  "ports":"Actual genuine endpoints, nonmatched connectors and separate original isolate host counts.",
+  "resources":"Literal even and odd index blocks, complementary odd intervals, anchor range and signed even half-weight ownership.",
+  "output":"Independent odd spectrum and a named graceful original/reversal under joint even feasibility.",
+  "exclusion":"No arbitrary even availability, certified computation, or ordinary residual closure. Four T trial caps remain incomplete.",
+  "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE","K-D314-MIRRORED-ODD-SPECTRUM"],
+  "compatibility":[],
+  "primary":["evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md","evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md"],
+  "disposition":["research/FINDINGS.md::## D315 independent odd-component packing and signed even reconstruction","evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/DECISION.md","handoffs/CODEX-20261202-d315-independent-odd-geometry.md"],
+  "supersedes":[]
+}
+```

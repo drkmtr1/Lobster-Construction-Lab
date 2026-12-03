@@ -1863,3 +1863,8 @@ D313 acceptance was separately published and verified first. D314 independently 
 ## D314 Director acceptance and D315 authority
 
 The Director accepts D314 at exact symbolic scope and retains all ten witnesses as provisional, with separate B traversals unvisited. General even availability remains open. D315 alone may proceed after verified separate publication. C02 KEEP. [Acceptance](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md).
+
+
+## D315 bounded closeout and Director review
+
+After separate D314 acceptance publication, D315 independently reviewed exact separate-lane geometry and signed even reconstruction and ran one admitted Discovery tranche of eight distinct originals. C has three provisional positives and five audited registered nonfindings. T has four provisional positives and four trial INCOMPLETE. Preserve precise G1/G7 rescues, G2 complement, G8 alternate geometry, and all interrupted/unvisited cases. No repair, rerun, certification or successor. C02 KEEP revision 4/v35. Sole next action independent Director C01/S04 review of D315. [Decision](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/DECISION.md) · [Closeout](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/CLOSEOUT.md).
