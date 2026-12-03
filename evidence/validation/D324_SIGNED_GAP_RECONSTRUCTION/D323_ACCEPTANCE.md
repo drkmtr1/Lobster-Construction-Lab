@@ -1,0 +1,19 @@
+# Director acceptance of D323 at exact symbolic scope
+
+The Director accepts the following symbolic results from D323 closeout `8736107680c3a78a15d6c2cc6bc2390b214a9834`, reviewed at live main `600fe6bc602a78e63db29816f974add1e8d4f1a8`.
+
+- Exact one-host augmentation and finite named signature characterization.
+- Effective semilinearity of feasible widths for each fixed retained tree.
+- Exact binary unit-decrement equations and their proved sufficient descent conditions.
+- Failure of individual-signature monotonicity and the fixed-source reconstruction obstructions at their stated scopes.
+- Independent eventual root augmentation using established D297 root-consistent supply.
+
+Universal H-Z, H-S and downward compatible reconstruction remain open. The accepted ordinary supplier union and the D309 fixed-core-size magnitude reduction remain at their exact scopes. This record makes no acceptance of a numerical nonfinding or D324 theorem. [D323 primary proof](../D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md) · [D323 limits](../D323_LEAF_AUGMENTATION_SIGNATURES/SOURCE_LIMITS.md) · [D323 closeout](../D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md).
+
+All twelve D323 Discovery levels remain PROVISIONAL. The Director matched 102 manifested Git blob identities and lengths totaling 432,685 bytes and independently checked 972 representatives, 554 unit pairs, 4,160 literal original/reversed labeling instances and 36,170 edge differences. This is witness review. Traversal, membership absences and individual unit failures retain their exact evidentiary scope. No scientific invalidation, rerun or Certification occurred. The independent fixed-admission Repair 1 history is preserved. D322's J1/J2/J3 remain PROVISIONAL and all fourteen D321 conditional predicates remain unvisited. [Audit](../D323_LEAF_AUGMENTATION_SIGNATURES/FINAL_AUDIT.json) · [Manifest](../D323_LEAF_AUGMENTATION_SIGNATURES/MANIFEST.json) · [D322 separate acceptance](../D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
+
+The exact separate D322 acceptance SHA is `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. This corrects the opening transcription in the [historical D323 decision](../D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md), whose bytes remain untouched. Its original forwarded packet and express prospective revision 7/v38 reconciliation retain their original identities.
+
+Executor intake began at 2026-12-03 10:14:10 UTC. The four direct GitHub gate files and five governing/context files matched local committed content. The executor rehashed all 102 manifested Git blobs against their SHA-256 records, verified eight protected blobs in the historical tree, and reconciled the four subsequently changed policy and role source identities to the released administration. Canonical main and clean local main matched; the current scoped Windows process scan found no competing process after the archive audit drained. The annotated baseline tag `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`, MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943` were directly checked. The malformed historical capture ref is unchanged. No scientific calculation or witness replay was part of this executor checksum audit.
+
+The Director accepts the published Windows workflow correction at administrative scope. It is closed. D324 is the one separately Owner-forwarded symbolic Development packet under baseline revision 8, Project v39, AGENTS revision 6, worksheet revision 8 and execution revision 6. Its four-hour elapsed boundary expires at 2026-12-03 14:14:10 UTC. Its symbolic work starts after verified separate acceptance publication. No scientific computation, new stage or external settings change is authorized. [Windows receipt](../LCL_WORKFLOW_WINDOWS_BYTE_IDENTITY/final-harness/WINDOWS_VALIDATION.json) · [Live STATE](../../../STATE.md).

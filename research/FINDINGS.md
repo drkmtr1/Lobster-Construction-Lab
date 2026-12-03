@@ -5702,7 +5702,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D323 global leaf-augmentation signatures and unit descent
 
-**Pending independent Director C01/S04 at exact reviewed scope.** At one actual augmented root the global unused-label preimage criterion gives a complete finite signature menu for each fixed retained named tree. Unit decrement at a supplied placement has exact zero-one equations. There is an effective fixed-retained-tree tail with independent zero-mask renewal, as well as scoped clipping and caterpillar supply. General compatible reverse reconstruction remains open. All twelve admitted levels completed and remain provisional. Every one of the 554 observed shared signatures has a checked unit witness, with 972 checked signature representatives. [Proofs](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md) · [Interpretation](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INTERPRETATION.md) · [Closeout](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md).
+**Director-accepted at exact symbolic scope.** At one actual augmented root the global unused-label preimage criterion gives a complete finite signature menu for each fixed retained named tree. Unit decrement at a supplied placement has exact zero-one equations. There is an effective fixed-retained-tree tail with independent zero-mask renewal, as well as scoped clipping and caterpillar supply. General compatible reverse reconstruction remains open. All twelve admitted levels completed and remain provisional. Every one of the 554 observed shared signatures has a checked unit witness, with 972 checked signature representatives. [Proofs](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md) · [Interpretation](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INTERPRETATION.md) · [Closeout](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -5712,7 +5712,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "title": "Global leaf-augmentation signatures and reverse reconstruction",
   "aliases": ["one-host augmentation", "unit decrement", "reverse leaf reconstruction"],
   "kind": "reconstruction",
-  "status": "pending",
+  "status": "accepted",
   "mechanism": "Pair occupancy and named retained weight ownership yield exact signature constraints and zero-one decrement equations.",
   "input": "Actual named tree, designated augmented root, literal leaf pool and order; supplied coordinates for the exact unit-step consumer.",
   "topology": "Fixed retained rooted tree with distinct leaves attached only to its actual root.",
@@ -5730,7 +5730,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D323 global leaf-augmentation signatures and unit descent",
     "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md",
-    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INDEPENDENT_REVIEW.md"
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md",
