@@ -9194,6 +9194,64 @@
       "title": "Derandomized rank moments and exact closed unit-arm completion",
       "topology": "Finite rooted trees for moment identities. Actual lobster branches and fixed balanced prefixes for the stated structural construction."
     },
+    "K-D329-MIXED-QUOTA-RESOURCE-CYCLES": {
+      "aliases": [
+        "scalar residual capacity",
+        "forced banks",
+        "terminal resource permutation",
+        "integer cycle surplus",
+        "mirrored mixed rows"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D328-RANK-MOMENT-SELECTION",
+        "K-D326-RESOURCE-CHAIN-SUPPLY",
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D329 scalar capacity, resource cycles and mixed-quota renewal",
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5938",
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md"
+      ],
+      "domain": "Exact scalar capacity and colored resource equivalence; independently constructed common quota and specified mixed quota banks under their exact balance, center and direct-reserve conditions.",
+      "exclusion": "Scalar capacity alone is insufficient. Arbitrary quota compatibility, general compact prefix and continuation supply remain open. No accepted ordinary expansion.",
+      "id": "K-D329-MIXED-QUOTA-RESOURCE-CYCLES",
+      "input": "Actual root-zero balanced retained prefix with both positive palettes fitting the original alphabet, plus the exact original short branch quotas and actual direct leaves.",
+      "investigations": [
+        "D329"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Maximize literal scalar by sorted endpoint coefficients. Supply exact terminal weights by colored permutations, mirrored and displaced rows, or matched integer-cycle singleton offsets.",
+      "navigation": [
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md",
+        "handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md",
+        "handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md"
+      ],
+      "origin": "research/FINDINGS.md:5942",
+      "output": "Exact condition for a supplied colored permutation, scoped forced banks, independent full-spectrum supplier on its stated capacity domains and explicit fixed-prefix restrictions.",
+      "ports": "Fixed physical root and original incidences. Same-root renewal or complementation to an actual designated maximum center with suitable quota.",
+      "primary": [
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md",
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md",
+        "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md"
+      ],
+      "resources": "Exact residual alphabet in both palettes, terminal cycle arcs, actual distinct center and direct coordinates, and literal reflected or permuted row allocations.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Mixed-quota colored resource cycles and compact prefix renewal",
+      "topology": "Rooted retained tree with actual short branches and direct leaves at its root. Compact continuation renews only at supplied actual ports."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -10640,9 +10698,29 @@
       "sha256_lf": "928386580bdbc572841cbe329c24a4e8a5f553dc0368ef5f2fa7471985d7d1f9",
       "utf8_lf_bytes": 10612
     },
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md": {
+      "sha256_lf": "4dad8295c577f07116e83b19154ece98e424dbd6a7422239f3c4f84d05e45bbe",
+      "utf8_lf_bytes": 2713
+    },
     "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md": {
       "sha256_lf": "2cb356e891af28807a4f3c754bf9d556175ab17c67e0a1d1e14b78116bae4a2b",
       "utf8_lf_bytes": 2710
+    },
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md": {
+      "sha256_lf": "f589f2400758cbea6e03c1ed618363aeddee407145602fd976c5dd86ab49f46e",
+      "utf8_lf_bytes": 7346
+    },
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "96d09084bbe7a731bda47daeba7a5205c4c6f247ee32f5c9690d797f2b97c736",
+      "utf8_lf_bytes": 3052
+    },
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md": {
+      "sha256_lf": "b05558678b9490fc3b44b9fa0294c90c30997c13f0d95af6f12b00b2a3937a41",
+      "utf8_lf_bytes": 17265
+    },
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md": {
+      "sha256_lf": "4f1dd606a674e160a075e8c0e629dff606364017d829dc8ca9aa652495af3715",
+      "utf8_lf_bytes": 9983
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10931,6 +11009,10 @@
     "handoffs/CODEX-20261203-d328-rank-moment-selection.md": {
       "sha256_lf": "c1727fa73e0016777ddf2090a72a317497724324eec701b02ab117bb076efa51",
       "utf8_lf_bytes": 1659
+    },
+    "handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md": {
+      "sha256_lf": "f6bdcfb2fd4f35ce8c24fa183d56335039189dcc643f6da9b874901aee34cd13",
+      "utf8_lf_bytes": 1743
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -11293,16 +11375,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "3c135bbbf51edb68d3c7ad45cf4fd5c7c8657ef50f53562e16718c38b58f2296",
-      "utf8_lf_bytes": 422674
+      "sha256_lf": "040f6f282ad42461d5bddc8d93b5b1ca71079cabf12c7459b8898d9a131b8110",
+      "utf8_lf_bytes": 423278
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "55db280a6a4c711d76c5a1414330c912e91e20e7cd2d7fa135fa08657df91a54",
-      "utf8_lf_bytes": 225361
+      "sha256_lf": "193d19300b34db9dd91ed1526682bfceaee37b76008f73beb1c2e38caf4cf93b",
+      "utf8_lf_bytes": 226111
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "a8398ab7c5bdcfcd4d49071a9329d0405a0618ac84574039b8d0aefd1f25e424",
-      "utf8_lf_bytes": 614486
+      "sha256_lf": "2a91a8d8e0d27b6e146a7052f956e1bd9e74779fbcae8e4e51248cafad4c9948",
+      "utf8_lf_bytes": 618062
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -11373,8 +11455,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "0a556c39f113cb874f551c90eb4f2beb30112a746a6a519e94595652ca81c6d2",
-      "utf8_lf_bytes": 254696
+      "sha256_lf": "bc6180f42bc8507660c14a434a24d61dbfe9dc81422cd22db49ad455e5f1bf3d",
+      "utf8_lf_bytes": 255573
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

@@ -1986,3 +1986,7 @@ After separate verified D327 acceptance, the authorized symbolic derivation and 
 ## D328 Director acceptance and D329 intake
 
 D328 is accepted at exact symbolic scope. Separate publication and remote readback precede Owner-forwarded D329. D329 has one conditional tranche after mathematical and implementation admission, and historical dispositions, ordinary coverage and C02 KEEP revision 8/v40 are unchanged. [D328 Director acceptance](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md).
+
+## D329 reviewed symbolic exit
+
+D328 acceptance was separately published and read back before Development. Complete scoped symbolic resolution of X1–X6 makes the conditional tranche unnecessary. Separate mathematical and literal evidence reviews passed, and the actual D329 theory awaits Director C01/S04. C02 KEEP baseline revision 8/v40. [Single decision](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md) · [Case proofs](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md) · [Closeout](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md).

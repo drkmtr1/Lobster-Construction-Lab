@@ -2,7 +2,7 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D328 is Director-accepted at exact symbolic scope. D329 alone is Owner-forwarded after verified separate acceptance publication. D327 remains separately Director-accepted at exact symbolic scope, with all 145 numerical dispositions PROVISIONAL. [D328 acceptance](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md). [D328 closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) · [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+**Current disposition:** D329 completed reviewed symbolic Development and awaits independent Director C01/S04. D328 is Director-accepted at exact symbolic scope. [D329 closeout](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md). D327 remains separately Director-accepted at exact symbolic scope, with all 145 numerical dispositions PROVISIONAL. [D328 acceptance](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md). [D328 closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) · [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -11,7 +11,7 @@
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). The Director observed v40 in the supplied active Project instructions. The external settings interface was not inspected. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Authorized scope:** D328 is closed. D329 is a bounded task with one conditional Discovery tranche after its science-release gates. [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
+- **Terminal boundary:** D329’s symbolic resolution closed every registered fixed-prefix predicate. The conditional Discovery stage remains unvisited and was never released. [Handoff](handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md). [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
 
 ## Exact mathematical state
 
@@ -31,6 +31,8 @@ D327 gives reviewed exact adaptive rank weaving and interval membership. Its fix
 
 D328 gives exact rank-shuffle expectations, deterministic bracketing, scoped interpolation and an independent full-spectrum fill when a balanced actual prefix fits and the residual doubling capacity suffices. Its named controls separate congruence, exact moment and full spectrum. Universal compact continuation and compatible open endpoint selection remain open. No ordinary coverage expands. [Proofs](evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md) · [Supplier](evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md) · [Review](evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md).
 
+D329 gives exact scalar capacity, colored terminal-resource cycles and independent equality and mixed-quota suppliers on their actual reserve domains. All six registered fixed-prefix comparisons were resolved symbolically. Compact continuation and joint quota supply on arbitrary originals are still open. Director acceptance remains pending. [Proofs](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md) · [Exact case scopes](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md) · [Independent review](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md).
+
 ## Protected references and custody
 
 Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`; read-only MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. Preserve the known malformed local Codex capture ref; it can obstruct automatic repacking. [Provenance](references/PROVENANCE.json).
@@ -43,4 +45,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Execute Owner-forwarded D329 after verified separate D328 acceptance.** [Authority](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D329.** [Closeout](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md).

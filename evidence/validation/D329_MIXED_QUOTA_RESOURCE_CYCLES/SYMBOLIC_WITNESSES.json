@@ -1,0 +1,701 @@
+{
+  "schema": 1,
+  "kind": "literal cross-check of named symbolic witnesses; no traversal or scientific admission",
+  "originals_sha256": "0dc428f79f6e19df63433849fa0cc845e2496b8607096e47425a723e6500ce83",
+  "checker_sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+  "literal_check_count": 10,
+  "edge_difference_count": 132,
+  "rows": [
+    {
+      "id": "X1",
+      "proved_positive": [
+        "E",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "proved_fixed_prefix_negative": [
+        "D",
+        "C"
+      ],
+      "scalar_capacity": 2,
+      "release": "UNVISITED / NOT RELEASED",
+      "scientific_starts": 0,
+      "labels": {
+        "p0": 0,
+        "p1": 1,
+        "c0": 6,
+        "c0:l0": 8,
+        "c1": 9,
+        "c1:l0": 4,
+        "c1:l1": 5,
+        "c2": 10,
+        "c2:l0": 2,
+        "c2:l1": 3,
+        "c2:l2": 7
+      },
+      "reversal_labels": {
+        "p1": 0,
+        "p0": 1,
+        "c0": 6,
+        "c0:l0": 8,
+        "c1": 9,
+        "c1:l0": 4,
+        "c1:l1": 5,
+        "c2": 10,
+        "c2:l0": 2,
+        "c2:l1": 3,
+        "c2:l2": 7
+      },
+      "arcs": [
+        {
+          "center_name": "c0",
+          "terminal_name": "c0:l0",
+          "source": 8,
+          "image": 2,
+          "center": 6
+        },
+        {
+          "center_name": "c1",
+          "terminal_name": "c1:l0",
+          "source": 4,
+          "image": 5,
+          "center": 9
+        },
+        {
+          "center_name": "c1",
+          "terminal_name": "c1:l1",
+          "source": 5,
+          "image": 4,
+          "center": 9
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l0",
+          "source": 2,
+          "image": 8,
+          "center": 10
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l1",
+          "source": 3,
+          "image": 7,
+          "center": 10
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l2",
+          "source": 7,
+          "image": 3,
+          "center": 10
+        }
+      ],
+      "cycles": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "differences": {
+        "original": [
+          1,
+          6,
+          9,
+          10,
+          2,
+          5,
+          4,
+          8,
+          7,
+          3
+        ],
+        "reverse": [
+          1,
+          6,
+          9,
+          10,
+          2,
+          5,
+          4,
+          8,
+          7,
+          3
+        ]
+      },
+      "checker_pass_original_and_reversal": true
+    },
+    {
+      "id": "X2",
+      "proved_positive": [
+        "E",
+        "D",
+        "C",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "proved_fixed_prefix_negative": [],
+      "scalar_capacity": 5,
+      "release": "UNVISITED / NOT RELEASED",
+      "scientific_starts": 0,
+      "labels": {
+        "p0": 0,
+        "p1": 2,
+        "p2": 1,
+        "c0": 8,
+        "c0:l0": 4,
+        "c1": 10,
+        "c1:l0": 5,
+        "c2": 12,
+        "c2:l0": 3,
+        "c2:l1": 9,
+        "c3": 13,
+        "c3:l0": 6,
+        "c3:l1": 7,
+        "d0": 11
+      },
+      "reversal_labels": {
+        "p2": 0,
+        "p1": 2,
+        "p0": 1,
+        "c0": 8,
+        "c0:l0": 4,
+        "c1": 10,
+        "c1:l0": 5,
+        "c2": 12,
+        "c2:l0": 3,
+        "c2:l1": 9,
+        "c3": 13,
+        "c3:l0": 6,
+        "c3:l1": 7,
+        "d0": 11
+      },
+      "arcs": [
+        {
+          "center_name": "c0",
+          "terminal_name": "c0:l0",
+          "source": 4,
+          "image": 4,
+          "center": 8
+        },
+        {
+          "center_name": "c1",
+          "terminal_name": "c1:l0",
+          "source": 5,
+          "image": 5,
+          "center": 10
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l0",
+          "source": 3,
+          "image": 9,
+          "center": 12
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l1",
+          "source": 9,
+          "image": 3,
+          "center": 12
+        },
+        {
+          "center_name": "c3",
+          "terminal_name": "c3:l0",
+          "source": 6,
+          "image": 7,
+          "center": 13
+        },
+        {
+          "center_name": "c3",
+          "terminal_name": "c3:l1",
+          "source": 7,
+          "image": 6,
+          "center": 13
+        }
+      ],
+      "cycles": [
+        [
+          3,
+          9
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "differences": {
+        "original": [
+          2,
+          1,
+          8,
+          10,
+          12,
+          13,
+          4,
+          5,
+          9,
+          3,
+          7,
+          6,
+          11
+        ],
+        "reverse": [
+          2,
+          1,
+          8,
+          10,
+          12,
+          13,
+          4,
+          5,
+          9,
+          3,
+          7,
+          6,
+          11
+        ]
+      },
+      "checker_pass_original_and_reversal": true
+    },
+    {
+      "id": "X3",
+      "proved_positive": [
+        "E",
+        "D",
+        "P4"
+      ],
+      "proved_fixed_prefix_negative": [
+        "C",
+        "P2",
+        "P3"
+      ],
+      "scalar_capacity": 0,
+      "release": "UNVISITED / NOT RELEASED",
+      "scientific_starts": 0,
+      "labels": {
+        "p0": 0,
+        "p1": 4,
+        "p2": 2,
+        "p3": 1,
+        "c0": 9,
+        "c0:l0": 3,
+        "c1": 10,
+        "c1:l0": 7,
+        "c2": 11,
+        "c2:l0": 6,
+        "c3": 12,
+        "c3:l0": 5,
+        "d0": 8
+      },
+      "reversal_labels": {
+        "p3": 0,
+        "p2": 4,
+        "p1": 2,
+        "p0": 1,
+        "c0": 9,
+        "c0:l0": 3,
+        "c1": 10,
+        "c1:l0": 7,
+        "c2": 11,
+        "c2:l0": 6,
+        "c3": 12,
+        "c3:l0": 5,
+        "d0": 8
+      },
+      "arcs": [
+        {
+          "center_name": "c0",
+          "terminal_name": "c0:l0",
+          "source": 3,
+          "image": 6,
+          "center": 9
+        },
+        {
+          "center_name": "c1",
+          "terminal_name": "c1:l0",
+          "source": 7,
+          "image": 3,
+          "center": 10
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l0",
+          "source": 6,
+          "image": 5,
+          "center": 11
+        },
+        {
+          "center_name": "c3",
+          "terminal_name": "c3:l0",
+          "source": 5,
+          "image": 7,
+          "center": 12
+        }
+      ],
+      "cycles": [
+        [
+          3,
+          6,
+          5,
+          7
+        ]
+      ],
+      "differences": {
+        "original": [
+          4,
+          2,
+          1,
+          9,
+          10,
+          11,
+          12,
+          6,
+          3,
+          5,
+          7,
+          8
+        ],
+        "reverse": [
+          4,
+          2,
+          1,
+          9,
+          10,
+          11,
+          12,
+          6,
+          3,
+          5,
+          7,
+          8
+        ]
+      },
+      "checker_pass_original_and_reversal": true
+    },
+    {
+      "id": "X4",
+      "proved_positive": [
+        "E",
+        "D"
+      ],
+      "proved_fixed_prefix_negative": [
+        "C",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "scalar_capacity": 0,
+      "release": "UNVISITED / NOT RELEASED",
+      "scientific_starts": 0,
+      "labels": {
+        "p0": 0,
+        "p1": 8,
+        "p2": 4,
+        "p3": 2,
+        "p4": 1,
+        "c0": 10,
+        "c0:l0": 3,
+        "c1": 11,
+        "c1:l0": 6,
+        "c2": 12,
+        "c2:l0": 9,
+        "c3": 13,
+        "c3:l0": 7,
+        "c4": 14,
+        "c4:l0": 5
+      },
+      "reversal_labels": {
+        "p4": 0,
+        "p3": 8,
+        "p2": 4,
+        "p1": 2,
+        "p0": 1,
+        "c0": 10,
+        "c0:l0": 3,
+        "c1": 11,
+        "c1:l0": 6,
+        "c2": 12,
+        "c2:l0": 9,
+        "c3": 13,
+        "c3:l0": 7,
+        "c4": 14,
+        "c4:l0": 5
+      },
+      "arcs": [
+        {
+          "center_name": "c0",
+          "terminal_name": "c0:l0",
+          "source": 3,
+          "image": 7,
+          "center": 10
+        },
+        {
+          "center_name": "c1",
+          "terminal_name": "c1:l0",
+          "source": 6,
+          "image": 5,
+          "center": 11
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l0",
+          "source": 9,
+          "image": 3,
+          "center": 12
+        },
+        {
+          "center_name": "c3",
+          "terminal_name": "c3:l0",
+          "source": 7,
+          "image": 6,
+          "center": 13
+        },
+        {
+          "center_name": "c4",
+          "terminal_name": "c4:l0",
+          "source": 5,
+          "image": 9,
+          "center": 14
+        }
+      ],
+      "cycles": [
+        [
+          3,
+          7,
+          6,
+          5,
+          9
+        ]
+      ],
+      "differences": {
+        "original": [
+          8,
+          4,
+          2,
+          1,
+          10,
+          11,
+          12,
+          13,
+          14,
+          7,
+          5,
+          3,
+          6,
+          9
+        ],
+        "reverse": [
+          8,
+          4,
+          2,
+          1,
+          10,
+          11,
+          12,
+          13,
+          14,
+          7,
+          5,
+          3,
+          6,
+          9
+        ]
+      },
+      "checker_pass_original_and_reversal": true
+    },
+    {
+      "id": "X5",
+      "proved_positive": [],
+      "proved_fixed_prefix_negative": [
+        "E",
+        "D",
+        "C",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "scalar_capacity": -1,
+      "release": "UNVISITED / NOT RELEASED",
+      "scientific_starts": 0
+    },
+    {
+      "id": "X6",
+      "proved_positive": [
+        "E",
+        "D",
+        "P3",
+        "P4"
+      ],
+      "proved_fixed_prefix_negative": [
+        "C",
+        "P2"
+      ],
+      "scalar_capacity": 0,
+      "release": "UNVISITED / NOT RELEASED",
+      "scientific_starts": 0,
+      "labels": {
+        "p0": 0,
+        "p1": 3,
+        "p2": 1,
+        "p3": 2,
+        "c0": 11,
+        "c0:l0": 5,
+        "c1": 12,
+        "c1:l0": 4,
+        "c2": 13,
+        "c2:l0": 9,
+        "c3": 14,
+        "c3:l0": 7,
+        "c4": 15,
+        "c4:l0": 10,
+        "c5": 16,
+        "c5:l0": 6,
+        "c6": 17,
+        "c6:l0": 8
+      },
+      "reversal_labels": {
+        "p3": 0,
+        "p2": 3,
+        "p1": 1,
+        "p0": 2,
+        "c0": 11,
+        "c0:l0": 5,
+        "c1": 12,
+        "c1:l0": 4,
+        "c2": 13,
+        "c2:l0": 9,
+        "c3": 14,
+        "c3:l0": 7,
+        "c4": 15,
+        "c4:l0": 10,
+        "c5": 16,
+        "c5:l0": 6,
+        "c6": 17,
+        "c6:l0": 8
+      },
+      "arcs": [
+        {
+          "center_name": "c0",
+          "terminal_name": "c0:l0",
+          "source": 5,
+          "image": 6,
+          "center": 11
+        },
+        {
+          "center_name": "c1",
+          "terminal_name": "c1:l0",
+          "source": 4,
+          "image": 8,
+          "center": 12
+        },
+        {
+          "center_name": "c2",
+          "terminal_name": "c2:l0",
+          "source": 9,
+          "image": 4,
+          "center": 13
+        },
+        {
+          "center_name": "c3",
+          "terminal_name": "c3:l0",
+          "source": 7,
+          "image": 7,
+          "center": 14
+        },
+        {
+          "center_name": "c4",
+          "terminal_name": "c4:l0",
+          "source": 10,
+          "image": 5,
+          "center": 15
+        },
+        {
+          "center_name": "c5",
+          "terminal_name": "c5:l0",
+          "source": 6,
+          "image": 10,
+          "center": 16
+        },
+        {
+          "center_name": "c6",
+          "terminal_name": "c6:l0",
+          "source": 8,
+          "image": 9,
+          "center": 17
+        }
+      ],
+      "cycles": [
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          10
+        ],
+        [
+          7
+        ]
+      ],
+      "differences": {
+        "original": [
+          3,
+          2,
+          1,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          6,
+          8,
+          4,
+          7,
+          5,
+          10,
+          9
+        ],
+        "reverse": [
+          3,
+          2,
+          1,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          6,
+          8,
+          4,
+          7,
+          5,
+          10,
+          9
+        ]
+      },
+      "checker_pass_original_and_reversal": true
+    }
+  ]
+}

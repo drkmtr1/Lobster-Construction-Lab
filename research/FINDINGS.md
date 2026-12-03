@@ -5934,3 +5934,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D329 scalar capacity, resource cycles and mixed-quota renewal
+
+**Independently reviewed Development. Director disposition pending.** Exact scalar capacity and a colored terminal permutation govern a fixed balanced prefix. Small quotas force complete banks at zero capacity. Independently supplied equality and asymmetric mixed rows, including a balanced-surplus integer-cycle selector, give both palettes on their exact reserve domains. All registered predicates were resolved symbolically, with a necessary five-cycle on the actual noncompact X4 prefix at zero direct reserve and exclusion of X5 at its fixed prefix. No Discovery was released. [Proofs](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md) · [Case scopes](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md) · [Separate reviews](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D329-MIXED-QUOTA-RESOURCE-CYCLES",
+  "investigations": [
+    "D329"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Mixed-quota colored resource cycles and compact prefix renewal",
+  "aliases": [
+    "scalar residual capacity",
+    "forced banks",
+    "terminal resource permutation",
+    "integer cycle surplus",
+    "mirrored mixed rows"
+  ],
+  "mechanism": "Maximize literal scalar by sorted endpoint coefficients. Supply exact terminal weights by colored permutations, mirrored and displaced rows, or matched integer-cycle singleton offsets.",
+  "input": "Actual root-zero balanced retained prefix with both positive palettes fitting the original alphabet, plus the exact original short branch quotas and actual direct leaves.",
+  "topology": "Rooted retained tree with actual short branches and direct leaves at its root. Compact continuation renews only at supplied actual ports.",
+  "domain": "Exact scalar capacity and colored resource equivalence; independently constructed common quota and specified mixed quota banks under their exact balance, center and direct-reserve conditions.",
+  "ports": "Fixed physical root and original incidences. Same-root renewal or complementation to an actual designated maximum center with suitable quota.",
+  "resources": "Exact residual alphabet in both palettes, terminal cycle arcs, actual distinct center and direct coordinates, and literal reflected or permuted row allocations.",
+  "output": "Exact condition for a supplied colored permutation, scoped forced banks, independent full-spectrum supplier on its stated capacity domains and explicit fixed-prefix restrictions.",
+  "exclusion": "Scalar capacity alone is insufficient. Arbitrary quota compatibility, general compact prefix and continuation supply remain open. No accepted ordinary expansion.",
+  "dependencies": [
+    "K-D328-RANK-MOMENT-SELECTION",
+    "K-D326-RESOURCE-CHAIN-SUPPLY",
+    "K-D297-ROOT-CONSISTENT-PARITY-BASES"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md",
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D329 scalar capacity, resource cycles and mixed-quota renewal",
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md",
+    "handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md"
+  ],
+  "supersedes": []
+}
+```
