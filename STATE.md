@@ -2,7 +2,7 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D323 is Director-accepted at exact symbolic scope and all twelve numerical levels remain PROVISIONAL. The Owner forwarded D324 alone as bounded symbolic Development under revision 8/v39, following verified separate acceptance publication. [D323 Director acceptance](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md) · [D323 closeout](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md).
+**Current disposition:** D324 completed its reviewed symbolic Development and is pending independent Director C01/S04 review. D323 remains Director-accepted at exact symbolic scope. All twelve D323 numerical levels and D322 J1/J2/J3 remain PROVISIONAL. [D324 closeout](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md) · [D324 handoff](handoffs/CODEX-20261203-d324-signed-gaps.md) · [D323 acceptance](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -10,7 +10,7 @@
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Their readable headers identify the operative versions. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** The published D323 closeout records STOP after one tranche, with one bounded pre-science repair and no scientific rerun or Certification. These are reported historical execution facts, not a fresh process inspection on another machine.
+- **Terminal boundary:** D324 stopped after one symbolic Development pass and independent challenge. No scientific computation or successor authority. D323's previous terminal tranche and bounded pre-science repair remain historical. [D324 closeout](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).
 
 ## Exact mathematical state
 
@@ -19,6 +19,8 @@
 D321 proves universal strict same-order terminal-core descent and conditional exact restoration. D322 supplies the one-defect matching characterization, alternating color correction, quota-support equivalences and exact recurrence/bounds at supplied source-feasible projections. Individual-pin interpolation and universal same-source-pin sufficiency fail at their proved scopes. **Independently compatible projection supply on the true ordinary residual, general union interpolation if that route uses it, and complete MT-07 remain open.** The ordinary supplier union does not expand. [Current proofs and interfaces](research/MASTER_THEOREM_ROADMAP.md#recent-theorem-interfaces-organized-by-mathematical-use) · [Open duty](research/PROOF_OBLIGATIONS.md#d322-remaining-mt-07-and-mt-0304-compatibility-duty).
 
 D309's all-support magnitude reduction is at each **fixed core size**; finite quota residuals and arbitrary core size remain. Earlier provisional, unvisited and INCOMPLETE outcomes retain their exact historical status. [D309 acceptance](evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md) · [Accepted coverage and complement](research/MASTER_THEOREM_ROADMAP.md#c-accepted-coverage-and-remaining-complement).
+
+D324 provides bounded signed reconstruction from any supplied placement of a shared named signature and scoped independent minimum-width selectors. Its cofinite counterexample excludes binary descent in that signature. Universal compatible selection and the ordinary residual remain open. [D324 proofs](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md) · [Selector](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md).
 
 ## Protected references and custody
 
@@ -32,4 +34,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Execute the Owner-forwarded D324 symbolic Development packet after verifying the separate D323 acceptance publication.** [Acceptance and intake](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D324.** [D324 handoff](handoffs/CODEX-20261203-d324-signed-gaps.md).

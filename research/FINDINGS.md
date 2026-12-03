@@ -5740,3 +5740,54 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D324 signed-gap reconstruction and minimum-width scope
+
+**Independently reviewed symbolic Development, pending Director C01/S04.** The exact D323 gap equations have coefficients in \(-1,0,1\). Between consecutive feasible widths of a shared named signature, every supplied placement has a signed move of bounded norm independent of width. A named cofinite signature has no binary unit descent. The exact minimum-width column cases and a structural extreme-host transfer supply compatibility on already established ordinary domains, including D309's sufficient magnitude domain. Universal selection and the ordinary residual remain open. [Proof and obstruction](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md) · [Selector](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md) · [Review](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D324-SIGNED-GAP-RECONSTRUCTION",
+  "investigations": [
+    "D324"
+  ],
+  "kind": "reconstruction",
+  "status": "pending",
+  "title": "Width-independent signed-gap reconstruction for shared signatures",
+  "aliases": [
+    "signed gap move",
+    "cofinite binary obstruction",
+    "minimum-width shared signature"
+  ],
+  "mechanism": "Write D323 signatures as nonnegative unit gap coordinates. Apply D281's bounded kernel atom to signed differences with a height-one coordinate.",
+  "input": "Named retained rooted tree, admissible D323 signature and a supplied source placement. Adjacent feasibility is required by the existence proof. The minimum-width selector needs independently available geometry.",
+  "topology": "Actual original tree with named leaves added only at the actual marked root.",
+  "domain": "Exact conditional reconstruction between successive feasible widths of the same signature. Independent adjacent minimum-width supply on stated previously supplied extreme-host domains.",
+  "ports": "Actual augmented root and designated original leaf, retained high order, exact low coordinates and actual edge owners.",
+  "resources": "Exact low-pair occupancy, middle ownership, upper offsets, nonnegative gaps and complete named root complement.",
+  "output": "Finite width-independent signed reconstruction from any feasible supplied placement of a shared signature. Exact adjacent-column selector, with an independently supplied subdomain.",
+  "exclusion": "Shared feasibility need not supply a binary decrement. Universal independent signature selection and full compatible downward existence remain open.",
+  "dependencies": [
+    "K-D323-LEAF-AUGMENTATION-SIGNATURES",
+    "K-D281-SIBLING-RANK-INFLATION",
+    "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+    "K-D309-COMMON-CENTER-MAGNITUDE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md",
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D324 signed-gap reconstruction and minimum-width scope",
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md",
+    "handoffs/CODEX-20261203-d324-signed-gaps.md"
+  ],
+  "supersedes": []
+}
+```

@@ -1,0 +1,9 @@
+# Continuity handoff — D324 signed-gap reconstruction and minimum-width selection
+
+December 3, 2026, Pacific/Honolulu. D323's exact symbolic acceptance was separately published and verified at `5f739a934182995b2d966489d47517a951c1da94`. This handoff's containing commit is the D324 closeout. C02 KEEP revision 8/v39 and prospective execution revision 6. [D323 acceptance](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md) · [Exact D324 packet](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/ORIGINAL_PACKET.md).
+
+The reviewed symbolic result is an exact gap description and a bounded signed move from every supplied feasible placement whenever its signature is shared with the immediately smaller width. The seven-edge retained tree has a cofinite fixed signature with no binary decrement. The width-30/29 exact named comparison has signed norm 11. An independent structural pass supplies common minimal-width signatures where a previously proved constructor independently provides an extreme at an actual pendant host. Its scope includes D309's guaranteed magnitude domain and the stated D206/D208/D287 composition inputs. Universal minimum-width selection and compatible descent through the full residual are unresolved. No new ordinary coverage or scientific computation. [Proofs](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md) · [Selector](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md) · [Independent review](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).
+
+D322 retains its earlier acceptance. J1/J2/J3 and all twelve D323 levels remain PROVISIONAL, and the fourteen D321 conditional predicates remain unvisited. [STATE](../STATE.md).
+
+**Sole next action: independent Director C01/S04 review of D324.**

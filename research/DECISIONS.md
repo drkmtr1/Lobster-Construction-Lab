@@ -1946,3 +1946,7 @@ Following the separately published D322 acceptance and explicit prospective reco
 ## D323 Director acceptance and bounded successor intake
 
 D323 is separately Director-accepted at its exact symbolic scope. All twelve numerical levels remain PROVISIONAL. The D322 acceptance SHA transcription is corrected in the new acceptance record while the historical D323 decision remains unchanged. The Owner-forwarded symbolic Development packet D324 may start only after this separate record is published and verified. The Windows transition correction is accepted and closed. [Director acceptance](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md).
+
+## D324 bounded symbolic closeout and STOP
+
+After separate D323 acceptance and verified publication, the Owner-forwarded D324 completed its one symbolic Development pass and independent challenge. The signed-gap bound resolves fixed-placement dependence within shared signatures. The cofinite obstruction and independent minimum-width supply pass define the exact reached scope and leave general compatible selection open. No computational or additional stage was selected. [Single decision](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md) · [Review](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).

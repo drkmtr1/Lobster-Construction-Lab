@@ -8910,6 +8910,63 @@
       "title": "Global leaf-augmentation signatures and reverse reconstruction",
       "topology": "Fixed retained rooted tree with distinct leaves attached only to its actual root."
     },
+    "K-D324-SIGNED-GAP-RECONSTRUCTION": {
+      "aliases": [
+        "signed gap move",
+        "cofinite binary obstruction",
+        "minimum-width shared signature"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D323-LEAF-AUGMENTATION-SIGNATURES",
+        "K-D281-SIBLING-RANK-INFLATION",
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D309-COMMON-CENTER-MAGNITUDE"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D324 signed-gap reconstruction and minimum-width scope",
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5744",
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md"
+      ],
+      "domain": "Exact conditional reconstruction between successive feasible widths of the same signature. Independent adjacent minimum-width supply on stated previously supplied extreme-host domains.",
+      "exclusion": "Shared feasibility need not supply a binary decrement. Universal independent signature selection and full compatible downward existence remain open.",
+      "id": "K-D324-SIGNED-GAP-RECONSTRUCTION",
+      "input": "Named retained rooted tree, admissible D323 signature and a supplied source placement. Adjacent feasibility is required by the existence proof. The minimum-width selector needs independently available geometry.",
+      "investigations": [
+        "D324"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Write D323 signatures as nonnegative unit gap coordinates. Apply D281's bounded kernel atom to signed differences with a height-one coordinate.",
+      "navigation": [
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md",
+        "handoffs/CODEX-20261203-d324-signed-gaps.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md",
+        "handoffs/CODEX-20261203-d324-signed-gaps.md"
+      ],
+      "origin": "research/FINDINGS.md:5748",
+      "output": "Finite width-independent signed reconstruction from any feasible supplied placement of a shared signature. Exact adjacent-column selector, with an independently supplied subdomain.",
+      "ports": "Actual augmented root and designated original leaf, retained high order, exact low coordinates and actual edge owners.",
+      "primary": [
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md",
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md",
+        "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md"
+      ],
+      "resources": "Exact low-pair occupancy, middle ownership, upper offsets, nonnegative gaps and complete named root complement.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Width-independent signed-gap reconstruction for shared signatures",
+      "topology": "Actual original tree with named leaves added only at the actual marked root."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -10248,9 +10305,29 @@
       "sha256_lf": "a49dd6fd468f678cc61e6ef3505fd23c0a98b445a4d9f6ad067740065a132880",
       "utf8_lf_bytes": 2957
     },
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md": {
+      "sha256_lf": "ffa6c007dd455dd41ee64258bb1817630028790d5fd76fff942f3b1ae856af61",
+      "utf8_lf_bytes": 3080
+    },
     "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md": {
       "sha256_lf": "ed59c9b77533d4e3ed223e4ab7ad99dbd96aaf730be4114f949b6b76ee59e139",
       "utf8_lf_bytes": 3940
+    },
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md": {
+      "sha256_lf": "4074f68c3db1b1b37ad43bad43bce9db6b8e87cddd99875eb8ae8785e08fe6df",
+      "utf8_lf_bytes": 9006
+    },
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "87ed64dc98dfa2322385101765b409da46c02687091aff4734e44d69b74417f0",
+      "utf8_lf_bytes": 3057
+    },
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md": {
+      "sha256_lf": "726a5779c55dbcd1db8bfa7a66bdb11bbf3d7f2636f05b6d88812f4a79f618b2",
+      "utf8_lf_bytes": 10897
+    },
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md": {
+      "sha256_lf": "84d84aa10495d476984b7436db36423bb051e7a8e37f4f35faef726e28b2e226",
+      "utf8_lf_bytes": 14312
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10519,6 +10596,10 @@
     "handoffs/CODEX-20261202-d323-leaf-augmentation.md": {
       "sha256_lf": "bdd68edab8a86ea906251b0bb328da9f4d003eb2f604256a70a66bb0f0f4e9f8",
       "utf8_lf_bytes": 2415
+    },
+    "handoffs/CODEX-20261203-d324-signed-gaps.md": {
+      "sha256_lf": "57e09fecdc22be3a4d7d928c3247a99c2fe5223a1c8cb0513d71686abc2c6f0a",
+      "utf8_lf_bytes": 1894
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -10881,16 +10962,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "0aeb86be0a2936432c7b61c866fc3ff78949445b4a61e96971cdf38f9720fabd",
-      "utf8_lf_bytes": 416986
+      "sha256_lf": "d4a2298df96f91d843529f6e1c247a23500d240488fb2432aae3ba437850eb2d",
+      "utf8_lf_bytes": 417717
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "de37c060bcd766619c2f5f178b34f48d4493773b7d2ed45f34532feb005399dd",
-      "utf8_lf_bytes": 220767
+      "sha256_lf": "f6b748043e93e69f2208d55acf9dbd5b32bc86ad6e3104b9ee0f45d8444c3f4b",
+      "utf8_lf_bytes": 221509
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "f61eb215ec58d34be0ded0bb0d57b65807c7ac1f2eff8d81c2bc933b1dc4097a",
-      "utf8_lf_bytes": 598068
+      "sha256_lf": "60be5fe736c60a035c073e220ba91e34182d66794ba1e6f8aa93c594a32b29a7",
+      "utf8_lf_bytes": 601433
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -10961,8 +11042,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "ca9377204153c08da6b087218d02bfc7dce7e66c01c95ca31ee0bebeec414a7a",
-      "utf8_lf_bytes": 249984
+      "sha256_lf": "0e9f5bb9e90a97c629d55fe0c89211f99d64c0a27f49974a36ebb24f3b2c813d",
+      "utf8_lf_bytes": 250902
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
