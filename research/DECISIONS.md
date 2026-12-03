@@ -1850,3 +1850,7 @@ The Director accepts the exact symbolic scope of D312 and preserves sixteen sche
 ## D313 symbolic exit and Director review
 
 D312 acceptance was published and verified first. D313 tested independently embedded common backbone ranks and independently reviewed the all-matching, all-D290-sweep obstruction, which resolves the chosen universal source-supply question at exact scope. The twelve scheduled predicates and both methods remain UNVISITED / NOT RELEASED. C02 KEEP revision 4/v35. Sole next action independent Director C01/S04 review of D313. [Single decision](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/DECISION.md) · [Closeout](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md).
+
+## D313 Director acceptance and D314 authority
+
+The Director accepts D313 at exact symbolic scope. All twelve D313 originals and both menus stay UNVISITED / NOT RELEASED. Arbitrary graceful common ranks remain open. Only the Owner-forwarded D314 packet may proceed after publication and verified readback. C02 KEEP. [Acceptance](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).

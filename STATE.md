@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D313 closed at symbolic Development. Independent review passed exact dual-lane reconstruction, the D312 hub bypass and an all-matching, all-D290-sweep obstruction on a different ordinarily graceful family. Director disposition is pending. All twelve scheduled cases and both methods remain unvisited. [Proof](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md) · [Closeout](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d313-dual-lane-embeddings.md).
+**Current disposition:** D313 is Director-accepted at its exact symbolic scope. Arbitrary graceful common rank supply remains open. All twelve D313 originals and both menus remain unvisited. D314 alone is authorized after verified publication of the separate [D313 acceptance](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D312 symbolic scope. [Director acceptance](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md).
+- **Latest Director acceptance:** D313 symbolic scope. [Director acceptance](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D312 symbolic scope. [Director acceptance](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** [D311 acceptance](evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md). Reviewed global projected release, endpoint defect and scoped terminal renewal. All 72 provisional operands completed. Of 36 prior local failures, 21 lift globally and 15 retain joint failures despite admissible core geometry. Twelve globally liftable cases need interior gaps. Two scoped repairs consumed, with one exact pre-computation invalidation rerun and no replay of earlier audited successes. D310 acceptance was published first at 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef. [Proof](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Closeout](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d311-global-release.md).
 
@@ -41,4 +43,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D313.**
+**After verifying separate D313 acceptance publication, execute only the Owner-authorized D314 packet.**

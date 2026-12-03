@@ -5342,7 +5342,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D313 dual-lane embedding and coupled gap compatibility
 
-**Independently reviewed, pending Director disposition.** Separate increasing embeddings of independently graceful matched-backbone ranks give an exact named joint-allocation interface, with disjoint folded odd intervals, exact even crossing tests, even one-hole and odd extreme-port criteria. Unequal gaps bypass the D312 unit-arm hub obstruction at every residue. Arbitrary single-host surplus at an independently available rank-zero port expresses retained renewal. The three-arm family excludes all balanced matchings, all allowed D290 sweeps and all independent increasing embeddings. Arbitrary graceful common ranks remain open. The twelve scheduled predicates and both methods are unvisited. [Proof](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md) · [Independent review](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** Separate increasing embeddings of independently graceful matched-backbone ranks give an exact named joint-allocation interface, with disjoint folded odd intervals, exact even crossing tests, even one-hole and odd extreme-port criteria. Unequal gaps bypass the D312 unit-arm hub obstruction at every residue. Arbitrary single-host surplus at an independently available rank-zero port expresses retained renewal. The three-arm family excludes all balanced matchings, all allowed D290 sweeps and all independent increasing embeddings. Arbitrary graceful common ranks remain open. The twelve scheduled predicates and both methods are unvisited. [Proof](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md) · [Independent review](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5350,7 +5350,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D313-DUAL-LANE-COUPLED-GAPS",
   "investigations":["D313"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Dual-lane embedding and coupled gap compatibility",
   "aliases":["independent even and odd injections","one-hole criterion","common backbone ranks","folded odd intervals"],
   "mechanism":"Embed a single independent graceful matched-backbone rank order in separate parity lanes, check joint fixed spectra, then allocate exact residual lane tokens to named surplus hosts.",
@@ -5364,7 +5364,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE"],
   "compatibility":[],
   "primary":["evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md","evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INTERPRETATION.md"],
-  "disposition":["research/FINDINGS.md::## D313 dual-lane embedding and coupled gap compatibility","evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D313 dual-lane embedding and coupled gap compatibility","evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md","evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D313_DUAL_LANE_EMBEDDINGS/DECISION.md","handoffs/CODEX-20261202-d313-dual-lane-embeddings.md"],
   "supersedes":[]
 }
