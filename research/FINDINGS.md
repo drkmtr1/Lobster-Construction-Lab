@@ -5852,3 +5852,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D327 adaptive rank-weave arithmetic and independent traversal references
+
+**Independently reviewed, Director disposition pending.** The distinct-weight variation bound rules out the fixed dihedral halving-order architecture on long paths. Exact rank weaves, a bounded rational reference generator and interval membership give a literal adaptive consumer; short branches admit B and at most two long continuations remain. One completed provisional tranche gives positive E/F/B/C/W adaptive unions on four named originals, six E-only specified roots with primary-only W nonfindings and six mixed-only supplied placements with pure alternatives on their roots. The joint arbitrary selector and exact ordinary residual remain open. [Proof](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md) · [Interpretation](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INTERPRETATION.md) · [Independent review](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D327-ADAPTIVE-RANK-WEAVE",
+  "investigations": ["D327"],
+  "kind": "formulation",
+  "status": "pending",
+  "title": "Adaptive literal rank weaves and independent branch reference orders",
+  "aliases": ["total variation bound", "interval extreme-removal DP", "branch weave"],
+  "mechanism": "Shuffle actual locally ordered names, compute literal edge shift from foreign labels, and match branch traversal tokens by deleting interval endpoints.",
+  "input": "Actual named root-zero placement for membership, or independently selected local reference orders and compatible branch pools for constructive use.",
+  "topology": "Actual rooted trees; arbitrary short branches allow postorder. A rooted lobster has at most two longer parts.",
+  "domain": "Exact rank arithmetic and extreme-removal recognition in all identified premises, and a fixed-dihedral path obstruction.",
+  "ports": "Actual root, literal parent edges, exact original names and actual same-parent siblings only.",
+  "resources": "Partition of original positive label alphabet and complete original edge spectrum, with interval-coded actual pool choices.",
+  "output": "Exact named residue-free weave and criterion for supplied membership, without independently selecting general compact pools.",
+  "exclusion": "No universal adaptive menu theorem, no ordinary negative, and no accepted ordinary coverage expansion.",
+  "dependencies": ["K-D325-SEPARATOR-OWNERSHIP", "K-D326-RESOURCE-CHAIN-SUPPLY", "K-D297-ROOT-CONSISTENT-PARITY-BASES"],
+  "compatibility": [],
+  "primary": ["evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md"],
+  "disposition": ["research/FINDINGS.md::## D327 adaptive rank-weave arithmetic and independent traversal references", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INDEPENDENT_REVIEW.md", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md"],
+  "navigation": ["evidence/validation/D327_ADAPTIVE_RANK_WEAVING/DECISION.md", "handoffs/CODEX-20261203-d327-adaptive-rank-weaving.md"],
+  "supersedes": []
+}
+```

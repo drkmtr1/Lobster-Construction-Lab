@@ -1,0 +1,41 @@
+{
+  "mode": "administrative consistency, exact raw evidence and source bindings",
+  "checks": {
+    "research_index": "PASS",
+    "capability_catalog": "PASS",
+    "git_diff_check": "PASS",
+    "source_identity": "PASS",
+    "local_links_and_anchors": "PASS",
+    "checked_local_links": 81
+  },
+  "phase_source_bindings": [
+    "qualification-001",
+    "science-001"
+  ],
+  "historical_manifests_rehashed": [
+    9,
+    95
+  ],
+  "exact_worktree_guards": [
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md",
+    "AGENTS.md",
+    "docs/RESEARCH_EXECUTION.md",
+    "lcl/verify.py",
+    "research/d280_signed_rounding/supervisor.py"
+  ],
+  "navigation": [
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1361135,
+      "sha256": "3b470277e07aa8c40c5bb7a8dc5f7d1c2f00ad1bb744a9d0d0a2d21de564c279",
+      "git_blob": "7cd87f516b6da53812afc60016bb9d0cccc46c57"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 533330,
+      "sha256": "a8531cb644e16b63e26aff418be5446a16a434affad181057b7cfcaf8406e20c",
+      "git_blob": "bc37555380c0ed1fd4187558d27428ad047163c5"
+    }
+  ]
+}

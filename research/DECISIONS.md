@@ -1970,3 +1970,7 @@ D325 was separately accepted and published before the narrow Track B v40 release
 ## D326 Director acceptance and D327 intake
 
 D326 is accepted at its exact symbolic scope. Verified publication of the separate acceptance is required before the Owner-forwarded bounded D327 packet. C02 KEEP revision 8 and v40. [Director acceptance](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+
+## D327 one admitted adaptive rank-weave tranche and STOP
+
+D326 acceptance was published separately first. The fixed dihedral menu was resolved symbolically. The still-open longer-continuation discriminator released one four-case tranche after executed admission and distinct separate reviews. Literal certificate and local contrast audits passed. All numerical findings remain PROVISIONAL, with completed absences primary-only. C02 KEEP revision 8/v40, no extra tranche or successor. [Single worksheet](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/DECISION.md) · [Admission](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md).

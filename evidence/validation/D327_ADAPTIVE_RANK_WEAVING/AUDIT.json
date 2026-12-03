@@ -1,0 +1,52 @@
+{
+  "scope": "literal retained certificates, local membership and frozen references; no target replay",
+  "cases": {
+    "W1": {
+      "status": "PROVISIONAL_COMPLETED",
+      "counts": {
+        "frozen_branch_references": 15,
+        "literal_instances": 96,
+        "literal_edge_differences": 960,
+        "weaves": 21,
+        "oracle_nodes": 580
+      }
+    },
+    "W2": {
+      "status": "PROVISIONAL_COMPLETED",
+      "counts": {
+        "frozen_branch_references": 16,
+        "literal_instances": 130,
+        "literal_edge_differences": 1300,
+        "weaves": 29,
+        "oracle_nodes": 699
+      }
+    },
+    "W3": {
+      "status": "PROVISIONAL_COMPLETED",
+      "counts": {
+        "frozen_branch_references": 18,
+        "literal_instances": 172,
+        "literal_edge_differences": 1892,
+        "weaves": 39,
+        "oracle_nodes": 941
+      }
+    },
+    "W4": {
+      "status": "PROVISIONAL_COMPLETED",
+      "counts": {
+        "frozen_branch_references": 18,
+        "literal_instances": 112,
+        "literal_edge_differences": 1232,
+        "weaves": 24,
+        "oracle_nodes": 611
+      }
+    }
+  },
+  "totals": {
+    "frozen_branch_references": 67,
+    "literal_instances": 510,
+    "literal_edge_differences": 5384,
+    "weaves": 113,
+    "oracle_nodes": 2831
+  }
+}

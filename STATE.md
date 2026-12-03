@@ -2,7 +2,7 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D326 is Director-accepted at exact symbolic scope. D325 numerical outcomes remain PROVISIONAL. D327 alone is Owner-forwarded after verified separate acceptance publication. [D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+**Current disposition:** D327 completed reviewed Development and one admitted bounded Discovery tranche. D327 is pending independent Director C01/S04 review. All D327 numerical results are PROVISIONAL. D326 remains separately Director-accepted at exact symbolic scope. [D327 closeout](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md) · [D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -10,7 +10,7 @@
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). The Director observed v40 in the supplied active Project instructions. The external settings interface was not inspected. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D326 is closed. D327 Discovery, if needed, requires separate mathematical and implementation reviews and executed D.1 admission. [Authority](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+- **Terminal boundary:** D327 stopped after one admitted tranche, literal audit and symbolic interpretation. No rerun or successor. [Handoff](handoffs/CODEX-20261203-d327-adaptive-rank-weaving.md).
 
 ## Exact mathematical state
 
@@ -26,6 +26,8 @@ D325 provides exact bounded separator routing and a nested maximum-retention con
 
 D326 has a reviewed exact short-branch resource-chain and separator-capacity proof, a separated-span obstruction and an independent direct-reserve construction under a stated threshold. The compact continuation and exact branch resource selector over the ordinary residual are still open. [Symbolic proof](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md) · [Independent review](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md).
 
+D327 gives reviewed exact adaptive rank weaving and interval membership. Its fixed dihedral path restriction fails at the proved scope. Four completed provisional comparisons retain 100 positive predicates and 45 primary-only nonfindings; universal independently compatible compact branch pools remain open. [Proof](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md) · [Scoped results](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INTERPRETATION.md).
+
 ## Protected references and custody
 
 Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`; read-only MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. Preserve the known malformed local Codex capture ref; it can obstruct automatic repacking. [Provenance](references/PROVENANCE.json).
@@ -38,4 +40,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Execute the Owner-forwarded D327 Development after verified separate D326 acceptance.** [Authority](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D327.** [Closeout](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md).
