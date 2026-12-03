@@ -5990,7 +5990,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D330 simultaneous spine collapse and cross-section transport
 
-**Reviewed symbolic Development. Director disposition pending.** The universal original-size caterpillar collapse, exact bank filtration and migration bound support independent restoration by supplied colored section pairs. Heterogeneous quotas, different center counts, and genuinely nonadjacent fitting noncompact pools have explicit constructions. All eight fixed source spines of the four registered originals fail even after global off-spine release, giving all 24 symbolic dispositions without Discovery. A broad extreme-weight obstruction isolates the fixed sweep limitation. [Proofs](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/PROOFS.md) · [Case scopes](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/REGISTRATION.md) · [Reviews](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [D330 Director acceptance](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/D330_ACCEPTANCE.md). The universal original-size caterpillar collapse, exact bank filtration and migration bound support independent restoration by supplied colored section pairs. Heterogeneous quotas, different center counts, and genuinely nonadjacent fitting noncompact pools have explicit constructions. All eight fixed source spines of the four registered originals fail even after global off-spine release, giving all 24 symbolic dispositions without Discovery. A broad extreme-weight obstruction isolates the fixed sweep limitation. [Proofs](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/PROOFS.md) · [Case scopes](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/REGISTRATION.md) · [Reviews](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -6000,7 +6000,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D330"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Simultaneous named collapse and exact cross-section resource transport",
   "aliases": [
     "alternating sweep",
@@ -6030,7 +6030,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D330 simultaneous spine collapse and cross-section transport",
     "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/CLOSEOUT.md"
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/CLOSEOUT.md",
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/D330_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/DECISION.md",
