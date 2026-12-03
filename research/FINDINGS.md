@@ -5435,7 +5435,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D316 odd moment and exact residual unit pairing
 
-**Independently reviewed; pending Director C01/S04.** Exact full odd weight ownership imposes a degree-corrected squared displacement on any bijective parity alphabet. On fixed exceptional blocks and hole sets, the target moment supplies sharp sorted/reverse bounds, exact slack and an inversion constraint. Unique named folded-rank ownership reconstructs every declared unit placement, with connector and isolate compatibility separately required. The folded-order inverse supplies any desired named folded tile order. General joint supply remains open. H2/H4 are provisional audited zero-slack witnesses. [Proof](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md) · [Exact scope](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/INTERPRETATION.md).
+**Director-accepted at exact symbolic scope.** Exact full odd weight ownership imposes a degree-corrected squared displacement on any bijective parity alphabet. On fixed exceptional blocks and hole sets, the target moment supplies sharp sorted/reverse bounds, exact slack and an inversion constraint. Unique named folded-rank ownership reconstructs every declared unit placement, with connector and isolate compatibility separately required. The folded-order inverse supplies any desired named folded tile order. General joint supply remains open. H2/H4 are provisional audited zero-slack witnesses. [Proof](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md) · [Exact scope](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/INTERPRETATION.md).
 
 ```lcl-capability
 {
@@ -5443,7 +5443,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D316-ODD-MOMENT-PAIRING",
   "investigations":["D316"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Odd-spectrum moment rigidity and named residual unit pairing",
   "aliases":["degree-corrected odd moment","folded tile ownership","zero unit slack","inversion bound"],
   "mechanism":"Use the exact odd spectrum to fix the squared displacement after choosing actual exceptional geometry and isolated slots. Pair both residual lanes at the required moment and named folded odd ranks, then check exact even resources.",
@@ -5453,11 +5453,11 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "ports":"Every actual matched endpoint and genuine connector, plus each named isolate's prescribed physical host.",
   "resources":"Squared moment, both literal residual lane index sets, named folded rank map and exact even spectrum.",
   "output":"Exact odd geometry on a supplied compatible frame, and a named original and reversal after exact even verification.",
-  "exclusion":"Selected odd-star frames can require unbounded slack. No general joint selection, ordinary coverage, computational exclusion or Director acceptance follows.",
+  "exclusion":"Selected odd-star frames can require unbounded slack. No general joint selection, ordinary coverage, computational exclusion follows.",
   "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE","K-D314-MIRRORED-ODD-SPECTRUM","K-D315-INDEPENDENT-ODD-GEOMETRY"],
   "compatibility":[],
   "primary":["evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md","evidence/validation/D316_ODD_MOMENT_RIGIDITY/INTERPRETATION.md"],
-  "disposition":["research/FINDINGS.md::## D316 odd moment and exact residual unit pairing","evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D316 odd moment and exact residual unit pairing","evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md","evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D316_ODD_MOMENT_RIGIDITY/DECISION.md","handoffs/CODEX-20261202-d316-odd-moment-rigidity.md"],
   "supersedes":[]
 }

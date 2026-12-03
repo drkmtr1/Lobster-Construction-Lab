@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D316 completed independent proof review and its single admitted Discovery tranche, pending independent Director C01/S04 review. H2 and H4 remain provisional at zero slack. Twenty-one W regions completed primary-only without a witness and two are unvisited. Exact optional audit caps and the fixed admission repair remain recorded. D315's separate Director acceptance and all older scientific statuses remain in force. [D316 closeout](evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md) · [D316 handoff](handoffs/CODEX-20261202-d316-odd-moment-rigidity.md).
+**Current disposition:** The Director accepts D316's exact symbolic scope and bounded fixed repair, with provisional custody and no change to ordinary coverage. H2 and H4 remain provisional at zero slack. D317 alone is authorized after verifying separate D316 acceptance. [D316 acceptance](evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md) · [D316 closeout](evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D315 symbolic scope. [Director acceptance](evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
+- **Latest Director acceptance:** D316 symbolic and fixed-repair scope. [Director acceptance](evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D315 symbolic scope. [Director acceptance](evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** D314 symbolic scope. [Director acceptance](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md).
 
@@ -47,4 +49,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D316.**
+**After verifying separate D316 acceptance publication, execute only the Owner-authorized D317 packet.**
