@@ -1841,3 +1841,7 @@ The Director accepts D311 at its exact symbolic and recovery scopes, preserving 
 ## D312 symbolic exit and Director review boundary
 
 D312 separately published D311 acceptance, then independently reviewed phase balance, the genuine matched backbone and the exact lane consumers. The all-balanced-matching, arbitrary-index hub obstruction resolves universal numerical sufficiency of the selected architecture. Gate STOP at symbolic resolution/S04. Every scheduled case remains unvisited. Record no D.1 release or research execution. C02 KEEP revision 4/v35. Sole next action is independent Director C01/S04 review of D312. [Single selection record](../evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md) · [Closeout](../evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md).
+
+## D312 Director acceptance and D313 authority
+
+The Director accepts the exact symbolic scope of D312 and preserves sixteen scheduled originals and both menus as UNVISITED / NOT RELEASED. D313 alone is Owner-authorized after separate verified publication of the acceptance. C02 KEEP. [Acceptance](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md).

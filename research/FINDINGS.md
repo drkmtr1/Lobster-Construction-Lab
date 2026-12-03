@@ -5311,7 +5311,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D312 phase balance and exact nonlocal reconstruction
 
-**Independently reviewed, pending Director disposition.** Every finite tree of order at least two admits a nonleaf-saturating matching with even unmatched-leaf counts in both phases at even order and phase-zero odd count at odd order. A finite-state selector recovers named edges in linear time from fixed child lists. For lobsters the genuine matched backbone is a caterpillar. The half-order quotient is a smaller lobster, with an exact caterpillar attachment capacity criterion separate from the singleton label pin. Nonlocal free mates and two-lane allocation give exact conditional consumers. The unit-arm hub construction has these interfaces exactly in residues 1 and 2 modulo 3. Its excluded residue is independently ordinarily graceful. The scheduled sixteen Discovery cases remain unvisited. [Proof](../evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Independent review](../evidence/validation/D312_PHASE_BALANCED_MATCHING/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** Every finite tree of order at least two admits a nonleaf-saturating matching with even unmatched-leaf counts in both phases at even order and phase-zero odd count at odd order. A finite-state selector recovers named edges in linear time from fixed child lists. For lobsters the genuine matched backbone is a caterpillar. The half-order quotient is a smaller lobster, with an exact caterpillar attachment capacity criterion separate from the singleton label pin. Nonlocal free mates and two-lane allocation give exact conditional consumers. The unit-arm hub construction has these interfaces exactly in residues 1 and 2 modulo 3. Its excluded residue is independently ordinarily graceful. The scheduled sixteen Discovery cases remain unvisited. [Proof](../evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Independent review](../evidence/validation/D312_PHASE_BALANCED_MATCHING/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5319,7 +5319,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D312-PHASE-BALANCED-TWO-LANE",
   "investigations":["D312"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Universal phase balance and exact nonlocal two-lane reconstruction",
   "aliases":["core saturation","matched caterpillar backbone","nonlocal free-mate","joint parity lanes"],
   "mechanism":"Select actual matched edges with a parity-mask recurrence, then use a graceful quotient or an injective projected group placement with exact host-color lane resources.",
@@ -5333,7 +5333,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":[],
   "compatibility":[],
   "primary":["evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md","evidence/validation/D312_PHASE_BALANCED_MATCHING/INTERPRETATION.md"],
-  "disposition":["research/FINDINGS.md::## D312 phase balance and exact nonlocal reconstruction","evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D312 phase balance and exact nonlocal reconstruction","evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md","evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md","handoffs/CODEX-20261202-d312-phase-balanced-matching.md"],
   "supersedes":[]
 }

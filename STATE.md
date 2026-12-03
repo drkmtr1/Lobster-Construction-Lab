@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D312 closed at symbolic Development. The universal phase-balanced selector, caterpillar matched backbone, half-order lobster quotient and exact lane consumers passed independent proof review. The all-matching arbitrary-index hub exclusion settles universality of the declared numerical architecture. Director disposition is pending. All sixteen Discovery cases remain unvisited. [Proof](evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Closeout](evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d312-phase-balanced-matching.md).
+**Current disposition:** D312 is Director-accepted at exact symbolic scope. Its all-matching hub exclusion concerns the common-index architecture. All sixteen scheduled cases and both menus remain unvisited. D313 alone is Owner-authorized after verification of the separate D312 acceptance publication. [Proof](evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Closeout](evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d312-phase-balanced-matching.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** [D311 acceptance](evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md). Reviewed global projected release, endpoint defect and scoped terminal renewal. All 72 provisional operands completed. Of 36 prior local failures, 21 lift globally and 15 retain joint failures despite admissible core geometry. Twelve globally liftable cases need interior gaps. Two scoped repairs consumed, with one exact pre-computation invalidation rerun and no replay of earlier audited successes. D310 acceptance was published first at 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef. [Proof](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Closeout](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d311-global-release.md).
+- **Latest Director acceptance:** D312 symbolic scope. [Director acceptance](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** [D311 acceptance](evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md). Reviewed global projected release, endpoint defect and scoped terminal renewal. All 72 provisional operands completed. Of 36 prior local failures, 21 lift globally and 15 retain joint failures despite admissible core geometry. Twelve globally liftable cases need interior gaps. Two scoped repairs consumed, with one exact pre-computation invalidation rerun and no replay of earlier audited successes. D310 acceptance was published first at 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef. [Proof](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Closeout](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d311-global-release.md).
 
 - **Earlier Director acceptance:** [D310 acceptance](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md). Reviewed strict core-edge contraction and exact conditional split. Thirty-six actual edges give both a positive and a complete local failure in Discovery, with 19 contrasts and two C4-2 INCOMPLETE streams. Results remain provisional. Separate D309 acceptance 2587154287c81bf55a3f11a260e8dd7f8b9eb453 was published and verified first. [D310 proofs](evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Closeout](evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d310-core-edge-split.md).
 
@@ -39,4 +41,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D312.**
+**After verifying the separate D312 acceptance publication, execute only the Owner-authorized D313 packet.**
