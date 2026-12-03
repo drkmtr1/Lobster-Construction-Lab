@@ -5743,7 +5743,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D324 signed-gap reconstruction and minimum-width scope
 
-**Independently reviewed symbolic Development, pending Director C01/S04.** The exact D323 gap equations have coefficients in \(-1,0,1\). Between consecutive feasible widths of a shared named signature, every supplied placement has a signed move of bounded norm independent of width. A named cofinite signature has no binary unit descent. The exact minimum-width column cases and a structural extreme-host transfer supply compatibility on already established ordinary domains, including D309's sufficient magnitude domain. Universal selection and the ordinary residual remain open. [Proof and obstruction](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md) · [Selector](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md) · [Review](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** The exact D323 gap equations have coefficients in \(-1,0,1\). Between consecutive feasible widths of a shared named signature, every supplied placement has a signed move of bounded norm independent of width. A named cofinite signature has no binary unit descent. The exact minimum-width column cases and a structural extreme-host transfer supply compatibility on already established ordinary domains, including D309's sufficient magnitude domain. Universal selection and the ordinary residual remain open. [Proof and obstruction](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md) · [Selector](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md) · [Review](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5753,7 +5753,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D324"
   ],
   "kind": "reconstruction",
-  "status": "pending",
+  "status": "accepted",
   "title": "Width-independent signed-gap reconstruction for shared signatures",
   "aliases": [
     "signed gap move",
@@ -5782,7 +5782,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D324 signed-gap reconstruction and minimum-width scope",
     "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md"
+    "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md",
+    "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md",

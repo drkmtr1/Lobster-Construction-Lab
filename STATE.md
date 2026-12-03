@@ -2,15 +2,15 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D324 completed its reviewed symbolic Development and is pending independent Director C01/S04 review. D323 remains Director-accepted at exact symbolic scope. All twelve D323 numerical levels and D322 J1/J2/J3 remain PROVISIONAL. [D324 closeout](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md) · [D324 handoff](handoffs/CODEX-20261203-d324-signed-gaps.md) · [D323 acceptance](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md).
+**Current disposition:** D324 is Director-accepted at exact symbolic scope. The Owner forwarded D325 alone under revision 8/v39, subject to verified separate publication and its conditional gates. D323 and D322 numerical levels remain PROVISIONAL. [D324 acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md) · [D324 closeout](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D323, recorded in the checkpoint introducing [the exact acceptance](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md). Scientific closeout is `8736107680c3a78a15d6c2cc6bc2390b214a9834`. Its [original packet](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/ORIGINAL_PACKET.md) and [express prospective revision 7 reconciliation](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/GOVERNANCE_RECONCILIATION.md) remain exact.
+- **Latest Director acceptance:** D324 at `4c698265f02b0c14ba1def41bc0f580e82c096aa`, recorded in the checkpoint introducing [the exact acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md). The [separate D323 acceptance](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md) retains its exact scope.
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Their readable headers identify the operative versions. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D324 stopped after one symbolic Development pass and independent challenge. No scientific computation or successor authority. D323's previous terminal tranche and bounded pre-science repair remain historical. [D324 closeout](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).
+- **Terminal boundary:** D324 stopped after reviewed symbolic Development. D325 starts in Development after separate D324 acceptance readback. [D324 acceptance and D325 intake](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
 
 ## Exact mathematical state
 
@@ -34,4 +34,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Independent Director C01/S04 review of D324.** [D324 handoff](handoffs/CODEX-20261203-d324-signed-gaps.md).
+**Execute the Owner-forwarded D325 Development after verified separate D324 acceptance.** [Acceptance and intake](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).

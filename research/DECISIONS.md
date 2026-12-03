@@ -1950,3 +1950,7 @@ D323 is separately Director-accepted at its exact symbolic scope. All twelve num
 ## D324 bounded symbolic closeout and STOP
 
 After separate D323 acceptance and verified publication, the Owner-forwarded D324 completed its one symbolic Development pass and independent challenge. The signed-gap bound resolves fixed-placement dependence within shared signatures. The cofinite obstruction and independent minimum-width supply pass define the exact reached scope and leave general compatible selection open. No computational or additional stage was selected. [Single decision](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/DECISION.md) · [Review](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).
+
+## D324 Director acceptance and bounded D325 intake
+
+D324’s stated symbolic claims are separately Director-accepted. The Owner-forwarded D325 packet may start only after this acceptance is published and directly verified. Universal selection and the previously accepted ordinary domains retain their exact scopes. [Acceptance and intake](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
