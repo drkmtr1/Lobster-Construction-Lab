@@ -1,0 +1,39 @@
+{
+  "mode": "read-only administrative consistency and exact-byte custody",
+  "checks": {
+    "research_index": "PASS",
+    "capability_catalog": "PASS",
+    "git_diff_check": "PASS",
+    "source_identity": "PASS",
+    "local_links_and_anchors": "PASS",
+    "checked_local_links": 64
+  },
+  "frozen_exact_worktree_paths": [
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md",
+    "AGENTS.md",
+    "docs/RESEARCH_EXECUTION.md",
+    "lcl/verify.py"
+  ],
+  "navigation": [
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1358991,
+      "sha256": "d4ff916df5e212e7ba7ca7687f23d1cd41cdb4e2e76b800c75f134803951b438",
+      "git_blob": "a64eea511a532296a34626c78d958918d7eb4369"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 529178,
+      "sha256": "21821826086298fcf8059d635d77b79a311ead6a4d708cc9f07adf3dfbf7e913",
+      "git_blob": "0286e9f28f8c1f991ad5e91eff609282da761bee"
+    }
+  ],
+  "context_protocol": {
+    "git_blob": "f157d077dea1efef074308a4daeae757ab23784b",
+    "git_bytes": 6333,
+    "working_bytes": 6368,
+    "checkout_difference": "35 CRLF lines only, contract read and bound to exact unchanged GitHub bytes"
+  },
+  "worktree_scope": "verified against separate D325 acceptance and v40 release; no scientific execution"
+}

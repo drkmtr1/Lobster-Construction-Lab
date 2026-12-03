@@ -2,7 +2,7 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D325 is Director-accepted at exact symbolic scope. Its 100 positives and two primary-only nonfindings remain PROVISIONAL. The narrow Track B completion correction passed separate review. The Owner-forwarded bounded symbolic D326 is next under verified governing versions. [D325 acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+**Current disposition:** D326 completed its bounded symbolic Development and independent mathematical challenge. D326 is pending independent Director C01/S04 review. D325 remains Director-accepted at exact symbolic scope, with all its numerical outcomes PROVISIONAL. [D326 closeout](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md) · [D325 acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -10,7 +10,7 @@
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). External application of v40 is unverified. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D325 is closed. The separate mirror correction was released without scientific acceptance or authority change. [Owner-forwarded sequence](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+- **Terminal boundary:** D326 stopped after one symbolic pass and separate proof challenge. There was no scientific computation, successor or extra stage. [Handoff](handoffs/CODEX-20261203-d326-resource-chains.md).
 
 ## Exact mathematical state
 
@@ -24,6 +24,8 @@ D324 provides bounded signed reconstruction from any supplied placement of a sha
 
 D325 provides exact bounded separator routing and a nested maximum-retention constraint. D297 supplies width-one ownership at unrestricted label width, with arbitrary compact selection still open. The single scientific tranche produced 100 provisional host positives and two primary-only G1 F1 nonfindings. Repair 1 corrected evidence capture with 110 occurrence-level supplements from sealed reversals. No scientific rerun or coverage expansion. [Proofs](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md) · [Scoped interpretation](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INTERPRETATION.md).
 
+D326 has a reviewed exact short-branch resource-chain and separator-capacity proof, a separated-span obstruction and an independent direct-reserve construction under a stated threshold. The compact continuation and exact branch resource selector over the ordinary residual are still open. [Symbolic proof](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md) · [Independent review](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md).
+
 ## Protected references and custody
 
 Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`; read-only MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. Preserve the known malformed local Codex capture ref; it can obstruct automatic repacking. [Provenance](references/PROVENANCE.json).
@@ -36,4 +38,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Execute the separately Owner-forwarded D326 symbolic Development after verifying the governing checkpoint.** [Authority](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D326.** [Closeout](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md).

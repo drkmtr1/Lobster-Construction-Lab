@@ -1,0 +1,10 @@
+# D326 independent mathematical challenge
+
+**PASS for the exact symbolic scope below, with Director disposition pending.** Separate read-only reviewer `d326_math` independently checked the proof and all actual named controls at SHA-256 `cc16aba8abed15741b8112b82a30b020860154a62b4c0112bf8a2dc6571ebdd9` and `50ea6bd64b39a8bb978561ff733a2e99ded2edcbc2c70b7ebca581f933b05e4d`, respectively.
+
+- Verified the chain/cycle classification, the correct direction of both ownership flows and the equality of their counts with the path count, the high-source bound, local converse and excluded resources. Distinguished partial resource discrepancies from actual globally defined owners.
+- Verified the exact boundary-hit correction, span holes inequality, exponential separated-span recurrence and strengthening at the last span. Checked the adaptive-root quantifier and the explicit bounded-width compact positive family with enough actual direct leaves. The obstruction is to the architecture, with no ordinary negative.
+- Verified exact joint branch/continuation balance with the vertex partition, actual endpoint constraints, the center ordering and literal reserve-relative construction with arbitrary quotas and an independently consistent continuation. Checked each named control, empty/direct boundary, and mixed-branch allocation adverse case.
+- Checked the actual D325, D297, D321, D287 and D290 dependencies and the retained D214/D215 and pinned R226/R232 scopes. Confirmed that the proofs give neither universal compact supply nor an accepted ordinary domain expansion.
+
+The reviewer flagged malformed TeX delimiters in the explicit compact-width corollary and requested that the unit multiplicity consequence of the vertex partition be stated directly. The integrator corrected those text issues, and the reviewer separately checked the final hashes and disposition. The reviewer made no writes, ran no scientific computation and did not mutate Git. [Proof](PROOFS.md) · [Named controls](CONTROLS.md).

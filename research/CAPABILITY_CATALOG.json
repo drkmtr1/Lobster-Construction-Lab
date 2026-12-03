@@ -9024,6 +9024,59 @@
       "title": "Separator ownership routing and compactness bounds",
       "topology": "Arbitrary actual rooted trees. The displacement obstruction concerns actual pendant hosts of paths."
     },
+    "K-D326-RESOURCE-CHAIN-SUPPLY": {
+      "aliases": [
+        "separator capacity",
+        "arithmetic resource chains",
+        "separated spans"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D325-SEPARATOR-OWNERSHIP",
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D326 resource chains and reserve-relative separator supply",
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5826",
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md"
+      ],
+      "domain": "Exact local/joint resource characterization and independent reserve-relative construction with arbitrary short-branch terminal quotas and independently consistent continuation.",
+      "exclusion": "Universal compact supply remains open. Disjoint spans fail on an ordinarily supplied family even with adaptive roots. No accepted expansion of ordinary coverage.",
+      "id": "K-D326-RESOURCE-CHAIN-SUPPLY",
+      "input": "Actual rooted original and a separately root-consistent continuation. For the independent construction the actual direct reserve must meet its explicit threshold.",
+      "investigations": [
+        "D326"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Partition short-branch resources into closed complementary cycles or open paths, enforce exact endpoint balance, and independently pack reflected terminal intervals under the stated reserve.",
+      "navigation": [
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md",
+        "handoffs/CODEX-20261203-d326-resource-chains.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md",
+        "handoffs/CODEX-20261203-d326-resource-chains.md"
+      ],
+      "origin": "research/FINDINGS.md:5830",
+      "output": "Named complete root-zero labeling under the stated reserve, and a lower bound for bounded-width disjoint-span architectures.",
+      "ports": "Actual root and continuation incidence, actual short centers and terminal hosts, actual direct leaves and their common complement.",
+      "primary": [
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md"
+      ],
+      "resources": "Disjoint literal vertex-label partition and exact positive differences. Global discrepancy uses actual arithmetic endpoints.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Exact short-branch resource chains and direct-reserve supply",
+      "topology": "Actual rooted named trees split into one retained continuation and arbitrary many short branches at zero, as at a lobster's witnessing spine endpoint."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -10406,9 +10459,25 @@
       "sha256_lf": "d97b224bae619b412e7f64ff5e60c9c34f3f4cce62fe02200eec3dfd58e89954",
       "utf8_lf_bytes": 12427
     },
+    "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md": {
+      "sha256_lf": "7a9f37f3bb8688446c3221ed1790035d3a587b93db6131fcc64b7c65c0072fa0",
+      "utf8_lf_bytes": 2827
+    },
     "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md": {
       "sha256_lf": "301c29362b56f1a049aa6fd0beff27870287bb065f2829cd37d4783fc24e5f77",
       "utf8_lf_bytes": 3138
+    },
+    "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md": {
+      "sha256_lf": "eab90026b4a64975964ec4e56093d046f46326d533ec08e3d96661f18566648f",
+      "utf8_lf_bytes": 9152
+    },
+    "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "1cb1eeb4e87e8c21de3f66764d25859c13e1e4791062495908625f57e5eb16ee",
+      "utf8_lf_bytes": 2006
+    },
+    "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md": {
+      "sha256_lf": "cc16aba8abed15741b8112b82a30b020860154a62b4c0112bf8a2dc6571ebdd9",
+      "utf8_lf_bytes": 19140
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10685,6 +10754,10 @@
     "handoffs/CODEX-20261203-d325-separator-ownership.md": {
       "sha256_lf": "ffba2fc85676a17cdbbabee660bf918000bcd40a6640b6b8357c3b3875ecf48e",
       "utf8_lf_bytes": 2222
+    },
+    "handoffs/CODEX-20261203-d326-resource-chains.md": {
+      "sha256_lf": "7e87842d741850e07d835281fa0a204430bffa5e0b40491bffea39d7d1bf2b00",
+      "utf8_lf_bytes": 2346
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -11047,16 +11120,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "100dddb484e1e47396e75fda8172389a0b46b6519899f135caf64708f5947c1d",
-      "utf8_lf_bytes": 419404
+      "sha256_lf": "8c0e5d9bb1c49d437dd2361897c34f804e5b4718b5f12053e5c5b14b9c775914",
+      "utf8_lf_bytes": 420187
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "5a6537a74c246121f80e9958e943df112bef34ec9b3a9877799d756900dd24c9",
-      "utf8_lf_bytes": 222476
+      "sha256_lf": "0738878c68884f1afb042108aed5074a25535ea9565a021ec5705c06216609b9",
+      "utf8_lf_bytes": 223387
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "a3ec3645769c39fe2ea030e8e77759b07541ef73ba023191fd8274950b7f6f0d",
-      "utf8_lf_bytes": 604551
+      "sha256_lf": "d4528252159f3cb19d70fc9fb876c06f4b9d9e8011223e61a968dd778671f0c5",
+      "utf8_lf_bytes": 607767
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -11127,8 +11200,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "4df88f05e53396ca26caa160505c550557eecfd12ee4a0c50833a79d75342bc7",
-      "utf8_lf_bytes": 251939
+      "sha256_lf": "34d0d69cf2f071d74bf7981e6545273b1c736e96e2816b2710c808485f18e265",
+      "utf8_lf_bytes": 252750
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

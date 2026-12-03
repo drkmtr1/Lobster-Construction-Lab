@@ -5822,3 +5822,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D326 resource chains and reserve-relative separator supply
+
+**Independently reviewed, Director disposition pending.** Short branches split into exact complementary cycles, midpoint loops and open arithmetic resource paths, with exact branch-cut exchange counts. Separator capacity yields an exponential bound for disjoint spans at fixed width, allowing holes and adaptive roots. The joint endpoint equation plus the named label partition characterizes exact reconstruction. An independently consistent continuation and a sufficient actual direct-leaf reserve yield a complete construction for arbitrary short-branch terminal quotas. The selected compact selector remains open throughout the ordinary residual. [Proof](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md) · [Controls](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CONTROLS.md) · [Independent scope](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D326-RESOURCE-CHAIN-SUPPLY",
+  "investigations": ["D326"],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Exact short-branch resource chains and direct-reserve supply",
+  "aliases": ["separator capacity", "arithmetic resource chains", "separated spans"],
+  "mechanism": "Partition short-branch resources into closed complementary cycles or open paths, enforce exact endpoint balance, and independently pack reflected terminal intervals under the stated reserve.",
+  "input": "Actual rooted original and a separately root-consistent continuation. For the independent construction the actual direct reserve must meet its explicit threshold.",
+  "topology": "Actual rooted named trees split into one retained continuation and arbitrary many short branches at zero, as at a lobster's witnessing spine endpoint.",
+  "domain": "Exact local/joint resource characterization and independent reserve-relative construction with arbitrary short-branch terminal quotas and independently consistent continuation.",
+  "ports": "Actual root and continuation incidence, actual short centers and terminal hosts, actual direct leaves and their common complement.",
+  "resources": "Disjoint literal vertex-label partition and exact positive differences. Global discrepancy uses actual arithmetic endpoints.",
+  "output": "Named complete root-zero labeling under the stated reserve, and a lower bound for bounded-width disjoint-span architectures.",
+  "exclusion": "Universal compact supply remains open. Disjoint spans fail on an ordinarily supplied family even with adaptive roots. No accepted expansion of ordinary coverage.",
+  "dependencies": ["K-D325-SEPARATOR-OWNERSHIP", "K-D297-ROOT-CONSISTENT-PARITY-BASES"],
+  "compatibility": [],
+  "primary": ["evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md"],
+  "disposition": ["research/FINDINGS.md::## D326 resource chains and reserve-relative separator supply", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md"],
+  "navigation": ["evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md", "handoffs/CODEX-20261203-d326-resource-chains.md"],
+  "supersedes": []
+}
+```
