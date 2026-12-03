@@ -8856,6 +8856,58 @@
       "title": "One-defect terminal promotion and exact quota support",
       "topology": "An actual terminal of a nonleaf core, its actual donor and fixed other-host demands."
     },
+    "K-D323-LEAF-AUGMENTATION-SIGNATURES": {
+      "aliases": [
+        "one-host augmentation",
+        "unit decrement",
+        "reverse leaf reconstruction"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "disposition": [
+        "research/FINDINGS.md::## D323 global leaf-augmentation signatures and unit descent",
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md",
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INDEPENDENT_REVIEW.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5703",
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md",
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INDEPENDENT_REVIEW.md"
+      ],
+      "domain": "Exact signature characterization for all fixed retained rooted trees. Independent effective tail and explicitly proved sufficient unit-step domains.",
+      "exclusion": "Compatible downward selection at all levels remains open. Diagnostic membership absences are primary-only provisional.",
+      "id": "K-D323-LEAF-AUGMENTATION-SIGNATURES",
+      "input": "Actual named tree, designated augmented root, literal leaf pool and order; supplied coordinates for the exact unit-step consumer.",
+      "investigations": [
+        "D323"
+      ],
+      "kind": "reconstruction",
+      "mechanism": "Pair occupancy and named retained weight ownership yield exact signature constraints and zero-one decrement equations.",
+      "navigation": [
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md",
+        "handoffs/CODEX-20261202-d323-leaf-augmentation.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md",
+        "handoffs/CODEX-20261202-d323-leaf-augmentation.md"
+      ],
+      "origin": "research/FINDINGS.md:5707",
+      "output": "Exact named signature and realization, and any unit decrement that satisfies the declared interface.",
+      "ports": "Actual root, all retained names and incidences, named high-coordinate weight owners, original root leaf pool.",
+      "primary": [
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md",
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/SOURCE_LIMITS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md",
+        "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/SOURCE_LIMITS.md"
+      ],
+      "resources": "Full original vertex alphabet and both exact edge inventories across adjacent augmentation widths.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Global leaf-augmentation signatures and reverse reconstruction",
+      "topology": "Fixed retained rooted tree with distinct leaves attached only to its actual root."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -10170,9 +10222,29 @@
       "sha256_lf": "20e7837a5b42616b88a34fd0a667be8247fef19fa52732ec8c14640687071a90",
       "utf8_lf_bytes": 5023
     },
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md": {
+      "sha256_lf": "b888922493f17e9fe88614227472b9b0ccf04938692ef7ac2512560a5f2e0b40",
+      "utf8_lf_bytes": 2712
+    },
     "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md": {
       "sha256_lf": "8361e6be3fe5b67c22cbfc5c72daadde3da1222c32578205ada28000c9d87a75",
       "utf8_lf_bytes": 3924
+    },
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md": {
+      "sha256_lf": "e8472ed8fa6320565f9e8bb733c34d67487e2043939700cd346dc22ac19d5bc8",
+      "utf8_lf_bytes": 5742
+    },
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "8aca30333c30e53702918dc552530ce98d244f3f91f637b313b76eee8e709c79",
+      "utf8_lf_bytes": 2392
+    },
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md": {
+      "sha256_lf": "b6276fc121afa412986b15d6a9b208d29e34dbffeaa4f504c687c30f8575eae7",
+      "utf8_lf_bytes": 13182
+    },
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/SOURCE_LIMITS.md": {
+      "sha256_lf": "a49dd6fd468f678cc61e6ef3505fd23c0a98b445a4d9f6ad067740065a132880",
+      "utf8_lf_bytes": 2957
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10437,6 +10509,10 @@
     "handoffs/CODEX-20261202-d322-adaptive-promotion.md": {
       "sha256_lf": "4c661a86aa3263893ccc6b998fe50fb1f8bccf563cab433be2ca3b4e480fc720",
       "utf8_lf_bytes": 1726
+    },
+    "handoffs/CODEX-20261202-d323-leaf-augmentation.md": {
+      "sha256_lf": "bdd68edab8a86ea906251b0bb328da9f4d003eb2f604256a70a66bb0f0f4e9f8",
+      "utf8_lf_bytes": 2415
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -10799,16 +10875,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "6dbf6fa666795c8aac033c120902077c8ebf70fd152cc862f6d0ee68616997b0",
-      "utf8_lf_bytes": 414715
+      "sha256_lf": "3a25cf8d8bf69fa4e86fee47f4cf4cb1677b7074b32b8569d4f5a58b86522618",
+      "utf8_lf_bytes": 416402
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "cc26c2a0c7f79184fa443274bebe18f88b5d736d7019699b70a91b0cc9986ea8",
-      "utf8_lf_bytes": 219734
+      "sha256_lf": "110ecdb6c5b79c601ecd1ca43f305291d2901a31721845c6d69476693e6869f9",
+      "utf8_lf_bytes": 220679
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "60fc673a54c57100b241afe35ed11cbbc0d9339dfc72f2efcb2a69f9a2424b25",
-      "utf8_lf_bytes": 595008
+      "sha256_lf": "4971ce09b810884e553eca229b97128b225f8a055a013540dd0e469227dd8fca",
+      "utf8_lf_bytes": 598009
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -10879,8 +10955,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "cd3724a6f1469ef1526a9f6fa891078116c59f6072697345911d725798b81d6b",
-      "utf8_lf_bytes": 248998
+      "sha256_lf": "c12272ede1aea827986b706ac8c4f2f0f326c5121746ed59ccafb5ec9277490d",
+      "utf8_lf_bytes": 249863
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

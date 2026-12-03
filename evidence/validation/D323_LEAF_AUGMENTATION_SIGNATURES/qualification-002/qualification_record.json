@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "record_id": "LCL-D323-qualification-002",
+  "component": "Global one-host augmentation signatures and exact unit-step traversal",
+  "mode": "Discovery",
+  "scope": "Exact K1/K2/K3 with four named augmentations each and original gates and limits",
+  "environment": "Windows Python 3.13.17, -I -S -B, exact 55 source and 99 runtime bindings",
+  "identity": "Qualification-002 after separately reviewed minimal Repair 1; carried applicable fixed-001 controls and native D322 custodial behavior retained",
+  "executed_controls": "17 initial groups and two native adverses; two affected Repair 1 controls and fresh stale plus unsealed interruption",
+  "observed_limits": "512 MiB per worker, 1 GiB encompassing Job, one controller and one serial worker; actual combined native drain/CPU and distinct sampled/soft rails",
+  "exclusions": "H03, scientific promotion and Certification deferred; no historical traversal replay",
+  "invalidation_conditions": "Changed exact source, protocol application, graph/config/runtime, verifier or a gate/custody defect requires independent affected scope review",
+  "reviewers": [
+    {
+      "role": "mathematical-scope",
+      "identity": "d323_math",
+      "evidence_ref": "math_review"
+    },
+    {
+      "role": "implementation-readiness",
+      "identity": "d323_ready",
+      "evidence_ref": "implementation_review"
+    }
+  ],
+  "references": {
+    "source": {
+      "path": "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/qualification-002/FREEZE.json",
+      "sha256": "9e94feceaa875a92ff509787cdeedd1e2f9cc902936c0d002f52596144968ef4"
+    },
+    "execution": {
+      "path": "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/qualification-002/QUALIFIED.json",
+      "sha256": "ab9e2aa63a54dff3955bc53d412b0bac80c4614a50f15fc2aa731f973c63bb0f"
+    },
+    "math_review": {
+      "path": "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/ADMISSION_REVIEWS.md",
+      "sha256": "6ad5d33170d0ca997b7123080f89227faea80399e54448337a4a7791c3826243"
+    },
+    "implementation_review": {
+      "path": "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/ADMISSION_REVIEWS.md",
+      "sha256": "6ad5d33170d0ca997b7123080f89227faea80399e54448337a4a7791c3826243"
+    }
+  }
+}

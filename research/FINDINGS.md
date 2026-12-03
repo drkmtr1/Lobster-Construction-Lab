@@ -5699,3 +5699,43 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D323 global leaf-augmentation signatures and unit descent
+
+**Pending independent Director C01/S04 at exact reviewed scope.** At one actual augmented root the global unused-label preimage criterion gives a complete finite signature menu for each fixed retained named tree. Unit decrement at a supplied placement has exact zero-one equations. There is an effective fixed-retained-tree tail with independent zero-mask renewal, as well as scoped clipping and caterpillar supply. General compatible reverse reconstruction remains open. All twelve admitted levels completed and remain provisional. Every one of the 554 observed shared signatures has a checked unit witness, with 972 checked signature representatives. [Proofs](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md) · [Interpretation](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INTERPRETATION.md) · [Closeout](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D323-LEAF-AUGMENTATION-SIGNATURES",
+  "investigations": ["D323"],
+  "title": "Global leaf-augmentation signatures and reverse reconstruction",
+  "aliases": ["one-host augmentation", "unit decrement", "reverse leaf reconstruction"],
+  "kind": "reconstruction",
+  "status": "pending",
+  "mechanism": "Pair occupancy and named retained weight ownership yield exact signature constraints and zero-one decrement equations.",
+  "input": "Actual named tree, designated augmented root, literal leaf pool and order; supplied coordinates for the exact unit-step consumer.",
+  "topology": "Fixed retained rooted tree with distinct leaves attached only to its actual root.",
+  "domain": "Exact signature characterization for all fixed retained rooted trees. Independent effective tail and explicitly proved sufficient unit-step domains.",
+  "ports": "Actual root, all retained names and incidences, named high-coordinate weight owners, original root leaf pool.",
+  "resources": "Full original vertex alphabet and both exact edge inventories across adjacent augmentation widths.",
+  "output": "Exact named signature and realization, and any unit decrement that satisfies the declared interface.",
+  "exclusion": "Compatible downward selection at all levels remains open. Diagnostic membership absences are primary-only provisional.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md",
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/SOURCE_LIMITS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D323 global leaf-augmentation signatures and unit descent",
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md",
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/INDEPENDENT_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md",
+    "handoffs/CODEX-20261202-d323-leaf-augmentation.md"
+  ],
+  "supersedes": []
+}
+```

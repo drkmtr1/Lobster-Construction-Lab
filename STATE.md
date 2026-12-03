@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** The Director accepts D322 at its exact symbolic scope. J1/J2/J3 retain their provisional dispositions. D323 is held at intake because its specified revision 6/v37, worksheet revision 6 and execution protocol revision 4 differ from the operative repository release. [D322 acceptance and intake reconciliation](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
+**Current disposition:** D323 completed its reviewed symbolic work and one D.1-admitted Discovery tranche under the explicit prospective revision 7/v38 reconciliation. Its twelve levels remain PROVISIONAL and D323 is pending independent Director C01/S04 review. The earlier D322 acceptance and its J1/J2/J3 provisional dispositions remain exact. [D323 closeout](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md) · [D323 handoff](handoffs/CODEX-20261202-d323-leaf-augmentation.md) · [D322 separate acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -55,10 +55,12 @@ D304's reviewed folded-column proof requires an independent compatible named bas
 
 D305's Director-accepted physical-pair theorem supplies a first base and zero-anchor seam on eligible supports, with explicit F(s) for full-positive arbitrary cores. J/K/L/M remain PROVISIONAL. Their affine scale transfer is conditional, and sparse quotas and arbitrary noneligible support remain unresolved. [Proofs](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/PROOFS.md) · [Closeout](evidence/validation/D305_CONSISTENT_BAND_SUPPLY/CLOSEOUT.md).
 
+D323 establishes exact augmentation signatures, an effective fixed-retained-tree tail, and scoped unit descent. General downward compatibility and MT-07 coupled with MT-03/04 remain open throughout the exact ordinary residual. D309 and the accepted supplier union retain their scopes. [D323 proofs](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md).
+
 ## Retrieval and historical custody
 
 Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](docs/RESEARCH_SELECTION.md) for navigation. Actual [findings](research/FINDINGS.md), [failures](research/FAILED_HYPOTHESES.md), [obligations](research/PROOF_OBLIGATIONS.md), [decisions](research/DECISIONS.md) and primary proofs own the precise scope. Routine `python -m lcl context` displays live state. Use [the archive crosswalk](evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md) and `python -m lcl context --full` for the byte-exact pre-compaction archives and full source view, respectively. The [pre-edit STATE snapshot](evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/STATE.md) is rooted at `STATE.md` in `b7cb86283a63aba5ea003837a47390532915615d`, preserving the displaced record and original link origin. [Context protocol](docs/CONTEXT_PROTOCOL.md).
 
 ## One next action
 
-**Director or Owner reconciliation of the governing revisions for D323 before research release.** [Intake scope](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D323.** [D323 handoff](handoffs/CODEX-20261202-d323-leaf-augmentation.md).

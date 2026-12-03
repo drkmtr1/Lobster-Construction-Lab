@@ -206,3 +206,7 @@ Use [STATE](../STATE.md) for the one live action, [FINDINGS](FINDINGS.md) for di
 - <a id="d303-anchored-core-spectrum-exchange-pending-director-review"></a>[D303 anchored core-spectrum exchange, pending Director review](../evidence/validation/LCL_ROADMAP_002/ROADMAP_AT_INTAKE.md#d303-anchored-core-spectrum-exchange-pending-director-review)
 
 </details>
+
+## D323 downward augmentation as an alternate complete MT-07 route
+
+**Pending independent Director review.** MT-03/04/07 gains a complete finite signature representation for each retained tree, exact unit transitions, independent fixed-tree tail supply, and a limit of robust fixed-source release. Universal compatible downward step or an exact replacement could combine with independent D297 supply to close the chosen route and establish MT-14. The downstream leverage remains prospective, the full ordinary residual and D309 standing magnitude reduction are unchanged, and MT-15 remains separate. All twelve diagnostic levels stay provisional. [Proofs](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/PROOFS.md) · [Decision](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/DECISION.md) · [Closeout](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/CLOSEOUT.md).
