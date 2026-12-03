@@ -1978,3 +1978,7 @@ D326 acceptance was published separately first. The fixed dihedral menu was reso
 ## D327 Director acceptance and D328 intake
 
 D327 is accepted at exact symbolic scope, with its 145 numerical dispositions still PROVISIONAL. Publish and verify separate acceptance before the Owner-forwarded symbolic D328. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+
+## D328 reviewed symbolic exit
+
+After separate verified D327 acceptance, the authorized symbolic derivation and one structural pass completed. The separate reviewer passed the exact frozen proof, controls and limited independent supplier. Stop for independent Director C01/S04 while compact continuation and joint open endpoint selection remain open. C02 KEEP revision 8/v40. [Single decision and complete-milestone comparison](../evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md) · [Review](../evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md).

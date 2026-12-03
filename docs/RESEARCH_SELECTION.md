@@ -80,3 +80,5 @@ D325 records the full-milestone and method-portfolio comparison once in its [dec
 D326 keeps the complete-milestone and method comparison in one [D326 decision](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md). Its [symbolic closeout](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md) has a separate [Director acceptance](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md) at exact symbolic scope.
 
 D327 records the complete-milestone and method comparison in the [single D327 decision](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/DECISION.md). [Preserved closeout](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md) · [Exact symbolic Director acceptance](../evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+
+D328 records the complete-milestone and methods comparison in the [single D328 decision](../evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md). Its [symbolic closeout](../evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) awaits independent Director C01/S04.

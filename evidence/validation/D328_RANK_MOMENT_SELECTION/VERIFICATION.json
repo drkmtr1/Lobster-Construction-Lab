@@ -1,0 +1,103 @@
+{
+  "mode": "read-only administrative and exact-byte custody",
+  "checks": {
+    "research_index": "PASS",
+    "capability_catalog": "PASS",
+    "git_diff_check": "PASS",
+    "protected_sources_and_refs": "PASS",
+    "historical_local_manifest_rehash": "PASS",
+    "local_links_and_anchors": "PASS",
+    "checked_local_links": 92
+  },
+  "reviewed_proof_sha256": {
+    "PROOFS.md": "c33ba2e4ebbda065f403b779f0f32b446dfd6b884eb182000c12250d93c88325",
+    "SUPPLY.md": "928386580bdbc572841cbe329c24a4e8a5f553dc0368ef5f2fa7471985d7d1f9",
+    "CONTROLS.md": "463108f8f8da75260549ec77fca63b7656a2e46e656624b715370dbf2a6c6e31"
+  },
+  "historical_local_manifest_rehash": {
+    "D327_ADAPTIVE_RANK_WEAVING": {
+      "files": 71,
+      "bytes": 531229
+    },
+    "D326_RESOURCE_CHAIN_SUPPLY": {
+      "files": 9,
+      "bytes": 49133
+    },
+    "D325_SEPARATOR_OWNERSHIP_TRANSPORT": {
+      "files": 95,
+      "bytes": 719106
+    }
+  },
+  "protected_files": {
+    "AGENTS.md": {
+      "git_blob": "d407a25b5d8dc04955242a8814c8257f5638816e",
+      "physical_bytes": 6235,
+      "committed_bytes": 6235,
+      "physical_match": true
+    },
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": {
+      "git_blob": "f46d41c5356f97b1398697e98f92f92efdd9f248",
+      "physical_bytes": 65439,
+      "committed_bytes": 65439,
+      "physical_match": true
+    },
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md": {
+      "git_blob": "fe8fd1c816a17fe985845312a2cc914776a8912b",
+      "physical_bytes": 7939,
+      "committed_bytes": 7939,
+      "physical_match": true
+    },
+    "docs/RESEARCH_EXECUTION.md": {
+      "git_blob": "f2116b3f8a1ae459c4aaf976646843cc0bf3c041",
+      "physical_bytes": 11328,
+      "committed_bytes": 11328,
+      "physical_match": true
+    },
+    "docs/CONTEXT_PROTOCOL.md": {
+      "git_blob": "f157d077dea1efef074308a4daeae757ab23784b",
+      "physical_bytes": 6368,
+      "committed_bytes": 6333,
+      "physical_match": false
+    },
+    "lcl/verify.py": {
+      "git_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+      "physical_bytes": 14075,
+      "committed_bytes": 14075,
+      "physical_match": true
+    },
+    "references/PROVENANCE.json": {
+      "git_blob": "891f8f60ac6982315ca8d822ae36b5586e6d244e",
+      "physical_bytes": 766,
+      "committed_bytes": 766,
+      "physical_match": true
+    },
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md": {
+      "git_blob": "4f326e180fdef7e6e828dc61518e4e9b415ce264",
+      "physical_bytes": 2502,
+      "committed_bytes": 2502,
+      "physical_match": true
+    }
+  },
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "preserved_malformed_capture_sha256": "9e1736c43d19118e6ce4302118af337109491ecc52757dfb949bad6a7940b0c2",
+  "upstream_main_pins_checked_at_intake": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "navigation": [
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1363266,
+      "sha256": "c2f806a5fcac60396a2bc2be8294814fdd2743fc57b06f90a782af1ee0ec2337",
+      "git_blob": "785ecf84da0b51326459d77a074bc8a98381aa57"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 538055,
+      "sha256": "74a3b8f5f98751a9e50f577ee34d740283f4c85b1ffe5adf27aa1a5b11fc2632",
+      "git_blob": "671f4ed1fbf14ad0bb43d3b7eba7d9a67b144a79"
+    }
+  ],
+  "continuity": "D327 separate acceptance directly read back before D328 research. The final commit is verified separately on live main."
+}

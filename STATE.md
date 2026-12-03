@@ -2,7 +2,7 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D327 is Director-accepted at exact symbolic scope. All D327 numerical outcomes remain PROVISIONAL. D328 alone is Owner-forwarded after verified separate acceptance publication. [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+**Current disposition:** D328 completed its bounded symbolic Development and passed separate mathematical review. D328 awaits independent Director C01/S04. D327 remains separately Director-accepted at exact symbolic scope, with all 145 numerical dispositions PROVISIONAL. [D328 closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) · [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -10,7 +10,7 @@
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). The Director observed v40 in the supplied active Project instructions. The external settings interface was not inspected. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D327 is closed. D328 is a bounded symbolic pass with no numerical scientific stage. [Authority](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+- **Terminal boundary:** D328’s symbolic pass is closed. No numerical scientific stage was released. [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
 
 ## Exact mathematical state
 
@@ -28,6 +28,8 @@ D326 has a reviewed exact short-branch resource-chain and separator-capacity pro
 
 D327 gives reviewed exact adaptive rank weaving and interval membership. Its fixed dihedral path restriction fails at the proved scope. Four completed provisional comparisons retain 100 positive predicates and 45 primary-only nonfindings; universal independently compatible compact branch pools remain open. [Proof](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md) · [Scoped results](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INTERPRETATION.md).
 
+D328 gives exact rank-shuffle expectations, deterministic bracketing, scoped interpolation and an independent full-spectrum fill when a balanced actual prefix fits and the residual doubling capacity suffices. Its named controls separate congruence, exact moment and full spectrum. Universal compact continuation and compatible open endpoint selection remain open. No ordinary coverage expands. [Proofs](evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md) · [Supplier](evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md) · [Review](evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md).
+
 ## Protected references and custody
 
 Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`; read-only MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803` and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. Preserve the known malformed local Codex capture ref; it can obstruct automatic repacking. [Provenance](references/PROVENANCE.json).
@@ -40,4 +42,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Execute the Owner-forwarded D328 symbolic Development after verified separate D327 acceptance.** [Authority](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D328.** [Closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md).

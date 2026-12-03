@@ -5882,3 +5882,54 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D328 rank moments and closed unit-arm supply
+
+**Independent mathematical review passed. Director disposition pending.** Independent local orders give an exact expected difference moment and deterministic bracketing, with bounded swap error, a congruence and exact interpolation in the constant-step case. Named controls distinguish the congruence, exact moment and literal spectrum, and the homogeneous compact-order bouquet has the stated sharp moment obstruction. On a fitting independently balanced prefix, the residual doubling graph gives an exact closed unit-arm supplier with a sharper direct reserve in the pure unit case. Compact continuation and compatible open allocation remain unsupplied. [Proofs](../evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md) · [Exact supply domain](../evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md) · [Review](../evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D328-RANK-MOMENT-SELECTION",
+  "investigations": [
+    "D328"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Derandomized rank moments and exact closed unit-arm completion",
+  "aliases": [
+    "cross-branch shuffle",
+    "difference moment",
+    "doubling-pair capacity",
+    "closed unit arms"
+  ],
+  "mechanism": "Use conditional expectations and adjacent shuffles for the scalar moment. Match residual positive labels on doubling paths for exact closed unit-arm completion.",
+  "input": "Independently supplied local orders for the moment result. For the full-spectrum extension, an independently balanced named partial tree fitting the original alphabet, with only unit arms and direct leaves remaining.",
+  "topology": "Finite rooted trees for moment identities. Actual lobster branches and fixed balanced prefixes for the stated structural construction.",
+  "domain": "Exact integer moment bracketing with compact graceful local branches, interpolation under the precise constant-step premise, and exact closed completion under the residual capacity test.",
+  "ports": "Actual root and retained continuation, actual named central vertices and their physical terminal or direct leaves.",
+  "resources": "Full positive label and weight inventories. A closed unit arm consumes the identical pair x, 2x in both inventories.",
+  "output": "Exact moment constraints and a full ordinary witness when residual doubling capacity fills the actual unit arms and directs.",
+  "exclusion": "Gcd alone and the scalar moment are insufficient in general. Compact prefix availability and open-path selection are unsupplied. No new accepted ordinary coverage.",
+  "dependencies": [
+    "K-D327-ADAPTIVE-RANK-WEAVE",
+    "K-D326-RESOURCE-CHAIN-SUPPLY",
+    "K-D297-ROOT-CONSISTENT-PARITY-BASES"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md",
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D328 rank moments and closed unit-arm supply",
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md",
+    "handoffs/CODEX-20261203-d328-rank-moment-selection.md"
+  ],
+  "supersedes": []
+}
+```

@@ -1,0 +1,20 @@
+# D328 intake and authority
+
+Intake **2026-12-03T16:24:26Z**. The continuous four-hour limit includes reconciliation, review and publication and expires **2026-12-03T20:24:26Z**. One integrator owns authoritative writes. One separate read-only mathematical reviewer challenges the actual proofs, control arithmetic and structural supplier. The Owner forwarded one symbolic Development and structural pass. Scientific case, state, CPU, device and hybrid repair or rerun allowances are inapplicable to this packet. The full H04 rules continue to govern future hybrid packets.
+
+Local main, origin/main and live GitHub agreed at `9d5dd4d64bc538f200b87042640cee4afba58a6c`. The single local worktree was clean and the scoped process check found no competing writer. The original governing files were directly retrieved and reconciled against the checkout before issuing the acceptance. Baseline revision 8, Project v40, AGENTS revision 6, worksheet revision 8, execution protocol revision 6 and context protocol revision 5 apply. The v40 observation in the Director-supplied active Project text is historical custody. No external settings were changed. [Continuity](../../../docs/REPOSITORY_CONTINUITY.md) · [v40 release](../LCL_DIRECTOR_COMPLETION_V40/README.md).
+
+| Directly retrieved governing source | Git blob |
+|---|---|
+| [STATE.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/STATE.md) | `d0ee620cfa3d1850b8f6c018bebb0972465af9f5` |
+| [AGENTS.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/AGENTS.md) | `d407a25b5d8dc04955242a8814c8257f5638816e` |
+| [research/MASTER_THEOREM_ROADMAP.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/research/MASTER_THEOREM_ROADMAP.md) | `467f34565afefd640fbaf40464e59ea9795282b1` |
+| [docs/RESEARCH_SELECTION.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/docs/RESEARCH_SELECTION.md) | `99f71041dd0511d0111741ed6a46d97b646ba9ad` |
+| [docs/LCL_DIRECTOR_POLICY_BASELINE.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/docs/LCL_DIRECTOR_POLICY_BASELINE.md) | `f46d41c5356f97b1398697e98f92f92efdd9f248` |
+| [chatgpt_project/PROJECT_INSTRUCTIONS.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/chatgpt_project/PROJECT_INSTRUCTIONS.md) | `fe8fd1c816a17fe985845312a2cc914776a8912b` |
+| [docs/RESEARCH_EXECUTION.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/docs/RESEARCH_EXECUTION.md) | `f2116b3f8a1ae459c4aaf976646843cc0bf3c041` |
+| [docs/CONTEXT_PROTOCOL.md](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/9d5dd4d64bc538f200b87042640cee4afba58a6c/docs/CONTEXT_PROTOCOL.md) | `f157d077dea1efef074308a4daeae757ab23784b` |
+
+D327’s separate acceptance was published as `4c85c621ee2b7312dc1874d816724811b3a8d33f`, directly verified on GitHub via exact STATE and acceptance file identity before D328 Development. It is a child of the reviewed D327 closeout. Actual proofs, ledgers, handoff, historical D326 acceptance ancestry and manifested custody were reconciled. Local rehashing covered all 71 D327, nine D326 and 95 D325 artifacts. The protected checker, baseline tag and peel and both upstream pins were verified. The known malformed local capture ref was preserved. The Director’s independent retained-witness counts and executor observations are separately attributed in the acceptance. [D327 acceptance](D327_ACCEPTANCE.md) · [D327 handoff](../../../handoffs/CODEX-20261203-d327-adaptive-rank-weaving.md).
+
+Preserve all 100 D327 positives and 45 primary-only nonfindings as PROVISIONAL, all 102 D325 dispositions, the twelve D323 levels and D322 J1/J2/J3 as PROVISIONAL, and the fourteen D321 predicates as UNVISITED. The inherited ordinary supplier union and D309 reduction are unchanged. The sole exit from this executor packet is independent Director C01/S04 review. [Decision](DECISION.md).

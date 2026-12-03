@@ -9135,6 +9135,63 @@
       "title": "Adaptive literal rank weaves and independent branch reference orders",
       "topology": "Actual rooted trees; arbitrary short branches allow postorder. A rooted lobster has at most two longer parts."
     },
+    "K-D328-RANK-MOMENT-SELECTION": {
+      "aliases": [
+        "cross-branch shuffle",
+        "difference moment",
+        "doubling-pair capacity",
+        "closed unit arms"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D327-ADAPTIVE-RANK-WEAVE",
+        "K-D326-RESOURCE-CHAIN-SUPPLY",
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D328 rank moments and closed unit-arm supply",
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5886",
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md"
+      ],
+      "domain": "Exact integer moment bracketing with compact graceful local branches, interpolation under the precise constant-step premise, and exact closed completion under the residual capacity test.",
+      "exclusion": "Gcd alone and the scalar moment are insufficient in general. Compact prefix availability and open-path selection are unsupplied. No new accepted ordinary coverage.",
+      "id": "K-D328-RANK-MOMENT-SELECTION",
+      "input": "Independently supplied local orders for the moment result. For the full-spectrum extension, an independently balanced named partial tree fitting the original alphabet, with only unit arms and direct leaves remaining.",
+      "investigations": [
+        "D328"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Use conditional expectations and adjacent shuffles for the scalar moment. Match residual positive labels on doubling paths for exact closed unit-arm completion.",
+      "navigation": [
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md",
+        "handoffs/CODEX-20261203-d328-rank-moment-selection.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md",
+        "handoffs/CODEX-20261203-d328-rank-moment-selection.md"
+      ],
+      "origin": "research/FINDINGS.md:5890",
+      "output": "Exact moment constraints and a full ordinary witness when residual doubling capacity fills the actual unit arms and directs.",
+      "ports": "Actual root and retained continuation, actual named central vertices and their physical terminal or direct leaves.",
+      "primary": [
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md",
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md",
+        "evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md"
+      ],
+      "resources": "Full positive label and weight inventories. A closed unit arm consumes the identical pair x, 2x in both inventories.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Derandomized rank moments and exact closed unit-arm completion",
+      "topology": "Finite rooted trees for moment identities. Actual lobster branches and fixed balanced prefixes for the stated structural construction."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -10557,9 +10614,29 @@
       "sha256_lf": "dbef773164337b642beaa0232c1992020211b75950e859a1beeaf4f8d0bc82d1",
       "utf8_lf_bytes": 13107
     },
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md": {
+      "sha256_lf": "10f73b41e4ed5dc625bffe9d733b1286e66892eaa1828919a2ebe5e7e178bb86",
+      "utf8_lf_bytes": 2549
+    },
     "evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md": {
       "sha256_lf": "398f5162eacb653110a2a542e4194843057c601b1b8931f21d2f8ef53c1f9755",
       "utf8_lf_bytes": 2502
+    },
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md": {
+      "sha256_lf": "afa4e030f6066b0a83d5e1c210b93b54db7803587cfcd9728f4cf55f7b6ab17a",
+      "utf8_lf_bytes": 8721
+    },
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "f604c7e253b4e988f777afb3ed8bddf0fed9c17283f2b71c6cb48a2d7fece261",
+      "utf8_lf_bytes": 1948
+    },
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md": {
+      "sha256_lf": "c33ba2e4ebbda065f403b779f0f32b446dfd6b884eb182000c12250d93c88325",
+      "utf8_lf_bytes": 12495
+    },
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md": {
+      "sha256_lf": "928386580bdbc572841cbe329c24a4e8a5f553dc0368ef5f2fa7471985d7d1f9",
+      "utf8_lf_bytes": 10612
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10844,6 +10921,10 @@
     "handoffs/CODEX-20261203-d327-adaptive-rank-weaving.md": {
       "sha256_lf": "7ded5b68d8e5c35d31a8ca0bf28957c12862880dd55be67eb3c31c94fd92be48",
       "utf8_lf_bytes": 2047
+    },
+    "handoffs/CODEX-20261203-d328-rank-moment-selection.md": {
+      "sha256_lf": "c1727fa73e0016777ddf2090a72a317497724324eec701b02ab117bb076efa51",
+      "utf8_lf_bytes": 1659
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -11206,16 +11287,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "280f9612ebe1fcfb83d12d4814e45a2841e1b38c1e4f75b303bfbbff0565f3ec",
-      "utf8_lf_bytes": 421584
+      "sha256_lf": "fd170f4b4e613c6690d49565ed4d26d8d01bd647149f1132f71f32e9045bcb91",
+      "utf8_lf_bytes": 422239
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "80b05608323d135f01f9514bbcd917a439ea8937615586d929bacdd53a3221fc",
-      "utf8_lf_bytes": 224397
+      "sha256_lf": "7256c6ece09cc1bf6b5cdd7f4711dbe85caa02f4be1d9da9e8fa0eb9aeccfef3",
+      "utf8_lf_bytes": 225276
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "d91132c6c24fbaebab2fcdee39d4ecb1035c7ae5abb93f3d904041374f972133",
-      "utf8_lf_bytes": 610936
+      "sha256_lf": "fc56be58fe0030e43c47a3d061634685eeb3e311ec2511db8784507ac688eb49",
+      "utf8_lf_bytes": 614329
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -11286,8 +11367,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "fa4d9a0c80e859525cd3145124f0982fe57ab92ee44fb2478978e9008fc21c4e",
-      "utf8_lf_bytes": 253646
+      "sha256_lf": "48d2a4544bd3cb994c5a052c46b1b683c280843a5ea807b8709d592213d77d3e",
+      "utf8_lf_bytes": 254571
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
