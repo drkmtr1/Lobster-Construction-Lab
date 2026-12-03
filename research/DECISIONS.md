@@ -1982,3 +1982,7 @@ D327 is accepted at exact symbolic scope, with its 145 numerical dispositions st
 ## D328 reviewed symbolic exit
 
 After separate verified D327 acceptance, the authorized symbolic derivation and one structural pass completed. The separate reviewer passed the exact frozen proof, controls and limited independent supplier. Stop for independent Director C01/S04 while compact continuation and joint open endpoint selection remain open. C02 KEEP revision 8/v40. [Single decision and complete-milestone comparison](../evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md) · [Review](../evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md).
+
+## D328 Director acceptance and D329 intake
+
+D328 is accepted at exact symbolic scope. Separate publication and remote readback precede Owner-forwarded D329. D329 has one conditional tranche after mathematical and implementation admission, and historical dispositions, ordinary coverage and C02 KEEP revision 8/v40 are unchanged. [D328 Director acceptance](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md).

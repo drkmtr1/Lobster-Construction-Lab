@@ -2,15 +2,16 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D328 completed its bounded symbolic Development and passed separate mathematical review. D328 awaits independent Director C01/S04. D327 remains separately Director-accepted at exact symbolic scope, with all 145 numerical dispositions PROVISIONAL. [D328 closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) · [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
+**Current disposition:** D328 is Director-accepted at exact symbolic scope. D329 alone is Owner-forwarded after verified separate acceptance publication. D327 remains separately Director-accepted at exact symbolic scope, with all 145 numerical dispositions PROVISIONAL. [D328 acceptance](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md). [D328 closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) · [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D327 at `9d5dd4d64bc538f200b87042640cee4afba58a6c`. [Recorded acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md) · [Prior D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+- **Latest Director acceptance:** D328 at `ac0dab62e57392413d50a0629e78cba80906633f`. [Recorded acceptance](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md).
+- **Prior Director acceptance:** D327 at `9d5dd4d64bc538f200b87042640cee4afba58a6c`. [Recorded acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md) · [Prior D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). The Director observed v40 in the supplied active Project instructions. The external settings interface was not inspected. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D328’s symbolic pass is closed. No numerical scientific stage was released. [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
+- **Authorized scope:** D328 is closed. D329 is a bounded task with one conditional Discovery tranche after its science-release gates. [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
 
 ## Exact mathematical state
 
@@ -42,4 +43,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Independent Director C01/S04 review of D328.** [Closeout](evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md).
+**Execute Owner-forwarded D329 after verified separate D328 acceptance.** [Authority](evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md).

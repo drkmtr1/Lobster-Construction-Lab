@@ -5885,7 +5885,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D328 rank moments and closed unit-arm supply
 
-**Independent mathematical review passed. Director disposition pending.** Independent local orders give an exact expected difference moment and deterministic bracketing, with bounded swap error, a congruence and exact interpolation in the constant-step case. Named controls distinguish the congruence, exact moment and literal spectrum, and the homogeneous compact-order bouquet has the stated sharp moment obstruction. On a fitting independently balanced prefix, the residual doubling graph gives an exact closed unit-arm supplier with a sharper direct reserve in the pure unit case. Compact continuation and compatible open allocation remain unsupplied. [Proofs](../evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md) · [Exact supply domain](../evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md) · [Review](../evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [D328 Director acceptance](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md). Independent local orders give an exact expected difference moment and deterministic bracketing, with bounded swap error, a congruence and exact interpolation in the constant-step case. Named controls distinguish the congruence, exact moment and literal spectrum, and the homogeneous compact-order bouquet has the stated sharp moment obstruction. On a fitting independently balanced prefix, the residual doubling graph gives an exact closed unit-arm supplier with a sharper direct reserve in the pure unit case. Compact continuation and compatible open allocation remain unsupplied. [Proofs](../evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md) · [Exact supply domain](../evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md) · [Review](../evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5895,7 +5895,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D328"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Derandomized rank moments and exact closed unit-arm completion",
   "aliases": [
     "cross-branch shuffle",
@@ -5924,7 +5924,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D328 rank moments and closed unit-arm supply",
     "evidence/validation/D328_RANK_MOMENT_SELECTION/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md"
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md",
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md",
