@@ -1,6 +1,31 @@
 # Experiments, verification, and recovery
 
-**Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under the [Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](RESEARCH_EXECUTION.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This documentation update adds no software capability or qualification.
+**Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under the [Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](RESEARCH_EXECUTION.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This transition adds administrative helpers; it does not change the existing scientific CLI capabilities or confer scientific qualification.
+
+## Administrative workflow
+
+Run these standard-library helpers from a verified checkout with its Python. They read records and render metadata; they never launch science, authorize a stage, infer acceptance or update STATE. No new dependency is required. Existing scientific commands below retain their own admission and limits.
+
+| Need | Command | Human responsibility retained |
+|---|---|---|
+| Check current local checkpoint and version headings | `python tools/lcl_workflow.py status` | Fetch/verify remote identity and read actual live sources; inspect dirty files and HOLD text. |
+| Export the seven core intake sources at one commit | `python tools/lcl_workflow.py --out <vacant-file> context --ref <verified-SHA>` | The Director still directly retrieves/reads the live four-file gate and complete operative baseline, plus actual applicable primary sources. |
+| Prepare a new packet skeleton | `python tools/lcl_workflow.py --out <vacant-packet.json> packet-new --task-id <ID> --ref <verified-SHA>` | Fill complete task mathematics, decision, authority, reviews and limits before issue. Add `--hybrid` for a hybrid packet. Output is DRAFT. |
+| Check explicit packet fields and source bindings | `python tools/lcl_workflow.py packet-check --record <packet.json>` | Resolve material drift; structural validity is neither readiness nor authority. `--historical` checks a frozen contract only and cannot establish current applicability. |
+| Reconcile one shared resource account | `python tools/lcl_workflow.py accounting --packet <packet.json> --ledger <account.json>` | Meter/enforce the actual runtime, include failed/uncertain releases and independent reviews; unknown usage is not zero. |
+| Generate byte identities | `python tools/lcl_workflow.py --out <vacant-manifest.json> manifest <file1> <file2>` | Select the complete relevant set, preserve originals and independently audit evidence. Hashes do not prove completeness or correctness. |
+| Render common handoff facts | `python tools/lcl_workflow.py handoff --record <closeout_facts.json>` | Inspect the linked evidence and add exact scientific disposition, limitations and the same next action as STATE. |
+| Inspect a qualification record | `python tools/lcl_workflow.py qualification --record <qualification_record.json>` | Establish applicability from executed evidence, reviewer independence, current environment and affected paths. |
+
+`--out` is a global option before the subcommand and exclusively creates a new file. Without it results go to stdout. Input record/reference paths must remain inside the repository; choose an explicit vacant output path. Run each command's `--help` for exact fields. [Synthetic fixtures](../tests/fixtures/workflow_campaign.json) demonstrate record structure without authorizing a task. The optional JSON record complements the complete [S06 packet](../handoffs/RESEARCH_PACKET_TEMPLATE.md); it does not require rewriting or backfilling historical packets.
+
+**Version binding.** A new draft captures actual readable versions and Git identities together. There is no manually maintained policy-version default. An issued contract remains frozen: a mismatch requires the actual scope/authority reconciliation, never an automatic edit or a silent switch to the newest policy. Status and context show committed content and distinguish working-tree differences. Local freshness is not a remote readback. Keep the mandatory decision gate.
+
+**Accounting conventions.** Allocation `wall_ms` values are absolute deadlines on the single campaign clock; per-attempt wall caps are durations from the immutable attempt start. Worker/memory/device peaks must be conservative simultaneous combined observations across active workers, not maxima of separately sampled overlapping processes. Sum metrics require disjoint samples. The helper checks the supplied events only; actual metering, enforcement, completeness, independent review and authority remain separately evidenced duties.
+
+**One source per fact.** The packet owns task-specific scope/budgets; its existing account owns charges; primary proofs and disposition records own scientific claims. The helper validates and renders these records without changing them. Avoid another closeout facts file when an existing account/manifest already carries the data; use the existing reviewed metadata adapter or source links. [Metadata semantics](GOVERNANCE_METADATA.md).
+
+**Measurement.** At the next substantive handoffs, use existing account/closeout fields to report source-text size, observed preparation/review/publication effort, number of Owner interventions and version-drift/duplicate-entry incidents where those observations exist. Record unmeasured values as unknown. Compare the next three completed bounded investigations at the ordinary S04 reassessment; do not schedule extra science, impose overhead quotas or rank mathematical value by counts. The transition's [measured baseline](../evidence/validation/LCL_WORKFLOW_TRANSITION/VALIDATION.md) measures text volume and executed controls only; it makes no time-saving claim.
 
 ## Commands
 

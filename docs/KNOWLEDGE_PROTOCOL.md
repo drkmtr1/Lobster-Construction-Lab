@@ -19,13 +19,17 @@ Before consequential scientific work, retain a scoped discovery record in the ex
 | `python -m lcl claim K-D250-ADJACENT` | Exact navigation record for a stable claim ID |
 | `python -m lcl lookup "reserved names" --source` | Existing direct lookup on its declared Markdown corpus |
 | `python -m lcl context --task D250` | Live state and references relevant to an investigation |
-| `python -m lcl context --full` | Live state, both complete historical state archives and four ledgers |
+| `python -m lcl context --full` | Live state, all complete historical state archives and four ledgers |
 
 Free terms rank by number of distinct matching words, weighted field overlap, then claim ID. All words in a facet must appear in that field. Use `--input`, `--output`, `--mechanism`, `--domain`, `--topology`, `--exclusion` or `--kind`; quote a multiword facet. Pages contain at most eight locators and report the remaining matches. For oversized output use the emitted IDs or authoritative source locators. Routine output is limited to 48,000 UTF-8 bytes. `--source` on capability and claim retrieval bypasses the stored catalog; `--out` exclusively creates an export. The default compact context does not load the catalog.
 
 For uncurated material, broken metadata or different terminology, use raw search, for example `git grep -ni -F -e "keyword" -- research references/upstream docs handoffs`, and inspect relevant Git history or pinned sources. Invalid authoritative metadata is reported. Stored generated metadata that differs from current source-derived records is reported and bypassed. A miss never establishes absence.
 
-The [archive crosswalk](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md) identifies both historical STATE sources. Indexed and direct lookup resolve the archive's relative paths from the original source directory and its recorded checkpoint. Missing trees are reported separately from missing destinations. Archive excerpts stay historical. Store common facts on their existing authoritative source and use [read-only metadata guidance](GOVERNANCE_METADATA.md) for derived views.
+The [archive crosswalk](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md) identifies earlier historical STATE sources; the [workflow archive map](../evidence/validation/LCL_WORKFLOW_TRANSITION/ARCHIVE_LOCATORS.md) registers the subsequent snapshot. Indexed and direct lookup resolve the archive's relative paths from the original source directory and its recorded checkpoint. Missing trees are reported separately from missing destinations. Archive excerpts stay historical. Store common facts on their existing authoritative source and use [read-only metadata guidance](GOVERNANCE_METADATA.md) for derived views.
+
+## Theorem-first navigation
+
+Start from the [roadmap theorem interfaces](../research/MASTER_THEOREM_ROADMAP.md), then the existing capability facets: required input, supplied conclusion, exact domain, mechanism, dependencies and compatibility. D-numbers are provenance. A matching keyword or pair of separately feasible projections is not a proved composition. Extend an existing authoritative capability block when its accepted disposition changes; do not create a second editable theorem ledger for workflow convenience. Primary proofs retain full mathematical detail.
 
 ## Ownership and schema 1
 

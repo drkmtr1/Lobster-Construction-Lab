@@ -1,8 +1,10 @@
-# LCL context and authority protocol — revision 4
+# LCL context and authority protocol — revision 5
 
 <a id="1-mandatory-compact-session-intake"></a>
 <a id="3-hybrid-reliability"></a>
 ## 1. Compact session intake
+
+The daily loop is: read verified current sources → complete one decision/packet → execute only its admitted stages → review and record exact outcomes → publish one handoff. The [workflow commands](OPERATIONS.md#administrative-workflow) reduce transcription. They neither choose mathematics nor grant authority. Use the repository checkpoint and handoff link for routine transfers; the Owner need not copy a long conversation between agents. A connectivity outage still follows E02, with exact source transfer only for the affected gap.
 
 Follow [AGENTS](../AGENTS.md), complete operative baseline and [prospective execution protocol](RESEARCH_EXECUTION.md); read live [STATE](../STATE.md). Verify exact packet authority, accepted/pending checkpoints and sole next action. Follow [repository continuity](REPOSITORY_CONTINUITY.md) for actual local/remote Git identity, writer, ancestry, outstanding changes and protected refs before writes. The Director's E02 four-source direct live gate and S04 are mandatory. Generated context is navigation, not authority. Source outages follow E02/A/P02; no science or writes through a material gap. Retrieve actual relevant grandfathered packet policy from archives. No blanket reread of unrelated history.
 
@@ -19,7 +21,7 @@ Generated [research index](../research/INDEX.json) is navigation only. Its cover
 <a id="5-history-and-evidence-on-demand"></a>
 ## 3. Historical retrieval and cross-agent work
 
-`python -m lcl context --full` emits live STATE, both registered historical STATE archives and four complete ledgers with separate source boundaries. A missing archive prints its pinned locator and an INCOMPLETE notice without suppressing other sources. The [archive crosswalk](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md) records their exact bytes, original paths and checkpoints. Retrieve proofs, handoffs, Git revisions and evidence separately. Lookup preserves archive line locators and resolves relative links from the original source directory. It labels destinations as historical, current, both or neither and reports unavailable historical trees separately. Existence in both does not assert identical bytes. Full display retains the archived Markdown text with the CLI's standard LF presentation. Read the archive itself for byte-exact retrieval. Immutable run IDs, reports and review paths do not invoke any checker.
+`python -m lcl context --full` emits live STATE, all registered historical STATE archives and four complete ledgers with separate source boundaries. A missing archive prints its pinned locator and an INCOMPLETE notice without suppressing other sources. The [earlier archive crosswalk](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md) and [workflow archive crosswalk](../evidence/validation/LCL_WORKFLOW_TRANSITION/ARCHIVE_LOCATORS.md) record exact bytes, original paths and checkpoints. Retrieve proofs, handoffs, Git revisions and evidence separately. Lookup preserves archive line locators and resolves relative links from the original source directory. It labels destinations as historical, current, both or neither and reports unavailable historical trees separately. Existence in both does not assert identical bytes. Full display retains the archived Markdown text with the CLI's standard LF presentation. Read the archive itself for byte-exact retrieval. Immutable run IDs, reports and review paths do not invoke any checker.
 
 Apply [OpenChamber handoff](OPENCHAMBER_HANDOFF.md) and [Codex return](CODEX_RETURN_PROMPT.md) for role transfers. Actual source/code/evidence/diffs and independent reviewers remain necessary; pending claims do not change status merely through synchronization.
 

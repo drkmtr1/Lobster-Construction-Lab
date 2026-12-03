@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 from lcl import __main__ as cli
 from lcl import research_context
-from lcl.research_context import ARCHIVE, GUIDES, INDEX, LEDGERS, REV4_STATE_ARCHIVE, ROUTINE_BYTES
+from lcl.research_context import ARCHIVE, GUIDES, INDEX, LEDGERS, REV4_STATE_ARCHIVE, ROUTINE_BYTES, WORKFLOW_STATE_ARCHIVE, WORKFLOW_INTEGRATION_ARCHIVE
 from lcl.research_context import context, index_document, lookup
 
 
@@ -22,6 +22,8 @@ class ResearchContextTests(unittest.TestCase):
         self.put("STATE.md", "# Live\n\nAccepted D250.\n\n## One next action\n\nDirector review of LCL-CONTEXT-OPT-001.\n")
         self.put(ARCHIVE, "# Old state\n\nD212 interrupted and remains incomplete.\n")
         self.put(REV4_STATE_ARCHIVE, "# Pre-revision-4 state\n\nD304 awaits Director review.\n")
+        self.put(WORKFLOW_STATE_ARCHIVE, "# Pre-workflow state\n\nD323 held at intake.\n")
+        self.put(WORKFLOW_INTEGRATION_ARCHIVE, "# Integration state\n\nD323 pending independent review.\n")
         for path in (*LEDGERS, *GUIDES):
             self.put(path, "# Retained source\n")
         self.put("research/FINDINGS.md",
@@ -173,6 +175,20 @@ class ResearchContextTests(unittest.TestCase):
         self.assertIn(f"INCOMPLETE archived retrieval. Retrieve {REV4_STATE_ARCHIVE}", context(self.root, full=True))
         self.assertIn("D212 interrupted", context(self.root, full=True))
         self.assertIn(f"Missing expected sources: {REV4_STATE_ARCHIVE}", lookup(self.root, "D212"))
+
+    def test_workflow_archive_keeps_original_root_and_held_scope(self):
+        self.put(WORKFLOW_STATE_ARCHIVE,
+                 "# D323 historical intake\n\nD323 held at intake. [Evidence](research/intake.md#hold)\n")
+        self.put("research/intake.md", "# Hold\n")
+        self.make_index()
+        with patch.object(research_context, "historical_tree", return_value={"research/intake.md"}):
+            found = lookup(self.root, "D323")
+        self.assertIn("D323 held at intake", context(self.root, full=True))
+        self.assertIn("Original source: STATE.md at 9a923eb6f583cef04b02e6bfc484d1ec5ce6b545", found)
+        self.assertIn("historical + current: research/intake.md#hold", found)
+        self.assertNotIn("held at intake", context(self.root))
+        self.assertIn("D323 pending independent review", context(self.root, full=True))
+        self.assertIn("Original source: STATE.md at 8736107680c3a78a15d6c2cc6bc2390b214a9834", context(self.root, full=True))
 
     def test_stale_archive_metadata_falls_back_to_source(self):
         self.put(REV4_STATE_ARCHIVE, "# Pre-revision-4 state\n\nExact late custody note for D304.\n")

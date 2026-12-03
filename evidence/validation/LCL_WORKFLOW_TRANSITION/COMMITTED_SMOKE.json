@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "scope": "Administrative committed-checkout smoke only; no science or authorization",
+  "checkpoint": "ae9575e6fd430f1356fac36a8f3a2604c1091009",
+  "status": "PASS",
+  "checks": [
+    "Actual current headings and exact pending D323 action",
+    "No modified governing sources",
+    "All seven exact committed source bodies in context bundle",
+    "New packet binds one actual commit and remains DRAFT",
+    "DRAFT packet rejected by lint with exit2",
+    "Explicit-file manifest hashes matched actual bytes"
+  ],
+  "output_hashes": {
+    "status": "3fb9876af43a7094cd912dae6a6059f8fa598b61b9ca60ea99a3ed6c979d7da9",
+    "context": "a2b536c44bd1f795dbe6296b0590bfaf71f1249deb7ca05d54b3c8386a0ac7c1",
+    "manifest": "35457c1869f8bd0e794774ba04cef448f52d74b49202307a181ca80de791db58"
+  },
+  "source_headings": {
+    "STATE.md": "# Lobster Construction Lab — live state",
+    "AGENTS.md": "# Lobster Construction Lab — execution-agent entry point — revision 6",
+    "research/MASTER_THEOREM_ROADMAP.md": "# Master theorem roadmap",
+    "docs/RESEARCH_SELECTION.md": "# Research selection and closeout — one reusable decision record — revision 8",
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "# LCL — Director policy baseline, revision 8",
+    "docs/RESEARCH_EXECUTION.md": "# Prospective research execution protocol — revision 6",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md": "LCL — Research Director (v39)"
+  },
+  "limitations": "No remote verification in helper; no scientific qualification or external Windows/Project observation. Synthetic draft remains ignored test output."
+}

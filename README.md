@@ -1,10 +1,10 @@
 # Lobster Construction Lab
 
-**A working research starter for turning retained graceful-labeling constructions into independently supplied, repeatable transitions.** Version 0.1.0, prepared November 20, 2026 (Hawaiʻi). The repository snapshots are pinned in `UPSTREAM_NOTICE.md`.
+**A research workspace for proving ordinary gracefulness of every finite lobster, or rigorously identifying a nongraceful original.** The historical v0.1.0 starter was prepared November 20, 2026 (Hawaiʻi); retained upstream snapshots are pinned in `UPSTREAM_NOTICE.md`. Current authority is in [STATE](STATE.md).
 
 For a tree with `m` edges, assign the numbers `0..m` once each to its vertices. Every actual edge then receives the absolute difference of its endpoint labels. The tree is graceful when those differences are exactly `1..m`, each once. A lobster is a tree with a path within distance two of every vertex.
 
-Our input is the tree's structure, not just its size. A universal answer could be an algorithm or a collection of proved construction rules; it need not be one short equation. This project pursues rules that build a piece and return usable labels, differences and attachment points for the next piece.
+Our input is the tree's structure, not just its size. A universal answer could be an algorithm or a collection of proved construction rules; it need not be one short equation. Constructive rules, nonconstructive existence arguments and exact reductions are all admissible; each route must discharge its actual premises.
 
 ## Start here
 
@@ -21,6 +21,10 @@ The [master theorem roadmap](research/MASTER_THEOREM_ROADMAP.md) connects accept
 For newly authorized work see the [Director baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [execution protocol](docs/RESEARCH_EXECUTION.md) and [live STATE](STATE.md). The [Project mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md) records the Director role. Older packets retain their issued terms.
 
 The standard-library core uses 64-bit CPython 3.12 or 3.13. The original release validation used Linux/Python 3.12. Later Windows execution evidence has its own recorded scopes.
+
+## Daily research workflow
+
+Read the verified live sources, select one bounded theorem question or finite campaign, execute its admitted stages, independently review the actual result, and publish one source-linked handoff. [Operations](docs/OPERATIONS.md#administrative-workflow) provides the administrative commands. [Context](docs/CONTEXT_PROTOCOL.md) preserves the Director's mandatory source gate. The repository carries the shared state; generated metadata cannot decide strategy, acceptance or authorization.
 
 ## What works now
 

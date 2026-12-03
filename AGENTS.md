@@ -1,8 +1,12 @@
-# Lobster Construction Lab — execution-agent entry point — revision 5
+# Lobster Construction Lab — execution-agent entry point — revision 6
 
 ## Intake and authority
 
 Read the complete [operative Director baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md), applicable approved addenda, [live STATE](STATE.md), [context protocol](docs/CONTEXT_PROTOCOL.md) and [prospective execution protocol](docs/RESEARCH_EXECUTION.md). Inspect actual task-dependent proofs, ledgers, corrections and evidence. The baseline contains all 27 protected requirements, including S07: develop theorems for ALL lobster structures, not indefinite family-by-family solutions. Its authority and issued-packet rules apply. Retrieve exact archived policies for grandfathered tasks. The [Project instructions mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md) is the Director's role-specific contract, not a second execution register; inspect it when reconciling material conflict or cross-role authority. Use the [knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md) for discovery, claim registration and navigation validation. STATE records one authorized task/campaign, not a grant of new authority. Upstream snapshots are read-only evidence under `UPSTREAM_NOTICE.md` and `references/PROVENANCE.json`.
+
+## Routine workflow
+
+Use [administrative workflow](docs/OPERATIONS.md#administrative-workflow) for source-bound intake, new packet drafts, accounting checks, manifests and handoffs. These mechanical aids cannot satisfy the Director live-source gate, establish reviewer independence, qualify evidence or grant execution. New drafts capture actual source versions once; an issued packet remains frozen. Store a common fact once in its authoritative record and link it. Preserve exact history through registered archives. The source-linked theorem interfaces in the roadmap and existing capability catalog support discovery without replacing primary proofs.
 
 ## Execution responsibilities
 
