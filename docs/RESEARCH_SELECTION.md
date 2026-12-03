@@ -1,4 +1,4 @@
-# Research selection and closeout — one reusable decision record — revision 4
+# Research selection and closeout — one reusable decision record — revision 5
 
 Apply [baseline S02–S07/E02/C01](LCL_DIRECTOR_POLICY_BASELINE.md) and the [roadmap](../research/MASTER_THEOREM_ROADMAP.md). This worksheet is navigation and procedure, not authority or a second status ledger. STATE owns the current packet/campaign. Use one completed record in DECISIONS or existing packet materials; cite it in the complete S06 prompt and final handoff. Update actual effects rather than rewriting anticipated effects. No requirement to invent a mature conjecture for bounded Discovery.
 
@@ -27,7 +27,7 @@ Apply complete D.1 and H01–H05 through the execution protocol. Discovery evide
 |---|---|
 | Authority and live gate | Checkpoint, four sources, actual primary dependencies, last accepted/current/pending task, writer, Owner authority, direct/reported/unavailable checks and blockers. |
 | Mathematics | MT obligations, original topology/parameters, accepted premises and corrections, actual domain union and exact applicable complement, independent inputs or unsupplied interfaces. |
-| Alternatives and leverage | Intrinsic vs imposed obstacle, constructive/nonconstructive routes, reason for selection, downstream duties, tractability and information gain. |
+| Alternatives and leverage | At selection and each S04 reassessment, identify the intrinsic or imposed obstacle, candidate enabling theorem or coupled lemmas and exact domains. Map which downstream MT duties would be discharged, enabled, subsumed or bypassed if proved. Mark AND prerequisites and OR proof routes, and distinguish proved dependencies from conjectured leverage. State residual duties and expected effects. Compare constructive and nonconstructive routes for leverage toward M01, tractability, information gain and risk, and record the rationale. In Discovery a bounded uncertainty and conditional effects suffice. |
 | Anticipated effect | Exact claim/falsifier or bounded uncertainty, S07 bridge/gap/exit, positive/restricted negative/INCOMPLETE effects where meaningful. Historic unrecorded forecasts remain unrecorded. |
 | Method and packet | Exact derivations/restrictions/inputs, mode, controls/reviews, sources/runtime identity, task limits and actual authority; cite [complete packet](../handoffs/RESEARCH_PACKET_TEMPLATE.md), not a placeholder. |
 | Finite stages and accounting | If applicable menu, stage/depth/concurrency, owners, gates, branch and shared caps, all H04 reserves, requalification and publication allowance. Link the single packet/account, not another editable copy. |
