@@ -1,0 +1,9 @@
+# Revision 6 worksheet amendment — exact application instructions (review draft)
+
+Base directly retrieved at `ace824b8ddb48b56490b8403d39d574c453ced7f`. `docs/RESEARCH_SELECTION.md` Git blob `76b0dd0ee05a51fd0ecee908eaed839aa4064465`.
+
+At the verified quiescent integration boundary, read the then-current worksheet. Preserve every original operative row and all newer historical entries. Update its heading from revision 5 to revision 6. In the existing `Alternatives and leverage` row, append exactly the following text inside the same Required content cell, before its closing pipe; do not remove any prior words:
+
+At the same gate, evaluate each unfinished MT milestone at its full defined scope, not just its next incremental step. For each, identify the hypothetical complete-resolution criterion, prerequisites and coupled milestones, and downstream duties discharged, enabled, subsumed or bypassed, with exact domains and AND/OR conditions. Distinguish full closure, route-specific discharge or bypass, incremental/conditional/restricted results, and residual duties; do not count restating the final objective as an enabling theorem. Compare meaningful leverage toward M01, feasibility, information gain, risk and alternatives rather than raw milestone counts. Identify the highest-leverage feasible closure target or coupled target, the missing theorem or bounded enabling step, and why it advances that target. Reassess as accepted findings change the dependencies; no fixed ranking, mandatory architecture or additional register.
+
+Keep the existing S04/E02 trigger, Discovery exception, decision sequence and all other rows. The addition is an operational record of S02–S05, not a new independent authorization, research selection gate, numerical score, or obligation to solve every architecture. If the live row has materially changed, reconcile its full actual text before any integration.

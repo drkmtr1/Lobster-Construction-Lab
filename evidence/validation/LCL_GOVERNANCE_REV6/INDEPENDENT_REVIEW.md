@@ -1,0 +1,15 @@
+# Independent P04 semantic review — PASS
+
+The separate read-only reviewer `rev6_semantic` inspected the actual five frozen release candidates, their complete prior texts, supplied package entries, exact applied patch, revision map and archive locator. The reviewer was neither author nor integrator and made no repository edits, scientific dispositions or external changes. [Bound identities](SOURCE_IDENTITIES.json) · [Exact diff](EXACT_CHANGES.patch).
+
+| Challenge | Independent disposition |
+|---|---|
+| Complete milestone resolution | Pass. The added duty compares hypothetical full closure within each unfinished milestone's precise domain at permissible selection and S04 reassessment. Advancing an incremental part does not count as closing the whole. |
+| Exact scope, prerequisites and outcomes | Pass. Completing an MT-07 route supports induction only with independently available smaller inputs where needed, compatible lifting, covered bases and termination. A prescribed-input MT-03/04 consumer remains conditional unless the required operands are supplied. The amendment rejects tautological MT-14 restatement and distinguishes exact-domain closure, route-specific discharge, bypass, and residual obligations. |
+| Bounded work and strategy | Pass. Bounded enabling Discovery or Development remains possible under S03/H01. Qualitative leverage comparison leaves constructive and nonconstructive OR routes available and retains actual AND prerequisites. No fixed score, permanent ranking or requirement to finish a milestone in one task. |
+| Retained protections and scientific continuity | Pass. All 27 original protected clauses, the prior cross-obligation paragraph, §§D.1–D.4 and earlier release histories retain exact text. E02/S04, S06, independent acceptance, three repair reserves, one qualifying rerun, issued terms and Owner-controlled settings retain their force. Only the governance paragraph changes in STATE. D320 and the sole pending Director review are intact. |
+| Worksheet and archive usability | Pass. The exact addition uses one existing field, with the D320 history retained. Clarified the mutable historical Director-mirror references in the README by linking the exact v35 and v36 release trees, then re-reviewed that clarification. The five candidate files and historical §§H.1–H.2 did not change. |
+
+Rechecked exact candidate Git blobs: baseline 1329c59ca074baff448726bc54f9efa922576a31, v37 e584de631d1a4175baec5bb7f02eebe308551627, worksheet 73fc07b62dde7e7b3fcacdfe6bec3af5a9411379, execution 712becbb1826be8b41e72a412f8681288669bc5b and STATE e5d0b26ad9f785165eacee3d53676f86644cfc33. The reviewer independently verified v37 at 6,954 Unicode characters including LF and confirmed the comparison patch and clause map.
+
+Final P04 semantic disposition **PASS**. No unresolved semantic blocker. Integration still requires the quiescent sole-writer boundary and final link verification. This is prospective governance, with no scientific acceptance, successor or external Project application.
