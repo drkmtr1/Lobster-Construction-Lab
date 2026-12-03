@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d325_separator_ownership\audit.py", line 196, in <module>
+    audit(payload)
+    ~~~~~^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d325_separator_ownership\audit.py", line 182, in audit
+    audit_selector(row, root, item, category, counts)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d325_separator_ownership\audit.py", line 109, in audit_selector
+    orig = witnesses(row, item["original"], counts)
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d325_separator_ownership\audit.py", line 31, in witnesses
+    require(reversal == item["reversal"], "literal complemented named reversal")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\research\d325_separator_ownership\audit.py", line 17, in require
+    raise ValueError(message)
+ValueError: literal complemented named reversal
+Exception:
+  ($LASTEXITCODE -ne 0) { throw 'read-only certificate audit failed' }
+read-only certificate audit failed

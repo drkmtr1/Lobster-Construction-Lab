@@ -1,0 +1,11 @@
+# D325 independent mathematical review
+
+**Pass for the stated Development proof and the actual bounded Discovery scope. Director acceptance pending.**
+
+The separate read-only mathematical reviewer `d325_math` rederived the ownership permutation, matching cut imbalances and root-neighbor constraint, closed-cut block argument and full-descendant maximum-export refinement. The reviewer checked strict path displacement boundaries, both directions of nonbacktracking route integration, the width-one orbit criterion, the fixed-owner D297 determinant argument, the exact affine cut roles, width-zero rigidity and the complete E/F1/F2/I/Z/S implication chain. The major limit is joint compact numerical geometry rather than transport existence alone. D297 already independently gives width one without compactness. None of the symbolic conclusions establish a universal compact selector. [Proof rehashed at review](PROOFS.md) · [Exact selection and limits](DECISION.md).
+
+For the exact 001 freeze, the reviewer independently reconstructed the four profiles, 17 physical hosts, 19 choices, paired augmentations and reversals, and checked the fixed P6, D323-B, midpoint and exact stopped prefix. They checked the upper traversal counts and provisional-only authority, made no repository writes and launched no science. The separate implementation reviewer was `d325_impl`. [Both executed admission reviews](ADMISSION_REVIEWS.md).
+
+In Repair 1 both reviewers approved the corrected snapshot and uniquely recoverable original-coordinate records, the executed affected regression and amended scope. They independently checked sealed record arithmetic without repeating the traversal and retained the negative observations as primary-only. The separately executed final literal audit covers 440 naming instances and 4,766 edge differences, including 90 flow and 65 selector record occurrences. It reconstructed 110 original-label occurrences while retaining exact original raw files. [Independent Repair 1 review](repair-01/REVIEW.md) · [Audit and derived original-label supplements](AUDIT.json).
+
+The review supports the exact symbolic theorem statements and qualified custody of the stated provisional observations. It leaves complete MT-03/04 and MT-07 or a direct bypass open, preserves the accepted ordinary union and establishes no scientific promotion.

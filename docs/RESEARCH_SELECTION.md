@@ -74,3 +74,5 @@ The [pre-integration worksheet](../evidence/validation/LCL_WORKFLOW_TRANSITION/p
 - <a id="d303-independent-core-edits-and-exact-residual-allocation"></a>[D303](../evidence/validation/LCL_ROADMAP_002/SELECTION_AT_INTAKE.md#d303-independent-core-edits-and-exact-residual-allocation)
 
 </details>
+
+D325 records the full-milestone and method-portfolio comparison once in its [decision](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md). Its bounded symbolic and Discovery closeout is [pending independent Director C01/S04 review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md).

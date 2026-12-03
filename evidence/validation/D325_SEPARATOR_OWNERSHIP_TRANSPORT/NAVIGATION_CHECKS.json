@@ -1,0 +1,19 @@
+{
+  "mode": "source navigation and administrative consistency only",
+  "commands": [
+    "python -B -m lcl research-index --check",
+    "python -B -m lcl research-catalog --check"
+  ],
+  "status": "PASS",
+  "prior_launcher_failure": "The embedded scientific runtime rejected administrative module lookup: No module named lcl. No view changed. Reran only the normal administrative generator using installed system Python.",
+  "generated": {
+    "research/INDEX.json": {
+      "bytes": 1356885,
+      "sha256": "e88b11b383278495c1d3e5e97b45c699c9de8d8be40351edd8920e4741157c12"
+    },
+    "research/CAPABILITY_CATALOG.json": {
+      "bytes": 524848,
+      "sha256": "bbfce07450a3f783009dca8e2966071b6fabe5d03ea9cf0778324f6eb98b03a8"
+    }
+  }
+}

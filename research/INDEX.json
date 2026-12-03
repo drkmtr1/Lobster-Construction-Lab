@@ -14858,6 +14858,25 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261203-d325-separator-ownership.md": [
+      {
+        "end": 9,
+        "heading": "Continuity handoff — D325 separator ownership and compact supply",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [
+          "C01",
+          "D297",
+          "D309",
+          "D321",
+          "D322",
+          "D323",
+          "D324"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CONTINUITY_20261121.md": [
       {
         "end": 8,
@@ -32691,7 +32710,7 @@
         "start": 1950
       },
       {
-        "end": 1956,
+        "end": 1957,
         "heading": "D324 Director acceptance and bounded D325 intake",
         "identifiers": [
           "D324",
@@ -32699,6 +32718,19 @@
         ],
         "mentions": [],
         "start": 1954
+      },
+      {
+        "end": 1960,
+        "heading": "D325 one bounded Discovery tranche and reviewed STOP",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [
+          "C01",
+          "C02",
+          "D324"
+        ],
+        "start": 1958
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -35698,7 +35730,7 @@
         "start": 1877
       },
       {
-        "end": 1883,
+        "end": 1884,
         "heading": "D324 shared signature does not imply binary decrement",
         "identifiers": [
           "D324"
@@ -35707,6 +35739,15 @@
           "D325"
         ],
         "start": 1881
+      },
+      {
+        "end": 1887,
+        "heading": "D325 bounded closed blocks do not supply compact arbitrary paths",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [],
+        "start": 1885
       }
     ],
     "research/FINDINGS.md": [
@@ -40784,7 +40825,7 @@
         "start": 5703
       },
       {
-        "end": 5794,
+        "end": 5795,
         "heading": "D324 signed-gap reconstruction and minimum-width scope",
         "identifiers": [
           "D324"
@@ -40797,6 +40838,18 @@
           "D325"
         ],
         "start": 5744
+      },
+      {
+        "end": 5824,
+        "heading": "D325 separator ownership and compact supply",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [
+          "D297",
+          "D324"
+        ],
+        "start": 5796
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -41905,8 +41958,11 @@
         "heading": "Master theorem roadmap",
         "identifiers": [],
         "mentions": [
+          "C01",
+          "D322",
           "D323",
-          "D324"
+          "D324",
+          "D325"
         ],
         "start": 1
       },
@@ -42142,7 +42198,7 @@
         "start": 167
       },
       {
-        "end": 173,
+        "end": 174,
         "heading": "D324 signed gaps and independent minimum-width selection",
         "identifiers": [
           "D324"
@@ -42153,6 +42209,15 @@
           "D325"
         ],
         "start": 171
+      },
+      {
+        "end": 177,
+        "heading": "D325 separator supply and joint compactness",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [],
+        "start": 175
       }
     ],
     "research/NEXT_TASK.md": [
@@ -53507,7 +53572,7 @@
         "start": 1868
       },
       {
-        "end": 1874,
+        "end": 1875,
         "heading": "D324 independent minimum-width selection remains open",
         "identifiers": [
           "D324"
@@ -53517,6 +53582,18 @@
           "D325"
         ],
         "start": 1872
+      },
+      {
+        "end": 1878,
+        "heading": "D325 independently compatible compact selection",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [
+          "D297",
+          "D309"
+        ],
+        "start": 1876
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -55425,13 +55502,22 @@
         "start": 159
       },
       {
-        "end": 165,
+        "end": 166,
         "heading": "D311 — shadowed actual ports and admission visibility",
         "identifiers": [
           "D311"
         ],
         "mentions": [],
         "start": 163
+      },
+      {
+        "end": 169,
+        "heading": "D325 mutable lookup values can change after exact verification",
+        "identifiers": [
+          "D325"
+        ],
+        "mentions": [],
+        "start": 167
       }
     ],
     "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md": [
@@ -58574,6 +58660,11 @@
       "sha256_lf": "57e09fecdc22be3a4d7d928c3247a99c2fe5223a1c8cb0513d71686abc2c6f0a",
       "utf8_lf_bytes": 1894
     },
+    "handoffs/CODEX-20261203-d325-separator-ownership.md": {
+      "entries": 1,
+      "sha256_lf": "ffba2fc85676a17cdbbabee660bf918000bcd40a6640b6b8357c3b3875ecf48e",
+      "utf8_lf_bytes": 2222
+    },
     "handoffs/CONTINUITY_20261121.md": {
       "entries": 4,
       "sha256_lf": "ad4cd6edaad11c3758701b998e70d5d2ff96ec0f9c84948747b86cf8d3f03745",
@@ -59320,9 +59411,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 525,
-      "sha256_lf": "ea5d709e24f1684b070b858ef02e47663fcdeec25fa912435bb88d63b0467c9c",
-      "utf8_lf_bytes": 418137
+      "entries": 526,
+      "sha256_lf": "7568009d00f3cb99079faa46bbf7a8673b0246cf1611bfcd6a198572b732e194",
+      "utf8_lf_bytes": 419030
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -59330,14 +59421,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 265,
-      "sha256_lf": "d1a8cd40eba550cac3e265a6d9f2bf86366d591be975a591c4d032003b4cd557",
-      "utf8_lf_bytes": 221607
+      "entries": 266,
+      "sha256_lf": "43ea73f117295f595030fa646e145cf53c688e60681ce5a59852c82debd8502f",
+      "utf8_lf_bytes": 222403
     },
     "research/FINDINGS.md": {
-      "entries": 395,
-      "sha256_lf": "64a78a6e02aa99478f51c4d14ba405db0243fb5479b741002bf545de55ed5ff1",
-      "utf8_lf_bytes": 601487
+      "entries": 396,
+      "sha256_lf": "6e98c0b8013077a8e983fdd735425b34f122e18be9f175cf3a7803e00bfe530c",
+      "utf8_lf_bytes": 604492
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -59405,9 +59496,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 13,
-      "sha256_lf": "72e08760b8595c27b83feb75cc8378b167d15d1b707d50737831e14ac981d82a",
-      "utf8_lf_bytes": 41394
+      "entries": 14,
+      "sha256_lf": "573e6d210d43568d9f6b2064f9713263d94ba70e0f5b54af2c95586eba5e0c26",
+      "utf8_lf_bytes": 42468
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -59945,9 +60036,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 255,
-      "sha256_lf": "6364b961ef673422e4a2abc5c693992bf314777b2cc1a170832bdf3ce168e64c",
-      "utf8_lf_bytes": 251027
+      "entries": 256,
+      "sha256_lf": "53d273fa08ba7dbb27dbeeb11e7d3e737f724095c948f7012542c691ba86e3a5",
+      "utf8_lf_bytes": 251830
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,
@@ -60085,9 +60176,9 @@
       "utf8_lf_bytes": 8636
     },
     "research/RECURRING_DEFECTS.md": {
-      "entries": 36,
-      "sha256_lf": "f4e4baf8d1fe39a3077cbec174ae02c8d05d9616ae8892fb4f65d6c28341e79f",
-      "utf8_lf_bytes": 38757
+      "entries": 37,
+      "sha256_lf": "301ab8414202961256dd69027971eb3ec51de09b1ed0dc27c711b26494348fd1",
+      "utf8_lf_bytes": 39844
     },
     "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md": {
       "entries": 6,

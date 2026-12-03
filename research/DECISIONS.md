@@ -1954,3 +1954,7 @@ After separate D323 acceptance and verified publication, the Owner-forwarded D32
 ## D324 Director acceptance and bounded D325 intake
 
 D324’s stated symbolic claims are separately Director-accepted. The Owner-forwarded D325 packet may start only after this acceptance is published and directly verified. Universal selection and the previously accepted ordinary domains retain their exact scopes. [Acceptance and intake](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
+
+## D325 one bounded Discovery tranche and reviewed STOP
+
+The separate D324 acceptance was verified at `e20c5eb176c821b36fe966722dd9cc4bbeee5f2f` before Development. Separate mathematics and implementation reviewers released the four exact registered D325 cases. One defect-only Repair 1 corrected the snapshot path and verified supplemental labels from sealed literal reversals. There was no scientific rerun, new coverage or promotion. C02 KEEP revision 8/v39. The one next action is independent Director C01/S04 review of D325. [Selection](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md) · [Admission](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/ADMISSION_REVIEWS.md) · [Repair review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/repair-01/REVIEW.md) · [Closeout](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md).

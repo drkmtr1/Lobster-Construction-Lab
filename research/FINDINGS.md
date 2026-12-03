@@ -5792,3 +5792,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D325 separator ownership and compact supply
+
+**Independently reviewed, Director disposition pending.** Nested descendant cuts retaining their local maximum owner force a quadratic label bound. Exact nonbacktracking separator routing represents the supplied ownership permutation. D297 independently generates width one at unrestricted label width, and fixing ownership in its determinant system preserves that width. Compactness and global distinctness remain joint. All six adaptive predicates have provisional positives on each registered original. Two host-specific G1 F1 primary-only nonfindings remain provisional. The accepted ordinary union does not expand. [Proof](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md) · [Interpretation](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INTERPRETATION.md) · [Independent review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D325-SEPARATOR-OWNERSHIP",
+  "investigations": ["D325"],
+  "kind": "formulation",
+  "status": "pending",
+  "title": "Separator ownership routing and compactness bounds",
+  "aliases": ["closed-cut bound", "maximum ownership export", "bounded separator permutation"],
+  "mechanism": "Route each actual child-indexed edge owner on its physical tree path and telescope nested cuts that retain their maximum.",
+  "input": "Actual rooted named tree, with equal positive coordinate and edge palettes for the ownership bound, or a supplied permissible routing for numerical integration.",
+  "topology": "Arbitrary actual rooted trees. The displacement obstruction concerns actual pendant hosts of paths.",
+  "domain": "Exact owner permutations fixing actual root neighbors and bounded directional cut crossings. The determinant fallback supplies large-width labels independently.",
+  "ports": "Actual physical parent edges, paired directional strands, retained root and named owner vertices.",
+  "resources": "Positive exact owner and difference palettes. Compact use still needs the actual original alphabet and global distinctness.",
+  "output": "Exact routing, a necessary maximum-export bound and independent width-one supply at unrestricted coordinate width.",
+  "exclusion": "Neither bounded cuts nor the independent D297 starts supply arbitrary compact geometry. No expansion of ordinary coverage.",
+  "dependencies": ["K-D297-ROOT-CONSISTENT-PARITY-BASES", "K-D324-SIGNED-GAP-RECONSTRUCTION"],
+  "compatibility": [],
+  "primary": ["evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md"],
+  "disposition": ["research/FINDINGS.md::## D325 separator ownership and compact supply", "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md", "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md"],
+  "navigation": ["evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md", "handoffs/CODEX-20261203-d325-separator-ownership.md"],
+  "supersedes": []
+}
+```

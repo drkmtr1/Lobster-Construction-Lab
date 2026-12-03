@@ -2,7 +2,7 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D324 is Director-accepted at exact symbolic scope. The Owner forwarded D325 alone under revision 8/v39, subject to verified separate publication and its conditional gates. D323 and D322 numerical levels remain PROVISIONAL. [D324 acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md) · [D324 closeout](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/CLOSEOUT.md).
+**Current disposition:** D325 completed independently reviewed Development and one admitted Discovery tranche. All D325 numerical outcomes are PROVISIONAL. D325 is pending independent Director C01/S04 review. D324 remains Director-accepted at its exact symbolic scope. [D325 closeout](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md) · [D324 acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -10,7 +10,7 @@
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Their readable headers identify the operative versions. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D324 stopped after reviewed symbolic Development. D325 starts in Development after separate D324 acceptance readback. [D324 acceptance and D325 intake](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
+- **Terminal boundary:** D325 stopped after the single authorized tranche and audited closeout. D324 acceptance was published and verified separately at `e20c5eb176c821b36fe966722dd9cc4bbeee5f2f`. [Acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md) · [D325 continuity handoff](handoffs/CODEX-20261203-d325-separator-ownership.md).
 
 ## Exact mathematical state
 
@@ -21,6 +21,8 @@ D321 proves universal strict same-order terminal-core descent and conditional ex
 D309's all-support magnitude reduction is at each **fixed core size**; finite quota residuals and arbitrary core size remain. Earlier provisional, unvisited and INCOMPLETE outcomes retain their exact historical status. [D309 acceptance](evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md) · [Accepted coverage and complement](research/MASTER_THEOREM_ROADMAP.md#c-accepted-coverage-and-remaining-complement).
 
 D324 provides bounded signed reconstruction from any supplied placement of a shared named signature and scoped independent minimum-width selectors. Its cofinite counterexample excludes binary descent in that signature. Universal compatible selection and the ordinary residual remain open. [D324 proofs](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/PROOFS.md) · [Selector](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/SELECTOR.md).
+
+D325 provides exact bounded separator routing and a nested maximum-retention constraint. D297 supplies width-one ownership at unrestricted label width, with arbitrary compact selection still open. The single scientific tranche produced 100 provisional host positives and two primary-only G1 F1 nonfindings. Repair 1 corrected evidence capture with 110 occurrence-level supplements from sealed reversals. No scientific rerun or coverage expansion. [Proofs](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md) · [Scoped interpretation](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INTERPRETATION.md).
 
 ## Protected references and custody
 
@@ -34,4 +36,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Execute the Owner-forwarded D325 Development after verified separate D324 acceptance.** [Acceptance and intake](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
+**Independent Director C01/S04 review of D325.** [Closeout](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md).

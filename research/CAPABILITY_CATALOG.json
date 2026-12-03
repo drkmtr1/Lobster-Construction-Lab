@@ -8969,6 +8969,59 @@
       "title": "Width-independent signed-gap reconstruction for shared signatures",
       "topology": "Actual original tree with named leaves added only at the actual marked root."
     },
+    "K-D325-SEPARATOR-OWNERSHIP": {
+      "aliases": [
+        "closed-cut bound",
+        "maximum ownership export",
+        "bounded separator permutation"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D324-SIGNED-GAP-RECONSTRUCTION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D325 separator ownership and compact supply",
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5796",
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md"
+      ],
+      "domain": "Exact owner permutations fixing actual root neighbors and bounded directional cut crossings. The determinant fallback supplies large-width labels independently.",
+      "exclusion": "Neither bounded cuts nor the independent D297 starts supply arbitrary compact geometry. No expansion of ordinary coverage.",
+      "id": "K-D325-SEPARATOR-OWNERSHIP",
+      "input": "Actual rooted named tree, with equal positive coordinate and edge palettes for the ownership bound, or a supplied permissible routing for numerical integration.",
+      "investigations": [
+        "D325"
+      ],
+      "kind": "formulation",
+      "mechanism": "Route each actual child-indexed edge owner on its physical tree path and telescope nested cuts that retain their maximum.",
+      "navigation": [
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md",
+        "handoffs/CODEX-20261203-d325-separator-ownership.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md",
+        "handoffs/CODEX-20261203-d325-separator-ownership.md"
+      ],
+      "origin": "research/FINDINGS.md:5800",
+      "output": "Exact routing, a necessary maximum-export bound and independent width-one supply at unrestricted coordinate width.",
+      "ports": "Actual physical parent edges, paired directional strands, retained root and named owner vertices.",
+      "primary": [
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md"
+      ],
+      "resources": "Positive exact owner and difference palettes. Compact use still needs the actual original alphabet and global distinctness.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Separator ownership routing and compactness bounds",
+      "topology": "Arbitrary actual rooted trees. The displacement obstruction concerns actual pendant hosts of paths."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -10331,9 +10384,25 @@
       "sha256_lf": "84d84aa10495d476984b7436db36423bb051e7a8e37f4f35faef726e28b2e226",
       "utf8_lf_bytes": 14312
     },
+    "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md": {
+      "sha256_lf": "ae53719396702e2014c93efacee32f19e6e444aec9a858c7405702b16baa29f6",
+      "utf8_lf_bytes": 2375
+    },
     "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md": {
       "sha256_lf": "90075b2a9513ad4eb20d5a2f468476175d9c319003f9d243533dc0b62bb5dc4c",
       "utf8_lf_bytes": 2679
+    },
+    "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md": {
+      "sha256_lf": "e79e4e6c9a43f287092c48f758bfca9612a06634aaca89ef96d3942dd5583195",
+      "utf8_lf_bytes": 7776
+    },
+    "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "8b46095cb02a6d50f04931d1bdebcebd9548f3da75ba8973ec2267e29d7a6c73",
+      "utf8_lf_bytes": 2353
+    },
+    "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md": {
+      "sha256_lf": "d97b224bae619b412e7f64ff5e60c9c34f3f4cce62fe02200eec3dfd58e89954",
+      "utf8_lf_bytes": 12427
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10606,6 +10675,10 @@
     "handoffs/CODEX-20261203-d324-signed-gaps.md": {
       "sha256_lf": "57e09fecdc22be3a4d7d928c3247a99c2fe5223a1c8cb0513d71686abc2c6f0a",
       "utf8_lf_bytes": 1894
+    },
+    "handoffs/CODEX-20261203-d325-separator-ownership.md": {
+      "sha256_lf": "ffba2fc85676a17cdbbabee660bf918000bcd40a6640b6b8357c3b3875ecf48e",
+      "utf8_lf_bytes": 2222
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -10968,16 +11041,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "ea5d709e24f1684b070b858ef02e47663fcdeec25fa912435bb88d63b0467c9c",
-      "utf8_lf_bytes": 418137
+      "sha256_lf": "7568009d00f3cb99079faa46bbf7a8673b0246cf1611bfcd6a198572b732e194",
+      "utf8_lf_bytes": 419030
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "d1a8cd40eba550cac3e265a6d9f2bf86366d591be975a591c4d032003b4cd557",
-      "utf8_lf_bytes": 221607
+      "sha256_lf": "43ea73f117295f595030fa646e145cf53c688e60681ce5a59852c82debd8502f",
+      "utf8_lf_bytes": 222403
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "64a78a6e02aa99478f51c4d14ba405db0243fb5479b741002bf545de55ed5ff1",
-      "utf8_lf_bytes": 601487
+      "sha256_lf": "6e98c0b8013077a8e983fdd735425b34f122e18be9f175cf3a7803e00bfe530c",
+      "utf8_lf_bytes": 604492
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -11048,8 +11121,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "6364b961ef673422e4a2abc5c693992bf314777b2cc1a170832bdf3ce168e64c",
-      "utf8_lf_bytes": 251027
+      "sha256_lf": "53d273fa08ba7dbb27dbeeb11e7d3e737f724095c948f7012542c691ba86e3a5",
+      "utf8_lf_bytes": 251830
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
