@@ -8227,6 +8227,57 @@
       "title": "Global projected release and bounded endpoint repair",
       "topology": "All actual core-edge contractions, with separate terminal-port sufficient domains."
     },
+    "K-D312-PHASE-BALANCED-TWO-LANE": {
+      "aliases": [
+        "core saturation",
+        "matched caterpillar backbone",
+        "nonlocal free-mate",
+        "joint parity lanes"
+      ],
+      "compatibility": [],
+      "dependencies": [],
+      "disposition": [
+        "research/FINDINGS.md::## D312 phase balance and exact nonlocal reconstruction",
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5312",
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md"
+      ],
+      "domain": "Independent structural supply and conditional exact reconstruction. Compatible numeric hub residues are 1 and 2 modulo 3 on the exact unit-arm family.",
+      "exclusion": "The quotient need not be a caterpillar. The hub residue zero has no solution under any balanced matching and projected placement but is ordinarily graceful. Compatible selection on the ordinary complement is open.",
+      "id": "K-D312-PHASE-BALANCED-TWO-LANE",
+      "input": "Actual named lobster, genuine matching and compatible quotient or projected indices where numerical reconstruction is applied.",
+      "investigations": [
+        "D312"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Select actual matched edges with a parity-mask recurrence, then use a graceful quotient or an injective projected group placement with exact host-color lane resources.",
+      "navigation": [
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md",
+        "handoffs/CODEX-20261202-d312-phase-balanced-matching.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md",
+        "handoffs/CODEX-20261202-d312-phase-balanced-matching.md"
+      ],
+      "origin": "research/FINDINGS.md:5316",
+      "output": "Actual smaller lobster; a named original and reversal when the exact selected interface is supplied.",
+      "ports": "Actual matched endpoints, corresponding groups and unmatched actual leaf hosts.",
+      "primary": [
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md",
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/INTERPRETATION.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md",
+        "evidence/validation/D312_PHASE_BALANCED_MATCHING/INTERPRETATION.md"
+      ],
+      "resources": "Separate label lanes and even half-weight and odd rank inventories, with exact host counts and odd singleton pin.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Universal phase balance and exact nonlocal two-lane reconstruction",
+      "topology": "Universal nonleaf saturation on trees of order at least two and caterpillar matched backbone on lobsters."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9313,9 +9364,25 @@
       "sha256_lf": "f85fa3de8b2204eb571b947e128deb18cf407ac9bfc67a466ba9e522a25f6987",
       "utf8_lf_bytes": 14233
     },
+    "evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md": {
+      "sha256_lf": "8a506ba3cd885b2cf808bbb3aaba88f272e91393b11bb6d8a22910adef63343d",
+      "utf8_lf_bytes": 1803
+    },
     "evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md": {
       "sha256_lf": "63b12195375fab790ef1db79ac2c0611ef2566f0a2506137284f279ecc816855",
       "utf8_lf_bytes": 1689
+    },
+    "evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md": {
+      "sha256_lf": "1a04eb9091027b8c363d9e0fddf6de1d6137a47eacab84407cdc50dd1c51a913",
+      "utf8_lf_bytes": 2409
+    },
+    "evidence/validation/D312_PHASE_BALANCED_MATCHING/INTERPRETATION.md": {
+      "sha256_lf": "07e4df92c49b2ec19002e3439698303809de088b5fc6eae5a848f6d380664ef4",
+      "utf8_lf_bytes": 2328
+    },
+    "evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md": {
+      "sha256_lf": "df590274ba6c6df69b4c241fa95e16ee9ca78bbd99a4b1c427d8663550466304",
+      "utf8_lf_bytes": 18662
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9536,6 +9603,10 @@
     "handoffs/CODEX-20261202-d311-global-release.md": {
       "sha256_lf": "9893f8d83b22737ddd14a5a50e472733ef53fd71b35a344720777ba234f54ac9",
       "utf8_lf_bytes": 3449
+    },
+    "handoffs/CODEX-20261202-d312-phase-balanced-matching.md": {
+      "sha256_lf": "6c5794f18ae7aef2fbc508b951c64fb0496b8f08c42783a8cb9d2f2c9ab412b7",
+      "utf8_lf_bytes": 2685
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9898,16 +9969,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "8dd90a9003d8d014a885e49a03cae392193f93a09fbfc3c54630859fc32e94cc",
-      "utf8_lf_bytes": 401317
+      "sha256_lf": "b3fd9bb0b714ad432eae183b5193a3db4804cb4bc9ecbcaaea9d012780b2b70c",
+      "utf8_lf_bytes": 402030
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "70a73d444185546c748d7fd6b8f65f27e2634c691ed52faf69c3723aba991fea",
-      "utf8_lf_bytes": 209478
+      "sha256_lf": "0d1cb17025d10f988c382dbb0b0c8797c9105a3dd75b6dcfa99bd616cdee18a5",
+      "utf8_lf_bytes": 210403
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "6692c4413b251dc6f10af09df581ad31365cdec2386cb8d70a7e0f126483a21a",
-      "utf8_lf_bytes": 559352
+      "sha256_lf": "10291810de85320dfe72b2b1efbecf680ad602ce2e6b146c74d5c2470bec3fb3",
+      "utf8_lf_bytes": 562425
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -9978,8 +10049,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "f55154828845422360d456b3dd2f5911f2a0e2c20cf66ae9aba8b1997f1bd28c",
-      "utf8_lf_bytes": 239952
+      "sha256_lf": "8d28234361d324b012e0ec7ca19e6f6c4808b7ac4c6134542d1ed1edccba5dfc",
+      "utf8_lf_bytes": 240764
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

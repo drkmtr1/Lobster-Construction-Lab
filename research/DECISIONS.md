@@ -1836,3 +1836,8 @@ D311 independently reviewed the symbolic projection, deficit and terminal suffic
 ## D311 Director acceptance and D312 intake
 
 The Director accepts D311 at its exact symbolic and recovery scopes, preserving all 72 provisional predicates and earlier dispositions. C02 KEEP. Once separate verified publication passes, D312 alone tests phase-balanced matching and independent numerical supplies for the exact nonlocal lane consumers. [D311 acceptance](../evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md) · [D312 decision](../evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md).
+
+
+## D312 symbolic exit and Director review boundary
+
+D312 separately published D311 acceptance, then independently reviewed phase balance, the genuine matched backbone and the exact lane consumers. The all-balanced-matching, arbitrary-index hub obstruction resolves universal numerical sufficiency of the selected architecture. Gate STOP at symbolic resolution/S04. Every scheduled case remains unvisited. Record no D.1 release or research execution. C02 KEEP revision 4/v35. Sole next action is independent Director C01/S04 review of D312. [Single selection record](../evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md) · [Closeout](../evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md).

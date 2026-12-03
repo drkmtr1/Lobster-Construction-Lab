@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D312 phase-balanced matching and nonlocal parity reconstruction, the sole authorized task after separate D311 acceptance readback.
+**Current disposition:** D312 closed at symbolic Development. The universal phase-balanced selector, caterpillar matched backbone, half-order lobster quotient and exact lane consumers passed independent proof review. The all-matching arbitrary-index hub exclusion settles universality of the declared numerical architecture. Director disposition is pending. All sixteen Discovery cases remain unvisited. [Proof](evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Closeout](evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d312-phase-balanced-matching.md).
 
 ## Checkpoints and authority
 
@@ -39,4 +39,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After separate acceptance readback, execute only the [gated D312 packet](evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md).**
+**Independent Director C01/S04 review of D312.**
