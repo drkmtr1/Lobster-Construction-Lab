@@ -1,0 +1,59 @@
+{
+  "mode": "symbolic proof and exact certificate custody",
+  "checks": {
+    "research_index": "PASS",
+    "capability_catalog": "PASS",
+    "diff_check": "PASS",
+    "local_links_and_anchors": "PASS",
+    "linked_paths_checked": 109,
+    "math_review": "PASS",
+    "custody_review": "PASS",
+    "checker_source_and_control_labelings": 30,
+    "checker_literal_differences": 256,
+    "adverse_rejections": 4
+  },
+  "exact_reviewed_sha256": {
+    "PROOFS.md": "f26c7c9d04d27984265eda91dc3dbc9d30f6e36803e8ca335087caaeb1a02d75",
+    "REGISTRATION.md": "66d238daafd91c7eda708cd1e28fbc5c2e6bd33ff0fd0bf4ccb167e36913c918",
+    "CONTROLS.md": "f853236202a04bdf1f6f4e82552638a0a2a3ee0294263a59495316d78c10500b",
+    "ORIGINALS.json": "9aa4429f07d439944a50b41c05bde01595476a697e5d364af6654cccb92ebb38",
+    "LITERAL_CHECKS.json": "10070755c8e77e4b2e44c9745049f64016ef1d7e7e21631946b55a1dad21e3ac"
+  },
+  "protected_checker": {
+    "path": "lcl/verify.py",
+    "bytes": 14075,
+    "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "git_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7"
+  },
+  "D329_acceptance_parent": "596625bf6ac9e9f5d021c7b7646d80a85aec9325",
+  "D329_raw_manifest_at_intake": {
+    "files": 12,
+    "bytes": 85488
+  },
+  "D328_raw_manifest_at_intake": {
+    "files": 10,
+    "bytes": 54355
+  },
+  "protected_baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_pins_verified_at_intake": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "preserved_malformed_capture_sha256": "9e1736c43d19118e6ce4302118af337109491ecc52757dfb949bad6a7940b0c2",
+  "navigation": [
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1367520,
+      "sha256": "01aa451b6c9a2e010ca7f7819c166f18c6a6e6b31e824bb1a2247dc109bab85e",
+      "git_blob": "072c5598acbff3780432411ba6ad40b9b2c8e71b"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 548132,
+      "sha256": "663a9301afe7271f22cf06d4c45901a0977027e9e0197fdb91b963b43060a877",
+      "git_blob": "b1bd9331887562e28baeb01013374c6809e2122e"
+    }
+  ],
+  "discovery_release": "UNVISITED / NOT RELEASED after reviewed symbolic resolution"
+}

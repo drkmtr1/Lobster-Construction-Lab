@@ -1994,3 +1994,7 @@ D328 acceptance was separately published and read back before Development. Compl
 ## D329 Director acceptance and D330 intake
 
 D329 is accepted at exact symbolic scope and its conditional Discovery remains unvisited. Publish and verify the separate acceptance before Owner-forwarded D330. C02 KEEP revision 8/v40. [D329 Director acceptance](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md).
+
+## D330 reviewed symbolic exit
+
+Separate D329 acceptance was published and verified before Development. All fixed-spine predicates closed symbolically and the conditional Discovery tranche stayed unvisited. Separate review passes apply to the frozen math and literal evidence scopes. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/DECISION.md) · [Closeout](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/CLOSEOUT.md).

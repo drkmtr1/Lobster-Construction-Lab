@@ -5987,3 +5987,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D330 simultaneous spine collapse and cross-section transport
+
+**Reviewed symbolic Development. Director disposition pending.** The universal original-size caterpillar collapse, exact bank filtration and migration bound support independent restoration by supplied colored section pairs. Heterogeneous quotas, different center counts, and genuinely nonadjacent fitting noncompact pools have explicit constructions. All eight fixed source spines of the four registered originals fail even after global off-spine release, giving all 24 symbolic dispositions without Discovery. A broad extreme-weight obstruction isolates the fixed sweep limitation. [Proofs](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/PROOFS.md) · [Case scopes](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/REGISTRATION.md) · [Reviews](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D330-CROSS-SECTION-RESOURCE-TRANSPORT",
+  "investigations": [
+    "D330"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Simultaneous named collapse and exact cross-section resource transport",
+  "aliases": [
+    "alternating sweep",
+    "section bank filtration",
+    "terminal migration",
+    "opposite-polarity matching",
+    "fixed-spine obstruction"
+  ],
+  "mechanism": "Sweep the same-order named caterpillar, then independently restore disjoint local or paired sections with colored sum-matchings on exact label and difference banks.",
+  "input": "An actual witnessing spine, independently supplied collapsed sweep and actual local or pair operands covering the required sections under their exact bank and quota conditions.",
+  "topology": "Arbitrary lobster for universal named collapse. Any finite spine covered by independently compatible pairs and singleton sections for restoration.",
+  "domain": "Exact bank filtration and migration bound; complete opposite-bank matching conditions; independent adjacent heterogeneous and nonadjacent offset suppliers on their exact supports.",
+  "ports": "Original spine vertices and actual centers, terminal incidences and direct leaves, with exact inverse log.",
+  "resources": "Disjoint consecutive collapsed label/difference banks, literal terminal migrations and exact original cycles or colored allocations.",
+  "output": "An independent graceful original on proved paired domains, and scoped fixed-sweep obstructions even when all off-spine labels are released.",
+  "exclusion": "No universal independent spine or arbitrary quota compatibility selector. Fixed-sweep failures do not exclude ordinary gracefulness.",
+  "dependencies": [
+    "K-D329-MIXED-QUOTA-RESOURCE-CYCLES",
+    "K-D326-RESOURCE-CHAIN-SUPPLY",
+    "K-D321-SAME-ORDER-CORE-DESCENT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/PROOFS.md",
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/REGISTRATION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D330 simultaneous spine collapse and cross-section transport",
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/DECISION.md",
+    "handoffs/CODEX-20261203-d330-cross-section-resource-transport.md"
+  ],
+  "supersedes": []
+}
+```
