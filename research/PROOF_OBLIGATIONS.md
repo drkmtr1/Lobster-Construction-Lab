@@ -1838,3 +1838,8 @@ The D311 disposition retains every reviewed conditional limit, all 72 provisiona
 ## D316 moment rigidity and compatible exceptional placement
 
 **Director-accepted at exact symbolic scope.** The exact moment and folded-rank reconstruction streamline unit pairing for MT-03/04/07/08/09/10/11/12/13. They do not independently supply the required joint exceptional blocks, exact isolate sets or even connector/host allocation. Two provisional low-slack positives and no observed wide rescue leave arbitrary compatible even supply and MT-14 open. D309 fixed-size magnitude reduction and the ordinary residual outside the full accepted supplier union remain unchanged. [Proof](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md) · [Review](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/INDEPENDENT_REVIEW.md).
+
+
+## D317 conditional even initialization and odd ownership
+
+**Independently reviewed; pending Director C01/S04.** MT-03/04/07/08/09/10/11/12/13 gains exact even supply under the proved alpha and shell-count premises and an exact odd quotient consumer for supplied geometry. The sharp monochromatic obstruction excludes general alpha operands on the two-terminal-arm family even before alternation. Some different independent initializer or exact proof is still required for arbitrary structure. Independently compatible odd ownership and MT-14 remain open. D309's reduction and the exact residual outside the accepted ordinary union are unchanged. [Proof](../evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md).

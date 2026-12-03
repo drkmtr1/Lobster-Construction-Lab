@@ -5462,3 +5462,34 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+
+## D317 even forest shells and exact odd quotient reconstruction
+
+**Independently reviewed; pending Director C01/S04.** A balanced partition into independently alpha-labelable monochromatic components has an exact alternating-shell even initializer under the proved count conditions. A named rooted DP detects the caterpillar structural inputs and all component-count restrictions. Given the even geometry, signed-sum tree integration, literal occupancy and the pinned maximum-even port characterize the exact odd quotient lift. In the two-terminal-arm family the structural eligibility threshold is nine arms. Above it every balanced K-cross coloring forces a non-alpha hub component even before alternation. All four D317 originals are UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md) · [Separate reviews](../evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D317-EVEN-FOREST-ODD-QUOTIENT",
+  "investigations":["D317"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Alternating even forest shell and exact odd quotient integration",
+  "aliases":["monochromatic alpha components","single-window even shell","folded cross ranks","maximum-even quotient root"],
+  "mechanism":"Build exact even half-weights from alternating alpha-labeled windows, then reconstruct odd weights by component reflection and signed-sum tree integration on literal cross edges.",
+  "input":"Balanced parity partition with exact cross count and independently alpha-labeled components satisfying the shell count rule, or separately supplied even-spectrum geometry for the quotient consumer.",
+  "topology":"Named finite trees under the exact component, count and geometry assumptions; sharp structural obstruction on the two-terminal-arm lobsters.",
+  "domain":"Conditional even initializer, exact named caterpillar structural selector, and exact odd quotient reconstruction up to independent component reflections and translations.",
+  "ports":"Actual cross-edge endpoints, fixed maximum-even component, and every literal monochromatic isolate.",
+  "resources":"Two complete parity lanes, even half-weights, literal occupied sets, exact anchor interval and folded odd rank ownership.",
+  "output":"Complete even spectrum under the shell premises and named original labeling when the odd quotient admits a lift.",
+  "exclusion":"For ten or more two-terminal arms every balanced K-cross split has a non-alpha hub component. General non-alpha even supply and joint full reconstruction remain open.",
+  "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE","K-D314-MIRRORED-ODD-SPECTRUM","K-D315-INDEPENDENT-ODD-GEOMETRY"],
+  "compatibility":[],
+  "primary":["evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md","evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md"],
+  "disposition":["research/FINDINGS.md::## D317 even forest shells and exact odd quotient reconstruction","evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D317_EVEN_FOREST_SUPPLY/DECISION.md","handoffs/CODEX-20261202-d317-even-forest-supply.md"],
+  "supersedes":[]
+}
+```

@@ -8503,6 +8503,61 @@
       "title": "Odd-spectrum moment rigidity and named residual unit pairing",
       "topology": "Any finite graph in the exact parity-alphabet identity; declared D315 tree block packings for named reconstruction."
     },
+    "K-D317-EVEN-FOREST-ODD-QUOTIENT": {
+      "aliases": [
+        "monochromatic alpha components",
+        "single-window even shell",
+        "folded cross ranks",
+        "maximum-even quotient root"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D312-PHASE-BALANCED-TWO-LANE",
+        "K-D314-MIRRORED-ODD-SPECTRUM",
+        "K-D315-INDEPENDENT-ODD-GEOMETRY"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D317 even forest shells and exact odd quotient reconstruction",
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5467",
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md"
+      ],
+      "domain": "Conditional even initializer, exact named caterpillar structural selector, and exact odd quotient reconstruction up to independent component reflections and translations.",
+      "exclusion": "For ten or more two-terminal arms every balanced K-cross split has a non-alpha hub component. General non-alpha even supply and joint full reconstruction remain open.",
+      "id": "K-D317-EVEN-FOREST-ODD-QUOTIENT",
+      "input": "Balanced parity partition with exact cross count and independently alpha-labeled components satisfying the shell count rule, or separately supplied even-spectrum geometry for the quotient consumer.",
+      "investigations": [
+        "D317"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Build exact even half-weights from alternating alpha-labeled windows, then reconstruct odd weights by component reflection and signed-sum tree integration on literal cross edges.",
+      "navigation": [
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/DECISION.md",
+        "handoffs/CODEX-20261202-d317-even-forest-supply.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/DECISION.md",
+        "handoffs/CODEX-20261202-d317-even-forest-supply.md"
+      ],
+      "origin": "research/FINDINGS.md:5471",
+      "output": "Complete even spectrum under the shell premises and named original labeling when the odd quotient admits a lift.",
+      "ports": "Actual cross-edge endpoints, fixed maximum-even component, and every literal monochromatic isolate.",
+      "primary": [
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md",
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md",
+        "evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md"
+      ],
+      "resources": "Two complete parity lanes, even half-weights, literal occupied sets, exact anchor interval and folded odd rank ownership.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Alternating even forest shell and exact odd quotient integration",
+      "topology": "Named finite trees under the exact component, count and geometry assumptions; sharp structural obstruction on the two-terminal-arm lobsters."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9689,9 +9744,25 @@
       "sha256_lf": "1c374a9a125fc39522ab699528a05b12b6f1d96ba0323fc0bc38c54f506edb8d",
       "utf8_lf_bytes": 9281
     },
+    "evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md": {
+      "sha256_lf": "3adbcde27bd7b37b4255acdd27333b7f5c9d13e7fe58beb4dd51fa30523dd290",
+      "utf8_lf_bytes": 1684
+    },
     "evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md": {
       "sha256_lf": "24e076253acc5fd90defc21d764411328a466ca464ec9155793645866c152a17",
       "utf8_lf_bytes": 1772
+    },
+    "evidence/validation/D317_EVEN_FOREST_SUPPLY/DECISION.md": {
+      "sha256_lf": "defd5f8b9330e8d49eff031d94470b9ab8a5dc30aac17d9e2ca9d374db45dd57",
+      "utf8_lf_bytes": 2217
+    },
+    "evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "85b57a6af977e8a46cdbf1aa071736bfe3175b2b6d62a1865e27669b8e4397b3",
+      "utf8_lf_bytes": 2008
+    },
+    "evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md": {
+      "sha256_lf": "5c31fb793efaeed0c6b1331893b19f8a93c4494fe248910be559151c8a143693",
+      "utf8_lf_bytes": 16251
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9932,6 +10003,10 @@
     "handoffs/CODEX-20261202-d316-odd-moment-rigidity.md": {
       "sha256_lf": "d0566f6042d905f5f489cc2f0d4e33c4c0345c091e3685f363d39bcc88c78db0",
       "utf8_lf_bytes": 2179
+    },
+    "handoffs/CODEX-20261202-d317-even-forest-supply.md": {
+      "sha256_lf": "82d279a504bbaade6923edd7f543c0ac0d2a20dc47073cb0e064afc4074dc955",
+      "utf8_lf_bytes": 1564
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -10294,16 +10369,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "083accb839eaa71ecbd6981d675a47ba7a27b276edfd83dfbb51f84aeb10e74d",
-      "utf8_lf_bytes": 407111
+      "sha256_lf": "f14e1cc432d392430f4404599e4a3fb42e838a5345e48bde714741b795d108ab",
+      "utf8_lf_bytes": 407842
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "e02cd2b5c977b9291d63e78cd91f22ab1b7971bd60c1952a60496cae4adcac62",
-      "utf8_lf_bytes": 214105
+      "sha256_lf": "54b95df67bde544ac6f21677f3a50e1ee75ac5a366019d555b880474e95736b0",
+      "utf8_lf_bytes": 214900
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "4baf5a0d46d84be594a6bac4d42e55687fb89e87a6b753786745a6f9917bf4b5",
-      "utf8_lf_bytes": 575084
+      "sha256_lf": "984a48fcee1d81a695d976d8ce27f0ac9973e8febfef268690cbfd16719cfbc7",
+      "utf8_lf_bytes": 578283
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -10374,8 +10449,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "fa2ea4cedbb67038649f22ed872a62e8138b615f5344cbad0ea0a0ee0b4da60a",
-      "utf8_lf_bytes": 244071
+      "sha256_lf": "d119ea4f89366e78f2580d98246119857e08214d14b17cd0c2174a7d395bec4f",
+      "utf8_lf_bytes": 244787
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

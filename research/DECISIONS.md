@@ -1882,3 +1882,8 @@ After verified separate D315 acceptance, D316 independently reviewed the exact o
 ## D316 Director acceptance and D317 authority
 
 The Director accepts D316's exact symbolic scope and bounded Repair 1. H2 and H4 stay provisional, with registered nonfindings, optional audit caps and unvisited W predicates preserved. General joint supply remains open. The S04 reassessment after D314–D316 selects the Owner-forwarded even-first D317 packet following separate verified acceptance publication. C02 KEEP revision 4/v35. [Acceptance](../evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md).
+
+
+## D317 symbolic closeout and Director review
+
+After separate verified D316 acceptance, two independent mathematical reviews confirmed D317 conditional even shells, exact named structural selection and the odd quotient consumer. The universal structural question is resolved by the sharp two-terminal-arm threshold and stronger alpha-component obstruction. Symbolic exit before admission. H1, H3, H5 and H6 remain UNVISITED / NOT RELEASED under D317, with zero execution, repair, rerun or Certification. C02 KEEP. Sole next action independent Director C01/S04 review of D317. [Single decision](../evidence/validation/D317_EVEN_FOREST_SUPPLY/DECISION.md) · [Closeout](../evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md).

@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** The Director accepts D316's exact symbolic scope and bounded fixed repair, with provisional custody and no change to ordinary coverage. H2 and H4 remain provisional at zero slack. D317 alone is authorized after verifying separate D316 acceptance. [D316 acceptance](evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md) · [D316 closeout](evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md).
+**Current disposition:** D317 closed symbolically and awaits independent Director C01/S04 review. The two-terminal-arm family meets the alternating caterpillar-shell premises exactly through nine arms. At ten or more, every balanced phase split with the required cross count forces a non-alpha hub component. The even shell and odd quotient remain exact conditional interfaces. The four D317 originals are unvisited and unreleased. [D317 closeout](evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md) · [D317 handoff](handoffs/CODEX-20261202-d317-even-forest-supply.md).
 
 ## Checkpoints and authority
 
@@ -49,4 +49,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying separate D316 acceptance publication, execute only the Owner-authorized D317 packet.**
+**Independent Director C01/S04 review of D317.**
