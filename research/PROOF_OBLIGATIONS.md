@@ -1833,3 +1833,8 @@ The D311 disposition retains every reviewed conditional limit, all 72 provisiona
 ## D315 independent odd geometry and remaining signed even availability
 
 **Director-accepted at exact symbolic scope.** MT-03/04/07/08/09/10/11/12/13 gains separate odd-preserving lane packings, complete signed inverses for supplied even ownership and exact remaining named reconstruction. The reflected-star and central seam mechanisms have explicit bounded structural premises. Exact anchor geometry lacks a general selector jointly supplying all even connector and isolate resources. Four provisional T witnesses and two same-frame rescues delimit feasibility but do not settle that obligation or MT-14. D309's magnitude reduction and the ordinary complement outside the accepted union remain unchanged. [Proof](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md) · [Limits](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md).
+
+
+## D316 moment rigidity and compatible exceptional placement
+
+**Independently reviewed; pending Director C01/S04.** The exact moment and folded-rank reconstruction streamline unit pairing for MT-03/04/07/08/09/10/11/12/13. They do not independently supply the required joint exceptional blocks, exact isolate sets or even connector/host allocation. Two provisional low-slack positives and no observed wide rescue leave arbitrary compatible even supply and MT-14 open. D309 fixed-size magnitude reduction and the ordinary residual outside the full accepted supplier union remain unchanged. [Proof](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md) · [Review](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/INDEPENDENT_REVIEW.md).

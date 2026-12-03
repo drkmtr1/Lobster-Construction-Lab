@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D315 is Director-accepted at exact symbolic scope with provisional custody. Exact C/T nonfindings and T interruptions are unchanged. D316 alone is Owner-authorized after verified publication of the separate [D315 acceptance](evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
+**Current disposition:** D316 completed independent proof review and its single admitted Discovery tranche, pending independent Director C01/S04 review. H2 and H4 remain provisional at zero slack. Twenty-one W regions completed primary-only without a witness and two are unvisited. Exact optional audit caps and the fixed admission repair remain recorded. D315's separate Director acceptance and all older scientific statuses remain in force. [D316 closeout](evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md) · [D316 handoff](handoffs/CODEX-20261202-d316-odd-moment-rigidity.md).
 
 ## Checkpoints and authority
 
@@ -47,4 +47,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying separate D315 acceptance publication, execute only the Owner-authorized D316 packet.**
+**Independent Director C01/S04 review of D316.**

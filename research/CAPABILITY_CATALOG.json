@@ -8446,6 +8446,61 @@
       "title": "Separate odd-component packing and signed connector inverse",
       "topology": "All finite tree matched double-star odd components; selected lobster backbone sweeps for the bounded comparison."
     },
+    "K-D316-ODD-MOMENT-PAIRING": {
+      "aliases": [
+        "degree-corrected odd moment",
+        "folded tile ownership",
+        "zero unit slack",
+        "inversion bound"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D312-PHASE-BALANCED-TWO-LANE",
+        "K-D314-MIRRORED-ODD-SPECTRUM",
+        "K-D315-INDEPENDENT-ODD-GEOMETRY"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D316 odd moment and exact residual unit pairing",
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5436",
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md"
+      ],
+      "domain": "Exact odd moment, sorted/reverse extrema, modular slack, inversion bound, folded tile ordering and exact pairing in a supplied frame.",
+      "exclusion": "Selected odd-star frames can require unbounded slack. No general joint selection, ordinary coverage, computational exclusion or Director acceptance follows.",
+      "id": "K-D316-ODD-MOMENT-PAIRING",
+      "input": "Full physical parity lanes and exact odd inventory for the identity; actual fixed non-unit geometry, isolate sets and named folded ranks for the residual consumer.",
+      "investigations": [
+        "D316"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Use the exact odd spectrum to fix the squared displacement after choosing actual exceptional geometry and isolated slots. Pair both residual lanes at the required moment and named folded odd ranks, then check exact even resources.",
+      "navigation": [
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/DECISION.md",
+        "handoffs/CODEX-20261202-d316-odd-moment-rigidity.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/DECISION.md",
+        "handoffs/CODEX-20261202-d316-odd-moment-rigidity.md"
+      ],
+      "origin": "research/FINDINGS.md:5440",
+      "output": "Exact odd geometry on a supplied compatible frame, and a named original and reversal after exact even verification.",
+      "ports": "Every actual matched endpoint and genuine connector, plus each named isolate's prescribed physical host.",
+      "primary": [
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md",
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/INTERPRETATION.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md",
+        "evidence/validation/D316_ODD_MOMENT_RIGIDITY/INTERPRETATION.md"
+      ],
+      "resources": "Squared moment, both literal residual lane index sets, named folded rank map and exact even spectrum.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Odd-spectrum moment rigidity and named residual unit pairing",
+      "topology": "Any finite graph in the exact parity-alphabet identity; declared D315 tree block packings for named reconstruction."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9612,9 +9667,25 @@
       "sha256_lf": "b7c3ae76b1ed5a2735b750b9d131a221f7f4b903e42d1dcc7125feb70de52a1a",
       "utf8_lf_bytes": 13272
     },
+    "evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md": {
+      "sha256_lf": "c965c88206ad1b5940dac41904aa9a94fa4c844c7c09d5a3054dcbce288e8c4d",
+      "utf8_lf_bytes": 2075
+    },
     "evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md": {
       "sha256_lf": "21c62d4ab22159573c7bbac55d0820339a9d9f68efb398cd4fd8b1922c7cbbb2",
       "utf8_lf_bytes": 1529
+    },
+    "evidence/validation/D316_ODD_MOMENT_RIGIDITY/DECISION.md": {
+      "sha256_lf": "e8acc6ef4d015d98c13a20381628fd45de600c867bf17bf525ad8f0a9683c095",
+      "utf8_lf_bytes": 1602
+    },
+    "evidence/validation/D316_ODD_MOMENT_RIGIDITY/INTERPRETATION.md": {
+      "sha256_lf": "5886b9c984af3b048353fe397443b067078169d097eab99913f88f72f50ce5f9",
+      "utf8_lf_bytes": 3525
+    },
+    "evidence/validation/D316_ODD_MOMENT_RIGIDITY/PROOFS.md": {
+      "sha256_lf": "1c374a9a125fc39522ab699528a05b12b6f1d96ba0323fc0bc38c54f506edb8d",
+      "utf8_lf_bytes": 9281
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9851,6 +9922,10 @@
     "handoffs/CODEX-20261202-d315-independent-odd-geometry.md": {
       "sha256_lf": "386dcee208afde2b6b044969affe970e0c79746e37f9bb209abb38bc985141d8",
       "utf8_lf_bytes": 2556
+    },
+    "handoffs/CODEX-20261202-d316-odd-moment-rigidity.md": {
+      "sha256_lf": "d0566f6042d905f5f489cc2f0d4e33c4c0345c091e3685f363d39bcc88c78db0",
+      "utf8_lf_bytes": 2179
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -10213,16 +10288,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "5c9ab2880fa07a10a0d4dbf00a833af026969c61eaa12eaec35a59cc7cc3bba0",
-      "utf8_lf_bytes": 405704
+      "sha256_lf": "8730a47b33776a3bba27709049ad0472e57a6ca1b4edee1c54ec34a397673bd8",
+      "utf8_lf_bytes": 406592
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "8ff95c9354973a1216958a9668e142baa57a30d84838147432d17dc7919b05a7",
-      "utf8_lf_bytes": 213070
+      "sha256_lf": "ea54d43c61adac69f36fdd1c9fd53c8a7fb31638940a4d74545d315fe955609c",
+      "utf8_lf_bytes": 213966
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "7e4a0741659f298574f562234543640c8bc54d0355f9ab9b798331499a5b71c5",
-      "utf8_lf_bytes": 572070
+      "sha256_lf": "3e241bd0da6c4e818c888a86887d5cc92a7c4a53a221500bdd8e19a3ae8969e5",
+      "utf8_lf_bytes": 575048
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -10293,8 +10368,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "0bf9f22c2465e64852b9089c744359afe6a68f79b6163bcff5d952f5d8cc29fd",
-      "utf8_lf_bytes": 243336
+      "sha256_lf": "07921cc4faed7e8ba8614a3a1c962215bfc9e59caabbf23554f01591b8de2a5e",
+      "utf8_lf_bytes": 244078
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

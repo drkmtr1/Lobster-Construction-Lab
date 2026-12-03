@@ -1,0 +1,8 @@
+# D316 Repair 1 trigger and preserved predecessor
+
+Qualification-001's native controls completed, but separate review withholds scientific admission. The actually compared fixtures had all unit components or one non-unit component alone. The promised combination of distinct non-unit widths with residual units was missing. The entire graph moment with nonzero degree terms was not exercised. The prior source, freeze, raw receipts and lifecycle remain exact. There was no scientific admission or start.
+
+Minimal fix: add one disjoint retained fixture with path quotas (5,3,1), opposite counts (2,1,0) and two distinct non-unit widths alongside a unit. Compare exact whole geometry sets against the independent direct block oracle and check the whole-graph moment with actual named incidences. Keep the scientific roster and configuration immutable. Fresh qualification-002 uses identical scientific operands, source semantics and numerical limits. No scientific scope, budget, predicate, or runtime change. No invalidation rerun is available or needed for these unstaged scientific inputs.
+
+
+Reproducing evidence: qualification-001's exact RESULT lists direct geometry only for Fperfect, Fodd and Freflect. Their respective component width classes are all units, one unit with a spare lane slot, and one exceptional component without units. Tracing the original frozen fixed routine shows Fstrict reached only original identity inspection. The missing control is an admission-coverage defect, rather than a counterexample to the scientific generator. The separate implementation reviewer also requires a false labeling on the same exact graph and digest, distinct from the prior wrong-graph and wrong-host controls. Repair 1 adds that fixed adverse with the same checker.

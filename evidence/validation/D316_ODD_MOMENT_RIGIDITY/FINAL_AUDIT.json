@@ -1,0 +1,794 @@
+{
+  "status": "PASS",
+  "scope": "independent literal recalculation of sealed positives and disjoint native accounting, no science replay",
+  "case_count": 6,
+  "statuses": {
+    "L/PROVISIONAL_CORROBORATED_NONFINDING": 2,
+    "W/PROVISIONAL_PRIMARY_NONFINDING": 21,
+    "L/PROVISIONAL_PRIMARY_NONFINDING": 19,
+    "L/PROVISIONAL_POSITIVE": 2,
+    "W/UNVISITED": 2
+  },
+  "predicate_counts": {
+    "L/exceptional_rejections": 381,
+    "L/moment_rejections": 5728,
+    "L/moment_admitted": 667,
+    "L/other_region": 2606,
+    "L/pair_bound_rejections": 12225,
+    "L/folded_rank_failures": 1944,
+    "L/connector_conflicts": 140,
+    "L/allocation_failures": 76,
+    "L/tested": 218,
+    "W/exceptional_rejections": 318,
+    "W/moment_rejections": 4108,
+    "W/moment_admitted": 2606,
+    "W/other_region": 650,
+    "W/pair_bound_rejections": 612724,
+    "W/folded_rank_failures": 53912,
+    "W/connector_conflicts": 6427,
+    "W/allocation_failures": 217,
+    "W/tested": 6644
+  },
+  "case_counters": {
+    "matching": 376,
+    "surplus": 24,
+    "frames": 23,
+    "trials": 1860130,
+    "generated": 1121361,
+    "expanded": 1121361,
+    "allocations": 4
+  },
+  "per_region_trial_maximum": {
+    "W": 234128,
+    "L": 11780
+  },
+  "case_events_by_scope": {
+    "L": 2848032,
+    "W": 57570066,
+    "audit": 13741170,
+    "lifecycle": 2032370
+  },
+  "receipt_tail_events": 66.0,
+  "receipt_tail_bytes": 3879,
+  "worker_parent_case_sums": {
+    "events": 76191638,
+    "input_bytes": 113369469,
+    "output_bytes": 51031,
+    "case_cpu": 24.15625,
+    "case_wall": 25.16873149992898
+  },
+  "parent_shares_already_in_controller": {
+    "events": 1588.0,
+    "input_bytes": 91443,
+    "output_bytes": 8242
+  },
+  "actual_native_science_plus_bootstrap": {
+    "events": 76343042.0,
+    "input_bytes": 122964360,
+    "output_bytes": 127861,
+    "cpu_seconds": 24.9375,
+    "wall_seconds": 25.864580899942666,
+    "peak_contained_commitment": 41545728,
+    "peak_per_process_commitment": 25145344
+  },
+  "cases": {
+    "H1": {
+      "result": "54b1510639ba54f8473c89c7682376fd54e72d4001d0104a7a6eba38ce2661d0",
+      "counter_receipt": {
+        "cpu_seconds": 1.5625,
+        "wall_seconds": 1.6641998999984935,
+        "events": 3296753,
+        "input_bytes": 18889432,
+        "output_bytes": 6678
+      },
+      "structural_counters": {
+        "matching": 139,
+        "surplus": 4,
+        "frames": 3,
+        "trials": 100241,
+        "generated": 7878,
+        "expanded": 7878,
+        "allocations": 0
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_CORROBORATED_NONFINDING",
+            "trials": 4066,
+            "events": 418304,
+            "independent_audit_cap": null,
+            "direct_audit_checked": 4,
+            "moment_admitted": 4
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 4018,
+            "events": 411132,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 0
+          }
+        },
+        {
+          "frame": 1,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 478,
+            "events": 41300,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 16
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2664,
+            "events": 226902,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 104
+          }
+        },
+        {
+          "frame": 2,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_CORROBORATED_NONFINDING",
+            "trials": 84,
+            "events": 9690,
+            "independent_audit_cap": null,
+            "direct_audit_checked": 2,
+            "moment_admitted": 2
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 3123,
+            "events": 209311,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 40
+          }
+        }
+      ],
+      "attempted_count_vectors": 4
+    },
+    "H2": {
+      "result": "55a9dcd5ffcba050c65075da15d45f92e817ff6f0c24c32407d52507fddfc311",
+      "counter_receipt": {
+        "cpu_seconds": 1.34375,
+        "wall_seconds": 1.3609626999823377,
+        "events": 2955596,
+        "input_bytes": 18898393,
+        "output_bytes": 9662
+      },
+      "structural_counters": {
+        "matching": 141,
+        "surplus": 4,
+        "frames": 4,
+        "trials": 114513,
+        "generated": 10769,
+        "expanded": 10769,
+        "allocations": 2
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 130,
+            "events": 10941,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 3,
+            "witness": {
+              "observed_slack": 0,
+              "inversions": 0,
+              "unit_moment": 2.0,
+              "unit_minimum": 2.0,
+              "literal_differences": [
+                [
+                  12,
+                  10,
+                  9,
+                  6,
+                  1,
+                  14,
+                  15,
+                  13,
+                  4,
+                  11,
+                  8,
+                  7,
+                  5,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  6,
+                  9,
+                  10,
+                  12,
+                  2,
+                  3,
+                  8,
+                  7,
+                  5,
+                  11,
+                  14,
+                  15,
+                  13,
+                  4
+                ]
+              ],
+              "X": [
+                0,
+                1,
+                4,
+                5,
+                6,
+                7
+              ],
+              "Y": [
+                0,
+                1,
+                3,
+                4,
+                6,
+                7
+              ],
+              "Q": [
+                0,
+                1,
+                2,
+                3,
+                6,
+                7
+              ]
+            }
+          },
+          "W": {
+            "status": "UNVISITED",
+            "trials": 0,
+            "events": 0,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 0
+          }
+        },
+        {
+          "frame": 1,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 66,
+            "events": 5422,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 2
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2708,
+            "events": 167080,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 12
+          }
+        },
+        {
+          "frame": 2,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 850,
+            "events": 43956,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 14
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2975,
+            "events": 161832,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 18
+          }
+        },
+        {
+          "frame": 3,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 66,
+            "events": 5422,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 2
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2710,
+            "events": 168408,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 12
+          }
+        }
+      ],
+      "attempted_count_vectors": 4
+    },
+    "H3": {
+      "result": "d81d51131fb1668741d16f67e903259157b6e3463ea4bfd84afbffa52025490b",
+      "counter_receipt": {
+        "cpu_seconds": 1.578125,
+        "wall_seconds": 1.6842509999405593,
+        "events": 3391855,
+        "input_bytes": 18894072,
+        "output_bytes": 8228
+      },
+      "structural_counters": {
+        "matching": 15,
+        "surplus": 4,
+        "frames": 4,
+        "trials": 148277,
+        "generated": 8810,
+        "expanded": 8810,
+        "allocations": 0
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 526,
+            "events": 34912,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 6
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 334,
+            "events": 26486,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 0
+          }
+        },
+        {
+          "frame": 1,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 78,
+            "events": 5488,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 2
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2677,
+            "events": 165301,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 12
+          }
+        },
+        {
+          "frame": 2,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 1688,
+            "events": 86128,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 28
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 214,
+            "events": 16894,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 0
+          }
+        },
+        {
+          "frame": 3,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 78,
+            "events": 5488,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 2
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2682,
+            "events": 168456,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 12
+          }
+        }
+      ],
+      "attempted_count_vectors": 4
+    },
+    "H4": {
+      "result": "23c30f2562ebc75a62f16835b7fcf6d47e88f734c06fa77fba88640d42e575fa",
+      "counter_receipt": {
+        "cpu_seconds": 1.125,
+        "wall_seconds": 1.3287005999591202,
+        "events": 3926998,
+        "input_bytes": 18898056,
+        "output_bytes": 9551
+      },
+      "structural_counters": {
+        "matching": 29,
+        "surplus": 4,
+        "frames": 4,
+        "trials": 124553,
+        "generated": 17145,
+        "expanded": 17145,
+        "allocations": 2
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_POSITIVE",
+            "trials": 2313,
+            "events": 201915,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 14,
+            "witness": {
+              "observed_slack": 0,
+              "inversions": 0,
+              "unit_moment": 1.0,
+              "unit_minimum": 1.0,
+              "literal_differences": [
+                [
+                  13,
+                  12,
+                  11,
+                  8,
+                  3,
+                  14,
+                  15,
+                  6,
+                  2,
+                  4,
+                  5,
+                  10,
+                  9,
+                  7,
+                  1
+                ],
+                [
+                  3,
+                  8,
+                  11,
+                  12,
+                  13,
+                  1,
+                  10,
+                  9,
+                  7,
+                  2,
+                  4,
+                  5,
+                  14,
+                  15,
+                  6
+                ]
+              ],
+              "X": [
+                0,
+                1,
+                2,
+                7
+              ],
+              "Y": [
+                0,
+                1,
+                3,
+                7
+              ],
+              "Q": [
+                0,
+                1,
+                2,
+                5
+              ]
+            }
+          },
+          "W": {
+            "status": "UNVISITED",
+            "trials": 0,
+            "events": 0,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 0
+          }
+        },
+        {
+          "frame": 1,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 894,
+            "events": 71548,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 32
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 4048,
+            "events": 315238,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 168
+          }
+        },
+        {
+          "frame": 2,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 2764,
+            "events": 175370,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 132
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 4574,
+            "events": 271288,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 200
+          }
+        },
+        {
+          "frame": 3,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 896,
+            "events": 72758,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 32
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 4056,
+            "events": 320078,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 168
+          }
+        }
+      ],
+      "attempted_count_vectors": 4
+    },
+    "H5": {
+      "result": "a4a7ac015d7fe2f01c805e0f7d04f083b66acb40a9ba2f21ec020fe09e682260",
+      "counter_receipt": {
+        "cpu_seconds": 4.671875,
+        "wall_seconds": 5.031913800048642,
+        "events": 18591637,
+        "input_bytes": 18894313,
+        "output_bytes": 8302
+      },
+      "structural_counters": {
+        "matching": 20,
+        "surplus": 4,
+        "frames": 4,
+        "trials": 428964,
+        "generated": 284266,
+        "expanded": 284266,
+        "allocations": 0
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 4346,
+            "events": 237796,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 56
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 82430,
+            "events": 4295218,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 308
+          }
+        },
+        {
+          "frame": 1,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 320,
+            "events": 34836,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 4
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 65912,
+            "events": 3752676,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 192
+          }
+        },
+        {
+          "frame": 2,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 8214,
+            "events": 407494,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 136
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 61566,
+            "events": 3141910,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 328
+          }
+        },
+        {
+          "frame": 3,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 320,
+            "events": 34836,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 4
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 65856,
+            "events": 3715268,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 192
+          }
+        }
+      ],
+      "attempted_count_vectors": 4
+    },
+    "H6": {
+      "result": "af74b88f5ceb827030c30bc0d899f6a054a1a9c2cea78e9e1c2c4f96cd14c5ac",
+      "counter_receipt": {
+        "cpu_seconds": 13.875,
+        "wall_seconds": 14.098703499999829,
+        "events": 44028799,
+        "input_bytes": 18895203,
+        "output_bytes": 8610
+      },
+      "structural_counters": {
+        "matching": 32,
+        "surplus": 4,
+        "frames": 4,
+        "trials": 943582,
+        "generated": 792493,
+        "expanded": 792493,
+        "allocations": 0
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 11780,
+            "events": 575066,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 124
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 97626,
+            "events": 5069248,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 244
+          }
+        },
+        {
+          "frame": 1,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 412,
+            "events": 32618,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 4
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 226480,
+            "events": 11767528,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 140
+          }
+        },
+        {
+          "frame": 2,
+          "order": "first oriented D290",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 6284,
+            "events": 304126,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 44
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 234128,
+            "events": 11447658,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 316
+          }
+        },
+        {
+          "frame": 3,
+          "order": "stable exceptional-first folded order",
+          "L": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 412,
+            "events": 32618,
+            "independent_audit_cap": "optional_direct_audit",
+            "direct_audit_checked": null,
+            "moment_admitted": 4
+          },
+          "W": {
+            "status": "PROVISIONAL_PRIMARY_NONFINDING",
+            "trials": 226460,
+            "events": 11752154,
+            "independent_audit_cap": null,
+            "direct_audit_checked": null,
+            "moment_admitted": 140
+          }
+        }
+      ],
+      "attempted_count_vectors": 4
+    }
+  }
+}

@@ -1872,3 +1872,8 @@ After separate D314 acceptance publication, D315 independently reviewed exact se
 ## D315 Director acceptance and D316 authority
 
 D315 is Director-accepted at exact symbolic scope. The named Discovery evidence, registered nonfindings and exact incomplete or unvisited scope remain as archived, with no Certification. Only the Owner-forwarded bounded D316 campaign follows the separately verified publication. C02 KEEP. [Acceptance](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
+
+
+## D316 repaired admission and bounded closeout
+
+After verified separate D315 acceptance, D316 independently reviewed the exact odd moment, conditional residual pairing and a scoped low-slack limitation. Repair 1 addressed missing executed control coverage, preserving the first sequence, unchanged science and original bounds. Fresh independent reviews admitted the sole six-original tranche. Six cases and 23 frames sealed, with two provisional zero-slack originals. Exact corroborated, primary-only and optional audit-cap outcomes are retained and two W regions stay unvisited. No primary INCOMPLETE, scientific invalidation, rerun, Certification or successor. C02 KEEP. Sole action independent Director C01/S04 review of D316. [Single decision](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/DECISION.md) · [Closeout](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/CLOSEOUT.md).
