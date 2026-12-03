@@ -1,0 +1,9 @@
+# Independent affected implementation review
+
+**PASS for the exact test-only candidate, subject to the executed Windows and publication gates.** The separate read-only reviewer `/root/final_windows_harness_review` inspected the actual diff and production code, both earlier failure records, bounded diagnosis and complete Git stderr streams. The reviewed `tests/test_lcl_workflow.py` SHA-256 is `885f6c56aed6f3bde33aefbb869f18045d6d118f6d50680f807c119a2df3847e`. The [exact patch](TEST_HARNESS.diff) SHA-256 is `70bf77552f67df00997923c4778b87993856468f134f7f7f19ad314ad134e0c6`.
+
+The diagnostic shows identical fixture and Git bytes. Explicit UTF-8 yields U+2014 in the assertion and the production bundle. Implicit CP1252 alone yields code points 226, 8364 and 8221 and reproduces the mismatch. Both local clone calls returned 128 after a Git MSYS shell namespace access denial with status `0xC0000022`. [Diagnostic](DIAGNOSIS.json).
+
+The new fixture uses native Git initialization, per-temporary-repository autocrlf, committed seeds and forced materialization through missing named worktree files and `checkout-index --index`. It exercises both real checkout settings. The unprotected sentinel distinguishes LF and CRLF, and seven governing files and sampled archives retain exact Git and physical byte checks. Genuine edit detection, stale-current rejection, historical and invalid binding checks, strict manifest hashing, and missing-file refusal remain. Git subprocesses retain bounded timeouts and expose stderr on failure.
+
+The reviewer verified that the existing byte-preservation attributes and production helper are unchanged. The prior review remains applicable to those unaffected paths, and D323's scientific authority remains pending. The reviewer did not write, run tests, repeat diagnostics, integrate or publish.

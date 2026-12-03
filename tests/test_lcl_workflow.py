@@ -41,8 +41,10 @@ class TestWorkflow(unittest.TestCase):
         self.save_ledger()
 
     def git(self, *args, root=None):
-        return subprocess.run(["git", "-C", str(root or self.root), *args],
-                              check=True, capture_output=True, timeout=10)
+        result = subprocess.run(["git", "-C", str(root or self.root), *args],
+                                capture_output=True, timeout=10)
+        self.assertEqual(result.returncode, 0, result.stderr.decode("utf-8", errors="backslashreplace"))
+        return result
 
     def save_packet(self):
         (self.root / "packet.json").write_text(json.dumps(self.packet), encoding="utf-8")
@@ -60,14 +62,13 @@ class TestWorkflow(unittest.TestCase):
         self.assertEqual(status["modified_governing_sources"], [])
         bundle = workflow.context(self.root, "HEAD")
         for path in workflow.SOURCES:
-            self.assertIn((self.root / path).read_text(), bundle)
+            self.assertIn((self.root / path).read_bytes().decode("utf-8"), bundle)
         (self.root / "AGENTS.md").write_text("Uncommitted changed instructions")
         self.assertIn("AGENTS.md", workflow.status(self.root)["modified_governing_sources"])
         self.assertNotIn("Uncommitted changed instructions", workflow.context(self.root, "HEAD"))
 
     def test_protected_checkout_bytes_in_lf_and_crlf_repositories(self):
-        attributes = Path(__file__).parents[1] / ".gitattributes"
-        (self.root / attributes.name).write_bytes(attributes.read_bytes())
+        attributes = (Path(__file__).parents[1] / ".gitattributes").read_bytes()
         archive = "evidence/validation/LCL_WORKFLOW_TRANSITION/"
         protected = {name: (self.root / name).read_bytes() for name in workflow.SOURCES}
         snapshots = {
@@ -75,23 +76,28 @@ class TestWorkflow(unittest.TestCase):
             archive + "pre-integration/STATE.md": b"Later snapshot\n",
             archive + "INTEGRATION_CHANGES.patch": b"Exact patch bytes\n",
         }
-        for name, contents in snapshots.items():
-            path = self.root / name
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(contents)
         protected.update(snapshots)
         control = "unprotected-checkout-control.txt"
-        (self.root / control).write_bytes(b"End of line control\n")
-        self.git("add", "--", attributes.name, control, *snapshots)
-        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
-                 "commit", "-qm", "Byte-preservation fixture")
+        tracked = {**protected, control: b"End of line control\n"}
 
         for autocrlf, ending in (("false", b"\n"), ("true", b"\r\n")):
             with self.subTest(autocrlf=autocrlf), tempfile.TemporaryDirectory() as temp:
-                checkout = Path(temp) / "checkout"
-                self.git("clone", "--quiet", "--local", "--no-checkout", "-c", f"core.autocrlf={autocrlf}",
-                         str(self.root), str(checkout))
-                self.git("checkout", "--quiet", "--detach", "HEAD", root=checkout)
+                checkout = Path(temp).resolve()
+                self.git("init", "--quiet", root=checkout)
+                self.git("config", "--local", "core.autocrlf", autocrlf, root=checkout)
+                (checkout / ".gitattributes").write_bytes(attributes)
+                for name, contents in tracked.items():
+                    path = checkout / name
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(contents)
+                self.git("add", "--", ".gitattributes", *tracked, root=checkout)
+                self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+                         "commit", "-qm", "Byte-preservation fixture", root=checkout)
+
+                # Remove only the named temporary fixture copies so Git must materialize them.
+                for name in tracked:
+                    (checkout / name).unlink()
+                self.git("checkout-index", "--index", "--", *tracked, root=checkout)
                 self.assertEqual((checkout / control).read_bytes(), b"End of line control" + ending)
                 self.assertEqual(self.git("status", "--short", root=checkout).stdout, b"")
                 commit = workflow.checkpoint(checkout)
