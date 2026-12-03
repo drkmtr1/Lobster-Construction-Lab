@@ -8280,6 +8280,59 @@
       "title": "Universal phase balance and exact nonlocal two-lane reconstruction",
       "topology": "Universal nonleaf saturation on trees of order at least two and caterpillar matched backbone on lobsters."
     },
+    "K-D313-DUAL-LANE-COUPLED-GAPS": {
+      "aliases": [
+        "independent even and odd injections",
+        "one-hole criterion",
+        "common backbone ranks",
+        "folded odd intervals"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D312-PHASE-BALANCED-TWO-LANE"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D313 dual-lane embedding and coupled gap compatibility",
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5343",
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md"
+      ],
+      "domain": "Exact conditional allocation in either parity; exact one-hole formulas, D312 hub bypass at every residue and zero-host arbitrary surplus.",
+      "exclusion": "An infinite ordinarily graceful three-arm family excludes all balanced matchings and D290 sweep ranks with arbitrary independent gaps. Other graceful ranks and compatible renewal outside exact proved inputs remain open.",
+      "id": "K-D313-DUAL-LANE-COUPLED-GAPS",
+      "input": "Actual phase-balanced genuine matching, graceful rank order of the contracted caterpillar, and two increasing parity-lane injections.",
+      "investigations": [
+        "D313"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Embed a single independent graceful matched-backbone rank order in separate parity lanes, check joint fixed spectra, then allocate exact residual lane tokens to named surplus hosts.",
+      "navigation": [
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/DECISION.md",
+        "handoffs/CODEX-20261202-d313-dual-lane-embeddings.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/DECISION.md",
+        "handoffs/CODEX-20261202-d313-dual-lane-embeddings.md"
+      ],
+      "origin": "research/FINDINGS.md:5347",
+      "output": "Named original and reversal whenever joint allocation passes.",
+      "ports": "Actual phase endpoints, their matched groups and each unmatched leaf's actual host.",
+      "primary": [
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md",
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INTERPRETATION.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md",
+        "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INTERPRETATION.md"
+      ],
+      "resources": "Independent even/odd index holes and exact even half-weight and folded odd rank inventories.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Dual-lane embedding and coupled gap compatibility",
+      "topology": "All actual matched lobster backbones for the consumer; supplied zero-port and unit-arm domains for constructions."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9386,9 +9439,25 @@
       "sha256_lf": "df590274ba6c6df69b4c241fa95e16ee9ca78bbd99a4b1c427d8663550466304",
       "utf8_lf_bytes": 18662
     },
+    "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md": {
+      "sha256_lf": "7faa556fa4bf4afec9e93074e41d0b8133a88ca3b4a08fdeb0742c643517bcde",
+      "utf8_lf_bytes": 1619
+    },
     "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md": {
       "sha256_lf": "733b7dd08a1ad5f706cb0fcce8156e940721cddf547a1ed468d7837d16934708",
       "utf8_lf_bytes": 1999
+    },
+    "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/DECISION.md": {
+      "sha256_lf": "e5e4056b3dcac16d809e95a05b38072942b8547c5128e55c2eee3074fb7449da",
+      "utf8_lf_bytes": 2736
+    },
+    "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INTERPRETATION.md": {
+      "sha256_lf": "1a5be816418e11f1c05512931884e79834fa8c24f21770eda245093a66253767",
+      "utf8_lf_bytes": 2694
+    },
+    "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md": {
+      "sha256_lf": "0ab010d9e1ac94fa5cfc9ee4f8691d4b70924e177e6b537a9d2352d0715c613a",
+      "utf8_lf_bytes": 19020
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -9613,6 +9682,10 @@
     "handoffs/CODEX-20261202-d312-phase-balanced-matching.md": {
       "sha256_lf": "6c5794f18ae7aef2fbc508b951c64fb0496b8f08c42783a8cb9d2f2c9ab412b7",
       "utf8_lf_bytes": 2685
+    },
+    "handoffs/CODEX-20261202-d313-dual-lane-embeddings.md": {
+      "sha256_lf": "e096442076b04ec2a072f091e969ed37286b09f902c78767b893854211ee1cf8",
+      "utf8_lf_bytes": 2384
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -9975,16 +10048,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "23535248dd29bbd5a7ecdee430eae71dbc88d08ae04ae50c21e4119833074a5a",
-      "utf8_lf_bytes": 402398
+      "sha256_lf": "1c56ad7fb32a94c249ecd099aaffc7b6e2f56af80044a29e1a8b4387564aa09f",
+      "utf8_lf_bytes": 403024
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "a599f760cfe669cffe33acf342f90940632f0041cdaaa1618e5942eb1172cabd",
-      "utf8_lf_bytes": 210392
+      "sha256_lf": "af56cfaca4d075792473f23807896233ee606510875e9f0d50f1bde9f83cbc06",
+      "utf8_lf_bytes": 211385
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "3e1e2f607d72f5ce4003c421b5453984fa6c2543ba3c073f4ef9ba0bc3ff9fef",
-      "utf8_lf_bytes": 562482
+      "sha256_lf": "407c848f45cdb88fc75d41c3a7a227cba84ec95568f5179e185d0ec4006772d5",
+      "utf8_lf_bytes": 565430
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -10055,8 +10128,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "0ae88ee9ff86ae4f58f72deea0e0eb4ad42920e0ea99fdb758d3a33f3d9e1850",
-      "utf8_lf_bytes": 240753
+      "sha256_lf": "c8d8f2f725714618490cbc521fd4dff934dbcc74c81dc47c8c993f56fca21436",
+      "utf8_lf_bytes": 241574
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D312 is Director-accepted at exact symbolic scope. Its all-matching hub exclusion concerns the common-index architecture. All sixteen scheduled cases and both menus remain unvisited. D313 alone is Owner-authorized after verification of the separate D312 acceptance publication. [Proof](evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Closeout](evidence/validation/D312_PHASE_BALANCED_MATCHING/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d312-phase-balanced-matching.md).
+**Current disposition:** D313 closed at symbolic Development. Independent review passed exact dual-lane reconstruction, the D312 hub bypass and an all-matching, all-D290-sweep obstruction on a different ordinarily graceful family. Director disposition is pending. All twelve scheduled cases and both methods remain unvisited. [Proof](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md) · [Closeout](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d313-dual-lane-embeddings.md).
 
 ## Checkpoints and authority
 
@@ -41,4 +41,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying the separate D312 acceptance publication, execute only the Owner-authorized D313 packet.**
+**Independent Director C01/S04 review of D313.**

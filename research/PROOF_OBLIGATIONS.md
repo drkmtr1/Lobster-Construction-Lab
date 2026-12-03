@@ -1818,3 +1818,8 @@ The D311 disposition retains every reviewed conditional limit, all 72 provisiona
 ## D312 genuine matching supply and unresolved numerical compatibility
 
 **Director-accepted at exact symbolic scope.** MT-03/07/08/09/10/12/13 gains a general structural selector and a smaller actual quotient. MT-04 gains exact conditional allocation for actual named unmatched leaves. Numerical compatibility and renewal still require independent joint supply on any assigned residual domain. The universal two-lane obstruction reaches all projected indices for its family, which already has an ordinary bypass. D309's all-support finite-at-each-size reduction and the ordinary residual outside the exact accepted union are unchanged. [Proof](../evidence/validation/D312_PHASE_BALANCED_MATCHING/PROOFS.md) · [Interpretation](../evidence/validation/D312_PHASE_BALANCED_MATCHING/INTERPRETATION.md).
+
+
+## D313 coupled embeddings and remaining rank supply
+
+**Independently reviewed, pending Director disposition.** MT-03/04/07/08/09/10/11/12/13 gains exact numerical resource and port criteria on an independently supplied matched backbone. The D312 hub bypass and retained zero-root renewal give scoped compatible inputs. The all-sweep obstruction shows that D290's independent ordinary backbone labeling alone does not select numerically compatible ranks. General distributed surplus, other shared rank orders and closed compatible lifting remain open. D309 magnitude reduction and the ordinary complement outside the established supplier union remain unchanged. [Proof](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md) · [Interpretation](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INTERPRETATION.md).

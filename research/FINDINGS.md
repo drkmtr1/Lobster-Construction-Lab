@@ -5338,3 +5338,34 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+
+## D313 dual-lane embedding and coupled gap compatibility
+
+**Independently reviewed, pending Director disposition.** Separate increasing embeddings of independently graceful matched-backbone ranks give an exact named joint-allocation interface, with disjoint folded odd intervals, exact even crossing tests, even one-hole and odd extreme-port criteria. Unequal gaps bypass the D312 unit-arm hub obstruction at every residue. Arbitrary single-host surplus at an independently available rank-zero port expresses retained renewal. The three-arm family excludes all balanced matchings, all allowed D290 sweeps and all independent increasing embeddings. Arbitrary graceful common ranks remain open. The twelve scheduled predicates and both methods are unvisited. [Proof](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md) · [Independent review](../evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D313-DUAL-LANE-COUPLED-GAPS",
+  "investigations":["D313"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Dual-lane embedding and coupled gap compatibility",
+  "aliases":["independent even and odd injections","one-hole criterion","common backbone ranks","folded odd intervals"],
+  "mechanism":"Embed a single independent graceful matched-backbone rank order in separate parity lanes, check joint fixed spectra, then allocate exact residual lane tokens to named surplus hosts.",
+  "input":"Actual phase-balanced genuine matching, graceful rank order of the contracted caterpillar, and two increasing parity-lane injections.",
+  "topology":"All actual matched lobster backbones for the consumer; supplied zero-port and unit-arm domains for constructions.",
+  "domain":"Exact conditional allocation in either parity; exact one-hole formulas, D312 hub bypass at every residue and zero-host arbitrary surplus.",
+  "ports":"Actual phase endpoints, their matched groups and each unmatched leaf's actual host.",
+  "resources":"Independent even/odd index holes and exact even half-weight and folded odd rank inventories.",
+  "output":"Named original and reversal whenever joint allocation passes.",
+  "exclusion":"An infinite ordinarily graceful three-arm family excludes all balanced matchings and D290 sweep ranks with arbitrary independent gaps. Other graceful ranks and compatible renewal outside exact proved inputs remain open.",
+  "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE"],
+  "compatibility":[],
+  "primary":["evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md","evidence/validation/D313_DUAL_LANE_EMBEDDINGS/INTERPRETATION.md"],
+  "disposition":["research/FINDINGS.md::## D313 dual-lane embedding and coupled gap compatibility","evidence/validation/D313_DUAL_LANE_EMBEDDINGS/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D313_DUAL_LANE_EMBEDDINGS/DECISION.md","handoffs/CODEX-20261202-d313-dual-lane-embeddings.md"],
+  "supersedes":[]
+}
+```
