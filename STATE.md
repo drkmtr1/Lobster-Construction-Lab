@@ -2,11 +2,11 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D321 closed after independent symbolic review. Every terminal of the exact already covered Control C original admits an incompatible flattened projection, and a different projection gives an adaptive lift. The compatible-selector question remains open on the ordinary residual. All fourteen Discovery predicates remain UNVISITED / NOT RELEASED. D320 retains its accepted exact scope and all six provisional primary-only nonfindings. [D320 acceptance](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/D320_ACCEPTANCE.md) · [D320 closeout](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md).
+**Current disposition:** The Director accepts D321 at its exact symbolic scope. All fourteen conditional predicates remain UNVISITED / NOT RELEASED. D322 alone is authorized after separate verified publication of D321 acceptance. [D321 acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md) · [D321 closeout](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md).
 
 ## Checkpoints and authority
 
-- **Latest closeout, pending Director disposition:** D321, following separate D320 acceptance publication and direct readback at `407ceed7df184ac7219c2220b3714adbd9bd7279`. [Closeout](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d321-same-order-core-descent.md).
+- **Latest Director acceptance:** D321 at its exact symbolic scope. [D321 acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md) · [D321 handoff](handoffs/CODEX-20261202-d321-same-order-core-descent.md).
 
 - **Latest Director acceptance:** D320 at its exact symbolic and preparation-repair scopes. [Director acceptance](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/D320_ACCEPTANCE.md).
 
@@ -59,4 +59,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D321.**
+**After verifying separate D321 acceptance publication, execute only the Owner-authorized D322 packet.**

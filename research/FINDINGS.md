@@ -5587,7 +5587,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D321 strict same-order core descent and conditional projection restoration
 
-**Independently reviewed, pending Director disposition.** Moving a terminal core host's pendants to its sole core neighbor preserves exact order and strictly reduces the actual nonleaf core. Per supplied projection the global consumer and degree-weighted parity screen hold on the exact named target. The local fixed-outside consumer has an iff reflection criterion. Control C refutes unrestricted robustness at all its terminals while admitting a distinct adaptive local lift. It is already ordinarily supplied through D290. All fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/PROOFS.md) · [Independent review](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md).
+**Director-accepted at exact symbolic scope.** Moving a terminal core host's pendants to its sole core neighbor preserves exact order and strictly reduces the actual nonleaf core. Per supplied projection the global consumer and degree-weighted parity screen hold on the exact named target. The local fixed-outside consumer has an iff reflection criterion. Control C refutes unrestricted robustness at all its terminals while admitting a distinct adaptive local lift. It is already ordinarily supplied through D290. All fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/PROOFS.md) · [Independent review](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -5597,7 +5597,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D321"
   ],
   "kind": "reconstruction",
-  "status": "pending",
+  "status": "accepted",
   "title": "Strict same-order core descent and exact projection restoration",
   "aliases": [
     "flatten terminal core vertex",
@@ -5633,7 +5633,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D321 strict same-order core descent and conditional projection restoration",
     "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md",
-    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/INDEPENDENT_REVIEW.md"
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/DECISION.md",

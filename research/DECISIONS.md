@@ -1922,3 +1922,7 @@ The Director accepts D320's exact supplied-class theorem, linear binary residual
 ## D321 symbolic exit and terminal review
 
 After separate D320 acceptance publication, D321 completed independent symbolic review. The strict descent and exact local and global consumers are retained pending Director review. The all-terminal robust obstruction and adaptive success on Control C meet the authorized decisive scoped exit. All fourteen registered predicates remain UNVISITED / NOT RELEASED. D.1, Discovery, repairs, reruns and Certification were not invoked. C02 KEEP revision 6/v37. Sole next action independent Director C01/S04 review of D321. [Single decision](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/DECISION.md) · [Closeout](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md).
+
+## D321 Director acceptance and D322 authority
+
+The Director accepts the exact D321 symbolic scope and clarifies the self-complementary residue ray. The fourteen conditional predicates remain unvisited, and compatible selection on the ordinary residual stays open. C02 KEEP revision 6/v37. D322 alone is Owner-forwarded after separate acceptance readback. [D321 Director acceptance](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
