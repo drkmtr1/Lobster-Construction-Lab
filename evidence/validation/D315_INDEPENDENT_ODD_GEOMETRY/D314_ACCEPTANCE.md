@@ -1,0 +1,7 @@
+# Director acceptance of D314
+
+The Director accepts D314 at aef2713ec31464e759b30d3b3fbd271b8ac59f3e, following separate D313 acceptance 2c379df19f09b064420cca3dcf0d2746bbcb47fe. Accepted symbolic scope is universal independent odd-spectrum supply, exact inverse connector integration and isolate allocation, odd-preserving exchanges, gap connectivity and precisely scoped renewal. General even availability and ordinary universality remain open. The ten audited A witnesses retain PROVISIONAL custody, and separate B traversals remain UNVISITED. All earlier dispositions and evidence are preserved. [D314 proof](../D314_MIRRORED_ODD_COMPONENTS/PROOFS.md) · [Actual scope](../D314_MIRRORED_ODD_COMPONENTS/INTERPRETATION.md) · [Archive](../D314_MIRRORED_ODD_COMPONENTS/MANIFEST.json).
+
+The Director did not independently inspect the local checkout or rerun the Windows lifecycle. Executor intake directly verified one clean local worktree on the matching remote branch, exclusive reads of two old lock files, no competing writer observed, four live authority source blobs, all 1,216 current and earlier manifested entries totaling 16,298,469 bytes, eight protected blobs, baseline tag and peel, both read-only upstream pins and the required ancestry. C02 KEEP operative baseline revision 4 and v35. External settings remain Owner-controlled.
+
+Only the Owner-forwarded bounded D315 campaign is authorized after verified publication of this separate acceptance.

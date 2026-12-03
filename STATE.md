@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D314 completed independent symbolic review and the admitted ten-case diagnostic. Full odd-spectrum supply is universal for finite trees. All ten A witnesses passed literal audit and belong to B, with no separate B traversals. Discovery evidence remains provisional and general even supply stays open. Director disposition is pending. [Proof](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md) · [Closeout](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d314-mirrored-odd-components.md).
+**Current disposition:** D314 is Director-accepted at exact symbolic scope. All ten A witnesses remain provisional and separate B traversals unvisited. General even availability remains open. D315 alone is authorized after verified publication of the separate [D314 acceptance](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D313 symbolic scope. [Director acceptance](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).
+- **Latest Director acceptance:** D314 symbolic scope. [Director acceptance](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D313 symbolic scope. [Director acceptance](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** D312 symbolic scope. [Director acceptance](evidence/validation/D313_DUAL_LANE_EMBEDDINGS/D312_ACCEPTANCE.md).
 
@@ -43,4 +45,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D314.**
+**After verifying separate D314 acceptance publication, execute only the Owner-authorized D315 packet.**

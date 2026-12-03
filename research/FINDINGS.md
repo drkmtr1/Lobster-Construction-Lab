@@ -5373,7 +5373,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D314 mirrored odd-spectrum supply and exact even consumers
 
-**Independently reviewed, pending Director disposition.** On every finite original tree, actual matched double-star components and mirrored isolated slots give the full odd spectrum and exact vertex alphabet independently of even geometry. Given proposed distinct even connector ownership the signed inverse on the actual tree and exact isolated-leaf allocation characterize the declared lift. Odd-safe exchanges connect gap-capacity states without changing individual odd weights. Perfect-matching, zero-port and scoped two-host one-group suppliers are exact. The admitted ten case Menu A outputs all passed independent literal and reversal audits and belong to B. Eight first witnesses use distributed isolated demands. All results are PROVISIONAL, with separate B traversals unvisited and even supply on arbitrary originals open. [Proof](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md) · [Exact band and witnessed scope](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/INTERPRETATION.md).
+**Director-accepted at exact symbolic scope.** On every finite original tree, actual matched double-star components and mirrored isolated slots give the full odd spectrum and exact vertex alphabet independently of even geometry. Given proposed distinct even connector ownership the signed inverse on the actual tree and exact isolated-leaf allocation characterize the declared lift. Odd-safe exchanges connect gap-capacity states without changing individual odd weights. Perfect-matching, zero-port and scoped two-host one-group suppliers are exact. The admitted ten case Menu A outputs all passed independent literal and reversal audits and belong to B. Eight first witnesses use distributed isolated demands. All results are PROVISIONAL, with separate B traversals unvisited and even supply on arbitrary originals open. [Proof](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md) · [Exact band and witnessed scope](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/INTERPRETATION.md).
 
 ```lcl-capability
 {
@@ -5381,7 +5381,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D314-MIRRORED-ODD-SPECTRUM",
   "investigations":["D314"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Mirrored complete odd spectrum and inverse even reconstruction",
   "aliases":["matched double stars","opposite spectrum","mirrored isolate gaps","signed inverse connector ownership"],
   "mechanism":"Tile physical lanes by matching components and mirrored isolate slots to get all odd weights, then recover proposed even connector weights by signed tree integration and exact residual named allocation.",
@@ -5395,7 +5395,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE"],
   "compatibility":[],
   "primary":["evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md","evidence/validation/D314_MIRRORED_ODD_COMPONENTS/INTERPRETATION.md"],
-  "disposition":["research/FINDINGS.md::## D314 mirrored odd-spectrum supply and exact even consumers","evidence/validation/D314_MIRRORED_ODD_COMPONENTS/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D314 mirrored odd-spectrum supply and exact even consumers","evidence/validation/D314_MIRRORED_ODD_COMPONENTS/CLOSEOUT.md","evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D314_MIRRORED_ODD_COMPONENTS/DECISION.md","handoffs/CODEX-20261202-d314-mirrored-odd-components.md"],
   "supersedes":[]
 }
