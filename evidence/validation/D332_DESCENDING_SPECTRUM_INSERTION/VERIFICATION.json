@@ -1,0 +1,65 @@
+{
+  "mode": "symbolic proof and exact certificate custody",
+  "checks": {
+    "research_index": "PASS",
+    "capability_catalog": "PASS",
+    "diff_check": "PASS",
+    "local_links_and_anchors": "PASS",
+    "linked_paths_checked": 119,
+    "math_review": "PASS",
+    "custody_review": "PASS",
+    "checker_control_endpoints": 20,
+    "checker_literal_differences": 110,
+    "further_single_cut_checks": 3,
+    "fixed_root_plans": 19
+  },
+  "exact_reviewed_sha256": {
+    "PROOFS.md": "a2914cbf2d12660b879a878b939ae136e9147c5627822f8fccf83320e1fe4c16",
+    "LIMITATION.md": "a449a9bc43c89f39d111c05f01f2af1a65df32d435e1d0887ba5b3a0e7810410",
+    "CONTROLS.md": "9b451ab4a07938fa5dc3138c4206954a83cb8eab9b98e6ec14f6139eb17926d9",
+    "REGISTRATION.md": "929d718e1ac47d1a5f3c5843e397ebca1d8f3a9c82ae003e15b12ea9d05fb0b2",
+    "ORIGINALS.json": "73c37f2bcfef55b6bf5aa23f6d733e732748e96e3f126ec2338c2ab04e953a3b",
+    "LITERAL_CHECKS.json": "1242ea6a00a661ea8aa793d82581b28ac28f43f6f4a941e277b5541d45e18cef"
+  },
+  "protected_checker": {
+    "path": "lcl/verify.py",
+    "bytes": 14075,
+    "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "git_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7"
+  },
+  "literal_custody_Python": {
+    "version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "exe_sha256": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203"
+  },
+  "D331_acceptance_parent": "6f671c61f54dfaa538da765f95025204653659dd",
+  "D331_raw_manifest_at_intake": {
+    "files": 14,
+    "bytes": 206029
+  },
+  "D330_raw_manifest_at_intake": {
+    "files": 13,
+    "bytes": 130069
+  },
+  "protected_baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_pins_verified_at_intake": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "preserved_malformed_capture_sha256": "9e1736c43d19118e6ce4302118af337109491ecc52757dfb949bad6a7940b0c2",
+  "navigation": [
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1371782,
+      "sha256": "5ac83a713b04511d794d14335a7db3b016935992ba12a11c2b1fd97ac0646d30",
+      "git_blob": "2a66b628253386e2fc1648ba4649583942873718"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 557854,
+      "sha256": "b8d0b54c6cdeac8dac6c2b1b40c1cd6c8dba3a2e3b48e009840f0d2760fdac44",
+      "git_blob": "e7e92d763fd11e70e1665851917237077494cb70"
+    }
+  ],
+  "discovery_release": "UNVISITED / NOT RELEASED after reviewed symbolic resolution"
+}

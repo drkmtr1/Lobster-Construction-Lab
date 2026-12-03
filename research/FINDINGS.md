@@ -6093,3 +6093,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D332 descending-spectrum insertion and adaptive growth obstruction
+
+**Reviewed symbolic Development. Director disposition pending.** Single-cut unit feasibility is equivalent to independently growing every amount at that cut, and exact ordered-pair coefficients govern simultaneous independent growth. At a literal representative the seam equals D281's zero column, and a first valid empty-host insertion creates such a representative. The actual caterpillar sweep and direct-root renewal give independent suppliers on stated domains. Every support-minimal subdivided bouquet with at least three arms obstructs adaptive G. S1 has symbolic A/H everywhere registered and no G. S2/S3 and conditional Discovery remain unvisited. [Proofs](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/PROOFS.md) · [Limits](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/LIMITATION.md) · [Reviews](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D332-DESCENDING-SPECTRUM-INSERTION",
+  "investigations": [
+    "D332"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Descending-spectrum seams for simultaneous exact pendant growth",
+  "aliases": [
+    "single cut",
+    "virtual zero column",
+    "simultaneous rank growth",
+    "support-minimal base",
+    "bouquet full-support obstruction"
+  ],
+  "mechanism": "Shift each old label by its exact rooted prefix sum, match single or coupled intended gap starts, and preserve both full palettes at actual hosts.",
+  "input": "An actual named alternating graceful base and individually supplied valid cut/host pairs with their shared compatibility conditions.",
+  "topology": "Finite rooted trees for the exact insertion and root renewal, with caterpillar path suppliers and all-root subdivided bouquet limitations.",
+  "domain": "Exact unit and all-increment equivalence, independently compatible fixed slots, genuine empty hosts on the stated paths and direct-root extensions.",
+  "ports": "Actual zero root, original ancestor order, named hosts and distinct numerical thresholds backed by their literal prefix edges.",
+  "resources": "Biased rooted path shifts, all vertex gaps and exact edge-weight blocks with named reconstruction.",
+  "output": "Independent arbitrary growth at all admitted ports, and explicit full-support obstructions allowing every alternating base and root in the stated family.",
+  "exclusion": "No complete independent selector for arbitrary core/support, no general restriction on A or H, and no accepted ordinary coverage expansion.",
+  "dependencies": [
+    "K-D331-DESCENDING-SPECTRUM-REPAIR",
+    "K-D330-CROSS-SECTION-RESOURCE-TRANSPORT",
+    "K-D329-MIXED-QUOTA-RESOURCE-CYCLES"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/PROOFS.md",
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/LIMITATION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D332 descending-spectrum insertion and adaptive growth obstruction",
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/DECISION.md",
+    "handoffs/CODEX-20261203-d332-descending-spectrum-insertion.md"
+  ],
+  "supersedes": []
+}
+```

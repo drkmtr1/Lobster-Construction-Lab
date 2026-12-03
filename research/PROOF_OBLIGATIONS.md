@@ -1900,3 +1900,7 @@ The universal same-order collapse and exact scoped lift are Director-accepted. [
 ## D331 independent compact-spectrum and collision-removal selection
 
 A complete compact spectrum and a within-layer injective seed are independently available. General injectivity, or a different independent seed and terminating exact repair rule, is still required to complete MT-03/04 with MT-07 or an ordinary bypass. The Director accepts the all-root counterexample and retires the specified universal seed theorem. [D331 Director acceptance](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/D331_ACCEPTANCE.md). D309 and the exact accepted ordinary residual continue at their stated domains. [Proofs](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/PROOFS.md) · [Decision](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/DECISION.md).
+
+## D332 independent arbitrary-magnitude and support reconstruction
+
+Exact gap and signed precedence criteria give compatible growth on a supplied base, including creation of new representatives on an independently swept caterpillar path. General independent support-minimal compatibility fails on an unbounded family, so complete MT-03/04 with MT-07 needs a different selectable base or growth method, or an exact ordinary bypass. D309 and the accepted residual retain scope. [Proofs](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/PROOFS.md) · [Decision](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/DECISION.md).

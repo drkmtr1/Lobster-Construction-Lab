@@ -1,0 +1,1811 @@
+{
+  "schema": 1,
+  "scope": "fixed symbolic certificate and arithmetic cross-checks only",
+  "originals_sha256": "73c37f2bcfef55b6bf5aa23f6d733e732748e96e3f126ec2338c2ab04e953a3b",
+  "checker_sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+  "original_reversal_certificates": 20,
+  "literal_differences": 110,
+  "P3": {
+    "source": {
+      "original": {
+        "graph": {
+          "vertices": [
+            "r",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ]
+          ]
+        },
+        "root": "r",
+        "labels": {
+          "r": 0,
+          "u": 2,
+          "v": 1
+        },
+        "edge_child_order": [
+          "u",
+          "v"
+        ],
+        "differences": [
+          2,
+          1
+        ]
+      },
+      "reverse": {
+        "graph": {
+          "vertices": [
+            "v",
+            "u",
+            "r"
+          ],
+          "edges": [
+            [
+              "v",
+              "u"
+            ],
+            [
+              "u",
+              "r"
+            ]
+          ]
+        },
+        "root": "v",
+        "labels": {
+          "v": 0,
+          "u": 2,
+          "r": 1
+        },
+        "edge_child_order": [
+          "u",
+          "r"
+        ],
+        "differences": [
+          2,
+          1
+        ]
+      },
+      "reversal_map": {
+        "r": "v",
+        "u": "u",
+        "v": "r"
+      }
+    },
+    "cuts": [
+      {
+        "slot": 1,
+        "host": "r",
+        "b": {
+          "r": 0,
+          "u": 0,
+          "v": 0
+        },
+        "d": 3,
+        "sign": 1,
+        "p": 3,
+        "eligible": true,
+        "valid": true
+      },
+      {
+        "slot": 2,
+        "host": "u",
+        "b": {
+          "r": 0,
+          "u": 1,
+          "v": 1
+        },
+        "d": 2,
+        "sign": -1,
+        "p": 1,
+        "eligible": true,
+        "valid": true
+      },
+      {
+        "slot": 3,
+        "host": "v",
+        "b": {
+          "r": 0,
+          "u": 1,
+          "v": 0
+        },
+        "d": 1,
+        "sign": 1,
+        "p": 2,
+        "eligible": true,
+        "valid": true
+      }
+    ],
+    "ordered_pair_checks": [
+      {
+        "i": 0,
+        "j": 1,
+        "lhs": 0,
+        "rhs": 0
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "lhs": 0,
+        "rhs": 0
+      },
+      {
+        "i": 1,
+        "j": 0,
+        "lhs": 1,
+        "rhs": 1
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "lhs": 1,
+        "rhs": 1
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "lhs": 1,
+        "rhs": 1
+      },
+      {
+        "i": 2,
+        "j": 1,
+        "lhs": 0,
+        "rhs": 0
+      }
+    ],
+    "single": [
+      {
+        "cut": {
+          "slot": 1,
+          "host": "r",
+          "b": {
+            "r": 0,
+            "u": 0,
+            "v": 0
+          },
+          "d": 3,
+          "sign": 1,
+          "p": 3,
+          "eligible": true,
+          "valid": true
+        },
+        "labels": {
+          "r": 0,
+          "u": 2,
+          "v": 1,
+          "rr": 3
+        },
+        "graph": {
+          "vertices": [
+            "r",
+            "rr",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "r",
+              "rr"
+            ]
+          ]
+        }
+      },
+      {
+        "cut": {
+          "slot": 2,
+          "host": "u",
+          "b": {
+            "r": 0,
+            "u": 1,
+            "v": 1
+          },
+          "d": 2,
+          "sign": -1,
+          "p": 1,
+          "eligible": true,
+          "valid": true
+        },
+        "labels": {
+          "r": 0,
+          "u": 3,
+          "v": 2,
+          "uu": 1
+        },
+        "graph": {
+          "vertices": [
+            "r",
+            "u",
+            "uu",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "u",
+              "uu"
+            ]
+          ]
+        }
+      },
+      {
+        "cut": {
+          "slot": 3,
+          "host": "v",
+          "b": {
+            "r": 0,
+            "u": 1,
+            "v": 0
+          },
+          "d": 1,
+          "sign": 1,
+          "p": 2,
+          "eligible": true,
+          "valid": true
+        },
+        "labels": {
+          "r": 0,
+          "u": 3,
+          "v": 1,
+          "vv": 2
+        },
+        "graph": {
+          "vertices": [
+            "r",
+            "u",
+            "v",
+            "vv"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "v",
+              "vv"
+            ]
+          ]
+        }
+      }
+    ],
+    "growth": [
+      {
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "starts": [
+          5,
+          1,
+          3
+        ],
+        "checked": {
+          "original": {
+            "graph": {
+              "vertices": [
+                "r",
+                "rr",
+                "u",
+                "uu",
+                "v",
+                "vv"
+              ],
+              "edges": [
+                [
+                  "r",
+                  "u"
+                ],
+                [
+                  "u",
+                  "v"
+                ],
+                [
+                  "r",
+                  "rr"
+                ],
+                [
+                  "u",
+                  "uu"
+                ],
+                [
+                  "v",
+                  "vv"
+                ]
+              ]
+            },
+            "root": "r",
+            "labels": {
+              "r": 0,
+              "u": 4,
+              "v": 2,
+              "rr": 5,
+              "uu": 1,
+              "vv": 3
+            },
+            "edge_child_order": [
+              "rr",
+              "u",
+              "uu",
+              "v",
+              "vv"
+            ],
+            "differences": [
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          },
+          "reverse": {
+            "graph": {
+              "vertices": [
+                "v",
+                "vv",
+                "u",
+                "uu",
+                "r",
+                "rr"
+              ],
+              "edges": [
+                [
+                  "v",
+                  "u"
+                ],
+                [
+                  "u",
+                  "r"
+                ],
+                [
+                  "v",
+                  "vv"
+                ],
+                [
+                  "u",
+                  "uu"
+                ],
+                [
+                  "r",
+                  "rr"
+                ]
+              ]
+            },
+            "root": "v",
+            "labels": {
+              "v": 0,
+              "u": 4,
+              "r": 2,
+              "vv": 5,
+              "uu": 1,
+              "rr": 3
+            },
+            "edge_child_order": [
+              "vv",
+              "u",
+              "uu",
+              "r",
+              "rr"
+            ],
+            "differences": [
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          },
+          "reversal_map": {
+            "r": "v",
+            "u": "u",
+            "v": "r",
+            "rr": "vv",
+            "vv": "rr",
+            "uu": "uu"
+          }
+        }
+      },
+      {
+        "counts": [
+          1,
+          2,
+          1
+        ],
+        "starts": [
+          6,
+          1,
+          4
+        ],
+        "checked": {
+          "original": {
+            "graph": {
+              "vertices": [
+                "r",
+                "rr",
+                "u",
+                "uu",
+                "uu2",
+                "v",
+                "vv"
+              ],
+              "edges": [
+                [
+                  "r",
+                  "u"
+                ],
+                [
+                  "u",
+                  "v"
+                ],
+                [
+                  "r",
+                  "rr"
+                ],
+                [
+                  "u",
+                  "uu"
+                ],
+                [
+                  "u",
+                  "uu2"
+                ],
+                [
+                  "v",
+                  "vv"
+                ]
+              ]
+            },
+            "root": "r",
+            "labels": {
+              "r": 0,
+              "u": 5,
+              "v": 3,
+              "rr": 6,
+              "uu": 1,
+              "uu2": 2,
+              "vv": 4
+            },
+            "edge_child_order": [
+              "rr",
+              "u",
+              "uu",
+              "uu2",
+              "v",
+              "vv"
+            ],
+            "differences": [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          },
+          "reverse": {
+            "graph": {
+              "vertices": [
+                "v",
+                "vv",
+                "u",
+                "uu",
+                "uu2",
+                "r",
+                "rr"
+              ],
+              "edges": [
+                [
+                  "v",
+                  "u"
+                ],
+                [
+                  "u",
+                  "r"
+                ],
+                [
+                  "v",
+                  "vv"
+                ],
+                [
+                  "u",
+                  "uu"
+                ],
+                [
+                  "u",
+                  "uu2"
+                ],
+                [
+                  "r",
+                  "rr"
+                ]
+              ]
+            },
+            "root": "v",
+            "labels": {
+              "v": 0,
+              "u": 5,
+              "r": 3,
+              "vv": 6,
+              "uu": 1,
+              "uu2": 2,
+              "rr": 4
+            },
+            "edge_child_order": [
+              "vv",
+              "u",
+              "uu",
+              "uu2",
+              "r",
+              "rr"
+            ],
+            "differences": [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          },
+          "reversal_map": {
+            "r": "v",
+            "u": "u",
+            "v": "r",
+            "rr": "vv",
+            "vv": "rr",
+            "uu": "uu",
+            "uu2": "uu2"
+          }
+        }
+      }
+    ]
+  },
+  "incompatible_star": {
+    "original": {
+      "vertices": [
+        "a",
+        "b",
+        "c",
+        "r"
+      ],
+      "edges": [
+        [
+          "r",
+          "a"
+        ],
+        [
+          "r",
+          "b"
+        ],
+        [
+          "r",
+          "c"
+        ]
+      ]
+    },
+    "base": {
+      "r": 0,
+      "a": 3,
+      "b": 2,
+      "c": 1
+    },
+    "cuts": [
+      {
+        "slot": 3,
+        "host": "a",
+        "b": {
+          "r": 0,
+          "a": 1,
+          "b": 1,
+          "c": 0
+        },
+        "d": 2,
+        "sign": -1,
+        "p": 2,
+        "eligible": true,
+        "valid": true
+      },
+      {
+        "slot": 4,
+        "host": "r",
+        "b": {
+          "r": 0,
+          "a": 1,
+          "b": 1,
+          "c": 1
+        },
+        "d": 1,
+        "sign": 1,
+        "p": 1,
+        "eligible": true,
+        "valid": true
+      }
+    ],
+    "invalid_graph": {
+      "vertices": [
+        "a",
+        "b",
+        "c",
+        "r",
+        "x",
+        "y"
+      ],
+      "edges": [
+        [
+          "r",
+          "a"
+        ],
+        [
+          "r",
+          "b"
+        ],
+        [
+          "r",
+          "c"
+        ],
+        [
+          "a",
+          "x"
+        ],
+        [
+          "r",
+          "y"
+        ]
+      ]
+    },
+    "duplicates": {
+      "r": 0,
+      "a": 5,
+      "b": 4,
+      "c": 2,
+      "x": 2,
+      "y": 1
+    },
+    "actual_starts": [
+      2,
+      1
+    ]
+  },
+  "S1_named_A_and_H": [
+    {
+      "named_automorphism": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "z": "z"
+      },
+      "certificate": {
+        "original": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "z",
+          "labels": {
+            "z": 0,
+            "B": 6,
+            "C": 5,
+            "b": 2,
+            "A": 3,
+            "a": 1,
+            "c": 4
+          },
+          "edge_child_order": [
+            "B",
+            "C",
+            "b",
+            "A",
+            "a",
+            "c"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reverse": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "z",
+          "labels": {
+            "z": 0,
+            "B": 6,
+            "C": 5,
+            "b": 2,
+            "A": 3,
+            "a": 1,
+            "c": 4
+          },
+          "edge_child_order": [
+            "B",
+            "C",
+            "b",
+            "A",
+            "a",
+            "c"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reversal_map": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "a": "a",
+          "b": "b",
+          "c": "c",
+          "z": "z"
+        }
+      }
+    },
+    {
+      "named_automorphism": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "z": "z"
+      },
+      "certificate": {
+        "original": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "A",
+          "labels": {
+            "A": 0,
+            "z": 6,
+            "B": 1,
+            "a": 4,
+            "C": 3,
+            "c": 5,
+            "b": 2
+          },
+          "edge_child_order": [
+            "z",
+            "B",
+            "a",
+            "C",
+            "c",
+            "b"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reverse": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "A",
+          "labels": {
+            "A": 0,
+            "z": 6,
+            "B": 1,
+            "a": 4,
+            "C": 3,
+            "c": 5,
+            "b": 2
+          },
+          "edge_child_order": [
+            "z",
+            "B",
+            "a",
+            "C",
+            "c",
+            "b"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reversal_map": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "a": "a",
+          "b": "b",
+          "c": "c",
+          "z": "z"
+        }
+      }
+    },
+    {
+      "named_automorphism": {
+        "A": "B",
+        "B": "A",
+        "C": "C",
+        "a": "b",
+        "b": "a",
+        "c": "c",
+        "z": "z"
+      },
+      "certificate": {
+        "original": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "B",
+          "labels": {
+            "B": 0,
+            "z": 6,
+            "A": 1,
+            "b": 4,
+            "C": 3,
+            "c": 5,
+            "a": 2
+          },
+          "edge_child_order": [
+            "z",
+            "A",
+            "b",
+            "C",
+            "c",
+            "a"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reverse": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "B",
+          "labels": {
+            "B": 0,
+            "z": 6,
+            "A": 1,
+            "b": 4,
+            "C": 3,
+            "c": 5,
+            "a": 2
+          },
+          "edge_child_order": [
+            "z",
+            "A",
+            "b",
+            "C",
+            "c",
+            "a"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reversal_map": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "a": "a",
+          "b": "b",
+          "c": "c",
+          "z": "z"
+        }
+      }
+    },
+    {
+      "named_automorphism": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "a": "c",
+        "b": "b",
+        "c": "a",
+        "z": "z"
+      },
+      "certificate": {
+        "original": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "C",
+          "labels": {
+            "C": 0,
+            "z": 6,
+            "B": 1,
+            "c": 4,
+            "A": 3,
+            "a": 5,
+            "b": 2
+          },
+          "edge_child_order": [
+            "z",
+            "B",
+            "c",
+            "A",
+            "a",
+            "b"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reverse": {
+          "graph": {
+            "vertices": [
+              "A",
+              "B",
+              "C",
+              "a",
+              "b",
+              "c",
+              "z"
+            ],
+            "edges": [
+              [
+                "z",
+                "A"
+              ],
+              [
+                "z",
+                "B"
+              ],
+              [
+                "z",
+                "C"
+              ],
+              [
+                "A",
+                "a"
+              ],
+              [
+                "B",
+                "b"
+              ],
+              [
+                "C",
+                "c"
+              ]
+            ]
+          },
+          "root": "C",
+          "labels": {
+            "C": 0,
+            "z": 6,
+            "B": 1,
+            "c": 4,
+            "A": 3,
+            "a": 5,
+            "b": 2
+          },
+          "edge_child_order": [
+            "z",
+            "B",
+            "c",
+            "A",
+            "a",
+            "b"
+          ],
+          "differences": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "reversal_map": {
+          "A": "A",
+          "B": "B",
+          "C": "C",
+          "a": "a",
+          "b": "b",
+          "c": "c",
+          "z": "z"
+        }
+      }
+    }
+  ],
+  "D281": {
+    "source": {
+      "vertices": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "edges": [
+        [
+          "7",
+          "0"
+        ],
+        [
+          "0",
+          "6"
+        ],
+        [
+          "6",
+          "1"
+        ],
+        [
+          "7",
+          "3"
+        ],
+        [
+          "7",
+          "5"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "4"
+        ]
+      ]
+    },
+    "opposite_and_zero_columns": {
+      "3": {
+        "7": 0,
+        "6": 0,
+        "5": 0,
+        "4": 0,
+        "2": 0,
+        "1": 0,
+        "3": 1
+      },
+      "5": {
+        "7": 0,
+        "6": 0,
+        "5": 0,
+        "4": 0,
+        "2": 0,
+        "1": 0,
+        "3": -1
+      },
+      "4": {
+        "7": 0,
+        "6": 0,
+        "5": 0,
+        "4": 0,
+        "2": 0,
+        "1": 0,
+        "3": 0
+      }
+    },
+    "coupled": {
+      "original": {
+        "graph": {
+          "vertices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "extra3",
+            "extra5"
+          ],
+          "edges": [
+            [
+              "7",
+              "0"
+            ],
+            [
+              "0",
+              "6"
+            ],
+            [
+              "6",
+              "1"
+            ],
+            [
+              "7",
+              "3"
+            ],
+            [
+              "7",
+              "5"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "4"
+            ],
+            [
+              "7",
+              "extra3"
+            ],
+            [
+              "7",
+              "extra5"
+            ]
+          ]
+        },
+        "root": "0",
+        "labels": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 5,
+          "5": 6,
+          "6": 8,
+          "7": 9,
+          "extra3": 4,
+          "extra5": 7
+        },
+        "edge_child_order": [
+          "7",
+          "6",
+          "1",
+          "3",
+          "extra3",
+          "4",
+          "5",
+          "extra5",
+          "2"
+        ],
+        "differences": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "reverse": {
+        "graph": {
+          "vertices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "extra3",
+            "extra5"
+          ],
+          "edges": [
+            [
+              "7",
+              "0"
+            ],
+            [
+              "0",
+              "6"
+            ],
+            [
+              "6",
+              "1"
+            ],
+            [
+              "7",
+              "3"
+            ],
+            [
+              "7",
+              "5"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "4"
+            ],
+            [
+              "7",
+              "extra3"
+            ],
+            [
+              "7",
+              "extra5"
+            ]
+          ]
+        },
+        "root": "0",
+        "labels": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 5,
+          "5": 6,
+          "6": 8,
+          "7": 9,
+          "extra3": 4,
+          "extra5": 7
+        },
+        "edge_child_order": [
+          "7",
+          "6",
+          "1",
+          "3",
+          "extra3",
+          "4",
+          "5",
+          "extra5",
+          "2"
+        ],
+        "differences": [
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "reversal_map": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "extra3": "extra3",
+        "extra5": "extra5"
+      }
+    }
+  },
+  "renewal": [
+    {
+      "original": {
+        "graph": {
+          "vertices": [
+            "r",
+            "s",
+            "s-leaf",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "s",
+              "r"
+            ],
+            [
+              "s",
+              "s-leaf"
+            ]
+          ]
+        },
+        "root": "s",
+        "labels": {
+          "r": 3,
+          "u": 1,
+          "v": 2,
+          "s": 0,
+          "s-leaf": 4
+        },
+        "edge_child_order": [
+          "s-leaf",
+          "r",
+          "u",
+          "v"
+        ],
+        "differences": [
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "reverse": {
+        "graph": {
+          "vertices": [
+            "r",
+            "s",
+            "s-leaf",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "s",
+              "r"
+            ],
+            [
+              "s",
+              "s-leaf"
+            ]
+          ]
+        },
+        "root": "s",
+        "labels": {
+          "r": 3,
+          "u": 1,
+          "v": 2,
+          "s": 0,
+          "s-leaf": 4
+        },
+        "edge_child_order": [
+          "s-leaf",
+          "r",
+          "u",
+          "v"
+        ],
+        "differences": [
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "reversal_map": {
+        "r": "r",
+        "s": "s",
+        "s-leaf": "s-leaf",
+        "u": "u",
+        "v": "v"
+      }
+    },
+    {
+      "original": {
+        "graph": {
+          "vertices": [
+            "r",
+            "s",
+            "s-leaf",
+            "t",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "s",
+              "r"
+            ],
+            [
+              "s",
+              "s-leaf"
+            ],
+            [
+              "t",
+              "s"
+            ]
+          ]
+        },
+        "root": "t",
+        "labels": {
+          "r": 2,
+          "u": 4,
+          "v": 3,
+          "s": 5,
+          "s-leaf": 1,
+          "t": 0
+        },
+        "edge_child_order": [
+          "s",
+          "s-leaf",
+          "r",
+          "u",
+          "v"
+        ],
+        "differences": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "reverse": {
+        "graph": {
+          "vertices": [
+            "r",
+            "s",
+            "s-leaf",
+            "t",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "r",
+              "u"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "s",
+              "r"
+            ],
+            [
+              "s",
+              "s-leaf"
+            ],
+            [
+              "t",
+              "s"
+            ]
+          ]
+        },
+        "root": "t",
+        "labels": {
+          "r": 2,
+          "u": 4,
+          "v": 3,
+          "s": 5,
+          "s-leaf": 1,
+          "t": 0
+        },
+        "edge_child_order": [
+          "s",
+          "s-leaf",
+          "r",
+          "u",
+          "v"
+        ],
+        "differences": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      "reversal_map": {
+        "r": "r",
+        "s": "s",
+        "s-leaf": "s-leaf",
+        "t": "t",
+        "u": "u",
+        "v": "v"
+      }
+    }
+  ],
+  "adverses": [
+    "host precedence",
+    "threshold decrease",
+    "incompatible distinct cuts",
+    "duplicate labels",
+    "wrong original"
+  ]
+}

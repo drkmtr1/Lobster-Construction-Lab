@@ -2010,3 +2010,7 @@ After separately verified D330 acceptance, the adaptive canonical seed architect
 ## D331 Director acceptance and D332 intake
 
 D331 is accepted at exact symbolic scope, with the universal prescribed-seed repair hypothesis retired and the conditional numerical landscape unvisited. Separate verified publication precedes Owner-forwarded D332. C02 KEEP revision 8/v40. [D331 Director acceptance](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/D331_ACCEPTANCE.md).
+
+## D332 reviewed consequential symbolic exit
+
+Separate verified D331 acceptance preceded Development. The reviewed all-root compatible-cut obstruction for every support-minimal subdivided bouquet with at least three arms meets the issued consequential symbolic exit. Conditional Discovery remained unvisited. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/DECISION.md) · [Closeout](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/CLOSEOUT.md).
