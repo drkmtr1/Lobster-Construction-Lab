@@ -5584,3 +5584,61 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D321 strict same-order core descent and conditional projection restoration
+
+**Independently reviewed, pending Director disposition.** Moving a terminal core host's pendants to its sole core neighbor preserves exact order and strictly reduces the actual nonleaf core. Per supplied projection the global consumer and degree-weighted parity screen hold on the exact named target. The local fixed-outside consumer has an iff reflection criterion. Control C refutes unrestricted robustness at all its terminals while admitting a distinct adaptive local lift. It is already ordinarily supplied through D290. All fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/PROOFS.md) · [Independent review](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D321-SAME-ORDER-CORE-DESCENT",
+  "investigations": [
+    "D321"
+  ],
+  "kind": "reconstruction",
+  "status": "pending",
+  "title": "Strict same-order core descent and exact projection restoration",
+  "aliases": [
+    "flatten terminal core vertex",
+    "same-order core induction",
+    "surviving-core projection",
+    "local reflection transfer"
+  ],
+  "mechanism": "Move the actual terminal core host's leaves to its sole core neighbor, then restore the terminal through exact host-colored residual allocation or an invariant donor subset.",
+  "input": "Actual named original lobster and an independent graceful flattened source, or a supplied surviving-core projection with exact source feasibility.",
+  "topology": "One actual terminal of the nonleaf caterpillar core, its adjacent core donor and the entire actual pendant inventory.",
+  "domain": "Strict structural descent on all nontrivial lobster cores. Exact reconstruction at supplied coordinates, plus an iff local criterion when outside labels are frozen.",
+  "ports": "Actual chosen terminal and donor, surviving-core labels and original named pendant pools.",
+  "resources": "Complete original label and difference sets, with exact actual host quotas and retained core incidences.",
+  "output": "Smaller core at identical order, and exact literal original reconstruction when compatible coordinates are supplied.",
+  "exclusion": "Unrestricted robustness fails at every terminal on an already ordinarily supplied nine-vertex control. Compatible selection on the true ordinary residual stays open.",
+  "dependencies": [],
+  "compatibility": [
+    {
+      "mode": "analogy",
+      "target": "K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
+      "basis": "An alternative strict core reduction using a different alphabet size and rank transport."
+    },
+    {
+      "mode": "analogy",
+      "target": "K-D311-GLOBAL-RELEASE-ENDPOINT",
+      "basis": "Global host-colored residual allocation and degree-weighted parity with a different source and coordinate transport."
+    }
+  ],
+  "primary": [
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/PROOFS.md",
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/HAND_CHECKS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D321 strict same-order core descent and conditional projection restoration",
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/CLOSEOUT.md",
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/INDEPENDENT_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/DECISION.md",
+    "handoffs/CODEX-20261202-d321-same-order-core-descent.md"
+  ],
+  "supersedes": []
+}
+```

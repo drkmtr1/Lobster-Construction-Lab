@@ -1,0 +1,9 @@
+# D321 symbolic closeout
+
+D320's Director acceptance was separately published and directly read back at `407ceed7df184ac7219c2220b3714adbd9bd7279` before this work. The six D320 provisional primary-only nonfindings, both accepted bounded preparation repairs and all earlier dispositions retain their original scopes. C02 KEEP revision 6/v37. [Acceptance record](D320_ACCEPTANCE.md).
+
+D321 independently reviewed universal same-order descent, exact global restoration at supplied surviving-core coordinates, the parity screen and the iff reflection condition for local restoration. On a nine-vertex Control C tree already covered by D290, each actual terminal admits an incompatible graceful flattened projection, and another projection admits an exact local and global restoration. Unrestricted robustness is false. Compatible selection on the exact residual remains open, including the residual-domain robust and adaptive questions. Strict structural descent advances MT-07, while the MT-03/04 supply interface and complete MT-07 closure still require universal numerical compatibility. [Proof](PROOFS.md) · [Independent review](INDEPENDENT_REVIEW.md) · [Interpretation](INTERPRETATION.md).
+
+The issued decisive scoped symbolic exit precedes D.1. All fourteen terminal predicates are UNVISITED / NOT RELEASED, with zero scientific frames, workers, qualification runs, repairs, reruns or Certification. There is no new ordinary coverage and no change to D309. The actual graphs and inverse logs are archived without generated candidate labels. [Registration](REGISTRATION.md) · [Graph roster](ORIGINALS.json) · [Accounting](ACCOUNTING.md) · [Manifest](MANIFEST.json) · [Verified handoff](../../../handoffs/CODEX-20261202-d321-same-order-core-descent.md).
+
+**Sole next action: independent Director C01/S04 review of D321.**
