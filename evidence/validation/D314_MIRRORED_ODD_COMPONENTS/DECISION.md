@@ -1,0 +1,12 @@
+# D314 selection record
+
+Owner-forwarded D314 is the sole bounded campaign after separately published and verified D313 acceptance at 2c379df19f09b064420cca3dcf0d2746bbcb47fe. C02 KEEP revision 4/v35. MT-03/04/07/08/09/10/11/12/13. [Acceptance](D313_ACCEPTANCE.md) · [Execution](../../../docs/RESEARCH_EXECUTION.md) · [Selection](../../../docs/RESEARCH_SELECTION.md) · [Packet template](../../../handoffs/RESEARCH_PACKET_TEMPLATE.md).
+
+Independently produce the odd spectrum first. Vary the order of actual genuine matched components, their two local corner orientations and the distribution of mirrored isolated slots. D289/D293/D303 supply related component changes and exact allocation tools, but a common graceful backbone rank order or a known target is unnecessary for the odd theorem. Compute the inverse of proposed even connector ownership for menu A and directly distribute mirrored slots without prescribed bands in menu B. Their comparison separates capacity-infeasible ownership from failure of exact joint isolate allocation. [Primary derivation](PROOFS.md) · [Registration and limits](REGISTRATION.md).
+
+The remaining independent even-spectrum question is open at mathematical review. Restricted sufficient cases and failures do not decide it. Therefore the planned next stage is the registered ten-original Discovery diagnostic once all D.1 gates pass. Finite positives are provisional. No historical scientific replay, certification, additional case or strategy is authorized. S07 bridge is independent actual-original odd supply and a useful exact arithmetic state space for even allocation; the gap is joint existence of compatible order, odd-leaf ownership, corners and even resource placement on arbitrary structures. The ordinary complement remains the accepted original universe outside the exact supplier union including D309. STOP after bounded closeout for independent Director C01/S04.
+
+
+## Actual terminal disposition
+
+Executed D.1 fixed, stale and interruption admission passed, with independent review of exact bindings. All ten cases completed under the one serial initial tranche. Each A witness belongs to B and the separately traversed B menus remain unvisited. No repair, cap, rerun or Certification. The reviewed universal odd theorem and conditional even mechanisms do not resolve general even supply. Independent Director C01/S04 is the sole next action. [Admission](ADMISSION_REVIEWS.md) · [Results and exact consequences](INTERPRETATION.md) · [Closeout](CLOSEOUT.md).

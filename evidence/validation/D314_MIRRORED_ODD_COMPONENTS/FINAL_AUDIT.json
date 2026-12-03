@@ -1,0 +1,529 @@
+{
+  "status": "PASS archive and literal audit; results PROVISIONAL",
+  "starts": 10,
+  "worker_verifier_calls": 20,
+  "sealed_payloads": 30,
+  "audited_differences": 264.0,
+  "source_objects": 45,
+  "runtime_objects": 99,
+  "preserved_menus": "All A positives, B INCLUDED_BY_A with independent B traversal unvisited",
+  "cases": [
+    {
+      "id": "C3-1",
+      "order": 9,
+      "matching": 4,
+      "surplus": 0.0,
+      "shift": 0,
+      "gap_h": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        3,
+        2,
+        1
+      ],
+      "missing_halfweights": [
+        4
+      ],
+      "same_hosts": "a",
+      "odd_edges": 4,
+      "even_edges": 4,
+      "literal_checks": 2,
+      "capacity_rejections": 96,
+      "allocation_rejections": 96,
+      "primary_events": 126911,
+      "audit_events": 24713,
+      "lifecycle_events": 294542,
+      "counts": {
+        "matching": 32,
+        "surplus": 12,
+        "orders": 65,
+        "trials": 291,
+        "generated": 4,
+        "expanded": 4,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 0.734375,
+        "wall_seconds": 0.9186783999903128,
+        "events": 446166,
+        "input_bytes": 18750228,
+        "output_bytes": 3557
+      },
+      "result_sha256": "4b9ff485a7ff37524a69234a735f35db89294e8320bdb3c30abb6acf12e7ac5e",
+      "archive_sha256": "d2f44cad99e1c41f087a4a4518cb50604e074c325b668f805c91870547c12075"
+    },
+    {
+      "id": "C3-2",
+      "order": 13,
+      "matching": 5,
+      "surplus": 1.0,
+      "shift": 1,
+      "gap_h": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        3,
+        5,
+        4,
+        2
+      ],
+      "missing_halfweights": [
+        1,
+        6
+      ],
+      "same_hosts": "p0,p2",
+      "odd_edges": 6,
+      "even_edges": 6,
+      "literal_checks": 2,
+      "capacity_rejections": 1,
+      "allocation_rejections": 0,
+      "primary_events": 113646,
+      "audit_events": 49087,
+      "lifecycle_events": 294558,
+      "counts": {
+        "matching": 32,
+        "surplus": 182,
+        "orders": 115,
+        "trials": 4,
+        "generated": 6,
+        "expanded": 6,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 0.703125,
+        "wall_seconds": 0.923605400021188,
+        "events": 457291,
+        "input_bytes": 18750973,
+        "output_bytes": 3806
+      },
+      "result_sha256": "389c7b554cc9e91ed5980f86175bcafb6969d5423f2bd9d17a68b349f68c396f",
+      "archive_sha256": "d171d84abf9a29cb986930c6d1dabd381d86d006285394a7c4d2e8e7c857ebb0"
+    },
+    {
+      "id": "C4-1",
+      "order": 11,
+      "matching": 5,
+      "surplus": 0.0,
+      "shift": 0,
+      "gap_h": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "missing_halfweights": [
+        5
+      ],
+      "same_hosts": "p0",
+      "odd_edges": 5,
+      "even_edges": 5,
+      "literal_checks": 2,
+      "capacity_rejections": 0,
+      "allocation_rejections": 0,
+      "primary_events": 47110,
+      "audit_events": 35898,
+      "lifecycle_events": 294546,
+      "counts": {
+        "matching": 64,
+        "surplus": 8,
+        "orders": 67,
+        "trials": 3,
+        "generated": 4,
+        "expanded": 4,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 0.640625,
+        "wall_seconds": 0.7055297000333667,
+        "events": 377554,
+        "input_bytes": 18750511,
+        "output_bytes": 3650
+      },
+      "result_sha256": "8abb2a1f0c8a48ea2e08610c6c134d0794608003ec13d9fafdbfba38a8512e0e",
+      "archive_sha256": "f83609bc2d30f8343a139809356b5d7f64649488fb7c542ef46b29093045f3c5"
+    },
+    {
+      "id": "C4-2",
+      "order": 14,
+      "matching": 5,
+      "surplus": 2.0,
+      "shift": 2,
+      "gap_h": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        6,
+        4,
+        5,
+        3
+      ],
+      "missing_halfweights": [
+        1,
+        2
+      ],
+      "same_hosts": "p2,p4",
+      "odd_edges": 7,
+      "even_edges": 6,
+      "literal_checks": 2,
+      "capacity_rejections": 686,
+      "allocation_rejections": 96,
+      "primary_events": 418711,
+      "audit_events": 58034,
+      "lifecycle_events": 294558,
+      "counts": {
+        "matching": 64,
+        "surplus": 24,
+        "orders": 38,
+        "trials": 1046,
+        "generated": 6,
+        "expanded": 6,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 0.515625,
+        "wall_seconds": 0.6075805000727996,
+        "events": 771303,
+        "input_bytes": 18751126,
+        "output_bytes": 3857
+      },
+      "result_sha256": "c689aef6d5cc774068d8020c10e1db583a0fea0dd368d1ca4aac18bd8a84163f",
+      "archive_sha256": "ef9947a40e4d7acb7ad2220325d8aac35b14e83f725416bf49c67cf678af8615"
+    },
+    {
+      "id": "M2-1",
+      "order": 14,
+      "matching": 5,
+      "surplus": 2.0,
+      "shift": 2,
+      "gap_h": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        4,
+        3,
+        5,
+        6
+      ],
+      "missing_halfweights": [
+        1,
+        2
+      ],
+      "same_hosts": "a,d",
+      "odd_edges": 7,
+      "even_edges": 6,
+      "literal_checks": 2,
+      "capacity_rejections": 458,
+      "allocation_rejections": 24,
+      "primary_events": 252500,
+      "audit_events": 56550,
+      "lifecycle_events": 294558,
+      "counts": {
+        "matching": 128,
+        "surplus": 48,
+        "orders": 28,
+        "trials": 645,
+        "generated": 55,
+        "expanded": 55,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 0.6875,
+        "wall_seconds": 0.7774472000310197,
+        "events": 603608,
+        "input_bytes": 18751074,
+        "output_bytes": 3835
+      },
+      "result_sha256": "7cfc12ec055d89c3003409056fafe9feeb9cbb98687c3a28711e1ad74196ba21",
+      "archive_sha256": "fa496da37ccb95218c8eb4b89625661431234fbc597dbe09f4c30a0780f45b9d"
+    },
+    {
+      "id": "M2-2",
+      "order": 17,
+      "matching": 5,
+      "surplus": 3.0,
+      "shift": 3,
+      "gap_h": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        4,
+        5,
+        7,
+        6
+      ],
+      "missing_halfweights": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "same_hosts": "b,c,d",
+      "odd_edges": 8,
+      "even_edges": 8,
+      "literal_checks": 2,
+      "capacity_rejections": 22485,
+      "allocation_rejections": 472,
+      "primary_events": 8182313,
+      "audit_events": 82232,
+      "lifecycle_events": 294574,
+      "counts": {
+        "matching": 128,
+        "surplus": 282,
+        "orders": 192,
+        "trials": 28370,
+        "generated": 165,
+        "expanded": 165,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 1.21875,
+        "wall_seconds": 1.3363330999854952,
+        "events": 8559119,
+        "input_bytes": 18751850,
+        "output_bytes": 4098
+      },
+      "result_sha256": "b124032d13cf4b2e10a56163c9191d2f10f0fa120776ba37105408362e089de5",
+      "archive_sha256": "ece233515846867fd71b88fa6fa63258f254a2cc750399917c0be70e1accee52"
+    },
+    {
+      "id": "M3-1",
+      "order": 15,
+      "matching": 6,
+      "surplus": 1.0,
+      "shift": 1,
+      "gap_h": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        4,
+        5,
+        3,
+        2,
+        6
+      ],
+      "missing_halfweights": [
+        1,
+        7
+      ],
+      "same_hosts": "b,p4",
+      "odd_edges": 7,
+      "even_edges": 7,
+      "literal_checks": 2,
+      "capacity_rejections": 9281,
+      "allocation_rejections": 512,
+      "primary_events": 4174212,
+      "audit_events": 65044,
+      "lifecycle_events": 294562,
+      "counts": {
+        "matching": 128,
+        "surplus": 36,
+        "orders": 220,
+        "trials": 13060,
+        "generated": 6,
+        "expanded": 6,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 1.0,
+        "wall_seconds": 1.1691925000632182,
+        "events": 4533818,
+        "input_bytes": 18751277,
+        "output_bytes": 3903
+      },
+      "result_sha256": "3f714f40d51647af28f1b15644e5e7cd97dc422780ab7a156fe48ec822f390a7",
+      "archive_sha256": "e10d9cc1577a0b1f8b6af1d036ab8b0355eafaa71a4bab8eb7b5e0f5698c9de6"
+    },
+    {
+      "id": "M3-2",
+      "order": 16,
+      "matching": 6,
+      "surplus": 2.0,
+      "shift": 1,
+      "gap_h": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "connector_halfweights": [
+        3,
+        5,
+        2,
+        4,
+        6
+      ],
+      "missing_halfweights": [
+        1,
+        7
+      ],
+      "same_hosts": "a,p4",
+      "odd_edges": 8,
+      "even_edges": 7,
+      "literal_checks": 2,
+      "capacity_rejections": 8033,
+      "allocation_rejections": 224,
+      "primary_events": 3382464,
+      "audit_events": 73565,
+      "lifecycle_events": 294566,
+      "counts": {
+        "matching": 128,
+        "surplus": 28,
+        "orders": 96,
+        "trials": 11012,
+        "generated": 6,
+        "expanded": 6,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 1.015625,
+        "wall_seconds": 1.080094699980691,
+        "events": 3750595,
+        "input_bytes": 18751424,
+        "output_bytes": 3957
+      },
+      "result_sha256": "52c4e2a80bf7ed53d5907ca8a31a3aa0ec136fe95438ef4f860ce9159cc3123e",
+      "archive_sha256": "73ae8ac42c91d377f846c2ea8af234345cb295703e79cad7f9fd5f876ff24ee4"
+    },
+    {
+      "id": "M4-1",
+      "order": 16,
+      "matching": 5,
+      "surplus": 3.0,
+      "shift": 3,
+      "gap_h": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        5,
+        6,
+        7,
+        4
+      ],
+      "missing_halfweights": [
+        1,
+        2,
+        3
+      ],
+      "same_hosts": "a,c",
+      "odd_edges": 8,
+      "even_edges": 7,
+      "literal_checks": 2,
+      "capacity_rejections": 987,
+      "allocation_rejections": 48,
+      "primary_events": 427274,
+      "audit_events": 74699,
+      "lifecycle_events": 294566,
+      "counts": {
+        "matching": 256,
+        "surplus": 27,
+        "orders": 12,
+        "trials": 1298,
+        "generated": 48,
+        "expanded": 48,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 0.6875,
+        "wall_seconds": 0.7776530000846833,
+        "events": 796539,
+        "input_bytes": 18751513,
+        "output_bytes": 3984
+      },
+      "result_sha256": "9b7bbc6e816d1b8ef7a98afad09078acdc97b9333350bf94b002f782910c636d",
+      "archive_sha256": "86c0650f07f94af93e2d6b0701ebd13771fc5e6a6de280a411e74e55f85cc6c4"
+    },
+    {
+      "id": "M4-2",
+      "order": 17,
+      "matching": 7,
+      "surplus": 1.0,
+      "shift": 1,
+      "gap_h": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "connector_halfweights": [
+        4,
+        5,
+        6,
+        3,
+        2,
+        7
+      ],
+      "missing_halfweights": [
+        1,
+        8
+      ],
+      "same_hosts": "b,c",
+      "odd_edges": 8,
+      "even_edges": 8,
+      "literal_checks": 2,
+      "capacity_rejections": 7041,
+      "allocation_rejections": 640,
+      "primary_events": 4078471,
+      "audit_events": 82330,
+      "lifecycle_events": 294570,
+      "counts": {
+        "matching": 256,
+        "surplus": 256,
+        "orders": 89,
+        "trials": 10244,
+        "generated": 6,
+        "expanded": 6,
+        "allocations": 2
+      },
+      "case_totals": {
+        "cpu_seconds": 1.0,
+        "wall_seconds": 1.0995289999991655,
+        "events": 4455371,
+        "input_bytes": 18751565,
+        "output_bytes": 4001
+      },
+      "result_sha256": "06a2b48624e940ff8ba5b64ce10063f7633a2742ab5ebbcd074839911fc9d622",
+      "archive_sha256": "4b1a80066fae34d603df65f5ff71b0a09ba0f42e254c2d311f1daa43592bba63"
+    }
+  ]
+}

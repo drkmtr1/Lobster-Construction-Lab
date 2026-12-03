@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D313 is Director-accepted at its exact symbolic scope. Arbitrary graceful common rank supply remains open. All twelve D313 originals and both menus remain unvisited. D314 alone is authorized after verified publication of the separate [D313 acceptance](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).
+**Current disposition:** D314 completed independent symbolic review and the admitted ten-case diagnostic. Full odd-spectrum supply is universal for finite trees. All ten A witnesses passed literal audit and belong to B, with no separate B traversals. Discovery evidence remains provisional and general even supply stays open. Director disposition is pending. [Proof](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md) · [Closeout](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d314-mirrored-odd-components.md).
 
 ## Checkpoints and authority
 
@@ -43,4 +43,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying separate D313 acceptance publication, execute only the Owner-authorized D314 packet.**
+**Independent Director C01/S04 review of D314.**

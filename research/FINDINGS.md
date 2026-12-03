@@ -5369,3 +5369,34 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+
+## D314 mirrored odd-spectrum supply and exact even consumers
+
+**Independently reviewed, pending Director disposition.** On every finite original tree, actual matched double-star components and mirrored isolated slots give the full odd spectrum and exact vertex alphabet independently of even geometry. Given proposed distinct even connector ownership the signed inverse on the actual tree and exact isolated-leaf allocation characterize the declared lift. Odd-safe exchanges connect gap-capacity states without changing individual odd weights. Perfect-matching, zero-port and scoped two-host one-group suppliers are exact. The admitted ten case Menu A outputs all passed independent literal and reversal audits and belong to B. Eight first witnesses use distributed isolated demands. All results are PROVISIONAL, with separate B traversals unvisited and even supply on arbitrary originals open. [Proof](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md) · [Exact band and witnessed scope](../evidence/validation/D314_MIRRORED_ODD_COMPONENTS/INTERPRETATION.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D314-MIRRORED-ODD-SPECTRUM",
+  "investigations":["D314"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Mirrored complete odd spectrum and inverse even reconstruction",
+  "aliases":["matched double stars","opposite spectrum","mirrored isolate gaps","signed inverse connector ownership"],
+  "mechanism":"Tile physical lanes by matching components and mirrored isolate slots to get all odd weights, then recover proposed even connector weights by signed tree integration and exact residual named allocation.",
+  "input":"Actual named tree and its independently supplied genuine phase-balanced matching; compatible even connector ownership and isolate assignment where a full lift is claimed.",
+  "topology":"All finite trees for independent odd supply; caterpillar matched-backbone orders when using the declared sweep menu.",
+  "domain":"Universal odd inventory and alphabet, exact conditional even inverses and allocation, fixed-capacity odd-safe exchanges, scoped zero and two-host ports, and ten provisional witnesses.",
+  "ports":"Actual genuine endpoints, nonmatched connectors and original isolated leaf demands.",
+  "resources":"Both literal label lanes, folded complementary odd sums, even connector half-weights and exact residual isolate slots.",
+  "output":"Complete exact odd spectrum on every original tree and exact original/reversal whenever the even interface is independently compatible.",
+  "exclusion":"No arbitrary even availability, graceful-state connectivity, ordinary residual closure or whole-menu claim for B. All named Discovery witnesses remain provisional.",
+  "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE"],
+  "compatibility":[],
+  "primary":["evidence/validation/D314_MIRRORED_ODD_COMPONENTS/PROOFS.md","evidence/validation/D314_MIRRORED_ODD_COMPONENTS/INTERPRETATION.md"],
+  "disposition":["research/FINDINGS.md::## D314 mirrored odd-spectrum supply and exact even consumers","evidence/validation/D314_MIRRORED_ODD_COMPONENTS/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D314_MIRRORED_ODD_COMPONENTS/DECISION.md","handoffs/CODEX-20261202-d314-mirrored-odd-components.md"],
+  "supersedes":[]
+}
+```
