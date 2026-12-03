@@ -5280,7 +5280,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D311 global projected release and bounded endpoint repair
 
-**Separate mathematical and Discovery reviews passed. Director C01/S04 disposition pending.** Global release consumes only the unchanged quotient core projection, with exact residual colors, gap screens and parity. Endpoints supply a partial matching with defect at most q_u+q_v+k+3. Exact colored augmenting paths and cycles give the displacement law. Terminal relays and a root-zero reservoir give scoped independent supply and capacity-based renewal. On the 72 fixed provisional operands, 21 of 36 local failures were rescued, 15 still failed joint allocation, and 12 of 57 global positives require interior gaps. Arbitrary branch compatibility and ordinary residual coverage remain open. [Proof](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Interpretation](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md).
+**Director-accepted at exact symbolic and recovery scope.** Global release consumes only the unchanged quotient core projection, with exact residual colors, gap screens and parity. Endpoints supply a partial matching with defect at most q_u+q_v+k+3. Exact colored augmenting paths and cycles give the displacement law. Terminal relays and a root-zero reservoir give scoped independent supply and capacity-based renewal. On the 72 fixed provisional operands, 21 of 36 local failures were rescued, 15 still failed joint allocation, and 12 of 57 global positives require interior gaps. Arbitrary branch compatibility and ordinary residual coverage remain open. [Proof](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Interpretation](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md).
 
 ```lcl-capability
 {
@@ -5288,7 +5288,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D311-GLOBAL-RELEASE-ENDPOINT",
   "investigations":["D311"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Global projected release and bounded endpoint repair",
   "aliases":["global core projection","pendant release","bounded augmenting paths","root-zero terminal reservoir"],
   "mechanism":"Preserve only transported unchanged actual core coordinates and recover exact pendant counts by a colored perfect matching.",
@@ -5302,7 +5302,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D310-CORE-EDGE-ADAPTIVE-SPLIT","K-D309-COMMON-CENTER-MAGNITUDE"],
   "compatibility":[],
   "primary":["evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md","evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md"],
-  "disposition":["research/FINDINGS.md::## D311 global projected release and bounded endpoint repair","evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D311 global projected release and bounded endpoint repair","evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md","evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md","handoffs/CODEX-20261202-d311-global-release.md"],
   "supersedes":[]
 }

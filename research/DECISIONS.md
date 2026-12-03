@@ -1832,3 +1832,7 @@ The Director accepts D310's exact structural reduction, gap and released-palette
 ## D311 bounded global release and recovery closeout
 
 D311 independently reviewed the symbolic projection, deficit and terminal sufficient scopes. Both exact searches completed 72 predicates after the preserved binder repair and atomic-admission recovery. Three sealed early cases were carried, the one failed pre-compute start was the sole qualifying invalidation case, and 68 unstarted initial inputs continued. No replay of completed inputs or quotient generation. Twenty-one of 36 former local failures lifted, fifteen retain provisional global joint failures and twelve of the fifty-seven liftable inputs require interior gaps. C02 KEEP. Independent Director C01/S04 review is the sole terminal action. [Decision](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md).
+
+## D311 Director acceptance and D312 intake
+
+The Director accepts D311 at its exact symbolic and recovery scopes, preserving all 72 provisional predicates and earlier dispositions. C02 KEEP. Once separate verified publication passes, D312 alone tests phase-balanced matching and independent numerical supplies for the exact nonlocal lane consumers. [D311 acceptance](../evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md) · [D312 decision](../evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md).

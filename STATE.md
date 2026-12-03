@@ -2,13 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current objective:** D311 Development and the bounded Discovery tranche closed, awaiting independent Director C01/S04 review.
+**Current objective:** D312 phase-balanced matching and nonlocal parity reconstruction, the sole authorized task after separate D311 acceptance readback.
 
 ## Checkpoints and authority
 
-- **Pending D311 closeout:** Reviewed global projected release, endpoint defect and scoped terminal renewal. All 72 provisional operands completed. Of 36 prior local failures, 21 lift globally and 15 retain joint failures despite admissible core geometry. Twelve globally liftable cases need interior gaps. Two scoped repairs consumed, with one exact pre-computation invalidation rerun and no replay of earlier audited successes. D310 acceptance was published first at 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef. [Proof](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Closeout](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d311-global-release.md).
+- **Latest Director acceptance:** [D311 acceptance](evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md). Reviewed global projected release, endpoint defect and scoped terminal renewal. All 72 provisional operands completed. Of 36 prior local failures, 21 lift globally and 15 retain joint failures despite admissible core geometry. Twelve globally liftable cases need interior gaps. Two scoped repairs consumed, with one exact pre-computation invalidation rerun and no replay of earlier audited successes. D310 acceptance was published first at 0dc55963e28e9ea50d7ff53f807bbc57b79a6eef. [Proof](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/PROOFS.md) · [Closeout](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d311-global-release.md).
 
-- **Latest Director acceptance:** [D310 acceptance](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md). Reviewed strict core-edge contraction and exact conditional split. Thirty-six actual edges give both a positive and a complete local failure in Discovery, with 19 contrasts and two C4-2 INCOMPLETE streams. Results remain provisional. Separate D309 acceptance 2587154287c81bf55a3f11a260e8dd7f8b9eb453 was published and verified first. [D310 proofs](evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Closeout](evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d310-core-edge-split.md).
+- **Earlier Director acceptance:** [D310 acceptance](evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/D310_ACCEPTANCE.md). Reviewed strict core-edge contraction and exact conditional split. Thirty-six actual edges give both a positive and a complete local failure in Discovery, with 19 contrasts and two C4-2 INCOMPLETE streams. Results remain provisional. Separate D309 acceptance 2587154287c81bf55a3f11a260e8dd7f8b9eb453 was published and verified first. [D310 proofs](evidence/validation/D310_CORE_EDGE_SPLIT/PROOFS.md) · [Closeout](evidence/validation/D310_CORE_EDGE_SPLIT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d310-core-edge-split.md).
 
 - **Earlier Director acceptance:** [D309 acceptance](evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md). The all-support finite magnitude reduction at fixed core size uses named common-center exchanges and the retained P3 ordinary bypass. The new by-hand Y4-y-base witness is separate from historical Y4 INCOMPLETE. D308 acceptance was separately published at 1019c541c830db2534ddfe26517920cb063823a0 before D309 research. [D309 proofs](evidence/validation/D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [Closeout](evidence/validation/D309_COMMON_CENTER_EXCHANGE/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d309-common-center-exchange.md).
 
@@ -39,4 +39,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D311.**
+**After separate acceptance readback, execute only the [gated D312 packet](evidence/validation/D312_PHASE_BALANCED_MATCHING/DECISION.md).**

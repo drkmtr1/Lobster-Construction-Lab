@@ -1817,3 +1817,5 @@ The D310 acceptance covers the exact symbolic limits and preserves both resource
 ## D311 exact fixed-input limits and provisional joint failures
 
 The by-hand P10 controls show one supplied path quotient failing all global gaps at its actual split edge, and a different fixed input needing an interior gap. Each original is ordinarily graceful. Both local and global release are conditional architectures. Fifteen prior local-failure inputs in the frozen batch retain provisional whole-gap joint-allocation failures even with parity-valid geometry. Twelve globally liftable inputs lack an endpoint lift. Arbitrary selection and the residual-domain obligations remain open. Historical C4-2 and Y4 INCOMPLETE stay unchanged. [Symbolic limits](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/FIXED_MATH.md) · [Provisional scope](../evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/INTERPRETATION.md).
+
+The Director accepted the operand-level symbolic limits and preserved all computational predicates and historical incompletes. [D311 acceptance](../evidence/validation/D312_PHASE_BALANCED_MATCHING/D311_ACCEPTANCE.md).
