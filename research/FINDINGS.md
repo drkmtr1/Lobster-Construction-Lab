@@ -6040,3 +6040,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D331 compact descending spectra and adaptive seed obstruction
+
+**Reviewed symbolic Development. Director disposition pending.** Alternating ancestor schedules give independent compact exact spectra, and reverse layers give within-layer injectivity. Exact subtree translations characterize collision changes and the lower-exit criterion governs plateaus. The prescribed deterministic reverse-layer seed fails nonincreasing repair at every root of the named three-unit-arm lobster despite an alternating graceful witness. Odd hub seeds also give an unbounded strict-sink family. U5 hub is excluded and U5 center A/N are supplied symbolically. All landscape traversal remains unvisited. [Proofs](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/PROOFS.md) · [Limits](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/LIMITATION.md) · [Reviews](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D331-DESCENDING-SPECTRUM-REPAIR",
+  "investigations": [
+    "D331"
+  ],
+  "kind": "formulation",
+  "status": "pending",
+  "title": "Compact alternating descendant spectra and collision plateau limits",
+  "aliases": [
+    "reverse-layer initialization",
+    "ancestor schedule",
+    "collision plateau",
+    "all-root seed obstruction",
+    "connected edge prefix"
+  ],
+  "mechanism": "Integrate descending actual edge magnitudes with alternating rooted signs and analyze exact multiplicity changes under adjacent incomparable subtree translations.",
+  "input": "An actual named rooted tree and a valid ancestor order, with independently generated reverse-layer seeds when that rule is under test.",
+  "topology": "Every finite tree for compact spectrum and exact exchange arithmetic. Named rooted lobsters and unit-arm families for the stated obstructions and suppliers.",
+  "domain": "Exact compact initialization, within-layer injectivity, lower-exit plateau criterion, inherited all-downward short-branch extensions, and strict and all-root deterministic seed limits.",
+  "ports": "Actual chosen root, original edges indexed by nonroot vertices, and the actual maximum edge for complement/reroot transport.",
+  "resources": "Full actual difference alphabet, compact vertex alphabet, named collision multiplicities and exact descendant shifts.",
+  "output": "A compact exact-spectrum state and rigorous repair conditions. The specified seed can fail at every root despite alternating graceful availability.",
+  "exclusion": "No universal A exclusion, arbitrary-seed obstruction, connected-prefix solution or accepted ordinary coverage expansion.",
+  "dependencies": [
+    "K-D330-CROSS-SECTION-RESOURCE-TRANSPORT",
+    "K-D329-MIXED-QUOTA-RESOURCE-CYCLES",
+    "K-D328-RANK-MOMENT-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/PROOFS.md",
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/LIMITATION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D331 compact descending spectra and adaptive seed obstruction",
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/DECISION.md",
+    "handoffs/CODEX-20261203-d331-descending-spectrum-repair.md"
+  ],
+  "supersedes": []
+}
+```
