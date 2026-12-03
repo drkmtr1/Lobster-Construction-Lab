@@ -1,0 +1,173 @@
+{
+  "scope": "Independent arithmetic and named receipt audit, without recomputing target DP/negative traversals",
+  "findings": [
+    {
+      "id": "J1",
+      "frames": 720,
+      "promotions": 476,
+      "states": 33454,
+      "source_profiles": 68,
+      "pin_gap": 0,
+      "union_gap": 0,
+      "pinned_gap": 0,
+      "separation": 4,
+      "target": 32,
+      "target_pinned": 32,
+      "target_only_adaptive": 0,
+      "pins": 476,
+      "nonempty_pins": 408,
+      "source_pins": 364,
+      "retained_certificate_records": 8,
+      "named_values_with_reversal": 160,
+      "edge_differences_with_reversal": 144
+    },
+    {
+      "id": "J2",
+      "frames": 55440,
+      "promotions": 1992,
+      "states": 271476,
+      "source_profiles": 332,
+      "pin_gap": 0,
+      "union_gap": 0,
+      "pinned_gap": 0,
+      "separation": 0,
+      "target": 40,
+      "target_pinned": 40,
+      "target_only_adaptive": 0,
+      "pins": 1664,
+      "nonempty_pins": 1412,
+      "source_pins": 1384,
+      "retained_certificate_records": 6,
+      "named_values_with_reversal": 132,
+      "edge_differences_with_reversal": 120
+    },
+    {
+      "id": "J3",
+      "frames": 7920,
+      "promotions": 5040,
+      "states": 495318,
+      "source_profiles": 720,
+      "pin_gap": 0,
+      "union_gap": 0,
+      "pinned_gap": 0,
+      "separation": 24,
+      "target": 660,
+      "target_pinned": 660,
+      "target_only_adaptive": 0,
+      "pins": 5016,
+      "nonempty_pins": 3912,
+      "source_pins": 3684,
+      "retained_certificate_records": 8,
+      "named_values_with_reversal": 176,
+      "edge_differences_with_reversal": 160
+    }
+  ],
+  "manifest_crosscheck": "Native receipts verified separately",
+  "scientific_replay": false,
+  "native_receipts": {
+    "scope": "Receipt and accounting arithmetic; no target traversal",
+    "cases": [
+      {
+        "case": "J1",
+        "status": "PROVISIONAL_COMPLETED",
+        "cpu": 1.390625,
+        "wall": 1.4809473999775946,
+        "worker_cpu": 1.390625,
+        "events": 1299130,
+        "reads": 18796908,
+        "writes": 10953,
+        "archive": "a6e357de18b9ddcea016a60c11abbd8268ea8214f3b3a9034e5c1644484470b9",
+        "result": "82fe33dd847c5cfa1ee0ed0d8cb7089356dca3e0fffbafd96bfe0e2a973f602d",
+        "result_bytes": 8750,
+        "named": 16,
+        "peak": [
+          23019520,
+          23019520
+        ]
+      },
+      {
+        "case": "J2",
+        "status": "PROVISIONAL_COMPLETED",
+        "cpu": 2.75,
+        "wall": 2.8088902999879792,
+        "worker_cpu": 2.71875,
+        "events": 12720609,
+        "reads": 18838439,
+        "writes": 24802,
+        "archive": "1780e5cf7bb805d5cd82667a3c7925e54f427475b30055143ecbd8502b5378ca",
+        "result": "059903592616a94b94567b19140dc433b92f5cd222ccac70c57e38f054e65b10",
+        "result_bytes": 22593,
+        "named": 12,
+        "peak": [
+          23977984,
+          23977984
+        ]
+      },
+      {
+        "case": "J3",
+        "status": "PROVISIONAL_COMPLETED",
+        "cpu": 5.359375,
+        "wall": 5.415775000001304,
+        "worker_cpu": 5.328125,
+        "events": 16501973,
+        "reads": 18928904,
+        "writes": 54965,
+        "archive": "f2af18407fa758c39e7b57effd217f8ac2d38dd312ecd1f73baffa338460ecce",
+        "result": "93f84583ff04be8312fe3a4c35939d27bb3e84e72ddda21a432226f1423955c1",
+        "result_bytes": 52744,
+        "named": 16,
+        "peak": [
+          24621056,
+          24621056
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "case": "fixed",
+        "cpu": 0.890625,
+        "archive": "c022c0c5964b21fc4167402cdddda97f8571ec7d3d9c47653462723a4e9926a9",
+        "peak": [
+          23031808,
+          23031808
+        ]
+      },
+      {
+        "case": "stale",
+        "cpu": 0.53125,
+        "archive": "2cf8dbeecbc87c3fb69a03708e82f637c884e263cdc8012c88225384c43c57b8",
+        "peak": [
+          17395712,
+          17395712
+        ]
+      },
+      {
+        "case": "interrupted",
+        "cpu": 0.640625,
+        "archive": "c0399e8f2add3143e962c16771fb4a0be90e02a7da8ca209def969ed6d7ca846",
+        "peak": [
+          22491136,
+          22491136
+        ]
+      }
+    ],
+    "science": {
+      "cpu": 10.125,
+      "wall": 10.397777399979532,
+      "peak": [
+        24621056,
+        41336832
+      ],
+      "events": 30699986,
+      "reads": 66028851,
+      "writes": 145308
+    },
+    "prep_cpu": 0.640625,
+    "prep_wall": 0.7242363999830559,
+    "admission_cpu": 2.546875,
+    "admission_wall": 2.8348671999992803
+  },
+  "independent_review": "INDEPENDENT_REVIEW.md",
+  "retained_distinct_certificate_pairs": 15,
+  "distinct_pair_literal_differences": 288
+}

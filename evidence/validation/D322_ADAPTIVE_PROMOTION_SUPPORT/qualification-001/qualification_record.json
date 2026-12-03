@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "record_id": "LCL-D322-qualification-001",
+  "component": "Terminal promotion support DP and its exact native release",
+  "mode": "Discovery",
+  "scope": "Exactly three independently named originals, all 13 T_t variants, and literal reversal and residual quota checks",
+  "environment": "Windows project-local Python 3.13.17 standard library, isolated -I -S -B, 49 frozen source and 99 runtime identities",
+  "identity": "Verified source/runtime, fixed graphs, scientific ORIGINALS/OPERANDS/CONFIG and qualification separately sealed for the registered path",
+  "executed_controls": "16 disjoint fixed groups and 2 native lifecycle adverses; 298 generated/expanded, 75 named verifier calls",
+  "observed_limits": "512 MiB/process, 1 GiB containing Job, 2 live process slots; separate native user-time cap and combined CPU/wall tripwires; no accelerator use",
+  "exclusions": "No H03, certified exhaustion, promotion, ordinary coverage grant, or Certification",
+  "invalidation_conditions": "Changes to topology, model, runtime/source/configuration, unqualified paths, receipt defect or failed controls require affected review and fresh exact admission",
+  "reviewers": [
+    {
+      "role": "mathematical-scope",
+      "identity": "d322_math",
+      "evidence_ref": "math_review"
+    },
+    {
+      "role": "implementation-readiness",
+      "identity": "d322_ready",
+      "evidence_ref": "implementation_review"
+    }
+  ],
+  "references": {
+    "source": {
+      "path": "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/qualification-001/FREEZE.json",
+      "sha256": "9623a4705fc084e193e4156f2b1f41473606fa47061ffd8066bb904e11df5a7c"
+    },
+    "execution": {
+      "path": "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/qualification-001/QUALIFIED.json",
+      "sha256": "957880de75a29a0868a228e71c067c38324b1e4b1a1a989b3b5e32b343fb51d8"
+    },
+    "math_review": {
+      "path": "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/ADMISSION_REVIEWS.md",
+      "sha256": "f96deccdcf6c18d1055a84599cc155b0df43f536a061f5b511e02554fda004a9"
+    },
+    "implementation_review": {
+      "path": "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/ADMISSION_REVIEWS.md",
+      "sha256": "f96deccdcf6c18d1055a84599cc155b0df43f536a061f5b511e02554fda004a9"
+    }
+  }
+}

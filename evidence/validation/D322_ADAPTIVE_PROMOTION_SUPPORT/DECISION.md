@@ -1,0 +1,26 @@
+# D322 single selection — complete MT-07 closure leverage
+
+**Authority and relevant search.** Owner-forwarded D322 alone follows separate D321 acceptance and direct readback at `98ccaa63ecbf35c0875ffc52b6c189c5c6fc7015`. The four live E02 decision sources and governing revision 6/v37 were retrieved and reconciled at `3219849877d791594c348880e47708920732ca0c`. The affected named proofs were compared by same-order promotion, alternating resource paths, global color correction, fixed parity endpoints and independent supplier scope. D.1 and separate scope/readiness approvals govern the conditional numerical stage. [Acceptance](D321_ACCEPTANCE.md) · [Source comparison](SOURCE_LIMITS.md) · [Worksheet](../../../docs/RESEARCH_SELECTION.md) · [Roadmap](../../../research/MASTER_THEOREM_ROADMAP.md).
+
+| Unfinished milestone | Effect of complete resolution in its exact domain | Prerequisite or residual |
+|---|---|---|
+| MT-03 | Independently supplies all operands of the chosen route. | MT-04 exact joint reconstruction still needed. |
+| MT-04 | Completes both inventories and literal reconstruction throughout the chosen domain. | MT-03 must supply the stipulated compatible operands noncircularly. |
+| MT-06 | Closes the registered positive-quota four-section domain. | Other structures and distributions remain. |
+| MT-07 | Closes an inductive reconstruction route when bases and strict descent have universally compatible numerical lifts. | MT-03 AND MT-04 on the residual; D321 supplies strict descent alone. |
+| MT-08 | Covers all joint multiplicities, distributions and numerical assortments in its domain. | Other topology/boundary issues remain where its theorem excludes them. |
+| MT-09 | Handles arbitrary direct leaves, zero quotas and empty-section effects. | Does not supply unrelated numeric and structural compatibility. |
+| MT-10 | Covers arbitrary spine words and boundaries, or a decomposition with jointly supplied states. | Decomposition alone does not settle numerical restoration. |
+| MT-11 | Independently initializes every required state of the chosen architecture. | Exact completion is a separate duty. |
+| MT-12 | Establishes compatible output-to-input passage for each iterative stage, or a single joint construction. | Requires noncircular compatible starts and exact closure. |
+| MT-13 | Covers actual bases, closure and termination. | A strict measure alone establishes termination of steps only. |
+| MT-14 | Resolves ordinary gracefulness for all actual originals, or supplies a rigorously nongraceful original. | Final mission outcome, not an enabling restatement. |
+| MT-15 | Independently audits the complete proof and dependencies. | Remains separate even after a proof, with formalization optional where useful. |
+
+MT-01, MT-02 and MT-05 retain their exact prior dispositions. Select complete MT-07 coupled with MT-03/04. Compatible selection AND exact reconstruction AND covered bases and strict descent would establish MT-14 on the universal mission, subsume MT-06/08/09/10 ordinary coverage and discharge or bypass applicable MT-11/12/13. Those downstream effects are prospective. Half-order induction OR rank-insertion reconstruction OR direct constructive/nonconstructive existence OR a structural counterexample bound combined with D309 remain distinct routes. No priority is permanent.
+
+**Bounded discriminator.** One-defect promotion and exact quota supports directly target the compatibility gap, with a finite and auditable menu. Numeric cost is controlled by the projection and suffix-key bounds. Risk is that intervals do not compose across fibers and pins, some predicates make holes vacuous, and even complete interval results would leave independent capacity supply open. H-P fails symbolically on an explicit caterpillar family. This retires the same-source-pin requirement and leaves the registered broader interpolation and capacity uncertainty meaningful. The conditional single tranche compares full masks across all three declared originals after exact admission. Historical D321 predicates and D320 trades stay outside this scope. [Proof](PROOFS.md) · [Registration](REGISTRATION.md).
+
+**S07 bridge and exit.** The missing theorem is independent adaptive selection of a smaller-core source projection and sufficient quota endpoints/capacity on the exact ordinary residual. D309 bounds quota magnitude at fixed core size. The true residual remains all originals outside the exact accepted supplier union. Exit on decisive reviewed symbolic resolution, an actual gate/cap or S04 condition, or the completed/interrupted single tranche. Sole next action at closeout is independent Director C01/S04. C02 KEEP revision 6/v37.
+
+**Actual exit.** After independent proof review and executed D.1, the one admitted tranche completed all three predicates. The symbolic fixed-pin and same-source-pin obstructions narrowed the viable proof route. The tranche exhibited provisional strict separation at non-target quotas with exact scoped hand explanations and left general U/U_0 interpolation and independent target capacity unresolved. No milestone closed. Independent Director C01/S04 is the sole terminal action. [Outcome](INTERPRETATION.md) · [Closeout](CLOSEOUT.md).

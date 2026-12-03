@@ -1,0 +1,9 @@
+# D322 bounded closeout
+
+D321 Director acceptance was separately published and directly verified at `98ccaa63ecbf35c0875ffc52b6c189c5c6fc7015` before D322. The self-complementary residue clarification is recorded without changing D321's frozen artifacts. All fourteen historical D321 predicates remain UNVISITED / NOT RELEASED. C02 KEEP revision 6/v37. [Acceptance](D321_ACCEPTANCE.md).
+
+D322 independently reviewed the exact one-defect matching theorem, its signed color corrections, quota supports and witness DP. An actual fixed pin fails interpolation at m=30 while both unions fill the hole there. An explicit even-m Q=1 family refutes the same-source-pin condition for universal adaptive supply. The reviewed analytic arguments leave general interpolation of U and U_0 and independent compatible selection open. MT-07 coupled with MT-03/04 is incomplete. No accepted ordinary coverage changes. [Proof](PROOFS.md) · [Single decision](DECISION.md).
+
+After executed D.1 and separate approvals, one registered Discovery tranche completed all J1/J2/J3 predicates. It recorded 64,080 raw frames, 1,120 source-feasible profiles, 7,508 attempted promotions and 800,248 states per counter. All outcomes remain PROVISIONAL. The 28 U∖U_0 separations occur at redistributed, non-target quotas and have scope-specific symbolic explanations. All 732 target-compatible profiles also have a source pin at that target. No parity gap was observed in the registered menus. The full negative classifications retain primary-only scope. No cap, unvisited predicate, repair, rerun or Certification. [Admission](ADMISSION_REVIEWS.md) · [Interpretation](INTERPRETATION.md) · [Mathematical explanations](SEPARATIONS.md) · [Independent review](INDEPENDENT_REVIEW.md) · [Accounting](ACCOUNTING.md) · [Manifest](MANIFEST.json) · [Handoff](../../../handoffs/CODEX-20261202-d322-adaptive-promotion.md).
+
+**Sole next action: independent Director C01/S04 review of D322.**

@@ -1926,3 +1926,7 @@ After separate D320 acceptance publication, D321 completed independent symbolic 
 ## D321 Director acceptance and D322 authority
 
 The Director accepts the exact D321 symbolic scope and clarifies the self-complementary residue ray. The fourteen conditional predicates remain unvisited, and compatible selection on the ordinary residual stays open. C02 KEEP revision 6/v37. D322 alone is Owner-forwarded after separate acceptance readback. [D321 Director acceptance](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
+
+## D322 bounded closeout and terminal review
+
+Following separate verified D321 acceptance, independent symbolic review left the general union and endpoint question live. The single admitted tranche completed J1/J2/J3, with zero caps, repairs, reruns and Certification. It retained 1,120 provisional source-feasible profiles and 28 off-target strict separations, all with scoped symbolic explanations. No new ordinary coverage or complete-milestone closure. C02 KEEP revision 6/v37. Sole next action independent Director C01/S04 review of D322. [Single decision](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/DECISION.md) · [Closeout](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md).

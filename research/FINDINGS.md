@@ -5643,3 +5643,58 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D322 one-defect promotion and exact quota support
+
+**Independently reviewed, pending Director disposition.** Deleting one label and one difference from an actual flattened matching leaves exactly zero or one deficiency. Exact restoration is characterized by its alternating color correction and decided by full quota supports on supplied surviving-core coordinates. A symbolic individual-pin hole is filled by both unions at its actual caterpillar, and a separate family refutes universal same-source pin sufficiency. J1/J2/J3 completed provisionally, with 28 non-target separations and 732 target-compatible profiles also in the same-pin union. General interpolation and independently compatible projections on the residual remain open. [Proof](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/PROOFS.md) · [Interpretation](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/INTERPRETATION.md) · [Closeout](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D322-PROMOTION-QUOTA-SUPPORT",
+  "investigations": [
+    "D322"
+  ],
+  "kind": "reconstruction",
+  "status": "pending",
+  "title": "One-defect terminal promotion and exact quota support",
+  "aliases": [
+    "adaptive terminal promotion",
+    "one-defect matching",
+    "quota interpolation",
+    "same-source pin"
+  ],
+  "mechanism": "Remove one label and one literal weight from a graceful flattened matching, then use exact alternating color corrections or memoized quota support on all admissible promotion pins.",
+  "input": "Named actual original and surviving-core coordinates independently feasible on its flattened source.",
+  "topology": "An actual terminal of a nonleaf core, its actual donor and fixed other-host demands.",
+  "domain": "Exact supplied-projection support on arbitrary named reductions, with exact obstructions to individual-pin interpolation and a universal same-pin requirement.",
+  "ports": "Actual donor coordinate, actual promoted terminal label, both unused inventories and original movable leaf pool.",
+  "resources": "Equal residual label and difference palettes with exact named other-host quotas and shared donor/terminal demand.",
+  "output": "Exact attainable counts for each pin and full named witnesses from stored memo decisions.",
+  "exclusion": "Independent compatible source projection supply and general union interpolation on the ordinary residual remain open. The one admitted tranche is provisional.",
+  "dependencies": [
+    "K-D321-SAME-ORDER-CORE-DESCENT"
+  ],
+  "compatibility": [
+    {
+      "mode": "analogy",
+      "target": "K-D311-GLOBAL-RELEASE-ENDPOINT",
+      "basis": "Alternating color-count correction under different source geometry and palettes."
+    }
+  ],
+  "primary": [
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/PROOFS.md",
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/SEPARATIONS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D322 one-defect promotion and exact quota support",
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md",
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/INDEPENDENT_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/DECISION.md",
+    "handoffs/CODEX-20261202-d322-adaptive-promotion.md"
+  ],
+  "supersedes": []
+}
+```
