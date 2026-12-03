@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D315 completed independent symbolic review and one admitted eight-case diagnostic. Separate odd-preserving blocks and signed even inverses are exact. C has three provisional positives, T four, including two same-frame rescues. Four T streams are INCOMPLETE at the shared trial cap. General even availability remains open and Director disposition is pending. [Proof](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md) · [Closeout](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d315-independent-odd-geometry.md).
+**Current disposition:** D315 is Director-accepted at exact symbolic scope with provisional custody. Exact C/T nonfindings and T interruptions are unchanged. D316 alone is Owner-authorized after verified publication of the separate [D315 acceptance](evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D314 symbolic scope. [Director acceptance](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md).
+- **Latest Director acceptance:** D315 symbolic scope. [Director acceptance](evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D314 symbolic scope. [Director acceptance](evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/D314_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** D313 symbolic scope. [Director acceptance](evidence/validation/D314_MIRRORED_ODD_COMPONENTS/D313_ACCEPTANCE.md).
 
@@ -45,4 +47,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D315.**
+**After verifying separate D315 acceptance publication, execute only the Owner-authorized D316 packet.**

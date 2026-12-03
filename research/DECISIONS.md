@@ -1868,3 +1868,7 @@ The Director accepts D314 at exact symbolic scope and retains all ten witnesses 
 ## D315 bounded closeout and Director review
 
 After separate D314 acceptance publication, D315 independently reviewed exact separate-lane geometry and signed even reconstruction and ran one admitted Discovery tranche of eight distinct originals. C has three provisional positives and five audited registered nonfindings. T has four provisional positives and four trial INCOMPLETE. Preserve precise G1/G7 rescues, G2 complement, G8 alternate geometry, and all interrupted/unvisited cases. No repair, rerun, certification or successor. C02 KEEP revision 4/v35. Sole next action independent Director C01/S04 review of D315. [Decision](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/DECISION.md) · [Closeout](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/CLOSEOUT.md).
+
+## D315 Director acceptance and D316 authority
+
+D315 is Director-accepted at exact symbolic scope. The named Discovery evidence, registered nonfindings and exact incomplete or unvisited scope remain as archived, with no Certification. Only the Owner-forwarded bounded D316 campaign follows the separately verified publication. C02 KEEP. [Acceptance](../evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).

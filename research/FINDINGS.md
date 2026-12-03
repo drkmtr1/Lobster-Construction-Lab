@@ -5404,7 +5404,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D315 independent odd-component packing and signed even reconstruction
 
-**Independently reviewed, pending Director disposition.** Independently reflect the D314 odd sum intervals and pack the resulting two lanes in distinct orders, preserving every odd weight. Signed actual connector differences integrate to relative block coordinates with an exact integer anchor interval and translation-independent overlap. The remaining named isolate assignment is exact and conditional. Odd maximum connectors, strict reflected-star reconstruction, perfect-boundary limitations and a central-seam geometry move have exact scopes. In the admitted eight-case diagnostic C has three provisional positives and five audited registered nonfindings. T has four provisional positives and four trial INCOMPLETE. G1/G7 rescue completed C-negative frames and G2 is a named complement of C. Arbitrary even supply stays open. [Proof](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md) · [Interpretation](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md).
+**Director-accepted at exact symbolic scope.** Independently reflect the D314 odd sum intervals and pack the resulting two lanes in distinct orders, preserving every odd weight. Signed actual connector differences integrate to relative block coordinates with an exact integer anchor interval and translation-independent overlap. The remaining named isolate assignment is exact and conditional. Odd maximum connectors, strict reflected-star reconstruction, perfect-boundary limitations and a central-seam geometry move have exact scopes. In the admitted eight-case diagnostic C has three provisional positives and five audited registered nonfindings. T has four provisional positives and four trial INCOMPLETE. G1/G7 rescue completed C-negative frames and G2 is a named complement of C. Arbitrary even supply stays open. [Proof](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md) · [Interpretation](../evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md).
 
 ```lcl-capability
 {
@@ -5412,7 +5412,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D315-INDEPENDENT-ODD-GEOMETRY",
   "investigations":["D315"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Separate odd-component packing and signed connector inverse",
   "aliases":["independent lane orders","reflected sum intervals","integer anchor interval","strict C to T geometry"],
   "mechanism":"Reflect selected odd intervals independently, pack literal double-star blocks in each lane, then integrate proposed signed actual connector differences and allocate exact remaining named slot resources.",
@@ -5426,7 +5426,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE","K-D314-MIRRORED-ODD-SPECTRUM"],
   "compatibility":[],
   "primary":["evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md","evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md"],
-  "disposition":["research/FINDINGS.md::## D315 independent odd-component packing and signed even reconstruction","evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D315 independent odd-component packing and signed even reconstruction","evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/CLOSEOUT.md","evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/DECISION.md","handoffs/CODEX-20261202-d315-independent-odd-geometry.md"],
   "supersedes":[]
 }

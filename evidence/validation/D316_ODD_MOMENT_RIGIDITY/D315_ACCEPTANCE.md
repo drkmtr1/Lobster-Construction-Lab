@@ -1,0 +1,7 @@
+# Director acceptance of D315
+
+The Director accepts D315 at f63c2eae0d838bf774fa4fcb7516889daca995a5, immediately following separate D314 acceptance a2e906c1fda25f4f979a8e1b336bf9d09af6f683. Exact accepted symbolic scope is independent reflections and lane packing, signed inverse, anchor/overlap, named allocation, extreme ownership, reflected-star theorem, perfect-boundary rigidity and necessary anchor parity. General compatible even supply stays open. [Primary proof](../D315_INDEPENDENT_ODD_GEOMETRY/PROOFS.md).
+
+Provisional custody is accepted for three C witnesses, five registered C nonfindings, four T positives, four T INCOMPLETE, 21 audited C-negative frames, two exact same-frame rescues, G2 complement and G8 alternate. Preserve every interrupted and unvisited scope. The Director directly recalculated all seven certificates and their literal reversals, covering 182 edge differences, without Certification. [Actual scope](../D315_INDEPENDENT_ODD_GEOMETRY/INTERPRETATION.md) · [Archive](../D315_INDEPENDENT_ODD_GEOMETRY/MANIFEST.json).
+
+Executor intake verified the sole clean local worktree, matching remote main and ancestry, direct four live source blobs, both old locks under exclusive read, all 1,312 manifested entries with 16,646,513 raw bytes, eight protected files, annotated tag and peel and both read-only upstream pins. The pre-existing malformed capture ref is preserved. C02 KEEP revision 4/v35. External settings stay Owner-controlled. D316 alone is authorized after verified separate publication.
