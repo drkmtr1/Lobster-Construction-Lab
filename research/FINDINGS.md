@@ -5825,7 +5825,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D326 resource chains and reserve-relative separator supply
 
-**Independently reviewed, Director disposition pending.** Short branches split into exact complementary cycles, midpoint loops and open arithmetic resource paths, with exact branch-cut exchange counts. Separator capacity yields an exponential bound for disjoint spans at fixed width, allowing holes and adaptive roots. The joint endpoint equation plus the named label partition characterizes exact reconstruction. An independently consistent continuation and a sufficient actual direct-leaf reserve yield a complete construction for arbitrary short-branch terminal quotas. The selected compact selector remains open throughout the ordinary residual. [Proof](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md) · [Controls](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CONTROLS.md) · [Independent scope](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** Short branches split into exact complementary cycles, midpoint loops and open arithmetic resource paths, with exact branch-cut exchange counts. Separator capacity yields an exponential bound for disjoint spans at fixed width, allowing holes and adaptive roots. The joint endpoint equation plus the named label partition characterizes exact reconstruction. An independently consistent continuation and a sufficient actual direct-leaf reserve yield a complete construction for arbitrary short-branch terminal quotas. The selected compact selector remains open throughout the ordinary residual. [Proof](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md) · [Controls](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CONTROLS.md) · [Independent scope](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5833,7 +5833,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id": "K-D326-RESOURCE-CHAIN-SUPPLY",
   "investigations": ["D326"],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact short-branch resource chains and direct-reserve supply",
   "aliases": ["separator capacity", "arithmetic resource chains", "separated spans"],
   "mechanism": "Partition short-branch resources into closed complementary cycles or open paths, enforce exact endpoint balance, and independently pack reflected terminal intervals under the stated reserve.",
@@ -5847,7 +5847,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies": ["K-D325-SEPARATOR-OWNERSHIP", "K-D297-ROOT-CONSISTENT-PARITY-BASES"],
   "compatibility": [],
   "primary": ["evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/PROOFS.md"],
-  "disposition": ["research/FINDINGS.md::## D326 resource chains and reserve-relative separator supply", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md"],
+  "disposition": ["research/FINDINGS.md::## D326 resource chains and reserve-relative separator supply", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INDEPENDENT_REVIEW.md", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md"],
   "navigation": ["evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md", "handoffs/CODEX-20261203-d326-resource-chains.md"],
   "supersedes": []
 }

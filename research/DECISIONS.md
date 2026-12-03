@@ -1966,3 +1966,7 @@ D325 is accepted at exact symbolic scope. All 102 host-specific Discovery dispos
 ## D326 symbolic resource-chain investigation and STOP
 
 D325 was separately accepted and published before the narrow Track B v40 release and the separately authorized symbolic Development. One structural pass proved exact local/joint chain constraints, a reserve-relative independent supplier and a consequential separated-span obstruction. The exact proof and literal controls passed a separate mathematical challenge. No scientific computations, promotion, ordinary coverage addition or successor. C02 KEEP baseline revision 8 and repository v40. [Single worksheet](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md) · [Intake](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/INTAKE.md) · [Closeout](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md).
+
+## D326 Director acceptance and D327 intake
+
+D326 is accepted at its exact symbolic scope. Verified publication of the separate acceptance is required before the Owner-forwarded bounded D327 packet. C02 KEEP revision 8 and v40. [Director acceptance](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).

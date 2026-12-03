@@ -77,4 +77,4 @@ The [pre-integration worksheet](../evidence/validation/LCL_WORKFLOW_TRANSITION/p
 
 D325 records the full-milestone and method-portfolio comparison once in its [decision](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md). Its bounded symbolic and Discovery closeout is [preserved at its original checkpoint](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md). The symbolic scope is separately [Director-accepted](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
 
-D326 keeps the complete-milestone and method comparison in one [D326 decision](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md). Its [symbolic closeout](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md) awaits independent Director C01/S04 review.
+D326 keeps the complete-milestone and method comparison in one [D326 decision](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/DECISION.md). Its [symbolic closeout](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/CLOSEOUT.md) has a separate [Director acceptance](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md) at exact symbolic scope.
