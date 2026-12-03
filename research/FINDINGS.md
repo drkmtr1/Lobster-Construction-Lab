@@ -5937,7 +5937,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D329 scalar capacity, resource cycles and mixed-quota renewal
 
-**Independently reviewed Development. Director disposition pending.** Exact scalar capacity and a colored terminal permutation govern a fixed balanced prefix. Small quotas force complete banks at zero capacity. Independently supplied equality and asymmetric mixed rows, including a balanced-surplus integer-cycle selector, give both palettes on their exact reserve domains. All registered predicates were resolved symbolically, with a necessary five-cycle on the actual noncompact X4 prefix at zero direct reserve and exclusion of X5 at its fixed prefix. No Discovery was released. [Proofs](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md) · [Case scopes](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md) · [Separate reviews](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [D329 Director acceptance](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md). Exact scalar capacity and a colored terminal permutation govern a fixed balanced prefix. Small quotas force complete banks at zero capacity. Independently supplied equality and asymmetric mixed rows, including a balanced-surplus integer-cycle selector, give both palettes on their exact reserve domains. All registered predicates were resolved symbolically, with a necessary five-cycle on the actual noncompact X4 prefix at zero direct reserve and exclusion of X5 at its fixed prefix. No Discovery was released. [Proofs](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md) · [Case scopes](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md) · [Separate reviews](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5947,7 +5947,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D329"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Mixed-quota colored resource cycles and compact prefix renewal",
   "aliases": [
     "scalar residual capacity",
@@ -5977,7 +5977,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D329 scalar capacity, resource cycles and mixed-quota renewal",
     "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md"
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md",
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md",

@@ -83,4 +83,4 @@ D327 records the complete-milestone and method comparison in the [single D327 de
 
 D328 records the complete-milestone and methods comparison in the [single D328 decision](../evidence/validation/D328_RANK_MOMENT_SELECTION/DECISION.md). Its [symbolic closeout](../evidence/validation/D328_RANK_MOMENT_SELECTION/CLOSEOUT.md) was separately [Director-accepted at exact symbolic scope](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/D328_ACCEPTANCE.md).
 
-D329’s [single decision record](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md) compares complete milestones and the exact mixed-resource methods. The [symbolic closeout](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md) awaits independent Director C01/S04.
+D329’s [single decision record](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md) compares complete milestones and the exact mixed-resource methods. The [symbolic closeout](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md) has separate [D329 Director acceptance](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md).

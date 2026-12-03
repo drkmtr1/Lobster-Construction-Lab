@@ -1990,3 +1990,7 @@ D328 is accepted at exact symbolic scope. Separate publication and remote readba
 ## D329 reviewed symbolic exit
 
 D328 acceptance was separately published and read back before Development. Complete scoped symbolic resolution of X1–X6 makes the conditional tranche unnecessary. Separate mathematical and literal evidence reviews passed, and the actual D329 theory awaits Director C01/S04. C02 KEEP baseline revision 8/v40. [Single decision](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/DECISION.md) · [Case proofs](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/REGISTRATION.md) · [Closeout](../evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/CLOSEOUT.md).
+
+## D329 Director acceptance and D330 intake
+
+D329 is accepted at exact symbolic scope and its conditional Discovery remains unvisited. Publish and verify the separate acceptance before Owner-forwarded D330. C02 KEEP revision 8/v40. [D329 Director acceptance](../evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md).
