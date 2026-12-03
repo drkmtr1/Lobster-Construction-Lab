@@ -5466,7 +5466,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D317 even forest shells and exact odd quotient reconstruction
 
-**Independently reviewed; pending Director C01/S04.** A balanced partition into independently alpha-labelable monochromatic components has an exact alternating-shell even initializer under the proved count conditions. A named rooted DP detects the caterpillar structural inputs and all component-count restrictions. Given the even geometry, signed-sum tree integration, literal occupancy and the pinned maximum-even port characterize the exact odd quotient lift. In the two-terminal-arm family the structural eligibility threshold is nine arms. Above it every balanced K-cross coloring forces a non-alpha hub component even before alternation. All four D317 originals are UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md) · [Separate reviews](../evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** A balanced partition into independently alpha-labelable monochromatic components has an exact alternating-shell even initializer under the proved count conditions. A named rooted DP detects the caterpillar structural inputs and all component-count restrictions. Given the even geometry, signed-sum tree integration, literal occupancy and the pinned maximum-even port characterize the exact odd quotient lift. In the two-terminal-arm family the structural eligibility threshold is nine arms. Above it every balanced K-cross coloring forces a non-alpha hub component even before alternation. All four D317 originals are UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md) · [Separate reviews](../evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5474,7 +5474,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D317-EVEN-FOREST-ODD-QUOTIENT",
   "investigations":["D317"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Alternating even forest shell and exact odd quotient integration",
   "aliases":["monochromatic alpha components","single-window even shell","folded cross ranks","maximum-even quotient root"],
   "mechanism":"Build exact even half-weights from alternating alpha-labeled windows, then reconstruct odd weights by component reflection and signed-sum tree integration on literal cross edges.",
@@ -5488,7 +5488,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D312-PHASE-BALANCED-TWO-LANE","K-D314-MIRRORED-ODD-SPECTRUM","K-D315-INDEPENDENT-ODD-GEOMETRY"],
   "compatibility":[],
   "primary":["evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md","evidence/validation/D317_EVEN_FOREST_SUPPLY/INDEPENDENT_REVIEW.md"],
-  "disposition":["research/FINDINGS.md::## D317 even forest shells and exact odd quotient reconstruction","evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D317 even forest shells and exact odd quotient reconstruction","evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md","evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D317_EVEN_FOREST_SUPPLY/DECISION.md","handoffs/CODEX-20261202-d317-even-forest-supply.md"],
   "supersedes":[]
 }

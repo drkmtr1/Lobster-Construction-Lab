@@ -1849,3 +1849,6 @@ For the stated independently supplied D315 odd-star family and selected matched 
 ## D317 universal balanced alpha-forest availability
 
 On actual lobsters consisting of A two-terminal arms at a hub, any balanced K-cross coloring puts floor(A/2) same-phase terminals on centers of the hub phase. At A≥10 the resulting hub component has at least three nonleaf neighbor centers, and the exact radius-two alpha criterion excludes all alpha operands there, independent of alternation. A≤9 is achieved by the literal phase-zero packing with at most two such centers. This is a symbolic architecture obstruction on a known ordinary family, with general non-alpha even supply open. The four registered new D317 comparisons are untouched. [Proof](../evidence/validation/D317_EVEN_FOREST_SUPPLY/PROOFS.md) · [Closeout](../evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md).
+
+
+The Director accepts this exact D317 symbolic exclusion, and all four D317 scientific predicates remain unvisited. [Acceptance](../evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).

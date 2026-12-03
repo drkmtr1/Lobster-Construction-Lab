@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D317 closed symbolically and awaits independent Director C01/S04 review. The two-terminal-arm family meets the alternating caterpillar-shell premises exactly through nine arms. At ten or more, every balanced phase split with the required cross count forces a non-alpha hub component. The even shell and odd quotient remain exact conditional interfaces. The four D317 originals are unvisited and unreleased. [D317 closeout](evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md) · [D317 handoff](handoffs/CODEX-20261202-d317-even-forest-supply.md).
+**Current disposition:** The Director accepts D317 at its exact symbolic scope and rejects universal balanced alpha-forest availability at the proved scope. All four D317 original predicates stay unvisited and unreleased. D318 alone is authorized after separate verification of D317 acceptance. [D317 acceptance](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md) · [D317 closeout](evidence/validation/D317_EVEN_FOREST_SUPPLY/CLOSEOUT.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D316 symbolic and fixed-repair scope. [Director acceptance](evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md).
+- **Latest Director acceptance:** D317 symbolic scope. [Director acceptance](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/D317_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D316 symbolic and fixed-repair scope. [Director acceptance](evidence/validation/D317_EVEN_FOREST_SUPPLY/D316_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** D315 symbolic scope. [Director acceptance](evidence/validation/D316_ODD_MOMENT_RIGIDITY/D315_ACCEPTANCE.md).
 
@@ -49,4 +51,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D317.**
+**After verifying separate D317 acceptance publication, execute only the Owner-authorized D318 packet.**
