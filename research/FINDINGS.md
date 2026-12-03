@@ -5855,7 +5855,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D327 adaptive rank-weave arithmetic and independent traversal references
 
-**Independently reviewed, Director disposition pending.** The distinct-weight variation bound rules out the fixed dihedral halving-order architecture on long paths. Exact rank weaves, a bounded rational reference generator and interval membership give a literal adaptive consumer; short branches admit B and at most two long continuations remain. One completed provisional tranche gives positive E/F/B/C/W adaptive unions on four named originals, six E-only specified roots with primary-only W nonfindings and six mixed-only supplied placements with pure alternatives on their roots. The joint arbitrary selector and exact ordinary residual remain open. [Proof](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md) · [Interpretation](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INTERPRETATION.md) · [Independent review](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** The distinct-weight variation bound rules out the fixed dihedral halving-order architecture on long paths. Exact rank weaves, a bounded rational reference generator and interval membership give a literal adaptive consumer; short branches admit B and at most two long continuations remain. One completed provisional tranche gives positive E/F/B/C/W adaptive unions on four named originals, six E-only specified roots with primary-only W nonfindings and six mixed-only supplied placements with pure alternatives on their roots. The joint arbitrary selector and exact ordinary residual remain open. [Proof](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md) · [Interpretation](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INTERPRETATION.md) · [Independent review](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5863,7 +5863,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id": "K-D327-ADAPTIVE-RANK-WEAVE",
   "investigations": ["D327"],
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "title": "Adaptive literal rank weaves and independent branch reference orders",
   "aliases": ["total variation bound", "interval extreme-removal DP", "branch weave"],
   "mechanism": "Shuffle actual locally ordered names, compute literal edge shift from foreign labels, and match branch traversal tokens by deleting interval endpoints.",
@@ -5877,7 +5877,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies": ["K-D325-SEPARATOR-OWNERSHIP", "K-D326-RESOURCE-CHAIN-SUPPLY", "K-D297-ROOT-CONSISTENT-PARITY-BASES"],
   "compatibility": [],
   "primary": ["evidence/validation/D327_ADAPTIVE_RANK_WEAVING/PROOFS.md"],
-  "disposition": ["research/FINDINGS.md::## D327 adaptive rank-weave arithmetic and independent traversal references", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INDEPENDENT_REVIEW.md", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md"],
+  "disposition": ["research/FINDINGS.md::## D327 adaptive rank-weave arithmetic and independent traversal references", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/INDEPENDENT_REVIEW.md", "evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md", "evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md"],
   "navigation": ["evidence/validation/D327_ADAPTIVE_RANK_WEAVING/DECISION.md", "handoffs/CODEX-20261203-d327-adaptive-rank-weaving.md"],
   "supersedes": []
 }

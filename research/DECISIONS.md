@@ -1974,3 +1974,7 @@ D326 is accepted at its exact symbolic scope. Verified publication of the separa
 ## D327 one admitted adaptive rank-weave tranche and STOP
 
 D326 acceptance was published separately first. The fixed dihedral menu was resolved symbolically. The still-open longer-continuation discriminator released one four-case tranche after executed admission and distinct separate reviews. Literal certificate and local contrast audits passed. All numerical findings remain PROVISIONAL, with completed absences primary-only. C02 KEEP revision 8/v40, no extra tranche or successor. [Single worksheet](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/DECISION.md) · [Admission](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/ADMISSION_REVIEWS.md) · [Closeout](../evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md).
+
+## D327 Director acceptance and D328 intake
+
+D327 is accepted at exact symbolic scope, with its 145 numerical dispositions still PROVISIONAL. Publish and verify separate acceptance before the Owner-forwarded symbolic D328. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).

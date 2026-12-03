@@ -2,15 +2,15 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D327 completed reviewed Development and one admitted bounded Discovery tranche. D327 is pending independent Director C01/S04 review. All D327 numerical results are PROVISIONAL. D326 remains separately Director-accepted at exact symbolic scope. [D327 closeout](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md) · [D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+**Current disposition:** D327 is Director-accepted at exact symbolic scope. All D327 numerical outcomes remain PROVISIONAL. D328 alone is Owner-forwarded after verified separate acceptance publication. [D327 acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D326 at `8bf093560c1815b68a9dee9bd1333e832c5e8934`. [Recorded acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md) · [Prior D325 acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+- **Latest Director acceptance:** D327 at `9d5dd4d64bc538f200b87042640cee4afba58a6c`. [Recorded acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md) · [Prior D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). The Director observed v40 in the supplied active Project instructions. The external settings interface was not inspected. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D327 stopped after one admitted tranche, literal audit and symbolic interpretation. No rerun or successor. [Handoff](handoffs/CODEX-20261203-d327-adaptive-rank-weaving.md).
+- **Terminal boundary:** D327 is closed. D328 is a bounded symbolic pass with no numerical scientific stage. [Authority](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
 
 ## Exact mathematical state
 
@@ -40,4 +40,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Independent Director C01/S04 review of D327.** [Closeout](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/CLOSEOUT.md).
+**Execute the Owner-forwarded D328 symbolic Development after verified separate D327 acceptance.** [Authority](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md).
