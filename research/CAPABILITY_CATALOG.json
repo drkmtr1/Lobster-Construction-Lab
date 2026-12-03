@@ -8673,6 +8673,58 @@
       "title": "Complete edge-local signed integration for fixed circular classes",
       "topology": "Actual named same-phase trees and actual contracted cross-edge tree."
     },
+    "K-D320-DIRECT-CIRCULAR-BINARY": {
+      "aliases": [
+        "core circular classes",
+        "binary pendant allocation",
+        "two-resource 2-SAT"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D319-EDGE-SIGN-INTEGRATION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D320 direct prescribed circular classes and linear binary residual completion",
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:5558",
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md"
+      ],
+      "domain": "Exact feasibility within prescribed circular classes on every actual tree, including elementary boundaries.",
+      "exclusion": "D293 exact-spectrum initialization may supply incompatible circular ownership. Universal class selection remains open.",
+      "id": "K-D320-DIRECT-CIRCULAR-BINARY",
+      "input": "Actual named tree and prescribed class for every actual edge, with exact multiplicities.",
+      "investigations": [
+        "D320"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Integrate actual signed core residues at given classes and decide remaining named leaves by disjoint label and literal weight choices.",
+      "navigation": [
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md",
+        "handoffs/CODEX-20261202-d320-direct-circular-classes.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md",
+        "handoffs/CODEX-20261202-d320-direct-circular-classes.md"
+      ],
+      "origin": "research/FINDINGS.md:5562",
+      "output": "A complete ordinary labeling within the prescribed map if a feasible core placement and binary model exist.",
+      "ports": "Actual core root and each leaf's original host.",
+      "primary": [
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/PROOFS.md",
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/SOURCE_LIMITS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/PROOFS.md",
+        "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/SOURCE_LIMITS.md"
+      ],
+      "resources": "Core labels and literal differences; per-leaf circular alternatives; unused label and weight groups.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Direct circular-class integration and exact two-choice residual completion",
+      "topology": "Actual connected nonleaf core and its named pendant pools."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -9919,9 +9971,25 @@
       "sha256_lf": "60ea2440963749faa504faf458a098ae6ddea597ef824926ec564e05f487a480",
       "utf8_lf_bytes": 6220
     },
+    "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md": {
+      "sha256_lf": "85e4ae4f3a3f6f4515edb797a1d7902f12ee2378d03efc1a90f9346e9a635024",
+      "utf8_lf_bytes": 2635
+    },
     "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md": {
       "sha256_lf": "4953e501d486f8064d7164f8683bbddfeecd5b7d6f3917c8052df9b766d7089c",
       "utf8_lf_bytes": 2221
+    },
+    "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md": {
+      "sha256_lf": "6cc3c5f1720257e31fe3360ece00edc278092a18b2f3790397c4776194c40be0",
+      "utf8_lf_bytes": 3133
+    },
+    "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/PROOFS.md": {
+      "sha256_lf": "2124b94b4d322854a5504b4e824d472a31a3b580e7ae88d4588945f1919aa683",
+      "utf8_lf_bytes": 6790
+    },
+    "evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/SOURCE_LIMITS.md": {
+      "sha256_lf": "7a134b5912f2842ec0999a6090df3ce64ec474f09356bdb035428300895dc474",
+      "utf8_lf_bytes": 3898
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -10174,6 +10242,10 @@
     "handoffs/CODEX-20261202-d319-edge-sign-integration.md": {
       "sha256_lf": "a185f257f46304a1ca55238e65d0033fbec3baed3767564f5f45579527e6ac68",
       "utf8_lf_bytes": 1639
+    },
+    "handoffs/CODEX-20261202-d320-direct-circular-classes.md": {
+      "sha256_lf": "eb75e9c735d1eae43190a76028e11a4c893e68ce9bffbb7fa065d05b247c475f",
+      "utf8_lf_bytes": 1555
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -10536,16 +10608,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "18e04687e7377a0cfa3ff5c7b49a4b6c76d83d21a819e2dfce5f41317042fd05",
-      "utf8_lf_bytes": 410945
+      "sha256_lf": "b56dd93c6155d5b0f61d3a9688ef13190c528f17c464125cc012a262eac862dd",
+      "utf8_lf_bytes": 411669
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "bcad8e3a8bfdf33c73327c78d53b732bf85de61ae488bfbaa91ae72033c7b61d",
-      "utf8_lf_bytes": 217274
+      "sha256_lf": "21ca9ab784fb2381c6b45bb736c6c2076885babde3c326e6ce146479c88a0d38",
+      "utf8_lf_bytes": 218108
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "5231effba9a1e2d7e0dc87cb184c7cbae862858a5a231c8e76c542423c6e2ea8",
-      "utf8_lf_bytes": 584995
+      "sha256_lf": "e478c176e8b6c50fcc28078c53ed3e865e2813aae8a12dd2f627bdb3ee05fbe2",
+      "utf8_lf_bytes": 587842
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -10616,8 +10688,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "519c0f4ab709f4c65239516d83eae7b0bfa6ad841c01158a9ef3d11078b94379",
-      "utf8_lf_bytes": 246287
+      "sha256_lf": "6a1f22ea3142414b6094abfc603310d389a015fb542521615b7ea1eb4a7eb36e",
+      "utf8_lf_bytes": 246958
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

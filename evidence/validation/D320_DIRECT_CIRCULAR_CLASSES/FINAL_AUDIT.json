@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "method": "Direct named result, class, frame, gate and sealed-byte arithmetic by PowerShell without scientific traversal.",
+  "cases": {
+    "H1-A": {
+      "status": "PROVISIONAL_PRIMARY_NONFINDING",
+      "counts": {
+        "maps": 2,
+        "trials": 4096,
+        "generated": 4096,
+        "expanded": 4096
+      },
+      "result_sha256": "670b24d9fcaa6999eca7410e900dee8d7553b1f1fc44a911e70ad2a54c90f990",
+      "receipt_sha256": "af4f14470b0a1316db6c75a86af64030405a2539268cbbae397403475a0e9ee8",
+      "measured": {
+        "cpu_seconds": 0.953125,
+        "wall_seconds": 1.0244833999313414,
+        "events": 828763,
+        "input_bytes": 18755737,
+        "output_bytes": 2883
+      },
+      "stopped": null,
+      "map_records_checked": 2
+    },
+    "H1-B": {
+      "status": "PROVISIONAL_PRIMARY_NONFINDING",
+      "counts": {
+        "maps": 196,
+        "trials": 430080,
+        "generated": 430080,
+        "expanded": 430080
+      },
+      "result_sha256": "01435cb7d344d30e651ed08178e93656b3e8b7a65afa3c58d78589ae38dc3f7f",
+      "receipt_sha256": "7b119e25cf43a8d2848f0102ba4b271ddf1d1052c38102a47a10c71ca633072d",
+      "measured": {
+        "cpu_seconds": 5.71875,
+        "wall_seconds": 6.043263199971989,
+        "events": 51088927,
+        "input_bytes": 18822561,
+        "output_bytes": 25170
+      },
+      "stopped": null,
+      "map_records_checked": 196
+    },
+    "H5-A": {
+      "status": "PROVISIONAL_PRIMARY_NONFINDING",
+      "counts": {
+        "maps": 2,
+        "trials": 8704,
+        "generated": 8704,
+        "expanded": 8704
+      },
+      "result_sha256": "bb814672a0e3b2d8ae7746e365490bfcd83d20e300d15693f8bdfd90179febde",
+      "receipt_sha256": "91f12791faf90b1e41137bf97cd3ae8b97d9e10a0b38bead8c72ab5856f505a4",
+      "measured": {
+        "cpu_seconds": 0.796875,
+        "wall_seconds": 0.9377491000341251,
+        "events": 1463493,
+        "input_bytes": 18755765,
+        "output_bytes": 2900
+      },
+      "stopped": null,
+      "map_records_checked": 2
+    },
+    "H5-B": {
+      "status": "PROVISIONAL_PRIMARY_NONFINDING",
+      "counts": {
+        "maps": 224,
+        "trials": 974848,
+        "generated": 974848,
+        "expanded": 974848
+      },
+      "result_sha256": "bd8af7d6a1f5af29588675b6afc893afc3b4c29965ec2b52f0d70ee7214e89fd",
+      "receipt_sha256": "4722c7fbfbd6767c062ff401f48c712e619990570c7e281ec55b969b6876d500",
+      "measured": {
+        "cpu_seconds": 13.359375,
+        "wall_seconds": 13.636450599995442,
+        "events": 122286213,
+        "input_bytes": 18833605,
+        "output_bytes": 28856
+      },
+      "stopped": null,
+      "map_records_checked": 224
+    },
+    "H6-A": {
+      "status": "PROVISIONAL_PRIMARY_NONFINDING",
+      "counts": {
+        "maps": 2,
+        "trials": 38912,
+        "generated": 38912,
+        "expanded": 38912
+      },
+      "result_sha256": "c2635afed18d4143c6b19838e15c08c994b9560bcfded14f7eac3c55640e2179",
+      "receipt_sha256": "f58f8a8cf59d9ba5370d794a2efa407204764e77cc22ede9b4584c169e1de5d0",
+      "measured": {
+        "cpu_seconds": 1.0,
+        "wall_seconds": 1.1135153999784961,
+        "events": 5530003,
+        "input_bytes": 18755807,
+        "output_bytes": 2908
+      },
+      "stopped": null,
+      "map_records_checked": 2
+    },
+    "H6-B": {
+      "status": "PROVISIONAL_PRIMARY_NONFINDING",
+      "counts": {
+        "maps": 288,
+        "trials": 5603328,
+        "generated": 5603328,
+        "expanded": 5603328
+      },
+      "result_sha256": "5d2c89f71ba9adcf395a0a91c17cc95746e609b6182028b39633e768757a9db3",
+      "receipt_sha256": "8a9dfa1556cb2418861c8495d040e7665d66a6b6f7cb2419ee5d2fc5a1d4a8fc",
+      "measured": {
+        "cpu_seconds": 63.734375,
+        "wall_seconds": 64.71821550000459,
+        "events": 743360635,
+        "input_bytes": 18860472,
+        "output_bytes": 37815
+      },
+      "stopped": null,
+      "map_records_checked": 288
+    }
+  },
+  "starts": 6,
+  "unvisited": {},
+  "case_counts": {
+    "maps": 714,
+    "trials": 7059968,
+    "generated": 7059968,
+    "expanded": 7059968
+  },
+  "sum_cases": {
+    "events": 924558034,
+    "input_bytes": 112783947,
+    "output_bytes": 100532
+  },
+  "parent_overlap": {
+    "events": 3136,
+    "input_bytes": 190438,
+    "output_bytes": 8249
+  },
+  "worker_receipt_tails": {
+    "events": 66,
+    "input_bytes": 0,
+    "output_bytes": 3862
+  },
+  "case_receipt_tails": {
+    "events": 42,
+    "input_bytes": 0,
+    "output_bytes": 2377
+  },
+  "controller_tail": {
+    "events": 24,
+    "input_bytes": 0,
+    "output_bytes": 1520
+  },
+  "bootstrap_tail": {
+    "events": 8,
+    "input_bytes": 0,
+    "output_bytes": 455
+  },
+  "observed_native_science": {
+    "events": 924707386,
+    "input_bytes": 122230582,
+    "output_bytes": 151474,
+    "cpu_seconds": 86.5625,
+    "wall_seconds": 88.21009800001048,
+    "peak_commit": [
+      23797760,
+      41345024
+    ]
+  },
+  "observed_preparation": {
+    "002": {
+      "events": 311623,
+      "input_bytes": 9425531,
+      "output_bytes": 48899,
+      "cpu_seconds": 0.65625,
+      "wall_seconds": 0.701943299965933
+    },
+    "003": {
+      "events": 311961,
+      "input_bytes": 9427454,
+      "output_bytes": 34316,
+      "cpu_seconds": 0.65625,
+      "wall_seconds": 0.632554299896583
+    },
+    "initial_sealed": {
+      "events": 330931,
+      "input_bytes": 18798450,
+      "output_bytes": 9030,
+      "cpu_seconds": 3.046875,
+      "wall_seconds": 3.3263517000013962
+    }
+  }
+}

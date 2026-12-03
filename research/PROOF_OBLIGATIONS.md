@@ -1852,3 +1852,7 @@ The D311 disposition retains every reviewed conditional limit, all 72 provisiona
 ## D319 fixed-class geometry and independent compatible selection
 
 **Director-accepted at exact symbolic scope.** MT-03/04/07/08/09/10/11/12/13 gains a complete representation within supplied circular classes, an exact signed inverse and named allocation checks. The two provisional strict-H positives show a geometry distinction on fixed sources. The independent choice of joint physical map, circular classes and compatible odd ownership remains open toward MT-14. No current mathematical obligation is promoted, and the ordinary residual and D309 reduction retain their accepted scopes. [Proof](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md) · [Closeout](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md).
+
+## D320 conditional binary completion and independent class selection
+
+**Independently reviewed, pending Director acceptance.** At prescribed actual circular classes, MT-03/04/11 gains exact core geometry and a linear word-operation residual test per placement. A compatible independent class supplier could support MT-06/08/09/10 and MT-14 and bypass MT-07/12/13 in a direct route. Those effects remain prospective. D309 and the exact ordinary residual outside all established suppliers retain their accepted scopes. [Proofs](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/PROOFS.md) · [Decision](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md).

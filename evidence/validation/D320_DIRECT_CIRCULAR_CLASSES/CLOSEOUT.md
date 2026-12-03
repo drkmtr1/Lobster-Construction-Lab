@@ -1,0 +1,13 @@
+# D320 closeout — pending Director C01/S04
+
+D319 was separately accepted and verified at ace824b8ddb48b56490b8403d39d574c453ced7f, above governance revision 5/v36. Its accepted symbolic scope, Repair 1, provisional positives, primary-only H5/0, symbolic H6/3 exclusion and unvisited F predicates retain their precise scopes. C02 KEEP revision 5/v36. [D319 acceptance](D319_ACCEPTANCE.md).
+
+D320 establishes the reviewed conditional exact characterization for supplied named circular classes. Independent signed integration covers every core placement in that interface. Two-choice leaf allocation with literal label and difference uniqueness reduces exactly to a linear-size 2-SAT instance with SCC decision and model extraction. The exact controls show a fixed-literal obstruction that circular ownership can bypass and a specific compact source class obstruction that a named trade can rescue. Neither control enlarges ordinary coverage. Independent compatible class selection remains open. [Proofs](PROOFS.md) · [Source limits](SOURCE_LIMITS.md) · [Single decision](DECISION.md).
+
+The authorized initial tranche completed all six predicates as provisional primary-only nonfindings. B ran only after each completed A nonfinding. The primary traversals visited 714 distinct maps and 7,059,968 placements. No positives, primary caps, admitted unvisited B regions, scientific rerun or Certification. Independently corroborated named map and frame-count arithmetic and native custody do not independently exhaust decisions for individual placements. No actual original/reversal witness was available in science. [Interpretation](INTERPRETATION.md) · [Independent review](INDEPENDENT_REVIEW.md) · [Terminal controller](science-001/CONTROLLER.json).
+
+Repair 1 corrected a malformed archived-graph pin and reproduced the corresponding stale refusal. Repair 2 corrected a proof/control statement about distinct opposite P4 sweep maps and refroze unchanged scientific input bytes. All preparatory predecessors were preserved. The first full qualification was 003, which passed before science. Repair 3 and the one qualifying invalidation rerun were unused. [Admission](ADMISSION_REVIEWS.md) · [Accounting](ACCOUNTING.md) · [Manifest](MANIFEST.json).
+
+D309 and the exact ordinary residual outside all accepted supplier domains remain unchanged. The checkpoint for this closeout is its containing commit. External Project settings remain Owner-controlled. [Handoff](../../../handoffs/CODEX-20261202-d320-direct-circular-classes.md) · [Live STATE](../../../STATE.md).
+
+**Sole next action: independent Director C01/S04 review of D320.**

@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D319 is Director-accepted at exact symbolic and fixed-admission Repair 1 scope. Its provisional, primary-only, unvisited and symbolic-exclusion records retain their original scopes. D320 alone is authorized after separate verified publication of D319 acceptance. [D319 acceptance](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md) · [D319 closeout](evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md).
+**Current disposition:** D320 closed after independently reviewed symbolic work and one admitted tranche, pending Director C01/S04. D319 acceptance was separately verified at ace824b8ddb48b56490b8403d39d574c453ced7f. All six D320 H1/H5/H6 A/B predicates completed as provisional primary-only nonfindings, with 714 distinct class maps and 7,059,968 placements. Two preparations required scoped repairs before science. No primary caps, scientific reruns or Certification. [D320 closeout](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md) · [Decision](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md) · [D319 acceptance](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -55,4 +55,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying separate D319 acceptance publication, execute only the Owner-authorized D320 packet.**
+**Independent Director C01/S04 review of D320.**

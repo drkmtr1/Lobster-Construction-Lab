@@ -1910,3 +1910,7 @@ D318 acceptance was published and separately verified first. D319 completed inde
 ## D319 Director acceptance and D320 authority
 
 The Director accepts the D319 fixed-class signed integration, both reconstructed scope boundaries and bounded fixed-admission Repair 1 at exact scope. Preserve the two provisional positives, primary-only H5/0 nonfinding, symbolic H6/3 exclusion and both unvisited F predicates. D319 retains its issued revision 4 contract. C02 KEEP revision 5/v36. D320 alone is Owner-authorized after separate verified publication of this disposition. [D319 acceptance](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md).
+
+## D320 bounded closeout and terminal review
+
+After separate verified D319 acceptance, D320 completed independent symbolic review, two scoped preparation repairs and the first full D.1 qualification. The single admitted tranche closed six provisional primary-only nonfindings, with 714 maps and 7,059,968 placements. No witnesses, resource caps, scientific reruns or Certification. Fixed-class decidability improved; general class supply remains an independent obligation. C02 KEEP revision 5/v36. Sole next action independent Director C01/S04 review of D320. [Single decision](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md) · [Closeout](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md).

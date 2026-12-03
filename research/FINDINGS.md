@@ -5554,3 +5554,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D320 direct prescribed circular classes and linear binary residual completion
+
+**Independently reviewed, pending Director acceptance.** On any actual tree, root its nonleaf core and enumerate residue anchors and independent actual edge signs at prescribed circular classes. Conditional on an admissible core geometry, each named pendant has at most two candidates. Linear-size at-most-one groups enforce both literal label and literal difference uniqueness; SCC exactly decides and extracts a model in linear word operations per placement. Fixed controls distinguish literal ownership rigidity, circular compatibility and class-trade rescue at exact scope. The admitted H1/H5/H6 base and single-trade menus yielded six provisional primary-only nonfindings. Compatible arbitrary independent class selection remains open. [Proofs](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/PROOFS.md) · [Scope](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/SOURCE_LIMITS.md) · [Closeout](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D320-DIRECT-CIRCULAR-BINARY",
+  "investigations":["D320"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Direct circular-class integration and exact two-choice residual completion",
+  "aliases":["core circular classes","binary pendant allocation","two-resource 2-SAT"],
+  "mechanism":"Integrate actual signed core residues at given classes and decide remaining named leaves by disjoint label and literal weight choices.",
+  "input":"Actual named tree and prescribed class for every actual edge, with exact multiplicities.",
+  "topology":"Actual connected nonleaf core and its named pendant pools.",
+  "domain":"Exact feasibility within prescribed circular classes on every actual tree, including elementary boundaries.",
+  "ports":"Actual core root and each leaf's original host.",
+  "resources":"Core labels and literal differences; per-leaf circular alternatives; unused label and weight groups.",
+  "output":"A complete ordinary labeling within the prescribed map if a feasible core placement and binary model exist.",
+  "exclusion":"D293 exact-spectrum initialization may supply incompatible circular ownership. Universal class selection remains open.",
+  "dependencies":["K-D319-EDGE-SIGN-INTEGRATION"],
+  "compatibility":[],
+  "primary":["evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/PROOFS.md","evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/SOURCE_LIMITS.md"],
+  "disposition":["research/FINDINGS.md::## D320 direct prescribed circular classes and linear binary residual completion","evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md","handoffs/CODEX-20261202-d320-direct-circular-classes.md"],
+  "supersedes":[]
+}
+```
