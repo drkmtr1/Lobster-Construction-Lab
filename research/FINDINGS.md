@@ -6043,7 +6043,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D331 compact descending spectra and adaptive seed obstruction
 
-**Reviewed symbolic Development. Director disposition pending.** Alternating ancestor schedules give independent compact exact spectra, and reverse layers give within-layer injectivity. Exact subtree translations characterize collision changes and the lower-exit criterion governs plateaus. The prescribed deterministic reverse-layer seed fails nonincreasing repair at every root of the named three-unit-arm lobster despite an alternating graceful witness. Odd hub seeds also give an unbounded strict-sink family. U5 hub is excluded and U5 center A/N are supplied symbolically. All landscape traversal remains unvisited. [Proofs](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/PROOFS.md) · [Limits](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/LIMITATION.md) · [Reviews](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [D331 Director acceptance](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/D331_ACCEPTANCE.md). Alternating ancestor schedules give independent compact exact spectra, and reverse layers give within-layer injectivity. Exact subtree translations characterize collision changes and the lower-exit criterion governs plateaus. The prescribed deterministic reverse-layer seed fails nonincreasing repair at every root of the named three-unit-arm lobster despite an alternating graceful witness. Odd hub seeds also give an unbounded strict-sink family. U5 hub is excluded and U5 center A/N are supplied symbolically. All landscape traversal remains unvisited. [Proofs](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/PROOFS.md) · [Limits](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/LIMITATION.md) · [Reviews](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -6053,7 +6053,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D331"
   ],
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "title": "Compact alternating descendant spectra and collision plateau limits",
   "aliases": [
     "reverse-layer initialization",
@@ -6083,7 +6083,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D331 compact descending spectra and adaptive seed obstruction",
     "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/CLOSEOUT.md"
+    "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/CLOSEOUT.md",
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/D331_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/DECISION.md",

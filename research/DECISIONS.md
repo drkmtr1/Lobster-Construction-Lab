@@ -2006,3 +2006,7 @@ D330 is accepted at exact symbolic scope with its conditional Discovery unvisite
 ## D331 reviewed consequential symbolic exit
 
 After separately verified D330 acceptance, the adaptive canonical seed architecture reached an exact all-root obstruction. Separate mathematical and custody reviews passed. The conditional landscape was never released, with U5 claims proved only at their exact symbolic scopes. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/DECISION.md) · [Closeout](../evidence/validation/D331_DESCENDING_SPECTRUM_REPAIR/CLOSEOUT.md).
+
+## D331 Director acceptance and D332 intake
+
+D331 is accepted at exact symbolic scope, with the universal prescribed-seed repair hypothesis retired and the conditional numerical landscape unvisited. Separate verified publication precedes Owner-forwarded D332. C02 KEEP revision 8/v40. [D331 Director acceptance](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/D331_ACCEPTANCE.md).
