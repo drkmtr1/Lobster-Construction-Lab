@@ -1,10 +1,12 @@
-# Lobster Construction Lab — execution-agent entry point — revision 4
+# Lobster Construction Lab — execution-agent entry point — revision 5
 
 ## Intake and authority
 
 Read the complete [operative Director baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md), applicable approved addenda, [live STATE](STATE.md), [context protocol](docs/CONTEXT_PROTOCOL.md) and [prospective execution protocol](docs/RESEARCH_EXECUTION.md). Inspect actual task-dependent proofs, ledgers, corrections and evidence. The baseline contains all 27 protected requirements, including S07: develop theorems for ALL lobster structures, not indefinite family-by-family solutions. Its authority and issued-packet rules apply. Retrieve exact archived policies for grandfathered tasks. The [Project instructions mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md) is the Director's role-specific contract, not a second execution register; inspect it when reconciling material conflict or cross-role authority. Use the [knowledge protocol](docs/KNOWLEDGE_PROTOCOL.md) for discovery, claim registration and navigation validation. STATE records one authorized task/campaign, not a grant of new authority. Upstream snapshots are read-only evidence under `UPSTREAM_NOTICE.md` and `references/PROVENANCE.json`.
 
 ## Execution responsibilities
+
+Apply S02's permanent nonexclusive Advanced Mathematical Methods Portfolio; develop and challenge credible methods within the authorized packet, and bring new strategic choices to the Director. Follow H01 and existing admission, qualification, resource and authority gates.
 
 The Director selects strategy and issues scientific acceptance. Researchers derive and challenge actual mathematics; implementers build bounded methods; genuinely separate reviewers inspect proofs/code/evidence and mathematical/implementation readiness. Use actual available agents; no assumed background execution, cross-session memory, model setting or external API. Assign explicit scopes, source/config identities, isolated outputs and one integrator for shared state/Git. Sequential roles must not misrepresent self-review as independent. Only actual satisfied, delegated and preauthorized stage predicates allow continuation; S04/new strategy returns to the Director. Honor STOP and all limits.
 
