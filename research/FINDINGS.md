@@ -5646,7 +5646,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D322 one-defect promotion and exact quota support
 
-**Independently reviewed, pending Director disposition.** Deleting one label and one difference from an actual flattened matching leaves exactly zero or one deficiency. Exact restoration is characterized by its alternating color correction and decided by full quota supports on supplied surviving-core coordinates. A symbolic individual-pin hole is filled by both unions at its actual caterpillar, and a separate family refutes universal same-source pin sufficiency. J1/J2/J3 completed provisionally, with 28 non-target separations and 732 target-compatible profiles also in the same-pin union. General interpolation and independently compatible projections on the residual remain open. [Proof](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/PROOFS.md) · [Interpretation](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/INTERPRETATION.md) · [Closeout](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md).
+**Director-accepted at exact symbolic scope.** Deleting one label and one difference from an actual flattened matching leaves exactly zero or one deficiency. Exact restoration is characterized by its alternating color correction and decided by full quota supports on supplied surviving-core coordinates. A symbolic individual-pin hole is filled by both unions at its actual caterpillar, and a separate family refutes universal same-source pin sufficiency. J1/J2/J3 completed provisionally, with 28 non-target separations and 732 target-compatible profiles also in the same-pin union. General interpolation and independently compatible projections on the residual remain open. [Proof](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/PROOFS.md) · [Interpretation](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/INTERPRETATION.md) · [Closeout](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -5656,7 +5656,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D322"
   ],
   "kind": "reconstruction",
-  "status": "pending",
+  "status": "accepted",
   "title": "One-defect terminal promotion and exact quota support",
   "aliases": [
     "adaptive terminal promotion",
@@ -5689,7 +5689,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D322 one-defect promotion and exact quota support",
     "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md",
-    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/INDEPENDENT_REVIEW.md"
+    "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/DECISION.md",

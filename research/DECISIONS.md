@@ -1930,3 +1930,7 @@ The Director accepts the exact D321 symbolic scope and clarifies the self-comple
 ## D322 bounded closeout and terminal review
 
 Following separate verified D321 acceptance, independent symbolic review left the general union and endpoint question live. The single admitted tranche completed J1/J2/J3, with zero caps, repairs, reruns and Certification. It retained 1,120 provisional source-feasible profiles and 28 off-target strict separations, all with scoped symbolic explanations. No new ordinary coverage or complete-milestone closure. C02 KEEP revision 6/v37. Sole next action independent Director C01/S04 review of D322. [Single decision](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/DECISION.md) · [Closeout](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md).
+
+## D322 Director acceptance and D323 intake hold
+
+The Director accepts D322 at its exact symbolic scope and preserves all three provisional predicates and established historical dispositions. The reviewed scientific checkpoint is the immediate pre-governance release main. The current repository release is revision 7/v38, with worksheet revision 7 and execution protocol revision 5. D323 was forwarded with earlier governing references and requires Director or Owner reconciliation before research. This separate acceptance does not release D323. [D322 Director acceptance](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).

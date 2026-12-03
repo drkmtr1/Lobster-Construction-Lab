@@ -2,13 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D322 completed independent symbolic review and the single admitted provisional tranche. One-defect support is exact at supplied projections, with scoped symbolic limitations on individual-pin interpolation and same-source pin selection. All three predicates completed. The ordinary residual compatibility duty and complete MT-07 remain open. [D322 closeout](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md) · [D321 acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
+**Current disposition:** The Director accepts D322 at its exact symbolic scope. J1/J2/J3 retain their provisional dispositions. D323 is held at intake because its specified revision 6/v37, worksheet revision 6 and execution protocol revision 4 differ from the operative repository release. [D322 acceptance and intake reconciliation](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest closeout, pending Director disposition:** D322, following separate D321 acceptance publication and readback at `98ccaa63ecbf35c0875ffc52b6c189c5c6fc7015`. [Closeout](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md) · [Handoff](handoffs/CODEX-20261202-d322-adaptive-promotion.md).
+- **Latest Director acceptance:** D322 at its exact symbolic scope. [D322 acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md) · [D322 closeout](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/CLOSEOUT.md) · [D322 handoff](handoffs/CODEX-20261202-d322-adaptive-promotion.md).
 
-- **Latest Director acceptance:** D321 at its exact symbolic scope. [D321 acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md) · [D321 handoff](handoffs/CODEX-20261202-d321-same-order-core-descent.md).
+- **Earlier Director acceptance:** D321 at its exact symbolic scope. [D321 acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md) · [D321 handoff](handoffs/CODEX-20261202-d321-same-order-core-descent.md).
 
 - **Latest Director acceptance:** D320 at its exact symbolic and preparation-repair scopes. [Director acceptance](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/D320_ACCEPTANCE.md).
 
@@ -61,4 +61,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D322.**
+**Director or Owner reconciliation of the governing revisions for D323 before research release.** [Intake scope](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
