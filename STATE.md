@@ -2,15 +2,15 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D325 is Director-accepted at exact symbolic scope. The 100 positives and two primary-only nonfindings remain PROVISIONAL. The Owner has authorized a separate narrow Director mirror correction followed by bounded symbolic D326 under verified authority. [D325 acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+**Current disposition:** D325 is Director-accepted at exact symbolic scope. Its 100 positives and two primary-only nonfindings remain PROVISIONAL. The narrow Track B completion correction passed separate review. The Owner-forwarded bounded symbolic D326 is next under verified governing versions. [D325 acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
 - **Latest Director acceptance:** D325 at `7cf0c7990ef8dfe7147009641309953b54c0a158`. [Recorded acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md) · [Prior D324 acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
-- **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Their readable headers identify the operative versions. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D325 is closed. Track B mirror disposition precedes D326 intake and supplies no scientific authority. [Exact Owner-forwarded sequence](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+- **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). External application of v40 is unverified. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
+- **Terminal boundary:** D325 is closed. The separate mirror correction was released without scientific acceptance or authority change. [Owner-forwarded sequence](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
 
 ## Exact mathematical state
 
@@ -36,4 +36,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Complete the separately Owner-authorized Director mirror disposition after verified D325 acceptance publication.** [Authority](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
+**Execute the separately Owner-forwarded D326 symbolic Development after verifying the governing checkpoint.** [Authority](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
