@@ -1,0 +1,100 @@
+{
+  "candidate": "577eec3a088ea7df7bad57193d7bce106c9376a7",
+  "local_predecessor": "72836b6bcc0b79314ae551239a3a562e57ae5789",
+  "published_transition": "e2e9e4f3d263f68aaf26f39620f0a1da5ffb73f5",
+  "platform": "win32",
+  "python": "3.13.17",
+  "git": "git version 2.56.1.windows.1",
+  "core_autocrlf": "true",
+  "scope": "Single administrative verification. No scientific execution or acceptance.",
+  "governing_sources_git_and_worktree_exact": 7,
+  "manifested_archives_git_and_worktree_exact": 22,
+  "other_bound_artifacts_git_and_worktree_exact": 9,
+  "preserved_d323_paths_git_exact": 106,
+  "prior_exact_local_evidence_files": [
+    16,
+    15
+  ],
+  "checks": [
+    {
+      "command": "python -B -m unittest tests.test_lcl_workflow tests.test_governance_metadata tests.test_research_context",
+      "exit_code": 0,
+      "timeout_seconds": 150,
+      "timed_out": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "bytes": 151,
+        "sha256": "4b8d9a9524593f675ea82fb91ef19a5dbd2bf495350846b523fd84df745b893f"
+      },
+      "tests": 46,
+      "seconds": 82.893,
+      "disposition": "OK"
+    },
+    {
+      "command": "python tools/lcl_workflow.py status",
+      "exit_code": 0,
+      "timeout_seconds": 60,
+      "timed_out": false,
+      "stdout": {
+        "bytes": 2314,
+        "sha256": "46fc2991bd083902b5a370d1af8921be426ace2798367313b4388b974bca7d6f"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "checkpoint": "577eec3a088ea7df7bad57193d7bce106c9376a7",
+      "modified_governing_sources": [],
+      "working_tree_status": "",
+      "state_next_action": "**Independent Director C01/S04 review of D323.** [D323 handoff](handoffs/CODEX-20261202-d323-leaf-augmentation.md)."
+    },
+    {
+      "command": "python -m lcl research-index --check",
+      "exit_code": 0,
+      "timeout_seconds": 120,
+      "timed_out": false,
+      "stdout": {
+        "bytes": 36,
+        "sha256": "1aea52dde35d764761e1e60c07f9a5b710865f289051d978464d1d04af271340"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "disposition": "Research index matches its sources."
+    },
+    {
+      "command": "python -m lcl research-catalog --check",
+      "exit_code": 0,
+      "timeout_seconds": 120,
+      "timed_out": false,
+      "stdout": {
+        "bytes": 40,
+        "sha256": "5dd99cf41137b4e63b59ddafc30e4c5c6b546f4de4bbfcbfef8511d25452c8a1"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "disposition": "Capability catalog matches its sources."
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "timeout_seconds": 30,
+      "timed_out": false,
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "pass": true
+}
