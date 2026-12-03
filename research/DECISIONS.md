@@ -1914,3 +1914,7 @@ The Director accepts the D319 fixed-class signed integration, both reconstructed
 ## D320 bounded closeout and terminal review
 
 After separate verified D319 acceptance, D320 completed independent symbolic review, two scoped preparation repairs and the first full D.1 qualification. The single admitted tranche closed six provisional primary-only nonfindings, with 714 maps and 7,059,968 placements. No witnesses, resource caps, scientific reruns or Certification. Fixed-class decidability improved; general class supply remains an independent obligation. C02 KEEP revision 5/v36. Sole next action independent Director C01/S04 review of D320. [Single decision](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md) · [Closeout](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md).
+
+## D320 Director acceptance and D321 authority
+
+The Director accepts D320's exact supplied-class theorem, linear binary residual decision and bounds, corrected controls and two preparatory repairs. Six primary-only nonfindings remain provisional. C02 KEEP revision 6/v37, and D320's issued revision 5 contract remains frozen. D321 is the sole Owner-forwarded packet after separate acceptance readback. [D320 acceptance](../evidence/validation/D321_SAME_ORDER_CORE_DESCENT/D320_ACCEPTANCE.md).

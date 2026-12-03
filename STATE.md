@@ -2,11 +2,13 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** D320 closed after independently reviewed symbolic work and one admitted tranche, pending Director C01/S04. D319 acceptance was separately verified at ace824b8ddb48b56490b8403d39d574c453ced7f. All six D320 H1/H5/H6 A/B predicates completed as provisional primary-only nonfindings, with 714 distinct class maps and 7,059,968 placements. Two preparations required scoped repairs before science. No primary caps, scientific reruns or Certification. [D320 closeout](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md) · [Decision](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/DECISION.md) · [D319 acceptance](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md).
+**Current disposition:** The Director accepts D320 at its exact symbolic and bounded preparation-repair scopes. Its six provisional primary-only nonfindings and zero-witness, no-cap disposition remain unchanged. D321 alone is authorized after separate verified publication of D320 acceptance. [D320 acceptance](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/D320_ACCEPTANCE.md) · [D320 closeout](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/CLOSEOUT.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D319 at its exact symbolic and fixed-admission Repair 1 scope. [Director acceptance](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md).
+- **Latest Director acceptance:** D320 at its exact symbolic and preparation-repair scopes. [Director acceptance](evidence/validation/D321_SAME_ORDER_CORE_DESCENT/D320_ACCEPTANCE.md).
+
+- **Earlier Director acceptance:** D319 at its exact symbolic and fixed-admission Repair 1 scope. [Director acceptance](evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md).
 
 - **Earlier Director acceptance:** D318 symbolic scope. [Director acceptance](evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md).
 
@@ -55,4 +57,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**Independent Director C01/S04 review of D320.**
+**After verifying separate D320 acceptance publication, execute only the Owner-authorized D321 packet.**
