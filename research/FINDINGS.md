@@ -5527,7 +5527,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D319 edge-local signed integration on fixed circular classes
 
-**Independently reviewed, pending Director acceptance.** On an actual projected tree, independent relative signs on nonself edges and one anchor per same-phase component give precisely the placements in the supplied circular classes. Independent branch reflections realize the sign choices. Mixed signs characterize the strict extension over component-wide circular maps. Paired complementary exchanges, literal occupancies and the folded cross-edge inventory give the exact conditional consumer, with an alternating modular inverse and literal sum checks. Two new provisional witnesses preserve every named class and require mixed signs. The result does not supply independently compatible maps, classes or both spectra on arbitrary originals. [Proofs](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md) · [Exact limits](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/SOURCE_LIMITS.md) · [Outcome](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/INTERPRETATION.md).
+**Director-accepted at exact symbolic scope.** On an actual projected tree, independent relative signs on nonself edges and one anchor per same-phase component give precisely the placements in the supplied circular classes. Independent branch reflections realize the sign choices. Mixed signs characterize the strict extension over component-wide circular maps. Paired complementary exchanges, literal occupancies and the folded cross-edge inventory give the exact conditional consumer, with an alternating modular inverse and literal sum checks. Two new provisional witnesses preserve every named class and require mixed signs. The result does not supply independently compatible maps, classes or both spectra on arbitrary originals. [Proofs](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md) · [Exact limits](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/SOURCE_LIMITS.md) · [Outcome](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/INTERPRETATION.md). [D319 acceptance](../evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md).
 
 ```lcl-capability
 {
@@ -5535,7 +5535,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id":"K-D319-EDGE-SIGN-INTEGRATION",
   "investigations":["D319"],
   "kind":"conditional-consumer",
-  "status":"pending",
+  "status":"accepted",
   "title":"Complete edge-local signed integration for fixed circular classes",
   "aliases":["independent edge signs","subtree cut reflections","strict non-dihedral geometry"],
   "mechanism":"Integrate actual signed circular edge increments on each same-phase tree, enforce coordinated complementary exchanges and literal lane occupancy, then test the full cross-edge folded rank inventory.",
@@ -5549,7 +5549,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies":["K-D318-CYCLIC-HALF-ORDER-QUOTIENT","K-D316-ODD-MOMENT-PAIRING"],
   "compatibility":[],
   "primary":["evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md","evidence/validation/D319_EDGE_SIGN_INTEGRATION/SOURCE_LIMITS.md"],
-  "disposition":["research/FINDINGS.md::## D319 edge-local signed integration on fixed circular classes","evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md"],
+  "disposition":["research/FINDINGS.md::## D319 edge-local signed integration on fixed circular classes","evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md","evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/D319_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D319_EDGE_SIGN_INTEGRATION/DECISION.md","handoffs/CODEX-20261202-d319-edge-sign-integration.md"],
   "supersedes":[]
 }
