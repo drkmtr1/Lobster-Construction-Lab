@@ -1902,3 +1902,7 @@ Separate D317 acceptance was published and read back first. D318 independently r
 ## D318 Director acceptance and D319 authority
 
 The Director accepts D318 at its exact symbolic scope and all ten positives and 22 primary-only nonfindings at provisional custody scope. The independently compatible selector remains open. D319 alone is Owner-authorized after separate verified publication. C02 KEEP revision 4/v35. [Acceptance](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md).
+
+## D319 bounded closeout and terminal review
+
+D318 acceptance was published and separately verified first. D319 completed independent review of exact edge-local integration and the scoped source limits, then the single admitted tranche. Its two strict-H positives remain provisional. H5/0 remains a completed primary-only nonfinding, H6/3 is symbolic only and both F gates stayed closed. Preserved qualification-001 and the independently reviewed Repair 1 and fresh qualification-002. No scientific rerun or Certification. C02 KEEP revision 4/v35. Sole next action independent Director C01/S04 review of D319. [Single decision](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/DECISION.md) · [Closeout](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md).

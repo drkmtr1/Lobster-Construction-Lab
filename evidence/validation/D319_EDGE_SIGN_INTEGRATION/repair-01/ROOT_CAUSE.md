@@ -1,0 +1,10 @@
+# D319 repair 1 — independent literal receipt edge identity
+
+Qualification-001 prepared and admitted its disjoint fixed worker into the intended native Job. The strict H fixture produced a mathematically valid candidate, but the worker stopped in the independent signed receipt audit before publishing any candidate, test or success receipt. Its independent breadth-first readback compared tuple endpoint pairs against JSON list edges, treated every actual child as absent, and raised “independent signed edge receipt.” The fixed worker and outer controller drained. The failure and exact tested identity remain in the original directories. There were zero scientific starts, no invalidated scientific result and no rerun.
+
+The failed executed strict H fixture is the reproducer. Normalize the literal edge set to undirected frozenset identities and test each named child edge against that set. The mathematical criterion, source roster, actual predicate generators, primary counters, sign parameterization, fixed input fixture and resource caps stay unchanged. Re-use that same original fixture as the regression, with its independent phase, spectrum, orientation and sign-prefix checks. Route a fresh qualification-002, reading and verifying the original graph/operand/configuration hashes instead of replacing them. Tighten the repair-only preparation and qualification launcher guard maxima to remain within Repair 1. Preserve all predecessor source bytes here. Separate mathematical and readiness disposition remains required before release.
+
+[Failed outer Job](../OUTER-QUALIFY-001.json) · [Failed fixed worker](../qualification-001/fixed-001/supervisor-failure.json) · [Exact first freeze](../qualification-001/FREEZE.json).
+
+
+Repair-only enforcement adds a single shared one-million trial/generated/expanded ceiling across the fixed invocations and reduces the preparation/qualification launcher and output maxima below the 600 CPU s, 900 active seconds and 32 MiB Repair 1 envelope. The fixture also flips one reported sign after a successful H search and requires rejection from the repaired independent receipt checker.

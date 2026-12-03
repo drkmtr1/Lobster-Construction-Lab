@@ -2,7 +2,7 @@
 
 **Updated:** December 2, 2026, Pacific/Honolulu.
 
-**Current disposition:** The Director accepts D318 at its exact symbolic scope and accepts provisional custody only. The D318 positives and primary-only nonfindings and all D317 unvisited predicates retain their recorded scopes. D319 alone is authorized after separate verification of D318 acceptance. [D318 acceptance](evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md) · [D318 closeout](evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/CLOSEOUT.md).
+**Current disposition:** D319 closed after one admitted tranche and independent review, pending Director C01/S04. D318 acceptance was separately verified at d6d4eaac5feb7e3f16dcb98401bc472a9ef5663e. D319 H1/0 and H3/2 are provisional strict-H witnesses, H5/0 is a completed primary-only nonfinding and H6/3 is symbolically excluded. Both conditional F predicates stayed unvisited. One fixed repair preceded science, with no scientific rerun or Certification. [D319 closeout](evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md) · [Decision](evidence/validation/D319_EDGE_SIGN_INTEGRATION/DECISION.md) · [D318 acceptance](evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
@@ -53,4 +53,4 @@ Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](
 
 ## One next action
 
-**After verifying separate D318 acceptance publication, execute only the Owner-authorized D319 packet.**
+**Independent Director C01/S04 review of D319.**

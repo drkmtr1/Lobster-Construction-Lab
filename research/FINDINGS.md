@@ -5524,3 +5524,33 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes":[]
 }
 ```
+
+## D319 edge-local signed integration on fixed circular classes
+
+**Independently reviewed, pending Director acceptance.** On an actual projected tree, independent relative signs on nonself edges and one anchor per same-phase component give precisely the placements in the supplied circular classes. Independent branch reflections realize the sign choices. Mixed signs characterize the strict extension over component-wide circular maps. Paired complementary exchanges, literal occupancies and the folded cross-edge inventory give the exact conditional consumer, with an alternating modular inverse and literal sum checks. Two new provisional witnesses preserve every named class and require mixed signs. The result does not supply independently compatible maps, classes or both spectra on arbitrary originals. [Proofs](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md) · [Exact limits](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/SOURCE_LIMITS.md) · [Outcome](../evidence/validation/D319_EDGE_SIGN_INTEGRATION/INTERPRETATION.md).
+
+```lcl-capability
+{
+  "schema":1,
+  "id":"K-D319-EDGE-SIGN-INTEGRATION",
+  "investigations":["D319"],
+  "kind":"conditional-consumer",
+  "status":"pending",
+  "title":"Complete edge-local signed integration for fixed circular classes",
+  "aliases":["independent edge signs","subtree cut reflections","strict non-dihedral geometry"],
+  "mechanism":"Integrate actual signed circular edge increments on each same-phase tree, enforce coordinated complementary exchanges and literal lane occupancy, then test the full cross-edge folded rank inventory.",
+  "input":"Supplied named phase map, graceful quotient defining circular classes, actual signed geometry and compatible odd ownership.",
+  "topology":"Actual named same-phase trees and actual contracted cross-edge tree.",
+  "domain":"Exact completeness within supplied circular edge classes. Arbitrary fixed-phase ownership is a broader diagnostic.",
+  "ports":"Actual edge endpoints, component roots, cross-edge incidence and odd-order short lane.",
+  "resources":"Independent nonself signs, component anchors, complementary half-weight owners, parity lane index sets and folded odd ranks.",
+  "output":"A named graceful original when both literal spectra and phase occupancies pass. Two named positives remain provisional.",
+  "exclusion":"A short-lane complementary maximum can exclude every signed placement on a fixed source. An independently compatible map and source selector remains open.",
+  "dependencies":["K-D318-CYCLIC-HALF-ORDER-QUOTIENT","K-D316-ODD-MOMENT-PAIRING"],
+  "compatibility":[],
+  "primary":["evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md","evidence/validation/D319_EDGE_SIGN_INTEGRATION/SOURCE_LIMITS.md"],
+  "disposition":["research/FINDINGS.md::## D319 edge-local signed integration on fixed circular classes","evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D319_EDGE_SIGN_INTEGRATION/DECISION.md","handoffs/CODEX-20261202-d319-edge-sign-integration.md"],
+  "supersedes":[]
+}
+```

@@ -1,0 +1,595 @@
+{
+  "schema": 1,
+  "mode": "Development and PROVISIONAL Discovery; no H03/Certification",
+  "reviewed_D318": "9e96e58e622b2bb3df33ec93699490ae6a052c98",
+  "acceptance_parent": "d6d4eaac5feb7e3f16dcb98401bc472a9ef5663e",
+  "intake_utc": "2026-12-03T04:57:43Z",
+  "expires_utc": "2026-12-04T00:57:43Z",
+  "protected_blobs": {
+    "AGENTS.md": "7e947270af8904e6aa436ae7a1acfd62ae0e2a43",
+    "docs/RESEARCH_RELIABILITY.md": "9707a9d551103c1437e4d0e99f762c6924667441",
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "4c45adcd53953e44fccbe7423b2dbf80487e5fa1",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md": "d28f16c7fd0e7f78f666d346f597f423c0ad99f6",
+    "docs/RESEARCH_GOVERNANCE_REV3.md": "f0767d7b6d15563afe4db673bcb4157703ac8513",
+    "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "research/d280_signed_rounding/supervisor.py": "758c48fed85dcd29f4f59651c526e1c20cd8c458",
+    "docs/RESEARCH_EXECUTION.md": "9c5f55e56ee4d3a92b87d228da711fc7ef5de4f9"
+  },
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "scientific_starts": 3,
+  "scientific_workers_concurrent": 1,
+  "positive_provisional": [
+    "H1/0-H",
+    "H3/2-H"
+  ],
+  "primary_only_nonfindings": [
+    "H5/0-H"
+  ],
+  "symbolic_exclusion": [
+    "H6/3-H"
+  ],
+  "unvisited_conditional": [
+    "H1/0-F",
+    "H3/2-F"
+  ],
+  "repairs_used": [
+    1
+  ],
+  "invalidation_reruns": 0,
+  "certification": 0,
+  "artifact_count": 91,
+  "artifact_bytes": 379936,
+  "artifacts": [
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/ACCOUNTING.md",
+      "bytes": 4607,
+      "sha256": "d2227d17f237873b060982ba233ff6ad2bc5155607b8d5604ff3269af6643748",
+      "git_blob": "9273fabba75e15c789bc52c9afcf4b86f1604c0d"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/ADMISSION_REVIEWS.md",
+      "bytes": 2650,
+      "sha256": "0b789c878f924e0ac965d404e3fd5473cb084f24975c888d82797425d5c24bf2",
+      "git_blob": "3fa1f1b9cb5b400c3cda3e889cd266e324a91bcd"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/CLOSEOUT.md",
+      "bytes": 2580,
+      "sha256": "054734a6270b7a63ebc4052a8bcf76363276cbcaba3afe6296a4f56bf5e50adb",
+      "git_blob": "21e85e129512c908b054c9f9dcdb75d40c724fb2"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/CONFIG.json",
+      "bytes": 645,
+      "sha256": "41bc2f03975d19571da703b590ed7d8e8d8736406d37b358ecda64fa60d9e76d",
+      "git_blob": "b2e3b0f36998f520ce440eb2152c97da88fd7036"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/D318_ACCEPTANCE.md",
+      "bytes": 1720,
+      "sha256": "36e8bbab20caa0b78a37100b03b00da6811a81579e35b33a232ef3533ce7ed5a",
+      "git_blob": "bd0bf36078a8c57a62d929c122cd2e6b90696f26"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/DECISION.md",
+      "bytes": 1912,
+      "sha256": "19544d2bffc862d80ba5315c85fda015ae890b627238b354bb0e7eea16a6c0b3",
+      "git_blob": "f5fd989017706fb8be80ee63709eceee2ac65ded"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/DISCOVERY_READY.json",
+      "bytes": 512,
+      "sha256": "96a063fe1d54ffb1dd1f16966eacc418509e0674007992a6cdc1ce4ad69ddc0d",
+      "git_blob": "0bde542fd425b6e8cc9c6c5ab6ae0e8139b44809"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/FINAL_AUDIT.json",
+      "bytes": 7737,
+      "sha256": "15fa93d29fc43b72b8440aa90362a9f05686b2de2a822de690d934fdad51ebb7",
+      "git_blob": "6a7092a747085a2f337f8c0530ac41e97facab10"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/INDEPENDENT_REVIEW.md",
+      "bytes": 2677,
+      "sha256": "bfa69317c37e821ba5fbcbb183dd65bd333f7f64a10d07681b6e5bf42f6c4449",
+      "git_blob": "1e9a9e5a4a167ea813bb98f2d9d037b813da405b"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/INTERPRETATION.md",
+      "bytes": 3194,
+      "sha256": "5baf01870b55826a27c74db4ec7642184f53a69544c1a5dd0cc80a1b4beb18d3",
+      "git_blob": "5c54e6aed5d96615bc1771170c75b347a74002c1"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/OPERANDS.json",
+      "bytes": 24411,
+      "sha256": "986ac8a381e0cbf17828436c9b908da2f2ac87fd2e5c7c1b1848d894c8383187",
+      "git_blob": "4a542f4c41da5b7736aaa16d57492269a0bb900b"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/ORIGINALS.json",
+      "bytes": 14602,
+      "sha256": "502707c6e936ed32e23974f62dedc61389e816b4e32b0a7a41607194c4ecf700",
+      "git_blob": "4250de42263a0158cbfd8113056470633cc503b8"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/OUTER-PREPARE-001.json",
+      "bytes": 439,
+      "sha256": "bb28c4401320f69e5b8ff0033b9e946812a061815cb085a058ebcde0994aa205",
+      "git_blob": "9c88ddeac4d06ae24b5fffb9ea99b43890d7f7c3"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/OUTER-PREPARE-002.json",
+      "bytes": 443,
+      "sha256": "6265707426f10fdb1e065d806e05f4eb38dfaf8fb794b035d99f2f8ac3c41649",
+      "git_blob": "3c341b3bb00393a460da57812c3ba220c823e471"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/OUTER-QUALIFY-001.json",
+      "bytes": 1815,
+      "sha256": "ea7ec6aa31d133f3a2ba2abe2d0de1f99be7b7c16c84960702df5b3e346008ea",
+      "git_blob": "378aa579b220d16d3b36558480aa5ad2f912a5a4"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/OUTER-QUALIFY-002.json",
+      "bytes": 441,
+      "sha256": "fd296a55af7dac8703bb7718fc8406e3fe222a78c743d96ba96e782ca9e9785d",
+      "git_blob": "5065cefe6b7fc66df54298c3dd0c2024e17fb3e1"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/OUTER-SCIENCE.json",
+      "bytes": 451,
+      "sha256": "a085f21a2dd87df497f367e99cad7fd17e5703362f70385f7227c09112fe3373",
+      "git_blob": "55435a8117c6edd037823f625694094d33b7b01a"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/PROOFS.md",
+      "bytes": 7907,
+      "sha256": "0726d67979250374acb74993b4ac4983f40d907f4cb7a26600affc6dafea6834",
+      "git_blob": "cf46fc9a9cceacf336d3759becfa2a890c4ce67e"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/QUALIFICATION_APPLICABILITY.md",
+      "bytes": 2160,
+      "sha256": "3aa92c5101bf11d0f6d3fcd00e61b6b7507237bf874abaf2ebb6fb6c67829199",
+      "git_blob": "c9e32ea4f716a428868785748c8e1fb9a8d784ac"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/CONFIG.json",
+      "bytes": 90,
+      "sha256": "0ef32a061d916249efea368c4d1cf4237307d05c92b6226c5d549c168346689c",
+      "git_blob": "599709d9d474095b96a27fea403e3d880130877a"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/fixed-001/admission.json",
+      "bytes": 184,
+      "sha256": "8ac1e478db5ba41769c458b248fe60987ca5e8987045d241c6bb9773d0fb887d",
+      "git_blob": "1f0d57be018a3aa33afc8a54164d2ffa5b8054a8"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/fixed-001/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "ed94580e781ae296eca217d26ec46402bcafd977005a150cb20b7b425da174e0",
+      "git_blob": "36266dfea8d2123a1f05fc107b16472974fc1749"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/fixed-001/supervisor-failure.json",
+      "bytes": 1742,
+      "sha256": "81fd732fe6639af05fdf57ce821e7513ef130e7ba7a0131550c176248c2d7153",
+      "git_blob": "dec1b72111b933aa64845c555ed522ba4f8e7d40"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/FREEZE.json",
+      "bytes": 31101,
+      "sha256": "b668daacb0bfa7dbbcb3cfcfa6321eca9a558642849a2843bab1079d16e29b48",
+      "git_blob": "7368b44b4c42b1a2d30115ee98b2670e36cf5f44"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/OPERANDS.json",
+      "bytes": 6800,
+      "sha256": "55b53b618ef5fbc92b23cfedcd17090e78dbe2072ef3e76be37f7c33645f97f8",
+      "git_blob": "dc1ab607c7c575df4c2360328a77c657680a35aa"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/ORIGINALS.json",
+      "bytes": 3290,
+      "sha256": "c52acf13512c508f1ab208839cb5b80be8294b0d5e1103fbe0d89a9c13176910",
+      "git_blob": "da7969549c92f39091e96e9f503897531b541187"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-001/PREPARATION.json",
+      "bytes": 138,
+      "sha256": "0a2fa41fbaa8187edd4520cb74868b0d3a14a5cb48260b83b2c7e01262552196",
+      "git_blob": "eb312c00524843f0d9904fc03ad9a1d3a343d0a1"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/CONFIG.json",
+      "bytes": 90,
+      "sha256": "0ef32a061d916249efea368c4d1cf4237307d05c92b6226c5d549c168346689c",
+      "git_blob": "599709d9d474095b96a27fea403e3d880130877a"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/CONTROLLER.json",
+      "bytes": 133,
+      "sha256": "c87c514d488aa5d32b5aa120478a9fbb4f087041067880870a13ad77ae9f6882",
+      "git_blob": "066cba3f5df761bde3cf6a7ea9d8048678028b65"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/admission.json",
+      "bytes": 184,
+      "sha256": "a2710fd6802156cbac86acdf6b108cfef3657fe93226d6052e43f1155f8c8b53",
+      "git_blob": "c9cff1fed5e0d3fca9b72dd7d0747bd40b8d9413"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/archive.json",
+      "bytes": 671,
+      "sha256": "8c5aadd21d7a48c7295f00c10577ce9cbe60ecbe82ae89954e5ea8a7f1e9d1c0",
+      "git_blob": "6cf1c875cec08ce7de5ac50eab1533c2b24f1b7f"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "ed45f1128efd4dfa937a28577689e02fff4d5fbd899c890b87c48a7143f80dcf",
+      "git_blob": "32b9f75cc2c978efa38a3e0e814fa8dfc6d1b472"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/publication-controls/admission.json",
+      "bytes": 13,
+      "sha256": "cf5f55ad1f824de581fb3522d716b54100070cef49528ed254cefbd42c378910",
+      "git_blob": "7b6c02a7cef0c4b46b4f4a8229b95fd785c45105"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/publication-controls/admission.json.pending",
+      "bytes": 13,
+      "sha256": "a4e6e986131dfce82459d5e6de10a183c0f8f3e0f984b189de5b0470c6327150",
+      "git_blob": "ed6020bb3e0096ec5463f45a411610fb5ab8dcb1"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/publication-controls/legacy-admission.json",
+      "bytes": 13,
+      "sha256": "cf5f55ad1f824de581fb3522d716b54100070cef49528ed254cefbd42c378910",
+      "git_blob": "7b6c02a7cef0c4b46b4f4a8229b95fd785c45105"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/receipt.json",
+      "bytes": 643,
+      "sha256": "946b54b350f6515e37aeb38ffa655456c1d216999567057e30987e47cdc45b05",
+      "git_blob": "26500c9b123739d52f4515c445d07b34c9edccb1"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/fixed-002/RESULT.json",
+      "bytes": 1145,
+      "sha256": "a2970f6db293454debc154997d7f189e7a6caffcc905b9caf4f3816a2b7bf46a",
+      "git_blob": "5fd7c991c3226421c21743be378a21ead48af5ee"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/FREEZE.json",
+      "bytes": 31099,
+      "sha256": "f43845a2c137a0f38faa4253e958a75638324f387e9b17707e8200d64ec95bb9",
+      "git_blob": "c5068cc8658b4dc75671cd525e59467a5bc244a5"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/interrupted-002/admission.json",
+      "bytes": 190,
+      "sha256": "98a3d7b0b1dcc2d0ec520b1adda4f2a3b9e452c3d6cc9fb4845d7a52f72d7db2",
+      "git_blob": "0496c9188185ba93eafad2cb45ace38c5ef0e075"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/interrupted-002/archive.json",
+      "bytes": 620,
+      "sha256": "3bfa6e9435b4b56ed098877cf57809b131d3dcbba3a1e84addc736269f42d786",
+      "git_blob": "e394d881a2a9fc96d75e8c7c91d14538c416c661"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/interrupted-002/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "333a1197b725f6bed2fe231d4d43904d9ef46be5945cd062680c8f526be68d89",
+      "git_blob": "74ea7719dde30d1d9677996297a2dee4c2b807ba"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/interrupted-002/unsealed.json",
+      "bytes": 19,
+      "sha256": "d5db858c90642b55e171e6e3fd7b88ab59724fa6e7e73c511a20a5206343637d",
+      "git_blob": "ae805b5f6e7c2a1c2397ee5d869eb7521bf95ea7"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/OPERANDS.json",
+      "bytes": 6800,
+      "sha256": "55b53b618ef5fbc92b23cfedcd17090e78dbe2072ef3e76be37f7c33645f97f8",
+      "git_blob": "dc1ab607c7c575df4c2360328a77c657680a35aa"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/ORIGINALS.json",
+      "bytes": 3290,
+      "sha256": "c52acf13512c508f1ab208839cb5b80be8294b0d5e1103fbe0d89a9c13176910",
+      "git_blob": "da7969549c92f39091e96e9f503897531b541187"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/PREPARATION.json",
+      "bytes": 139,
+      "sha256": "932ee7578d4a1e5b93f2ca348327113a8dfb13dd6d0ae5a764e11e15a13d8684",
+      "git_blob": "8fb593de89149920f49be4652e433211c24d5570"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/QUALIFIED.json",
+      "bytes": 357,
+      "sha256": "2b259bf58d1457dc40f0a3265db36cb9cb1837d2eaaadb522e5881bf5471e6c6",
+      "git_blob": "fccfd9e141f1893363d6ed4fc1fcb99d0739983b"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/qualification-002/stale-002/archive.json",
+      "bytes": 1830,
+      "sha256": "3b13c212a2d84e214db5f64b95991be75ff8ccfb53ccb8f9d69ec4c7a4da75ac",
+      "git_blob": "7789e2f5dd4586af2930eb09b2acb8117bdd2c45"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/REGISTRATION.md",
+      "bytes": 3468,
+      "sha256": "9641d636ca12917010cc8f1d64dbe5634c87fe587849d9686b0ea3ccdf73d055",
+      "git_blob": "f6668aa5adf811d02b9b64b85b62ab7ae66ca68b"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/audit.py",
+      "bytes": 7154,
+      "sha256": "db6b024203a0a3c888bbd68fa5c85da0aa74e29b2fae55342d4477aa4dc9d274",
+      "git_blob": "c673a49772554b3a49fb86bedaa2e7c6efc05b1a"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/cohort.py",
+      "bytes": 3576,
+      "sha256": "f4289656be4bd7cd9b3562c486b497cbe125af6709c099d07982ae82ab767d7b",
+      "git_blob": "e870df18a9cf1aaf793b668968db5323c9571fbc"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/fixed.py",
+      "bytes": 6965,
+      "sha256": "11e76fa7032009f497a04b8cbdbf2d338b06d4a8f09e3f3d4200acf0b9e7439b",
+      "git_blob": "cdba7d70dacd7a3a1e4f68dd7b3d08ce8e5e6dab"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/free.py",
+      "bytes": 2274,
+      "sha256": "a895344a028a39810cc1c4c8624ce207e34a4f7c56023e0435f4479ef341e110",
+      "git_blob": "01d0a07df485291c0bbcaa7efbc7f9e1b84210ac"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/model.py",
+      "bytes": 1716,
+      "sha256": "eacd535ffe71cbe3a86685c62c989729f7368ad7838c973f88ad290391ad1145",
+      "git_blob": "2dc2a3e695923c265a65007b86faa53094250aeb"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/run.py",
+      "bytes": 22747,
+      "sha256": "c57d6ea3e5f36dd9bef68d99cbef0b539ad46e374f9255293d3f6ddcd18722a5",
+      "git_blob": "eb831f43545576303b9e3a5f92649dad44d11ce6"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/search.py",
+      "bytes": 1625,
+      "sha256": "864c85891c09fa35e659250df4101e68ba55649e44f5a25ae4345a8ce78fc256",
+      "git_blob": "784851988d7a148458db9889509bd156b903b375"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/signs.py",
+      "bytes": 7078,
+      "sha256": "455bf1f6f06d3b95af51573ae6207e9cc9f2f98b24dd3fe0da9968432263a5e7",
+      "git_blob": "e20039ddf0c65b31507c79610772ebf818fafca4"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/ROOT_CAUSE.md",
+      "bytes": 2139,
+      "sha256": "fa313dd785218480456adb4477027d60ff7546757a4c658937ea50603e67e198",
+      "git_blob": "439f7840b455698dc6d722db9dd87588fb4c09df"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/ROSTER_AUDIT.json",
+      "bytes": 335,
+      "sha256": "1f211ebffb48000355acd71f5a588348d7184dd74714f859c3b1c63d848a4813",
+      "git_blob": "efdec7fc6e9b5376de33a02303136524f0794deb"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/CONFIG.json",
+      "bytes": 645,
+      "sha256": "41bc2f03975d19571da703b590ed7d8e8d8736406d37b358ecda64fa60d9e76d",
+      "git_blob": "b2e3b0f36998f520ce440eb2152c97da88fd7036"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/CONTROLLER.json",
+      "bytes": 1053,
+      "sha256": "7d17ec8feefbc600018a5cc01634b215e975ee4126917179daed6f87d9da550c",
+      "git_blob": "8b5668e405a9bc388a1e12260b6bd00834bb05d5"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/FREEZE.json",
+      "bytes": 31337,
+      "sha256": "e55b175c6b1f3a6bdf26224d08f78ea0b41957f3518cadec861798dde960c445",
+      "git_blob": "0fc14fe09733006d6779c391c31960888615718b"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/OPERANDS.json",
+      "bytes": 24411,
+      "sha256": "986ac8a381e0cbf17828436c9b908da2f2ac87fd2e5c7c1b1848d894c8383187",
+      "git_blob": "4a542f4c41da5b7736aaa16d57492269a0bb900b"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/ORIGINALS.json",
+      "bytes": 14602,
+      "sha256": "502707c6e936ed32e23974f62dedc61389e816b4e32b0a7a41607194c4ecf700",
+      "git_blob": "4250de42263a0158cbfd8113056470633cc503b8"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H1-H/admission.json",
+      "bytes": 186,
+      "sha256": "43c16d1a8df2bcf3cb39179f37388634e2a4225192d4ee0437a3746be168a6d2",
+      "git_blob": "d26f75ab0e7cfdbed0db12a6580f460258b94d56"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H1-H/archive.json",
+      "bytes": 678,
+      "sha256": "a6ab50d0d3be110832875db7e4fd623986e37a7679bc0b0b2c0752dab6b84c28",
+      "git_blob": "7ac46bb8e27242416939fa32e1203166e224007a"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H1-H/CASE.json",
+      "bytes": 395,
+      "sha256": "91ab0eac4dc3c81d88221234e0a321afdb5734824140b1d5e237c28da88d8bbd",
+      "git_blob": "f89777b6914f147593167287767df2902087e4c9"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H1-H/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "ac88de2a93e6892b0b19c342d3f5c69c14781e2b6d91873f156c80b128ed03f0",
+      "git_blob": "45410256107b16fddd1e4fff198e8975e66d6f77"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H1-H/receipt.json",
+      "bytes": 645,
+      "sha256": "8ff59da949365aa82bd5dfca7b390ecb12c41a883966341bba6615fe96cfd554",
+      "git_blob": "e12e97eccf40b210b266911f8f2ced5e679e8457"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H1-H/RESULT.json",
+      "bytes": 3635,
+      "sha256": "90cccadca78d0ce41edcac1c3568b9ae33ede7142c80684ac75e1fb6f3a1003f",
+      "git_blob": "ba415d26f32f2f5f3d5cc8c6fb6b3ddfc388472a"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H3-H/admission.json",
+      "bytes": 186,
+      "sha256": "4023fdb09761b7b40a974fc5c9cba719d3b41b6c4e39c936b7875c7d8e7d106e",
+      "git_blob": "105ec5c0665112b6126f7adf4418afaeab90a614"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H3-H/archive.json",
+      "bytes": 673,
+      "sha256": "9e795bb5f9bdc9c399a6aebc456b74ed53e82c736b88b1e2af1792641f61436a",
+      "git_blob": "14ef520e212868f4873f280a459dabb9a6089925"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H3-H/CASE.json",
+      "bytes": 390,
+      "sha256": "2cc197ba070f766acfc839c75e39d14cab111f5efcbba3c70c9eb9a1bfd4e127",
+      "git_blob": "7c6c2f67dd6d5890271a4efd4fdd66ae335503aa"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H3-H/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "76eb5a591dcd3207c2fc9b1dbb50a00f322f8883293966e0bb99cde1f46f1748",
+      "git_blob": "a2bbfe7d5c6e60cafcc923fa13971431c3edafef"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H3-H/receipt.json",
+      "bytes": 643,
+      "sha256": "76c800bc94f9fa7abbe281914e6d45296a51238ca435a79aaf923d8499e1c84f",
+      "git_blob": "7032910854dec52411ef8cdfc70d9be8147d0645"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H3-H/RESULT.json",
+      "bytes": 3601,
+      "sha256": "9f2267b2b77fa447fcd0a5a7f467b6e2a738da613d848dc83f5a37311fe69193",
+      "git_blob": "f325fa05cddc3eb33e06f15c406ccbf4bc50ce62"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H5-H/admission.json",
+      "bytes": 186,
+      "sha256": "5785255d6e4570ae8d07b3447acdf5d6fadc4cd2a20d166e7f369f5d9956574b",
+      "git_blob": "70c4dc1cbdf57648907cc2fcd516f845ad6506a0"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H5-H/archive.json",
+      "bytes": 673,
+      "sha256": "7061f1d4047ab0fba645639f231ca12bafcd7736452e562d50fdfe98fdfa70c2",
+      "git_blob": "986231c4b394667fa7328a56855c7c8cca6a7fd6"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H5-H/CASE.json",
+      "bytes": 390,
+      "sha256": "5ab6ffc49499edbbc05827ad97f1058576cc7921ad135588801d0ac0f88c360a",
+      "git_blob": "d78b52cc687c0e5f7c211df4b63f359b8aee5e04"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H5-H/native-admission-observations.json",
+      "bytes": 298,
+      "sha256": "1d74a64276397e3180b6a99d07a84830768eae3c0c5d2ec1646ea13e5c6cede8",
+      "git_blob": "a3994c6a166dbd1b145248190f22d35543337f03"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H5-H/receipt.json",
+      "bytes": 643,
+      "sha256": "e7d7cc3c9d2bd1d38e1bf5d6be06a7ff6eb69a7ed80cbf32a25a150bc925ef36",
+      "git_blob": "c5e3435a685167c69fe57dd8a97758c38ab303d1"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/science-001/science-H5-H/RESULT.json",
+      "bytes": 770,
+      "sha256": "3b85ec0e76549a5687914ec5507bf19873e1988cad71cb3e8a0799b82098b95f",
+      "git_blob": "5afcc05af11e6ca5f1235b668b2a608c31abc6c6"
+    },
+    {
+      "path": "evidence/validation/D319_EDGE_SIGN_INTEGRATION/SOURCE_LIMITS.md",
+      "bytes": 6220,
+      "sha256": "60ea2440963749faa504faf458a098ae6ddea597ef824926ec564e05f487a480",
+      "git_blob": "291fafb8b4950954ab3704fe4124491cec828dea"
+    },
+    {
+      "path": "handoffs/CODEX-20261202-d319-edge-sign-integration.md",
+      "bytes": 1639,
+      "sha256": "a185f257f46304a1ca55238e65d0033fbec3baed3767564f5f45579527e6ac68",
+      "git_blob": "b48996197f5dc177f6cb592c57fd7eae01b0e184"
+    },
+    {
+      "path": "research/d319_edge_sign/audit.py",
+      "bytes": 7215,
+      "sha256": "9055fee0c0ac5bf573bdbdf4ab8df994074f6239ca29eb92b83b41d3ee6d1195",
+      "git_blob": "2b9abb3010e37713612a2d5baa9989e247593057"
+    },
+    {
+      "path": "research/d319_edge_sign/cohort.py",
+      "bytes": 3576,
+      "sha256": "f4289656be4bd7cd9b3562c486b497cbe125af6709c099d07982ae82ab767d7b",
+      "git_blob": "e870df18a9cf1aaf793b668968db5323c9571fbc"
+    },
+    {
+      "path": "research/d319_edge_sign/fixed.py",
+      "bytes": 7219,
+      "sha256": "af01c819a651f527aedc502bf505706e12feaf9d5adff0a2e65f56bcecd6c082",
+      "git_blob": "c19724870b7be83c5121258efd1ad4de66510b77"
+    },
+    {
+      "path": "research/d319_edge_sign/free.py",
+      "bytes": 2274,
+      "sha256": "a895344a028a39810cc1c4c8624ce207e34a4f7c56023e0435f4479ef341e110",
+      "git_blob": "01d0a07df485291c0bbcaa7efbc7f9e1b84210ac"
+    },
+    {
+      "path": "research/d319_edge_sign/model.py",
+      "bytes": 1974,
+      "sha256": "3a24d009592bae9771fad6ee81a7d419251cadbac09b10267285234bd0d7d0a1",
+      "git_blob": "012d6f1ea46e64baa23442e6ec4d6db45a5f7f06"
+    },
+    {
+      "path": "research/d319_edge_sign/run.py",
+      "bytes": 23012,
+      "sha256": "62dd0f5b32c3fede76d53b00b20d1eefe81be16b7fea9b27816a8a406dd99667",
+      "git_blob": "aefa0c701a12ea491c0b3b290a7efcf5f6b7f8d3"
+    },
+    {
+      "path": "research/d319_edge_sign/search.py",
+      "bytes": 1625,
+      "sha256": "864c85891c09fa35e659250df4101e68ba55649e44f5a25ae4345a8ce78fc256",
+      "git_blob": "784851988d7a148458db9889509bd156b903b375"
+    },
+    {
+      "path": "research/d319_edge_sign/signs.py",
+      "bytes": 7078,
+      "sha256": "455bf1f6f06d3b95af51573ae6207e9cc9f2f98b24dd3fe0da9968432263a5e7",
+      "git_blob": "e20039ddf0c65b31507c79610772ebf818fafca4"
+    }
+  ]
+}
