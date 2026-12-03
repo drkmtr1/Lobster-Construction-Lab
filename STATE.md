@@ -2,15 +2,15 @@
 
 **Updated:** December 3, 2026, Pacific/Honolulu.
 
-**Current disposition:** D325 completed independently reviewed Development and one admitted Discovery tranche. All D325 numerical outcomes are PROVISIONAL. D325 is pending independent Director C01/S04 review. D324 remains Director-accepted at its exact symbolic scope. [D325 closeout](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md) · [D324 acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
+**Current disposition:** D325 is Director-accepted at exact symbolic scope. The 100 positives and two primary-only nonfindings remain PROVISIONAL. The Owner has authorized a separate narrow Director mirror correction followed by bounded symbolic D326 under verified authority. [D325 acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
 
 ## Checkpoints and authority
 
-- **Latest Director acceptance:** D324 at `4c698265f02b0c14ba1def41bc0f580e82c096aa`, recorded in the checkpoint introducing [the exact acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md). The [separate D323 acceptance](evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md) retains its exact scope.
+- **Latest Director acceptance:** D325 at `7cf0c7990ef8dfe7147009641309953b54c0a158`. [Recorded acceptance](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md) · [Prior D324 acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md).
 - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Their readable headers identify the operative versions. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
-- **Terminal boundary:** D325 stopped after the single authorized tranche and audited closeout. D324 acceptance was published and verified separately at `e20c5eb176c821b36fe966722dd9cc4bbeee5f2f`. [Acceptance](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/D324_ACCEPTANCE.md) · [D325 continuity handoff](handoffs/CODEX-20261203-d325-separator-ownership.md).
+- **Terminal boundary:** D325 is closed. Track B mirror disposition precedes D326 intake and supplies no scientific authority. [Exact Owner-forwarded sequence](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
 
 ## Exact mathematical state
 
@@ -36,4 +36,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Independent Director C01/S04 review of D325.** [Closeout](evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md).
+**Complete the separately Owner-authorized Director mirror disposition after verified D325 acceptance publication.** [Authority](evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).

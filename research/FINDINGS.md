@@ -5795,7 +5795,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D325 separator ownership and compact supply
 
-**Independently reviewed, Director disposition pending.** Nested descendant cuts retaining their local maximum owner force a quadratic label bound. Exact nonbacktracking separator routing represents the supplied ownership permutation. D297 independently generates width one at unrestricted label width, and fixing ownership in its determinant system preserves that width. Compactness and global distinctness remain joint. All six adaptive predicates have provisional positives on each registered original. Two host-specific G1 F1 primary-only nonfindings remain provisional. The accepted ordinary union does not expand. [Proof](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md) · [Interpretation](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INTERPRETATION.md) · [Independent review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** Nested descendant cuts retaining their local maximum owner force a quadratic label bound. Exact nonbacktracking separator routing represents the supplied ownership permutation. D297 independently generates width one at unrestricted label width, and fixing ownership in its determinant system preserves that width. Compactness and global distinctness remain joint. All six adaptive predicates have provisional positives on each registered original. Two host-specific G1 F1 primary-only nonfindings remain provisional. The accepted ordinary union does not expand. [Proof](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md) · [Interpretation](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INTERPRETATION.md) · [Independent review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -5803,7 +5803,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "id": "K-D325-SEPARATOR-OWNERSHIP",
   "investigations": ["D325"],
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "title": "Separator ownership routing and compactness bounds",
   "aliases": ["closed-cut bound", "maximum ownership export", "bounded separator permutation"],
   "mechanism": "Route each actual child-indexed edge owner on its physical tree path and telescope nested cuts that retain their maximum.",
@@ -5817,7 +5817,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "dependencies": ["K-D297-ROOT-CONSISTENT-PARITY-BASES", "K-D324-SIGNED-GAP-RECONSTRUCTION"],
   "compatibility": [],
   "primary": ["evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/PROOFS.md"],
-  "disposition": ["research/FINDINGS.md::## D325 separator ownership and compact supply", "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md", "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md"],
+  "disposition": ["research/FINDINGS.md::## D325 separator ownership and compact supply", "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/INDEPENDENT_REVIEW.md", "evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md", "evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md"],
   "navigation": ["evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md", "handoffs/CODEX-20261203-d325-separator-ownership.md"],
   "supersedes": []
 }

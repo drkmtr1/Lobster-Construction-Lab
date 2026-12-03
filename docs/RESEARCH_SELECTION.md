@@ -75,4 +75,4 @@ The [pre-integration worksheet](../evidence/validation/LCL_WORKFLOW_TRANSITION/p
 
 </details>
 
-D325 records the full-milestone and method-portfolio comparison once in its [decision](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md). Its bounded symbolic and Discovery closeout is [pending independent Director C01/S04 review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md).
+D325 records the full-milestone and method-portfolio comparison once in its [decision](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md). Its bounded symbolic and Discovery closeout is [pending independent Director C01/S04 review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md). The symbolic scope is separately [Director-accepted](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).

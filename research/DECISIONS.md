@@ -1958,3 +1958,7 @@ D324’s stated symbolic claims are separately Director-accepted. The Owner-forw
 ## D325 one bounded Discovery tranche and reviewed STOP
 
 The separate D324 acceptance was verified at `e20c5eb176c821b36fe966722dd9cc4bbeee5f2f` before Development. Separate mathematics and implementation reviewers released the four exact registered D325 cases. One defect-only Repair 1 corrected the snapshot path and verified supplemental labels from sealed literal reversals. There was no scientific rerun, new coverage or promotion. C02 KEEP revision 8/v39. The one next action is independent Director C01/S04 review of D325. [Selection](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/DECISION.md) · [Admission](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/ADMISSION_REVIEWS.md) · [Repair review](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/repair-01/REVIEW.md) · [Closeout](../evidence/validation/D325_SEPARATOR_OWNERSHIP_TRANSPORT/CLOSEOUT.md).
+
+## D325 Director acceptance and sequenced Owner packet
+
+D325 is accepted at exact symbolic scope. All 102 host-specific Discovery dispositions remain PROVISIONAL. Publish and verify acceptance before the separate Track B mirror correction and the bounded D326 Development intake. [Director acceptance](../evidence/validation/D326_RESOURCE_CHAIN_SUPPLY/D325_ACCEPTANCE.md).
