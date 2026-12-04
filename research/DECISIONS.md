@@ -2029,7 +2029,7 @@ D333 is Director-accepted at exact symbolic scope. The degree-five cutoff retain
 
 ## D334 independently reviewed closeout
 
-The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Separate verified D333 acceptance preceded Development. One initial Certification identity and zero reruns. Q1–Q4 remain unvisited. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
+At D334 closeout the exact external Certification dependency remained unreleased and the support-sensitive uniform O(n⁵) tail was conditional. Separate verified D333 acceptance preceded Development. One initial Certification identity and zero reruns. Q1–Q4 remain unvisited. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
 
 ## D334 Director acceptance and D335 intake
 
@@ -2038,3 +2038,7 @@ D334 is accepted at exact symbolic scope. Successful project rebuild and failed 
 ## D335 reviewed Certification recovery and closeout
 
 Selected B1 after rehashing all 164 retained D334 products and independently checking source, runtime and exact dependency custody. The corrected audit passed, following executed H03 and separate reviews. Two D335 preparation reserves were used, with zero invalidation reruns. D335 is pending independent Director C01/S04. No accepted ordinary scope changes at executor closeout. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D335_CERTIFICATION_RECOVERY/DECISION.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D335_CERTIFICATION_RECOVERY/CLOSEOUT.md).
+
+## D335 Director acceptance and D336 intake
+
+The Director accepts the exact certified two-site theorem and all-support O(n⁵) magnitude reduction. D334's preceding failed audit remains historical and its exact unconditional reservoir branch stays operative. D309 stays unconditional. D335's allowances close and Q1–Q4 remain unvisited. D336 alone follows verified separate publication under the new Owner-forwarded packet. C02 KEEP revision 8/v40. [Acceptance](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/D335_ACCEPTANCE.md).

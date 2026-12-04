@@ -6201,7 +6201,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D334 sharper consistent seeds and polynomial magnitude reduction
 
-**Director-accepted at exact symbolic scope.** [D334 acceptance](../evidence/validation/D335_CERTIFICATION_RECOVERY/D334_ACCEPTANCE.md). At every actual lobster root the independent exact seed has maximum O(S² log S) and unchanged linear ratio. Named single-reservoir completion uses its sufficient capacity, retaining the separate unscaled E=0 case. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Q1–Q4 remain UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md) · [Source audit](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
+**Director-accepted at exact symbolic scope.** [D334 acceptance](../evidence/validation/D335_CERTIFICATION_RECOVERY/D334_ACCEPTANCE.md). At every actual lobster root the independent exact seed has maximum O(S² log S) and unchanged linear ratio. Named single-reservoir completion uses its sufficient capacity, retaining the separate unscaled E=0 case. At D334 closeout the exact external Certification dependency remained unreleased and the support-sensitive uniform O(n⁵) tail was conditional. Q1–Q4 remain UNVISITED / NOT RELEASED. [Later D335 acceptance](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/D335_ACCEPTANCE.md) · [Proofs](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md) · [Source audit](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -6222,10 +6222,10 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Construct exact rooted seed by bounded dyadic exclusions, use actual complementary leaf pairs and apply the exact two-site graph theorem to the complementary sufficient-supply case.",
   "input": "An actual rooted lobster and the witnessing structure, or its actual core and precise named quotas for original assembly.",
   "topology": "Every actual finite rooted lobster for the bound. Actual originals meeting the stated magnitude conditions for completion.",
-  "domain": "O(S² log S) seed, O(S) ratio and exact named single-reservoir completion. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional.",
+  "domain": "O(S² log S) seed, O(S) ratio and exact named single-reservoir completion. At D334 closeout the exact external Certification dependency remained unreleased and the support-sensitive uniform O(n⁵) tail was conditional.",
   "ports": "Actual chosen root, original parity hosts, both actual sites and leaf host fibers.",
   "resources": "Equal actual label and difference sets, exact integer exponent choice and sufficient magnitude capacity.",
-  "output": "Sharper independent seed and single-reservoir theorem. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional.",
+  "output": "Sharper independent seed and single-reservoir theorem. At D334 closeout the exact external Certification dependency remained unreleased and the support-sensitive uniform O(n⁵) tail was conditional.",
   "exclusion": "No structural size bound, closure of the bounded-magnitude complement or final ordinary resolution. Q1–Q4 remain unvisited.",
   "dependencies": [
     "K-D333-POLYNOMIAL-LOBSTER-SEEDS",
@@ -6254,7 +6254,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D335 exact two-site Certification and polynomial magnitude reduction
 
-**Independent Certification PASS and pending Director C01/S04.** The single authorized B1 audit of the exact no-discount two-site theorem matched the full type and direct allowed axiom set, with zero returns and a drained native Job. The support-sensitive O(n⁵) cutoff follows upon Director acceptance of the dependency. D309 remains unconditional and bounded-magnitude originals across unbounded core size remain open. Q1–Q4 are UNVISITED / NOT RELEASED. [Audit](../evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Proof](../evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md).
+**Director-accepted at exact formal and mathematical scope.** [Acceptance](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/D335_ACCEPTANCE.md). The single authorized B1 audit of the exact no-discount two-site theorem matched the full type and direct allowed axiom set, with zero returns and a drained native Job. The accepted support-sensitive magnitude cutoff is uniformly O(n⁵), with the separate unscaled E = 0 case. D309 remains unconditional and bounded-magnitude originals across unbounded core size remain open. Q1–Q4 are UNVISITED / NOT RELEASED. [Audit](../evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Proof](../evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md).
 
 ```lcl-capability
 {
@@ -6264,7 +6264,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D335"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact two-site Certification and support-sensitive polynomial magnitude reduction",
   "aliases": [
     "polynomial leaf extension",
@@ -6274,10 +6274,10 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Use the exact no-discount theorem for two large sites and the independently supplied D334 reservoir theorem for the parity-bounded complementary case.",
   "input": "Actual finite nonleaf core with precise natural pendant quotas and named leaf fibers.",
   "topology": "Arbitrary actual finite lobster cores and quota supports across the sufficient magnitude domain.",
-  "domain": "Exact Lean dependency independently certified and pending Director C01/S04. Uniform O(n⁵) sufficient total-size cutoff upon acceptance. Separate unconditional D334 reservoir scope remains.",
+  "domain": "Exact Lean dependency and uniform O(n⁵) sufficient total-size cutoff accepted by the Director. Separate unconditional D334 reservoir scope remains.",
   "ports": "Actual distinct large sites or an actual maximum reservoir host, plus literal named leaf fibers and zero quotas.",
   "resources": "Exact two complete inventories and even trigger reduced capacity with untouched original names.",
-  "output": "Exact graph-level theorem type and allowed axiom closure, and reviewed named support-sensitive magnitude reduction conditional on Director acceptance of the dependency.",
+  "output": "Exact graph-level theorem type and allowed axiom closure, and Director-accepted named support-sensitive magnitude reduction.",
   "exclusion": "Arbitrary core size, bounded-magnitude originals and universal compatible numerical reconstruction remain open.",
   "dependencies": [
     "K-D334-POLYNOMIAL-MAGNITUDE-REDUCTION",
@@ -6292,7 +6292,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D335 exact two-site Certification and polynomial magnitude reduction",
     "evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D335_CERTIFICATION_RECOVERY/CLOSEOUT.md"
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/CLOSEOUT.md",
+    "evidence/validation/D336_TAIL_DEFECT_TRANSPORT/D335_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D335_CERTIFICATION_RECOVERY/DECISION.md",
