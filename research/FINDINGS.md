@@ -6608,7 +6608,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D342 phase-released common-rank reconstruction
 
-**Independently reviewed symbolic scope, pending Director C01/S04.** An actual half-order lobster quotient exists without phase balance. For supplied ranks the active groups and fundamental-cycle equations give exact reconstruction. Distinct mate weights admit the reduced binary cycle solve, and omission matching covers the relaxed colliding case. Independent one-pair and distributed star-backbone constructions have explicit host and rank conditions. The universal common-rank route remains obstructed. Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/PROOFS.md) · [Review](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/MATH_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [Acceptance](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/D342_ACCEPTANCE.md). An actual half-order lobster quotient exists without phase balance. For supplied ranks the active groups and fundamental-cycle equations give exact reconstruction. Distinct mate weights admit the reduced binary cycle solve, and omission matching covers the relaxed colliding case. Independent one-pair and distributed star-backbone constructions have explicit host and rank conditions. The universal common-rank route remains obstructed. Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/PROOFS.md) · [Review](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/MATH_REVIEW.md).
 
 ```lcl-capability
 {
@@ -6618,7 +6618,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D342"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Phase-released common-rank quotient and exact mate-path solve",
   "aliases": [
     "half-order reconstruction",
@@ -6629,7 +6629,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Choose one even edge per group, exhaust missing odd ranks and integrate primary parities subject to the mate paths.",
   "input": "Actual saturating genuine matching, named surplus pairs and representatives, graceful quotient ranks and the actual odd singleton pin when applicable.",
   "topology": "Structural quotient for every actual lobster; exact lift at supplied ranks and independent star-backbone subdomains.",
-  "domain": "Reviewed symbolic Development pending Director acceptance, Discovery unvisited.",
+  "domain": "Director-accepted exact symbolic scope, Discovery unvisited.",
   "ports": "Actual matched endpoints, connector endpoints, representative/mate hosts and fixed singleton anchor.",
   "resources": "One even owner per active group, exact missing odd ranks, actual physical parity bits and both original inventories.",
   "output": "Named fixed-frame completion or scoped obstruction, with independent distributed supply under explicit hypotheses.",

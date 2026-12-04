@@ -2094,3 +2094,7 @@ The Director accepts D341 at exact symbolic scope after full S04, retains all nu
 ## D342 symbolic phase-release closeout
 
 The independently reviewed obstruction survives every common-rank choice and matching on the D312 hub residue. The exact phase-release consumer and two independently supplied repair domains are retained pending Director review. Discovery was not released. The complete scope and portfolio comparison appear in the [single D342 decision record](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/DECISION.md). C02 KEEP revision 8/v40. STOP for independent Director C01/S04 review.
+
+## D342 Director acceptance and D343 intake
+
+Separate [Director acceptance](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/D342_ACCEPTANCE.md) retains D342's exact symbolic scope and unvisited Discovery. The sole Owner-forwarded D343 packet takes effect after separate acceptance readback. C02 KEEP revision 8/v40.
