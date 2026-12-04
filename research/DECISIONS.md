@@ -2134,3 +2134,7 @@ The [separate Director acceptance](../evidence/validation/D347_SIGNED_DOUBLING_E
 ## D347 reviewed symbolic exit
 
 The [single selection record](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/DECISION.md) records the full-milestone comparison, verified intake and chosen method. The exact fixed-Q signed-doubling theorem and the infinite all-placement B separation with independent N supply meet the issued symbolic exit. All twelve prospective predicates and both fallback execution predicates are UNVISITED / NOT RELEASED. No qualification, numerical promotion, reserve or rerun. C02 KEEP baseline revision 8/v40. Preserve prior portfolio and S04 history. Sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/CLOSEOUT.md).
+
+## D347 Director acceptance and D348 intake
+
+Separately record the [Director-accepted D347 symbolic scope](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/D347_ACCEPTANCE.md). Universal own-band supply is refuted at the proved scope. Universal N supply remains open. Close all D347 allowances and preserve all unvisited predicates and prior evidence. D348 alone is Owner-forwarded after separate live readback. C02 KEEP baseline revision 8/v40.
