@@ -6456,7 +6456,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D339 exact partial-spectrum augmentation
 
-**Independently reviewed, pending Director C01/S04.** Exact support deficiency, canonical unit-quota and reserve suppliers, distinct Φ and κ minimizers, and named partial transport and compound exchanges. One admitted tranche recorded six zero endpoints, two no-selected-exit dispositions, and one positive one-round terminal, all PROVISIONAL. [Proofs](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/PROOFS.md) · [Outcomes](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/OUTCOME.md).
+**Director-accepted at exact symbolic scope.** [Acceptance](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/D339_ACCEPTANCE.md). Exact support deficiency, canonical unit-quota and reserve suppliers, distinct Φ and κ minimizers, and named partial transport and compound exchanges. One admitted tranche recorded six zero endpoints, two no-selected-exit dispositions, and one positive one-round terminal, all PROVISIONAL. [Proofs](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/PROOFS.md) · [Outcomes](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/OUTCOME.md).
 
 ```lcl-capability
 {
@@ -6466,7 +6466,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D339"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact variable deficiency and colored partial-spectrum transport",
   "aliases": [
     "minimum support deficiency",
@@ -6477,7 +6477,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Select one realized pendant row per noncore weight, preserve actually compatible triples through core changes, and flip jointly admissible colored components.",
   "input": "Actual named original, injected actual core and quota inventories. Scoped canonical suppliers use an independently graceful ordinary core.",
   "topology": "General actual lobster cores for representation and transport, unit-quota cores and stated heterogeneous reservoir for constructive canonical supply.",
-  "domain": "Independently reviewed symbolic results pending Director C01/S04. Nine provisional Discovery outcomes.",
+  "domain": "Director-accepted exact symbolic scope. Nine provisional Discovery outcomes.",
   "ports": "Named core macro, unchanged physical hosts, free labels, missing differences and literal original/reversal.",
   "resources": "Exact actual core weight support, quota-admissible colored partial rows, disjoint component endpoints and signed color loads.",
   "output": "Exact minimum support deficiency, conditional literal reconstruction and scoped independent canonical partial matchings.",
@@ -6492,6 +6492,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/OUTCOME.md"
   ],
   "disposition": [
+    "evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/D339_ACCEPTANCE.md",
     "research/FINDINGS.md::## D339 exact partial-spectrum augmentation",
     "evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/INDEPENDENT_REVIEW.md",
     "evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/CLOSEOUT.md"

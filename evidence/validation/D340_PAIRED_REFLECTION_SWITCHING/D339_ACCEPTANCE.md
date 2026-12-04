@@ -1,0 +1,11 @@
+# Director acceptance of D339
+
+**ACCEPT at exact independently reviewed symbolic scope** at Director-reviewed main `88490fa4366baeffb61643692423a41c118b6da9`, whose parent is the separate D338 acceptance `b8913491168c7b911b2f320575317077a344543b`.
+
+Acceptance covers exact variable fiber deficiency, the κ/Φ relations and separation, independent opposite-sorted supply and orientation bound, sharp canonical unit-quota deficiency, the heterogeneous deficiency-one reserve, core transport, scoped macro lower bounds and first moves, colored compound exchange, and exact optimization and retention. Universal renewal and ordinary coverage expansion remain unproved. [Exact proofs](../D339_DISCRETE_SPECTRAL_AUGMENTATION/PROOFS.md).
+
+All nine Discovery dispositions remain PROVISIONAL, including six zero endpoints, two no-selected-exit outcomes and one strict improvement at the historical one-round limit. The Director matched 24 manifested Git identities and sizes totaling 293,600 bytes, decompressed and verified all 135 exact archive members including lengths, CRCs and SHA-256, and independently checked 25 selected checkpoints, 308 actual and 308 reversal differences, six zero endpoints and 16 macro adjacencies. No complete scientific-neighborhood replay, physical Windows inspection or numerical promotion is claimed by the Director. [Outcome](../D339_DISCRETE_SPECTRAL_AUGMENTATION/OUTCOME.md) · [Independent review](../D339_DISCRETE_SPECTRAL_AUGMENTATION/INDEPENDENT_REVIEW.md).
+
+The integrator independently verified the clean live/local/origin checkout at the reviewed checkpoint, actual Windows sole-writer boundary, protected tag/peel and pinned upstream objects, unchanged checker, and all physical manifest bytes and archive/index members (1,309,865 uncompressed bytes). Archive SHA-256 `a13868d5885c7eb5c353b830c8bbd775c3c69405e969a405e71abc37a236ef7e`. Both D338 preparation defects and corrections remain preserved. All previous scientific and recovery allowances close. [Manifest](../D339_DISCRETE_SPECTRAL_AUGMENTATION/MANIFEST.json) · [Raw index](../D339_DISCRETE_SPECTRAL_AUGMENTATION/RAW_INDEX.json).
+
+The Owner forwards only D340 after verified publication of this separate acceptance. C02 KEEP revision 8/v40.
