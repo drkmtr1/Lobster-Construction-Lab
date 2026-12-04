@@ -6558,7 +6558,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D341 linear terminal migration codes
 
-**Independently reviewed, pending Director C01 and full S04.** Exact binary mask equation and quota support, independent compatible donor-band selectors, a scoped fixed-source obstruction and arbitrary-axis component criteria. One 26-frame discriminator with all numerical outcomes PROVISIONAL. Universal terminal-core restoration remains open. [Proofs](../evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md) · [Results](../evidence/validation/D341_LINEAR_MIGRATION_CODES/OUTCOME.md).
+**Director-accepted at exact symbolic scope.** [Acceptance](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/D341_ACCEPTANCE.md). Exact binary mask equation and quota support, independent compatible donor-band selectors, a scoped fixed-source obstruction and arbitrary-axis component criteria. One 26-frame discriminator with all numerical outcomes PROVISIONAL. Universal terminal-core restoration remains open. [Proofs](../evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md) · [Results](../evidence/validation/D341_LINEAR_MIGRATION_CODES/OUTCOME.md).
 
 ```lcl-capability
 {
@@ -6568,7 +6568,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D341"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact host-sum migration code and independent scoped terminal restoration",
   "aliases": [
     "host-sum migration",
@@ -6579,7 +6579,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Reverse corresponding migrated option edges without changing physical switch bits at a host-sum axis; intersect using physical path equations.",
   "input": "Actual named graceful flattened source, actual donor and recipient, and prescribed eligible pendants.",
   "topology": "Arbitrary actual tree for the conditional code; compatible swept caterpillars and stated outside symmetry for independently supplied selectors.",
-  "domain": "Independently reviewed symbolic scope awaiting Director C01/S04, with one provisional registered tranche.",
+  "domain": "Director-accepted exact symbolic scope, with one provisional registered tranche.",
   "ports": "Actual host pair, genuine named migration log and independently checked literal target and reversal.",
   "resources": "Exact option cycles, physical path matrix, left-nullspace syndrome, prescribed quota and genuine sibling automorphism.",
   "output": "Fixed-mask completion and exact quota support, independent compatible donor-band supply, arbitrary-axis relaxed deletion screen.",

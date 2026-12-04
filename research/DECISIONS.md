@@ -2086,3 +2086,7 @@ The Director accepts D340 at its exact symbolic scope. Its entire registered Dis
 ## D341 linear migration closeout
 
 Separate D340 symbolic acceptance was verified. The reviewed code and structural scopes were followed by one admitted tranche with one reviewed pre-science defect correction and no invalidation rerun. All numerical work remains PROVISIONAL. D339–D341 form three related tasks for the full next S04. C02 KEEP revision 8/v40. [Single worksheet](../evidence/validation/D341_LINEAR_MIGRATION_CODES/DECISION.md) · [Closeout](../evidence/validation/D341_LINEAR_MIGRATION_CODES/CLOSEOUT.md).
+
+## D341 Director acceptance and D342 intake
+
+The Director accepts D341 at exact symbolic scope after full S04, retains all numerical dispositions as provisional, and selects phase-released half-order reconstruction as D342. Execution follows separate live readback of the [acceptance](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/D341_ACCEPTANCE.md). C02 KEEP revision 8/v40.
