@@ -6504,3 +6504,53 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D340 paired reflection and exact cut-space completion
+
+**Independently reviewed, pending Director C01/S04.** Exact fixed-axis support and zero characterization through physical path equations on unicyclic orientation spaces. Scoped independent double-star and two-axis D339 reservoir completion, with infinite single-axis obstruction including unbounded core order. Discovery UNVISITED / NOT RELEASED under the explicit symbolic exit. [Proofs](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/PROOFS.md) · [Closeout](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D340-PAIRED-REFLECTION-CUT-SPACE",
+  "investigations": [
+    "D340"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Exact paired-reflection spectral completion at a supplied axis",
+  "aliases": [
+    "axis option multigraph",
+    "reflection cut-space",
+    "unicyclic spectrum",
+    "deficiency-one paired reflection"
+  ],
+  "mechanism": "Orient exact option edges with distinct head weights, intersect each unicyclic component's affine cycle choices with genuine tree path parity constraints, and reconstruct swapped label pairs.",
+  "input": "Actual finite named tree, supplied original-alphabet bijection and an integer axis. Constructive scope adds stated independent initial geometries.",
+  "topology": "Any actual tree for the fixed-axis consumer; named double stars and actual D339 reservoir family for independently selected sequences.",
+  "domain": "Independently reviewed symbolic results pending Director C01/S04. Discovery unvisited and not released.",
+  "ports": "Unchanged actual original incidences and disjoint physical complementary label pairs.",
+  "resources": "Exact edge-option multigraph, loop restrictions, actual switch bits, path matrix and affine cycle basis.",
+  "output": "Polynomial fixed-axis zero decisions, scoped double-star and two-axis suppliers, and exact infinite one-axis obstructions.",
+  "exclusion": "No universal independently compatible orbit renewal, new ordinary coverage or numerical result.",
+  "dependencies": [
+    "K-D339-DISCRETE-SPECTRAL-AUGMENTATION",
+    "K-D336-TAIL-DEFECT-TRANSPORT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/PROOFS.md",
+    "evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/SYMBOLIC_CONTROLS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D340 paired reflection and exact cut-space completion",
+    "evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/MATH_REVIEW.md",
+    "evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/DECISION.md",
+    "handoffs/CODEX-20261203-d340-paired-reflection-switching.md"
+  ],
+  "supersedes": []
+}
+```

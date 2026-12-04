@@ -2074,3 +2074,7 @@ Separate D338 acceptance and full S04 pivot were verified before D339. Independe
 ## D339 Director acceptance and D340 intake
 
 The Director accepts D339 at its exact symbolic scope. The nine numerical outcomes remain PROVISIONAL and all its allowances close. Only D340 is authorized after separate publication and live readback. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/D339_ACCEPTANCE.md).
+
+## D340 symbolic reflection closeout
+
+Separate D339 acceptance was verified. The exact consumer, independent structural repair and infinite obstruction meet the explicit symbolic exit. The nine proposed starts and all registered axes remain UNVISITED / NOT RELEASED. C02 KEEP revision 8/v40. Director C01/S04 compares this result against structural induction and alternate direct existence. [Single worksheet](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/DECISION.md) · [Closeout](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/CLOSEOUT.md).

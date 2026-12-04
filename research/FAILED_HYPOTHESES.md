@@ -1943,3 +1943,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D339 scope of augmentation and support minimization
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/D339_ACCEPTANCE.md). An exact named P9 fiber has disjoint support- and discrepancy-optimal completions. An exact P4 partial state has a graceful extension requiring a compound flip relative to that matching, so the single-component rule fails there. Two provisional no-selected-exit starts retain untraversed equal alternatives, leaving closed plateau and alternate state questions open. [Symbolic scopes](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/PROOFS.md) · [Registered outcomes](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/OUTCOME.md).
+
+## D340 one-axis and strict-deficiency transition limitations
+
+A relaxed perfect option assignment can fail actual path parity. Infinite independently supplied deficiency-one entries obstruct every single axis, including an exact D339-reservoir class whose entire scope admits a closed-form equal-deficiency first axis and a graceful second. Neither unrestricted staged repair nor ordinary gracefulness is excluded. The scientific roster remains unvisited. [Exact proofs](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/PROOFS.md).

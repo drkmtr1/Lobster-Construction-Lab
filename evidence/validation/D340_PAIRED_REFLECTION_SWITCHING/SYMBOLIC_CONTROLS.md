@@ -1,0 +1,17 @@
+# Independent exact hand controls
+
+These are literal finite derivations and proof controls on named paths or stars, not executed D.1 fixtures or target trials. Path labels are written on the actual vertices in path order. Reversing that order for the literal reflected path preserves the displayed spectrum. Zero certificates here are proved by exact edge inventories.
+
+| Scope | Input and exact result |
+|---|---|
+| Singleton and edge | Singleton label 0 has both empty inventories. On an actual edge, c=1 pairs its endpoints; d0=1, d1=0, so its option is a forced loop at 1. Either legal common vertex bit is graceful. |
+| Parallel cycle and no anchor | Actual four-vertex star with center 0, leaves 1,2,3, c=3. Options are (1,2),(2,1),(3,0), last forced. At weights 1,2 the parallel two-cycle has column (1,1,0). Physical rows force t3=0 and t1⊕t2=0, so both cycle choices work. The two root bits give numerical complements. |
+| Fixed anchor and inconsistent binary system | P4 labels (3,0,1,2), c=1. Old weights (3,1,1), alternatives (2,0,2), middle forced. The only relaxed perfect switch is (0,0,1), with no flexible column. H rows are (0,1,0) for paired 0,1 and (1,1,1) for fixed vertices 3,2. The latter yields 0=1 in the affine system. |
+| Optional neutral loop with actual compatible switch | P5 labels (0,4,1,3,2), c=4. Old (4,3,2,1), options (0,1,0,1), first and third forced. The last is neutral at the fixed midpoint 2. Both relaxed perfect switch vectors, all zero and only the last bit one, are realized by respectively no label pairs and both (0,4),(1,3). The latter labels (4,0,3,1,2) have precisely the same ordered spectrum. |
+| Isolate, tree deficit, surplus and alternative exceeding m | P5 labels (0,1,2,3,4), c=1. Old weights all 1, alternatives (0,2,4,6). The first and last yield forced loops at 1. The component on {1,2,4} has four actual edges; the isolated weight 3 is one tree deficit. |
+| D339 compound P4 | Path (1,0,2,3) has weights (1,2,1) and can have initial matched row (1,1,u) with zero host u. D339's relative compound augmentation changes the selected matching through two components. On this same actual graph D340 simply toggles pair (1,3) at c=4, yielding (3,0,2,1) with weights (3,2,1). There is no identification of a matching flip with a vertex reflection. |
+| D339 objective separation P9 | With core (0,7,1,3,8,5,2), the literal end labels 4 and 6 can swap by selecting only (4,6) at c=10. The allocations give (κ,Φ)=(2,6) and (3,4). Exact spectrum switches therefore need not move the two objective values in the same direction. |
+| Smaller exact plateau escape | P5 (0,2,3,1,4) has old differences (2,1,2,3). By the extreme-neighbor filter only c=1 or c=6 could complete it. Their required single swaps give respectively (1,2,3,0,4), differences (1,1,3,4), and (0,4,3,1,2), differences (4,1,2,1). Both have κ=1. From the former toggle (3,4) at c=7 to get (1,2,4,0,3), differences (1,2,4,3). |
+| Independent arbitrary double star | With core 0,1 and actual quota b at vertex 1, the opposite-sorted labels 2,…,b+1 there admit the literal pair (1,b+1) at c=b+2. The complete reconstructed weight sets are [1,b], {b+1} and [b+2,m], each attached to its stated physical incidence. |
+
+No archive, stop, memory, source or runtime fixture was released under D340. Prior D338/D339 infrastructure qualifications remain historical. [Disposition](REGISTRATION.md).

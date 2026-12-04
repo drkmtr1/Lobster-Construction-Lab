@@ -1,0 +1,7 @@
+# D340 live E02 and sole-writer intake
+
+Actual intake recorded 2026-12-04T08:41:20Z, absolute expiry 2026-12-06T08:41:20Z. Live E02 directly retrieved STATE, AGENTS, the master roadmap and worksheet, and reconciled the complete operative policy, approved addenda and protocol sources with the local single clean main worktree. Reviewed local, origin and live main were 88490fa4366baeffb61643692423a41c118b6da9, immediately following the separate D338 acceptance b8913491168c7b911b2f320575317077a344543b. An actual Windows process readback after the read-only manifest verification showed zero matching competing processes. [Exact source bindings](DECISION.md).
+
+Protected annotated tag fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d and peel 36ea1603602491bf3c1c5b81ed4c23aaa2210e70 matched. Upstream commits 858a8c1fcfda87ba40bb1adee498a6131504a803 and e48b94eec4091b4fe189e325cab2eda464409943 were read directly. The original checker Git blob d008f35f0843e1a5c770db3e7f42ed7d987360d7 and physical SHA-256 230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909 agree. All 24 D339 artifact bytes and 135 raw members were rehashed, including exact archive CRCs, lengths and SHA-256. Both D338 defect records remain intact.
+
+[D339 acceptance](D339_ACCEPTANCE.md) was separately published at d62546a488723d1ebeeea652a535ffb8396fc7d7 and independently read back via the canonical main ref, live STATE and actual acceptance artifact before D340 work. All predecessor allowances closed. The Owner authorizes this sole packet. C02 KEEP baseline revision 8/v40.
