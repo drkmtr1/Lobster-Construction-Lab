@@ -6893,3 +6893,52 @@ Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/val
   "supersedes": []
 }
 ```
+
+## D348 chronological gap elimination and repeatable two-port supply
+
+Independently reviewed symbolic closeout pending Director C01/S04. Physical removal chronology determines gap and difference token order, host comparisons and all signs. One variable per distinct physical gap yields functional-graph elimination with every unused row checked, and an exact 2^{O(Q log(Q+1))} branch bound. An independent two-port exchange on corridors of length at least seven congruent to one modulo six preserves any compatible internal suffix and composes at arbitrary module count, with equal local widths independently variable across modules. All six issued fallback rays have exact symbolic N supply. Complete whole-domain selection and arbitrary Q coverage remain open. Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/PROOFS.md) · [Coverage](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/COVERAGE.md) · [Review](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/MATH_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D348-CHRONOLOGICAL-GAP-COMPRESSION",
+  "investigations": [
+    "D348"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Chronological nested gap selection and renewable paired receipts",
+  "aliases": [
+    "distinct gap elimination",
+    "removal chronology",
+    "paired cross-band module",
+    "fallback ray coverage"
+  ],
+  "mechanism": "Derive all token comparisons from the physical sweep, solve one equation per distinct gap, and compose an independently chosen two-band exchange on eligible corridors.",
+  "input": "Actual fixed-quota marked skeleton for exact selection. For repeatable supply, a named eligible bare corridor, equal positive port quotas and compatible downstream internal packing.",
+  "topology": "All admitted fixed-Q cores for selection, with unbounded chains of eligible caterpillar-core modules for constructive supply.",
+  "domain": "Independently reviewed symbolic closeout pending Director C01/S04. Six rays supplied by direct proof, Discovery unreleased.",
+  "ports": "Actual marked departures, isolated off-path leaf events, final survivor, designated paired core leaf hosts and retained suffix.",
+  "resources": "Chronological gap widths, integer-affine ranks at fixed parity, distinct-gap denominators, exchanged source/difference bands and suffix inventories.",
+  "output": "Exact fixed-Q nested feasibility and named inverse, plus an independent repeatable equal-width exchange on eligible corridors and six complete symbolic ray coverages.",
+  "exclusion": "No full admitted-domain or arbitrary-Q existence, general unequal pair quotas, or strict expansion of the accepted ordinary supplier union is established.",
+  "dependencies": [
+    "K-D347-SIGNED-DOUBLING-ELIMINATION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/PROOFS.md",
+    "evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/COVERAGE.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D348 chronological gap elimination and repeatable two-port supply",
+    "evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/MATH_REVIEW.md",
+    "evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/DECISION.md",
+    "handoffs/CODEX-20261204-d348-chronological-gap-compression.md"
+  ],
+  "supersedes": []
+}
+```

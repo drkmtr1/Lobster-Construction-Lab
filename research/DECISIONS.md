@@ -2138,3 +2138,7 @@ The [single selection record](../evidence/validation/D347_SIGNED_DOUBLING_ELIMIN
 ## D347 Director acceptance and D348 intake
 
 Separately record the [Director-accepted D347 symbolic scope](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/D347_ACCEPTANCE.md). Universal own-band supply is refuted at the proved scope. Universal N supply remains open. Close all D347 allowances and preserve all unvisited predicates and prior evidence. D348 alone is Owner-forwarded after separate live readback. C02 KEEP baseline revision 8/v40.
+
+## D348 reviewed symbolic supplier exit
+
+One [selection record](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/DECISION.md) owns the complete milestone and methods comparison. The chronology theorem alone left the issued coverage bottleneck. The independent renewable equal-width exchange and exact complete proofs on all six fallback rays triggered the consequential symbolic exit before implementation qualification. All prospective computational predicates remain UNVISITED / NOT RELEASED. C02 KEEP. Sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/CLOSEOUT.md).

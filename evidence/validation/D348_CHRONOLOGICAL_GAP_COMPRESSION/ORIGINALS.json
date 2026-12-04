@@ -1,0 +1,202 @@
+{
+  "science": [
+    [
+      "S1",
+      [
+        [
+          "p",
+          "a",
+          0,
+          30
+        ],
+        [
+          "p",
+          "b",
+          12,
+          30
+        ],
+        [
+          "p",
+          "c",
+          1,
+          0
+        ]
+      ],
+      {
+        "a": 1,
+        "b": 1,
+        "c": 1
+      }
+    ],
+    [
+      "S2",
+      [
+        [
+          "p",
+          "a",
+          12,
+          30
+        ],
+        [
+          "p",
+          "b",
+          0,
+          30
+        ],
+        [
+          "p",
+          "c",
+          1,
+          0
+        ]
+      ],
+      {
+        "a": 2,
+        "b": 1,
+        "c": 1
+      }
+    ],
+    [
+      "S3",
+      [
+        [
+          "p",
+          "a",
+          1,
+          30
+        ],
+        [
+          "p",
+          "b",
+          4,
+          30
+        ],
+        [
+          "p",
+          "c",
+          1,
+          0
+        ]
+      ],
+      {
+        "p": 1,
+        "a": 1,
+        "b": 1,
+        "c": 1
+      }
+    ],
+    [
+      "S4",
+      [
+        [
+          "p",
+          "z",
+          1,
+          30
+        ],
+        [
+          "z",
+          "a",
+          1,
+          0
+        ],
+        [
+          "p",
+          "b",
+          12,
+          30
+        ],
+        [
+          "p",
+          "c",
+          1,
+          0
+        ]
+      ],
+      {
+        "z": 1,
+        "a": 1,
+        "b": 1,
+        "c": 1
+      }
+    ],
+    [
+      "S5",
+      [
+        [
+          "p",
+          "a",
+          1,
+          30
+        ],
+        [
+          "p",
+          "b",
+          2,
+          30
+        ],
+        [
+          "p",
+          "c",
+          1,
+          0
+        ],
+        [
+          "p",
+          "d",
+          1,
+          0
+        ]
+      ],
+      {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      }
+    ],
+    [
+      "S6",
+      [
+        [
+          "p",
+          "q",
+          1,
+          30
+        ],
+        [
+          "p",
+          "a",
+          2,
+          30
+        ],
+        [
+          "p",
+          "b",
+          1,
+          0
+        ],
+        [
+          "q",
+          "c",
+          3,
+          30
+        ],
+        [
+          "q",
+          "d",
+          1,
+          0
+        ]
+      ],
+      {
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "d": 1
+      }
+    ]
+  ],
+  "name_rule": "Skeleton endpoints are literal names. The i-th internal vertex of the j-th recorded skeleton edge is edge{j}:{i}, with zero-based edge order and one-based interior position. Actual pendants are leaf:{host}:{index}, one-based per host. Reversal replaces each name by rev:{name} and reverses the listed edge endpoints.",
+  "domain": "t integer >=1. Length is constant plus slope*t. Fixture all-one overrides are separate from the science register."
+}
