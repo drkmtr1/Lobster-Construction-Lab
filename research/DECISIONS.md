@@ -2142,3 +2142,7 @@ Separately record the [Director-accepted D347 symbolic scope](../evidence/valida
 ## D348 reviewed symbolic supplier exit
 
 One [selection record](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/DECISION.md) owns the complete milestone and methods comparison. The chronology theorem alone left the issued coverage bottleneck. The independent renewable equal-width exchange and exact complete proofs on all six fallback rays triggered the consequential symbolic exit before implementation qualification. All prospective computational predicates remain UNVISITED / NOT RELEASED. C02 KEEP. Sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/CLOSEOUT.md).
+
+## D348 Director acceptance and D349 intake
+
+Separately record the [Director-accepted D348 symbolic scope](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/D348_ACCEPTANCE.md). Retain the exact equal-width module domain, six symbolic rays, universal B refutation at D347 scope, and open universal N and ordinary residual. All D348 allowances close. D349 alone is Owner-forwarded after separate live readback. C02 KEEP baseline revision 8/v40.
