@@ -2126,3 +2126,7 @@ The [separate Director acceptance](../evidence/validation/D346_MARKED_CORE_LENGT
 ## D346 reviewed symbolic length-reduction exit
 
 The independent structural theorem reaches the issued symbolic exit before D.1. All registered concrete trials and unbounded-query predicates remain UNVISITED / NOT RELEASED. The [single D346 decision](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/DECISION.md) owns the complete-milestone and portfolio comparison. C02 KEEP revision 8/v40. STOP for independent Director C01/S04 with the full D344–D346 direct-geometry cadence and prior history retained.
+
+## D346 Director acceptance and D347 intake
+
+The [separate Director acceptance](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/D346_ACCEPTANCE.md) records exact structural and arithmetic scope and keeps all D346 numerical stages unvisited. The Owner-forwarded D347 packet follows verified separate publication and retains the full D342–D346 reassessment history. C02 KEEP revision 8/v40.
