@@ -2130,3 +2130,7 @@ The independent structural theorem reaches the issued symbolic exit before D.1. 
 ## D346 Director acceptance and D347 intake
 
 The [separate Director acceptance](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/D346_ACCEPTANCE.md) records exact structural and arithmetic scope and keeps all D346 numerical stages unvisited. The Owner-forwarded D347 packet follows verified separate publication and retains the full D342–D346 reassessment history. C02 KEEP revision 8/v40.
+
+## D347 reviewed symbolic exit
+
+The [single selection record](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/DECISION.md) records the full-milestone comparison, verified intake and chosen method. The exact fixed-Q signed-doubling theorem and the infinite all-placement B separation with independent N supply meet the issued symbolic exit. All twelve prospective predicates and both fallback execution predicates are UNVISITED / NOT RELEASED. No qualification, numerical promotion, reserve or rerun. C02 KEEP baseline revision 8/v40. Preserve prior portfolio and S04 history. Sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/CLOSEOUT.md).

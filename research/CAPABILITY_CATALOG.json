@@ -10233,6 +10233,61 @@
       "title": "Effective nested length sets at fixed pendant count",
       "topology": "All structurally admitted lobster cores at any fixed total original pendant count."
     },
+    "K-D347-SIGNED-DOUBLING-ELIMINATION": {
+      "aliases": [
+        "signed doubling",
+        "congruence cells",
+        "S1 ratio two",
+        "fixed pendant count"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D346-MARKED-CORE-LENGTH-COVERAGE"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D347 signed-doubling elimination and exact S1 separation",
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/MATH_REVIEW.md",
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:6854",
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/MATH_REVIEW.md",
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/CLOSEOUT.md"
+      ],
+      "domain": "Independently reviewed symbolic closeout pending Director C01/S04. Discovery unreleased.",
+      "exclusion": "General length-domain and arbitrary-Q coverage remain open. Restricted B absence is not ordinary nongracefulness.",
+      "id": "K-D347-SIGNED-DOUBLING-ELIMINATION",
+      "input": "Actual marked skeleton with fixed named quotas and integral length parameters.",
+      "investigations": [
+        "D347"
+      ],
+      "kind": "exact-extractor",
+      "mechanism": "Solve signed-doubling cycles for internal gaps on complete fixed-Q sweep/token branches and retain exact congruence and linear guard cells.",
+      "navigation": [
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/DECISION.md",
+        "handoffs/CODEX-20261204-d347-signed-doubling-elimination.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/DECISION.md",
+        "handoffs/CODEX-20261204-d347-signed-doubling-elimination.md"
+      ],
+      "origin": "research/FINDINGS.md:6858",
+      "output": "Exact fixed-Q B/N decision and named reconstruction, ray periods, integer obstruction bounds and an all-placement S1 separation.",
+      "ports": "Actual named hosts, physical sweep events, gap positions and missing-weight tokens.",
+      "primary": [
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/PROOFS.md",
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/APPLICATION.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/PROOFS.md",
+        "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/APPLICATION.md"
+      ],
+      "resources": "Signed-doubling coefficients, exact cycle denominators, congruence classes and actual label/difference inventories.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "D347 signed-doubling elimination and exact S1 separation",
+      "topology": "All admitted lobster cores at fixed pendant count, with separate S1 and transported small-quota supply domains."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -12099,9 +12154,29 @@
       "sha256_lf": "c16a033ab9fbc88614fcc6dac64696df3d3e736891cbfb5b2f165397660f5674",
       "utf8_lf_bytes": 14791
     },
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/APPLICATION.md": {
+      "sha256_lf": "d327868193396cf92cf05b37b583de9928254db41e0d28acbb22a395090b2117",
+      "utf8_lf_bytes": 13221
+    },
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/CLOSEOUT.md": {
+      "sha256_lf": "3fc16596f31020513f266abd6f7b141e9c0639e05f1406dfeedc513350f0758b",
+      "utf8_lf_bytes": 2016
+    },
     "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/D346_ACCEPTANCE.md": {
       "sha256_lf": "d00de0c957e308c1b6c6ff23f0229fd2929fe464f24e9cdf971dfae6cdf99b69",
       "utf8_lf_bytes": 2514
+    },
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/DECISION.md": {
+      "sha256_lf": "98f948b0cfb64ad042f7bb87f6c5ba5c0c5e5f59b8018ff13de0feda58da4a5b",
+      "utf8_lf_bytes": 6699
+    },
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/MATH_REVIEW.md": {
+      "sha256_lf": "e89eefcf60bdc72f7ebf838041f4e92483f7165c8c0af0d837353967f47f1323",
+      "utf8_lf_bytes": 2890
+    },
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/PROOFS.md": {
+      "sha256_lf": "c2422f579aa05121bcf3c4fdc31a107573fd2cf599dc19ad5f9a761c7a3376cb",
+      "utf8_lf_bytes": 16766
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -12462,6 +12537,10 @@
     "handoffs/CODEX-20261204-d346-marked-core-length-coverage.md": {
       "sha256_lf": "38ac65468fac9eb1d9ec2a2b03b9a7f769e7d5fd8bf5e8fd077b90a05201d687",
       "utf8_lf_bytes": 2161
+    },
+    "handoffs/CODEX-20261204-d347-signed-doubling-elimination.md": {
+      "sha256_lf": "cfc106cd31d1511772bb9fc99a6436d4640003f55fa7852487b0b0e27b1d6cae",
+      "utf8_lf_bytes": 1694
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -12824,16 +12903,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "4c7fcc268e20c4ae2f4a61af5e6095d71d3d2c57f2d3bd3724b5bf508bc3744a",
-      "utf8_lf_bytes": 439892
+      "sha256_lf": "d31217bc28b5fa9a61579da735d7a9f87ff694632cebb2448e8c06a0b8d6a624",
+      "utf8_lf_bytes": 440608
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "b25432dd629dab8cf4571d276dddc645df6e8503379f007839519129a348a269",
-      "utf8_lf_bytes": 240005
+      "sha256_lf": "36def5b27a0e4850a5e4293236bca29654ccac42347651d327528691006e091e",
+      "utf8_lf_bytes": 240995
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "a9dff6a07aacbf924208e19410bacfd9a5b8476d10536b26766e92897450b1e7",
-      "utf8_lf_bytes": 671651
+      "sha256_lf": "26fdac162385e2006ae3fa3884fd7c7ba2af67aaf9e3cded2c47351342070ab8",
+      "utf8_lf_bytes": 674724
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -12904,8 +12983,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "ce68775124d42eef1aa456a1d86dea75cb114f1f927419d2eeb77aaed4415ae6",
-      "utf8_lf_bytes": 269363
+      "sha256_lf": "f08d2c5d2ddc160ed8cd6847ee6425756185725a70ea05e1a89f2ebc9105ef01",
+      "utf8_lf_bytes": 270234
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

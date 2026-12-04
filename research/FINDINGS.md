@@ -6850,3 +6850,45 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
   "supersedes": []
 }
 ```
+
+## D347 signed-doubling elimination and exact S1 separation
+
+Independently reviewed symbolic closeout pending Director C01/S04. At fixed Q every complete D346 allocation branch has unique signed-doubling cycle positions where its exact congruences and linear guards hold. This gives explicit common periods on each integral affine ray, exact named reconstruction, parameter-only arithmetic branch counts and a computable integral obstruction bound. On S1 with both long lengths positive multiples of 30 and short length one, independent zero-exterior N always works and adaptive B holds exactly at ratio two. The S2–S4 transfers have the exact stated scopes. Complete admitted-domain selection, arbitrary-Q supply and ordinary coverage expansion remain open. Discovery remains UNVISITED / NOT RELEASED. [Proof](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/PROOFS.md) · [Application](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/APPLICATION.md) · [Review](../evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/MATH_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D347-SIGNED-DOUBLING-ELIMINATION",
+  "investigations": ["D347"],
+  "title": "D347 signed-doubling elimination and exact S1 separation",
+  "kind": "exact-extractor",
+  "status": "pending",
+  "aliases": ["signed doubling", "congruence cells", "S1 ratio two", "fixed pendant count"],
+  "mechanism": "Solve signed-doubling cycles for internal gaps on complete fixed-Q sweep/token branches and retain exact congruence and linear guard cells.",
+  "input": "Actual marked skeleton with fixed named quotas and integral length parameters.",
+  "topology": "All admitted lobster cores at fixed pendant count, with separate S1 and transported small-quota supply domains.",
+  "domain": "Independently reviewed symbolic closeout pending Director C01/S04. Discovery unreleased.",
+  "ports": "Actual named hosts, physical sweep events, gap positions and missing-weight tokens.",
+  "resources": "Signed-doubling coefficients, exact cycle denominators, congruence classes and actual label/difference inventories.",
+  "output": "Exact fixed-Q B/N decision and named reconstruction, ray periods, integer obstruction bounds and an all-placement S1 separation.",
+  "exclusion": "General length-domain and arbitrary-Q coverage remain open. Restricted B absence is not ordinary nongracefulness.",
+  "dependencies": [
+    "K-D346-MARKED-CORE-LENGTH-COVERAGE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/PROOFS.md",
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/APPLICATION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D347 signed-doubling elimination and exact S1 separation",
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/MATH_REVIEW.md",
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/DECISION.md",
+    "handoffs/CODEX-20261204-d347-signed-doubling-elimination.md"
+  ],
+  "supersedes": []
+}
+```
