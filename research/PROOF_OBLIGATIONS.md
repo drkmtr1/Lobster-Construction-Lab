@@ -1956,3 +1956,7 @@ Complete MT-03/04 and arbitrary MT-08/09/10 still require a theorem jointly sele
 ## D345 independent signed-cycle menu and gap selection
 
 Complete MT-03/04 across arbitrary MT-08/09/10 still requires independent joint selection of applicable geometry and actual quota cycles for the entire ordinary residual, or a proved ordinary bypass. D345 solves the selected pure same-band geometry under a supplied literal menu and width reserves. [Exact Director acceptance](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/D345_ACCEPTANCE.md). K and B have different exact fixed-frame exclusions; neither closes MT-14. Preserve the alternative MT-07/12/13, final proof audit and D335/D309. [Decision](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/DECISION.md) · [Proofs](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/PROOFS.md).
+
+## D346 compatible coverage over length sets and arbitrary Q
+
+D346 gives complete effective length relations under the B/N predicates at every fixed Q, with finite restriction-specific obstruction bounds. Complete MT-03/04/10 still requires jointly compatible supply over the admitted length domains, control across arbitrary pendant counts, or an exact ordinary bypass. The six full Q≤4 domains have no decided universal coverage in this packet. Retain the exact ordinary residual, D335/D309 and alternate MT-07/12/13. [Decision](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/DECISION.md) · [Proofs](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/PROOFS.md).

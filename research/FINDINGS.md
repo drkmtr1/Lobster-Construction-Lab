@@ -6799,3 +6799,53 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
   "supersedes": []
 }
 ```
+
+## D346 marked-core structural compression and semilinear lengths
+
+Independently reviewed, pending Director C01/S04. Exact named marked structure, sweeps and spectrum tokens give effective Presburger B/N length sets and complements at fixed Q, a decision procedure and computable restricted obstruction bounds. The complete six-skeleton classification has independent unbounded subdomains and an exact limited S1 obstruction. No numerical stage was released. [Proofs](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/PROOFS.md) · [Small quotas](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/SMALL_QUOTAS.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D346-MARKED-CORE-LENGTH-COVERAGE",
+  "investigations": [
+    "D346"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Effective nested length sets at fixed pendant count",
+  "aliases": [
+    "marked core",
+    "semilinear lengths",
+    "pendant tokens",
+    "Presburger length sets",
+    "structural corridor"
+  ],
+  "mechanism": "Suppress unmarked degree-two corridors, retain finitely many symbolic sweep events, and express all missing label and weight slots as bounded pendant tokens.",
+  "input": "Actual named lobster, or marked tree with exact marked quotas and positive corridor-length variables.",
+  "topology": "All structurally admitted lobster cores at any fixed total original pendant count.",
+  "domain": "Reviewed exact B/N representation and effective restricted decision procedure, pending Director disposition. Discovery unreleased.",
+  "ports": "Actual marked hosts, inward core-leaf neighbors, rank endpoints and physical zero-quota corridor names.",
+  "resources": "Core rank gaps, old difference order, exact internal hole labels, missing differences and forced exterior receipts.",
+  "output": "Effective semilinear length sets and complements, fixed-count decision and obstruction-size bound, and complete named reconstruction.",
+  "exclusion": "Nested geometry is a restriction. No full admitted-domain Q≤4 coverage, arbitrary Q supply, ordinary negative or ordinary expansion is asserted.",
+  "dependencies": [
+    "K-D344-NESTED-CORE-GAP-ALLOCATION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/PROOFS.md",
+    "evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/SMALL_QUOTAS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D346 marked-core structural compression and semilinear lengths",
+    "evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/MATH_REVIEW.md",
+    "evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/DECISION.md",
+    "handoffs/CODEX-20261204-d346-marked-core-length-coverage.md"
+  ],
+  "supersedes": []
+}
+```

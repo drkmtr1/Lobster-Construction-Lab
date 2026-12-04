@@ -1,0 +1,11 @@
+# D346 reviewed symbolic closeout
+
+D346 proves exact marked structural compression and inverse expansion, complete finite symbolic sweeps and exact pendant-token reconstruction. At every fixed total pendant count it gives effective Presburger formulas and semilinear length sets for all-placement B and N, including their admitted restricted complements. Fixed-count coverage is decidable in principle, and there is an effective finite obstruction bound for each restricted decision. This is a new independently reviewed structural result, pending Director C01/S04. It leaves the existence and cost of complete coverage across the whole numerical and structural residual open. [Proofs](PROOFS.md) · [Review](MATH_REVIEW.md).
+
+The six Q≤4 nonpath skeletons exhaust the specified regime. Independent formulas supply unbounded subdomains of each. In S1 with two long arms both multiples of 30, no nested graceful allocation uses exactly one exterior leaf, across either direction and every such stretched placement. The zero-exterior alternatives and unrestricted ordinary gracefulness remain open at this scope. Complete B/N coverage of the entire six-skeleton portfolio was not proved. [Small-quota proofs](SMALL_QUOTAS.md).
+
+The consequential reviewed structural theorem meets the issued symbolic exit. All 24 prospective concrete specifications, both traversal engines and all twelve possible unbounded-domain queries remain **UNVISITED / NOT RELEASED**. The registered bounds were verified analytically. No qualification, numerical labeling, engine run, formula generation execution, reserve use, rerun or numerical promotion occurred. [Registration](REGISTRATION.md) · [Continuous account](ACCOUNTING.md).
+
+D345 acceptance was published separately and live-read at `2e5afe4eea52b4cdd27d9ff6fb0a8d5df661e08e` before Development. All previous dispositions remain intact. The exact ordinary complement and D335/D309 magnitude consequences and alternate MT-07/12/13 routes retain their scopes. D344–D346 are three related direct-geometry investigations. The independent review boundary requires retaining that history and the earlier structural alternatives for S04. [Acceptance](D345_ACCEPTANCE.md) · [Single decision record](DECISION.md) · [Manifest](MANIFEST.json).
+
+C02 KEEP baseline revision 8/v40. **STOP for independent Director C01/S04 review of D346.**

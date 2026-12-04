@@ -2122,3 +2122,7 @@ One original-size packet and one admitted tranche reached the registered exit. A
 ## D345 Director acceptance and D346 intake
 
 The [separate Director acceptance](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/D345_ACCEPTANCE.md) records D345's exact symbolic scope and all six provisional dispositions. The Owner-forwarded D346 packet takes effect after verified publication. D344–D346 count as related direct-geometry research under S04. C02 KEEP revision 8/v40.
+
+## D346 reviewed symbolic length-reduction exit
+
+The independent structural theorem reaches the issued symbolic exit before D.1. All registered concrete trials and unbounded-query predicates remain UNVISITED / NOT RELEASED. The [single D346 decision](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/DECISION.md) owns the complete-milestone and portfolio comparison. C02 KEEP revision 8/v40. STOP for independent Director C01/S04 with the full D344–D346 direct-geometry cadence and prior history retained.
