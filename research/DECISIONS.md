@@ -2030,3 +2030,7 @@ D333 is Director-accepted at exact symbolic scope. The degree-five cutoff retain
 ## D334 independently reviewed closeout
 
 The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Separate verified D333 acceptance preceded Development. One initial Certification identity and zero reruns. Q1–Q4 remain unvisited. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
+
+## D334 Director acceptance and D335 intake
+
+D334 is accepted at exact symbolic scope. Successful project rebuild and failed separate audit remain distinct. The degree-five result is conditional, all D334 reserves are exhausted and Q1–Q4 remain unvisited. D335 has separate Owner authority after verified publication. C02 KEEP revision 8/v40. [Acceptance](../evidence/validation/D335_CERTIFICATION_RECOVERY/D334_ACCEPTANCE.md).

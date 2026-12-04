@@ -6201,7 +6201,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D334 sharper consistent seeds and polynomial magnitude reduction
 
-**Independently reviewed, pending Director C01/S04.** At every actual lobster root the independent exact seed has maximum O(S² log S) and unchanged linear ratio. Named single-reservoir completion uses its sufficient capacity, retaining the separate unscaled E=0 case. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Q1–Q4 remain UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md) · [Source audit](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
+**Director-accepted at exact symbolic scope.** [D334 acceptance](../evidence/validation/D335_CERTIFICATION_RECOVERY/D334_ACCEPTANCE.md). At every actual lobster root the independent exact seed has maximum O(S² log S) and unchanged linear ratio. Named single-reservoir completion uses its sufficient capacity, retaining the separate unscaled E=0 case. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Q1–Q4 remain UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md) · [Source audit](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -6211,7 +6211,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D334"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Sharper exact seeds and polynomial magnitude reduction",
   "aliases": [
     "integer logarithm seed",
@@ -6241,7 +6241,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D334 sharper consistent seeds and polynomial magnitude reduction",
     "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md"
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/D334_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md",
