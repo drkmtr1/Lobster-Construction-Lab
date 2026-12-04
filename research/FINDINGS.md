@@ -6705,7 +6705,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D344 nested-core gap geometry and interval allocation
 
-Independently reviewed, pending Director C01/S04. Exact nested rank geometry gives actual core differences and a forced exterior host. The zero-offset anchor forest gives exact quota peeling with independent path-core Z and scoped heterogeneous star-core B supply. All six bounded comparisons have provisional B certificates. The ordinary supplier union is unchanged. [Proofs](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md) · [Results](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/RESULTS.md).
+Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md). Exact nested rank geometry gives actual core differences and a forced exterior host. The zero-offset anchor forest gives exact quota peeling with independent path-core Z and scoped heterogeneous star-core B supply. All six bounded comparisons have provisional B certificates. The ordinary supplier union is unchanged. [Proofs](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md) · [Results](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/RESULTS.md).
 
 ```lcl-capability
 {
@@ -6715,7 +6715,7 @@ Independently reviewed, pending Director C01/S04. Exact nested rank geometry giv
     "D344"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Nested actual core ranks and zero-offset allocation forest",
   "aliases": [
     "nested core gap",
@@ -6726,7 +6726,7 @@ Independently reviewed, pending Director C01/S04. Exact nested rank geometry giv
   "mechanism": "Stretch a nested rank sweep on the actual nonleaf core and peel the optional-anchor forest at the exact pendant quotas.",
   "input": "An actual named lobster, a nested core rank order, and increasing original-alphabet core coordinates.",
   "topology": "Actual caterpillar core with hereditary named leaf hosts, with elementary boundaries treated directly.",
-  "domain": "Exact fixed geometries, independent path-core Z and scoped heterogeneous star-core B. Reviewed pending Director disposition.",
+  "domain": "Exact fixed geometries, independent path-core Z and scoped heterogeneous star-core B. Director-accepted exact symbolic scope with all six numerical outcomes provisional.",
   "ports": "Actual pendant hosts, ordered internal gap anchors, and the opposite extreme exterior host.",
   "resources": "Unused label intervals and missing difference bands, with reflected pairs, midpoints, and exact quota receipts.",
   "output": "Exact nested gap and forest results, literal constructive cases and an unrestricted fixed-geometry allocation formulation.",
@@ -6738,6 +6738,7 @@ Independently reviewed, pending Director C01/S04. Exact nested rank geometry giv
   ],
   "disposition": [
     "research/FINDINGS.md::## D344 nested-core gap geometry and interval allocation",
+    "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md",
     "evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/MATH_REVIEW.md",
     "evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/CLOSEOUT.md"
   ],

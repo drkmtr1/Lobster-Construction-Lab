@@ -2110,3 +2110,7 @@ The [separate Director acceptance](../evidence/validation/D344_NESTED_CORE_GAP_A
 ## D344 reviewed original-size geometry exit
 
 The reviewed exact gap/forest results and the completed one-tranche comparison reach the bounded exit. All six numerical outcomes remain PROVISIONAL. The [single D344 decision record](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/DECISION.md) owns the complete-milestone and portfolio comparison. C02 KEEP revision 8/v40. STOP for independent Director C01/S04, retaining the D342/D343 related-work history.
+
+## D344 Director acceptance and D345 intake
+
+The [separate Director acceptance](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md) records D344's exact symbolic scope and retains all six provisional outcomes. The Owner-forwarded D345 signed-displacement cycle investigation follows verified separate publication. D344/D345 are related direct-geometry investigations under S04, with earlier reassessments preserved. C02 KEEP revision 8/v40.
