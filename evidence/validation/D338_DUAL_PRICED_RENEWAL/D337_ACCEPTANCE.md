@@ -1,0 +1,11 @@
+# Director acceptance of D337
+
+**ACCEPT at exact symbolic scope** at Director-reviewed main `7f5efb40c1ee0a0f8e69fa31d92a0d96d6918d97`, immediately above separate D336 acceptance `804db20af181a875bffb90a2ca9807d9910b475e`. The Owner forwards this disposition and authorizes D338 alone after separate publication and verification.
+
+Accept named fiber completeness, the canonical optimum, rearrangement/duplicate/threshold/parity bounds, exact allocation semantics, literal macro realization, D336 B-to-H projection, the exact P4/P5 pathwise limitations, positive-quota block promotion, signed zero-quota unit promotion, a universal selectable strict first descent, and geometric macro-displacement bounds. The general successor theorem and ordinary coverage expansion remain open. [Exact proof](../D337_CORE_FIBER_REPAIR/PROOFS.md).
+
+The Director independently recomputed all eight retained histories, 24 fiber minima through 2,304 literal assignments, 16 macro adjacencies, 49 reconstruction swaps, and 228 original plus 228 reversal edge differences at checkpoints, without discrepancy. All eight M paths and eight inherited H outcomes remain PROVISIONAL. There was no independent H traversal or computational promotion. No D337 reserve or rerun remains available. [Outcome](../D337_CORE_FIBER_REPAIR/OUTCOME.md) · [Independent review](../D337_CORE_FIBER_REPAIR/INDEPENDENT_REVIEW.md).
+
+The integrator independently matched all 32 manifested physical paths (343,912 bytes) against committed bytes, the complete 178-member indexed raw archive (805,245 uncompressed bytes) and the eight exact native drains. The ZIP SHA-256 is `3fda59d49690a67dcc1a0b6f45f721f7b84272f537ccf3d9040067b7f2181cfd`. Live E02, local and remote identity, unchanged checker, protected tag/peel, pinned upstream objects and the clean Windows sole-writer boundary were verified before any write. The malformed historical capture ref remains untouched. [Manifest](../D337_CORE_FIBER_REPAIR/MANIFEST.json) · [Raw index](../D337_CORE_FIBER_REPAIR/RAW_INDEX.json).
+
+D335's accepted polynomial magnitude bound and unscaled E=0 branch, D309's unconditional alternate, and all earlier dispositions remain at their exact scopes. C02 KEEP revision 8/v40.

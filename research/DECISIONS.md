@@ -2054,3 +2054,7 @@ The Director accepts the tail initializer, exact discrepancy and flux, condition
 ## D337 reviewed core-fiber closeout
 
 The exact first-step theorem leaves meaningful successor uncertainty and warranted the already registered single D.1 tranche. The eight actual M histories reached zero in two macros and the eight H slots inherit with zero extra work. All outcomes remain provisional. Attributed native containment and exact drain were verified. No caps, repair or qualifying rerun arose. C02 KEEP revision 8/v40, and return to the independent Director. [Single worksheet](../evidence/validation/D337_CORE_FIBER_REPAIR/DECISION.md) · [Closeout](../evidence/validation/D337_CORE_FIBER_REPAIR/CLOSEOUT.md).
+
+## D337 Director acceptance and D338 intake
+
+The Director accepts D337 at exact symbolic scope. All eight direct M paths and eight inherited H outcomes remain PROVISIONAL. D337 allowances close. D338 is authorized on verified separate publication. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D338_DUAL_PRICED_RENEWAL/D337_ACCEPTANCE.md).
