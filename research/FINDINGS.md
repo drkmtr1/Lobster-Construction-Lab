@@ -6149,7 +6149,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D333 polynomial consistent seeds and quantitative named completion
 
-**Independently reviewed symbolic Development, pending independent Director C01/S04.** Every actual rooted lobster has an independently selectable exact integer consistent labeling with cubic maximum and linear maximum/minimum ratio. The actual named parity base completes under the single-reservoir inequality, with a separate unscaled E=0 case. The uniform O(n⁵) all-support implication explicitly requires the external two-site theorem. The graph semantics, trigger and selected mathematical dependencies were independently reconstructed, and reported Lean verification remains external. Q1–Q4 numerical predicates are UNVISITED / NOT RELEASED at the major-theorem exit. [Proof](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/PROOFS.md) · [External audit](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/EXTERNAL_AUDIT.md) · [Reviews](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [D333 Director acceptance](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D333_ACCEPTANCE.md). Every actual rooted lobster has an independently selectable exact integer consistent labeling with cubic maximum and linear maximum/minimum ratio. The actual named parity base completes under the single-reservoir inequality, with a separate unscaled E=0 case. The uniform O(n⁵) all-support implication explicitly requires the external two-site theorem. The graph semantics, trigger and selected mathematical dependencies were independently reconstructed, and reported Lean verification remains external. Q1–Q4 numerical predicates are UNVISITED / NOT RELEASED at the major-theorem exit. [Proof](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/PROOFS.md) · [External audit](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/EXTERNAL_AUDIT.md) · [Reviews](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -6159,7 +6159,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D333"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Polynomial exact consistent seeds and named reservoir completion",
   "aliases": [
     "dyadic exclusions",
@@ -6174,7 +6174,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "ports": "An actual chosen root, true spine and approach, positive parity hosts, and exact original leaf names.",
   "resources": "Equal positive vertex and actual edge palettes, a bounded ratio and exact complementary pair reserve.",
   "output": "Independent seed and scoped ordinary solution. Ratio-three and fixed consecutive-packet obstructions.",
-  "exclusion": "General compact supply, external marked modular construction, bounded-magnitude residual and arbitrary core size remain unresolved. No accepted coverage expansion at executor closeout.",
+  "exclusion": "General compact supply, external marked modular construction, bounded-magnitude residual and arbitrary core size remain unresolved. No established strict expansion of the accepted ordinary union.",
   "dependencies": [
     "K-D297-ROOT-CONSISTENT-PARITY-BASES",
     "K-D309-COMMON-CENTER-MAGNITUDE"
@@ -6187,7 +6187,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D333 polynomial consistent seeds and quantitative named completion",
     "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/CLOSEOUT.md"
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/CLOSEOUT.md",
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D333_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/DECISION.md",

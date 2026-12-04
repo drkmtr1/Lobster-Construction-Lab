@@ -2022,3 +2022,7 @@ D332 is accepted at exact symbolic scope, with universal fixed-base full-support
 ## D333 reviewed polynomial seed and symbolic closeout
 
 After separate verified D332 acceptance, the cubic-maximum and linear-ratio seed plus actual single-reservoir assembly meet the major-theorem exit of D333. Preserve the proved conditional degree-five implication and the exact external-dependency boundary. Q1–Q4 are UNVISITED / NOT RELEASED. C02 KEEP revision 8/v40. Sole next action is independent Director C01/S04 review of D333. [Single decision](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/DECISION.md) · [Closeout](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/CLOSEOUT.md).
+
+## D333 Director acceptance and D334 intake
+
+D333 is Director-accepted at exact symbolic scope. The degree-five cutoff retains its stated external premise, Q1–Q4 remain unvisited, and no strict ordinary coverage enlargement is established. Separate verified publication precedes the Owner-forwarded D334. C02 KEEP baseline revision 8/v40. [D333 Director acceptance](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D333_ACCEPTANCE.md).
