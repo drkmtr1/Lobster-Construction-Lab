@@ -1948,3 +1948,7 @@ D342 is Director-accepted at exact symbolic scope. [Acceptance](../evidence/vali
 ## D343 remaining compatible smaller-quotient selection
 
 D343 is Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/D343_ACCEPTANCE.md). Complete MT-03/04 with MT-07 needs an independently compatible selector throughout the actual ordinary residual or a bypass. D343 supplies structural reduction, exact deletion inventories and bounded spectral reassignment, with a consequential all-choice exclusion on a previously supplied family. A compatible alternative reconstruction or direct route remains open. D335/D309 and all accepted scopes retain their exact domains. [Proof](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/PROOFS.md) · [Decision](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/DECISION.md).
+
+## D344 independent compatible original-size geometry
+
+Complete MT-03/04 and arbitrary MT-08/09/10 still require a theorem jointly selecting actual core rank order, numerical gap sizes and quota-compatible label/weight assignments for each residual lobster, or an exact ordinary bypass. The D344 forest solves Z at supplied geometry. Broader B and N need independent choices, and U gives exact finite reference semantics. Retain MT-07 and MT-12/13 alternatives and D335/D309. [Decision](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/DECISION.md) · [Proofs](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md).

@@ -1959,3 +1959,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D343 all-choice auxiliary compression obstruction
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/D343_ACCEPTANCE.md). On the D312 named hub family with n=720+5355j, D343 fails across every actual nonleaf-saturating matching and graceful quotient rank assignment, including either lift orientation and any permissible difference-rank permutation. D313's unequal-index construction independently supplies the ordinary originals. The two exact D343 independent positive families retain their scopes. [Proof](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/OBSTRUCTION.md).
+
+## D344 zero-offset and fixed-geometry run restrictions
+
+A star core with at least three outer vertices and positive quotas at all outers has no Z placement. The second outer coordinate has no available zero-offset receipt. A separate feasible fixed B path geometry can force an unbounded number of maximal same-host runs. Neither scope excludes adaptive unrestricted nested allocation. E's recorded Z nonfinding remains PROVISIONAL. [Proofs](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md) · [Results](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/RESULTS.md).

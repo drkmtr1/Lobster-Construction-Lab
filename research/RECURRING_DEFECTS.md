@@ -189,3 +189,7 @@ Explicit previous-task compatibility lookup had higher priority than the new wor
 ## D341 pre-write frozen-source regression
 
 Old controller sequencing could write an exclusive config before rejecting a stale bound source. A reproduced preflight mismatch wrote only that config, with no worker launch. The reviewed fresh guard verifies exact source/runtime bytes and import/scratch identities before all configuration or discovery-start writes. Affected paths passed no-output adverses and sticky-stop regressions, with independent archive rehash. No science invalidation. [Recovery](../evidence/validation/D341_LINEAR_MIGRATION_CODES/RECOVERY.md).
+
+## D344 administrative wrapper must rehearse the actual controller import context
+
+The release wrapper loaded an imported worker gate before the real controller's native-module import, failing before any output or start. A direct-file rehearsal also correctly failed due to its separate frozen-import identity. The preserved before/after stdin regression imported the genuine controller guard and demonstrated read-only preflight against the unchanged qualified source and runtime. Independent readiness review passed before exclusive release. One administrative defect reserve was used, with no scientific invalidation or rerun. [Recovery](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/RECOVERY.md) · [Raw index](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/RAW_INDEX.json).

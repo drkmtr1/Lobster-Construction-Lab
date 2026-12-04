@@ -2106,3 +2106,7 @@ The reviewed all-choice obstruction meets the issued symbolic exit. The exact co
 ## D343 Director acceptance and D344 intake
 
 The [separate Director acceptance](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/D343_ACCEPTANCE.md) retains D343's exact symbolic scope, unvisited Discovery and unqualified draft. D344 pivots to direct original-size nested geometry, with the earlier related-task history retained for S04. C02 KEEP revision 8/v40.
+
+## D344 reviewed original-size geometry exit
+
+The reviewed exact gap/forest results and the completed one-tranche comparison reach the bounded exit. All six numerical outcomes remain PROVISIONAL. The [single D344 decision record](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/DECISION.md) owns the complete-milestone and portfolio comparison. C02 KEEP revision 8/v40. STOP for independent Director C01/S04, retaining the D342/D343 related-work history.
