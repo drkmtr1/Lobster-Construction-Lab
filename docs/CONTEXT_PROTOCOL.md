@@ -1,4 +1,4 @@
-# LCL context and authority protocol — revision 5
+# LCL context and authority protocol — revision 6
 
 <a id="1-mandatory-compact-session-intake"></a>
 <a id="3-hybrid-reliability"></a>
@@ -33,3 +33,5 @@ At S04 major transition, inspect actual relevant findings, failures/corrections,
 ## Governing records
 
 Current version and deployment are recorded in STATE and the integration handoff. The Owner controls external Project settings. Find the [revision-3 baseline including H–M and Appendix 1](../evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [previous context protocol](../evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/docs/CONTEXT_PROTOCOL.md) under the [recorded origins](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md). Historical packet and setup text preserves its original authority and scope.
+
+The [revision 9 recovery transition](../evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md) records the release and byte-exact revision 8 predecessors. At handoff preserve earlier issued limits and the actual retained account. For new revision 9 packets transfer both the finite scientific account and separate support records, including the immutable task-wide ledger prefix and any issued continuation gate. A session boundary cannot renew science or invalidate prior evidence.

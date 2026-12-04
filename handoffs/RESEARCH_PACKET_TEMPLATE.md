@@ -1,4 +1,4 @@
-# Complete research packet — task/campaign ID
+# Complete research packet — revision 9 procedure — task/campaign ID
 
 This is a template, not authority. Fill every applicable field with actual values or justified N/A. Include all task-specific details in the Director's same-response copy-ready prompt. The [baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](../docs/RESEARCH_EXECUTION.md) are incorporated by verified version/source; an issued earlier packet uses its own frozen policy. A reference never replaces missing derivations, premises, limits or actual approval.
 
@@ -15,8 +15,9 @@ For a new draft, use `python tools/lcl_workflow.py --out <vacant-file> packet-ne
 - Permitted method/environment/runtime identities, seed or nondeterminism, original freeze, controls, separate mathematical and implementation reviews, independent checking/audit route; qualifications reused with evidence and applicability; affected changes to requalify. Discovery deferrals and promotion boundary.
 
 ## Execution authorization and quantitative account
-- Exact per-attempt/branch/stage and aggregate numerical caps: workers, cases, order, nodes/states, CPU/wall/memory/output, GPU/device time/memory as applicable. Explain N/A. Record accounting ownership, actual enforced metrics, absolute limits, preparation, admission, science, review, audit/publication, conservative failed/uncertain charges and partial closeout reserve.
-- For every hybrid packet including Discovery: separately budget Repair 1, Repair 2, Repair 3 (defect-only, independent review, regression, refreeze/re-admission), and at most ONE separately authorized qualifying scientific rerun after invalidation; all share aggregate limits, no resets or extra science. State available authority and numerical charges for each; resource INCOMPLETE is not defect. No unauthorized install/paid/security changes.
+- Exact per-attempt, branch, stage and aggregate science caps covering applicable workers, cases, order, nodes/states, CPU/wall, memory, I/O/storage/output and accelerator time/device memory. Explain N/A. Record justified allocation size, planned checkpoints, actual enforced limits, account owner, conservative failed/uncertain release charges and evidence headroom.
+- For every newly issued hybrid packet including Discovery, allocate initial science and three separate qualifying scientific invalidation reruns under one finite scientific aggregate, unless the Owner expressly authorizes fewer. Bind actual invalidation, qualified reviewed correction, fresh identity, fresh admission, express preauthorization and remaining dedicated allocation. The whole-packet ceiling survives branches, stages, modes and sessions. Genuine resource INCOMPLETE and valid negatives cannot trigger an invalidation rerun.
+- Estimate and meter preparation, admission fixtures, defect correction, affected requalification, reviews, audit, evidence, archive and publication in a separate support account. Correct all safely resolvable in-scope defects under H04, with no fixed count or arbitrary cumulative support deadline. Preserve failed bytes/status, executed reproducer, independent review, exact target/checker, renewed freeze and admission before affected science. State actual per-job safety, interrupt, permission and shared physical controls. Support may check fixed controls and retained evidence. New claim-testing probes or candidate traversal use science authority and limits.
 - For campaign: finite branch menu/generation rule, max stages/depth/concurrency, isolated owners/paths, exact preselected transition predicates, reviews/Director acceptance dependencies, actual integration checkpoints, S04 and terminal abort/STOP boundaries.
 
 ## Finite campaign table — when applicable
@@ -27,7 +28,7 @@ Record the finite menu and maximum stages/depth/concurrency before issue. Every 
 |---|---|---|---|---|---|---|
 | Fill the preselected finite stages | Fill complete mathematics above | Fill | Fill numerical values, never reset aggregate | Fill the previously delegated gate | Name actual distinct roles and dependencies | Fill |
 
-A satisfied preauthorized transition needs no extra Owner approval. It still requires actual recorded gate evidence, remaining resources and any specified Director acceptance. Unlisted opportunities, new strategy, S04 or missing prerequisites return to the Director. Scientific scope or acceptance cannot be inferred by a tool. Keep Repair 1/2/3 separately budgeted and independently reviewed within one shared campaign envelope, with at most one qualifying invalidation rerun across every stage.
+A satisfied preauthorized transition needs no extra Owner approval. It still requires actual recorded gate evidence, remaining resources and any specified Director acceptance. Unlisted opportunities, new strategy, S04 or missing prerequisites return to the Director. A tool cannot infer scientific scope or acceptance. Preserve the single whole-campaign rerun count and all spent science at every checkpoint. A genuine scientific cap ends affected science with exact partial status. Continue safe required custody and review before terminal handoff.
 
 ## Qualification reuse — existing applicability field
 

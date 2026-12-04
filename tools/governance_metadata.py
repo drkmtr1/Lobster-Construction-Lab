@@ -45,14 +45,14 @@ def safe_file(root: Path, name: str) -> Path:
     return path
 
 
-def load(root: Path, name: str):
+def load(root: Path, name: str, *, schemas=(1,), max_bytes=1_000_000):
     p = safe_file(root, name)
-    if p.stat().st_size > 1_000_000:
+    if max_bytes is not None and p.stat().st_size > max_bytes:
         raise InvalidRecord("record exceeds 1 MB administrative limit")
     with p.open(encoding="utf-8") as f:
         record = json.load(f, object_pairs_hook=unique, parse_constant=bad_constant, parse_float=finite_float)
-    if not isinstance(record, dict) or type(record.get("schema")) is not int or record["schema"] != 1:
-        raise InvalidRecord("expected schema 1 object")
+    if not isinstance(record, dict) or type(record.get("schema")) is not int or record["schema"] not in schemas:
+        raise InvalidRecord("expected schema " + " or ".join(map(str, schemas)) + " object")
     return record
 
 

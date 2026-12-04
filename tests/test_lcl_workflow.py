@@ -11,6 +11,9 @@ import unittest
 sys.path.insert(0, str(Path(__file__).parents[1] / "tools"))
 import lcl_workflow as workflow
 
+V1_TEMPLATE = Path(__file__).parents[1] / (
+    "evidence/validation/LCL_RECOVERY_POLICY_REV9/prior/handoffs/templates/packet_fields.json")
+
 
 class TestWorkflow(unittest.TestCase):
     def setUp(self):
@@ -26,7 +29,7 @@ class TestWorkflow(unittest.TestCase):
             b"# Synthetic live state\n\n## One next action\n\nHOLD: synthetic review required.\n")
         template = self.root / workflow.TEMPLATE
         template.parent.mkdir(parents=True, exist_ok=True)
-        template.write_bytes((Path(__file__).parents[1] / workflow.TEMPLATE).read_bytes())
+        template.write_bytes(V1_TEMPLATE.read_bytes())
         self.git("init", "-q")
         self.git("add", ".")
         self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid", "commit", "-qm", "synthetic sources")
@@ -78,7 +81,7 @@ class TestWorkflow(unittest.TestCase):
         }
         protected.update(snapshots)
         control = "unprotected-checkout-control.txt"
-        tracked = {**protected, control: b"End of line control\n"}
+        tracked = {**protected, control: b"End of line control\n", workflow.TEMPLATE: V1_TEMPLATE.read_bytes()}
 
         for autocrlf, ending in (("false", b"\n"), ("true", b"\r\n")):
             with self.subTest(autocrlf=autocrlf), tempfile.TemporaryDirectory() as temp:

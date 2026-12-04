@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "kind": "lcl-workflow-packet",
   "record_state": "DRAFT",
   "template_notice": "Optional administrative aid. Generate with tools/lcl_workflow.py packet-new at a verified commit. Fill the complete S06 packet and source-backed judgment; lint never authorizes work. No historical contract is migrated.",
@@ -91,35 +91,33 @@
       "per_attempt": null,
       "aggregate": null,
       "not_applicable_reason": ""
+    },
+    "read_bytes": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "write_bytes": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "scratch_bytes": {
+      "aggregation": "max",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
     }
   },
   "budget_allocations": {
-    "preparation": {},
     "science": {},
-    "review_audit_publication": {},
-    "repair-1": {},
-    "repair-2": {},
-    "repair-3": {},
-    "invalidation_rerun": {}
+    "invalidation-rerun-1": {},
+    "invalidation-rerun-2": {},
+    "invalidation-rerun-3": {}
   },
-  "repair_reviews": {
-    "repair-1": {
-      "defect_only": true,
-      "independent_review_required": true,
-      "review_plan": ""
-    },
-    "repair-2": {
-      "defect_only": true,
-      "independent_review_required": true,
-      "review_plan": ""
-    },
-    "repair-3": {
-      "defect_only": true,
-      "independent_review_required": true,
-      "review_plan": ""
-    }
-  },
-  "invalidation_science_rerun_ceiling": 1,
+  "invalidation_science_rerun_ceiling": 3,
   "campaign": {
     "max_stages": null,
     "max_depth": null,
@@ -132,10 +130,33 @@
         "transition_predicate": "",
         "review_and_director_dependencies": "",
         "bridge_gap_exit": "",
-        "limits": ""
+        "limits": "",
+        "questions": {}
       }
     ],
     "terminal_conditions": "",
     "reassessment_triggers": ""
+  },
+  "reduced_rerun_authority": "",
+  "support_plan": {
+    "estimated_work": "",
+    "scope_and_permissions": "",
+    "controls_and_evidence": "",
+    "per_job": {
+      "workers": null,
+      "cpu_ms": null,
+      "wall_ms": null,
+      "memory_bytes": null,
+      "output_bytes": null,
+      "read_bytes": null,
+      "write_bytes": null,
+      "scratch_bytes": null
+    }
+  },
+  "safety_limits": {
+    "workers": null,
+    "memory_bytes": null,
+    "scratch_bytes": null,
+    "minimum_free_bytes": null
   }
 }

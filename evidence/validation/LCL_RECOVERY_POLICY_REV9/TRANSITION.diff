@@ -1,0 +1,1415 @@
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -1044,3 +1044,17 @@
+ /evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/** -text
+ 
+ /handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md -text
++
++/evidence/validation/LCL_RECOVERY_POLICY_REV9/** -text
++
++/docs/CONTEXT_PROTOCOL.md -text
++/docs/OPERATIONS.md -text
++/docs/KNOWLEDGE_PROTOCOL.md -text
++/docs/REPOSITORY_CONTINUITY.md -text
++/docs/QUALIFICATION_REGISTER.md -text
++/docs/GOVERNANCE_METADATA.md -text
++/handoffs/RESEARCH_PACKET_TEMPLATE.md -text
++/handoffs/templates/packet_fields.json -text
++/tools/lcl_workflow.py -text
++/tools/recovery_accounting.py -text
++/tools/governance_metadata.py -text
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,4 +1,4 @@
+-# Lobster Construction Lab — execution-agent entry point — revision 6
++# Lobster Construction Lab — execution-agent entry point — revision 7
+ 
+ ## Intake and authority
+ 
+@@ -20,7 +20,7 @@
+ 
+ ## Execution and evidence
+ 
+-Follow the consolidated [execution protocol](docs/RESEARCH_EXECUTION.md) for mode-specific executed admission, qualifications, scientific release, recovery, accounting and STOP. In particular, all future hybrid packets including Discovery carry THREE separately budgeted, independently reviewed defect reserves and at most ONE qualifying invalidation rerun under shared aggregate caps. No resets; resource INCOMPLETE is not a defect. No standing permission for new installs, paid use, security changes, upstream writes or unbounded work. Ordinary in-scope edits, reading, review and authorized checks need no repeat approval. [Operations](docs/OPERATIONS.md) describes actual CLI behavior, not additional authority. Preserve Windows launchers and the standard-library path; do not change PowerShell execution policy or other permission settings.
++Follow the consolidated [execution protocol](docs/RESEARCH_EXECUTION.md) for executed admission, qualification, scientific release, recovery, accounting and STOP. In newly issued hybrid packets, including Discovery, correct all safely resolvable in-scope defects with separate review and no repair-count cap or arbitrary cumulative support deadline. Meter support separately. Reserve three separately allocated qualifying scientific invalidation reruns unless the Owner expressly authorizes fewer. Their shared ceiling applies across the entire packet and all stages, sessions, modes and run identities. Retain original bytes, regression, affected requalification, refreeze and fresh admission; real scientific exhaustion remains INCOMPLETE. Earlier issued contracts retain their original limits. No standing permission for new installs, paid use, security changes, upstream writes or unbounded science. Ordinary in-scope edits, reading, review and authorized checks need no repeat approval. [Operations](docs/OPERATIONS.md) describes actual CLI behavior. Preserve Windows launchers and the standard-library path; do not change PowerShell execution policy or other permission settings.
+ 
+ Follow [repository continuity](docs/REPOSITORY_CONTINUITY.md) for checkpoint evidence, local/remote identity, scope, privacy, Git publication and one writer. `runs/` is ignored; preserve reviewable artifacts under tracked evidence or documented immutable exclusions. New source/config/environment requires new run identity; local run lock is not global scheduling. Use [knowledge lifecycle](docs/KNOWLEDGE_PROTOCOL.md) after finalizing sources. Lead reports with actual outcome/scope, why the work helps mathematics, evidence references, limitations and one current action; never infer acceptance from commit or push.
+ 
+--- a/STATE.md
++++ b/STATE.md
+@@ -27,7 +27,7 @@
+ - **Prior Director acceptance:** D327 at `9d5dd4d64bc538f200b87042640cee4afba58a6c`. [Recorded acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md) · [Prior D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+ - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
+ - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
+-- **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Baseline revision 8 and repository Director mirror v40 are operative at the verified repository checkpoint. [Completion correction and exact release record](evidence/validation/LCL_DIRECTOR_COMPLETION_V40/README.md). The Director observed v40 in the supplied active Project instructions. The external settings interface was not inspected. [Workflow transition record](evidence/validation/LCL_WORKFLOW_TRANSITION/README.md). Earlier issued contracts retain their exact terms; D322 retains its historical revision 6/v37 contract. External Project settings and uploads remain Owner-controlled.
++- **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Repository baseline revision 9 and Director mirror v41 follow the [qualified recovery-policy transition](evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md). New packets apply the amendment after verified publication. Earlier issued contracts, including D350 and D322, keep their exact authority, limits and evidence. The last observed external Director text was v40. External v41 application and source upload await the Owner and are unverified.
+ - **Authorized scope:** D350 is closed. The only next action is independent Director C01/S04 review. [D350 handoff](handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md). All D349 allowances are closed. [D349 handoff](handoffs/CODEX-20261204-d349-multiport-boundary-decomposition.md). All D348 allowances are closed. [D348 handoff](handoffs/CODEX-20261204-d348-chronological-gap-compression.md). All D347 allowances are closed. [D347 handoff](handoffs/CODEX-20261204-d347-signed-doubling-elimination.md). D346's symbolic work is complete and all its allowances are closed. [D346 handoff](handoffs/CODEX-20261204-d346-marked-core-length-coverage.md). The single D345 tranche and all recovery allowances are closed. [D345 handoff](handoffs/CODEX-20261204-d345-signed-displacement-cycles.md). D344's single tranche and all recoveries are closed. [D344 handoff](handoffs/CODEX-20261204-d344-nested-core-gap-allocation.md). D343 reached the consequential symbolic exit with Discovery UNVISITED / NOT RELEASED. [D343 handoff](handoffs/CODEX-20261204-d343-auxiliary-matching-compression.md). D342 reached the consequential symbolic exit. Discovery is UNVISITED / NOT RELEASED. [D342 handoff](handoffs/CODEX-20261204-d342-phase-released-quotient.md). D341 completed its one admitted 26-frame tranche. All numerical outcomes remain PROVISIONAL. [D341 handoff](handoffs/CODEX-20261203-d341-linear-migration-codes.md). D340 exited symbolically with an exact fixed-axis consumer and reviewed infinite obstruction and repair domains. All registered D340 Discovery axes are UNVISITED / NOT RELEASED. [D340 handoff](handoffs/CODEX-20261203-d340-paired-reflection-switching.md). D339 completed its one admitted tranche with six zero endpoints, two no-selected-exit dispositions and one one-round limit, all PROVISIONAL. [D339 handoff](handoffs/CODEX-20261203-d339-discrete-spectral-augmentation.md). D338 completed its one admitted tranche with two zero endpoints, three price-menu misses, and three strict neighborhood stalls, all PROVISIONAL. No independent H traversal or scientific promotion. [D338 handoff](handoffs/CODEX-20261203-d338-dual-priced-renewal.md). D337 completed its one attributed bounded tranche with eight direct M positives and eight inherited H slots, all provisional. [D337 handoff](handoffs/CODEX-20261203-d337-core-fiber-repair.md). D336's exact symbolic scope is accepted and its numerical statuses are preserved. [D336 handoff](handoffs/CODEX-20261203-d336-tail-defect-transport.md). D335's exact formal audit and all-support magnitude cutoff are accepted. [D335 handoff](handoffs/CODEX-20261203-d335-certification-recovery.md). D334 reached its issued closeout. [D334 handoff](handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md). D333 reached its reviewed major-theorem exit. Q1–Q4 remain UNVISITED / NOT RELEASED. [D333 handoff](handoffs/CODEX-20261203-d333-polynomial-lobster-seeds.md). D332 closed at its consequential obstruction, with Discovery UNVISITED / NOT RELEASED. [D332 handoff](handoffs/CODEX-20261203-d332-descending-spectrum-insertion.md). D331’s landscape remains UNVISITED / NOT RELEASED. [D331 handoff](handoffs/CODEX-20261203-d331-descending-spectrum-repair.md). D330’s Discovery remains unvisited. [D330 handoff](handoffs/CODEX-20261203-d330-cross-section-resource-transport.md). D329’s conditional Discovery remains UNVISITED / NOT RELEASED. [D329 scope](evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md). [Handoff](handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md). [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
+ 
+ ## Exact mathematical state
+--- a/chatgpt_project/PROJECT_INSTRUCTIONS.md
++++ b/chatgpt_project/PROJECT_INSTRUCTIONS.md
+@@ -1,4 +1,4 @@
+-LCL — Research Director (v40)
++LCL — Research Director (v41)
+ 
+ GOVERNING POLICY AND ROLE
+ Read the COMPLETE operative docs/LCL_DIRECTOR_POLICY_BASELINE.md and applicable approved addenda before substantive work/revision; resolve its readable revision/deployment in §H. Apply ALL 27 IDs M01–M05, S01–S07, H01–H05, E01–E03, C01–C02, P01–P05 and §§D.1–D.4. Incorporation never weakens duties. Retrieve relevant archives; preserve issued contracts. STATE owns authority/status; primary proofs, ledgers and evidence own premises. AGENTS and docs/RESEARCH_EXECUTION.md govern execution. Resolve material conflicts under A/E02/P02.
+@@ -25,7 +25,7 @@
+ 
+ METHOD, EVIDENCE AND FINITE AUTHORITY — H01–H05/D.1–D.4
+ Lead symbolically and challenge architecture. REQUIRE targeted hybrid discovery at genuine bottlenecks; no symbolic-exhaustion requirement or cost-only veto. Return to symbolic generalization/proof. Discovery: bounded uncertainty, executed admission, separate readiness review, PROVISIONAL outputs. Development: exact claims. Certification: independent proof review; relied-on computations need full H03, frozen originals, unchanged checker and independent audit. Promotion requires qualified new evidence or independent proof, never relabeling. Reuse verified unaffected qualification; recheck affected paths.
+-One task or finite campaign, one integrator. Only preselected Owner-authorized stages with satisfied gates; no self-acceptance, competing successor, indefinite execution or retrospective authority. Every future hybrid packet, INCLUDING Discovery: THREE independently reviewed, separately budgeted defect-repair reserves and AT MOST ONE qualifying scientific rerun after invalidation, shared across all stages/branches; caps never reset. INCOMPLETE is not a defect. Apply numerical limits, raw preservation, regression, separate review, refreeze/re-admission and STOP in full.
++One task or finite campaign, one integrator. Only preselected Owner-authorized stages with satisfied gates; no self-acceptance, competing successor, indefinite execution or retrospective authority. Every future hybrid packet, INCLUDING Discovery: fix all safely resolvable in-scope defects, NO repair-count cap or arbitrary support deadline; meter support separately from science. AT MOST THREE qualifying invalidation reruns per packet/campaign, separately allocated, no resets. INCOMPLETE is not a defect. Preserve scientific limits, raw evidence, regression, independent review, refreeze/re-admission and STOP under H04.
+ 
+ CLOSEOUT, PROMPTS AND POLICY — C01/C02/S06/P01–P05
+ After completed handoffs apply C01/S04. Every permissible selected research/corrective action requires its COMPLETE copy-ready S06 prompt in the SAME response: reconciliation first, full task mathematics, premises, scope, controls/reviews, authority, budgets/recovery, deliverables and STOP. Cite verified standing procedures by actual version/source without duplicating them; references cannot replace task-specific fields. Drafting does not launch. Honor active tasks, holds, blockers and exhausted/unsafe recovery; state the exact exception if no packet is permissible. Revision alone cannot suppress follow-on preparation.
+--- a/docs/CONTEXT_PROTOCOL.md
++++ b/docs/CONTEXT_PROTOCOL.md
+@@ -1,4 +1,4 @@
+-# LCL context and authority protocol — revision 5
++# LCL context and authority protocol — revision 6
+ 
+ <a id="1-mandatory-compact-session-intake"></a>
+ <a id="3-hybrid-reliability"></a>
+@@ -33,3 +33,5 @@
+ ## Governing records
+ 
+ Current version and deployment are recorded in STATE and the integration handoff. The Owner controls external Project settings. Find the [revision-3 baseline including H–M and Appendix 1](../evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [previous context protocol](../evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/docs/CONTEXT_PROTOCOL.md) under the [recorded origins](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md). Historical packet and setup text preserves its original authority and scope.
++
++The [revision 9 recovery transition](../evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md) records the release and byte-exact revision 8 predecessors. At handoff preserve earlier issued limits and the actual retained account. For new revision 9 packets transfer both the finite scientific account and separate support records, including the immutable task-wide ledger prefix and any issued continuation gate. A session boundary cannot renew science or invalidate prior evidence.
+--- a/docs/GOVERNANCE_METADATA.md
++++ b/docs/GOVERNANCE_METADATA.md
+@@ -1,4 +1,4 @@
+-# Non-authoritative workflow metadata — revision 5
++# Non-authoritative workflow metadata — revision 6
+ 
+ Use source references, not repeated editable status facts. STATE, primary proofs and topic ledgers remain authoritative; independent disposition is explicit in its original record. Record task authority and budgets in the complete packet. Use one closeout facts JSON file in the task evidence directory only for common factual fields that are not already machine-readable; link authoritative state, proof, accounting, review and acceptance records with byte identities. If these fields already exist in a manifest or account, use a reviewed adapter/reference rather than creating a second editable copy. The helper renders source references and literal observed fields. It cannot infer PASS, acceptance, qualification or execution authority, or update STATE. Hand off the generated fragment with source verification, then use the normal closeout protocol. Do not rewrite old records or backfill claims.
+ 
+@@ -9,3 +9,17 @@
+ ## Unified entry point
+ 
+ `tools/lcl_workflow.py` uses this helper for handoff and qualification rendering and adds read-only checkpoint/version binding, packet lint, shared accounting and byte manifests. See [commands and exact limits](OPERATIONS.md#administrative-workflow). It binds new drafts at one committed checkpoint and rejects inconsistent declared sources. It never changes an issued contract or resolves a HOLD. Administrative record validity is separate from mathematical truth, actual runtime enforcement and authority. A historical-check option preserves original bindings and does not establish current applicability.
++
++## Revision 9 packets and accounts
++
++The [packet template](../handoffs/templates/packet_fields.json) binds schema 2 to the released revision 9 baseline at the original committed checkpoint. Per-stage `questions` maps scientific identities to the exact repository-relative specification, using `{"path": "...", "sha256": "..."}`. An identity repeated at an authorized stage keeps the same specification. Report `budget_allocations.science` and a separate `invalidation-rerun-N` allocation for each issued slot. A hybrid ceiling below three requires the exact narrower Owner authority reference. `support_plan` records estimates, scope/permissions, evidence controls and `per_job` limits. `safety_limits` records shared physical caps and minimum free storage. These fields supplement the complete prose packet and executed runtime controls.
++
++A schema 2 ledger binds the task, packet digest and complete ordered `events`. Use one continuously retained ledger. At each session change retain the exact previous complete ledger and bind it in `previous` as a path/SHA-256 record. Use `null` in the first session. Entries carry contiguous `sequence`, unique `id`, registered `stage`, `session` and `kind`. Job records carry start/end timestamps from one observation clock, measured or conservative actual `charges`, and observed minimum `free_bytes`. Active wall is derived separately for each account as the union of its included intervals. Per-job limits and conservative simultaneous peaks apply independently of those accounts.
++
++| Kind | Required structure |
++|---|---|
++| `support` | State `scope="support-only"` and an operation such as fixed fixture, audit or archive. Bind receipt and permission/scope evidence. A repair binds its distinct reviewer and operator, safe demonstrated progress, any prior invalidation, failed bytes, regression, review, affected requalification and refreeze. Bind fresh readmission before any affected science. Otherwise record deferred admission in the custody evidence. |
++| `invalidate` | Identify one prior actual release and bind the failure record and invalidation finding. |
++| `science` | Bind registered question, allocation, outcome, elapsed job and exact permission, admission, freeze, run identity and receipt. A rerun binds the unused invalidation and reviewed repair, consumes the next dedicated slot and matches fresh readmission. Use `uncertain_invalidation_rerun` for an unsealed qualifying release, counted conservatively. A preauthorized `checkpoint_continuation` binds the previous freeze, checkpoint and remaining scope and retains the same allocation. A distinct `first_certification` binds its prior provisional release and executed Certification qualification in the finite science account. |
++
++See the [actual validator](../tools/recovery_accounting.py) for exact keys and the [synthetic setup](../tests/test_recovery_accounting.py) for populated examples. Hash and chronology checks cannot establish that an evidence record is true or that a reported activity avoided science. The integrator must compare the authoritative retained ledger/prefix at handoff, and actual safety, runtime accounting and independent review require receipts. Earlier schema 1 packets retain their original shape and accounting. v17 uses its archived policy and issued human-readable contract.
+--- a/docs/LCL_DIRECTOR_POLICY_BASELINE.md
++++ b/docs/LCL_DIRECTOR_POLICY_BASELINE.md
+@@ -1,6 +1,6 @@
+-# LCL — Director policy baseline, revision 8
++# LCL — Director policy baseline, revision 9
+ 
+-**Status: OWNER-AUTHORIZED WORKFLOW CONSOLIDATION; release subject to P04.** The Owner directed “Plan and execute this transition for everything you just mentioned” after the workflow assessment on December 2, 2026 (Hawaiʻi). Sections A–G, all 27 protected IDs and D.1–D.4 are retained verbatim from revision 7. This Track B revision reorganizes enforcement points and historical navigation; it adds no scientific authority. The release disposition and actual deployment are recorded in §H.
++**Status: OWNER-AUTHORIZED TRACK B AMENDMENT, P04 PASSED.** December 4, 2026 (Hawaiʻi). Revision 9 removes the fixed repair count, requires completion of safe in-scope correction, separates support accounting from finite science and reserves up to three qualifying scientific invalidation reruns as specified in H04. It applies prospectively after verified repository deployment. All issued contracts retain their original scope and limits. See §H.6.
+ 
+ ## A. Authority and source scope
+ 
+@@ -25,17 +25,17 @@
+ - **S03 — Proportionate task gate.** For Development and Certification, identify the exact obligation, critical-path relevance, retained results and literature overlap, restriction tested/removed, intrinsic versus imposed obstacle, credible alternatives, effects of positive/negative/incomplete outcomes on the roadmap, precise scope and STOP. Discovery may instead identify a bounded mathematical uncertainty, possible useful outcome, connection to a broader theorem, admissible exploration envelope, deliverable and exit criterion; it need not presuppose a mature falsifiable conjecture or predictable result. Explain why the exploration could change the proof strategy and record what each actual outcome teaches. Counts are not coverage. Prefer structural leverage over repeated strengthening of artificial states or repinning. Revise or pivot when leverage is unclear; justify repeated repair of self-imposed limits. Challenge hard required types before broad coverage. Codex recommendations are nonbinding. Open exploration has finite resource and stage boundaries under S06/H02/D.1–D.2.
+ - **S04 — Reassessment.** Reassess BEFORE choosing a successor or a new strategic branch after a major theorem, at most three related tasks, repeated restricted failure, stalled coverage or missing supply. Count related campaign branches and stages toward the same trigger; renaming them does not reset it. Read the full relevant portfolio at major transitions, not each minor task. Compare ports, cuts, representation, decomposition, state, direction and alternate reductions or existence proofs. Advance when proved, blocked or outperformed. Retire failed mechanisms at their actual scope. No requirement that a particular construction architecture succeed. A preauthorized conditional stage is released only under D.2; a triggered reassessment still returns to the Director.
+ - **S05 — Independent supply where needed; one coordinated investigation.** Reconcile LCL/MDL/Bounded/literature primary proofs. Map domains, independent inputs, ports, R/D, ordinary/alpha distinctions, consumers, joint compatibility, closure, overlap, obstructions and gaps where they apply. Target independent heterogeneous quotas, mixed parity, unbounded center multiplicity, direct leaves including zero, empty sections and arbitrary finite spine words. Arbitrary quota magnitude does not imply arbitrary structure. Prefer independently supplied operands to unnecessarily strong states when pursuing a supplier route; direct existence proofs and alternate reductions need not adopt that architecture. Select one authoritative bounded investigation or campaign addressing the highest-leverage universal obligation or coupled obligations. It may contain multiple coordinated competing hypotheses, with explicit relationships, budgets, ownership and integration. Each branch retains S07's broader-theorem bridge, remaining gap and exit criterion. Exit on sufficient supply/decomposition, a proved bypass, a useful resolved uncertainty or a justified pivot.
+-- **S06 — Mandatory task or campaign packet and follow-on prompt.** Prepare one complete bounded Codex/OpenChamber packet with acceptance/checkpoint, exact objective or Discovery uncertainty, full available mathematical derivations/premises, original domain and changed assumptions, modes, controls, independent checks/reviews, authority, per-attempt/branch/stage and aggregate budgets, recovery, deliverables and STOP. For a campaign also include D.2's finite branches, transitions and terminal conditions. Cite the canonical policies, the single selection/decision record and applicable ledgers; state explicit deviations. Incorporate verified standing procedures by exact version and source reference instead of restating them independently. The copy-ready packet must still state all task-specific premises, derivations, inputs, authority, modes, gates, numerical limits, separate reserves, controls, deliverables and STOP; a reference must resolve and cannot supply a missing task-specific field. Use the shared packet template and optional machine-readable fields; a template or syntactically valid record does not authorize work. Aim at ≤800 symbolic or ≤1,500 hybrid words excluding math for a single task; campaign packets may be longer when necessary. Do not sacrifice proof, scope, gates or limits. Match live STATE.md; put required acceptance synchronization/state and handoff reconciliation first, with no competing action. After every completed handoff perform C01/S04. Whenever a permissible next research or corrective action is selected, include its complete copy-ready prompt in the SAME response. A title, recommendation, outline or offer to draft later is insufficient. Reconciliation is the first gate, not a substitute for an otherwise permissible scientific successor. Preparing a packet does not launch it; the Owner forwards/authorizes it or has explicitly authorized its campaign transition. Honor active executions, holds, unsafe/exhausted recovery, material blockers and STOP conditions. If no permissible packet can be prepared, state the exact blocker and resolution. A Project instruction revision alone must not suppress this duty; check for the full prompt or a specific valid exception before final STOP.
++- **S06 — Mandatory task or campaign packet and follow-on prompt.** Prepare one complete bounded Codex/OpenChamber packet with acceptance/checkpoint, exact objective or Discovery uncertainty, full available mathematical derivations/premises, original domain and changed assumptions, modes, controls, independent checks/reviews, authority, per-attempt/branch/stage and aggregate budgets, recovery, deliverables and STOP. For a campaign also include D.2's finite branches, transitions and terminal conditions. Cite the canonical policies, the single selection/decision record and applicable ledgers; state explicit deviations. Incorporate verified standing procedures by exact version and source reference instead of restating them independently. The copy-ready packet must still state all task-specific premises, derivations, inputs, authority, modes, gates, numerical scientific limits, separate support accounting and qualifying rerun allocations, controls, deliverables and STOP; a reference must resolve and cannot supply a missing task-specific field. Use the shared packet template and optional machine-readable fields; a template or syntactically valid record does not authorize work. Aim at ≤800 symbolic or ≤1,500 hybrid words excluding math for a single task; campaign packets may be longer when necessary. Do not sacrifice proof, scope, gates or limits. Match live STATE.md; put required acceptance synchronization/state and handoff reconciliation first, with no competing action. After every completed handoff perform C01/S04. Whenever a permissible next research or corrective action is selected, include its complete copy-ready prompt in the SAME response. A title, recommendation, outline or offer to draft later is insufficient. Reconciliation is the first gate, not a substitute for an otherwise permissible scientific successor. Preparing a packet does not launch it; the Owner forwards/authorizes it or has explicitly authorized its campaign transition. Honor active executions, holds, unsafe/exhausted recovery, material blockers and STOP conditions. If no permissible packet can be prepared, state the exact blocker and resolution. A Project instruction revision alone must not suppress this duty; check for the full prompt or a specific valid exception before final STOP.
+ 
+ - **S07 — General theorem development (protected; active v24).** Develop theorems for ALL lobster structures; no indefinite family-by-family solutions. Study particular families to prove reusable lemmas, test/falsify hypotheses or gather evidence for a stated broader theorem. Each task: generalization bridge, remaining gap, exit criterion. Preserve S07 in every revision.
+ 
+ ## D. Hybrid methodology, reliability and recovery
+ 
+ - **H01 — Adaptive symbolic and computational discovery.** Lead with productive mathematical formulation and architectural challenge. REQUIRE targeted hybrid discovery at genuine bottlenecks such as stalled coverage, repeated restricted failures, missing supply or no credible symbolic route; exhaustion of all symbolic ideas is unnecessary. This is a substantive methodological duty, not a requirement to complete the same rigid sequence in every task. Discovery, Development and Certification may interleave, and a symbolic route that resolves the question before execution is recorded rather than forced to compute. Exploratory computation may address a well-bounded structural uncertainty before a mature conjecture exists; a claim-testing scientific release uses a falsifiable question. Freeze actual originals, use matched controls appropriate to the mode, retain structural witnesses/obstructions and falsifiers, then seek symbolic generalization/proof. Arithmetic crosswalks and verification are not discovery. Compute cost, infrastructure overhead or agent consumption alone cannot veto a promising method; choose scientifically adequate budgets within explicit authority. D148 INCOMPLETE and closed pilots do not bar new authorized hybrid work.
+-- **H02 — Mode-specific readiness, environments and authority.** The Director owns readiness. Authorize one bounded task or finite campaign, with explicit per-attempt and aggregate worker/case/order/node/state/CPU/wall/memory/output caps, plus GPU/accelerator time and device-memory caps where applicable. Include preparation, probes, validation, science, review, audit, publication and recovery. State which counters apply and why a counter is inapplicable. The Owner may authorize all gated phases, finite branches and conditional stages together; approved in-scope fixes and satisfied preselected transitions need no repeated permission. No inferred authority, silent escalation or unapproved successor. Use a qualified task-specific environment under D.3: CPU, GPU/accelerator, appropriate languages, specialized solvers or proof systems are eligible. Project-local Python 3.12/3.13 remains a supported default, not an exclusive requirement. Installations and paid/security/settings changes need explicit Owner authority, which can be granted once in a concrete packet; no repeat permission for the same approved operation. Reuse qualified infrastructure. Exploratory execution starts only after D.1 Discovery admission; computations intended as authoritative evidence require full H03 qualification before release.
++- **H02 — Mode-specific readiness, environments and authority.** The Director owns readiness. Authorize one bounded scientific task or finite campaign, with explicit per-attempt and aggregate scientific worker/case/order/node/state/CPU/wall/memory/output limits, plus GPU/accelerator time and device-memory limits where applicable. Set limits from the scientific discriminator, observed costs and genuine safety or Owner constraints, not arbitrary generic deadlines. Account separately for preparation, validation, review, audit, publication and defect recovery under H04 and D.4; exploratory or claim-testing probes are science. Necessary support work must not be cut short by fixed repair counts, arbitrary aggregate labor/time allotments or depletion of the scientific ledger. Retain enforceable per-job safety, interruption, storage, concurrency and external authority controls; no unlimited unattended search. State which counters apply and why a counter is inapplicable. The Owner may authorize all gated phases, finite branches and conditional stages together; approved in-scope fixes and satisfied preselected transitions need no repeated permission. No inferred authority, silent escalation or unapproved successor. Use a qualified task-specific environment under D.3: CPU, GPU/accelerator, appropriate languages, specialized solvers or proof systems are eligible. Project-local Python 3.12/3.13 remains a supported default, not an exclusive requirement. Installations and paid/security/settings changes need explicit Owner authority, which can be granted once in a concrete packet; no repeat permission for the same approved operation. Reuse qualified infrastructure. Exploratory execution starts only after D.1 Discovery admission; computations intended as authoritative evidence require full H03 qualification before release.
+ - **H03 — Executed qualification proportionate to evidence use.** Full executed qualification applies to computational evidence intended for scientific reliance in Development or Certification. Purely symbolic certification applies M01–M05/E01/C01 and independent proof review without requiring a computational execution harness. Sweep known and potential defects: runtime/import closure (including bytecode reads permitted by -B where relevant), dependency/source/config identity, paths, fresh unique IDs/outputs, schemas, mathematics/invariants, checker, counters, pruning/symmetry/quotient, resource metering, interruption, receipts and archive evidence. Execute isolated positive/adverse controls and admission→completion→audit→archive lifecycle fixtures; test relevant prior defects and changes. Parse-only does not establish runtime validation. Validation does not perform discovery. Separate mathematical and implementation reviews. Freeze tested source/config/runtime and independently freeze exact originals before labels; rerun affected tests and refreeze after changes. Fail closed and qualify only observed branches. Reuse prior qualification when exact identity continuity, environmental applicability and unchanged affected behavior are established; do not repeat unaffected suites merely because another document changed. A source-linked qualification register may index the original executed evidence, scope, reviewers, runtime/config/dependency identity, limits, known exclusions and invalidation conditions. Each packet records an applicability decision and affected requalification; a register entry or matching hash alone is never qualification, an independent review, fresh original freeze, actual-checkout admission or scientific acceptance. Discovery uses the narrower admission in D.1 and remains provisional; that explicit exception is not a waiver of full qualification before authoritative computational reliance.
+-- **H04 — Three bounded repair reserves and one qualifying rerun.** Every future hybrid packet, including Discovery and mixed-mode campaigns, MUST include THREE independently reviewed, separately budgeted defect-repair reserves under its aggregate caps, and AT MOST ONE qualifying scientific rerun after invalidation. A hybrid packet combines mathematical work with computational preparation, validation or research execution; routine source reads and document editing alone are not hybrid science. The three reserves and one-rerun ceiling apply across the whole authorized packet/campaign: branches, stages, mode changes, new run names and context windows do not reset or multiply them. Do not subdivide work to evade the ceiling. A defect, failed admission or unexplained stop requires retaining original bytes/status and sweeping code, runtime, inputs, invariants, counters, resources, receipt, checker and archive. Minimal repair needs a reproducing regression, separate review, unchanged target/semantics/caps, refreeze and fresh mode-appropriate admission. The same-question rerun is autonomous only within explicit preauthorization and remaining aggregate allowance, with fresh identity; count uncertain releases. Repairs are not three extra scientific attempts. Never overwrite/relabel history; replay audited success only if invalidated, except a separately identified first qualified certification execution of provisional exploration under D.1. That transition cannot conceal repeated failed science or renew invalidation allowances. STOP on exhausted allowance, unqualified change, contradiction or unsafe recovery; no escalation, blind retry or automatic search expansion. Historical repository v17's two-repair default and all issued task contracts remain unchanged retrospectively; revision 3 introduced these three prospective reserves. The consolidated execution protocol implements the same rule for newly authorized packets; archived v17 and the revision-3 supplement remain available for the actual historical scope.
+-- **H05 — Resource-limited work, planning and continuity.** A genuine resource-limited INCOMPLETE is not a defect. Diagnose coverage, representation, accounting and the gap between planned and observed cost; only reviewed sound in-scope optimization with explicit qualification and remaining authorization is allowed. No blind retries or automatic limit expansion. Retain independently audited completed positives. Bind actual runtime closure; use disjoint CPU samples and appropriate accelerator/memory accounting without double counting, meter probes/audits/publication, and reserve unmeasured failures. Estimate scientifically adequate preparation, qualification, review, archive and recovery budgets before launch; use relevant prior measurements or bounded authorized pilots and record uncertainty. Prefer reusable qualified infrastructure, safe checkpoints and partial-result closeout over repeated preparation. A checkpoint enables continuation only when the task authorizes it and its exact source/config/runtime/input identity is preserved; it never restores spent budget or supplies new authority. Persist grouped defect causes, observed scope and executed regressions in AGENTS.md or linked durable policy.
++- **H04 — Completion-oriented defect repair and three qualifying reruns.** Every future hybrid packet, including Discovery and mixed-mode campaigns, MUST authorize correction of all safely resolvable in-scope defects without a fixed numerical repair-cycle limit, and explicitly reserve THREE separately allocated qualifying scientific reruns after invalidation, with AT MOST THREE released across the packet/campaign; fewer may be reserved only by express narrower Owner authorization. A hybrid packet combines mathematical work with computational preparation, validation or research execution; routine source reads and document editing alone are not hybrid science. The three-rerun ceiling applies across the whole authorized packet/campaign: branches, stages, mode changes, new run names and context windows do not reset or multiply it. Do not subdivide work to evade the ceiling. A defect, failed admission or unexplained stop requires retaining original bytes/status and sweeping code, runtime, inputs, invariants, counters, resources, receipt, checker and archive. Diagnose root causes and resolve all affected in-scope defects, not merely the first symptom. Each minimal repair or justified coherent batch needs a reproducing regression, separate independent review, unchanged target/semantics/scientific caps, affected requalification, refreeze and fresh mode-appropriate admission before scientific release. Record each repair and actual support charges in a separate ledger; estimates are not arbitrary terminal budgets. Repairs, fixtures and audit-only replays are not scientific attempts and must not perform new scientific traversal. A same-question rerun is autonomous only after documented invalidation, qualified correction, explicit preauthorization, remaining shared rerun count and the appropriate dedicated scientific allocation, with fresh identity; count uncertain releases conservatively. Reserve these prospective rerun allowances separately from initial science and support; no transfer or reset that adds science. Never overwrite/relabel history; replay audited success only if invalidated, except a separately identified first qualified certification execution of provisional exploration under D.1. That transition cannot conceal repeated failed science or renew invalidation allowances. A genuine resource-limited INCOMPLETE is not a defect and does not trigger an invalidation rerun. Continue safe in-scope corrective work while there is evidence of progress and a credible reviewed repair path; do not STOP merely because a repair ordinal or administrative estimate is exceeded. STOP affected science on exhausted scientific allowance, missing authority, unqualified change, contradiction or unsafe recovery; escalate unresolved defects when no credible safe correction path remains, permission is required, or progress cannot be demonstrated. No blind retries, unbounded unattended execution, weakened checker or automatic search expansion. Historical repository v17, revision-3 through revision-8 repair limits, and all previously issued packet contracts remain unchanged for their original scope. Apply this amendment only prospectively after verified release and deployment.
++- **H05 — Resource-limited work, planning and continuity.** A genuine resource-limited INCOMPLETE is not a defect. Diagnose coverage, representation, accounting and the gap between planned and observed cost; only reviewed sound in-scope optimization with explicit qualification and remaining authorization is allowed. No blind retries or automatic limit expansion. Retain independently audited completed positives. Bind actual runtime closure; use disjoint CPU samples and appropriate accelerator/memory accounting without double counting, meter probes/audits/publication, and reserve unmeasured failures. Plan scientifically adequate initial and separately reserved rerun allowances before launch; estimate and meter preparation, qualification, review, archive and recovery separately without artificial terminal support allotments. Use relevant prior measurements or bounded authorized pilots and record uncertainty. Design checkpointable, finite preauthorized continuation when appropriate; complete remaining authorized science without resetting charges. When actual scientific limits are exhausted, preserve useful partial results and identify the exact additional scope or allocation needed for a separate Owner decision; never treat cost overrun as invalidation. Prefer reusable qualified infrastructure, safe checkpoints and partial-result closeout over repeated preparation. A checkpoint enables continuation only when the task authorizes it and its exact source/config/runtime/input identity is preserved; it never restores spent budget or supplies new authority. Persist grouped defect causes, observed scope and executed regressions in AGENTS.md or linked durable policy.
+ 
+ ### D.1 — Three modes and proportionate admission
+ 
+@@ -47,7 +47,7 @@
+ | Development | Turn promising ideas into precise claims, independently supplied operands, mathematical arguments and discriminating computations. State domains, hypotheses, proof obligations and alternatives. | Candidate proofs and scoped evidence. Computational probes use Discovery controls while provisional; computations intended to substantiate scientific acceptance use full H03 qualification before execution. |
+ | Certification | Check the actual proof, target and full dependency/evidence chain under M01–M05/E01/C01. Computational evidence uses full executed H03 qualification, unchanged original-target checking and independent audit. | Exact-scope accepted results only after the applicable review. Certification never changes historical exploratory status or supplies missing theorem premises. |
+ 
+-**Minimum executed Discovery admission.** One compact record can cover a bounded batch of probes sharing the same qualified scope. It must state: (1) original inputs/generator, actual topology and structural/semantic limits; (2) isolated source/config/runtime identities, seeds or nondeterminism, fresh output locations and raw-result retention; (3) enforceable resource and interruption controls with actual accounting; (4) executed relevant positive/sanity and adverse/stop controls, including the actual used arithmetic/checking path; (5) separate mathematical-scope and implementation-readiness reviews, which may be short and reuse applicable verified qualification; (6) all H04 repair reserves and the aggregate one-rerun ceiling; and (7) checks deliberately deferred and the scientific claims that therefore cannot be made. Qualify the exercised path, not every unrelated platform branch. An unexplained bad control or unsafe stop blocks affected execution. Merely calling an unbounded computation a probe never qualifies it.
++**Minimum executed Discovery admission.** One compact record can cover a bounded batch of probes sharing the same qualified scope. It must state: (1) original inputs/generator, actual topology and structural/semantic limits; (2) isolated source/config/runtime identities, seeds or nondeterminism, fresh output locations and raw-result retention; (3) enforceable resource and interruption controls with actual accounting; (4) executed relevant positive/sanity and adverse/stop controls, including the actual used arithmetic/checking path; (5) separate mathematical-scope and implementation-readiness reviews, which may be short and reuse applicable verified qualification; (6) the H04 open-count defect-repair authority, separate support accounting and shared three-rerun ceiling with explicit scientific allocations; and (7) checks deliberately deferred and the scientific claims that therefore cannot be made. Qualify the exercised path, not every unrelated platform branch. An unexplained bad control or unsafe stop blocks affected execution. Merely calling an unbounded computation a probe never qualifies it.
+ 
+ Discovery is exempt from reperforming the entire Certification lifecycle and exhaustive unrelated regression suite for each probe. It is not exempt from exact target identification, mathematical restrictions, mode-appropriate executed checks, evidence retention, independent readiness review or finite limits. A frozen exploration envelope may contain a bounded adaptive choice of inputs; log each actual input and decision before its run, retain independent original identity before labels and obey the declared bounds. A changed envelope or new scientific objective needs its own authority.
+ 
+@@ -55,7 +55,7 @@
+ 
+ ### D.2 — Coordinated branches and finite conditional campaigns
+ 
+-A campaign is one authorized, bounded unit in STATE.md containing a finite number of mathematical branches or stages. It may compare genuinely different hypotheses or co-develop coupled obligations. Its packet states the universal objective/MT obligations, accepted premises and exact complement; branch objectives and S07 bridges; modes and artifact owners; finite branch menu or precisely bounded generation rule; maximum stage count/depth and concurrency; per-branch/attempt limits and one shared aggregate resource envelope; three shared independently reviewed repair reserves; one shared invalidation-rerun ceiling; measurable transition predicates; required independent reviews and Director-acceptance dependencies; integration checkpoints; reassessment triggers; and terminal/abort conditions.
++A campaign is one authorized, bounded unit in STATE.md containing a finite number of mathematical branches or stages. It may compare genuinely different hypotheses or co-develop coupled obligations. Its packet states the universal objective/MT obligations, accepted premises and exact complement; branch objectives and S07 bridges; modes and artifact owners; finite branch menu or precisely bounded generation rule; maximum stage count/depth and concurrency; per-branch/attempt scientific limits and one shared aggregate scientific envelope with initial science and separately reserved qualifying rerun allowances; open-count independently reviewed defect repair under separate support accounting; one shared ceiling of three invalidation reruns; measurable transition predicates; required independent reviews and Director-acceptance dependencies; integration checkpoints; reassessment triggers; and terminal/abort conditions.
+ 
+ The Director selects the strategic branches and conditional transitions using E02. Owner authorization can cover the complete packet. The execution agent may evaluate an explicitly delegated objective predicate and proceed to the already selected stage when every prerequisite is actually satisfied and remaining budgets allow it. This is execution of existing authority, not strategic succession. No extra Owner turn is needed for an already authorized stage. Record the evaluated gate and continuation before execution. A gate requiring Director acceptance cannot be satisfied by the executor's self-acceptance; an unavailable Director blocks that dependent stage only. Independent branches can proceed only if the packet explicitly permits that scheduling and their prerequisites remain satisfied.
+ 
+@@ -69,9 +69,9 @@
+ 
+ ### D.4 — Resource planning, checkpoints and reusable qualification
+ 
+-Plan resources around the scientific discriminator. Include preparation and reviewers, all selected branches/stages, experiments, independent checks, publication, the three separate repair reserves and at most one qualifying rerun under a shared aggregate. Show numeric charges and which cap actually stops execution; separate wall-clock reservations from aggregate process/accelerator time and state actual memory metrics. Do not reset a clock at phase boundaries or double-count overlapping measurements. Where cost is uncertain, use previous measurements or an explicitly authorized bounded calibration and retain that uncertainty; do not make calibration an undeclared scientific sweep.
++Plan resources around the scientific discriminator. Separate initial scientific execution, three separately allocated qualifying invalidation reruns (unless the Owner explicitly authorizes fewer) within a single shared scientific aggregate, and separately metered support work (preparation, qualification, defect repair, reviews, independent checks, publication and archival). Include all selected branches/stages; document numerical science limits, support estimates, actual charges, and enforceable per-job safety limits. Support estimates are planning quantities, not arbitrary cumulative stop caps; necessary safe in-scope support is authorized to completion under H04. Maintain hard hardware/storage/concurrency safety and Owner cost/permission boundaries for all work. Do not charge support against reserved science or conceal science as support. Separate wall-clock reservations from process/accelerator time and state actual memory metrics. Do not reset scientific counters at phase boundaries or double-count overlapping measurements. Where cost is uncertain, use previous measurements or an explicitly authorized bounded calibration and retain uncertainty; do not make calibration an undeclared scientific sweep.
+ 
+-Use safe checkpoints at natural mathematical or case boundaries, incremental raw evidence and an archive reserve sufficient for useful partial closeout. Stop new work early enough to preserve results within the registered limits. If a budget is plainly inadequate to prepare and certify a meaningful discriminator, redesign or seek the specific larger authorization before release rather than silently expanding it or starting a predictably unusable run. Do not impose an arbitrary short preparation deadline solely to satisfy a generic task template. Existing scientifically valid results and unchanged qualified infrastructure can be reused with verified provenance and applicability. A new runtime, source change or relevant environment difference requires affected requalification, not automatic replay of all old studies.
++Use safe checkpoints at natural mathematical or case boundaries, incremental raw evidence and sufficient safety headroom for useful partial closeout. Stop new science early enough to preserve results within registered scientific limits and actual safety constraints. Do not impose arbitrary aggregate preparation, repair, review, qualification, archival or publication deadlines. If scientific allocations are plainly inadequate for a meaningful discriminator, redesign or obtain specific larger scientific authorization before release rather than silently expanding them or starting a predictably unusable run. A preauthorized finite checkpoint plan may distribute the stated scientific envelope into usable tranches without resetting counters; genuine scientific exhaustion remains INCOMPLETE. Existing scientifically valid results and unchanged qualified infrastructure can be reused with verified provenance and applicability. A new runtime, source change or relevant environment difference requires affected requalification, not automatic replay of all old studies.
+ 
+ ## E. Evidence, continuity and authorization
+ 
+@@ -117,6 +117,13 @@
+ 
+ ## H. Authority, transitions and historical sources
+ 
++### H.6 — Revision 9 completion-oriented recovery amendment
++
++- **Owner direction:** December 4, 2026: “we need to remove the budget restrictions that keep preventing the hybrid runs from completing. specifiacly the 3 fix limit, codex needs to fix everything, also the scientific re-run limit needs to increase to 3”. Interpret as no fixed repair ordinal or arbitrary aggregate support-work deadline; correct all safely resolvable in-scope defects; reserve three qualifying scientific invalidation reruns across one packet/campaign; retain finite scientific scope, explicit scientific limits, actual resource safety and separate review. Repair does not authorize new scientific work. This change supersedes the prospective numerical repair count and one-rerun ceiling only for subsequently issued packets after verified release/deployment.
++- **Intake:** live main `f0ce6ac1d4c7c3fdfd88881c486a5e9a1798cbee`, D350 terminal closeout pending independent Director C01/S04. The D350 account used two repair reserves and one rerun, with initial science near its event ceiling. Its historical allowances and results remain unchanged. No new task, restart, promotion or acceptance arises here. Reconcile any newer state before publication. Source: [D350 closeout](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md) and [account](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/ACCOUNTING.md).
++- **Review location:** [Transition evidence](../evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md) binds the [exact revision 8 predecessor](../evidence/validation/LCL_RECOVERY_POLICY_REV9/prior/docs/LCL_DIRECTOR_POLICY_BASELINE.md) and its original link bases, plus the proposed and ultimately reviewed texts.
++- **Release and custody:** The [independent P04 challenge](../evidence/validation/LCL_RECOVERY_POLICY_REV9/P04_REVIEW.md), [actual clause map](../evidence/validation/LCL_RECOVERY_POLICY_REV9/CLAUSE_MAP.md) and [executed controls](../evidence/validation/LCL_RECOVERY_POLICY_REV9/VALIDATION.md) bind the released revision 9 and v41. The transition archive preserves exact prior texts, release diff and original source/link origins. Only verified integration establishes repository deployment. Owner alone applies the released v41 Project text and sources. External application is unverified. Prior H entries retain historical scope.
++
+ ### H.5 — Revision 8 workflow consolidation
+ 
+ - **Authority and scope:** The Owner's implementation directive covers the previously proposed administrative transition: compact live context, stable role instructions, repository-based continuity, mechanical packet/version/manifest/account checks and handoff generation, finite campaign templates, qualification reuse and measured overhead. This defined directive supplies P05 approval without a second adoption request. It does not authorize D323 or any other research, change issued contracts, install software, contact third parties or alter external settings.
+--- a/docs/OPERATIONS.md
++++ b/docs/OPERATIONS.md
+@@ -12,16 +12,16 @@
+ | Export the seven core intake sources at one commit | `python tools/lcl_workflow.py --out <vacant-file> context --ref <verified-SHA>` | The Director still directly retrieves/reads the live four-file gate and complete operative baseline, plus actual applicable primary sources. |
+ | Prepare a new packet skeleton | `python tools/lcl_workflow.py --out <vacant-packet.json> packet-new --task-id <ID> --ref <verified-SHA>` | Fill complete task mathematics, decision, authority, reviews and limits before issue. Add `--hybrid` for a hybrid packet. Output is DRAFT. |
+ | Check explicit packet fields and source bindings | `python tools/lcl_workflow.py packet-check --record <packet.json>` | Resolve material drift; structural validity is neither readiness nor authority. `--historical` checks a frozen contract only and cannot establish current applicability. |
+-| Reconcile one shared resource account | `python tools/lcl_workflow.py accounting --packet <packet.json> --ledger <account.json>` | Meter/enforce the actual runtime, include failed/uncertain releases and independent reviews; unknown usage is not zero. |
++| Reconcile task-wide accounting | `python tools/lcl_workflow.py accounting --packet <packet.json> --ledger <account.json>` | Meter and enforce the actual runtime. Retain all failed and uncertain releases and their conservative charges. Account for support separately under revision 9. |
+ | Generate byte identities | `python tools/lcl_workflow.py --out <vacant-manifest.json> manifest <file1> <file2>` | Select the complete relevant set, preserve originals and independently audit evidence. Hashes do not prove completeness or correctness. |
+ | Render common handoff facts | `python tools/lcl_workflow.py handoff --record <closeout_facts.json>` | Inspect the linked evidence and add exact scientific disposition, limitations and the same next action as STATE. |
+ | Inspect a qualification record | `python tools/lcl_workflow.py qualification --record <qualification_record.json>` | Establish applicability from executed evidence, reviewer independence, current environment and affected paths. |
+ 
+ `--out` is a global option before the subcommand and exclusively creates a new file. Without it results go to stdout. Input record/reference paths must remain inside the repository; choose an explicit vacant output path. Run each command's `--help` for exact fields. [Synthetic fixtures](../tests/fixtures/workflow_campaign.json) demonstrate record structure without authorizing a task. The optional JSON record complements the complete [S06 packet](../handoffs/RESEARCH_PACKET_TEMPLATE.md); it does not require rewriting or backfilling historical packets.
+ 
+-**Version binding.** A new draft captures actual readable versions and Git identities together. There is no manually maintained policy-version default. An issued contract remains frozen: a mismatch requires the actual scope/authority reconciliation, never an automatic edit or a silent switch to the newest policy. Status and context show committed content and distinguish working-tree differences. Local freshness is not a remote readback. Keep the mandatory decision gate.
++**Version binding.** A new draft captures actual readable versions and Git identities together. Packet and ledger validation dispatch by the template at their frozen checkpoint. Schema 2 requires the released revision 9 baseline. An issued contract remains frozen. Resolve actual scope and authority on a mismatch. A historical readback applies only that contract's format and limits. v17 predates the machine template and retains its archived policy and packet. Status and context show committed content and distinguish working-tree differences. Local freshness is not a remote readback. Keep the mandatory decision gate.
+ 
+-**Accounting conventions.** Allocation `wall_ms` values are absolute deadlines on the single campaign clock; per-attempt wall caps are durations from the immutable attempt start. Worker/memory/device peaks must be conservative simultaneous combined observations across active workers, not maxima of separately sampled overlapping processes. Sum metrics require disjoint samples. The helper checks the supplied events only; actual metering, enforcement, completeness, independent review and authority remain separately evidenced duties.
++**Accounting conventions.** Schema 1 keeps allocation `wall_ms` absolute deadlines on one campaign clock and per-attempt durations from immutable starts. Schema 2 measures the union of active scientific intervals in the finite science account. Support has its own measured job records and real per-job controls, without a cumulative support ceiling. Combined physical limits include concurrent support and science. Sum metrics require disjoint samples and conservative actual charges, and overlapping Job peaks require simultaneous accounting. Retain session prefixes before transfer, and bind correction, invalidation, authority, fresh admission and attempt evidence by exact references. Use the [schema 2 field guide](GOVERNANCE_METADATA.md#revision-9-packets-and-accounts). The helper checks only supplied records. Actual metering, enforcement, completeness, independence and authority need their own evidence.
+ 
+ **One source per fact.** The packet owns task-specific scope/budgets; its existing account owns charges; primary proofs and disposition records own scientific claims. The helper validates and renders these records without changing them. Avoid another closeout facts file when an existing account/manifest already carries the data; use the existing reviewed metadata adapter or source links. [Metadata semantics](GOVERNANCE_METADATA.md).
+ 
+--- a/docs/QUALIFICATION_REGISTER.md
++++ b/docs/QUALIFICATION_REGISTER.md
+@@ -2,7 +2,7 @@
+ 
+ Purpose: avoid repeating unchanged executed infrastructure tests while retaining all H03/D.1/H05 requirements. The index locates actual source-linked executed evidence and has no scientific authority. Store each record once in the applicable immutable qualification evidence directory as `qualification_record.json` using the [record template](../handoffs/templates/qualification_record.json). If a legacy review structure cannot be rendered by the optional helper, record the actual applicable separate reviews and use a source link. The helper adds no qualification gate. Use direct lookup of these records. An empty result is valid. No retroactive entry may claim testing that was not observed. Inspect exact source identity, environment, executed checks and separate reviews before relying on legacy evidence. Unresolved applicability leaves qualification pending.
+ 
+-Record stable record ID, component/method, exact source/runtime/config/dependency identities (scientific hashes retained), exercised scope and controls, actual limits and observed enforcement, evidence paths, separate reviewer identities and review locations, exclusions and invalidation triggers. Freeze records. A corrected qualification receives a new ID and links the prior record. For reuse the new packet records the exact prior record and evidence, current identity comparison, environment applicability, unchanged affected behavior, excluded paths and required affected tests. Fresh exact original freeze, actual-checkout admission, task-specific mathematical review and applicable independent audit remain required. Any proposed promotion remains a separate D.1 evidence event. A schema check, matching hash, generated registry, or reported PASS alone is never an admission or acceptance. Only actual evidence and applicable reviewers establish qualification. The three shared repair reserves and one-rerun ceiling remain in each future hybrid packet.
++Record stable record ID, component/method, exact source/runtime/config/dependency identities (scientific hashes retained), exercised scope and controls, actual limits and observed enforcement, evidence paths, separate reviewer identities and review locations, exclusions and invalidation triggers. Freeze records. A corrected qualification receives a new ID and links the prior record. For reuse the new packet records the exact prior record and evidence, current identity comparison, environment applicability, unchanged affected behavior, excluded paths and required affected tests. Fresh exact original freeze, actual-checkout admission, task-specific mathematical review and applicable independent audit remain required. Any proposed promotion remains a separate D.1 evidence event. A schema check, matching hash, generated registry, or reported PASS alone is never an admission or acceptance. Only actual evidence and applicable reviewers establish qualification. Apply the issued packet's recovery terms. For newly issued revision 9 packets, meter requalification separately from finite science and bind the actual invalidation, corrected qualification and fresh admission to any qualifying rerun. See [execution and accounting](RESEARCH_EXECUTION.md#4-limits-campaigns-and-accounting).
+ 
+ List applicable records with `rg --files evidence -g qualification_record.json -g '!**/supplied/**' -g '!**/pre-edit/**'`. The read-only [helper](GOVERNANCE_METADATA.md) renders a single expressly named record or a single set of linked closeout facts. It does not discover records, accept results, launch execution or mutate authoritative records. Navigation and reuse decisions are scoped administrative work.
+ 
+--- a/docs/RESEARCH_EXECUTION.md
++++ b/docs/RESEARCH_EXECUTION.md
+@@ -1,6 +1,6 @@
+-# Prospective research execution protocol — revision 6
++# Prospective research execution protocol — revision 7
+ 
+-This is the single operational procedure implementing the complete [operative Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md), particularly H01–H05 and D.1–D.4. It applies only after verified release and integration, to newly authorized packets. It is not a second protected-policy register. Resolve material conflicts before work; no procedural shortcut overrides the baseline or an issued contract. The unchanged [v17 text](RESEARCH_RELIABILITY.md) and [revision-3 supplement](RESEARCH_GOVERNANCE_REV3.md) are historical sources for grandfathered work. Review their actual terms when relevant. Read [AGENTS](../AGENTS.md), [live STATE](../STATE.md) and [context intake](CONTEXT_PROTOCOL.md); the actual packet controls authority. Use [selection](RESEARCH_SELECTION.md) and the [packet template](../handoffs/RESEARCH_PACKET_TEMPLATE.md). Do not treat examples or template validation as permission.
++This is the single operational procedure implementing the complete [operative Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md), particularly H01–H05 and D.1–D.4. Revision 7 implements the revision 9 recovery amendment for newly issued packets following verified release and deployment. Resolve material conflicts before work. For older work retrieve the issued contract and applicable exact sources, including [revision 8 execution revision 6](../evidence/validation/LCL_RECOVERY_POLICY_REV9/prior/docs/RESEARCH_EXECUTION.md), [v17](RESEARCH_RELIABILITY.md) and the [revision-3 supplement](RESEARCH_GOVERNANCE_REV3.md). Read [AGENTS](../AGENTS.md), [live STATE](../STATE.md) and [context intake](CONTEXT_PROTOCOL.md). Use [selection](RESEARCH_SELECTION.md) and the [packet template](../handoffs/RESEARCH_PACKET_TEMPLATE.md). Examples and administrative validation cannot authorize a launch.
+ 
+ ## 1. Intake and declaration
+ 
+@@ -24,11 +24,17 @@
+ 
+ ## 4. Limits, campaigns and accounting
+ 
+-For every authorized hybrid packet, declare numerical per-attempt and shared aggregate worker/case/order/node/state/CPU/wall/memory/output limits and applicable GPU/device-memory/time limits. Budget preparation, controls, review, science, conservative unmeasured failures, audit/publication, partial closeout and **three separately budgeted independently reviewed defect-only repair reserves plus at most one qualifying scientific rerun after invalidation**. No reset or multiplication across branches/stages/modes. Repairs are not extra science attempts. Record actual absolute time boundaries, resource ownership, charged counters, disjoint CPU samples, concurrent/overlapping wall-clock usage, enforced memory metric and accelerator accounting. Distinguish absolute foreground and driver limits, native Job user-time caps, sampled tripwires and measured combined use. Plan from observed costs or an authorized bounded calibration; stop new work early enough for archival reserve. No silent expansion. A campaign has finite menu/generation rule, depth/stage/concurrency and branch limits, owners, isolated outputs, transitions, review/acceptance prerequisites, terminal conditions. Record gate evidence before a preselected Owner-authorized transition. S04, new strategy or an unmet gate returns to Director; no self-acceptance or new successor.
++For every authorized hybrid packet, declare finite per-attempt and aggregate scientific worker/case/order/node/state/CPU/wall/memory/output and applicable accelerator, I/O and storage limits. Allocate initial science and three individually funded qualifying invalidation reruns under one finite science aggregate unless the Owner expressly authorizes fewer. Include conservative charges for failed or uncertain releases. Keep one campaign count across branches, stages, modes, run identities and sessions, with no renewed allocation at a checkpoint. Use relevant measured costs or an authorized bounded calibration. A candidate-testing calibration on research inputs is scientific work. Record live enforcement, actual time boundaries, disjoint CPU usage and simultaneous memory/worker/accelerator peaks. Distinguish active science wall from support wall and any genuine external safety or Owner deadlines.
++
++Estimate and meter necessary preparation, fixed qualification fixtures, reviewed defect corrections, validation, audit, evidence custody, archival and publication in a separate support account. That account has no fixed repair count or arbitrary cumulative labor/time cutoff. Enforce actual per-job safety, interruption, I/O/storage, concurrency and permission limits and retain headroom for custody. Support fixtures use independently fixed controls, and audits check retained operands or certificates within their review authority. Candidate search, a fresh claim-testing probe or additional research traversal requires scientific admission and allocation. Interleaving support with science does not spend a separate scientific allowance, though both obey actual shared physical safety. If a science limit binds, stop the affected science and preserve the scoped partial disposition. Necessary safe custody, review and authorized defect handling continue. STOP the packet after required preservation and closeout, or report the exact remaining safety, authority or nonconvergence blocker.
++
++A campaign states its finite menu/generation rule, depth/stage/concurrency and branch limits, owners, isolated outputs, transitions, reviews/acceptance dependencies and terminal conditions. Record actual gate evidence before a preselected Owner-authorized transition. S04, a new strategy or unmet gate returns to the Director. Preserve all issued limits and stop conditions for grandfathered work.
+ 
+ ## 5. Execution, recovery and stop
+ 
+-Log actual launch, containment, drain, commands, input identities, receipts and charges. Retain raw evidence before audit. A missing terminal record, cap, uncertain release or unresolved audit is undecided at its exact scope. Preserve completed independently audited positives. For a defect, admission failure or unexplained stop, preserve original bytes, status and observations. Sweep affected and adjacent interfaces across code/runtime, model/originals, metadata, schemas, paths, counters, resources, supervision, receipts, checker and archive. Record root cause and reproduce it in an executed regression. Obtain separate mathematical and implementation review of the corrected package within their affected scopes. Use a minimal same-question repair that preserves the target, semantics and caps. Execute affected tests and smoke fixtures, refreeze and perform fresh mode-appropriate admission with fresh identity. Charge failed and uncertain releases. Keep the recurring defect register with cause, scope, reproducer, fixed identity and residual limitation. A same-question rerun requires explicit preauthorization, actual qualification and remaining aggregate allowance. Genuine resource INCOMPLETE is not a defect. Diagnose coverage, representation and costs, and use only reviewed sound in-scope optimization with remaining authority. No blind retry, replay of audited success except actual invalidation or expressly authorized first qualified promotion, limit expansion or overwritten evidence. Safe checkpoints are identity-bound, do not renew limits and permit continuation only within authority. STOP at terminal boundary, unresolved relevant gate, contradiction, unsafe recovery, exhausted limit/authority or needed out-of-scope change.
++Log actual launch, containment, drain, commands, input identities, receipts and charges. Preserve raw evidence and the precise status for a missing terminal record, cap, uncertain release or unresolved audit. Retain independently audited completed positives. For every safely resolvable in-scope defect, failed admission or unexplained stop, preserve predecessor bytes and observations and diagnose the underlying cause. Sweep the affected and adjacent code/runtime, original and invariants, metadata, schema, path, counter, resource, supervisor, receipt, checker and archive interfaces. Correct the defect minimally or as part of a justified coherent batch. Require an executed reproducing regression, genuinely separate review of affected mathematics and implementation, requalification, refreeze and fresh mode-appropriate admission before any affected scientific release. Preserve target, semantics, checker and scientific limits. Log the cause, scope, reproducer, fixed identity and remaining limitation in the recurring-defect history. Continue while a credible reviewed path shows safe progress. Stop affected work when recovery is unsafe, no credible path remains, a material gate is unresolved or permission is needed.
++
++A qualifying rerun replaces only actually invalidated same-question work. Bind the prior release and invalidation evidence, reviewed correction, affected requalification, fresh identity and admission, explicit preauthorization, remaining shared count and the next dedicated rerun allocation. Count uncertain releases conservatively. A valid negative, genuine resource-limited INCOMPLETE or a valid audited success cannot trigger an invalidation rerun. Preserve D.1’s distinct preauthorized and fully qualified first Certification event in the finite science account. A safe authorized checkpoint continuation uses its exact source/config/runtime/input bindings and remaining allocation without transfer or reset. Genuine scientific exhaustion remains INCOMPLETE. Preserve partial results and identify exact additional allocation separately if needed. No blind retries, semantic weakening, hidden traversal or automatic expansion.
+ 
+ For named restoration audits when applicable retain the v17 D253/D254 controls: geometric counters distinct from role identifiers; bind cap replacements by actual host and designated terminal index; exercise normal restoration-to-exterior paths at unit and higher inherited quotas including literal reversal, and reject missing/duplicate designations. See [recurring defects](../research/RECURRING_DEFECTS.md#d253-named-audit-defects-addressed-in-d254). Do not apply unrelated fixture families just because a document changed.
+ 
+--- a/docs/RESEARCH_SELECTION.md
++++ b/docs/RESEARCH_SELECTION.md
+@@ -1,4 +1,4 @@
+-# Research selection and closeout — one reusable decision record — revision 8
++# Research selection and closeout — one reusable decision record — revision 9
+ 
+ Apply [baseline S02–S07/E02/C01](LCL_DIRECTOR_POLICY_BASELINE.md) and the [roadmap](../research/MASTER_THEOREM_ROADMAP.md). This worksheet is navigation and procedure, not authority or a second status ledger. STATE owns the current packet/campaign. Use one completed record in DECISIONS or existing packet materials; cite it in the complete S06 prompt and final handoff. Update actual effects rather than rewriting anticipated effects. No requirement to invent a mature conjecture for bounded Discovery.
+ 
+@@ -30,7 +30,7 @@
+ | Alternatives and leverage | At selection and each S04 reassessment, identify the intrinsic or imposed obstacle, candidate enabling theorem or coupled lemmas and exact domains. Map which downstream MT duties would be discharged, enabled, subsumed or bypassed if proved. Mark AND prerequisites and OR proof routes, and distinguish proved dependencies from conjectured leverage. State residual duties and expected effects. Compare constructive and nonconstructive routes for leverage toward M01, tractability, information gain and risk, and record the rationale. In Discovery a bounded uncertainty and conditional effects suffice. At the same gate, evaluate each unfinished MT milestone at its full defined scope, not just its next incremental step. For each, identify the hypothetical complete-resolution criterion, prerequisites and coupled milestones, and downstream duties discharged, enabled, subsumed or bypassed, with exact domains and AND/OR conditions. Distinguish full closure, route-specific discharge or bypass, incremental/conditional/restricted results, and residual duties; do not count restating the final objective as an enabling theorem. Compare meaningful leverage toward M01, feasibility, information gain, risk and alternatives rather than raw milestone counts. Identify the highest-leverage feasible closure target or coupled target, the missing theorem or bounded enabling step, and why it advances that target. Reassess as accepted findings change the dependencies; no fixed ranking, mandatory architecture or additional register. Apply the permanent S02 Advanced Mathematical Methods Portfolio: compare credible alternative methods for the actual missing theorem or bounded uncertainty, their exact hypotheses, applicability or obstruction, leverage, tractability, information gain, risk and resources. Investigate relevant primary sources for unfamiliar promising methods before reliance. Record the choice here once; no exhaustive checklist, fixed toolkit, new gate or execution authority. |
+ | Anticipated effect | Exact claim/falsifier or bounded uncertainty, S07 bridge/gap/exit, positive/restricted negative/INCOMPLETE effects where meaningful. Historic unrecorded forecasts remain unrecorded. |
+ | Method and packet | Exact derivations/restrictions/inputs, mode, controls/reviews, sources/runtime identity, task limits and actual authority; cite [complete packet](../handoffs/RESEARCH_PACKET_TEMPLATE.md), not a placeholder. |
+-| Finite stages and accounting | If applicable menu, stage/depth/concurrency, owners, gates, branch and shared caps, all H04 reserves, requalification and publication allowance. Link the single packet/account, not another editable copy. |
++| Finite stages and accounting | If applicable, specify menu, stage/depth/concurrency, owners, gates, science branch and aggregate caps, initial and separately allocated qualifying rerun budgets, and a distinct metered support account with actual safety controls. Include affected requalification and publication headroom under H04/D.4. Link the existing packet and accounts. Earlier issued contracts retain their exact limits. |
+ | Actual reviewed effect | C01 claim-by-claim disposition, exact scope, evidence level and limitations, reusable result, downstream duties discharged/bypassed, open residual, unresolved/provisional/unvisited/incomplete outcomes. |
+ | Exit and closeout | STOP, S04 cadence/trigger, C02 KEEP/UPDATE, affected ledger/roadmap/state and navigation updates; one current action and complete next prompt if permissible or exact exception. |
+ 
+--- a/handoffs/RESEARCH_PACKET_TEMPLATE.md
++++ b/handoffs/RESEARCH_PACKET_TEMPLATE.md
+@@ -1,4 +1,4 @@
+-# Complete research packet — task/campaign ID
++# Complete research packet — revision 9 procedure — task/campaign ID
+ 
+ This is a template, not authority. Fill every applicable field with actual values or justified N/A. Include all task-specific details in the Director's same-response copy-ready prompt. The [baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](../docs/RESEARCH_EXECUTION.md) are incorporated by verified version/source; an issued earlier packet uses its own frozen policy. A reference never replaces missing derivations, premises, limits or actual approval.
+ 
+@@ -15,8 +15,9 @@
+ - Permitted method/environment/runtime identities, seed or nondeterminism, original freeze, controls, separate mathematical and implementation reviews, independent checking/audit route; qualifications reused with evidence and applicability; affected changes to requalify. Discovery deferrals and promotion boundary.
+ 
+ ## Execution authorization and quantitative account
+-- Exact per-attempt/branch/stage and aggregate numerical caps: workers, cases, order, nodes/states, CPU/wall/memory/output, GPU/device time/memory as applicable. Explain N/A. Record accounting ownership, actual enforced metrics, absolute limits, preparation, admission, science, review, audit/publication, conservative failed/uncertain charges and partial closeout reserve.
+-- For every hybrid packet including Discovery: separately budget Repair 1, Repair 2, Repair 3 (defect-only, independent review, regression, refreeze/re-admission), and at most ONE separately authorized qualifying scientific rerun after invalidation; all share aggregate limits, no resets or extra science. State available authority and numerical charges for each; resource INCOMPLETE is not defect. No unauthorized install/paid/security changes.
++- Exact per-attempt, branch, stage and aggregate science caps covering applicable workers, cases, order, nodes/states, CPU/wall, memory, I/O/storage/output and accelerator time/device memory. Explain N/A. Record justified allocation size, planned checkpoints, actual enforced limits, account owner, conservative failed/uncertain release charges and evidence headroom.
++- For every newly issued hybrid packet including Discovery, allocate initial science and three separate qualifying scientific invalidation reruns under one finite scientific aggregate, unless the Owner expressly authorizes fewer. Bind actual invalidation, qualified reviewed correction, fresh identity, fresh admission, express preauthorization and remaining dedicated allocation. The whole-packet ceiling survives branches, stages, modes and sessions. Genuine resource INCOMPLETE and valid negatives cannot trigger an invalidation rerun.
++- Estimate and meter preparation, admission fixtures, defect correction, affected requalification, reviews, audit, evidence, archive and publication in a separate support account. Correct all safely resolvable in-scope defects under H04, with no fixed count or arbitrary cumulative support deadline. Preserve failed bytes/status, executed reproducer, independent review, exact target/checker, renewed freeze and admission before affected science. State actual per-job safety, interrupt, permission and shared physical controls. Support may check fixed controls and retained evidence. New claim-testing probes or candidate traversal use science authority and limits.
+ - For campaign: finite branch menu/generation rule, max stages/depth/concurrency, isolated owners/paths, exact preselected transition predicates, reviews/Director acceptance dependencies, actual integration checkpoints, S04 and terminal abort/STOP boundaries.
+ 
+ ## Finite campaign table — when applicable
+@@ -27,7 +28,7 @@
+ |---|---|---|---|---|---|---|
+ | Fill the preselected finite stages | Fill complete mathematics above | Fill | Fill numerical values, never reset aggregate | Fill the previously delegated gate | Name actual distinct roles and dependencies | Fill |
+ 
+-A satisfied preauthorized transition needs no extra Owner approval. It still requires actual recorded gate evidence, remaining resources and any specified Director acceptance. Unlisted opportunities, new strategy, S04 or missing prerequisites return to the Director. Scientific scope or acceptance cannot be inferred by a tool. Keep Repair 1/2/3 separately budgeted and independently reviewed within one shared campaign envelope, with at most one qualifying invalidation rerun across every stage.
++A satisfied preauthorized transition needs no extra Owner approval. It still requires actual recorded gate evidence, remaining resources and any specified Director acceptance. Unlisted opportunities, new strategy, S04 or missing prerequisites return to the Director. A tool cannot infer scientific scope or acceptance. Preserve the single whole-campaign rerun count and all spent science at every checkpoint. A genuine scientific cap ends affected science with exact partial status. Continue safe required custody and review before terminal handoff.
+ 
+ ## Qualification reuse — existing applicability field
+ 
+--- a/handoffs/templates/packet_fields.json
++++ b/handoffs/templates/packet_fields.json
+@@ -1,5 +1,5 @@
+ {
+-  "schema": 1,
++  "schema": 2,
+   "kind": "lcl-workflow-packet",
+   "record_state": "DRAFT",
+   "template_notice": "Optional administrative aid. Generate with tools/lcl_workflow.py packet-new at a verified commit. Fill the complete S06 packet and source-backed judgment; lint never authorizes work. No historical contract is migrated.",
+@@ -91,35 +91,33 @@
+       "per_attempt": null,
+       "aggregate": null,
+       "not_applicable_reason": ""
++    },
++    "read_bytes": {
++      "aggregation": "sum",
++      "per_attempt": null,
++      "aggregate": null,
++      "not_applicable_reason": ""
++    },
++    "write_bytes": {
++      "aggregation": "sum",
++      "per_attempt": null,
++      "aggregate": null,
++      "not_applicable_reason": ""
++    },
++    "scratch_bytes": {
++      "aggregation": "max",
++      "per_attempt": null,
++      "aggregate": null,
++      "not_applicable_reason": ""
+     }
+   },
+   "budget_allocations": {
+-    "preparation": {},
+     "science": {},
+-    "review_audit_publication": {},
+-    "repair-1": {},
+-    "repair-2": {},
+-    "repair-3": {},
+-    "invalidation_rerun": {}
++    "invalidation-rerun-1": {},
++    "invalidation-rerun-2": {},
++    "invalidation-rerun-3": {}
+   },
+-  "repair_reviews": {
+-    "repair-1": {
+-      "defect_only": true,
+-      "independent_review_required": true,
+-      "review_plan": ""
+-    },
+-    "repair-2": {
+-      "defect_only": true,
+-      "independent_review_required": true,
+-      "review_plan": ""
+-    },
+-    "repair-3": {
+-      "defect_only": true,
+-      "independent_review_required": true,
+-      "review_plan": ""
+-    }
+-  },
+-  "invalidation_science_rerun_ceiling": 1,
++  "invalidation_science_rerun_ceiling": 3,
+   "campaign": {
+     "max_stages": null,
+     "max_depth": null,
+@@ -132,10 +130,33 @@
+         "transition_predicate": "",
+         "review_and_director_dependencies": "",
+         "bridge_gap_exit": "",
+-        "limits": ""
++        "limits": "",
++        "questions": {}
+       }
+     ],
+     "terminal_conditions": "",
+     "reassessment_triggers": ""
++  },
++  "reduced_rerun_authority": "",
++  "support_plan": {
++    "estimated_work": "",
++    "scope_and_permissions": "",
++    "controls_and_evidence": "",
++    "per_job": {
++      "workers": null,
++      "cpu_ms": null,
++      "wall_ms": null,
++      "memory_bytes": null,
++      "output_bytes": null,
++      "read_bytes": null,
++      "write_bytes": null,
++      "scratch_bytes": null
++    }
++  },
++  "safety_limits": {
++    "workers": null,
++    "memory_bytes": null,
++    "scratch_bytes": null,
++    "minimum_free_bytes": null
+   }
+ }
+--- a/research/INDEX.json
++++ b/research/INDEX.json
+@@ -15581,7 +15581,7 @@
+     "handoffs/RESEARCH_PACKET_TEMPLATE.md": [
+       {
+         "end": 4,
+-        "heading": "Complete research packet — task/campaign ID",
++        "heading": "Complete research packet — revision 9 procedure — task/campaign ID",
+         "identifiers": [],
+         "mentions": [],
+         "start": 1
+@@ -15608,34 +15608,36 @@
+         "start": 13
+       },
+       {
+-        "end": 21,
++        "end": 22,
+         "heading": "Execution authorization and quantitative account",
+         "identifiers": [],
+-        "mentions": [],
++        "mentions": [
++          "H04"
++        ],
+         "start": 17
+       },
+       {
+-        "end": 31,
++        "end": 32,
+         "heading": "Finite campaign table — when applicable",
+         "identifiers": [],
+         "mentions": [],
+-        "start": 22
+-      },
+-      {
+-        "end": 35,
++        "start": 23
++      },
++      {
++        "end": 36,
+         "heading": "Qualification reuse — existing applicability field",
+         "identifiers": [],
+         "mentions": [],
+-        "start": 32
+-      },
+-      {
+-        "end": 37,
++        "start": 33
++      },
++      {
++        "end": 38,
+         "heading": "Deliverables and STOP",
+         "identifiers": [],
+         "mentions": [
+           "C01"
+         ],
+-        "start": 36
++        "start": 37
+       }
+     ],
+     "research/AFFINE_CYCLE_CROSS_INTERIOR_ODD_SUPPLY.md": [
+@@ -61158,8 +61160,8 @@
+     },
+     "handoffs/RESEARCH_PACKET_TEMPLATE.md": {
+       "entries": 8,
+-      "sha256_lf": "b84afca4b892a73e8e18ec346750b4c461cf47fd64373a68dc004f103eaa66d0",
+-      "utf8_lf_bytes": 5526
++      "sha256_lf": "c34a923ac7ea468e1d9a377666ee3c11085613f776c556f79cb0cc5392c6afcf",
++      "utf8_lf_bytes": 6357
+     },
+     "research/AFFINE_CYCLE_CROSS_INTERIOR_ODD_SUPPLY.md": {
+       "entries": 12,
+--- a/tests/test_lcl_workflow.py
++++ b/tests/test_lcl_workflow.py
+@@ -10,6 +10,9 @@
+ 
+ sys.path.insert(0, str(Path(__file__).parents[1] / "tools"))
+ import lcl_workflow as workflow
++
++V1_TEMPLATE = Path(__file__).parents[1] / (
++    "evidence/validation/LCL_RECOVERY_POLICY_REV9/prior/handoffs/templates/packet_fields.json")
+ 
+ 
+ class TestWorkflow(unittest.TestCase):
+@@ -26,7 +29,7 @@
+             b"# Synthetic live state\n\n## One next action\n\nHOLD: synthetic review required.\n")
+         template = self.root / workflow.TEMPLATE
+         template.parent.mkdir(parents=True, exist_ok=True)
+-        template.write_bytes((Path(__file__).parents[1] / workflow.TEMPLATE).read_bytes())
++        template.write_bytes(V1_TEMPLATE.read_bytes())
+         self.git("init", "-q")
+         self.git("add", ".")
+         self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid", "commit", "-qm", "synthetic sources")
+@@ -78,7 +81,7 @@
+         }
+         protected.update(snapshots)
+         control = "unprotected-checkout-control.txt"
+-        tracked = {**protected, control: b"End of line control\n"}
++        tracked = {**protected, control: b"End of line control\n", workflow.TEMPLATE: V1_TEMPLATE.read_bytes()}
+ 
+         for autocrlf, ending in (("false", b"\n"), ("true", b"\r\n")):
+             with self.subTest(autocrlf=autocrlf), tempfile.TemporaryDirectory() as temp:
+--- /dev/null
++++ b/tests/test_recovery_accounting.py
+@@ -0,0 +1,361 @@
++"""Synthetic Track B controls. These fixtures perform no scientific execution."""
++import copy
++from hashlib import sha256
++import json
++from pathlib import Path
++import subprocess
++import sys
++import tempfile
++import unittest
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / "tools"))
++import lcl_workflow as workflow
++
++ARCHIVE = ROOT / "evidence/validation/LCL_RECOVERY_POLICY_REV9"
++
++
++class RecoveryTests(unittest.TestCase):
++    def setUp(self):
++        temp = tempfile.TemporaryDirectory()
++        self.addCleanup(temp.cleanup)
++        self.root = Path(temp.name).resolve()
++        for path in workflow.SCHEMA_2_SOURCES:
++            self.write(path, f"# Synthetic {path}\n")
++        self.write("STATE.md", "# Synthetic STATE\n\n## One next action\n\nHOLD.\n")
++        self.write("docs/LCL_DIRECTOR_POLICY_BASELINE.md", "# LCL — Director policy baseline, revision 9\n")
++        self.write(workflow.TEMPLATE, (ROOT / workflow.TEMPLATE).read_text(encoding="utf-8"))
++        self.git("init", "-q")
++        self.git("add", ".")
++        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
++                 "commit", "-qm", "synthetic revision 9 bindings")
++        self.commit = workflow.checkpoint(self.root)
++        self.packet = workflow.packet_new(self.root, self.commit, "REV9-SYNTHETIC", True)
++        for name in workflow.TEXT_FIELDS:
++            self.packet[name] = "Actual synthetic fixture value for " + name
++        self.packet.update(record_state="FILLED_FOR_REVIEW", state_action="HOLD.", mode="Mixed")
++        for name, metric in self.packet["metrics"].items():
++            metric.update(per_attempt=100, aggregate=400)
++            if name in {"workers", "scratch_bytes", "memory_bytes", "device_memory_bytes"}:
++                metric.update(per_attempt=4, aggregate=8)
++            if name in {"order", "cases", "nodes", "states", "gpu_ms", "device_memory_bytes"}:
++                metric.update(per_attempt=None, aggregate=None, not_applicable_reason="Out of scope for synthetic test")
++        self.active = {k for k,v in self.packet["metrics"].items() if v["per_attempt"] is not None}
++        for caps in self.packet["budget_allocations"].values():
++            caps.update({k: (8 if k in {"workers","memory_bytes","scratch_bytes"} else 100) for k in self.active})
++        support = self.packet["support_plan"]
++        support.update(estimated_work="Measured by receipt", scope_and_permissions="Fixed controls only",
++                       controls_and_evidence="Synthetic enforced limits and evidence references")
++        support["per_job"].update({k:100 for k in support["per_job"]})
++        support["per_job"].update(workers=4, memory_bytes=4, scratch_bytes=4)
++        self.packet["safety_limits"].update(workers=8, memory_bytes=8, scratch_bytes=8, minimum_free_bytes=100)
++        self.packet["campaign"].update(max_stages=2, max_depth=2, max_concurrency=2,
++                                      terminal_conditions="Synthetic terminal", reassessment_triggers="Synthetic hold")
++        spec = self.evidence("exact-question")
++        spec2 = self.evidence("other-exact-question")
++        self.packet["campaign"]["stages"] = [
++            {"id": name, "objective": "Synthetic objective", "owner": "Fixture owner",
++             "transition_predicate": "Synthetic guard", "review_and_director_dependencies": "Fixture review",
++             "bridge_gap_exit": "Fixture exit", "limits": "Fixed fixture caps", "questions": {"q": spec, "r": spec2}}
++            for name in ("a","b")]
++        self.ledger = {"schema": 2, "task_id": self.packet["task_id"], "packet_sha256": None,
++                       "previous": None, "events": []}
++
++    def write(self, path, data):
++        p = self.root / path
++        p.parent.mkdir(parents=True, exist_ok=True)
++        p.write_bytes(data.encode("utf-8") if isinstance(data, str) else data)
++
++    def git(self, *args):
++        p = subprocess.run(["git","-C",str(self.root),*args], capture_output=True, timeout=15)
++        self.assertEqual(p.returncode, 0, p.stderr)
++
++    def evidence(self, name):
++        path = f"evidence/{name}.txt"
++        data = ("Synthetic evidence keyed to " + name + "\n").encode()
++        self.write(path, data)
++        return {"path": path, "sha256": sha256(data).hexdigest()}
++
++    def save_packet(self):
++        data = json.dumps(self.packet).encode()
++        self.write("packet.json", data)
++        self.ledger["packet_sha256"] = sha256(data).hexdigest()
++
++    def account(self):
++        self.save_packet()
++        self.write("ledger.json", json.dumps(self.ledger))
++        return workflow.accounting(self.root, "packet.json", "ledger.json")
++
++    def add(self, kind, key, **extra):
++        rows = self.ledger["events"]
++        e = {"sequence": len(rows)+1, "session": rows[-1]["session"] if rows else "one",
++             "stage":"a", "kind":kind,"id":key} | extra
++        rows.append(e)
++        return e
++
++    def timed(self, caps, start, duration=8):
++        return {"start_ms":start, "end_ms":start+duration, "free_bytes":200,
++                "charges":{k:(2 if k in {"workers","memory_bytes","scratch_bytes"} else 5)
++                           for k in caps if k!="wall_ms"}}
++
++    def support(self, key, start, invalidation=None):
++        names = {"receipt", "permission_and_scope", "failed_bytes", "regression", "review",
++                 "requalification", "refreeze", "readmission"}
++        return self.add("support",key,operation="repair",scope="support-only",
++                        repair={"operator":"Implementer","reviewer":"Independent reviewer",
++                                "prior_invalidation":invalidation,"safe_progress":True},
++                        evidence={n:self.evidence(f"{key}-{n}") for n in names},
++                        **self.timed(self.packet["support_plan"]["per_job"],start,50))
++
++    def science(self, key, start, *, repair=None, invalidation=None, slot=0,
++                outcome="defect", question="q", stage="a"):
++        allocation=f"invalidation-rerun-{slot}" if slot else "science"
++        names={"permission","admission","freeze","run_identity","receipt"}
++        data={n:self.evidence(f"{key}-{n}") for n in names}
++        if repair:
++            data.update(admission=repair["evidence"]["readmission"],freeze=repair["evidence"]["refreeze"])
++        return self.add("science",key,allocation=allocation,
++                        release="invalidation_rerun" if slot else "initial",question=question,
++                        outcome=outcome,prior=invalidation,repair=repair["id"] if repair else None,
++                        evidence=data,stage=stage,**self.timed(self.active,start))
++
++    def invalidate(self, key, prior):
++        return self.add("invalidate",key,prior=prior,
++                        evidence={k:self.evidence(f"{key}-{k}")
++                                  for k in ("failure_record","invalidation_finding")})
++
++    def new_session(self, session):
++        self.save_packet()
++        raw=json.dumps(self.ledger).encode()
++        path=f"prefix-{session}.json"
++        self.write(path,raw)
++        self.ledger["previous"]={"path":path,"sha256":sha256(raw).hexdigest()}
++        return session
++
++    def chain(self):
++        start = 0
++        for i in range(5):
++            self.support(f"pre-{i}",start)["evidence"].pop("readmission")
++            start+=50
++        self.science("initial",start)
++        start+=10
++        previous = "initial"
++        for i in range(1,4):
++            session=self.new_session(f"run-{i}")
++            key=f"bad-{i}"
++            self.invalidate(key,previous)["session"]=session
++            repair=self.support(f"fix-{i}",start,key)
++            start+=50
++            previous=f"rerun-{i}"
++            self.science(previous,start,repair=repair,invalidation=key,slot=i,
++                         stage="a" if i%2 else "b")
++            start+=10
++        return start, previous
++
++    def test_separate_support_and_three_slots_across_sessions(self):
++        self.chain()
++        last=self.ledger["events"][-1]
++        last.update(release="uncertain_invalidation_rerun",outcome="unsealed")
++        result=self.account()
++        self.assertEqual(result["recorded_invalidation_reruns"],3)
++        self.assertEqual(result["recorded_repairs"],8)
++        self.assertEqual(result["scientific_actuals"]["wall_ms"],32)
++        self.assertEqual(result["scientific_actuals"]["cpu_ms"],20)
++        self.assertEqual(result["support_actuals"]["wall_ms"],400)
++        self.assertEqual(result["remaining_scientific_consumable"]["wall_ms"],368)
++
++    def test_fourth_rerun_rejected_across_stage_and_session(self):
++        start, previous = self.chain()
++        session=self.new_session("fourth")
++        self.invalidate("fourth-bad",previous)["session"]=session
++        repair=self.support("fourth-fix",start,"fourth-bad")
++        release=self.science("fourth-rerun",start+50,repair=repair,invalidation="fourth-bad",slot=3,stage="b")
++        self.assertEqual(release["session"],"fourth")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"shared invalidation"):
++            self.account()
++
++    def test_no_session_reset_or_stale_prefix(self):
++        self.chain()
++        original=copy.deepcopy(self.ledger)
++        self.ledger["events"][0]["charges"]["cpu_ms"]=0
++        with self.assertRaisesRegex(workflow.InvalidRecord,"session prefix"):
++            self.account()
++        self.ledger=original
++        self.ledger["previous"]=None
++        with self.assertRaisesRegex(workflow.InvalidRecord,"previous"):
++            self.account()
++
++    def test_support_ledger_can_grow_past_legacy_format_limit(self):
++        row=self.support("completed-fix",0)
++        for i in range(1,140):
++            receipt=copy.deepcopy(row)
++            receipt.update(sequence=i+1,id=f"{i}-"+"long-session-label"*400,
++                           start_ms=i*50,end_ms=(i+1)*50)
++            self.ledger["events"].append(receipt)
++        result=self.account()
++        self.assertGreater((self.root/"ledger.json").stat().st_size,1_000_000)
++        self.assertEqual(result["recorded_repairs"],140)
++        self.assertEqual(result["scientific_actuals"]["wall_ms"],0)
++
++    def test_repair_can_close_without_admission_and_cannot_relaunch(self):
++        self.science("before",0)
++        self.invalidate("bad","before")
++        corrected=self.support("fix",10,"bad")
++        admission=corrected["evidence"].pop("readmission")
++        self.assertEqual(self.account()["recorded_repairs"],1)
++        corrected["evidence"]["readmission"]=admission
++        self.science("retry",61,repair=corrected,invalidation="bad",slot=1)
++        corrected["evidence"].pop("readmission")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"fresh affected"):
++            self.account()
++
++    def test_same_admission_and_stale_review_or_missing_evidence_fail(self):
++        before=self.science("before",0)
++        self.invalidate("bad","before")
++        corrected=self.support("fix",10,"bad")
++        rerun=self.science("retry",61,repair=corrected,invalidation="bad",slot=1)
++        stable=copy.deepcopy(self.ledger)
++        for change,pattern in [
++            (lambda: corrected["repair"].update(reviewer="Implementer"),"separate review"),
++            (lambda: corrected["repair"].update(safe_progress=False),"safe progress"),
++            (lambda: corrected["evidence"].pop("regression"),"invalid evidence"),
++            (lambda: rerun["evidence"].pop("permission"),"invalid evidence"),
++            (lambda: (corrected["evidence"].update(readmission=before["evidence"]["admission"]),
++                      rerun["evidence"].update(admission=before["evidence"]["admission"])),"fresh affected"),
++            (lambda: rerun.update(prior="No invalidation"),"documented invalidation"),
++            (lambda: rerun.update(question="r"),"changes the scientific question"),
++        ]:
++            with self.subTest(pattern=pattern):
++                self.ledger=copy.deepcopy(stable)
++                before, _, corrected, rerun = self.ledger["events"]
++                change()
++                with self.assertRaisesRegex(workflow.InvalidRecord,pattern):
++                    self.account()
++
++    def test_valid_negative_and_real_cap_are_not_invalidations(self):
++        for outcome in ("valid_negative","resource_incomplete"):
++            with self.subTest(outcome=outcome):
++                self.ledger["events"]=[]
++                self.science("complete",0,outcome=outcome)
++                self.invalidate("bad","complete")
++                with self.assertRaisesRegex(workflow.InvalidRecord,"valid negative or genuine resource"):
++                    self.account()
++
++    def test_support_and_physical_caps_apply(self):
++        repair=self.support("fix",0)
++        self.science("before",0)
++        self.ledger["events"].reverse()
++        self.ledger["events"][0]["sequence"]=1
++        self.ledger["events"][1]["sequence"]=2
++        repair["charges"]["workers"]=5
++        with self.assertRaisesRegex(workflow.InvalidRecord,"per-job cap"):
++            self.account()
++        repair["charges"]["workers"]=4
++        self.packet["safety_limits"]["workers"]=5
++        self.packet["metrics"]["workers"]["aggregate"]=5
++        for cap in self.packet["budget_allocations"].values():
++            cap["workers"]=5
++        with self.assertRaisesRegex(workflow.InvalidRecord,"combined physical safety"):
++            self.account()
++        self.packet["safety_limits"]["workers"]=8
++        repair["scope"]="new-research"
++        with self.assertRaisesRegex(workflow.InvalidRecord,"new scientific traversal"):
++            self.account()
++        repair["scope"]="support-only"
++        repair["free_bytes"]=99
++        with self.assertRaisesRegex(workflow.InvalidRecord,"storage headroom"):
++            self.account()
++
++    def test_science_simultaneous_peak_and_cumulative_caps(self):
++        self.science("one",0)["charges"]["workers"]=4
++        self.science("two",1,question="r")["charges"]["workers"]=4
++        self.packet["metrics"]["workers"]["aggregate"]=4
++        for cap in self.packet["budget_allocations"].values():
++            cap["workers"]=4
++        with self.assertRaisesRegex(workflow.InvalidRecord,"shared scientific aggregate.*workers"):
++            self.account()
++        self.packet["metrics"]["workers"]["aggregate"]=8
++        self.packet["budget_allocations"]["science"]["cpu_ms"]=9
++        with self.assertRaisesRegex(workflow.InvalidRecord,"science allocation.*cpu_ms"):
++            self.account()
++
++    def test_checkpoint_and_first_certification_distinct(self):
++        initial=self.science("before",0,outcome="provisional")
++        continuation=self.science("continue",10,outcome="provisional")
++        continuation.update(release="checkpoint_continuation",prior="before")
++        continuation["evidence"].update(checkpoint=self.evidence("checkpoint"),remaining_scope=self.evidence("remaining"))
++        with self.assertRaisesRegex(workflow.InvalidRecord,"unchanged freeze"):
++            self.account()
++        continuation["evidence"]["freeze"]=initial["evidence"]["freeze"]
++        certified=self.science("first-cert",20,outcome="provisional")
++        certified.update(release="first_certification",prior="continue")
++        certified["evidence"]["certification_qualification"]=self.evidence("executed qualification")
++        self.assertEqual(self.account()["recorded_first_certifications"],1)
++        repeated=self.science("second-cert",30)
++        repeated.update(release="first_certification",prior="first-cert")
++        repeated["evidence"]["certification_qualification"]=self.evidence("executed qualification 2")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"first certification"):
++            self.account()
++
++    def test_exact_question_no_rebind_and_reduced_authority(self):
++        stages=self.packet["campaign"]["stages"]
++        stages[1]["questions"]["alias"]=stages[0]["questions"]["q"]
++        with self.assertRaisesRegex(workflow.InvalidRecord,"cannot have two identities"):
++            self.account()
++        stages[1]["questions"].pop("alias")
++        self.packet["invalidation_science_rerun_ceiling"]=2
++        self.packet["budget_allocations"].pop("invalidation-rerun-3")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"reduced_rerun_authority"):
++            self.account()
++        self.packet["reduced_rerun_authority"]="Exact synthetic Owner record"
++        self.assertEqual(self.account()["event_count"],0)
++        self.packet["budget_allocations"].pop("invalidation-rerun-2")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"science allocations"):
++            self.account()
++
++    def test_stale_evidence_affected_tool_source_and_schema(self):
++        self.science("before",0)
++        self.write("evidence/before-permission.txt","Changed")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"stale evidence"):
++            self.account()
++        self.write("tools/recovery_accounting.py","Changed verifier")
++        with self.assertRaisesRegex(workflow.InvalidRecord,"stale current source"):
++            self.account()
++        self.packet["schema"]=1
++        self.save_packet()
++        with self.assertRaisesRegex(workflow.InvalidRecord,"frozen checkpoint"):
++            workflow.packet_check(self.root,"packet.json",historical=True)
++
++    def test_schema_two_checkout_byte_identity_on_windows_and_lf(self):
++        self.write(".gitattributes",(ROOT/".gitattributes").read_bytes())
++        self.git("add",".gitattributes")
++        self.git("-c","user.name=Fixture","-c","user.email=fixture@example.invalid",
++                 "commit","-qm","synthetic byte-preservation rules")
++        self.commit=workflow.checkpoint(self.root)
++        self.packet["source_checkpoint"]=self.commit
++        self.packet["sources"]=workflow.source_bindings(self.root,self.commit,2)
++        expected={p:(self.root/p).read_bytes() for p in workflow.SCHEMA_2_SOURCES}
++        for autocrlf in ("false","true"):
++            with self.subTest(autocrlf=autocrlf):
++                self.git("config","--local","core.autocrlf",autocrlf)
++                for name in expected:
++                    (self.root/name).unlink()
++                self.git("checkout-index","--index","--",*expected)
++                for name,data in expected.items():
++                    self.assertEqual((self.root/name).read_bytes(),data,name)
++                self.assertEqual(self.account()["event_count"],0)
++
++    def test_archived_v17_and_v8_exact_distinct_contracts(self):
++        v17=(ARCHIVE/"prior/docs/RESEARCH_RELIABILITY.md").read_bytes()
++        baseline=(ARCHIVE/"prior/docs/LCL_DIRECTOR_POLICY_BASELINE.md").read_bytes()
++        index=json.loads((ARCHIVE/"PRIOR_AND_OWNER_MANIFEST.json").read_bytes())
++        for name,data in (("docs/RESEARCH_RELIABILITY.md",v17),("docs/LCL_DIRECTOR_POLICY_BASELINE.md",baseline)):
++            row=next(r for r in index["artifacts"] if r["origin"]==name)
++            self.assertEqual(sha256(data).hexdigest(),row["sha256"])
++        self.assertIn(b"default maximum is two repair cycles and one scientific rerun",v17)
++        self.assertIn(b"THREE independently reviewed, separately budgeted defect-repair reserves",baseline)
++        self.assertIn(b"AT MOST ONE qualifying scientific rerun after invalidation",baseline)
++
++
++if __name__ == "__main__":
++    unittest.main(verbosity=2)
+--- a/tools/governance_metadata.py
++++ b/tools/governance_metadata.py
+@@ -45,14 +45,14 @@
+     return path
+ 
+ 
+-def load(root: Path, name: str):
++def load(root: Path, name: str, *, schemas=(1,), max_bytes=1_000_000):
+     p = safe_file(root, name)
+-    if p.stat().st_size > 1_000_000:
++    if max_bytes is not None and p.stat().st_size > max_bytes:
+         raise InvalidRecord("record exceeds 1 MB administrative limit")
+     with p.open(encoding="utf-8") as f:
+         record = json.load(f, object_pairs_hook=unique, parse_constant=bad_constant, parse_float=finite_float)
+-    if not isinstance(record, dict) or type(record.get("schema")) is not int or record["schema"] != 1:
+-        raise InvalidRecord("expected schema 1 object")
++    if not isinstance(record, dict) or type(record.get("schema")) is not int or record["schema"] not in schemas:
++        raise InvalidRecord("expected schema " + " or ".join(map(str, schemas)) + " object")
+     return record
+ 
+ 
+--- a/tools/lcl_workflow.py
++++ b/tools/lcl_workflow.py
+@@ -3,12 +3,11 @@
+ Use --help for commands. JSON records are optional aids to the complete S06 packet.
+ Source hashes detect inconsistent copies; they are not adoption certificates.
+ 
+-Accounting conventions: budget_allocations[*].wall_ms are absolute deadlines
+-from the ONE campaign origin; metrics.wall_ms.per_attempt is an attempt duration.
+-Peak charges for workers/memory/device memory must be conservative simultaneous
+-combined campaign observations, not maxima of separate overlapping processes.
+-The same conservative value is checked against the attempt cap; it may overbound
+-that attempt. This helper does not meter execution or establish sample completeness.
++Accounting dispatches by the committed packet template at the packet's frozen
++checkpoint. Schema 1 retains its single campaign-clock deadlines. Schema 2
++separates support job observations from the finite scientific account and
++checks combined physical safety. Neither schema meters execution or establishes
++sample completeness, reviewer independence or authority.
+ """
+ from __future__ import annotations
+ 
+@@ -22,8 +21,10 @@
+ 
+ try:
+     from . import governance_metadata as metadata
++    from . import recovery_accounting as recovery
+ except ImportError:
+     import governance_metadata as metadata
++    import recovery_accounting as recovery
+ 
+ 
+ NOTICE = ("Administrative structure/identity checks only: no scientific acceptance, "
+@@ -49,6 +50,12 @@
+     "device_memory_bytes": "max",
+ }
+ TEMPLATE = "handoffs/templates/packet_fields.json"
++SCHEMA_2_SOURCES = SOURCES + (
++    "docs/CONTEXT_PROTOCOL.md", "docs/OPERATIONS.md", "docs/KNOWLEDGE_PROTOCOL.md",
++    "docs/REPOSITORY_CONTINUITY.md", "docs/QUALIFICATION_REGISTER.md",
++    "docs/GOVERNANCE_METADATA.md", "handoffs/RESEARCH_PACKET_TEMPLATE.md", TEMPLATE,
++    "tools/lcl_workflow.py", "tools/recovery_accounting.py", "tools/governance_metadata.py",
++)
+ InvalidRecord = metadata.InvalidRecord
+ 
+ 
+@@ -76,9 +83,9 @@
+     return hashlib.sha256(data).hexdigest()
+ 
+ 
+-def source_bindings(root, commit):
++def source_bindings(root, commit, schema=1):
+     result = {}
+-    for path in SOURCES:
++    for path in SCHEMA_2_SOURCES if schema == 2 else SOURCES:
+         data = blob(root, commit, path)
+         text = data.decode("utf-8")
+         result[path] = {"sha256": digest(data), "heading": text.splitlines()[0],
+@@ -122,21 +129,37 @@
+     return "\n".join(lines)
+ 
+ 
+-def packet_new(root, ref, task_id, hybrid):
+-    commit = checkpoint(root, ref)
++def committed_template(root, commit):
+     packet = json.loads(blob(root, commit, TEMPLATE).decode("utf-8"),
+                         object_pairs_hook=metadata.unique,
+                         parse_constant=metadata.bad_constant,
+                         parse_float=metadata.finite_float)
+     if packet.get("kind") != "lcl-workflow-packet":
+         raise InvalidRecord("this checkpoint predates the workflow packet template; use its original procedure")
++    schema = packet.get("schema")
++    if type(schema) is not int or schema not in {1, 2}:
++        raise InvalidRecord("unrecognized frozen packet template schema")
++    if schema == 2:
++        header = blob(root, commit, "docs/LCL_DIRECTOR_POLICY_BASELINE.md").decode("utf-8").splitlines()[0]
++        if header != "# LCL — Director policy baseline, revision 9":
++            raise InvalidRecord("schema 2 requires the released revision 9 baseline at its checkpoint")
++    return packet
++
++
++def packet_new(root, ref, task_id, hybrid):
++    commit = checkpoint(root, ref)
++    packet = committed_template(root, commit)
+     packet.update(task_id=task_id, hybrid=hybrid, source_checkpoint=commit,
+-                  sources=source_bindings(root, commit))
++                  sources=source_bindings(root, commit, packet["schema"]))
+     packet["state_action"] = section(blob(root, commit, "STATE.md").decode("utf-8"), "One next action")
+     if not hybrid:
+-        for name in ("repair-1", "repair-2", "repair-3"):
+-            packet["budget_allocations"].pop(name, None)
+-        packet["repair_reviews"] = {}
++        if packet["schema"] == 1:
++            for name in ("repair-1", "repair-2", "repair-3"):
++                packet["budget_allocations"].pop(name, None)
++            packet["repair_reviews"] = {}
++        else:
++            packet["budget_allocations"] = {"science": {}}
++            packet["invalidation_science_rerun_ceiling"] = 0
+     return packet
+ 
+ 
+@@ -154,11 +177,12 @@
+ 
+ 
+ def resource_plan(packet):
++    standard = STANDARD_METRICS | (recovery.SCIENCE_METRICS if packet["schema"] == 2 else {})
+     metrics = packet.get("metrics")
+-    if not isinstance(metrics, dict) or set(metrics) != set(STANDARD_METRICS):
++    if not isinstance(metrics, dict) or set(metrics) != set(standard):
+         raise InvalidRecord("declare all standard metrics, with a reason for every N/A")
+     active = {}
+-    for name, agg in STANDARD_METRICS.items():
++    for name, agg in standard.items():
+         value = metrics[name]
+         if not isinstance(value, dict) or set(value) != {"aggregation", "per_attempt", "aggregate", "not_applicable_reason"}:
+             raise InvalidRecord(f"invalid metric definition: {name}")
+@@ -178,6 +202,11 @@
+             active[name] = value
+     if packet["hybrid"] and not {"workers", "cpu_ms", "wall_ms", "memory_bytes", "output_bytes"}.issubset(active):
+         raise InvalidRecord("hybrid packets require worker/CPU/wall/memory/output caps")
++    if packet["schema"] == 2:
++        if packet["hybrid"] and not recovery.SCIENCE_METRICS.keys() <= active.keys():
++            raise InvalidRecord("revision 9 hybrid science requires read, write and scratch limits")
++        recovery.plan(packet, active, text_fields)
++        return active
+     reserves = packet.get("budget_allocations")
+     required = {"preparation", "science", "review_audit_publication", "invalidation_rerun"}
+     if packet["hybrid"]:
+@@ -213,14 +242,17 @@
+ 
+ 
+ def packet_check(root, name, historical=False):
+-    packet = metadata.load(root, name)
++    packet = metadata.load(root, name, schemas=(1, 2))
+     if packet.get("kind") != "lcl-workflow-packet" or packet.get("record_state") != "FILLED_FOR_REVIEW":
+         raise InvalidRecord("packet is a DRAFT or wrong kind; fill it for review without claiming authorization")
+     text_fields(packet, TEXT_FIELDS)
+     if packet.get("mode") not in MODES or type(packet.get("hybrid")) is not bool:
+         raise InvalidRecord("declare valid mode and explicit boolean hybrid")
+     commit = checkpoint(root, packet.get("source_checkpoint", "INVALID"))
+-    expected = source_bindings(root, commit)
++    schema = packet.get("schema")
++    if type(schema) is not int or schema != committed_template(root, commit)["schema"]:
++        raise InvalidRecord("packet schema differs from its frozen checkpoint; no policy migration")
++    expected = source_bindings(root, commit, schema)
+     if packet.get("sources") != expected:
+         raise InvalidRecord("frozen source bindings do not match their single checkpoint")
+     if not historical:
+@@ -242,7 +274,7 @@
+     integer(campaign.get("max_concurrency"), "max_concurrency", 1)
+     if len(stages) > maximum:
+         raise InvalidRecord("stage count exceeds fixed campaign maximum")
+-    identifiers = set()
++    identifiers, questions, question_hashes = set(), {}, {}
+     for stage in stages:
+         if not isinstance(stage, dict):
+             raise InvalidRecord("invalid stage")
+@@ -251,15 +283,39 @@
+         if stage["id"] in identifiers:
+             raise InvalidRecord("duplicate stage identifier")
+         identifiers.add(stage["id"])
++        if schema == 2:
++            bindings = stage.get("questions")
++            if not isinstance(bindings, dict) or any(not key.strip() for key in bindings):
++                raise InvalidRecord("declare exact scientific question bindings per stage")
++            recovery.verify_refs(root, bindings, set(bindings))
++            for key, reference in bindings.items():
++                if key in questions and questions[key] != reference:
++                    raise InvalidRecord("one question cannot change its frozen specification across stages")
++                identity = reference["sha256"]
++                if identity in question_hashes and question_hashes[identity] != key:
++                    raise InvalidRecord("the same frozen question cannot have two identities")
++                questions[key] = reference
++                question_hashes[identity] = key
+     text_fields(campaign, ("terminal_conditions", "reassessment_triggers"))
+     return packet
+ 
+ 
+ def accounting(root, packet_name, ledger_name, historical=False):
+     packet = packet_check(root, packet_name, historical)
+-    ledger = metadata.load(root, ledger_name)
++    ledger = (metadata.load(root, ledger_name, schemas=(2,), max_bytes=None)
++              if packet["schema"] == 2 else metadata.load(root, ledger_name))
+     if ledger.get("task_id") != packet["task_id"] or ledger.get("packet_sha256") != digest(metadata.safe_file(root, packet_name).read_bytes()):
+         raise InvalidRecord("accounting ledger must bind the exact packet and task")
++    schema = ledger.get("schema", 1 if packet["schema"] == 1 else None)
++    if type(schema) is not int or schema != packet["schema"]:
++        raise InvalidRecord("ledger schema differs from its frozen packet; no policy migration")
++    if packet["schema"] == 2:
++        return recovery.accounting(root, packet, ledger, resource_plan(packet), text_fields) | {
++            "notice": NOTICE,
++            "limitations": "Reported records only. Commit the ledger prefix at each session transfer. "
++                           "Capture actual runtime receipts separately; structurally valid records "
++                           "cannot establish controls, evidence completeness, truth or authority.",
++        }
+     entries = ledger.get("events")
+     if not isinstance(entries, list):
+         raise InvalidRecord("ledger events must be an array")
+--- /dev/null
++++ b/tools/recovery_accounting.py
+@@ -0,0 +1,335 @@
++"""Revision 9 administrative records. Reported evidence is never runtime enforcement."""
++from collections import Counter
++from hashlib import file_digest
++
++try:
++    from . import governance_metadata as metadata
++except ImportError:
++    import governance_metadata as metadata
++
++InvalidRecord = metadata.InvalidRecord
++SCIENCE_METRICS = {
++    "read_bytes": "sum", "write_bytes": "sum", "scratch_bytes": "max",
++}
++SUPPORT_METRICS = {"workers", "cpu_ms", "wall_ms", "memory_bytes", "output_bytes",
++                   "read_bytes", "write_bytes", "scratch_bytes"}
++ACCELERATOR = {"gpu_ms", "device_memory_bytes"}
++COMBINED = {"workers", "memory_bytes", "scratch_bytes"}
++REPAIR_EVIDENCE = {"failed_bytes", "regression", "review", "requalification", "refreeze"}
++SUPPORT_OPERATIONS = {"preparation", "fixture", "qualification", "diagnosis", "repair",
++                      "review", "checker", "audit", "archive", "publication"}
++SCIENCE_OUTCOMES = {"provisional", "validated", "valid_negative", "resource_incomplete",
++                    "defect", "unsealed"}
++
++
++def require(test, message):
++    if not test:
++        raise InvalidRecord(message)
++
++
++def number(value, label, minimum=0):
++    require(type(value) is int and value >= minimum, f"{label} must be an integer >= {minimum}")
++    return value
++
++
++def exact_keys(obj, keys, label):
++    require(isinstance(obj, dict) and set(obj) == set(keys), f"invalid {label} fields")
++
++
++def plan(packet, active, text_fields):
++    require("repair_reviews" not in packet, "revision 9 has no repair reserve allocation")
++    ceiling = number(packet.get("invalidation_science_rerun_ceiling"), "rerun ceiling")
++    require(ceiling <= 3 and (packet["hybrid"] or ceiling == 0), "shared three-rerun ceiling")
++    authority = packet.get("reduced_rerun_authority")
++    if packet["hybrid"] and ceiling < 3:
++        text_fields(packet, ("reduced_rerun_authority",))
++    else:
++        require(authority == "", "reduced rerun authority applies only to a narrower hybrid packet")
++
++    recovery = {f"invalidation-rerun-{j}" for j in range(1, ceiling + 1)}
++    budgets = packet.get("budget_allocations")
++    exact_keys(budgets, {"science"} | recovery, "science allocations")
++    for key, allocation in budgets.items():
++        exact_keys(allocation, active, f"{key} allocation")
++        for metric, amount in allocation.items():
++            reserved = key in recovery and metric in {"workers", "cpu_ms", "wall_ms", "memory_bytes", "output_bytes"}
++            number(amount, f"{key}.{metric}", int(reserved))
++            require(amount <= active[metric]["aggregate"], f"allocation exceeds shared science cap: {key}.{metric}")
++    for metric, definition in active.items():
++        if definition["aggregation"] in {"sum", "elapsed"}:
++            require(sum(a[metric] for a in budgets.values()) <= definition["aggregate"],
++                    f"allocations exceed shared science aggregate: {metric}")
++
++    support = packet.get("support_plan")
++    exact_keys(support, {"per_job", "estimated_work", "scope_and_permissions", "controls_and_evidence"},
++               "support plan")
++    text_fields(support, ("estimated_work", "scope_and_permissions", "controls_and_evidence"))
++    per_job = support["per_job"]
++    require(isinstance(per_job, dict) and set(per_job) in (SUPPORT_METRICS, SUPPORT_METRICS | ACCELERATOR),
++            "support needs per-job safety controls, not a support aggregate")
++    for metric, limit in per_job.items():
++        number(limit, f"support per job {metric}", 1)
++
++    safety = packet.get("safety_limits")
++    combined = COMBINED | ({"device_memory_bytes"} if "device_memory_bytes" in (active.keys() | per_job.keys()) else set())
++    exact_keys(safety, combined | {"minimum_free_bytes"}, "shared physical safety")
++    for metric, limit in safety.items():
++        number(limit, f"shared safety {metric}", 1)
++    for metric in combined:
++        require(per_job.get(metric, 0) <= safety[metric], f"support limit exceeds shared safety: {metric}")
++        if metric in active:
++            require(active[metric]["aggregate"] <= safety[metric], f"science limit exceeds shared safety: {metric}")
++    return budgets
++
++
++def verify_refs(root, evidence, names):
++    exact_keys(evidence, names, "evidence")
++    for name, ref in evidence.items():
++        exact_keys(ref, {"path", "sha256"}, name)
++        path = metadata.safe_file(root, ref["path"])
++        with path.open("rb") as stream:
++            require(file_digest(stream, "sha256").hexdigest() == ref["sha256"], f"stale evidence: {name}")
++
++
++def job(event, limits, intervals):
++    exact_keys(event["charges"], set(limits) - {"wall_ms"}, "job charges")
++    start = number(event["start_ms"], "job start")
++    end = number(event["end_ms"], "job end", start + 1)
++    amount = event["charges"] | {"wall_ms": end - start}
++    for metric, value in amount.items():
++        number(value, metric)
++        require(value <= limits[metric], f"per-job cap exceeded: {metric}")
++    number(event["free_bytes"], "observed free storage")
++    intervals.append((start, end, amount))
++    return amount
++
++
++def wall_union(intervals):
++    covered, right = 0, 0
++    for start, end in sorted(intervals):
++        covered += max(0, end - max(start, right))
++        right = max(right, end)
++    return covered
++
++
++def physical_peak(intervals, metric):
++    deltas = Counter()
++    for start, end, amount in intervals:
++        deltas[start] += amount[metric]
++        deltas[end] -= amount[metric]
++    used, peak = 0, 0
++    for point in sorted(deltas):
++        used += deltas[point]
++        peak = max(peak, used)
++    return peak
++
++
++def check_physical(packet, intervals):
++    safety = packet["safety_limits"]
++    paired = tuple(name for name in safety if name != "minimum_free_bytes")
++    events = []
++    for start, end, amount in intervals:
++        events.append((start, 1, amount))
++        events.append((end, -1, amount))
++    active, simultaneous = 0, Counter()
++    for _, direction, amount in sorted(events, key=lambda item: item[:2]):
++        active += direction
++        require(active <= packet["campaign"]["max_concurrency"], "max concurrent jobs exceeded")
++        for metric in paired:
++            simultaneous[metric] += direction * amount.get(metric, 0)
++            require(simultaneous[metric] <= safety[metric], f"combined physical safety exceeded: {metric}")
++
++
++def bound_prefix(root, ledger):
++    """Bind the exact prior complete ledger whenever a recorded session changes."""
++    current = ledger
++    while True:
++        exact_keys(current, {"schema", "task_id", "packet_sha256", "previous", "events"}, "v2 ledger")
++        require(type(current["schema"]) is int and current["schema"] == 2, "unsupported ledger schema")
++        rows = current["events"]
++        require(isinstance(rows, list) and all(isinstance(row, dict) for row in rows),
++                "ledger events must be an array of records")
++        boundaries = [i for i in range(1, len(rows))
++                      if rows[i].get("session") != rows[i-1].get("session")]
++        prior = current["previous"]
++        if not boundaries:
++            require(prior is None, "unexpected previous ledger before any session boundary")
++            return
++        verify_refs(root, {"previous": prior}, {"previous"})
++        earlier = metadata.load(root, prior["path"], schemas=(2,), max_bytes=None)
++        require(earlier.get("task_id") == current["task_id"] and
++                earlier.get("packet_sha256") == current["packet_sha256"] and
++                earlier.get("events") == rows[:boundaries[-1]],
++                "previous ledger is not the exact retained session prefix; no reset")
++        current = earlier
++
++
++def accounting(root, packet, ledger, active, text_fields):
++    bound_prefix(root, ledger)
++    budgets = packet["budget_allocations"]
++    safety, support_caps = packet["safety_limits"], packet["support_plan"]["per_job"]
++    questions = {row["id"]: row["questions"] for row in packet["campaign"]["stages"]}
++    ids, initial_questions, releases, invalidations, repairs = set(), set(), {}, {}, {}
++    configurations, admissions, used_invalidations = set(), set(), set()
++    promoted, consumed, continued = set(), set(), set()
++    science, support, intervals, sessions = [], [], [], set()
++    last_end, session = 0, None
++    generic = {"sequence", "id", "stage", "session", "kind"}
++    timed = {"start_ms", "end_ms", "charges", "free_bytes"}
++    for ordinal, event in enumerate(ledger["events"], 1):
++        require(generic <= event.keys(), "missing event identity")
++        require(number(event["sequence"], "sequence", 1) == ordinal, "no event counter reset")
++        text_fields(event, ("id", "stage", "session", "kind"))
++        key, stage, kind = event["id"], event["stage"], event["kind"]
++        require(key not in ids and stage in questions, "duplicate event or unregistered stage")
++        ids.add(key)
++        if event["session"] != session:
++            session = event["session"]
++            require(session not in sessions, "reused session identity")
++            sessions.add(session)
++        if kind == "invalidate":
++            exact_keys(event, generic | {"prior", "evidence"}, "invalidation")
++            previous = event["prior"]
++            require(isinstance(previous, str) and previous in releases and previous not in used_invalidations,
++                    "invalidation must identify one previously recorded release")
++            require(releases[previous]["outcome"] not in {"valid_negative", "resource_incomplete"},
++                    "valid negative or genuine resource INCOMPLETE cannot trigger an invalidation rerun")
++            verify_refs(root, event["evidence"], {"failure_record", "invalidation_finding"})
++            invalidations[key] = previous
++            used_invalidations.add(previous)
++            continue
++        if kind == "support":
++            support_fields = {"operation", "scope", "evidence", "repair"}
++            exact_keys(event, generic | timed | support_fields, "support job")
++            require(event["scope"] == "support-only" and event["operation"] in SUPPORT_OPERATIONS,
++                    "new scientific traversal cannot be charged as support")
++            report = event["repair"]
++            evidence = {"receipt", "permission_and_scope"}
++            if event["operation"] == "repair":
++                exact_keys(report, {"operator", "reviewer", "prior_invalidation", "safe_progress"}, "repair")
++                text_fields(report, ("operator", "reviewer"))
++                require(report["safe_progress"] is True and report["operator"].strip().casefold() !=
++                        report["reviewer"].strip().casefold(), "repair requires safe progress and separate review")
++                invalidation = report["prior_invalidation"]
++                require(invalidation is None or isinstance(invalidation, str) and invalidation in invalidations,
++                        "repair does not bind a recorded invalidation")
++                evidence |= REPAIR_EVIDENCE
++                if "readmission" in event["evidence"]:
++                    evidence.add("readmission")
++                repairs[key] = (invalidation, event["evidence"], event["end_ms"])
++            else:
++                require(report is None, "repair evidence belongs to a repair job")
++            limits = support_caps
++        elif kind == "science":
++            fields = {"release", "allocation", "question", "outcome", "prior", "repair", "evidence"}
++            exact_keys(event, generic | timed | fields, "science job")
++            text_fields(event, ("question", "allocation", "release", "outcome"))
++            require(packet["hybrid"] and packet["mode"] != "Administrative",
++                    "science outside a hybrid science plan")
++            require(event["question"] in questions[stage], "unregistered question for this stage")
++            allocation, release = event["allocation"], event["release"]
++            require(allocation in budgets and event["outcome"] in SCIENCE_OUTCOMES,
++                    "unallocated science or unrecognized outcome")
++            source = event["prior"]
++            evidence = {"permission", "admission", "freeze", "run_identity", "receipt"}
++            if release in {"invalidation_rerun", "uncertain_invalidation_rerun"}:
++                slot = len(consumed) + 1
++                require(slot <= packet["invalidation_science_rerun_ceiling"] and allocation == f"invalidation-rerun-{slot}",
++                        "shared invalidation scientific rerun ceiling or allocation exceeded")
++                repair = event["repair"]
++                require(isinstance(source, str) and source in invalidations and source not in consumed and
++                        isinstance(repair, str) and repair in repairs and repairs[repair][0] == source,
++                        "rerun needs an unused documented invalidation and its reviewed repair")
++                before = releases[invalidations[source]]
++                require(event["question"] == before["question"], "rerun changes the scientific question")
++                corrected, repaired_at = repairs[repair][1:]
++                refs = event["evidence"]
++                require(isinstance(refs, dict) and "readmission" in corrected and
++                        refs.get("admission") == corrected["readmission"] and
++                        refs.get("freeze") == corrected["refreeze"] and
++                        refs["freeze"]["sha256"] != before["evidence"]["freeze"]["sha256"] and
++                        refs["admission"]["sha256"] not in admissions and
++                        repaired_at <= number(event["start_ms"], "science start"),
++                        "fresh affected re-admission or refreeze missing")
++                if release == "uncertain_invalidation_rerun":
++                    require(event["outcome"] == "unsealed", "uncertain release must retain the unsealed disposition")
++                consumed.add(source)
++            elif release == "checkpoint_continuation":
++                require(event["repair"] is None and isinstance(source, str) and source in releases and
++                        source not in continued and source not in used_invalidations and
++                        releases[source]["allocation"] == allocation and
++                        releases[source]["question"] == event["question"] and
++                        releases[source]["outcome"] in {"provisional", "resource_incomplete"} and
++                        event["evidence"].get("freeze") == releases[source]["evidence"]["freeze"] and
++                        releases[source]["end_ms"] <= number(event["start_ms"], "continuation start"),
++                        "continuation needs its checkpoint, remaining scope, unchanged freeze and allocation")
++                evidence |= {"checkpoint", "remaining_scope"}
++                continued.add(source)
++            elif release == "first_certification":
++                question = event["question"]
++                require(allocation == "science" and event["repair"] is None and isinstance(source, str)
++                        and source in releases and question not in promoted and source not in used_invalidations
++                        and packet["mode"] in {"Certification", "Mixed"}
++                        and releases[source]["outcome"] == "provisional"
++                        and releases[source]["question"] == question
++                        and event["evidence"].get("admission", {}).get("sha256") not in admissions
++                        and releases[source]["end_ms"] <= number(event["start_ms"], "certification start"),
++                        "first certification needs a valid retained provisional source and separate authorization")
++                evidence.add("certification_qualification")
++                promoted.add(question)
++            else:
++                require(release == "initial" and allocation == "science" and source is None and
++                        event["repair"] is None and event["question"] not in initial_questions,
++                        "initial release may not replay a question or conceal a rerun")
++                initial_questions.add(event["question"])
++            limits = {n: row["per_attempt"] for n, row in active.items()}
++        else:
++            raise InvalidRecord("unrecognized event; no reset or relabeled science")
++
++        verify_refs(root, event["evidence"], evidence)
++        charges = job(event, limits, intervals)
++        require(event["end_ms"] >= last_end, "observation clock reset")
++        last_end = event["end_ms"]
++        require(event["free_bytes"] >= safety["minimum_free_bytes"], "storage headroom violated")
++        if kind == "support":
++            support.append((event["start_ms"], event["end_ms"], charges))
++        else:
++            identity = event["evidence"]["run_identity"]["sha256"]
++            require(identity not in configurations, "science requires a fresh run identity")
++            configurations.add(identity)
++            admissions.add(event["evidence"]["admission"]["sha256"])
++            releases[key] = event
++            science.append((allocation, event["start_ms"], event["end_ms"], charges))
++
++    check_physical(packet, intervals)
++    def science_total(rows, metric):
++        action = active[metric]["aggregation"]
++        if action == "elapsed":
++            return wall_union((a, b) for _, a, b, _ in rows)
++        if metric in COMBINED | {"device_memory_bytes"}:
++            return physical_peak(((a, b, cost) for _, a, b, cost in rows), metric)
++        amounts = (charges[metric] for _, _, _, charges in rows)
++        return sum(amounts) if action == "sum" else max(amounts, default=0)
++
++    totals = {n: science_total(science, n) for n in active}
++    for metric, value in totals.items():
++        require(value <= active[metric]["aggregate"], f"shared scientific aggregate exceeded: {metric}")
++    for slot, caps in budgets.items():
++        rows = [row for row in science if row[0] == slot]
++        for metric, cap in caps.items():
++            require(science_total(rows, metric) <= cap, f"science allocation exceeded: {slot}.{metric}")
++    support_used = {}
++    for metric in support_caps:
++        if metric == "wall_ms":
++            support_used[metric] = wall_union((a, b) for a, b, _ in support)
++        elif metric in COMBINED | {"device_memory_bytes"}:
++            support_used[metric] = physical_peak(support, metric)
++        else:
++            support_used[metric] = sum(job[metric] for _, _, job in support)
++    return {"task_id": packet["task_id"], "event_count": len(ledger["events"]),
++            "recorded_invalidation_reruns": len(consumed), "recorded_repairs": len(repairs),
++            "recorded_first_certifications": len(promoted),
++            "scientific_actuals": totals, "support_actuals": support_used,
++            "remaining_scientific_consumable": {n: row["aggregate"] - totals[n]
++                                                 for n, row in active.items() if row["aggregation"] != "max"},
++            "status": "RECORDED_ARITHMETIC_CONSISTENT"}

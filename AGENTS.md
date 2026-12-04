@@ -1,4 +1,4 @@
-# Lobster Construction Lab — execution-agent entry point — revision 6
+# Lobster Construction Lab — execution-agent entry point — revision 7
 
 ## Intake and authority
 
@@ -20,7 +20,7 @@ Agents may improve or replace algorithms within authority. Before consequential 
 
 ## Execution and evidence
 
-Follow the consolidated [execution protocol](docs/RESEARCH_EXECUTION.md) for mode-specific executed admission, qualifications, scientific release, recovery, accounting and STOP. In particular, all future hybrid packets including Discovery carry THREE separately budgeted, independently reviewed defect reserves and at most ONE qualifying invalidation rerun under shared aggregate caps. No resets; resource INCOMPLETE is not a defect. No standing permission for new installs, paid use, security changes, upstream writes or unbounded work. Ordinary in-scope edits, reading, review and authorized checks need no repeat approval. [Operations](docs/OPERATIONS.md) describes actual CLI behavior, not additional authority. Preserve Windows launchers and the standard-library path; do not change PowerShell execution policy or other permission settings.
+Follow the consolidated [execution protocol](docs/RESEARCH_EXECUTION.md) for executed admission, qualification, scientific release, recovery, accounting and STOP. In newly issued hybrid packets, including Discovery, correct all safely resolvable in-scope defects with separate review and no repair-count cap or arbitrary cumulative support deadline. Meter support separately. Reserve three separately allocated qualifying scientific invalidation reruns unless the Owner expressly authorizes fewer. Their shared ceiling applies across the entire packet and all stages, sessions, modes and run identities. Retain original bytes, regression, affected requalification, refreeze and fresh admission; real scientific exhaustion remains INCOMPLETE. Earlier issued contracts retain their original limits. No standing permission for new installs, paid use, security changes, upstream writes or unbounded science. Ordinary in-scope edits, reading, review and authorized checks need no repeat approval. [Operations](docs/OPERATIONS.md) describes actual CLI behavior. Preserve Windows launchers and the standard-library path; do not change PowerShell execution policy or other permission settings.
 
 Follow [repository continuity](docs/REPOSITORY_CONTINUITY.md) for checkpoint evidence, local/remote identity, scope, privacy, Git publication and one writer. `runs/` is ignored; preserve reviewable artifacts under tracked evidence or documented immutable exclusions. New source/config/environment requires new run identity; local run lock is not global scheduling. Use [knowledge lifecycle](docs/KNOWLEDGE_PROTOCOL.md) after finalizing sources. Lead reports with actual outcome/scope, why the work helps mathematics, evidence references, limitations and one current action; never infer acceptance from commit or push.
 

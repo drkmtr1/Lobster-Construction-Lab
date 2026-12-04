@@ -3,12 +3,11 @@
 Use --help for commands. JSON records are optional aids to the complete S06 packet.
 Source hashes detect inconsistent copies; they are not adoption certificates.
 
-Accounting conventions: budget_allocations[*].wall_ms are absolute deadlines
-from the ONE campaign origin; metrics.wall_ms.per_attempt is an attempt duration.
-Peak charges for workers/memory/device memory must be conservative simultaneous
-combined campaign observations, not maxima of separate overlapping processes.
-The same conservative value is checked against the attempt cap; it may overbound
-that attempt. This helper does not meter execution or establish sample completeness.
+Accounting dispatches by the committed packet template at the packet's frozen
+checkpoint. Schema 1 retains its single campaign-clock deadlines. Schema 2
+separates support job observations from the finite scientific account and
+checks combined physical safety. Neither schema meters execution or establishes
+sample completeness, reviewer independence or authority.
 """
 from __future__ import annotations
 
@@ -22,8 +21,10 @@ import sys
 
 try:
     from . import governance_metadata as metadata
+    from . import recovery_accounting as recovery
 except ImportError:
     import governance_metadata as metadata
+    import recovery_accounting as recovery
 
 
 NOTICE = ("Administrative structure/identity checks only: no scientific acceptance, "
@@ -49,6 +50,12 @@ STANDARD_METRICS = {
     "device_memory_bytes": "max",
 }
 TEMPLATE = "handoffs/templates/packet_fields.json"
+SCHEMA_2_SOURCES = SOURCES + (
+    "docs/CONTEXT_PROTOCOL.md", "docs/OPERATIONS.md", "docs/KNOWLEDGE_PROTOCOL.md",
+    "docs/REPOSITORY_CONTINUITY.md", "docs/QUALIFICATION_REGISTER.md",
+    "docs/GOVERNANCE_METADATA.md", "handoffs/RESEARCH_PACKET_TEMPLATE.md", TEMPLATE,
+    "tools/lcl_workflow.py", "tools/recovery_accounting.py", "tools/governance_metadata.py",
+)
 InvalidRecord = metadata.InvalidRecord
 
 
@@ -76,9 +83,9 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def source_bindings(root, commit):
+def source_bindings(root, commit, schema=1):
     result = {}
-    for path in SOURCES:
+    for path in SCHEMA_2_SOURCES if schema == 2 else SOURCES:
         data = blob(root, commit, path)
         text = data.decode("utf-8")
         result[path] = {"sha256": digest(data), "heading": text.splitlines()[0],
@@ -122,21 +129,37 @@ def context(root, ref):
     return "\n".join(lines)
 
 
-def packet_new(root, ref, task_id, hybrid):
-    commit = checkpoint(root, ref)
+def committed_template(root, commit):
     packet = json.loads(blob(root, commit, TEMPLATE).decode("utf-8"),
                         object_pairs_hook=metadata.unique,
                         parse_constant=metadata.bad_constant,
                         parse_float=metadata.finite_float)
     if packet.get("kind") != "lcl-workflow-packet":
         raise InvalidRecord("this checkpoint predates the workflow packet template; use its original procedure")
+    schema = packet.get("schema")
+    if type(schema) is not int or schema not in {1, 2}:
+        raise InvalidRecord("unrecognized frozen packet template schema")
+    if schema == 2:
+        header = blob(root, commit, "docs/LCL_DIRECTOR_POLICY_BASELINE.md").decode("utf-8").splitlines()[0]
+        if header != "# LCL — Director policy baseline, revision 9":
+            raise InvalidRecord("schema 2 requires the released revision 9 baseline at its checkpoint")
+    return packet
+
+
+def packet_new(root, ref, task_id, hybrid):
+    commit = checkpoint(root, ref)
+    packet = committed_template(root, commit)
     packet.update(task_id=task_id, hybrid=hybrid, source_checkpoint=commit,
-                  sources=source_bindings(root, commit))
+                  sources=source_bindings(root, commit, packet["schema"]))
     packet["state_action"] = section(blob(root, commit, "STATE.md").decode("utf-8"), "One next action")
     if not hybrid:
-        for name in ("repair-1", "repair-2", "repair-3"):
-            packet["budget_allocations"].pop(name, None)
-        packet["repair_reviews"] = {}
+        if packet["schema"] == 1:
+            for name in ("repair-1", "repair-2", "repair-3"):
+                packet["budget_allocations"].pop(name, None)
+            packet["repair_reviews"] = {}
+        else:
+            packet["budget_allocations"] = {"science": {}}
+            packet["invalidation_science_rerun_ceiling"] = 0
     return packet
 
 
@@ -154,11 +177,12 @@ def text_fields(record, fields):
 
 
 def resource_plan(packet):
+    standard = STANDARD_METRICS | (recovery.SCIENCE_METRICS if packet["schema"] == 2 else {})
     metrics = packet.get("metrics")
-    if not isinstance(metrics, dict) or set(metrics) != set(STANDARD_METRICS):
+    if not isinstance(metrics, dict) or set(metrics) != set(standard):
         raise InvalidRecord("declare all standard metrics, with a reason for every N/A")
     active = {}
-    for name, agg in STANDARD_METRICS.items():
+    for name, agg in standard.items():
         value = metrics[name]
         if not isinstance(value, dict) or set(value) != {"aggregation", "per_attempt", "aggregate", "not_applicable_reason"}:
             raise InvalidRecord(f"invalid metric definition: {name}")
@@ -178,6 +202,11 @@ def resource_plan(packet):
             active[name] = value
     if packet["hybrid"] and not {"workers", "cpu_ms", "wall_ms", "memory_bytes", "output_bytes"}.issubset(active):
         raise InvalidRecord("hybrid packets require worker/CPU/wall/memory/output caps")
+    if packet["schema"] == 2:
+        if packet["hybrid"] and not recovery.SCIENCE_METRICS.keys() <= active.keys():
+            raise InvalidRecord("revision 9 hybrid science requires read, write and scratch limits")
+        recovery.plan(packet, active, text_fields)
+        return active
     reserves = packet.get("budget_allocations")
     required = {"preparation", "science", "review_audit_publication", "invalidation_rerun"}
     if packet["hybrid"]:
@@ -213,14 +242,17 @@ def resource_plan(packet):
 
 
 def packet_check(root, name, historical=False):
-    packet = metadata.load(root, name)
+    packet = metadata.load(root, name, schemas=(1, 2))
     if packet.get("kind") != "lcl-workflow-packet" or packet.get("record_state") != "FILLED_FOR_REVIEW":
         raise InvalidRecord("packet is a DRAFT or wrong kind; fill it for review without claiming authorization")
     text_fields(packet, TEXT_FIELDS)
     if packet.get("mode") not in MODES or type(packet.get("hybrid")) is not bool:
         raise InvalidRecord("declare valid mode and explicit boolean hybrid")
     commit = checkpoint(root, packet.get("source_checkpoint", "INVALID"))
-    expected = source_bindings(root, commit)
+    schema = packet.get("schema")
+    if type(schema) is not int or schema != committed_template(root, commit)["schema"]:
+        raise InvalidRecord("packet schema differs from its frozen checkpoint; no policy migration")
+    expected = source_bindings(root, commit, schema)
     if packet.get("sources") != expected:
         raise InvalidRecord("frozen source bindings do not match their single checkpoint")
     if not historical:
@@ -242,7 +274,7 @@ def packet_check(root, name, historical=False):
     integer(campaign.get("max_concurrency"), "max_concurrency", 1)
     if len(stages) > maximum:
         raise InvalidRecord("stage count exceeds fixed campaign maximum")
-    identifiers = set()
+    identifiers, questions, question_hashes = set(), {}, {}
     for stage in stages:
         if not isinstance(stage, dict):
             raise InvalidRecord("invalid stage")
@@ -251,15 +283,39 @@ def packet_check(root, name, historical=False):
         if stage["id"] in identifiers:
             raise InvalidRecord("duplicate stage identifier")
         identifiers.add(stage["id"])
+        if schema == 2:
+            bindings = stage.get("questions")
+            if not isinstance(bindings, dict) or any(not key.strip() for key in bindings):
+                raise InvalidRecord("declare exact scientific question bindings per stage")
+            recovery.verify_refs(root, bindings, set(bindings))
+            for key, reference in bindings.items():
+                if key in questions and questions[key] != reference:
+                    raise InvalidRecord("one question cannot change its frozen specification across stages")
+                identity = reference["sha256"]
+                if identity in question_hashes and question_hashes[identity] != key:
+                    raise InvalidRecord("the same frozen question cannot have two identities")
+                questions[key] = reference
+                question_hashes[identity] = key
     text_fields(campaign, ("terminal_conditions", "reassessment_triggers"))
     return packet
 
 
 def accounting(root, packet_name, ledger_name, historical=False):
     packet = packet_check(root, packet_name, historical)
-    ledger = metadata.load(root, ledger_name)
+    ledger = (metadata.load(root, ledger_name, schemas=(2,), max_bytes=None)
+              if packet["schema"] == 2 else metadata.load(root, ledger_name))
     if ledger.get("task_id") != packet["task_id"] or ledger.get("packet_sha256") != digest(metadata.safe_file(root, packet_name).read_bytes()):
         raise InvalidRecord("accounting ledger must bind the exact packet and task")
+    schema = ledger.get("schema", 1 if packet["schema"] == 1 else None)
+    if type(schema) is not int or schema != packet["schema"]:
+        raise InvalidRecord("ledger schema differs from its frozen packet; no policy migration")
+    if packet["schema"] == 2:
+        return recovery.accounting(root, packet, ledger, resource_plan(packet), text_fields) | {
+            "notice": NOTICE,
+            "limitations": "Reported records only. Commit the ledger prefix at each session transfer. "
+                           "Capture actual runtime receipts separately; structurally valid records "
+                           "cannot establish controls, evidence completeness, truth or authority.",
+        }
     entries = ledger.get("events")
     if not isinstance(entries, list):
         raise InvalidRecord("ledger events must be an array")

@@ -1,0 +1,7 @@
+# Revision 9 recovery-policy transition
+
+The December 4, 2026 Owner request authorizes a prospective Track B amendment. The live starting checkpoint is `f0ce6ac1d4c7c3fdfd88881c486a5e9a1798cbee`. The amendment separates necessary support from finite science, removes the prospective numerical repair count, and provides three dedicated qualifying invalidation rerun allocations across one hybrid packet by default. Issued contracts preserve their original terms. D350 remains at its terminal C01/S04 review boundary. [Owner request](OWNER_REQUEST.txt) · [Original intake manifest and link bases](PRIOR_AND_OWNER_MANIFEST.json)
+
+The attached material is retained byte for byte as reference evidence. The integrated repository release passed its [independent P04 challenge](P04_REVIEW.md) and [executed administrative controls](VALIDATION.md). The prior files are retrievable by original path at the recorded starting checkpoint. Resolve links in those copies relative to their recorded source origins. [Supplied draft change map](owner_bundle/CLAUSE_MAP.md) · [Actual clause map](CLAUSE_MAP.md)
+
+The exact repository mirror for the Owner is [Director v41](../../../chatgpt_project/PROJECT_INSTRUCTIONS.md). The full baseline for Project sources is [revision 9](../../../docs/LCL_DIRECTOR_POLICY_BASELINE.md). Applying external Project settings and sources is an Owner action, separately verified. A checkout draft does not change the live repository or confer scientific authority.
