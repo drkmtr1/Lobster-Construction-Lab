@@ -2150,3 +2150,7 @@ Separately record the [Director-accepted D348 symbolic scope](../evidence/valida
 ## D349 reviewed symbolic adaptive obstruction and supplier exit
 
 The [single selection record](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/DECISION.md) owns the full milestone and method comparison. The all-placement star width obstruction and heterogeneous independent suppliers justify the symbolic S04 exit. All five primary and both comparator cases remain UNVISITED / NOT RELEASED. No executed admission, numerical promotion, reserve or rerun. C02 KEEP. Sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/CLOSEOUT.md).
+
+## D349 Director acceptance and D350 intake
+
+Separately record the [Director-accepted D349 symbolic scope](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/D349_ACCEPTANCE.md). Preserve all D349 unvisited criteria and the distinction between named adaptive architecture limits and the ordinary residual. D350 alone is Owner-forwarded after separate live readback. C02 KEEP baseline revision 8/v40.

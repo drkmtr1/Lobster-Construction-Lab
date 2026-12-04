@@ -6946,7 +6946,7 @@ Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/val
 
 ## D349 heterogeneous multi-port renewal and exact boundary decomposition
 
-Independently reviewed symbolic closeout pending Director C01/S04. Exact closed-cut triples and named shared-endpoint extraction give the precise crossing-seam bottleneck. The genuine proper-cut threshold K≥M−2 is sharp for M≥5. Known graceful star-core families have unbounded optimal adaptive port width over every N placement. Star coronas require linear individual pending receipts at an early proper cut. Odd corridors independently supply both unbounded port arities at length nine under exact moment balances and equal totals. Even corridors have exact fixed-length all-low-gap quota support by residue matching and reversible period surgery. No strict ordinary coverage expansion. Discovery UNVISITED / NOT RELEASED. [Boundaries](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/BOUNDARIES.md) · [Odd ports](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/PORTS.md) · [Even selector](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/EVEN.md).
+Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/D349_ACCEPTANCE.md). Exact closed-cut triples and named shared-endpoint extraction give the precise crossing-seam bottleneck. The genuine proper-cut threshold K≥M−2 is sharp for M≥5. Known graceful star-core families have unbounded optimal adaptive port width over every N placement. Star coronas require linear individual pending receipts at an early proper cut. Odd corridors independently supply both unbounded port arities at length nine under exact moment balances and equal totals. Even corridors have exact fixed-length all-low-gap quota support by residue matching and reversible period surgery. No strict ordinary coverage expansion. Discovery UNVISITED / NOT RELEASED. [Boundaries](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/BOUNDARIES.md) · [Odd ports](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/PORTS.md) · [Even selector](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/EVEN.md).
 
 ```lcl-capability
 {
@@ -6956,7 +6956,7 @@ Independently reviewed symbolic closeout pending Director C01/S04. Exact closed-
     "D349"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Heterogeneous corridor renewal and exact adaptive seam width",
   "aliases": [
     "closed cut",
@@ -6968,7 +6968,7 @@ Independently reviewed symbolic closeout pending Director C01/S04. Exact closed-
   "mechanism": "Use exact source/target/host event triples for closed cuts, signed translations for multi-port renewal, and reversible residue matching for even corridors.",
   "input": "Actual named core sweep, exact port quotas and independently packed suffix at a compatible shared vertex.",
   "topology": "Actual lobster cores with the stated odd or even corridors, and separate all-placement star-core obstructions.",
-  "domain": "Independently reviewed exact symbolic scope pending Director C01/S04. Discovery unreleased.",
+  "domain": "Director-accepted exact symbolic scope. Discovery unreleased.",
   "ports": "Actual designated off-path core leaves, common active endpoint and named retained suffix.",
   "resources": "Both stretched palettes, actual port receipts, event triples, signed shifts and width packets.",
   "output": "Exact closed cuts and bottleneck width, heterogeneous odd-corridor suppliers, all-low-gap fixed-even-length quota support, and unbounded adaptive width/raw carry on the named star families.",
@@ -6984,6 +6984,7 @@ Independently reviewed symbolic closeout pending Director C01/S04. Exact closed-
   ],
   "disposition": [
     "research/FINDINGS.md::## D349 heterogeneous multi-port renewal and exact boundary decomposition",
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/D349_ACCEPTANCE.md",
     "evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/MATH_REVIEW.md",
     "evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/CLOSEOUT.md"
   ],
