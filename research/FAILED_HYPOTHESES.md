@@ -1963,3 +1963,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D344 zero-offset and fixed-geometry run restrictions
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md). A star core with at least three outer vertices and positive quotas at all outers has no Z placement. The second outer coordinate has no available zero-offset receipt. A separate feasible fixed B path geometry can force an unbounded number of maximal same-host runs. Neither scope excludes adaptive unrestricted nested allocation. E's recorded Z nonfinding remains PROVISIONAL. [Proofs](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md) · [Results](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/RESULTS.md).
+
+## D345 fixed-frame K and B obstructions
+
+Long own-band reflected chains can force failure of K at a stipulated star placement, even though B succeeds there. Other stipulated star placements have short cross-band K completions but an actual host that cannot receive its required own-band resource, excluding B at that frame. Primitive opposite-shift cycles need not be consecutive although the prescribed greedy realization is. The independent adaptive rescue and provisional six-original comparison exclude applying the fixed-frame negative scope to those full originals. [Proofs](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/PROOFS.md) · [Results](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RESULTS.md).

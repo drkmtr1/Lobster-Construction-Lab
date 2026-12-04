@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "intake_utc": "2026-12-04T18:21:19Z",
+  "expiry_utc": "2026-12-06T18:21:19Z",
+  "director_reviewed_D344": "7f230f7c13a4789a7886559c81fb66a739249d78",
+  "separate_D344_acceptance": "28bf83319980aac6308f137b7fe7bbe2d4ec0ac4",
+  "separate_D343_acceptance": "9eb09c255bf2b4d714ed5567a145dc9fbeca833d",
+  "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_main": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "scientific_tranches": 1,
+  "scientific_starts": 6,
+  "implementation_qualification": "EXECUTED PASS",
+  "scientific_results": [
+    {
+      "id": "A",
+      "status": "PROVISIONAL_COMPLETE",
+      "result_sha256": "30beaa7c580806543e21b70a7c1d0eb50a76878cb95d0ee8161d349900dd92ec"
+    },
+    {
+      "id": "B",
+      "status": "PROVISIONAL_COMPLETE",
+      "result_sha256": "c7d7c6dced96a03fcbd60b36ed6d25056e5ff0cda12c7be4ff8c72aa562e1f44"
+    },
+    {
+      "id": "C",
+      "status": "PROVISIONAL_COMPLETE",
+      "result_sha256": "628e4f0556aad834325f93af0726f3af974696686f15e36efdbf03bbf05df098"
+    },
+    {
+      "id": "D",
+      "status": "PROVISIONAL_COMPLETE",
+      "result_sha256": "5719e749b187c2e224707c4d2d808013d568fc4faf02a2d911199f4aff3655ad"
+    },
+    {
+      "id": "E",
+      "status": "PROVISIONAL_COMPLETE",
+      "result_sha256": "6650e0e53cc8224ee64d45082dfae9ca982faa7abd49261ad46c67ad89ab2701"
+    },
+    {
+      "id": "F",
+      "status": "PROVISIONAL_COMPLETE",
+      "result_sha256": "28b1a77f4ca24972e13148a80588a63c01f0abb4586de57eb62c4134fb83e865"
+    }
+  ],
+  "scientific_counts": {
+    "ranks": 12360,
+    "frames": 32144,
+    "maps": 2102016,
+    "states": 5876080,
+    "events": 7100683200
+  },
+  "independent_review_counts": {
+    "frames": 5264,
+    "permutations": 126336,
+    "color_choices": 3232,
+    "color_states": 212040,
+    "observations": 2283880,
+    "events": 252497448
+  },
+  "comparator_originals": [
+    "B",
+    "D"
+  ],
+  "witness_pairs": 24,
+  "preparation_reserves_used": 2,
+  "invalidation_reruns": 0,
+  "archive": {
+    "sha256": "70a81ebb6c7622d8e8a88957c078031ab3e22b7463e418cf07acb7ac721fadba",
+    "compressed_bytes": 426190,
+    "indexed_members": 136,
+    "uncompressed_bytes": 2767028
+  },
+  "disposition": "Reviewed single-tranche exit. All numerical results PROVISIONAL. Pending Director C01/S04.",
+  "artifacts": [
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/ACCOUNTING.md",
+      "bytes": 5975,
+      "sha256": "4f53da9eb0a62ea7edb042856d51371bb23efec4a13783ef6c5312aadf92ef78",
+      "git_blob": "5afe37c73b53c9fe0d752252de6afc5dd2c230d9"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/ADMISSION.md",
+      "bytes": 3330,
+      "sha256": "5fb524861de90200cf04bc8cc41e0149e45efcc8aed16f0df425823167aaf782",
+      "git_blob": "a0641ae9d893c7af0e36bac9f9acc979fa3d3319"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/archive345.py",
+      "bytes": 1815,
+      "sha256": "57e111655ead98a1c63d79d743e4f78f230c2d78239c2bcd6a7936da37250fab",
+      "git_blob": "71709a147dc1986c61c1a61cca6785fcecb6912a"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/audit345.py",
+      "bytes": 7712,
+      "sha256": "d09d91749f094e58268b0c7a8b6e0fcb3887920f8912a8147bcd45e0057ebd95",
+      "git_blob": "ca7ed8c1aab722f35f99ad06378ba8505e7c0eb4"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/CLOSEOUT.md",
+      "bytes": 2440,
+      "sha256": "b8c704ae207da093596dceb9c9f425cba6bd8ed276fa70c07bc00e22b51b69d8",
+      "git_blob": "ec6bed2c4f24a8b6bcb8c0b2edf44c3dec3422c7"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/comparator345.py",
+      "bytes": 13613,
+      "sha256": "1d8202cf943f0da0c05889211444312168221de47ea0013a6519b661c0c2d345",
+      "git_blob": "31cd56b441be3d5ac8f75c868b734637be104a32"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/controls345.py",
+      "bytes": 9129,
+      "sha256": "d063ef09abac4190108ffe28022e31d82b79977c84d70493b7181917c65c5d47",
+      "git_blob": "a309e43713876ab5dddc68f37ff6b01226f7a956"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/cycles345.py",
+      "bytes": 12387,
+      "sha256": "b26be7a9ab9db3adc7e45c0d4da523bac125a119029dfc274e1a470fecfad476",
+      "git_blob": "5ae711cafca6e28e93689966ee6dc4e5c34eacbf"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md",
+      "bytes": 2886,
+      "sha256": "f693fbcda3de65600efd9ae42829c38a4e9b44c704617c36dbaaff059d0415b6",
+      "git_blob": "9f968bf34e93d6c7992d6b6b08a5ee906e30c9f3"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/DECISION.md",
+      "bytes": 9717,
+      "sha256": "78887385d6422a37027c7cbdce3b0d20e9dd1eff24b352fd0036d236c57f9fd1",
+      "git_blob": "5d1456fb46c7aa07fda931b252a1e512632fbae2"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/driver345.py",
+      "bytes": 19720,
+      "sha256": "f9c150343d15a6b0821a32a72e86f06a2cae8e122f57b5e2d787ffd8102ae480",
+      "git_blob": "f86539eaee94af0998231a57411d23d56f5d3ed9"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/IMPLEMENTATION_REVIEW.md",
+      "bytes": 3082,
+      "sha256": "f1d0e738da21024c39bdb0d4a9a4b294e62ad704448a428014456a170be95762",
+      "git_blob": "98bb59d27f6cb1774a014c9941d6fbc05c47d7ec"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/INDEPENDENT_REVIEW.md",
+      "bytes": 3038,
+      "sha256": "424b8f73a3ba5ae633764906726d2c8ba96c97f640afabfcccc11a61cd1ca0ac",
+      "git_blob": "c7ded90c58a99eb30dd24db05f3b17dc67c1a4c5"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/INTAKE.md",
+      "bytes": 1978,
+      "sha256": "baf4d4dbd4cada5dbe817f48af346543dd9ced9daa747060f5401a4fe2884aa0",
+      "git_blob": "75d28d712ebc0fd4eec56ad01c1c4a019957023e"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/MATH_REVIEW.md",
+      "bytes": 2578,
+      "sha256": "c61d33162b6983acae46c88b715acc150af2fa4603616af0beaa5814ef5c8519",
+      "git_blob": "c0b1653f20f60b66418dff4ce52c8056efd2edbe"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/ORIGINALS.json",
+      "bytes": 4937,
+      "sha256": "4d9c2cc5741cdf8254baffc1b81771e3476c891ace19bd7499a29f3d579fb28f",
+      "git_blob": "47ba16c8b3a72fe4be5ced1c38a6898c4e73e746"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/PROOFS.md",
+      "bytes": 24095,
+      "sha256": "ccfacc522753c7ac892eaf9cbadaa05b9c5c6368e4c8fad5a2d70eb7cdd2c8b8",
+      "git_blob": "c89d4954174dfc525ca14a8382b1a75194b4a6d8"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/QUALIFICATION.json",
+      "bytes": 47189,
+      "sha256": "066b65bd7085d3c3bc28568d099db8063ba70fd656859c435c66942a0e145dd3",
+      "git_blob": "d21a1dfc1b0c4e56822f331840a9ac365a641a5d"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RAW_EVIDENCE.zip",
+      "bytes": 426190,
+      "sha256": "70a81ebb6c7622d8e8a88957c078031ab3e22b7463e418cf07acb7ac721fadba",
+      "git_blob": "57fd0d3a1d550fc4433b9a0edca0fc58d16384b1"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RAW_INDEX.json",
+      "bytes": 16563,
+      "sha256": "2bd154603194155fd61eb57b303d0b3d1488a3a3adf35d3f199d1a33363b56db",
+      "git_blob": "9d96dd778d191e00935e2412357fd51010f9f9b1"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RECOVERY.md",
+      "bytes": 3686,
+      "sha256": "5e9f819a2240bf2c05d08fba7239b45f2951ed79ebb451da834ba62573a247db",
+      "git_blob": "1cbf1af5aa55f0930813a5417b5a5bcd24d49dd9"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/REGISTRATION.md",
+      "bytes": 5206,
+      "sha256": "fa8ccf9e3a11cb38e1860cf8eabb9fc2fb94997b94c7857a0ac1f7cdf7e64615",
+      "git_blob": "c251b131cab8dd7ba71cb4f744bc55eaefb13a05"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RELEASE.json",
+      "bytes": 319,
+      "sha256": "6664654c2d6c39ba6efc62256376c37c72798d4926aaf3c1f4dfff9ccac1c998",
+      "git_blob": "69fc95a9bd16b53b2c42c54cc3a885cd1b35594a"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/release345.py",
+      "bytes": 559,
+      "sha256": "d3ae1694828dfc7ab67773119296171e7e03a9b43125eb38bd4d640b063d42da",
+      "git_blob": "593252dce552e8f28b730bfd13fc5380a8320956"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RESULTS.md",
+      "bytes": 6291,
+      "sha256": "a1f8a9e566f92dba169c7423a35a8f884a9449285d30838190e59d22f1d776fc",
+      "git_blob": "927451ec54b01a0480331a220942809750e21811"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/SOURCE_FREEZE.json",
+      "bytes": 23980,
+      "sha256": "e070765971deea2a1d33299db2080584f5b6ba223fcbe68dfb933e9d8a61aadf",
+      "git_blob": "24997b5a4cd33fefecca52a2c5eb7d92aebfe9f8"
+    },
+    {
+      "path": "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/worker345.py",
+      "bytes": 4791,
+      "sha256": "9d296839e8820a958559fd19b03274a16fa40c78deb04c50e17517b5e1787335",
+      "git_blob": "b2d9f3830d8772aff2a5c49414910b91f27cdc74"
+    },
+    {
+      "path": "handoffs/CODEX-20261204-d345-signed-displacement-cycles.md",
+      "bytes": 2176,
+      "sha256": "df353017fb61420bac9c16e233f6adcfc30e78215b6148ef2ed72764fdcae12d",
+      "git_blob": "8cc0b54364652f95567b352c522188c25887bfd2"
+    }
+  ],
+  "publication_whitespace_dispositions": [
+    {
+      "source": "comparator345.py",
+      "line": 328,
+      "finding": "terminal blank line",
+      "disposition": "Exact frozen executable source retained unchanged."
+    },
+    {
+      "source": "driver345.py",
+      "line": 367,
+      "finding": "space-only blank line",
+      "disposition": "Exact frozen executable source retained unchanged."
+    }
+  ]
+}

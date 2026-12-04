@@ -1952,3 +1952,7 @@ D343 is Director-accepted at exact symbolic scope. [Acceptance](../evidence/vali
 ## D344 independent compatible original-size geometry
 
 Complete MT-03/04 and arbitrary MT-08/09/10 still require a theorem jointly selecting actual core rank order, numerical gap sizes and quota-compatible label/weight assignments for each residual lobster, or an exact ordinary bypass. The D344 forest solves Z at supplied geometry. [Exact Director acceptance](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md). Broader B and N need independent choices, and U gives exact finite reference semantics. Retain MT-07 and MT-12/13 alternatives and D335/D309. [Decision](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/DECISION.md) · [Proofs](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md).
+
+## D345 independent signed-cycle menu and gap selection
+
+Complete MT-03/04 across arbitrary MT-08/09/10 still requires independent joint selection of applicable geometry and actual quota cycles for the entire ordinary residual, or a proved ordinary bypass. D345 solves the selected pure same-band geometry under a supplied literal menu and width reserves. K and B have different exact fixed-frame exclusions; neither closes MT-14. Preserve the alternative MT-07/12/13, final proof audit and D335/D309. [Decision](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/DECISION.md) · [Proofs](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/PROOFS.md).

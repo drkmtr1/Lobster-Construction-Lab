@@ -6749,3 +6749,52 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
   "supersedes": []
 }
 ```
+
+## D345 signed displacement cycles and adaptive quota supply
+
+Independently reviewed, pending Director C01/S04. Canonical exact quotas reduce to colored cycles, with affine words, exact unequal-shift capacity and an integral geometry choice for each prescribed same-band translation menu. Independent constructions and fixed-frame K/B separations retain their stated scopes. All six controlled outcomes are PROVISIONAL. [Proofs](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/PROOFS.md) · [Results](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/RESULTS.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D345-SIGNED-DISPLACEMENT-CYCLES",
+  "investigations": [
+    "D345"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Exact signed cycle packets and joint gap geometry",
+  "aliases": [
+    "unequal shifts",
+    "primitive two-step rotation",
+    "colored resource permutation",
+    "difference constraints",
+    "signed minimum packets"
+  ],
+  "mechanism": "Identify unused labels and differences by guaranteed-anchor loops, place colored signed cycles, and solve joint gap constraints for a fixed pure-translation menu.",
+  "input": "Actual named lobster, nested core rank order, proposed packet colors and literal shifts with stated reserves.",
+  "topology": "Arbitrary actual nested core for fixed-menu geometry, with independently supplied path and star domains.",
+  "domain": "Reviewed symbolic Development and six provisional comparisons. Pending Director disposition.",
+  "ports": "Actual pendant hosts, guaranteed band anchors, forced exterior host, named shifts and reflected returns.",
+  "resources": "Exact unused label/difference permutations, integer-affine cycle coordinates and physical quota debits and receipts.",
+  "output": "Exact signed word and unequal-shift allocation, scoped independent suppliers, and integral fixed-menu geometry.",
+  "exclusion": "B and K are incomparable at fixed frames. A universally compatible menu or wider ordinary coverage remains open.",
+  "dependencies": [
+    "K-D344-NESTED-CORE-GAP-ALLOCATION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D345 signed displacement cycles and adaptive quota supply",
+    "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/MATH_REVIEW.md",
+    "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/DECISION.md",
+    "handoffs/CODEX-20261204-d345-signed-displacement-cycles.md"
+  ],
+  "supersedes": []
+}
+```

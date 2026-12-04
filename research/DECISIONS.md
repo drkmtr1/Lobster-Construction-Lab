@@ -2114,3 +2114,7 @@ The reviewed exact gap/forest results and the completed one-tranche comparison r
 ## D344 Director acceptance and D345 intake
 
 The [separate Director acceptance](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/D344_ACCEPTANCE.md) records D344's exact symbolic scope and retains all six provisional outcomes. The Owner-forwarded D345 signed-displacement cycle investigation follows verified separate publication. D344/D345 are related direct-geometry investigations under S04, with earlier reassessments preserved. C02 KEEP revision 8/v40.
+
+## D345 reviewed signed-cycle and geometry exit
+
+One original-size packet and one admitted tranche reached the registered exit. All six traversal outcomes remain PROVISIONAL, with no ordinary coverage expansion. The [single D345 decision](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/DECISION.md) owns the exact selection, comparisons and milestone effects. C02 KEEP revision 8/v40. STOP for independent Director C01/S04, with D342–D345 history intact.
