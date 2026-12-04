@@ -2042,3 +2042,7 @@ Selected B1 after rehashing all 164 retained D334 products and independently che
 ## D335 Director acceptance and D336 intake
 
 The Director accepts the exact certified two-site theorem and all-support O(n⁵) magnitude reduction. D334's preceding failed audit remains historical and its exact unconditional reservoir branch stays operative. D309 stays unconditional. D335's allowances close and Q1–Q4 remain unvisited. D336 alone follows verified separate publication under the new Owner-forwarded packet. C02 KEEP revision 8/v40. [Acceptance](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/D335_ACCEPTANCE.md).
+
+## D336 independently reviewed tail seed and bounded Discovery closeout
+
+The review accepted the exact initializer, flux and scoped repair for evidence submission, and the registered conditional comparison warranted the single admitted tranche. The shared generated-state ceiling stopped it at 13 actual starts. Ten verified paths give 19 provisional positive slots including inheritance; three started lanes are INCOMPLETE and ten UNVISITED. No defect reserve or qualifying rerun was used. The Director's independent C01/S04 is next. C02 KEEP revision 8/v40. [Single worksheet](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/DECISION.md) · [Closeout](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/CLOSEOUT.md).

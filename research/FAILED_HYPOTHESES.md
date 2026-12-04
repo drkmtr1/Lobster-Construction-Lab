@@ -1927,3 +1927,7 @@ A packet carrying its own complete new positive spectrum forces its maximum belo
 ## D335 exact audit and scope boundaries
 
 The failed D334 invocation remains historical evidence and the shared corrected invocation passed the original-layout regression and exact target audit. The narrow audit defects had no observed consequence for its authenticated project proof outputs. The O(n⁵) magnitude reduction leaves originals at bounded magnitudes with arbitrary core sizes, so it supplies no core-size bound or general compatible reconstruction. [Certification](../evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md) · [Defect sweep](../evidence/validation/D335_CERTIFICATION_RECOVERY/DEFECT_SWEEP.md) · [Proof](../evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md).
+
+## D336 strict single-swap descent and observed positive plateaus
+
+The exact named P4 control refutes universal strict one-transposition improvement for arbitrary bijections under both lane rules, and has an equal-potential A escape. Four reachable singleton A sinks were observed provisionally, including at seeds with verified alternate successful paths. The capped U5 A search does not exclude a different A path. The independently tried B path uses a negative cut discrepancy, establishing only that the retained path needs the more permissive lane. [Symbolic scope](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/PROOFS.md) · [Precise provisional outcomes](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/OUTCOME.md).

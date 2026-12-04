@@ -1916,3 +1916,7 @@ At D334 closeout the exact external Certification dependency remained unreleased
 ## D335 exact dependency, magnitude tail and remaining ordinary complement
 
 The exact two-site dependency has independently reviewed exact-type and permitted-axiom terminal evidence. The Director accepted the dependency and exact scope. [Acceptance](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/D335_ACCEPTANCE.md). The support-sensitive O(n⁵) sufficient tail holds across arbitrary actual lobster cores and quota supports. MT-03/04/07/08/11 advance in that domain. Bounded-magnitude originals at unbounded core size and independent compatible reconstruction remain open. D309 remains unconditional. [Exact proof](../evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Single decision](../evidence/validation/D335_CERTIFICATION_RECOVERY/DECISION.md).
+
+## D336 independent compact start and remaining trajectory supply
+
+MT-11 is supplied for this exact original-alphabet route at every actual original. Cumulative flux and finite plateau descent criteria give an exact interface to MT-03/04/07, with a selectable double-star history and local exit criteria. Successor-plateau supply or an independent successful route on all actual residuals remains required. D335 and D309 retain their accepted magnitude domains. [Proofs](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/PROOFS.md) · [Decision](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/DECISION.md).
