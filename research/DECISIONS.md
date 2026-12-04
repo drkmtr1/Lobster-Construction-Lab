@@ -2058,3 +2058,7 @@ The exact first-step theorem leaves meaningful successor uncertainty and warrant
 ## D337 Director acceptance and D338 intake
 
 The Director accepts D337 at exact symbolic scope. All eight direct M paths and eight inherited H outcomes remain PROVISIONAL. D337 allowances close. D338 is authorized on verified separate publication. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D338_DUAL_PRICED_RENEWAL/D337_ACCEPTANCE.md).
+
+## D338 dual-priced renewal closeout
+
+D337 acceptance was separately published and verified before D338. The exact symbolic scope and bounded discriminator were independently reviewed. Two reviewed pre-science repairs were used. All eight directions remain PROVISIONAL, and numerical work stops after the initial tranche. C02 KEEP revision 8/v40. This third related investigation after D335 returns to the Director for full C01/S04. [Single worksheet](../evidence/validation/D338_DUAL_PRICED_RENEWAL/DECISION.md) · [Closeout](../evidence/validation/D338_DUAL_PRICED_RENEWAL/CLOSEOUT.md).

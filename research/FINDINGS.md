@@ -6402,3 +6402,53 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D338 signed prices and scoped renewal limits
+
+**Independently reviewed, pending independent Director C01/S04.** Exact signed-price optimization reaches the convexified discrepancy bound. A named P8 shows the even literal gap, a common orthant gives an exact sufficient domain, and path coronas require linearly many replacements from the canonical start. One admitted tranche yields two checked zero directions, three menu misses and three tested strict-neighborhood stalls, all PROVISIONAL. [Proofs](../evidence/validation/D338_DUAL_PRICED_RENEWAL/PROOFS.md) · [Results](../evidence/validation/D338_DUAL_PRICED_RENEWAL/OUTCOME.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D338-DUAL-PRICED-FIBER",
+  "investigations": [
+    "D338"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Signed threshold prices and literal renewal diagnostics",
+  "aliases": [
+    "signed price lower bound",
+    "core fiber prices",
+    "convex discrepancy",
+    "canonical corona length"
+  ],
+  "mechanism": "Optimize an exact linear quota assignment, combine price lower bounds and common parity, and independently compare literal fibers.",
+  "input": "Actual named original and an injected core placement with its exact free label and host inventories.",
+  "topology": "Arbitrary actual nonleaf core for threshold price and signed gap; path corona for the scoped necessary canonical replacement length.",
+  "domain": "Independently reviewed symbolic work pending Director C01/S04; eight distinct provisional numerical dispositions.",
+  "ports": "Named core and real pendant ownership, legitimate single core macro, literal original and reversal.",
+  "resources": "Complete free label inventory, exact quota counts, cumulative weight discrepancies, signed price vectors and literal energy.",
+  "output": "Convex lower certificate, sufficient common-orthant exact optimum, scoped literal gap and witness-selection diagnostics.",
+  "exclusion": "No universally tight price certificate, guaranteed renewable selection, new ordinary coverage, independent H or certification.",
+  "dependencies": [
+    "K-D337-CORE-FIBER-REPAIR",
+    "K-D336-TAIL-DEFECT-TRANSPORT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D338_DUAL_PRICED_RENEWAL/PROOFS.md",
+    "evidence/validation/D338_DUAL_PRICED_RENEWAL/OUTCOME.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D338 signed prices and scoped renewal limits",
+    "evidence/validation/D338_DUAL_PRICED_RENEWAL/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D338_DUAL_PRICED_RENEWAL/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D338_DUAL_PRICED_RENEWAL/DECISION.md",
+    "handoffs/CODEX-20261203-d338-dual-priced-renewal.md"
+  ],
+  "supersedes": []
+}
+```

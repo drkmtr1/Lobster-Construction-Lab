@@ -1,0 +1,10 @@
+# Independent mathematical-scope PASS
+
+The read-only separate mathematical reviewer independently challenged D338 after acceptance 695c02d83266c9fe4e202688ac1cdd6bacee63ea. Review identifier d338_math_review. No scientific computation used.
+
+- Verified D337's displacement and the path-corona telescope for arbitrary histories. Derived the stronger necessary core weight bound and high-label replacement bound using the original perfect matching of the pendant edges. These strengthen the scoped seed limitation without restricting alternate starts.
+- Verified signed-price inequality, scalar recovery, exact parity rounding and its difference from unrounded supporting equality. Confirmed all threshold costs are on actual labels and quota slots, with exact capacity DP and alternating-cycle comparison.
+- Independently reconstructed both P8 allocations and literal histograms. Both have Φ=2 and even parity, whereas every signed-price lower bound is nonpositive. At either optimum a sign-agreeing price makes the other allocation strictly cheaper. Confirmed the two-slot family and the sufficient common-orthant condition.
+- Verified initial opposite-sorted promotion, H projection, the sufficient strict M certificate, and the distinction between declining witnesses and independently renewable state closure.
+- Independently checked the four literal roster structures, orders 12, 13, 13 and 14, six pendants each, no reversal quotient, at most 77 candidate cores per round, at most 1,232 core evaluations and 6,160 prices per direction, and quota DP/literal prefix bounds. At most 17 checkpoints and 76 additional stall-neighbor diagnostics fit 100 exact fibers. No oracle result can select a step.
+- Verified the exact accepted D335/D309 alternate magnitude scopes and the ordinary complement. The price gap and length obstruction resolve uniform certificate tightness and bounded seed repair length. They leave the registered finite renewal discriminator genuinely unresolved. This is mathematical-scope PASS only. The affected implementation and actual execution require separate D.1 admission.
