@@ -1,0 +1,9 @@
+# Director acceptance of D340
+
+**ACCEPT at exact symbolic scope** at Director-reviewed main `e777b1ac757109396f058d3f89b41114713f497b`, preceded by the separate D339 acceptance `d62546a488723d1ebeeea652a535ffb8396fc7d7` and D339 closeout `88490fa4366baeffb61643692423a41c118b6da9`.
+
+Acceptance covers paired-reflection representation, relaxed support and unicyclic criterion, exact physical cut-space compatibility, rank and dimension, affine cycle-space reconstruction, conservative polynomial fixed-axis and all-axis bounds, deficiency-one path/cycle balance, parity and extreme-neighbor screens, infinite one-axis obstructions, exact two-axis reservoir repair and scoped double-star completion. Universal arbitrary-start one-axis and strict-deficiency renewal are refuted at their stated scopes. General renewal and ordinary coverage expansion remain open. [Exact proofs](../D340_PAIRED_REFLECTION_SWITCHING/PROOFS.md).
+
+All nine D340 prospective starts, 215 axes and 4,728 potential subsets remain UNVISITED / NOT RELEASED. No D340 implementation qualification or scientific execution occurred. The Director independently matched and rehashed all 11 manifested Git artifacts (44,331 bytes), with matching lengths, Git identities and SHA-256. The frozen graph rows, registration arithmetic, protected tag/peel, unchanged checker and both pinned upstream objects agree. Physical Windows inspection is not claimed by the Director. [Manifest](../D340_PAIRED_REFLECTION_SWITCHING/MANIFEST.json) · [Registered disposition](../D340_PAIRED_REFLECTION_SWITCHING/REGISTRATION.md).
+
+The integrator matched all 11 physical artifacts to committed bytes, verified the D339 graph inheritance, both upstream pins, the unchanged checker and the actual clean Windows sole-writer boundary. All predecessor allowances close. The Owner forwards only D341 after separate live readback of this record. C02 KEEP revision 8/v40.
