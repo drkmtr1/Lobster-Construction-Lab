@@ -2154,3 +2154,7 @@ The [single selection record](../evidence/validation/D349_MULTIPORT_BOUNDARY_DEC
 ## D349 Director acceptance and D350 intake
 
 Separately record the [Director-accepted D349 symbolic scope](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/D349_ACCEPTANCE.md). Preserve all D349 unvisited criteria and the distinction between named adaptive architecture limits and the ordinary residual. D350 alone is Owner-forwarded after separate live readback. C02 KEEP baseline revision 8/v40.
+
+## D350 bounded global coverage closeout
+
+One [selection record](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md) owns the complete milestone and source comparison. D349 was accepted and read back before the exact D350 threshold development. The initial tranche and one pinned invalidation rerun retained eleven provisional regions across S1 and S2. S1 reached its round limit, S2's complement remains unresolved after the affected allocation and S3–S6 stayed unvisited. Preserve the two separately used reserves, the unused third reserve, D349's unvisited dispositions and D342–D349 S04 history. C02 KEEP. Sole next action is independent Director C01/S04 review. [Closeout](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md)

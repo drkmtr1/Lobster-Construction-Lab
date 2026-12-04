@@ -10407,6 +10407,62 @@
       "title": "Heterogeneous corridor renewal and exact adaptive seam width",
       "topology": "Actual lobster cores with the stated odd or even corridors, and separate all-placement star-core obstructions."
     },
+    "K-D350-INTEGER-THRESHOLD-COVERAGE": {
+      "aliases": [
+        "integer-threshold elimination",
+        "Cooper interval projection",
+        "global nested coverage",
+        "exact sector projection"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D348-CHRONOLOGICAL-GAP-COMPRESSION",
+        "K-D349-MULTIPORT-BOUNDARY-DECOMPOSITION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D350 exact integer-threshold projection and global nested coverage",
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:6999",
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md"
+      ],
+      "domain": "Independently reviewed symbolic projection and exact sector theorem pending Director disposition. Discovery regions are provisional.",
+      "exclusion": "Eleven provisional regions across S1 and S2. No complete nested domain, N obstruction, arbitrary-Q closure or ordinary supplier expansion. S3â€“S6 unvisited.",
+      "id": "K-D350-INTEGER-THRESHOLD-COVERAGE",
+      "input": "A fixed marked skeleton and actual quotas, an exact admission sector, and immutable ordered sufficient regions.",
+      "investigations": [
+        "D350"
+      ],
+      "kind": "exact-extractor",
+      "mechanism": "Project nonnegative integer affine inequalities and constant-modulus atoms via exact threshold and residue representatives, and independently bind witnessed chronological regions.",
+      "navigation": [
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md",
+        "handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md",
+        "handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md"
+      ],
+      "origin": "research/FINDINGS.md:7003",
+      "output": "Witness-reconstructing arithmetic decisions for complete projections, exact sufficient branch regions and their still unresolved admitted complements.",
+      "ports": "Actual hosts and original incidences reconstructed by the exact D348 branch interface.",
+      "primary": [
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md",
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/FINAL_SUFFICIENT_UNIONS.json"
+      ],
+      "primary_locators": [
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md",
+        "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/FINAL_SUFFICIENT_UNIONS.json"
+      ],
+      "resources": "Nonnegative normalized lengths, exact affine thresholds, effective gcd/lcm congruences, named label and difference inventories.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Exact integer-threshold elimination and nested coverage synthesis",
+      "topology": "Complete fixed-Q structural length universes in principle. D350 Discovery registers the 21 sectors of S1â€“S6."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -12349,9 +12405,29 @@
       "sha256_lf": "7c00bd33d13e07e087ea103672b7bc631ae6fd9d69c5360f7d129ba1eb15a7c0",
       "utf8_lf_bytes": 9288
     },
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md": {
+      "sha256_lf": "68e8dad4bfba858b2fa856c295e10c05ea6125dbf1f9a94b797e818397ae40dc",
+      "utf8_lf_bytes": 2719
+    },
     "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/D349_ACCEPTANCE.md": {
       "sha256_lf": "2fb9c60f7fca906b555c23753d879fb6693053cf701bd2501753e7f17f5b398e",
       "utf8_lf_bytes": 2531
+    },
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md": {
+      "sha256_lf": "ce0abed25a6763209a88455b50713ca7dfe8d3e5a4fc156195c22ee509e14c69",
+      "utf8_lf_bytes": 7361
+    },
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/FINAL_SUFFICIENT_UNIONS.json": {
+      "sha256_lf": "cb09cbe3b7619b618769ab0bbe929d9899cb25f6fc632c3ba502282142c507d1",
+      "utf8_lf_bytes": 48600
+    },
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "5ee45f4572c23c6faf7ee730564d128dfeb25d61846f4e7699148a7be389e466",
+      "utf8_lf_bytes": 3633
+    },
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md": {
+      "sha256_lf": "73b1d5a4cf4f5b587c88d81bdb14e58f979a568c227b7939dab0d1f882eb7c34",
+      "utf8_lf_bytes": 8364
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -12725,6 +12801,10 @@
       "sha256_lf": "430592624c2d2a0d06ec513140c953f4a389258e6bb42758d8cbc5954a007a1c",
       "utf8_lf_bytes": 2356
     },
+    "handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md": {
+      "sha256_lf": "f77627962275f2a404ad5613228efa735c538c4861c4100a840e0e101a7a2845",
+      "utf8_lf_bytes": 2258
+    },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
       "utf8_lf_bytes": 11477
@@ -13086,16 +13166,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "31d756e862e0e1664a131ac0415c5823073f1086bc5b34bd37dbe5dd74e0db09",
-      "utf8_lf_bytes": 443194
+      "sha256_lf": "6cb8a40a0793e4691f4570967d537a1fe48e576f41edfb21bf90dd94e2768a19",
+      "utf8_lf_bytes": 443975
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "c950f86b656b5f843913e60930482e30538b825d73f571f9b143754a26712cf6",
-      "utf8_lf_bytes": 242232
+      "sha256_lf": "37891e06dbeca008b92c0f3e2fbda335dcfadc5a97fe6bb278b4fce813fda8ad",
+      "utf8_lf_bytes": 242797
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "8dc41f8f697ca3ae2e1a5b0528a983c9bdcbe1a043d7c2d2a1a93c8853fe580d",
-      "utf8_lf_bytes": 682039
+      "sha256_lf": "d5de57a807cc9d037ee0d22ed1857d8a4cca312b2b27f515ebdc3851e0a369dc",
+      "utf8_lf_bytes": 685296
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -13166,8 +13246,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "c1c53183e075d3673143e3dbbe6884b84bc7b235bf1049b4417a14d7259bfa10",
-      "utf8_lf_bytes": 271797
+      "sha256_lf": "ec2191d665b802f1559c297a96bd599f6df1b7e46f44a89297fd868509513942",
+      "utf8_lf_bytes": 272638
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

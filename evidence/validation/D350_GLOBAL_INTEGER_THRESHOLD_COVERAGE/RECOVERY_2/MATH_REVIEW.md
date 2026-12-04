@@ -1,0 +1,5 @@
+# Independent mathematical scope review of the S2 recovery
+
+The independent D350 mathematics reviewer rederived all ten retained initial regions from the original token equations, using exact rational Gauss–Jordan elimination separate from the production cycle code and Python branch audit. The check covered 32 signed token rows, 320 required guard occurrences, all recovered gaps and offsets, and 358 actual differences and 368 label occurrences in each direction. No new branch or research query was generated. [Initial mathematical scope](../MATH_REVIEW.md)
+
+The same reviewer passed the mathematical scope of the proposed recovery. The sole invalidated allocation is S2 on lengths (1,22,1), with coordinate zero fixed at unit, actual doubled host a, and original order 29. The original was frozen before allocation. The handshake failed before any allocation trace. The formula, core and pendant inventories, chronological branch predicates, names and reversal stay bound to the original scientific operand. The earlier exact projection and the ten retained regions require no replay. The initial resource charge carries forward.

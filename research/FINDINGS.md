@@ -6995,3 +6995,53 @@ Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/val
   "supersedes": []
 }
 ```
+
+## D350 exact integer-threshold projection and global nested coverage
+
+D350 independently derives exact one-variable projection by integer thresholds and effective congruence periods, including complete witness back-substitution, and binds the 21 admission sectors of the six small-Q nonpath skeletons. Eleven provisional sufficient N regions from the one bounded campaign and affected rerun have independent guard and literal readback. Both visited domains remain unresolved. No global coverage, restricted architectural negative or ordinary supplier expansion follows. [Proofs](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md) Â· [Results](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/OUTCOME.md) Â· [Review](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/INDEPENDENT_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D350-INTEGER-THRESHOLD-COVERAGE",
+  "title": "Exact integer-threshold elimination and nested coverage synthesis",
+  "kind": "exact-extractor",
+  "status": "pending",
+  "investigations": [
+    "D350"
+  ],
+  "aliases": [
+    "integer-threshold elimination",
+    "Cooper interval projection",
+    "global nested coverage",
+    "exact sector projection"
+  ],
+  "mechanism": "Project nonnegative integer affine inequalities and constant-modulus atoms via exact threshold and residue representatives, and independently bind witnessed chronological regions.",
+  "input": "A fixed marked skeleton and actual quotas, an exact admission sector, and immutable ordered sufficient regions.",
+  "topology": "Complete fixed-Q structural length universes in principle. D350 Discovery registers the 21 sectors of S1â€“S6.",
+  "domain": "Independently reviewed symbolic projection and exact sector theorem pending Director disposition. Discovery regions are provisional.",
+  "ports": "Actual hosts and original incidences reconstructed by the exact D348 branch interface.",
+  "resources": "Nonnegative normalized lengths, exact affine thresholds, effective gcd/lcm congruences, named label and difference inventories.",
+  "output": "Witness-reconstructing arithmetic decisions for complete projections, exact sufficient branch regions and their still unresolved admitted complements.",
+  "exclusion": "Eleven provisional regions across S1 and S2. No complete nested domain, N obstruction, arbitrary-Q closure or ordinary supplier expansion. S3â€“S6 unvisited.",
+  "dependencies": [
+    "K-D348-CHRONOLOGICAL-GAP-COMPRESSION",
+    "K-D349-MULTIPORT-BOUNDARY-DECOMPOSITION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md",
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/FINAL_SUFFICIENT_UNIONS.json"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D350 exact integer-threshold projection and global nested coverage",
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md",
+    "handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md"
+  ],
+  "supersedes": []
+}
+```

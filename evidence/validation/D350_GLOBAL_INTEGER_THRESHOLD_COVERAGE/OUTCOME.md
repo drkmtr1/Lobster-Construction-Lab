@@ -1,0 +1,18 @@
+# D350 Discovery outcome and exact remaining queries
+
+**The admitted bounded discriminator added eleven independently reviewed provisional sufficient N regions. No whole-domain coverage decision or all-placement nested nonfinding was reached.** S1 reached its eight-round limit with an unresolved complement. S2 retained three regions, including one after the single qualifying recovery. S3–S6 remained UNVISITED. The chronology, sufficient conditions and witness certificates apply to the exact named originals and quotas in the frozen portfolio. [Portfolio](PORTFOLIO.json) · [Final unions and actual remaining sector formulas](FINAL_SUFFICIENT_UNIONS.json)
+
+| Predicate | Visited rounds | New regions | Final union entries | Disposition |
+|---|---:|---:|---:|---|
+| S1 | 8 | 8 | 33 | ROUND_LIMIT. Four first-sector projections capped at one million generated nodes. Each of those rounds returned a valid uncovered vector in the next sector. The final complement remains unresolved. |
+| S2 | 3 | 3 | 12 | Partial after the qualifying rerun of the third round's invalidated allocation. The query at the updated union was outside the remaining initial phase budget. |
+| S3 | 0 | 0 | 13 | UNVISITED. Initial sufficient regions only. |
+| S4 | 0 | 0 | 5 | UNVISITED. Initial sufficient regions only. |
+| S5 | 0 | 0 | 13 | UNVISITED. Initial sufficient regions only. |
+| S6 | 0 | 0 | 13 | UNVISITED. Initial sufficient regions only. |
+
+S1 returned (1,12,10), (1,18,10), (1,28,10), (1,48,10) and the corresponding four vectors with the first two slots exchanged. The literal chosen witnesses differ by the actual frame and branch, and each new region was appended only to its own ordered history. S2 returned (1,10,1), (1,12,1), (1,22,1). Those original specifications were frozen before allocation. All eleven positives were materialized and checked on their original and literal reversal. Whole-region validity was checked using rational rederivation of the exact branch equations and guards. These are sufficient regions supported by Discovery records and independent readback, pending Director disposition. [Independent review](INDEPENDENT_REVIEW.md)
+
+The initial tranche recorded 15 projections and 11 allocations over 11 rounds. All 15 projection traces were replayed, yielding eleven exact uncovered-vector witnesses of their contemporaneous queries and four verified incomplete prefixes. S2 round three's original allocation exited before any trace when its worker could not read the committed `go.json`. The separate native ledger retained that result as unsealed and charged the full remaining allowance. Two reserves were used, the first during qualification and the second for the observed IPC defect. A separately readmitted one-job qualifying rerun produced the S2 positive at (1,22,1). The initial phase's charged total before administrative headroom was 79,999,946,024 of 80B events. Its 53,976 remaining events were below the frozen 100,000-event headroom for a new launch. No initial continuation, additional recovery attempt or replay of earlier work occurred. [Reserve two](RECOVERY_2/RECOVERY.md) · [Initial archive](INITIAL_RAW_INDEX.json) · [Affected rerun archive](RERUN_RAW_INDEX.json)
+
+Each of the 21 final stored uncovered formulas is the admitted complement of the indicated sufficient union. There is no finished all-domain decision, no materialized N nonfinding to compare against ordinary suppliers, and no strict expansion of the accepted ordinary domain. These distinctions also apply to first-sector query caps and to unvisited skeletons. No arithmetic result was promoted.
