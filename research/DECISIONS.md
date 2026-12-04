@@ -2046,3 +2046,7 @@ The Director accepts the exact certified two-site theorem and all-support O(n⁵
 ## D336 independently reviewed tail seed and bounded Discovery closeout
 
 The review accepted the exact initializer, flux and scoped repair for evidence submission, and the registered conditional comparison warranted the single admitted tranche. The shared generated-state ceiling stopped it at 13 actual starts. Ten verified paths give 19 provisional positive slots including inheritance; three started lanes are INCOMPLETE and ten UNVISITED. No defect reserve or qualifying rerun was used. The Director's independent C01/S04 is next. C02 KEEP revision 8/v40. [Single worksheet](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/DECISION.md) · [Closeout](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/CLOSEOUT.md).
+
+## D336 Director acceptance and D337 intake
+
+The Director accepts the tail initializer, exact discrepancy and flux, conditional plateau theorem and stated constructive scopes. All numerical lane states remain as recorded, and D336's account closes. D337 alone is authorized after separate publication and live verification. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D337_CORE_FIBER_REPAIR/D336_ACCEPTANCE.md).

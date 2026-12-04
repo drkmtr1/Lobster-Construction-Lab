@@ -6305,7 +6305,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D336 independent tail-defect initialization and exact discrepancy flux
 
-**Independently reviewed mathematical scope, pending Director C01/S04.** Every actual lobster has an independently supplied original-alphabet seed with consecutive missing edge-weight tail of length at most the core edge count, with the upper bound sharp. Exact cumulative discrepancy and signed transposition flux give a conditional plateau-termination theorem, a selectable fixed-core leaf component and constructive double-star repair. One admitted discriminator reported 19 provisional positive lane dispositions supported by 10 actual paths, with 3 INCOMPLETE and 10 UNVISITED. [Exact proofs](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/PROOFS.md) · [Discovery scope](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/OUTCOME.md) · [Closeout](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/CLOSEOUT.md).
+**Director-accepted at exact symbolic scope.** [Acceptance](../evidence/validation/D337_CORE_FIBER_REPAIR/D336_ACCEPTANCE.md). Every actual lobster has an independently supplied original-alphabet seed with consecutive missing edge-weight tail of length at most the core edge count, with the upper bound sharp. Exact cumulative discrepancy and signed transposition flux give a conditional plateau-termination theorem, a selectable fixed-core leaf component and constructive double-star repair. One admitted discriminator reported 19 provisional positive lane dispositions supported by 10 actual paths, with 3 INCOMPLETE and 10 UNVISITED. [Exact proofs](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/PROOFS.md) · [Discovery scope](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/OUTCOME.md) · [Closeout](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/CLOSEOUT.md).
 
 ```lcl-capability
 {
@@ -6315,7 +6315,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D336"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Universal original-alphabet tail initializer and exact spectrum transport",
   "aliases": [
     "tail defect",
@@ -6326,7 +6326,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Independently sweep the actual caterpillar core, rank-compress the exact-spectrum potentials and use exact threshold updates for vertex-label transpositions.",
   "input": "Any actual finite lobster, with independently derived core and actual named positive pendant quotas.",
   "topology": "All actual finite lobsters for initialization. All actual double stars for the proved constructive repair and exact local initial-exit conditions as stated.",
-  "domain": "Independently reviewed exact symbolic scope, pending Director C01/S04. A compact seed with missing tail length at most the core edge count and exact signed numerical transport.",
+  "domain": "Director-accepted symbolic scope. A compact seed with missing tail length at most the core edge count and exact signed numerical transport.",
   "ports": "Actual named vertices, actual unordered pairs and incident edges, with both edge and label inventories retained.",
   "resources": "Full original label bijection, cumulative finite edge discrepancy, tail count and exact signed flux.",
   "output": "Independent original-alphabet tail seed and conditional plateau termination, with scoped monotone repair. Bounded paths and sink observations remain provisional.",
@@ -6342,7 +6342,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D336 independent tail-defect initialization and exact discrepancy flux",
     "evidence/validation/D336_TAIL_DEFECT_TRANSPORT/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D336_TAIL_DEFECT_TRANSPORT/CLOSEOUT.md"
+    "evidence/validation/D336_TAIL_DEFECT_TRANSPORT/CLOSEOUT.md",
+    "evidence/validation/D337_CORE_FIBER_REPAIR/D336_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D336_TAIL_DEFECT_TRANSPORT/DECISION.md",
