@@ -2026,3 +2026,7 @@ After separate verified D332 acceptance, the cubic-maximum and linear-ratio seed
 ## D333 Director acceptance and D334 intake
 
 D333 is Director-accepted at exact symbolic scope. The degree-five cutoff retains its stated external premise, Q1–Q4 remain unvisited, and no strict ordinary coverage enlargement is established. Separate verified publication precedes the Owner-forwarded D334. C02 KEEP baseline revision 8/v40. [D333 Director acceptance](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D333_ACCEPTANCE.md).
+
+## D334 independently reviewed closeout
+
+The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Separate verified D333 acceptance preceded Development. One initial Certification identity and zero reruns. Q1–Q4 remain unvisited. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).

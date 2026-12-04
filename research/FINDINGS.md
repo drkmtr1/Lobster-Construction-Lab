@@ -6198,3 +6198,55 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D334 sharper consistent seeds and polynomial magnitude reduction
+
+**Independently reviewed, pending Director C01/S04.** At every actual lobster root the independent exact seed has maximum O(S² log S) and unchanged linear ratio. Named single-reservoir completion uses its sufficient capacity, retaining the separate unscaled E=0 case. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. Q1–Q4 remain UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md) · [Source audit](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md) · [Closeout](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D334-POLYNOMIAL-MAGNITUDE-REDUCTION",
+  "investigations": [
+    "D334"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Sharper exact seeds and polynomial magnitude reduction",
+  "aliases": [
+    "integer logarithm seed",
+    "closed packet",
+    "two-site no-discount theorem",
+    "degree-five edge cutoff"
+  ],
+  "mechanism": "Construct exact rooted seed by bounded dyadic exclusions, use actual complementary leaf pairs and apply the exact two-site graph theorem to the complementary sufficient-supply case.",
+  "input": "An actual rooted lobster and the witnessing structure, or its actual core and precise named quotas for original assembly.",
+  "topology": "Every actual finite rooted lobster for the bound. Actual originals meeting the stated magnitude conditions for completion.",
+  "domain": "O(S² log S) seed, O(S) ratio and exact named single-reservoir completion. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional.",
+  "ports": "Actual chosen root, original parity hosts, both actual sites and leaf host fibers.",
+  "resources": "Equal actual label and difference sets, exact integer exponent choice and sufficient magnitude capacity.",
+  "output": "Sharper independent seed and single-reservoir theorem. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional.",
+  "exclusion": "No structural size bound, closure of the bounded-magnitude complement or final ordinary resolution. Q1–Q4 remain unvisited.",
+  "dependencies": [
+    "K-D333-POLYNOMIAL-LOBSTER-SEEDS",
+    "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+    "K-D309-COMMON-CENTER-MAGNITUDE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md",
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md",
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D334Audit.lean"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D334 sharper consistent seeds and polynomial magnitude reduction",
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md",
+    "handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md"
+  ],
+  "supersedes": []
+}
+```

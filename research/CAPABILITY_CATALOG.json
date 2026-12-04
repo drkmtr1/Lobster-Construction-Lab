@@ -9494,6 +9494,65 @@
       "title": "Polynomial exact consistent seeds and named reservoir completion",
       "topology": "Every actual rooted lobster for seed consistency. Every actual lobster satisfying the named single-reservoir capacity for original completion."
     },
+    "K-D334-POLYNOMIAL-MAGNITUDE-REDUCTION": {
+      "aliases": [
+        "integer logarithm seed",
+        "closed packet",
+        "two-site no-discount theorem",
+        "degree-five edge cutoff"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D333-POLYNOMIAL-LOBSTER-SEEDS",
+        "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+        "K-D309-COMMON-CENTER-MAGNITUDE"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D334 sharper consistent seeds and polynomial magnitude reduction",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:6202",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md"
+      ],
+      "domain": "O(S² log S) seed, O(S) ratio and exact named single-reservoir completion. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional.",
+      "exclusion": "No structural size bound, closure of the bounded-magnitude complement or final ordinary resolution. Q1–Q4 remain unvisited.",
+      "id": "K-D334-POLYNOMIAL-MAGNITUDE-REDUCTION",
+      "input": "An actual rooted lobster and the witnessing structure, or its actual core and precise named quotas for original assembly.",
+      "investigations": [
+        "D334"
+      ],
+      "kind": "extension-supplier",
+      "mechanism": "Construct exact rooted seed by bounded dyadic exclusions, use actual complementary leaf pairs and apply the exact two-site graph theorem to the complementary sufficient-supply case.",
+      "navigation": [
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md",
+        "handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md",
+        "handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md"
+      ],
+      "origin": "research/FINDINGS.md:6206",
+      "output": "Sharper independent seed and single-reservoir theorem. The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional.",
+      "ports": "Actual chosen root, original parity hosts, both actual sites and leaf host fibers.",
+      "primary": [
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D334Audit.lean"
+      ],
+      "primary_locators": [
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md",
+        "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D334Audit.lean"
+      ],
+      "resources": "Equal actual label and difference sets, exact integer exponent choice and sufficient magnitude capacity.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Sharper exact seeds and polynomial magnitude reduction",
+      "topology": "Every actual finite rooted lobster for the bound. Actual originals meeting the stated magnitude conditions for completion."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -11064,9 +11123,33 @@
       "sha256_lf": "2793bd7f8459c3737467b5acb0a77b164e67244b62de002d33fb9debd2482d5b",
       "utf8_lf_bytes": 13931
     },
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md": {
+      "sha256_lf": "98a03f30e5fe920e43378067bd4d5c4912d42439b68e148570d1cef64a159a6a",
+      "utf8_lf_bytes": 2217
+    },
     "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D333_ACCEPTANCE.md": {
       "sha256_lf": "15c6036149b55d88928b12ed447388bef4f98e31556f8206d6fb33dbbb19e0c3",
       "utf8_lf_bytes": 2278
+    },
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/D334Audit.lean": {
+      "sha256_lf": "886d1874fb3a3efb72dd200992abc05dd1c81a38bf7fe10e9fe3781730178811",
+      "utf8_lf_bytes": 575
+    },
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md": {
+      "sha256_lf": "aacafa0b930e3454f6c7f52b57202a646a4e0d3aee65fa5844fa68bbc845fdc4",
+      "utf8_lf_bytes": 5962
+    },
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "6de4b9eec823b84e2d2f0f371567be904876dc292cb1b17af5cc43001ede1d18",
+      "utf8_lf_bytes": 4623
+    },
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/PROOFS.md": {
+      "sha256_lf": "1ffb317bc67bdf153119abe43ad6ce66a7e1108f50488044c32ac06ebe90daad",
+      "utf8_lf_bytes": 9382
+    },
+    "evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/SOURCE_AUDIT.md": {
+      "sha256_lf": "2072e497d4984c0abbc79d7b4dd5bf513619a74845a06487385b0ade62127067",
+      "utf8_lf_bytes": 8577
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -11375,6 +11458,10 @@
     "handoffs/CODEX-20261203-d333-polynomial-lobster-seeds.md": {
       "sha256_lf": "157aabd5f4042ec2a6d3100fb54bf742e078dd65357b5483ffedbb2af6375cf7",
       "utf8_lf_bytes": 1828
+    },
+    "handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md": {
+      "sha256_lf": "d409e12d92ecb772ef9760d36fe9b6496eac939007ad16ec1ad5e5523aeab5d9",
+      "utf8_lf_bytes": 1713
     },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
@@ -11737,16 +11824,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "6381a3591f05a02f9975cf1c94af25beb92c9b2c4d81196c33c4a0d5ff1ec4b3",
-      "utf8_lf_bytes": 427357
+      "sha256_lf": "69e2ad9d6d33e577a821921add49a871f79f3d74f6fd80c4c91c35b81582b047",
+      "utf8_lf_bytes": 427866
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "3fbcb3b35ae1fa6ca11542c343d2168b54d42d40c1b387d5b8af0c4afe0db96e",
-      "utf8_lf_bytes": 230095
+      "sha256_lf": "de3d3878487b0fafbd804f69619fe54df96a152341ff23fc9d3c599a197933ab",
+      "utf8_lf_bytes": 230681
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "761be34bf2f6b6afb7b035f4de58fe71a3efa66ac63dfe42d8f11f09073e0d37",
-      "utf8_lf_bytes": 632701
+      "sha256_lf": "eef4680b66532fdf88f35f1cd7261e96527e7281bb7ee0d1f6cb7cce0fad09c0",
+      "utf8_lf_bytes": 636022
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -11817,8 +11904,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "d5dd1f78924372bb46b26452b5d45af0327fff605c0855c2f9610987e11b44fa",
-      "utf8_lf_bytes": 259134
+      "sha256_lf": "4a5021a55c9094a2b65b560ef108c9f30d076236e2d3a02a107f81e925103d5b",
+      "utf8_lf_bytes": 259712
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
