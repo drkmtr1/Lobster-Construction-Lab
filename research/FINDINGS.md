@@ -6656,7 +6656,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D343 exact auxiliary matching compression
 
-**Independently reviewed symbolic scope, pending Director C01/S04.** D343 proves a strictly smaller named quotient, the exact auxiliary lift and deletion criterion, automatic genuine rank preservation, a displacement bound and scoped independent star selectors. An infinite three-deletion family has a successful adjacent rank exchange at its supplied frame. The all-choice hub obstruction meets the symbolic exit. Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/PROOFS.md) · [Review](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/MATH_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [Acceptance](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/D343_ACCEPTANCE.md). D343 proves a strictly smaller named quotient, the exact auxiliary lift and deletion criterion, automatic genuine rank preservation, a displacement bound and scoped independent star selectors. An infinite three-deletion family has a successful adjacent rank exchange at its supplied frame. The all-choice hub obstruction meets the symbolic exit. Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/PROOFS.md) · [Review](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/MATH_REVIEW.md).
 
 ```lcl-capability
 {
@@ -6666,7 +6666,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D343"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Auxiliary perfect-matching lift with exact rank compression",
   "aliases": [
     "auxiliary mate",
@@ -6677,7 +6677,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "mechanism": "Give each unmatched leaf an auxiliary mate, lift smaller ranks, delete temporary names and compare compressed difference multisets.",
   "input": "Actual named nonleaf-saturating matching and graceful ranks of the strictly smaller quotient.",
   "topology": "Universal named lobster quotient, fixed-frame lift and separately proved hub supplier and obstruction domains.",
-  "domain": "Independently reviewed symbolic results pending Director acceptance. Discovery not released.",
+  "domain": "Director-accepted exact symbolic scope. Discovery not released.",
   "ports": "Named actual matching endpoints, each original unmatched leaf and its own auxiliary mate, and original connector endpoints.",
   "resources": "Complete auxiliary lift, exact deletion label/weight sets, nested genuine intervals and actual nonmatching cut profiles.",
   "output": "Exact original-spectrum consumer with displacement bound and scoped independently supplied rank selectors.",

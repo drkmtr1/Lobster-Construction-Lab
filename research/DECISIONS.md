@@ -2102,3 +2102,7 @@ Separate [Director acceptance](../evidence/validation/D343_AUXILIARY_MATCHING_CO
 ## D343 symbolic auxiliary compression exit
 
 The reviewed all-choice obstruction meets the issued symbolic exit. The exact consumer, independent suppliers and bounds are documented in the [single D343 decision record](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/DECISION.md). Discovery stayed unvisited. D342 and D343 count as related structural-lifting investigations. C02 KEEP revision 8/v40. STOP for independent Director C01/S04.
+
+## D343 Director acceptance and D344 intake
+
+The [separate Director acceptance](../evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/D343_ACCEPTANCE.md) retains D343's exact symbolic scope, unvisited Discovery and unqualified draft. D344 pivots to direct original-size nested geometry, with the earlier related-task history retained for S04. C02 KEEP revision 8/v40.
