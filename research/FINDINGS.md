@@ -6251,3 +6251,53 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D335 exact two-site Certification and polynomial magnitude reduction
+
+**Independent Certification PASS and pending Director C01/S04.** The single authorized B1 audit of the exact no-discount two-site theorem matched the full type and direct allowed axiom set, with zero returns and a drained native Job. The support-sensitive O(n⁵) cutoff follows upon Director acceptance of the dependency. D309 remains unconditional and bounded-magnitude originals across unbounded core size remain open. Q1–Q4 are UNVISITED / NOT RELEASED. [Audit](../evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Proof](../evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D335-EXACT-TWO-SITE-CERTIFICATION",
+  "investigations": [
+    "D335"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Exact two-site Certification and support-sensitive polynomial magnitude reduction",
+  "aliases": [
+    "polynomial leaf extension",
+    "certified two-site audit",
+    "degree-five magnitude reduction"
+  ],
+  "mechanism": "Use the exact no-discount theorem for two large sites and the independently supplied D334 reservoir theorem for the parity-bounded complementary case.",
+  "input": "Actual finite nonleaf core with precise natural pendant quotas and named leaf fibers.",
+  "topology": "Arbitrary actual finite lobster cores and quota supports across the sufficient magnitude domain.",
+  "domain": "Exact Lean dependency independently certified and pending Director C01/S04. Uniform O(n⁵) sufficient total-size cutoff upon acceptance. Separate unconditional D334 reservoir scope remains.",
+  "ports": "Actual distinct large sites or an actual maximum reservoir host, plus literal named leaf fibers and zero quotas.",
+  "resources": "Exact two complete inventories and even trigger reduced capacity with untouched original names.",
+  "output": "Exact graph-level theorem type and allowed axiom closure, and reviewed named support-sensitive magnitude reduction conditional on Director acceptance of the dependency.",
+  "exclusion": "Arbitrary core size, bounded-magnitude originals and universal compatible numerical reconstruction remain open.",
+  "dependencies": [
+    "K-D334-POLYNOMIAL-MAGNITUDE-REDUCTION",
+    "K-D309-COMMON-CENTER-MAGNITUDE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/D335Audit.lean",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D335 exact two-site Certification and polynomial magnitude reduction",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/DECISION.md",
+    "handoffs/CODEX-20261203-d335-certification-recovery.md"
+  ],
+  "supersedes": []
+}
+```

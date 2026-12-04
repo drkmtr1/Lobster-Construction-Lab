@@ -981,3 +981,7 @@ research/d316_residual/** -text
 # Preserve the byte identities of the D334 certification artifacts and handoff.
 /evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/** -text
 /handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md -text
+
+# Preserve exact D335 input, control, audit and handoff bytes, including frozen final blank lines.
+/evidence/validation/D335_CERTIFICATION_RECOVERY/** -text whitespace=-blank-at-eof
+/handoffs/CODEX-20261203-d335-certification-recovery.md -text whitespace=-blank-at-eof

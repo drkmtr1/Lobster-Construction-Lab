@@ -1912,3 +1912,7 @@ The Director accepts D333’s exact named cubic/linear root-consistent seed and 
 ## D334 magnitude tail and remaining ordinary complement
 
 The exact external Certification dependency remains unreleased. The support-sensitive uniform O(n⁵) tail is conditional. D309 remains an unconditional alternative. A quantitative tail still leaves bounded magnitudes at arbitrary core size and independently compatible numerical reconstruction. It does not resolve MT-07 or MT-14. [Decision](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/DECISION.md) · [Exact consequence](../evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/CLOSEOUT.md).
+
+## D335 exact dependency, magnitude tail and remaining ordinary complement
+
+The exact two-site dependency has independently reviewed exact-type and permitted-axiom terminal evidence. Its use in the accepted ordinary union awaits Director C01/S04. Upon acceptance, the support-sensitive O(n⁵) sufficient tail holds across arbitrary actual lobster cores and quota supports. MT-03/04/07/08/11 advance in that domain. Bounded-magnitude originals at unbounded core size and independent compatible reconstruction remain open. D309 remains unconditional. [Exact proof](../evidence/validation/D335_CERTIFICATION_RECOVERY/PROOFS.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Single decision](../evidence/validation/D335_CERTIFICATION_RECOVERY/DECISION.md).

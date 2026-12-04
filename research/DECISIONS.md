@@ -2034,3 +2034,7 @@ The exact external Certification dependency remains unreleased. The support-sens
 ## D334 Director acceptance and D335 intake
 
 D334 is accepted at exact symbolic scope. Successful project rebuild and failed separate audit remain distinct. The degree-five result is conditional, all D334 reserves are exhausted and Q1–Q4 remain unvisited. D335 has separate Owner authority after verified publication. C02 KEEP revision 8/v40. [Acceptance](../evidence/validation/D335_CERTIFICATION_RECOVERY/D334_ACCEPTANCE.md).
+
+## D335 reviewed Certification recovery and closeout
+
+Selected B1 after rehashing all 164 retained D334 products and independently checking source, runtime and exact dependency custody. The corrected audit passed, following executed H03 and separate reviews. Two D335 preparation reserves were used, with zero invalidation reruns. D335 is pending independent Director C01/S04. No accepted ordinary scope changes at executor closeout. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D335_CERTIFICATION_RECOVERY/DECISION.md) · [Independent review](../evidence/validation/D335_CERTIFICATION_RECOVERY/INDEPENDENT_REVIEW.md) · [Closeout](../evidence/validation/D335_CERTIFICATION_RECOVERY/CLOSEOUT.md).
