@@ -1,0 +1,11 @@
+# Director acceptance of D338
+
+**ACCEPT at exact symbolic scope** at Director-reviewed main `6dec7ccd22cb96af58a9dfc133d425a5bfb54097`, immediately above separate D337 acceptance `695c02d83266c9fe4e202688ac1cdd6bacee63ea`.
+
+Accepted results are the canonical path-corona macro and replacement lower bounds, signed-price inequality and exact capacity recurrence, convexified norm characterization, parity-resistant P8 gap, two-unit-host discrepancy mechanism, common-orthant sufficient exactness, priced initial promotion, and exact renewal and termination distinctions. Universal signed-price tightness is refuted. General renewal and ordinary coverage expansion remain open. [Proofs](../D338_DUAL_PRICED_RENEWAL/PROOFS.md).
+
+All eight numerical outcomes, six diagnostic zeros and strict-stall or plateau observations remain PROVISIONAL. The Director matched 27 manifested Git identities and lengths (423,570 bytes) and independently checked the six diagnostic labelings and reversals, 73 actual and 73 reversed differences. The recorded price classifications agree; no full independent price or neighborhood replay is claimed by the Director. [Manifest](../D338_DUAL_PRICED_RENEWAL/MANIFEST.json) · [Outcome](../D338_DUAL_PRICED_RENEWAL/OUTCOME.md) · [Retained-only review](../D338_DUAL_PRICED_RENEWAL/INDEPENDENT_REVIEW.md).
+
+The integrator physically rehashed all 27 manifested paths against HEAD and all 149 indexed ZIP members (1,985,185 uncompressed bytes). The archive SHA-256 is `d9aa4ea5153b44404aa9dfbaa9571de4e13538efb0c4711ae0e6e8aa24591c22`. Live E02, protected tag and peel, both pinned upstream commits, unchanged checker and clean Windows sole-writer boundary were verified. Both preparation defects, their distinct corrections and physical evidence remain intact. All D338 allowances are closed. [Raw index](../D338_DUAL_PRICED_RENEWAL/RAW_INDEX.json) · [Defect evidence](../D338_DUAL_PRICED_RENEWAL/RECOVERY.md).
+
+The Director completed full S04 after D336–D338 and chose discrete resource augmentation. Signed-price mechanisms retain their precise scopes. No larger price menu or replay of prior traversals is authorized. The Owner forwards D339 alone after verified separate publication. C02 KEEP revision 8/v40.

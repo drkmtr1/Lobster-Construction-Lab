@@ -2062,3 +2062,7 @@ The Director accepts D337 at exact symbolic scope. All eight direct M paths and 
 ## D338 dual-priced renewal closeout
 
 D337 acceptance was separately published and verified before D338. The exact symbolic scope and bounded discriminator were independently reviewed. Two reviewed pre-science repairs were used. All eight directions remain PROVISIONAL, and numerical work stops after the initial tranche. C02 KEEP revision 8/v40. This third related investigation after D335 returns to the Director for full C01/S04. [Single worksheet](../evidence/validation/D338_DUAL_PRICED_RENEWAL/DECISION.md) · [Closeout](../evidence/validation/D338_DUAL_PRICED_RENEWAL/CLOSEOUT.md).
+
+## D338 Director acceptance and D339 intake
+
+The Director accepts D338 at exact symbolic scope. All eight numerical dispositions and six diagnostic zeros remain PROVISIONAL. The full S04 reassessment selected discrete resource augmentation in D339 alone after separate acceptance publication and live readback. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/D338_ACCEPTANCE.md).
