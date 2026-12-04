@@ -2118,3 +2118,7 @@ The [separate Director acceptance](../evidence/validation/D345_SIGNED_DISPLACEME
 ## D345 reviewed signed-cycle and geometry exit
 
 One original-size packet and one admitted tranche reached the registered exit. All six traversal outcomes remain PROVISIONAL, with no ordinary coverage expansion. The [single D345 decision](../evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/DECISION.md) owns the exact selection, comparisons and milestone effects. C02 KEEP revision 8/v40. STOP for independent Director C01/S04, with D342–D345 history intact.
+
+## D345 Director acceptance and D346 intake
+
+The [separate Director acceptance](../evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/D345_ACCEPTANCE.md) records D345's exact symbolic scope and all six provisional dispositions. The Owner-forwarded D346 packet takes effect after verified publication. D344–D346 count as related direct-geometry research under S04. C02 KEEP revision 8/v40.
