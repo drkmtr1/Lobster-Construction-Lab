@@ -6653,3 +6653,52 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D343 exact auxiliary matching compression
+
+**Independently reviewed symbolic scope, pending Director C01/S04.** D343 proves a strictly smaller named quotient, the exact auxiliary lift and deletion criterion, automatic genuine rank preservation, a displacement bound and scoped independent star selectors. An infinite three-deletion family has a successful adjacent rank exchange at its supplied frame. The all-choice hub obstruction meets the symbolic exit. Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/PROOFS.md) · [Review](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/MATH_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D343-AUXILIARY-MATCHING-COMPRESSION",
+  "investigations": [
+    "D343"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Auxiliary perfect-matching lift with exact rank compression",
+  "aliases": [
+    "auxiliary mate",
+    "nested matching intervals",
+    "difference rank reassignment",
+    "folded deletion profiles"
+  ],
+  "mechanism": "Give each unmatched leaf an auxiliary mate, lift smaller ranks, delete temporary names and compare compressed difference multisets.",
+  "input": "Actual named nonleaf-saturating matching and graceful ranks of the strictly smaller quotient.",
+  "topology": "Universal named lobster quotient, fixed-frame lift and separately proved hub supplier and obstruction domains.",
+  "domain": "Independently reviewed symbolic results pending Director acceptance. Discovery not released.",
+  "ports": "Named actual matching endpoints, each original unmatched leaf and its own auxiliary mate, and original connector endpoints.",
+  "resources": "Complete auxiliary lift, exact deletion label/weight sets, nested genuine intervals and actual nonmatching cut profiles.",
+  "output": "Exact original-spectrum consumer with displacement bound and scoped independently supplied rank selectors.",
+  "exclusion": "An infinite hub class fails all choices. No universal compatible selection, ordinary expansion or numerical result.",
+  "dependencies": [
+    "K-D342-PHASE-RELEASED-QUOTIENT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/PROOFS.md",
+    "evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/OBSTRUCTION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D343 exact auxiliary matching compression",
+    "evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/MATH_REVIEW.md",
+    "evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/DECISION.md",
+    "handoffs/CODEX-20261204-d343-auxiliary-matching-compression.md"
+  ],
+  "supersedes": []
+}
+```

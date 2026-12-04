@@ -2098,3 +2098,7 @@ The independently reviewed obstruction survives every common-rank choice and mat
 ## D342 Director acceptance and D343 intake
 
 Separate [Director acceptance](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/D342_ACCEPTANCE.md) retains D342's exact symbolic scope and unvisited Discovery. The sole Owner-forwarded D343 packet takes effect after separate acceptance readback. C02 KEEP revision 8/v40.
+
+## D343 symbolic auxiliary compression exit
+
+The reviewed all-choice obstruction meets the issued symbolic exit. The exact consumer, independent suppliers and bounds are documented in the [single D343 decision record](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/DECISION.md). Discovery stayed unvisited. D342 and D343 count as related structural-lifting investigations. C02 KEEP revision 8/v40. STOP for independent Director C01/S04.

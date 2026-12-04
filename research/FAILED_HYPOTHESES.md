@@ -1955,3 +1955,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D342 common-rank obstruction under full phase release
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/D342_ACCEPTANCE.md). In D312's actual hub family with n−1 unit arms and three direct leaves, the residue n divisible by three remains impossible across every nonleaf-saturating matching, surplus pairing, representative and common-rank assignment. The hub-direct class preserves the odd residue, while the hub-arm class forces equal parity at the conflicting cross-host incidences. The required even spectrum would itself force graceful star ranks, so the obstruction does not depend on supplying them in advance. The retained D313 unequal-index bypass supplies the ordinary originals. [Scope and proof](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/PROOFS.md#7-consequential-all-choice-obstruction-and-scoped-selector).
+
+## D343 all-choice auxiliary compression obstruction
+
+Independently reviewed, pending Director C01/S04. On the D312 named hub family with n=720+5355j, D343 fails across every actual nonleaf-saturating matching and graceful quotient rank assignment, including either lift orientation and any permissible difference-rank permutation. D313's unequal-index construction independently supplies the ordinary originals. The two exact D343 independent positive families retain their scopes. [Proof](../evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/OBSTRUCTION.md).
