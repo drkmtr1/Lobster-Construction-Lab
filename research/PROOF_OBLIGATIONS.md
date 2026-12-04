@@ -1920,3 +1920,7 @@ The exact two-site dependency has independently reviewed exact-type and permitte
 ## D336 independent compact start and remaining trajectory supply
 
 MT-11 is supplied for this exact original-alphabet route at every actual original. [Director acceptance](../evidence/validation/D337_CORE_FIBER_REPAIR/D336_ACCEPTANCE.md). Cumulative flux and finite plateau descent criteria give an exact interface to MT-03/04/07, with a selectable double-star history and local exit criteria. Successor-plateau supply or an independent successful route on all actual residuals remains required. D335 and D309 retain their accepted magnitude domains. [Proofs](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/PROOFS.md) · [Decision](../evidence/validation/D336_TAIL_DEFECT_TRANSPORT/DECISION.md).
+
+## D337 universal first step and remaining core selector
+
+The exact first macro descent is independently selectable at every nonstar original from a suitable canonical orientation. Compatible general succession (or H component selection under the exact independently given ceiling) remains required. A complete repair theorem would close the selected MT-03/04 and MT-12/13 route and could bypass MT-07 structural reconstruction. D335 and D309 remain operative magnitude suppliers. [Symbolic analysis](../evidence/validation/D337_CORE_FIBER_REPAIR/PROOFS.md) · [Complete-milestone comparison](../evidence/validation/D337_CORE_FIBER_REPAIR/DECISION.md).

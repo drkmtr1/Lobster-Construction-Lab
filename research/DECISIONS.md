@@ -2050,3 +2050,7 @@ The review accepted the exact initializer, flux and scoped repair for evidence s
 ## D336 Director acceptance and D337 intake
 
 The Director accepts the tail initializer, exact discrepancy and flux, conditional plateau theorem and stated constructive scopes. All numerical lane states remain as recorded, and D336's account closes. D337 alone is authorized after separate publication and live verification. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D337_CORE_FIBER_REPAIR/D336_ACCEPTANCE.md).
+
+## D337 reviewed core-fiber closeout
+
+The exact first-step theorem leaves meaningful successor uncertainty and warranted the already registered single D.1 tranche. The eight actual M histories reached zero in two macros and the eight H slots inherit with zero extra work. All outcomes remain provisional. Attributed native containment and exact drain were verified. No caps, repair or qualifying rerun arose. C02 KEEP revision 8/v40, and return to the independent Director. [Single worksheet](../evidence/validation/D337_CORE_FIBER_REPAIR/DECISION.md) · [Closeout](../evidence/validation/D337_CORE_FIBER_REPAIR/CLOSEOUT.md).

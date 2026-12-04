@@ -6352,3 +6352,52 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D337 core-fiber optimization and independent first macro descent
+
+**Independently reviewed, pending Director C01/S04.** Exact named fiber minimization, scalar, threshold and parity bounds, and literal macro realization. Exact canonical block promotion supplies one independently selected strict M step on every nonstar lobster in a suitable orientation. Eight direct M witnesses attained zero in two macros and all eight H slots inherit with zero extra H traversal. Universal successor selection remains open. [Proofs](../evidence/validation/D337_CORE_FIBER_REPAIR/PROOFS.md) · [Provisional outcomes](../evidence/validation/D337_CORE_FIBER_REPAIR/OUTCOME.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D337-CORE-FIBER-REPAIR",
+  "investigations": [
+    "D337"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Exact core-fiber minimization and universal first macro descent",
+  "aliases": [
+    "core fiber",
+    "M psi monotone",
+    "H core sublevel",
+    "block promotion"
+  ],
+  "mechanism": "Minimize cumulative discrepancy over entire actual leaf fibers. Promote an extremal core coordinate by a quota block, or use the signed zero-quota formula.",
+  "input": "Any actual finite lobster and literal named core coordinates, with independently supplied D336 canonical placement for the first-step theorem.",
+  "topology": "General actual lobster core for fiber representation and an independently selectable first step. No bank or sign subclass required.",
+  "domain": "Independently reviewed symbolic scope pending Director C01/S04. All eight observed M paths and their H inheritances remain provisional.",
+  "ports": "Actual core vertices, actual host-owned pendant fibers, unchanged literal reversals and transposition-realizable endpoints.",
+  "resources": "Free label alphabet, complete quota ownership, actual weight histogram, parity and exact sublevel ceiling.",
+  "output": "Exact fiber minima in the declared solved cases and a strict first step from an independent canonical orientation, with retained finite witnesses for the registered discovery roster.",
+  "exclusion": "No universal successor selector, independent H search, ordinary coverage expansion or certified absence.",
+  "dependencies": [
+    "K-D336-TAIL-DEFECT-TRANSPORT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D337_CORE_FIBER_REPAIR/PROOFS.md",
+    "evidence/validation/D337_CORE_FIBER_REPAIR/SOURCE_COMPARISON.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D337 core-fiber optimization and independent first macro descent",
+    "evidence/validation/D337_CORE_FIBER_REPAIR/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D337_CORE_FIBER_REPAIR/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D337_CORE_FIBER_REPAIR/DECISION.md",
+    "handoffs/CODEX-20261203-d337-core-fiber-repair.md"
+  ],
+  "supersedes": []
+}
+```
