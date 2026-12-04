@@ -2146,3 +2146,7 @@ One [selection record](../evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION
 ## D348 Director acceptance and D349 intake
 
 Separately record the [Director-accepted D348 symbolic scope](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/D348_ACCEPTANCE.md). Retain the exact equal-width module domain, six symbolic rays, universal B refutation at D347 scope, and open universal N and ordinary residual. All D348 allowances close. D349 alone is Owner-forwarded after separate live readback. C02 KEEP baseline revision 8/v40.
+
+## D349 reviewed symbolic adaptive obstruction and supplier exit
+
+The [single selection record](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/DECISION.md) owns the full milestone and method comparison. The all-placement star width obstruction and heterogeneous independent suppliers justify the symbolic S04 exit. All five primary and both comparator cases remain UNVISITED / NOT RELEASED. No executed admission, numerical promotion, reserve or rerun. C02 KEEP. Sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/CLOSEOUT.md).

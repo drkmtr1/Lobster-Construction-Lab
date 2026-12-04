@@ -1,0 +1,13 @@
+# D349 independent mathematical review
+
+**PASS at the exact written symbolic scope.** All three independent reviewers were read-only and separate from the integrator. Their algebra was symbolic.
+
+| Reviewer | Independent verification |
+|---|---|
+| /root/d349_boundary_review | Derived the shared endpoint and numerical interval criterion, the exact cut-mask and bottleneck result, and the all-placement adaptive-width star obstruction independently. Checked the K=M−3 sharp witness, both exterior variants and the quantitative late-cut bound. Independently checked raw and named bounds for all prospective cases. |
+| /root/d349_ports_review | Independently derived and checked both signed maps, the affine gap system, congruences, the port-arity obstruction, the Director's candidate, exact packet reserve and dilation, and the undilated simultaneous unbounded arity supplier at physical length nine. Recomputed the star-corona migration lower bound and checked the prospective counts. |
+| /root/d349_even_review | Derived and checked the sorted 0/+V matching and reversible period surgery, including both mixed-edge cases, empty widths and residue-quota deltas. Verified the moment-feasible exclusion, nondivisible positive seeds, unit-quota exact criterion, one-edge odd limitation and the sharp genuine closed-cut threshold. Independently checked the issued counts. |
+
+The challenge tightened two points. First the inventory comparator must compare the *designated* retained label interval and its exact smaller weight alphabet. Mere contiguity is insufficient, with a literal adverse control in the proof. Second the direct diameter shortcut in the sharp uniform threshold applies through M=3; the one-sided contradiction starts at M=4, including K=2. The written proof applies both corrected scopes. Compatible numerical operations from D018, D206–D208 and R241 are recorded separately from the new extraction, selectors and obstructions.
+
+The strongest architectural negative is adaptive over every N witness of the displayed star-core originals, with exact minimum terminal width and a linear raw-receipt frontier in the corona case. Those originals are already supplied independently. The result therefore leaves any claim confined to the exact ordinary residual and any compressed resource-carry state open. The independently supplied length-nine modules and exact fixed-even-length selector also remain within their stated physical and quota interfaces. These are consequential symbolic results beyond an isolated adverse witness and warrant S04 before computational release. [Boundaries](BOUNDARIES.md) · [Odd ports](PORTS.md) · [Even selector](EVEN.md) · [Registration](REGISTRATION.md)
