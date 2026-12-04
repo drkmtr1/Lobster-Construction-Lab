@@ -1,0 +1,9 @@
+# D342 reviewed symbolic closeout
+
+D342 proves exact phase-released reconstruction for supplied common ranks. The active-group omission matching handles colliding mate options before physical compatibility. Actual pair-orientation paths give the exact compatibility equations. For distinct mate weights the reduced affine binary system constructs a literal full spectrum or gives a scoped spectral or parity obstruction. The direct D340 consumer remains polynomial for a fixed frame even with collisions. [Proofs](PROOFS.md) · [Independent mathematical review](MATH_REVIEW.md).
+
+The explicit one-pair family requires a phase release at its specified rank frame and supplies the complete named labeling. The independent distributed construction assigns ranks (x_j,2x_j,3x_j) under actual opposite-reference host conditions. In the D312 hub family with n divisible by three, every saturating matching, pairing, representative choice and common-rank assignment fails even with phases released. A hub-to-direct match retains the exact odd residue. A hub-to-arm match forces a doubled or absent even weight at one cross-host pair. D313's unequal-lane construction still supplies these ordinary originals. Universal compatible selection on the true ordinary residual and the odd pin remain open. The accepted supplier union is unchanged. [Single decision and milestone scope](DECISION.md).
+
+The all-choice obstruction meets the authorized symbolic exit. D342 Discovery remains UNVISITED / NOT RELEASED. No implementation was qualified and no numerical research or rerun occurred. The separate D341 acceptance was published and read back before Development. D341's numerical scopes and all D340 unvisited predicates are preserved. [Intake](INTAKE.md) · [Registration](REGISTRATION.md) · [Account](ACCOUNTING.md) · [Manifest](MANIFEST.json).
+
+C02 KEEP baseline revision 8/v40. STOP for independent Director C01/S04 review of D342.

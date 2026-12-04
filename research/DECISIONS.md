@@ -2090,3 +2090,7 @@ Separate D340 symbolic acceptance was verified. The reviewed code and structural
 ## D341 Director acceptance and D342 intake
 
 The Director accepts D341 at exact symbolic scope after full S04, retains all numerical dispositions as provisional, and selects phase-released half-order reconstruction as D342. Execution follows separate live readback of the [acceptance](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/D341_ACCEPTANCE.md). C02 KEEP revision 8/v40.
+
+## D342 symbolic phase-release closeout
+
+The independently reviewed obstruction survives every common-rank choice and matching on the D312 hub residue. The exact phase-release consumer and two independently supplied repair domains are retained pending Director review. Discovery was not released. The complete scope and portfolio comparison appear in the [single D342 decision record](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/DECISION.md). C02 KEEP revision 8/v40. STOP for independent Director C01/S04 review.

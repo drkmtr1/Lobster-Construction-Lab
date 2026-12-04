@@ -1940,3 +1940,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D341 compatible independent terminal source selection
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/D341_ACCEPTANCE.md). Exact binary migration tests and explicit compatible donor-band scopes advance MT-03/04 and MT-07. The independent universal operand and quota selection theorem remains unproved; D321 would supply the named descent with star base once exact restoration is independently renewable. Verified magnitude reductions and alternate MT-12/13/direct routes retain their scopes. MT-14 and MT-15 remain open. [Proofs](../evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md) · [Decision record](../evidence/validation/D341_LINEAR_MIGRATION_CODES/DECISION.md).
+
+## D342 independent compatible quotient ranks or bypass
+
+Complete MT-03/04 with MT-07 still requires independent structure/rank/pin selection across the true ordinary residual or an exact bypass. D342 supplies the named quotient, conditional reconstruction and scoped distributed inputs. A universal common-rank selector across all originals fails in the stated already supplied family. Neither the smaller order nor the binary consumer establishes broader coverage or renewable MT-12/13. Preserve D335/D309 and the exact accepted ordinary complement. [Proofs](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/PROOFS.md) · [Decision](../evidence/validation/D342_PHASE_RELEASED_QUOTIENT/DECISION.md).
