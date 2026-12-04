@@ -6555,3 +6555,53 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D341 linear terminal migration codes
+
+**Independently reviewed, pending Director C01 and full S04.** Exact binary mask equation and quota support, independent compatible donor-band selectors, a scoped fixed-source obstruction and arbitrary-axis component criteria. One 26-frame discriminator with all numerical outcomes PROVISIONAL. Universal terminal-core restoration remains open. [Proofs](../evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md) · [Results](../evidence/validation/D341_LINEAR_MIGRATION_CODES/OUTCOME.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D341-LINEAR-MIGRATION-CODES",
+  "investigations": [
+    "D341"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Exact host-sum migration code and independent scoped terminal restoration",
+  "aliases": [
+    "host-sum migration",
+    "left-nullspace mask",
+    "quota class interval",
+    "terminal-core restoration"
+  ],
+  "mechanism": "Reverse corresponding migrated option edges without changing physical switch bits at a host-sum axis; intersect using physical path equations.",
+  "input": "Actual named graceful flattened source, actual donor and recipient, and prescribed eligible pendants.",
+  "topology": "Arbitrary actual tree for the conditional code; compatible swept caterpillars and stated outside symmetry for independently supplied selectors.",
+  "domain": "Independently reviewed symbolic scope awaiting Director C01/S04, with one provisional registered tranche.",
+  "ports": "Actual host pair, genuine named migration log and independently checked literal target and reversal.",
+  "resources": "Exact option cycles, physical path matrix, left-nullspace syndrome, prescribed quota and genuine sibling automorphism.",
+  "output": "Fixed-mask completion and exact quota support, independent compatible donor-band supply, arbitrary-axis relaxed deletion screen.",
+  "exclusion": "No universal source selector, polynomial general exact-weight search, ordinary coverage expansion or numerical promotion.",
+  "dependencies": [
+    "K-D340-PAIRED-REFLECTION-CUT-SPACE",
+    "K-D339-DISCRETE-SPECTRAL-AUGMENTATION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md",
+    "evidence/validation/D341_LINEAR_MIGRATION_CODES/OUTCOME.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D341 linear terminal migration codes",
+    "evidence/validation/D341_LINEAR_MIGRATION_CODES/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D341_LINEAR_MIGRATION_CODES/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D341_LINEAR_MIGRATION_CODES/DECISION.md",
+    "handoffs/CODEX-20261203-d341-linear-migration-codes.md"
+  ],
+  "supersedes": []
+}
+```

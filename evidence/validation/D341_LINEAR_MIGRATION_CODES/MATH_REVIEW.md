@@ -1,0 +1,7 @@
+# Independent mathematical-scope PASS
+
+Separate read-only reviewer d341_math_review independently derived and challenged A–D at the verified D340 acceptance. The host-sum physical bit identity, numerator options and left-nullspace witness criteria match the actual named source and target incidences. The reviewer verified exact step-two quota supports, the distinct polynomial fixed-mask solve and bounded-rank versus unrestricted weight selection. Actual sibling transport requires adjusting the supplied source labeling while fixing v.
+
+The reviewer derived independent repetition blocks for local complementary donor pairs and the free midpoint position, the exact local pin union for a one-sided donor bank, and the arbitrary-axis multi-deletion matching screen. The reviewer also independently proved the odd-quota obstruction across all actual pins in the fixed independently labeled nonstar double-star family, with full adaptive rescue by the opposite sweep. The scoped band capacity and conditional outside symmetry give actual suppliers, but leave arbitrary terminal reconstructions and adaptive code selection unresolved. The exact local, code, fixed-source and topology claims remain distinct.
+
+Mathematical-scope PASS for the issued finite discriminator, subject to separate executed implementation readiness. No target calculation, scientific run or repository write was performed by the mathematics reviewer. The scoped limitation does not trigger a symbolic exit from the actual broader discriminator. [Exact derivations](PROOFS.md).

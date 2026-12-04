@@ -185,3 +185,7 @@ The retained D336 count of two native active entries remains historical. D337 re
 ## D338 physical worker import and sticky terminal results
 
 Explicit previous-task compatibility lookup had higher priority than the new worker, resolving the wrong scratch identity. A second defect admitted a successful-shaped result despite sticky native stop. Both causes have preserved predecessors, independent review, executed before/after controls, fresh affected binding and no science invalidation. The module regression binds actual importer and output root; the terminal regression rejects three contradictory stop/state combinations while preserving bytes. [Recovery and archived evidence](../evidence/validation/D338_DUAL_PRICED_RENEWAL/RECOVERY.md).
+
+## D341 pre-write frozen-source regression
+
+Old controller sequencing could write an exclusive config before rejecting a stale bound source. A reproduced preflight mismatch wrote only that config, with no worker launch. The reviewed fresh guard verifies exact source/runtime bytes and import/scratch identities before all configuration or discovery-start writes. Affected paths passed no-output adverses and sticky-stop regressions, with independent archive rehash. No science invalidation. [Recovery](../evidence/validation/D341_LINEAR_MIGRATION_CODES/RECOVERY.md).

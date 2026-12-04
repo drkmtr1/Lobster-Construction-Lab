@@ -1947,3 +1947,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D340 one-axis and strict-deficiency transition limitations
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D341_LINEAR_MIGRATION_CODES/D340_ACCEPTANCE.md). A relaxed perfect option assignment can fail actual path parity. Infinite independently supplied deficiency-one entries obstruct every single axis, including an exact D339-reservoir class whose entire scope admits a closed-form equal-deficiency first axis and a graceful second. Neither unrestricted staged repair nor ordinary gracefulness is excluded. The scientific roster remains unvisited. [Exact proofs](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/PROOFS.md).
+
+## D341 fixed-source parity and restricted quota unions
+
+The source star and an infinite independently supplied nonstar labeling obstruct stated host-sum quotas at fixed inputs. The nonstar odd obstruction holds across every recipient pin of that labeling and admits an independent alternate-sweep rescue. The registered A forward quota hole and three D prescribed-unit nonfindings remain PROVISIONAL. Neither decides ordinary coverage. [Proofs](../evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md) · [Exact numerical scopes](../evidence/validation/D341_LINEAR_MIGRATION_CODES/OUTCOME.md).

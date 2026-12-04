@@ -1936,3 +1936,7 @@ Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D
 ## D340 exact axis consumer and independent return rule
 
 Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D341_LINEAR_MIGRATION_CODES/D340_ACCEPTANCE.md). The affine cycle and cut-space test supplies literal fixed-axis reconstruction on its exact input. Scope-limited independent entry, plateau escape and one-axis completion retain their proven domains. General compatible selection and renewal remain needed across the exact ordinary complement for MT-03/04 and MT-12/13, or a complete alternate MT-07/selective direct argument. MT-14 remains open, MT-15 separate. [Proofs](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/PROOFS.md) · [Complete-milestone comparison](../evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/DECISION.md).
+
+## D341 compatible independent terminal source selection
+
+Exact binary migration tests and explicit compatible donor-band scopes advance MT-03/04 and MT-07. The independent universal operand and quota selection theorem remains unproved; D321 would supply the named descent with star base once exact restoration is independently renewable. Verified magnitude reductions and alternate MT-12/13/direct routes retain their scopes. MT-14 and MT-15 remain open. [Proofs](../evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md) · [Decision record](../evidence/validation/D341_LINEAR_MIGRATION_CODES/DECISION.md).
