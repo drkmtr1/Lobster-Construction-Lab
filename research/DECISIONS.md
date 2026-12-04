@@ -2014,3 +2014,7 @@ D331 is accepted at exact symbolic scope, with the universal prescribed-seed rep
 ## D332 reviewed consequential symbolic exit
 
 Separate verified D331 acceptance preceded Development. The reviewed all-root compatible-cut obstruction for every support-minimal subdivided bouquet with at least three arms meets the issued consequential symbolic exit. Conditional Discovery remained unvisited. C02 KEEP revision 8/v40. [Single decision](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/DECISION.md) · [Closeout](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/CLOSEOUT.md).
+
+## D332 Director acceptance and D333 intake
+
+D332 is accepted at exact symbolic scope, with universal fixed-base full-support independent-seam growth retired and S2/S3 and computational traversal unvisited. Separate verified publication precedes Owner-forwarded D333. C02 KEEP revision 8/v40. [D332 Director acceptance](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/D332_ACCEPTANCE.md).

@@ -6096,7 +6096,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
 
 ## D332 descending-spectrum insertion and adaptive growth obstruction
 
-**Reviewed symbolic Development. Director disposition pending.** Single-cut unit feasibility is equivalent to independently growing every amount at that cut, and exact ordered-pair coefficients govern simultaneous independent growth. At a literal representative the seam equals D281's zero column, and a first valid empty-host insertion creates such a representative. The actual caterpillar sweep and direct-root renewal give independent suppliers on stated domains. Every support-minimal subdivided bouquet with at least three arms obstructs adaptive G. S1 has symbolic A/H everywhere registered and no G. S2/S3 and conditional Discovery remain unvisited. [Proofs](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/PROOFS.md) · [Limits](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/LIMITATION.md) · [Reviews](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/INDEPENDENT_REVIEW.md).
+**Director-accepted at exact symbolic scope.** [D332 Director acceptance](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/D332_ACCEPTANCE.md). Single-cut unit feasibility is equivalent to independently growing every amount at that cut, and exact ordered-pair coefficients govern simultaneous independent growth. At a literal representative the seam equals D281's zero column, and a first valid empty-host insertion creates such a representative. The actual caterpillar sweep and direct-root renewal give independent suppliers on stated domains. Every support-minimal subdivided bouquet with at least three arms obstructs adaptive G. S1 has symbolic A/H everywhere registered and no G. S2/S3 and conditional Discovery remain unvisited. [Proofs](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/PROOFS.md) · [Limits](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/LIMITATION.md) · [Reviews](../evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/INDEPENDENT_REVIEW.md).
 
 ```lcl-capability
 {
@@ -6106,7 +6106,7 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
     "D332"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Descending-spectrum seams for simultaneous exact pendant growth",
   "aliases": [
     "single cut",
@@ -6136,7 +6136,8 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "disposition": [
     "research/FINDINGS.md::## D332 descending-spectrum insertion and adaptive growth obstruction",
     "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/INDEPENDENT_REVIEW.md",
-    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/CLOSEOUT.md"
+    "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/CLOSEOUT.md",
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/D332_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D332_DESCENDING_SPECTRUM_INSERTION/DECISION.md",
