@@ -1,0 +1,66 @@
+{
+  "mode": "symbolic Development, independent source and proof review, administrative custody",
+  "checks": {
+    "research_index": "PASS",
+    "capability_catalog": "PASS",
+    "diff_check": "PASS",
+    "local_links_and_anchors": "PASS",
+    "linked_paths_checked": 124,
+    "math_review": "PASS",
+    "source_review": "PASS",
+    "pinned_primary_files": 39
+  },
+  "review_physical_sha256": {
+    "PROOFS.md": "9a4bfa54eb422ff158064d0bb5eba27b17c4741d7e6f6090dd702587c9c5b06d",
+    "EXTERNAL_AUDIT.md": "53dbe982f5968f94b5699cd43c4169dcc87429b7a00df488c7aaed6e16aae92f",
+    "REGISTRATION.md": "3b8c0f5ff0593e513754b9f4884b3aa49555c613ec522e8691103a41673884d8"
+  },
+  "archive_LF_sha256": {
+    "PROOFS.md": "2793bd7f8459c3737467b5acb0a77b164e67244b62de002d33fb9debd2482d5b",
+    "EXTERNAL_AUDIT.md": "315da8a0f622643a74bbdd7ad087a4823ec28e2026a161543e1c346f4185b828",
+    "REGISTRATION.md": "e320fdec95fb3830b842e5660a890b368e775baaefd97e8bfda425e34196d364"
+  },
+  "protected_checker": {
+    "path": "lcl/verify.py",
+    "bytes": 14075,
+    "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "git_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7"
+  },
+  "separate_D332_acceptance": "b0d11e3fc6b539547c74f5d2db9b70718682a470",
+  "predecessor_manifests_checked": {
+    "D332_DESCENDING_SPECTRUM_INSERTION": {
+      "files": 14,
+      "bytes": 108371
+    },
+    "D331_DESCENDING_SPECTRUM_REPAIR": {
+      "files": 14,
+      "bytes": 206029
+    }
+  },
+  "protected_baseline_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_baseline_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "upstream_pins_verified_at_intake": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "external_source_commit": "099ec10e6484e778d9f8108298d8de7afd91fc5c",
+  "external_lean_rebuilt": false,
+  "preserved_malformed_capture_sha256": "9e1736c43d19118e6ce4302118af337109491ecc52757dfb949bad6a7940b0c2",
+  "navigation": [
+    {
+      "path": "research/INDEX.json",
+      "bytes": 1373947,
+      "sha256": "b9917a5383fa1498be2988440d52249371383866fe1abcce9b2f6053d9a7a3fb",
+      "git_blob": "bfb3f7fbdc3844643fcabbc5d0301acfe45382a5"
+    },
+    {
+      "path": "research/CAPABILITY_CATALOG.json",
+      "bytes": 562934,
+      "sha256": "6b21fb649c8175c050dd5034a24b86a0be4c7be2c31d8d027d1bc5b2f95aea63",
+      "git_blob": "144aad4f3dd81658257927de094780aeec50c1aa"
+    }
+  ],
+  "discovery_release": "UNVISITED / NOT RELEASED after reviewed major-theorem exit",
+  "arithmetic_frame_bound": 4998960,
+  "arithmetic_state_bound": 5984112
+}

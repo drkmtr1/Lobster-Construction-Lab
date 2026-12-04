@@ -6146,3 +6146,54 @@ Pending Director review, every registered arbitrary-positive-odd named h*=12 ori
   "supersedes": []
 }
 ```
+
+## D333 polynomial consistent seeds and quantitative named completion
+
+**Independently reviewed symbolic Development, pending independent Director C01/S04.** Every actual rooted lobster has an independently selectable exact integer consistent labeling with cubic maximum and linear maximum/minimum ratio. The actual named parity base completes under the single-reservoir inequality, with a separate unscaled E=0 case. The uniform O(n⁵) all-support implication explicitly requires the external two-site theorem. The graph semantics, trigger and selected mathematical dependencies were independently reconstructed, and reported Lean verification remains external. Q1–Q4 numerical predicates are UNVISITED / NOT RELEASED at the major-theorem exit. [Proof](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/PROOFS.md) · [External audit](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/EXTERNAL_AUDIT.md) · [Reviews](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/INDEPENDENT_REVIEW.md).
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D333-POLYNOMIAL-LOBSTER-SEEDS",
+  "investigations": [
+    "D333"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Polynomial exact consistent seeds and named reservoir completion",
+  "aliases": [
+    "dyadic exclusions",
+    "triple packets",
+    "leaf threshold",
+    "polynomial magnitude reduction"
+  ],
+  "mechanism": "Construct exact root-zero equal palettes by dyadically separated sibling pairs, actual spine triples and final half-steps, then fill actual parity quotas by exact complementary pairs and root fill.",
+  "input": "An actual rooted lobster and a witnessing spine for the seed. Actual core, quotas and sufficient final capacity for original completion.",
+  "topology": "Every actual rooted lobster for seed consistency. Every actual lobster satisfying the named single-reservoir capacity for original completion.",
+  "domain": "Cubic maximum and linear ratio, exact unconditional single-reservoir assembly. Uniform degree-five all-support consequence uses the separately identified external two-site premise.",
+  "ports": "An actual chosen root, true spine and approach, positive parity hosts, and exact original leaf names.",
+  "resources": "Equal positive vertex and actual edge palettes, a bounded ratio and exact complementary pair reserve.",
+  "output": "Independent seed and scoped ordinary solution. Ratio-three and fixed consecutive-packet obstructions.",
+  "exclusion": "General compact supply, external marked modular construction, bounded-magnitude residual and arbitrary core size remain unresolved. No accepted coverage expansion at executor closeout.",
+  "dependencies": [
+    "K-D297-ROOT-CONSISTENT-PARITY-BASES",
+    "K-D309-COMMON-CENTER-MAGNITUDE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/PROOFS.md",
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/EXTERNAL_AUDIT.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D333 polynomial consistent seeds and quantitative named completion",
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/DECISION.md",
+    "evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/COMPARISON.md",
+    "handoffs/CODEX-20261203-d333-polynomial-lobster-seeds.md"
+  ],
+  "supersedes": []
+}
+```

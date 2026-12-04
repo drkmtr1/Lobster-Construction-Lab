@@ -1,0 +1,9 @@
+# Continuity handoff — D333 polynomial lobster seeds
+
+December 3, 2026, Pacific/Honolulu. Separate D332 Director acceptance was published and verified at `b0d11e3fc6b539547c74f5d2db9b70718682a470` before Development. The commit containing this handoff is the D333 closeout. C02 KEEP baseline revision 8/v40. [Intake](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/INTAKE.md) · [Published acceptance](https://github.com/drkmtr1/Lobster-Construction-Lab/commit/b0d11e3fc6b539547c74f5d2db9b70718682a470).
+
+Review passed the independently supplied cubic integer seed and linear ratio bound at every actual root, and the named single-reservoir assembly with its explicit sufficient capacity. A uniform degree-five cutoff for arbitrary support remains conditional on the exact external two-site theorem. Source and artifact review, partial independent reconstruction and the publisher's Lean transcript do not substitute for an independent full proof or executed rebuild. [Proofs](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/PROOFS.md) · [External audit](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/EXTERNAL_AUDIT.md) · [Numerical and source comparison](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/COMPARISON.md).
+
+Q1–Q4 remain UNVISITED / NOT RELEASED after the independently reviewed mathematical exit. The accepted ordinary union and historical dispositions retain scope. The general bounded-magnitude residual across unbounded core size remains open. [Decision](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/DECISION.md) · [Closeout](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/CLOSEOUT.md) · [Manifest](../evidence/validation/D333_POLYNOMIAL_LOBSTER_SEEDS/MANIFEST.json) · [Live STATE](../STATE.md).
+
+**Sole next action is independent Director C01/S04 review of D333.**

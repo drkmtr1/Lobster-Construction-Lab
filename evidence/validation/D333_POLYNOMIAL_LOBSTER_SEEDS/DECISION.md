@@ -1,0 +1,32 @@
+# D333 single research-selection record
+
+## Authority and exact domain
+
+The Owner-forwarded Director packet selects complete MT-03/04 coupled with MT-07 or a direct ordinary bypass, especially the quantitative magnitude dimension of MT-08. Complete E02 reconciliation and separate verified D332 acceptance precede this record. The exact domain under proof is any actual rooted lobster as a consistent seed, followed by named parity-base assembly on an actual original lobster. The accepted ordinary residual is the original universe outside its exact accepted supplier union. The external two-site theorem has a wider base-tree domain but is a conditional input here. [Intake](INTAKE.md) · [Acceptance](D332_ACCEPTANCE.md) · [Exact source comparison](COMPARISON.md).
+
+## Complete-milestone comparison
+
+MT-01 and MT-02 retain established representation and verification scopes. MT-05 is established on its registered domain. Each row below compares the full unfinished obligation and its downstream effect with the contribution here.
+
+| MT | Full resolution and dependencies | Actual D333 effect and remaining duty |
+|---|---|---|
+| 03 | Independent supply of all jointly compatible operands throughout the chosen domain enables MT-04 and applicable 07/11/12. | Independent polynomial seed at every actual root. General capacity and all-output compatibility still needed. |
+| 04 | Exact jointly feasible label and weight resources plus literal reconstruction AND actual supply of every operand. | Both palettes reconstructed under the single-reservoir inequality. All-support cutoff additionally uses external two-site supply. |
+| 06 | Every positive vector on the registered four-section geometry, or its exact ordinary bypass. | A quantitative tail may apply where its hypotheses hold. Smaller unsupplied vectors and other geometries remain. |
+| 07 | Every used reduction must have its required original-sized lift, independently compatible inputs, covered bases and termination. Universal closure with MT-03/04 could reach 14 and subsume ordinary duties 06/08/09/10. | One direct sufficient domain bypasses reduction. D321 adaptive projection and D323/D324 general downward reconstruction stay open. |
+| 08 | Arbitrary independent magnitudes AND multiplicities and their actual joint geometry. | Unconditional two-parameter bound and conditional polynomial uniform tail. Bounded magnitudes at each size and unbounded core size stay open. |
+| 09 | Genuine direct leaves, zeros and empty sections in every actual configuration. | Unchanged names and zero quotas in the sufficient domain. No arbitrary mixed small magnitudes closure. |
+| 10 | Arbitrary actual finite spine arrangement, including boundaries, or a complete ordinary argument over all such originals. | Any witnessing spine supplies the seed. Compact ordinary assembly only follows at the quantitative sufficient scopes. |
+| 11 | Independent initializer throughout the chosen route. | Closed for this route's rooted consistent seed, with compact initializers for other routes judged separately. |
+| 12 | Applicable joint compatibility and renewal from each independently supplied stage. | Seed to single-reservoir completion proved. Compatible descent and bounded residual remain open. |
+| 13 | Cover bases, closure and well-founded termination when needed. | Deterministic integer choices and greedy reconstruction terminate on their proved inputs. Universal iterative closure remains open. |
+| 14 | All finite lobsters graceful or an exact ordinary counterexample. | A smaller candidate magnitude envelope under a sourced premise advances reduction. No structural bound or ordinary exclusion follows. |
+| 15 | Independent audit of the final universal argument and its actual dependencies. | Independent scoped proof challenge and source audit completed. Complete argument and independent external rebuild were outside the achieved scope. |
+
+## Methods, anticipated effect and actual exit
+
+The selected AND route required a proved polynomial consistent seed, exact named parity reserve and sufficient pair capacity OR an independently validated two-site construction on the remaining high-supply cases. The first two arithmetic ingredients are independently established, jointly sufficient under the actual reservoir inequality. The source audit isolated the second case's remaining external marked modular premise. The alternative all-support implication remains conditional. The stronger results anticipated by the packet were polynomial width and substantially different exact ratio behavior. The construction proves both width and ratio estimates, and the ratio-three and consecutive triple-packet limitations delimit this choice of methods. [Proofs](PROOFS.md) · [External audit](EXTERNAL_AUDIT.md).
+
+The relevant S02 methods compare exact dyadic exclusions and geometric spine decomposition, D297's order-based determinant method, two-bank marked modular synthesis, D298–D300 joint allocations and D309 finite reduction. A constructive bounded seed is immediately usable at every rooted input and carries a lower coordinate bound into pair capacity. The preprint's more involved modular argument could address arbitrarily distributed large supply but has a higher primary-dependency cost. Exact signatures, same-order and smaller-order induction, and direct nonconstructive ordinary existence are genuine OR routes with independent compatibility still required where used. Computation in the registered tiny integer alphabet can characterize placements only at that envelope. It gives less leverage than the proved unbounded estimate at this gate. No architectural ranking follows. [Source and degree comparison](COMPARISON.md) · [Registration](REGISTRATION.md).
+
+S07 bridge is a uniform quantitative reduction of actual pendant magnitudes across arbitrary lobster cores. The independent single-reservoir theorem is complete in its domain. The all-support degree-five reduction depends on validation of the external two-site premise, and even that leaves bounded magnitudes on unbounded core structures. D333 reached the major-theorem exit. Q1–Q4 remain UNVISITED / NOT RELEASED, with no D.1 release, repairs or scientific reruns. The accepted ordinary union and all historical evidence scopes retain their exact boundaries. C02 KEEP revision 8/v40. **Sole next action is independent Director C01/S04 review of D333.** [Accounting](ACCOUNTING.md) · [Closeout](CLOSEOUT.md).
