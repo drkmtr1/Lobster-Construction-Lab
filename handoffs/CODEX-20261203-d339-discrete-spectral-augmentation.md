@@ -1,0 +1,9 @@
+# D339 handoff — discrete spectral augmentation and partial-spectrum core transport
+
+D339 reached reviewed closeout. Its exact deficiency formula, independent canonical suppliers, survival and credit formula, and alternating component criterion are proved at their stated scopes. Canonical unit-quota cores attain an explicit sharp partial optimum. Arbitrary quotas have independent canonical deficiency one under the stated reserve condition. A named P4 requires a compound flip from its specified partial matching, and an exact P9 separates the two objectives. [Proofs](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/PROOFS.md).
+
+Six of nine admitted starts reached checked zeros. Two had no selected exit and one historical control improved before its one-round stop. The C1 historical control reached zero through an equal-deficiency bridge after the prior D338 strict-Φ stall. All results remain PROVISIONAL. General independent renewal, alternate architectures and the ordinary residual remain open. [Outcome](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/OUTCOME.md) · [Independent audit](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/INDEPENDENT_REVIEW.md).
+
+D338 Director acceptance was separately published and verified at b8913491168c7b911b2f320575317077a344543b. Prior D338 preparation and scientific evidence remains immutable. No D339 repair reserve or qualifying rerun was used. [Reconciliation](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/INTAKE.md) · [Account](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/ACCOUNTING.md) · [Closeout](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/CLOSEOUT.md).
+
+C02 KEEP revision 8/v40. **STOP for independent Director C01/S04 review of D339.** No successor or additional stage is selected.

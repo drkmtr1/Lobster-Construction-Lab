@@ -2066,3 +2066,7 @@ D337 acceptance was separately published and verified before D338. The exact sym
 ## D338 Director acceptance and D339 intake
 
 The Director accepts D338 at exact symbolic scope. All eight numerical dispositions and six diagnostic zeros remain PROVISIONAL. The full S04 reassessment selected discrete resource augmentation in D339 alone after separate acceptance publication and live readback. C02 KEEP revision 8/v40. [Director acceptance](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/D338_ACCEPTANCE.md).
+
+## D339 discrete spectral augmentation closeout
+
+Separate D338 acceptance and full S04 pivot were verified before D339. Independently reviewed symbolic scopes and one admitted nine-start discriminator reached closeout. No repair reserve, rerun or promotion. The next review compares actual outcomes with the full relevant portfolio. C02 KEEP revision 8/v40. [Single worksheet](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/DECISION.md) · [Closeout](../evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/CLOSEOUT.md).
