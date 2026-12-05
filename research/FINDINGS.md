@@ -7159,7 +7159,7 @@ The mandatory named top-three shell gives a lossless original-size reconstructio
   "id": "K-D353-LARGEST-SPECTRUM-CONTRACTION",
   "title": "Named largest-spectrum contraction and circular-cut reconstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D353"
   ],
@@ -7196,3 +7196,5 @@ The mandatory named top-three shell gives a lossless original-size reconstructio
   "supersedes": []
 }
 ```
+
+Separate Director acceptance covers the exact symbolic scope only. Preserve all D353 provisional occurrences and the separate accounting reconciliation. [Acceptance](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCEPTANCE.md)

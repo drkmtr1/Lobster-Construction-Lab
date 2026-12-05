@@ -138,3 +138,5 @@ D352's [single complete-milestone record](../evidence/validation/D352_PARENT_SQU
 The [separate D352 acceptance](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/D352_ACCEPTANCE.md) accepts exact symbolic scope and preserves the quarantined evidence disposition. D353 pivots to necessary ordinary spectrum geometry.
 
 D353's [single complete-milestone record](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/DECISION.md) compares exact mandatory shell contraction, partial largest-spectrum entry, the common circular cut and alternate restoration or renewal. Its [reviewed closeout](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/CLOSEOUT.md) preserves the entire related-work portfolio, one completed provisional comparative tranche and sole Director C01/S04 next action.
+
+The [separate D353 acceptance](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCEPTANCE.md) preserves all numerical dispositions and records the Director's advance to the safe-shell problem after [accounting reconciliation](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCOUNTING_ADDENDUM.md).

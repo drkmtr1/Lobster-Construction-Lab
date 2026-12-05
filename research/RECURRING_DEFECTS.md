@@ -215,3 +215,7 @@ The generic draft smoke loop invoked L2, L1 and unrestricted search on a hand-na
 ## D353 reviewed structure-only case 08 transcription correction
 
 The first structure-only pass had five empty sections in case 08 while the actual packet calls for six. The exact failed inputs, outputs and observed scope were quarantined. The minimal three-line correction received separate review before exclusive regenerated registration and reverse/quotient checks. No candidate loop ran on the erroneous original, no scientific invalidation and no rerun. The affected native fixture operator boundary also rejects renamed actual original and quotient operands before generation, exercising the D352 scope issue. [Recovery](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/RECOVERY.md) · [Implementation review](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/IMPLEMENTATION_REVIEW.md)
+
+## D353 enclosing native read accounting
+
+Per-job windows omitted observed enclosing Job activity before, between and after their snapshots. Retain the original record and charge the full enclosing observation plus the same custody reserves. D354 has an affected aggregate I/O-enforcement requirement. [Independent reconciliation](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCOUNTING_ADDENDUM.md)

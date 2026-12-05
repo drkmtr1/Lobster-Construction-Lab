@@ -2182,3 +2182,7 @@ Accept D352 at exact symbolic scope and reject computational use of the quaranti
 ## D353 reviewed largest-spectrum closeout
 
 The [single selection record](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/DECISION.md) owns the completed milestone comparison under S04 PIVOT and C02 KEEP. The lossless shell interface, independent partial largest-spectrum supply and exact circular cut theorem received separate mathematical review. The one admitted tranche reached its positive stops with eight provisional R₀/R pairs, and U stayed unvisited on every original. Preserve historical scopes and return to independent Director C01/S04. [Closeout](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/CLOSEOUT.md)
+
+## Separate D353 Director acceptance and D354 intake
+
+Accept only the exact D353 symbolic scope and Discovery custody. Advance to D354 under C02 KEEP after separate publication and readback. [Acceptance](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCEPTANCE.md) · [Accounting addendum](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCOUNTING_ADDENDUM.md)
