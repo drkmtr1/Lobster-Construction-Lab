@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import lcl_workflow as workflow
 
 ARCHIVE = ROOT / "evidence/validation/LCL_RECOVERY_POLICY_REV9"
+REVISION_9_TEMPLATE = ROOT / "evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/prior" / workflow.TEMPLATE
 
 
 class RecoveryTests(unittest.TestCase):
@@ -24,7 +25,7 @@ class RecoveryTests(unittest.TestCase):
             self.write(path, f"# Synthetic {path}\n")
         self.write("STATE.md", "# Synthetic STATE\n\n## One next action\n\nHOLD.\n")
         self.write("docs/LCL_DIRECTOR_POLICY_BASELINE.md", "# LCL — Director policy baseline, revision 9\n")
-        self.write(workflow.TEMPLATE, (ROOT / workflow.TEMPLATE).read_text(encoding="utf-8"))
+        self.write(workflow.TEMPLATE, REVISION_9_TEMPLATE.read_bytes())
         self.git("init", "-q")
         self.git("add", ".")
         self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
@@ -65,6 +66,63 @@ class RecoveryTests(unittest.TestCase):
         p = self.root / path
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(data.encode("utf-8") if isinstance(data, str) else data)
+
+    def bind_policy(self, header, template):
+        self.write(workflow.BASELINE, header + "\n")
+        self.write(workflow.TEMPLATE, template)
+        self.git("add", "--", workflow.BASELINE, workflow.TEMPLATE)
+        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+                 "commit", "-qm", "synthetic policy transition")
+        return workflow.checkpoint(self.root)
+
+    def test_revision_10_packet_linkage_keeps_the_revision_9_contract(self):
+        self.save_packet()
+        prior = (self.root / "packet.json").read_bytes()
+        workflow.packet_check(self.root, "packet.json")
+        current = self.bind_policy(workflow.CLOSURE_BASELINE, (ROOT / workflow.TEMPLATE).read_bytes())
+        validated = workflow.packet_check(self.root, "packet.json", historical=True)
+        self.assertNotIn("closure_connection", validated)
+        self.assertEqual((self.root / "packet.json").read_bytes(), prior)
+        with self.assertRaisesRegex(workflow.InvalidRecord, "stale current source"):
+            workflow.packet_check(self.root, "packet.json")
+
+        draft = workflow.packet_new(self.root, current, "REV10-SYNTHETIC", True)
+        self.assertEqual(draft["schema"], 2)
+        self.assertEqual(draft["closure_connection"], "")
+        self.assertEqual(draft["invalidation_science_rerun_ceiling"], 3)
+        self.assertEqual(draft["budget_allocations"].keys(), self.packet["budget_allocations"].keys())
+        new_packet = self.packet | {"task_id": draft["task_id"], "source_checkpoint": current,
+                                    "sources": draft["sources"]}
+        for bad in (None, "", "TBD"):
+            if bad is None:
+                new_packet.pop("closure_connection", None)
+            else:
+                new_packet["closure_connection"] = bad
+            self.write("new-packet.json", json.dumps(new_packet))
+            with self.assertRaisesRegex(workflow.InvalidRecord, "closure_connection"):
+                workflow.packet_check(self.root, "new-packet.json")
+        new_packet["closure_connection"] = "Synthetic bounded uncertainty bears on one named missing lemma."
+        self.write("new-packet.json", json.dumps(new_packet))
+        workflow.packet_check(self.root, "new-packet.json")
+        new_packet["sources"][workflow.BASELINE]["sha256"] = "0" * 64
+        self.write("new-packet.json", json.dumps(new_packet))
+        with self.assertRaisesRegex(workflow.InvalidRecord, "frozen source bindings"):
+            workflow.packet_check(self.root, "new-packet.json", historical=True)
+        self.assertEqual((self.root / "packet.json").read_bytes(), prior)
+
+    def test_revision_10_draft_and_cross_version_template_are_rejected(self):
+        new = (ROOT / workflow.TEMPLATE).read_bytes()
+        old = REVISION_9_TEMPLATE.read_bytes()
+        cases = (
+            (workflow.CLOSURE_BASELINE + " — REVIEW DRAFT", new, "requires a released"),
+            (workflow.CLOSURE_BASELINE, old, "does not match"),
+            (workflow.RECOVERY_BASELINE, new, "does not match"),
+        )
+        for header, template, reason in cases:
+            with self.subTest(header=header):
+                current = self.bind_policy(header, template)
+                with self.assertRaisesRegex(workflow.InvalidRecord, reason):
+                    workflow.packet_new(self.root, current, "SYNTHETIC", True)
 
     def git(self, *args):
         p = subprocess.run(["git","-C",str(self.root),*args], capture_output=True, timeout=15)
@@ -275,6 +333,9 @@ class RecoveryTests(unittest.TestCase):
         with self.assertRaisesRegex(workflow.InvalidRecord,"shared scientific aggregate.*workers"):
             self.account()
         self.packet["metrics"]["workers"]["aggregate"]=8
+        with self.assertRaisesRegex(workflow.InvalidRecord,"science allocation.*workers"):
+            self.account()
+        self.packet["budget_allocations"]["science"]["workers"]=8
         self.packet["budget_allocations"]["science"]["cpu_ms"]=9
         with self.assertRaisesRegex(workflow.InvalidRecord,"science allocation.*cpu_ms"):
             self.account()

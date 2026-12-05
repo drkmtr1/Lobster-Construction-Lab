@@ -1,0 +1,517 @@
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/.gitattributes
++++ integrated-review-draft/.gitattributes
+@@ -1085,4 +1085,7 @@
+ 
+ /evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/** -text
+ 
++/evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/** -text
++/handoffs/CODEX-20261205-lcl-revision10-v42.md -text
++
+ /handoffs/CODEX-20261205-d357-algebraic-quota-nonvanishing.md -text
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/AGENTS.md
++++ integrated-review-draft/AGENTS.md
+@@ -1,4 +1,4 @@
+-# Lobster Construction Lab — execution-agent entry point — revision 7
++# Lobster Construction Lab — execution-agent entry point — revision 8
+ 
+ ## Intake and authority
+ 
+@@ -11,6 +11,8 @@
+ ## Execution responsibilities
+ 
+ Apply S02's permanent nonexclusive Advanced Mathematical Methods Portfolio; develop and challenge credible methods within the authorized packet, and bring new strategic choices to the Director. Follow H01 and existing admission, qualification, resource and authority gates.
++
++For a newly issued revision 10 packet, use its [single selection record](docs/RESEARCH_SELECTION.md#3-single-decision-record) and STATE objective locator. Check that the packet identifies the closure-critical obligation or bounded uncertainty, its hypothesized connection and anticipated effects, and its S07 bridge, gap and exit. Report exact evidence and actual candidate effects at closeout. Director C01 governs accepted effects and the closure map. Tactical method changes within authority preserve the strategic objective unless the Director acts at S04. Never rebind or reclassify an earlier issued packet under this workflow.
+ 
+ The Director selects strategy and issues scientific acceptance. Researchers derive and challenge actual mathematics; implementers build bounded methods; genuinely separate reviewers inspect proofs/code/evidence and mathematical/implementation readiness. Use actual available agents; no assumed background execution, cross-session memory, model setting or external API. Assign explicit scopes, source/config identities, isolated outputs and one integrator for shared state/Git. Sequential roles must not misrepresent self-review as independent. Only actual satisfied, delegated and preauthorized stage predicates allow continuation; S04/new strategy returns to the Director. Honor STOP and all limits.
+ 
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/STATE.md
++++ integrated-review-draft/STATE.md
+@@ -41,7 +41,9 @@
+ - **Prior Director acceptance:** D327 at `9d5dd4d64bc538f200b87042640cee4afba58a6c`. [Recorded acceptance](evidence/validation/D328_RANK_MOMENT_SELECTION/D327_ACCEPTANCE.md) · [Prior D326 acceptance](evidence/validation/D327_ADAPTIVE_RANK_WEAVING/D326_ACCEPTANCE.md).
+ - **Earlier Director acceptance:** D322, recorded separately at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`. J1/J2/J3 remain PROVISIONAL. [Acceptance](evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/D322_ACCEPTANCE.md).
+ - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
+-- **Governing policy:** Read the complete [operative baseline and §H deployment record](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [prospective execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). Repository baseline revision 9 and Director mirror v41 follow the [qualified recovery-policy transition](evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md). New packets apply the amendment after verified publication. Earlier issued contracts, including D350 and D322, keep their exact authority, limits and evidence. Active Director v41 was directly observed for D354. External baseline-source replacement remains Owner-controlled. [Intake](evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/INTAKE.md).
++- **Governing policy:** Use the complete [operative baseline and §H](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). See the [revision 10/v42 transition](evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/README.md) and the unchanged [revision 9 recovery transition](evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md). All earlier packets keep their exact authority, limits and evidence. The Owner controls external Project application.
++
++- **Primary milestone closure objective:** Awaiting the first permissible Director selection under revision 10. [Single selection record procedure](docs/RESEARCH_SELECTION.md#3-single-decision-record).
+ - **Authorized scope:** D350 is closed at its accepted symbolic scope. D351 is closed at its accepted symbolic scope. D352 is closed at its accepted symbolic boundary. D353 is closed at its accepted symbolic scope. D354 is closed at its accepted symbolic scope. D355 is closed at its accepted symbolic scope. D356 is closed at its accepted symbolic scope. D357 completed the sole Owner-forwarded tranche after verified separate D356 acceptance. Its initial and unused dedicated rerun allocations are closed. [D357 handoff](handoffs/CODEX-20261205-d357-algebraic-quota-nonvanishing.md). [D356 handoff](handoffs/CODEX-20261205-d356-rainbow-basis-renewal.md). [D355 handoff](handoffs/CODEX-20261205-d355-adaptive-rank-gap-induction.md). [D354 handoff](handoffs/CODEX-20261204-d354-safe-shell-pair-reconstruction.md). [D353 handoff](handoffs/CODEX-20261204-d353-largest-spectrum-contraction.md). [D352 handoff](handoffs/CODEX-20261204-d352-parent-square-rank-lift.md). [D351 handoff](handoffs/CODEX-20261204-d351-compact-integer-feasibility.md). [D350 handoff](handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md). All D349 allowances are closed. [D349 handoff](handoffs/CODEX-20261204-d349-multiport-boundary-decomposition.md). All D348 allowances are closed. [D348 handoff](handoffs/CODEX-20261204-d348-chronological-gap-compression.md). All D347 allowances are closed. [D347 handoff](handoffs/CODEX-20261204-d347-signed-doubling-elimination.md). D346's symbolic work is complete and all its allowances are closed. [D346 handoff](handoffs/CODEX-20261204-d346-marked-core-length-coverage.md). The single D345 tranche and all recovery allowances are closed. [D345 handoff](handoffs/CODEX-20261204-d345-signed-displacement-cycles.md). D344's single tranche and all recoveries are closed. [D344 handoff](handoffs/CODEX-20261204-d344-nested-core-gap-allocation.md). D343 reached the consequential symbolic exit with Discovery UNVISITED / NOT RELEASED. [D343 handoff](handoffs/CODEX-20261204-d343-auxiliary-matching-compression.md). D342 reached the consequential symbolic exit. Discovery is UNVISITED / NOT RELEASED. [D342 handoff](handoffs/CODEX-20261204-d342-phase-released-quotient.md). D341 completed its one admitted 26-frame tranche. All numerical outcomes remain PROVISIONAL. [D341 handoff](handoffs/CODEX-20261203-d341-linear-migration-codes.md). D340 exited symbolically with an exact fixed-axis consumer and reviewed infinite obstruction and repair domains. All registered D340 Discovery axes are UNVISITED / NOT RELEASED. [D340 handoff](handoffs/CODEX-20261203-d340-paired-reflection-switching.md). D339 completed its one admitted tranche with six zero endpoints, two no-selected-exit dispositions and one one-round limit, all PROVISIONAL. [D339 handoff](handoffs/CODEX-20261203-d339-discrete-spectral-augmentation.md). D338 completed its one admitted tranche with two zero endpoints, three price-menu misses, and three strict neighborhood stalls, all PROVISIONAL. No independent H traversal or scientific promotion. [D338 handoff](handoffs/CODEX-20261203-d338-dual-priced-renewal.md). D337 completed its one attributed bounded tranche with eight direct M positives and eight inherited H slots, all provisional. [D337 handoff](handoffs/CODEX-20261203-d337-core-fiber-repair.md). D336's exact symbolic scope is accepted and its numerical statuses are preserved. [D336 handoff](handoffs/CODEX-20261203-d336-tail-defect-transport.md). D335's exact formal audit and all-support magnitude cutoff are accepted. [D335 handoff](handoffs/CODEX-20261203-d335-certification-recovery.md). D334 reached its issued closeout. [D334 handoff](handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md). D333 reached its reviewed major-theorem exit. Q1–Q4 remain UNVISITED / NOT RELEASED. [D333 handoff](handoffs/CODEX-20261203-d333-polynomial-lobster-seeds.md). D332 closed at its consequential obstruction, with Discovery UNVISITED / NOT RELEASED. [D332 handoff](handoffs/CODEX-20261203-d332-descending-spectrum-insertion.md). D331’s landscape remains UNVISITED / NOT RELEASED. [D331 handoff](handoffs/CODEX-20261203-d331-descending-spectrum-repair.md). D330’s Discovery remains unvisited. [D330 handoff](handoffs/CODEX-20261203-d330-cross-section-resource-transport.md). D329’s conditional Discovery remains UNVISITED / NOT RELEASED. [D329 scope](evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/D329_ACCEPTANCE.md). [Handoff](handoffs/CODEX-20261203-d329-mixed-quota-resource-cycles.md). [Intake](evidence/validation/D328_RANK_MOMENT_SELECTION/INTAKE.md) · [Handoff](handoffs/CODEX-20261203-d328-rank-moment-selection.md).
+ 
+ ## Exact mathematical state
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/chatgpt_project/PROJECT_INSTRUCTIONS.md
++++ integrated-review-draft/chatgpt_project/PROJECT_INSTRUCTIONS.md
+@@ -1,4 +1,4 @@
+-LCL — Research Director (v41)
++LCL — Research Director (v42)
+ 
+ GOVERNING POLICY AND ROLE
+ Read the COMPLETE operative docs/LCL_DIRECTOR_POLICY_BASELINE.md and applicable approved addenda before substantive work/revision; resolve its readable revision/deployment in §H. Apply ALL 27 IDs M01–M05, S01–S07, H01–H05, E01–E03, C01–C02, P01–P05 and §§D.1–D.4. Incorporation never weakens duties. Retrieve relevant archives; preserve issued contracts. STATE owns authority/status; primary proofs, ledgers and evidence own premises. AGENTS and docs/RESEARCH_EXECUTION.md govern execution. Resolve material conflicts under A/E02/P02.
+@@ -18,10 +18,9 @@
+ Reassess BEFORE selection after a major theorem, at most three related tasks/branches/stages, repeated failure, stalled coverage or missing supply; review the full relevant portfolio at major transitions. Renaming never resets cadence. Leave closed domains unless broader duties justify more work.
+ 
+ THEOREM SELECTION AND LEVERAGE — S02–S05
+-Use one source-linked selection worksheet: MT obligations, accepted domains/exact complement, alternatives, dependencies, leverage, effects, S07 bridge/gap/exit. Maps guide, not mandate architecture; compare constructive/nonconstructive routes and advance by mathematical obligation.
+-At every permissible selection and S04 reassessment, identify which missing theorem or coupled lemmas would discharge, enable, subsume or bypass other roadmap obligations. Map exact domains, AND prerequisites, OR routes and downstream effects; separate proved implications from prospective leverage. Combine accepted results; compare impact, tractability, information gain and risk, never solely sunk effort, counts, ease or architectural loyalty. State exact missing bridge, remaining complement and exit; bounded Discovery uncertainty and conditional consequences suffice. Reassess after material advances or architectural limits.
+-At those gates evaluate EACH unfinished MT milestone by COMPLETE resolution in its exact domain. Compare which milestone or coupled milestones would discharge, enable, subsume or bypass the greatest meaningful remaining portion toward M01. Map prerequisites, AND/OR dependencies, feasibility, alternate routes and residual duties. Prioritize the needed theorems; bounded enabling work remains permissible under S03/H01. Distinguish full closure, route-specific discharge/bypass, incremental progress, conditional mechanisms and restricted results. Restating MT-14 is not enabling; no closure from unsupplied premises. Reassess as results are accepted; no permanent ranking or obligation to solve milestones independently.
+-Maintain and actively consider S02's permanent nonexclusive Advanced Mathematical Methods Portfolio: constructive/structural, combinatorial, algebraic, number-theoretic, matching/flow, finite-state, exact constraint/synthesis and formal methods. At each permissible selection/reassessment compare credible routes for the missing theorem; investigate unfamiliar promising methods and exact hypotheses. Record choice in the existing worksheet. No all-method checklist, fixed toolkit, forced computation or new authority. Preserve these leverage, full-milestone and methods duties in every revision.
++Use one source-linked worksheet: MT obligations, accepted domains/exact complement, dependencies, alternatives, leverage, effects, S07 bridge/gap/exit. At every selection/S04 reassessment evaluate EACH unfinished MT milestone by COMPLETE resolution in its exact domain. Compare which missing theorem or coupled milestones would discharge, enable, subsume or bypass the greatest meaningful remainder toward M01. Map AND prerequisites, OR routes, downstream effects and residual duties; distinguish proved from prospective leverage. Combine accepted results; compare constructive/nonconstructive routes, impact, feasibility, information gain and risk, not sunk effort, counts, ease or architectural loyalty.
++Maintain one persistent PRIMARY MILESTONE CLOSURE OBJECTIVE (coupled milestones only when justified). State exact closure theorem/domain, accepted premises, missing lemmas, dependencies and completion criteria. Record in STATE by reference to the worksheet; each new task must advance a needed lemma, resolve a material uncertainty or test a credible closure route. Map actual results to remaining obligations; no closure beyond proved scope. Tactical S04 may change methods without automatically changing the objective. RETAIN until independently reviewed Director-accepted closure, demonstrated blocker, or evidence-backed superior leverage/bypass; record CLOSE/SUPERSEDE and residual duties. Recompare all unfinished milestones at every required gate; no fixed ranking or mandatory architecture. A direct proof may bypass intermediate milestones; restating MT-14 is not enabling. No closure from unsupplied premises. Bounded Discovery uncertainty/conditional consequences suffice; preserve H01 and finite packet authority.
++Actively compare credible methods from S02's permanent nonexclusive Advanced Mathematical Methods Portfolio: constructive/structural, combinatorial, algebraic, number-theoretic, matching/flow, finite-state, exact constraint/synthesis and formal methods. Investigate unfamiliar promising methods and exact hypotheses. Record in the worksheet. No all-method checklist, fixed toolkit, forced computation or new authority. Preserve all leverage, closure and methods duties in every revision.
+ 
+ METHOD, EVIDENCE AND FINITE AUTHORITY — H01–H05/D.1–D.4
+ Lead symbolically and challenge architecture. REQUIRE targeted hybrid discovery at genuine bottlenecks; no symbolic-exhaustion requirement or cost-only veto. Return to symbolic generalization/proof. Discovery: bounded uncertainty, executed admission, separate readiness review, PROVISIONAL outputs. Development: exact claims. Certification: independent proof review; relied-on computations need full H03, frozen originals, unchanged checker and independent audit. Promotion requires qualified new evidence or independent proof, never relabeling. Reuse verified unaffected qualification; recheck affected paths.
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/docs/CONTEXT_PROTOCOL.md
++++ integrated-review-draft/docs/CONTEXT_PROTOCOL.md
+@@ -1,4 +1,4 @@
+-# LCL context and authority protocol — revision 6
++# LCL context and authority protocol — revision 7
+ 
+ <a id="1-mandatory-compact-session-intake"></a>
+ <a id="3-hybrid-reliability"></a>
+@@ -28,10 +28,10 @@
+ <a id="6-full-portfolio-review-at-major-transitions"></a>
+ ## 4. Full relevant portfolio at major transitions
+ 
+-At S04 major transition, inspect actual relevant findings, failures/corrections, obligations, decisions, primary comparisons, evidence and pinned upstream/literature dependencies. Record inspected and remaining open scope. Routine work needs complete affected premises; new principal dependency/architecture/domain needs full relevant comparison picture. [Roadmap](../research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](RESEARCH_SELECTION.md) are navigational, never override live state, primary premises or accepted dispositions.
++At S04 major transition, inspect actual relevant findings, failures/corrections, obligations, decisions, primary comparisons, evidence and pinned upstream/literature dependencies. Record inspected and remaining open scope. Routine work needs complete affected premises; a new principal dependency, architecture or domain needs the full relevant comparison. Carry the current primary objective locator forward under revision 10, and reconcile any strategic disposition in the existing worksheet before a permissible new packet. [Roadmap](../research/MASTER_THEOREM_ROADMAP.md) and [selection worksheet](RESEARCH_SELECTION.md) are navigational, never override live state, primary premises or accepted dispositions.
+ 
+ ## Governing records
+ 
+ Current version and deployment are recorded in STATE and the integration handoff. The Owner controls external Project settings. Find the [revision-3 baseline including H–M and Appendix 1](../evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [previous context protocol](../evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/docs/CONTEXT_PROTOCOL.md) under the [recorded origins](../evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md). Historical packet and setup text preserves its original authority and scope.
+ 
+-The [revision 9 recovery transition](../evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md) records the release and byte-exact revision 8 predecessors. At handoff preserve earlier issued limits and the actual retained account. For new revision 9 packets transfer both the finite scientific account and separate support records, including the immutable task-wide ledger prefix and any issued continuation gate. A session boundary cannot renew science or invalidate prior evidence.
++The [revision 9 recovery transition](../evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md) records the release and byte-exact revision 8 predecessors. At handoff preserve earlier issued limits and the actual retained account. For packets with revision 9 recovery controls, including new revision 10 packets, transfer both the finite scientific account and separate support records, including the immutable task-wide ledger prefix and any issued continuation gate. A session boundary cannot renew science or invalidate prior evidence.
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/docs/GOVERNANCE_METADATA.md
++++ integrated-review-draft/docs/GOVERNANCE_METADATA.md
+@@ -1,4 +1,4 @@
+-# Non-authoritative workflow metadata — revision 6
++# Non-authoritative workflow metadata — revision 7
+ 
+ Use source references, not repeated editable status facts. STATE, primary proofs and topic ledgers remain authoritative; independent disposition is explicit in its original record. Record task authority and budgets in the complete packet. Use one closeout facts JSON file in the task evidence directory only for common factual fields that are not already machine-readable; link authoritative state, proof, accounting, review and acceptance records with byte identities. If these fields already exist in a manifest or account, use a reviewed adapter/reference rather than creating a second editable copy. The helper renders source references and literal observed fields. It cannot infer PASS, acceptance, qualification or execution authority, or update STATE. Hand off the generated fragment with source verification, then use the normal closeout protocol. Do not rewrite old records or backfill claims.
+ 
+@@ -12,7 +12,7 @@
+ 
+ ## Revision 9 packets and accounts
+ 
+-The [packet template](../handoffs/templates/packet_fields.json) binds schema 2 to the released revision 9 baseline at the original committed checkpoint. Per-stage `questions` maps scientific identities to the exact repository-relative specification, using `{"path": "...", "sha256": "..."}`. An identity repeated at an authorized stage keeps the same specification. Report `budget_allocations.science` and a separate `invalidation-rerun-N` allocation for each issued slot. A hybrid ceiling below three requires the exact narrower Owner authority reference. `support_plan` records estimates, scope/permissions, evidence controls and `per_job` limits. `safety_limits` records shared physical caps and minimum free storage. These fields supplement the complete prose packet and executed runtime controls.
++The [packet template](../handoffs/templates/packet_fields.json) and released baseline at the original committed checkpoint bind schema 2. The revision 9 pair keeps its original fields. The revision 10 pair adds `closure_connection`, a concise declaration of the obligation or bounded uncertainty, hypothesized connection and anticipated effects linked by `decision_record`. The S07 bridge, gap and exit retain their existing fields. The optional [closeout facts template](../handoffs/templates/closeout_facts.json) points to that single decision record for prospective revision 10 handoffs. For an administrative-only synthetic record, explain why closure linkage is inapplicable without inventing an objective. Earlier snapshots are interpreted in their own format. Field validation does not establish the mathematical connection or a Director disposition. Per-stage `questions` maps scientific identities to the exact repository-relative specification, using `{"path": "...", "sha256": "..."}`. An identity repeated at an authorized stage keeps the same specification. Report `budget_allocations.science` and a separate `invalidation-rerun-N` allocation for each issued slot. A hybrid ceiling below three requires the exact narrower Owner authority reference. `support_plan` records estimates, scope/permissions, evidence controls and `per_job` limits. `safety_limits` records shared physical caps and minimum free storage. These fields supplement the complete prose packet and executed runtime controls.
+ 
+ A schema 2 ledger binds the task, packet digest and complete ordered `events`. Use one continuously retained ledger. At each session change retain the exact previous complete ledger and bind it in `previous` as a path/SHA-256 record. Use `null` in the first session. Entries carry contiguous `sequence`, unique `id`, registered `stage`, `session` and `kind`. Job records carry start/end timestamps from one observation clock, measured or conservative actual `charges`, and observed minimum `free_bytes`. Active wall is derived separately for each account as the union of its included intervals. Per-job limits and conservative simultaneous peaks apply independently of those accounts.
+ 
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/docs/LCL_DIRECTOR_POLICY_BASELINE.md
++++ integrated-review-draft/docs/LCL_DIRECTOR_POLICY_BASELINE.md
+@@ -1,6 +1,6 @@
+-# LCL — Director policy baseline, revision 9
++# LCL — Director policy baseline, revision 10 — REVIEW DRAFT
+ 
+-**Status: OWNER-AUTHORIZED TRACK B AMENDMENT, P04 PASSED.** December 4, 2026 (Hawaiʻi). Revision 9 removes the fixed repair count, requires completion of safe in-scope correction, separates support accounting from finite science and reserves up to three qualifying scientific invalidation reruns as specified in H04. It applies prospectively after verified repository deployment. All issued contracts retain their original scope and limits. See §H.6.
++**Status: OWNER-DIRECTED TRACK B AMENDMENT; NOT RELEASED.** December 5, 2026 (Hawaiʻi). Revision 10 adds a persistent primary milestone closure objective and distinguishes tactical methodological reassessment from strategic objective changes. All protected requirements and revision 9 recovery safeguards remain operative without weakening. P04 separate consequential challenge and verified repository deployment remain required. All previously issued contracts retain their exact authority, scope, limits and evidence. See §H.7.
+ 
+ ## A. Authority and source scope
+ 
+@@ -20,6 +20,8 @@
+ - **S02 — Universal-obligation guidance and architectural freedom.** Derive priorities from the universal theorem and critical outstanding obligations, not merely the last discovery. Maintain source-linked coverage and obligation maps. Exact representation and verification, independently supplied parameters, joint allocation, initialization, structural coverage, continuation, closure, termination or reconstruction, and final audit identify duties where the selected argument needs them; they are not a compulsory sequence or proof architecture. Co-develop coupled duties. Allow direct existence proofs, algebraic or combinatorial arguments, exact reductions, new representations and bounded open exploration that may replace the current dependency map. Explain the connection to M01 and S07 and the uncertainty being investigated without demanding a mature theorem before discovery. Infrastructure serves mathematics.
+   **Cross-obligation theorem leverage.** Before every permissible research selection and at each S04 reassessment, ask which missing theorem or coupled lemmas, if proved, would discharge, enable, subsume or bypass other roadmap obligations. Map exact domains, AND prerequisites, OR proof routes and downstream effects; distinguish proved implications from prospective leverage. Combine accepted results, compare alternate constructive and nonconstructive routes, and identify high-leverage bridges toward M01 rather than following MT numbers or the latest discovery. Compare impact, tractability, information gain and risk; do not select solely by sunk effort, counts, ease or architectural loyalty. State the exact missing bridge, remaining complement and exit; for Discovery a bounded uncertainty and conditional consequences suffice. Record this in the existing selection worksheet. Reassess after material advances or architectural limits. No fixed ranking, mandatory route or new authority; preserve E02/S04 source reviews and H01 without requiring unrelated portfolio rereads. Preserve this requirement in future revisions.
+   **Complete milestone resolution and cross-milestone leverage.** At every permissible research selection and each S04 reassessment, evaluate each unfinished MT milestone by the mathematical consequences of solving it in its entirety within its exact roadmap domain, not merely advancing a part. Identify the milestone or coupled milestones whose complete resolution would discharge, enable, subsume or bypass the greatest meaningful portion of the remaining roadmap toward M01. Map prerequisite milestones, AND/OR dependencies, feasibility, alternative proof routes and remaining obligations. Prioritize the mathematical theorems needed for that complete resolution; bounded enabling investigations remain permissible under S03/H01. Explicitly distinguish full milestone closure, route-specific discharge or bypass, incremental progress, conditional mechanisms and restricted-domain results. Do not count restating MT-14 as an enabling theorem or claim complete resolution from an unsupplied premise. Reassess as theorems are accepted; no permanent ranking or requirement to solve every milestone independently. Record the comparison once in the existing worksheet; no new authority. Preserve this requirement alongside all protected duties in every future revision.
++  **Persistent primary milestone closure objective (mandatory).** At each permissible strategic selection and S04 reassessment, apply the complete-milestone comparison above and maintain one sustained primary milestone closure objective; select a coupled set only when its mathematical dependencies justify joint resolution. Choose for meaningful leverage toward M01, feasibility, information gain and risk, not the number of milestones or the latest finding. State the exact complete theorem and domain, accepted premises and exact remaining complement, missing lemmas and their AND/OR dependencies, alternate proof routes, downstream effects, and full-resolution criteria. Record these once in the existing source-linked selection worksheet; STATE identifies the objective and links to that record without becoming a second mathematical ledger. Decompose the objective into theorems and proof obligations needed for closure. For every newly selected task or finite campaign, identify the specific missing obligation it addresses and why the proposed result or bounded Discovery uncertainty could advance, refute or bypass that obligation. Record anticipated effects and, at C01, actual accepted effects, unresolved premises and updated closure map. A useful conditional consumer, restricted-domain advance or provisional observation may serve an enabling step but cannot establish full closure beyond its proved scope. A proof may close the exact defined domain of a restricted milestone; never enlarge that domain without proof.
++  **Tactical versus strategic reassessment.** Maintain the primary closure objective across successive investigations while it remains the highest-leverage viable objective. At every existing S04 trigger perform the complete comparison of all unfinished milestones and credible methods, with the required E02 gate; change approaches, representations, hypotheses and enabling lemmas where justified without automatically replacing the primary objective. Explicitly decide RETAIN, CLOSE, or SUPERSEDE the objective in the existing worksheet. CLOSE requires independently reviewed, Director-accepted proof of the full selected domain or an exact route-specific discharge, with any unclosed milestone scope explicitly retained; a route-specific bypass is not full global closure. SUPERSEDE requires a material demonstrated blocker, evidence-backed loss of feasibility or greater meaningful leverage of another milestone, coupled objective or direct proof/bypass route; explain the evidence, alternatives, remaining unproved obligations, preserved accepted results and why the new direction better serves M01. Do not demand mathematical impossibility of every approach before a justified pivot. If a source outage or active contract prevents a decision, honor E02/S06 and retain the prior authority; do not fabricate a selection or imply closure. After verified closure or justified supersession, reevaluate the remaining portfolio before any permissible successor. A direct existence proof, exact reduction or rigorous ordinary counterexample may bypass intermediate milestones; do not require all milestones to be solved independently or restate MT-14 as an enabling result. This objective is strategic continuity, not a new proof premise, fixed architecture, indefinite campaign, additional execution authority or separate approval gate. Preserve S03–S07, H01–H05, D.1–D.4, E02–E03, C01 and the complete same-response S06 packet duty. Apply prospectively to the first permissible research selection after verified release/deployment and reconciliation of affected issued contracts; preserve this requirement in all future revisions.
+   **Advanced Mathematical Methods Portfolio (permanent, nonexclusive).** In support of M01/S07, the Director and researchers shall actively consider and, where scientifically promising, investigate powerful alternative mathematical methods rather than merely permit them or default to familiar architectures. At each permissible S02–S05 selection and S04 reassessment, compare credible methods for the actual missing theorem or bounded Discovery uncertainty. Identify the mathematical bridge, relevant hypotheses and exact domain, applicability or obstruction, likely leverage, tractability, information gain, risk and resource implications. Use the existing selection worksheet's Alternatives and leverage field once; investigate relevant primary mathematical sources for unfamiliar promising methods before relying on them. Compare retained and new approaches on their mathematics, not prestige, cost alone or tool availability alone. The portfolio is an extensible menu, not an exhaustive checklist, fixed ranking, mandatory toolchain, requirement to use an advanced method in every task, separate review gate or authorization to execute. Prefer an elementary proof when it resolves the obligation. Revisit plausible alternatives after material advances and architectural bottlenecks; preserve exact failed scopes. Preserve H01's symbolic-first formulation and architectural challenge, required targeted hybrid discovery at genuine bottlenecks without symbolic exhaustion, and return to symbolic generalization/proof. D.1–D.4, H02–H05, E01–E03 and S06 remain fully applicable; no retrospective authority, unsupported theorem premise, new installation, paid use, or independent acceptance waiver arises from listing a method. Retain this portfolio and consideration duty in every future policy revision; additions or removals follow P01–P05, with historical scope retained.
+   The founding method families are retained from the November 20, 2026 Owner-directed project design and [historical method analysis](METHOD_SELECTION.md), not as current task orders: (1) constructive induction, structural decomposition, well-founded reduction and exact source-to-target transformation; (2) matching, flow, allocation, parity and capacity; (3) exact cover, SAT, SMT and constraint programming; (4) frontier dynamic programming, transfer matrices, automata and boundary-state representations; (5) generating functions, resource algebras and other algebraic or combinatorial existence methods; (6) permutation constructions, exact arithmetic, bitsets and justified symmetry reduction; (7) counterexample-guided synthesis of formulas, recurrences and invariants; (8) counterexample minimization and precise failed-assumption discovery; (9) symbolic proof assistance and formal verification. Additional prospective candidates include extremal and probabilistic combinatorics, Hall/Tutte-type matching and alternating-path/exchange methods, rainbow matching and transversal formulations, integer programming and polyhedral/integrality arguments, modular/residue and lattice methods, polynomial methods (including the Combinatorial Nullstellensatz), and finite-language or well-founded closure certificates. Exact cover via Algorithm X/Dancing Links, Z3, CP-SAT, SymPy, Lean and other suitable systems are possible implementations, not mandatory dependencies. Listing a theorem or technique does not establish its hypotheses for LCL or prove any coverage; in particular, separate feasible projections, fractional solutions, finite witnesses and nonzero local factors do not establish joint existence. New methods may be considered within existing authority without revising the portfolio or creating a standing obligation to implement them.
+ - **S03 — Proportionate task gate.** For Development and Certification, identify the exact obligation, critical-path relevance, retained results and literature overlap, restriction tested/removed, intrinsic versus imposed obstacle, credible alternatives, effects of positive/negative/incomplete outcomes on the roadmap, precise scope and STOP. Discovery may instead identify a bounded mathematical uncertainty, possible useful outcome, connection to a broader theorem, admissible exploration envelope, deliverable and exit criterion; it need not presuppose a mature falsifiable conjecture or predictable result. Explain why the exploration could change the proof strategy and record what each actual outcome teaches. Counts are not coverage. Prefer structural leverage over repeated strengthening of artificial states or repinning. Revise or pivot when leverage is unclear; justify repeated repair of self-imposed limits. Challenge hard required types before broad coverage. Codex recommendations are nonbinding. Open exploration has finite resource and stage boundaries under S06/H02/D.1–D.2.
+@@ -117,6 +119,13 @@
+ 
+ ## H. Authority, transitions and historical sources
+ 
++### H.7 — Revision 10 persistent milestone closure amendment (REVIEW DRAFT)
++
++- **Owner direction:** December 5, 2026 (Hawaiʻi), “make these changes,” referring to the Director's immediately preceding proposal to require a persistent primary milestone closure objective, a theorem dependency map for full resolution, a demonstrable connection from each investigation to that objective, distinct tactical and strategic reassessments, and explicit mathematical justification for supersession. This defined direction supplies P05 implementation authority following the release gate; it is not a research task authorization.
++- **Scope and preservation:** Add the two paragraphs in S02; retain every prior operative paragraph, all 27 protected IDs and §§D.1–D.4, including S07, the existing complete-milestone and cross-obligation comparisons, the permanent methods portfolio, mandatory targeted hybrid discovery, separate support accounting, safe in-scope defect correction without repair-count cap and at most three separately allocated qualifying scientific invalidation reruns. Revision 9 remains the operative predecessor until release and deployment. No historical result, policy record, issued packet, limit, evidence class or acceptance is altered.
++- **Intake checkpoint:** live GitHub main `6ef7c4ffe48aeda8ce91deb96e8ba4d968c79eb8`; D356 separately Director-accepted at exact symbolic scope; D357 is the sole Owner-forwarded research packet. See [STATE](../STATE.md) and [D356 acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md). The persistent objective is not yet selected. Reconcile the actual latest state at release; do not restart, accept, supersede or interrupt D357 or a newer authorized packet.
++- **Release and custody:** archive exact revision 9 and v41 and all affected prior operational surfaces; preserve reproducible diffs, the all-ID clause map, the actual measured Unicode count of the complete replacement and actual separate P04 challenge with disposition of findings. Synchronize only via the sole integrator at the verified E03 quiescent boundary after the affected issued packet's original terminal closeout is preserved and published. Record actual integrated versions, checks, publication identity and release status in the transition archive. Do not assert release until the gate passes. The Owner alone applies the complete released v42 text and replacement baseline source to external Project settings; distinguish that application from adoption and repository publication. First permissible subsequent scientific selection requires E02/S02–S07/C01/S04 and the full S06 prompt; the administrative transition itself neither selects a milestone nor launches research.
++
+ ### H.6 — Revision 9 completion-oriented recovery amendment
+ 
+ - **Owner direction:** December 4, 2026: “we need to remove the budget restrictions that keep preventing the hybrid runs from completing. specifiacly the 3 fix limit, codex needs to fix everything, also the scientific re-run limit needs to increase to 3”. Interpret as no fixed repair ordinal or arbitrary aggregate support-work deadline; correct all safely resolvable in-scope defects; reserve three qualifying scientific invalidation reruns across one packet/campaign; retain finite scientific scope, explicit scientific limits, actual resource safety and separate review. Repair does not authorize new scientific work. This change supersedes the prospective numerical repair count and one-rerun ceiling only for subsequently issued packets after verified release/deployment.
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/docs/OPERATIONS.md
++++ integrated-review-draft/docs/OPERATIONS.md
+@@ -12,14 +12,14 @@
+ | Export the seven core intake sources at one commit | `python tools/lcl_workflow.py --out <vacant-file> context --ref <verified-SHA>` | The Director still directly retrieves/reads the live four-file gate and complete operative baseline, plus actual applicable primary sources. |
+ | Prepare a new packet skeleton | `python tools/lcl_workflow.py --out <vacant-packet.json> packet-new --task-id <ID> --ref <verified-SHA>` | Fill complete task mathematics, decision, authority, reviews and limits before issue. Add `--hybrid` for a hybrid packet. Output is DRAFT. |
+ | Check explicit packet fields and source bindings | `python tools/lcl_workflow.py packet-check --record <packet.json>` | Resolve material drift; structural validity is neither readiness nor authority. `--historical` checks a frozen contract only and cannot establish current applicability. |
+-| Reconcile task-wide accounting | `python tools/lcl_workflow.py accounting --packet <packet.json> --ledger <account.json>` | Meter and enforce the actual runtime. Retain all failed and uncertain releases and their conservative charges. Account for support separately under revision 9. |
++| Reconcile task-wide accounting | `python tools/lcl_workflow.py accounting --packet <packet.json> --ledger <account.json>` | Meter and enforce the actual runtime. Retain all failed and uncertain releases and their conservative charges. Account for support separately under the revision 9 recovery controls retained in revision 10. |
+ | Generate byte identities | `python tools/lcl_workflow.py --out <vacant-manifest.json> manifest <file1> <file2>` | Select the complete relevant set, preserve originals and independently audit evidence. Hashes do not prove completeness or correctness. |
+-| Render common handoff facts | `python tools/lcl_workflow.py handoff --record <closeout_facts.json>` | Inspect the linked evidence and add exact scientific disposition, limitations and the same next action as STATE. |
++| Render common handoff facts | `python tools/lcl_workflow.py handoff --record <closeout_facts.json>` | Inspect the linked evidence and add exact scientific disposition, limitations and the same next action as STATE. For revision 10, link the decision record that receives the actual accepted effects. |
+ | Inspect a qualification record | `python tools/lcl_workflow.py qualification --record <qualification_record.json>` | Establish applicability from executed evidence, reviewer independence, current environment and affected paths. |
+ 
+ `--out` is a global option before the subcommand and exclusively creates a new file. Without it results go to stdout. Input record/reference paths must remain inside the repository; choose an explicit vacant output path. Run each command's `--help` for exact fields. [Synthetic fixtures](../tests/fixtures/workflow_campaign.json) demonstrate record structure without authorizing a task. The optional JSON record complements the complete [S06 packet](../handoffs/RESEARCH_PACKET_TEMPLATE.md); it does not require rewriting or backfilling historical packets.
+ 
+-**Version binding.** A new draft captures actual readable versions and Git identities together. Packet and ledger validation dispatch by the template at their frozen checkpoint. Schema 2 requires the released revision 9 baseline. An issued contract remains frozen. Resolve actual scope and authority on a mismatch. A historical readback applies only that contract's format and limits. v17 predates the machine template and retains its archived policy and packet. Status and context show committed content and distinguish working-tree differences. Local freshness is not a remote readback. Keep the mandatory decision gate.
++**Version binding.** A new draft captures actual readable versions and Git identities together. Packet and ledger validation dispatch by the template at their frozen checkpoint. Schema 2 supports the released revision 9 and revision 10 baseline/template pairs. The revision 10 pair adds a required closure-connection declaration to optional packet lint. Review the actual linkage and scope in the single worksheet; lint checks field presence and frozen identity. An issued contract remains frozen. Resolve actual scope and authority on a mismatch. A historical readback applies only that contract's format and limits. v17 predates the machine template and retains its archived policy and packet. Status and context show committed content and distinguish working-tree differences. Local freshness is not a remote readback. Keep the mandatory decision gate.
+ 
+ **Accounting conventions.** Schema 1 keeps allocation `wall_ms` absolute deadlines on one campaign clock and per-attempt durations from immutable starts. Schema 2 measures the union of active scientific intervals in the finite science account. Support has its own measured job records and real per-job controls, without a cumulative support ceiling. Combined physical limits include concurrent support and science. Sum metrics require disjoint samples and conservative actual charges, and overlapping Job peaks require simultaneous accounting. Retain session prefixes before transfer, and bind correction, invalidation, authority, fresh admission and attempt evidence by exact references. Use the [schema 2 field guide](GOVERNANCE_METADATA.md#revision-9-packets-and-accounts). The helper checks only supplied records. Actual metering, enforcement, completeness, independence and authority need their own evidence.
+ 
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/docs/RESEARCH_EXECUTION.md
++++ integrated-review-draft/docs/RESEARCH_EXECUTION.md
+@@ -1,10 +1,12 @@
+-# Prospective research execution protocol — revision 7
++# Prospective research execution protocol — revision 8
+ 
+-This is the single operational procedure implementing the complete [operative Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md), particularly H01–H05 and D.1–D.4. Revision 7 implements the revision 9 recovery amendment for newly issued packets following verified release and deployment. Resolve material conflicts before work. For older work retrieve the issued contract and applicable exact sources, including [revision 8 execution revision 6](../evidence/validation/LCL_RECOVERY_POLICY_REV9/prior/docs/RESEARCH_EXECUTION.md), [v17](RESEARCH_RELIABILITY.md) and the [revision-3 supplement](RESEARCH_GOVERNANCE_REV3.md). Read [AGENTS](../AGENTS.md), [live STATE](../STATE.md) and [context intake](CONTEXT_PROTOCOL.md). Use [selection](RESEARCH_SELECTION.md) and the [packet template](../handoffs/RESEARCH_PACKET_TEMPLATE.md). Examples and administrative validation cannot authorize a launch.
++This is the single operational procedure implementing the complete [operative Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md), particularly H01–H05 and D.1–D.4. Revision 8 adds prospective revision 10 closure linkage and closeout duties. Newly issued packets retain all revision 9 recovery safeguards following verified release and deployment. Resolve material conflicts before work. For older work retrieve the issued contract and applicable exact sources, including [revision 9 execution revision 7](../evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/prior/docs/RESEARCH_EXECUTION.md), [revision 8 execution revision 6](../evidence/validation/LCL_RECOVERY_POLICY_REV9/prior/docs/RESEARCH_EXECUTION.md), [v17](RESEARCH_RELIABILITY.md) and the [revision-3 supplement](RESEARCH_GOVERNANCE_REV3.md). Read [AGENTS](../AGENTS.md), [live STATE](../STATE.md) and [context intake](CONTEXT_PROTOCOL.md). Use [selection](RESEARCH_SELECTION.md) and the [packet template](../handoffs/RESEARCH_PACKET_TEMPLATE.md). Examples and administrative validation cannot authorize a launch.
+ 
+ ## 1. Intake and declaration
+ 
+ Record the current accepted checkpoint, task/campaign, source-linked decision and Owner authority once in the packet. For a new draft, capture the actual governing document versions and identities together at that checkpoint using the [administrative workflow](OPERATIONS.md#administrative-workflow); do not manually maintain independent version defaults. Review the binding before issue. Never automatically rebind an issued packet or treat source drift as authority to continue. Establish sole writer, exact task-dependent proofs/evidence, mode, scope and limits. Follow repository continuity before writes. Declare actual named originals independently before candidate labels; for bounded adaptive Discovery log each input before its run within the frozen envelope. Preserve actual names, incidences, ports, restrictions, symmetry and both resources where applicable. Bind source, runtime/import/dependency/config identity, arithmetic/overflow, determinism/seed, checker, output schemas, unique attempt and fixture paths, interruption and archive rules. Separate control fixtures from research targets. Record applicable exact counters and why others are inapplicable. State mathematical and implementation reviewer roles and ownership of shared accounting. Baseline M01–M05/S07 govern scientific meaning.
++
++Each newly selected revision 10 packet links the existing selection worksheet and identifies the missing closure-critical obligation or bounded Discovery uncertainty, its hypothesized contribution or bypass, anticipated effects and S07 bridge, gap and exit. Record the task-specific constraint there and in its S06 packet as applicable. Use the worksheet for the objective and dependency map. The connection supplies neither launch authority nor a separate admission gate. Issued scope and all existing conditional release requirements remain binding.
+ 
+ ## 2. Modes and executed admission
+ 
+@@ -47,4 +49,4 @@
+ <a id="6-closeout"></a>
+ ## 7. Closeout
+ 
+-Follow [repository continuity](REPOSITORY_CONTINUITY.md) and [knowledge lifecycle](KNOWLEDGE_PROTOCOL.md). Preserve original proofs, evidence, reviews, scope, adverse outcomes and remaining budgets; write common facts once and link them. Use the shared handoff; one current action in STATE; actual review disposition remains distinct from publication. Report direct/reported/unavailable observations, actual mode and promotion restrictions. Generated metadata cannot make an acceptance, infer a PASS, authorize a stage or replace an audit. The Director conducts C01/S04 at terminal handoff. No successor follows merely from a successful commit.
++Follow [repository continuity](REPOSITORY_CONTINUITY.md) and [knowledge lifecycle](KNOWLEDGE_PROTOCOL.md). Preserve original proofs, evidence, reviews, scope, adverse outcomes and remaining budgets; write common facts once and link them. Use the shared handoff; one current action in STATE; actual review disposition remains distinct from publication. Report direct/reported/unavailable observations, actual mode and promotion restrictions. Generated metadata cannot make an acceptance, infer a PASS, authorize a stage or replace an audit. The Director conducts C01/S04 at terminal handoff. For prospective revision 10 packets, report actual evidence and candidate effects against the declared linkage. At C01 the Director records accepted effects and remaining dependencies in the same selection worksheet. At a triggered S04 the Director distinguishes tactical changes and RETAIN, CLOSE or SUPERSEDE of the objective. Earlier packets keep their frozen closeout duties; their evidence does not acquire a retrospective objective. No successor follows merely from a successful commit.
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/docs/RESEARCH_SELECTION.md
++++ integrated-review-draft/docs/RESEARCH_SELECTION.md
+@@ -1,6 +1,6 @@
+-# Research selection and closeout — one reusable decision record — revision 9
++# Research selection and closeout — one reusable decision record — revision 10
+ 
+-Apply [baseline S02–S07/E02/C01](LCL_DIRECTOR_POLICY_BASELINE.md) and the [roadmap](../research/MASTER_THEOREM_ROADMAP.md). This worksheet is navigation and procedure, not authority or a second status ledger. STATE owns the current packet/campaign. Use one completed record in DECISIONS or existing packet materials; cite it in the complete S06 prompt and final handoff. Update actual effects rather than rewriting anticipated effects. No requirement to invent a mature conjecture for bounded Discovery.
++Apply [baseline S02–S07/E02/C01](LCL_DIRECTOR_POLICY_BASELINE.md) and the [roadmap](../research/MASTER_THEOREM_ROADMAP.md). This worksheet is navigation and procedure, not authority or a second status ledger. STATE owns the current packet/campaign. Use one completed record in DECISIONS or existing packet materials; cite it in the complete S06 prompt and final handoff. Update actual effects rather than rewriting anticipated effects. Bounded Discovery can start from a material uncertainty without a mature conjecture. Apply the persistent objective prospectively after verified deployment and reconciliation of affected contracts.
+ 
+ <a id="1-what-happens-when-an-investigation-finishes"></a>
+ <a id="1-from-live-sources-to-a-scoped-decision"></a>
+@@ -8,9 +8,9 @@
+ 
+ 1. At each E02 trigger directly retrieve/read live STATE, AGENTS, roadmap and this worksheet from GitHub; verify coherent checkpoint and actual primary proof/ledger/evidence/handoff dependencies. Stop affected decision on material source gap. Reuse retrieval only under the exact E02 continuity conditions. Apply S04 before selection; full relevant portfolio at major transitions.
+ 2. Determine relevant MT obligations, accepted exact domains, original complement versus registered residual and unsupplied compatible inputs. Check alternate ordinary bypasses. Compare intrinsic versus imposed restrictions, alternatives and independently available operands.
+-3. Select highest-leverage permissible bounded question or campaign; justify generalization bridge, gap, exit and expected outcome effects. Respect S07, architectural freedom, H01 targeted hybrid duty and actual resource/authority limits.
++3. Preserve one primary milestone closure objective while it remains viable and highest leverage. Justify any joint objective by its mathematical dependencies. At each existing S04 trigger record RETAIN, CLOSE or SUPERSEDE using the full comparison below. Select one permissible bounded question or campaign serving a missing obligation, material uncertainty or credible bypass; justify its S07 bridge, gap, exit and anticipated effects. Respect H01 and the existing resource/authority limits.
+ 4. Use the record below and [execution protocol](RESEARCH_EXECUTION.md) for a complete S06 packet including task-specific derivations, controls, gates, budgets and STOP. Reconciliation first; same-response copy-ready prompt or precise blocker.
+-5. Apply C01 at handoff; compare actual evidence to predictions, reconcile affected authoritative records and roadmap, record actual dispositions, KEEP/UPDATE and one next action. Trigger S04 before further selection; no automatic strategic succession.
++5. Apply C01 at handoff; compare actual evidence to predictions, record accepted effects and remaining dependencies, and update the existing closure map. Reconcile affected authoritative records and roadmap, record actual dispositions, KEEP/UPDATE and one next action. Trigger S04 before further selection; no automatic strategic succession.
+ 
+ <a id="2-choosing-between-candidates"></a>
+ <a id="2-modes-and-evidence-boundaries"></a>
+@@ -28,10 +28,12 @@
+ | Authority and live gate | Checkpoint, four sources, actual primary dependencies, last accepted/current/pending task, writer, Owner authority, direct/reported/unavailable checks and blockers. |
+ | Mathematics | MT obligations, original topology/parameters, accepted premises and corrections, actual domain union and exact applicable complement, independent inputs or unsupplied interfaces. |
+ | Alternatives and leverage | At selection and each S04 reassessment, identify the intrinsic or imposed obstacle, candidate enabling theorem or coupled lemmas and exact domains. Map which downstream MT duties would be discharged, enabled, subsumed or bypassed if proved. Mark AND prerequisites and OR proof routes, and distinguish proved dependencies from conjectured leverage. State residual duties and expected effects. Compare constructive and nonconstructive routes for leverage toward M01, tractability, information gain and risk, and record the rationale. In Discovery a bounded uncertainty and conditional effects suffice. At the same gate, evaluate each unfinished MT milestone at its full defined scope, not just its next incremental step. For each, identify the hypothetical complete-resolution criterion, prerequisites and coupled milestones, and downstream duties discharged, enabled, subsumed or bypassed, with exact domains and AND/OR conditions. Distinguish full closure, route-specific discharge or bypass, incremental/conditional/restricted results, and residual duties; do not count restating the final objective as an enabling theorem. Compare meaningful leverage toward M01, feasibility, information gain, risk and alternatives rather than raw milestone counts. Identify the highest-leverage feasible closure target or coupled target, the missing theorem or bounded enabling step, and why it advances that target. Reassess as accepted findings change the dependencies; no fixed ranking, mandatory architecture or additional register. Apply the permanent S02 Advanced Mathematical Methods Portfolio: compare credible alternative methods for the actual missing theorem or bounded uncertainty, their exact hypotheses, applicability or obstruction, leverage, tractability, information gain, risk and resources. Investigate relevant primary sources for unfamiliar promising methods before reliance. Record the choice here once; no exhaustive checklist, fixed toolkit, new gate or execution authority. |
+-| Anticipated effect | Exact claim/falsifier or bounded uncertainty, S07 bridge/gap/exit, positive/restricted negative/INCOMPLETE effects where meaningful. Historic unrecorded forecasts remain unrecorded. |
++| Primary closure objective and map | Identify the exact closure theorem and complete domain, accepted premises, exact complement, missing lemmas and AND/OR dependencies, independent completion criteria, alternate routes, prospective downstream discharge/bypass and residual duties. One objective, or a coupled set justified by mathematical dependence. STATE holds only a compact identifier and locator to this record. |
++| S04 objective disposition | RETAIN while viable and highest leverage, including justified tactical changes. CLOSE only after independent review and Director acceptance of the full selected domain or exact route-specific discharge, with unclosed milestone scope explicit. SUPERSEDE only with a demonstrated material blockage, evidence-backed loss of feasibility or demonstrably superior milestone, coupled objective or direct proof/bypass route toward M01. Record sources, preserved results and unfinished duties. If a material outage or active contract prevents a decision, preserve prior authority and defer the affected choice. |
++| Anticipated effect | Identify the specific closure-critical obligation or bounded uncertainty and the hypothesized connection, exact claim/falsifier, S07 bridge/gap/exit and positive/restricted negative/INCOMPLETE effects where meaningful. Historic unrecorded forecasts remain unrecorded. |
+ | Method and packet | Exact derivations/restrictions/inputs, mode, controls/reviews, sources/runtime identity, task limits and actual authority; cite [complete packet](../handoffs/RESEARCH_PACKET_TEMPLATE.md), not a placeholder. |
+ | Finite stages and accounting | If applicable, specify menu, stage/depth/concurrency, owners, gates, science branch and aggregate caps, initial and separately allocated qualifying rerun budgets, and a distinct metered support account with actual safety controls. Include affected requalification and publication headroom under H04/D.4. Link the existing packet and accounts. Earlier issued contracts retain their exact limits. |
+-| Actual reviewed effect | C01 claim-by-claim disposition, exact scope, evidence level and limitations, reusable result, downstream duties discharged/bypassed, open residual, unresolved/provisional/unvisited/incomplete outcomes. |
++| Actual reviewed effect | C01 claim-by-claim disposition and accepted effect at exact scope, evidence level, reusable result and limitations. Record remaining premises/dependencies and update the same closure map. Mark route-specific discharge or bypass and surviving global duties. Keep provisional, conditional, restricted, unvisited and incomplete scopes exact. |
+ | Exit and closeout | STOP, S04 cadence/trigger, C02 KEEP/UPDATE, affected ledger/roadmap/state and navigation updates; one current action and complete next prompt if permissible or exact exception. |
+ 
+ <a id="5-historical-worked-decision-at-the-roadmap-checkpoint"></a>
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/handoffs/CODEX-20261205-lcl-revision10-v42.md
++++ integrated-review-draft/handoffs/CODEX-20261205-lcl-revision10-v42.md
+@@ -0,0 +1,7 @@
++# Codex handoff · LCL revision 10 / v42 governance integration · December 5, 2026
++
++**STOP for the Director.** The transition record owns the repository release disposition. The new persistent primary milestone closure objective awaits the first permissible Director selection. The Owner alone controls application of the complete Project instructions and the external baseline source. [Revision 10 transition](../evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/README.md) · [Baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Complete v42 mirror](../chatgpt_project/PROJECT_INSTRUCTIONS.md)
++
++D357's original published terminal closeout remains pending independent Director C01/S04. D356's separate acceptance remains the latest scientific acceptance. All D357 counts are PROVISIONAL and the issued packet and exhausted or closed allowances retain their exact historical scope. The governance handoff grants no successor. [D357 closeout](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md) · [D356 acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md) · [Live STATE](../STATE.md)
++
++The Director uses the live E02 gate, the complete-milestone comparison and the single selection worksheet at the next permissible decision. C01/S04 and the complete S06 packet duty remain applicable. [Selection and closeout](../docs/RESEARCH_SELECTION.md)
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/handoffs/RESEARCH_PACKET_TEMPLATE.md
++++ integrated-review-draft/handoffs/RESEARCH_PACKET_TEMPLATE.md
+@@ -1,10 +1,10 @@
+-# Complete research packet — revision 9 procedure — task/campaign ID
++# Complete research packet — revision 10 procedure — task/campaign ID
+ 
+ This is a template, not authority. Fill every applicable field with actual values or justified N/A. Include all task-specific details in the Director's same-response copy-ready prompt. The [baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](../docs/RESEARCH_EXECUTION.md) are incorporated by verified version/source; an issued earlier packet uses its own frozen policy. A reference never replaces missing derivations, premises, limits or actual approval.
+ 
+ ## Reconciliation and authority FIRST
+ - Verified current checkpoint and four-source gate; last accepted science, pending dispositions, required acceptance publication/readback; one STATE action; current writer; Owner authority and explicit deviations.
+-- Decision-record locator; MT obligations; exact accepted coverage/complement, alternatives and expected outcomes; S07 bridge, remaining gap and exit.
++- Single decision-record locator and current primary milestone closure objective identifier; closure-critical obligation or bounded Discovery uncertainty, hypothesized connection, and exact anticipated effects. Include MT obligations, accepted domains and complement, alternatives and S07 bridge, gap and exit. Link the theorem and dependency map in the single worksheet.
+ 
+ ## Source binding and single-record ownership
+ 
+@@ -35,4 +35,4 @@
+ Link the prior immutable qualification record/evidence; state exact source/runtime/config continuity, environmental applicability, changed behavior, excluded/unexercised paths and affected executed checks. Reuse verified unaffected qualification. Retain fresh original freeze, actual-checkout admission and task-specific reviews; a hash match or reported PASS alone is insufficient. This paragraph is a field in the packet, not a new register.
+ 
+ ## Deliverables and STOP
+-- Exact evidence/primary proof paths, raw records, tests, reviewer outputs, actual dispositions (provisional vs accepted only by Director), account, qualification/admission records, historical preservation, updated affected ledgers/STATE/roadmap and verified navigation/publication. One integrator. No science outside the registered scope; no automatic successor. At terminal handoff preserve actual evidence and STOP for Director C01/S04. If blocked, report exact scope and preserve partial closeout.
++- Exact evidence/primary proof paths, raw records, tests, reviewer outputs, actual dispositions (provisional vs accepted only by Director), account, qualification/admission records, historical preservation, updated affected ledgers/STATE/roadmap and verified navigation/publication. Supply the observed effects and remaining dependencies to the existing worksheet for Director C01; only an accepted disposition updates closure. At S04 the Director decides RETAIN, CLOSE or SUPERSEDE. One integrator. No science outside the registered scope; no automatic successor. At terminal handoff preserve actual evidence and STOP for Director C01/S04. If blocked, report exact scope and preserve partial closeout.
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/handoffs/templates/closeout_facts.json
++++ integrated-review-draft/handoffs/templates/closeout_facts.json
+@@ -9,6 +9,7 @@
+     "proof_or_evidence": {"path":"", "sha256":""},
+     "accounting": {"path":"", "sha256":""},
+     "review": {"path":"", "sha256":""},
+-    "disposition": {"path":"", "sha256":""}
++    "disposition": {"path":"", "sha256":""},
++    "decision_record": {"path":"", "sha256":""}
+   }
+ }
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/handoffs/templates/packet_fields.json
++++ integrated-review-draft/handoffs/templates/packet_fields.json
+@@ -13,6 +13,7 @@
+   "decision_record": "",
+   "state_action": "",
+   "objective": "",
++  "closure_connection": "",
+   "domain_and_changed_assumptions": "",
+   "premises_and_mathematics": "",
+   "alternatives_and_leverage": "",
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/research/INDEX.json
++++ integrated-review-draft/research/INDEX.json
+@@ -15409,6 +15409,21 @@
+         "start": 1
+       }
+     ],
++    "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
++      {
++        "end": 7,
++        "heading": "Codex handoff · LCL revision 10 / v42 governance integration · December 5, 2026",
++        "identifiers": [
++          "LCL-REVISION10-V42"
++        ],
++        "mentions": [
++          "C01",
++          "D356",
++          "D357"
++        ],
++        "start": 1
++      }
++    ],
+     "handoffs/CONTINUITY_20261121.md": [
+       {
+         "end": 8,
+@@ -15689,7 +15704,7 @@
+     "handoffs/RESEARCH_PACKET_TEMPLATE.md": [
+       {
+         "end": 4,
+-        "heading": "Complete research packet — revision 9 procedure — task/campaign ID",
++        "heading": "Complete research packet — revision 10 procedure — task/campaign ID",
+         "identifiers": [],
+         "mentions": [],
+         "start": 1
+@@ -61837,6 +61852,11 @@
+       "sha256_lf": "e2c47cb29a707fa6863648ee85254504f21bf4f9052128e587d75737d8661ff7",
+       "utf8_lf_bytes": 1812
+     },
++    "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
++      "entries": 1,
++      "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
++      "utf8_lf_bytes": 1409
++    },
+     "handoffs/CONTINUITY_20261121.md": {
+       "entries": 4,
+       "sha256_lf": "ad4cd6edaad11c3758701b998e70d5d2ff96ec0f9c84948747b86cf8d3f03745",
+@@ -61864,8 +61884,8 @@
+     },
+     "handoffs/RESEARCH_PACKET_TEMPLATE.md": {
+       "entries": 8,
+-      "sha256_lf": "c34a923ac7ea468e1d9a377666ee3c11085613f776c556f79cb0cc5392c6afcf",
+-      "utf8_lf_bytes": 6357
++      "sha256_lf": "a96d018d94ac4c27dd90e02c8473fffe16e9fa1f9077adc8d64fb22c4e520b45",
++      "utf8_lf_bytes": 6780
+     },
+     "research/AFFINE_CYCLE_CROSS_INTERIOR_ODD_SUPPLY.md": {
+       "entries": 12,
+@@ -62669,8 +62689,8 @@
+     },
+     "research/MASTER_THEOREM_ROADMAP.md": {
+       "entries": 46,
+-      "sha256_lf": "713ae85f549a85db75e8cfd65600e1b4dfe53e6d4e83ece3c9fcf0aa7fc24473",
+-      "utf8_lf_bytes": 77454
++      "sha256_lf": "b6b4d8b3aba6acc06aaeb3be95b8f5891136e55940aa935d4bababfbc052faaa",
++      "utf8_lf_bytes": 77822
+     },
+     "research/NEXT_TASK.md": {
+       "entries": 6,
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/research/MASTER_THEOREM_ROADMAP.md
++++ integrated-review-draft/research/MASTER_THEOREM_ROADMAP.md
+@@ -109,7 +109,7 @@
+ 
+ ## F. Strategic priorities and research opportunities
+ 
+-Follow [STATE](../STATE.md) for the current authorized packet. At the selection gate, use the existing [single worksheet](../docs/RESEARCH_SELECTION.md#3-single-decision-record) to compare complete resolution of each unfinished MT milestone, exact AND prerequisites and OR routes, downstream discharge or bypass, feasible enabling theorems, and the remaining complement. Preserve the permanent nonexclusive methods portfolio and H01's symbolic-first, targeted-hybrid, symbolic-generalization duty.
++Follow [STATE](../STATE.md) for the current authorized packet. At the selection gate, use the existing [single worksheet](../docs/RESEARCH_SELECTION.md#3-single-decision-record) to compare complete resolution of each unfinished MT milestone, exact AND prerequisites and OR routes, downstream discharge or bypass, feasible enabling theorems, and the remaining complement. Keep the primary closure objective and theorem dependency map in that worksheet, with STATE as its compact locator. Prospective packets bind their enabling obligation or bounded uncertainty to it. Preserve the permanent nonexclusive methods portfolio and H01's symbolic-first, targeted-hybrid, symbolic-generalization duty.
+ 
+ The current common question is independent **joint** compatibility: on the chosen route, can available structural and numerical inputs be selected together for the actual original? The recent [D322 open obligation](PROOF_OBLIGATIONS.md#d322-remaining-mt-07-and-mt-0304-compatibility-duty) and [D322 decision](../evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/DECISION.md) distinguish accepted consumers from that unsupplied bridge. Full MT-07 closure coupled with MT-03/04 would have the prospective consequences in that decision only if its missing premises were proved. Fixed-core magnitude reduction does not bound arbitrary core size, and MT-15 remains separate. The alternatives in §E remain available; this paragraph gives no permanent ranking.
+ 
+@@ -122,7 +122,7 @@
+ 
+ ## H. Strategic reassessment
+ 
+-Before selection reassess after a major theorem, at most three related tasks/branches/stages, repeated restricted failure, stalled coverage or missing supply. Renaming, maintenance and stage transitions do not reset the count. Use E02's directly retrieved four-source gate and read the full relevant portfolio at major transitions. Apply S02's cross-obligation leverage, complete-milestone comparison and methods portfolio once in the existing worksheet. [Baseline S02–S05/E02](../docs/LCL_DIRECTOR_POLICY_BASELINE.md).
++Before selection reassess after a major theorem, at most three related tasks/branches/stages, repeated restricted failure, stalled coverage or missing supply. Renaming, maintenance and stage transitions do not reset the count. Use E02's directly retrieved four-source gate and read the full relevant portfolio at major transitions. Apply S02's cross-obligation leverage, complete-milestone comparison and methods portfolio once in the existing worksheet. At each triggered S04 record RETAIN, CLOSE or SUPERSEDE for the objective, keeping exact scope and unclosed duties across tactical changes or a justified strategic pivot. [Baseline S02–S05/E02](../docs/LCL_DIRECTOR_POLICY_BASELINE.md).
+ 
+ The [prior §H](../evidence/validation/LCL_WORKFLOW_TRANSITION/prior/research/MASTER_THEOREM_ROADMAP.md#h-strategic-reassessment) preserves earlier choices and cadence records. The D323 intake mismatch was resolved by its [express prospective reconciliation](../evidence/validation/D323_LEAF_AUGMENTATION_SIGNATURES/GOVERNANCE_RECONCILIATION.md) and its exact symbolic scope is now [Director-accepted](../evidence/validation/D324_SIGNED_GAP_RECONSTRUCTION/D323_ACCEPTANCE.md). [Sole current action](../STATE.md#one-next-action).
+ 
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/tests/test_governance_metadata.py
++++ integrated-review-draft/tests/test_governance_metadata.py
+@@ -30,6 +30,26 @@
+     def test_closeout(self):
+         self.put(self.closeout); out=md.render("closeout",self.root,"record.json")
+         self.assertIn("PROVISIONAL synthetic observation",out); self.assertIn("not acceptance or qualification",out)
++
++    def test_revision_10_closeout_links_the_existing_decision_record(self):
++        template = Path(__file__).parents[1] / "handoffs/templates/closeout_facts.json"
++        record = json.loads(template.read_bytes())
++        record.update(task_id="FIXTURE", observed_outcome="PROVISIONAL narrow observation",
++                      limitations="Closure awaits an independent accepted result")
++        decision = self.root / "decision.txt"
++        decision.write_bytes(b"Existing synthetic closure map")
++        record["references"]["decision_record"] = {
++            "path": decision.name, "sha256": hashlib.sha256(decision.read_bytes()).hexdigest()}
++        for key in self.closeout["references"]:
++            record["references"][key] = self.refs[key]
++        self.put(record)
++        out = md.render("closeout", self.root, "record.json")
++        self.assertIn('"decision_record": "decision.txt"', out)
++        self.assertIn("PROVISIONAL", out)
++        decision.write_bytes(b"Changed synthetic closure map")
++        with self.assertRaisesRegex(md.InvalidRecord, "identity mismatch: decision_record"):
++            md.render("closeout", self.root, "record.json")
++
+     def test_qualification(self):
+         self.put(self.qual); self.assertIn("fixture-A",md.render("qualification",self.root,"record.json"))
+ 
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/tests/test_recovery_accounting.py
++++ integrated-review-draft/tests/test_recovery_accounting.py
+@@ -13,6 +13,7 @@
+ import lcl_workflow as workflow
+ 
+ ARCHIVE = ROOT / "evidence/validation/LCL_RECOVERY_POLICY_REV9"
++REVISION_9_TEMPLATE = ROOT / "evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/prior" / workflow.TEMPLATE
+ 
+ 
+ class RecoveryTests(unittest.TestCase):
+@@ -24,7 +25,7 @@
+             self.write(path, f"# Synthetic {path}\n")
+         self.write("STATE.md", "# Synthetic STATE\n\n## One next action\n\nHOLD.\n")
+         self.write("docs/LCL_DIRECTOR_POLICY_BASELINE.md", "# LCL — Director policy baseline, revision 9\n")
+-        self.write(workflow.TEMPLATE, (ROOT / workflow.TEMPLATE).read_text(encoding="utf-8"))
++        self.write(workflow.TEMPLATE, REVISION_9_TEMPLATE.read_bytes())
+         self.git("init", "-q")
+         self.git("add", ".")
+         self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+@@ -66,6 +67,63 @@
+         p.parent.mkdir(parents=True, exist_ok=True)
+         p.write_bytes(data.encode("utf-8") if isinstance(data, str) else data)
+ 
++    def bind_policy(self, header, template):
++        self.write(workflow.BASELINE, header + "\n")
++        self.write(workflow.TEMPLATE, template)
++        self.git("add", "--", workflow.BASELINE, workflow.TEMPLATE)
++        self.git("-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
++                 "commit", "-qm", "synthetic policy transition")
++        return workflow.checkpoint(self.root)
++
++    def test_revision_10_packet_linkage_keeps_the_revision_9_contract(self):
++        self.save_packet()
++        prior = (self.root / "packet.json").read_bytes()
++        workflow.packet_check(self.root, "packet.json")
++        current = self.bind_policy(workflow.CLOSURE_BASELINE, (ROOT / workflow.TEMPLATE).read_bytes())
++        validated = workflow.packet_check(self.root, "packet.json", historical=True)
++        self.assertNotIn("closure_connection", validated)
++        self.assertEqual((self.root / "packet.json").read_bytes(), prior)
++        with self.assertRaisesRegex(workflow.InvalidRecord, "stale current source"):
++            workflow.packet_check(self.root, "packet.json")
++
++        draft = workflow.packet_new(self.root, current, "REV10-SYNTHETIC", True)
++        self.assertEqual(draft["schema"], 2)
++        self.assertEqual(draft["closure_connection"], "")
++        self.assertEqual(draft["invalidation_science_rerun_ceiling"], 3)
++        self.assertEqual(draft["budget_allocations"].keys(), self.packet["budget_allocations"].keys())
++        new_packet = self.packet | {"task_id": draft["task_id"], "source_checkpoint": current,
++                                    "sources": draft["sources"]}
++        for bad in (None, "", "TBD"):
++            if bad is None:
++                new_packet.pop("closure_connection", None)
++            else:
++                new_packet["closure_connection"] = bad
++            self.write("new-packet.json", json.dumps(new_packet))
++            with self.assertRaisesRegex(workflow.InvalidRecord, "closure_connection"):
++                workflow.packet_check(self.root, "new-packet.json")
++        new_packet["closure_connection"] = "Synthetic bounded uncertainty bears on one named missing lemma."
++        self.write("new-packet.json", json.dumps(new_packet))
++        workflow.packet_check(self.root, "new-packet.json")
++        new_packet["sources"][workflow.BASELINE]["sha256"] = "0" * 64
++        self.write("new-packet.json", json.dumps(new_packet))
++        with self.assertRaisesRegex(workflow.InvalidRecord, "frozen source bindings"):
++            workflow.packet_check(self.root, "new-packet.json", historical=True)
++        self.assertEqual((self.root / "packet.json").read_bytes(), prior)
++
++    def test_revision_10_draft_and_cross_version_template_are_rejected(self):
++        new = (ROOT / workflow.TEMPLATE).read_bytes()
++        old = REVISION_9_TEMPLATE.read_bytes()
++        cases = (
++            (workflow.CLOSURE_BASELINE + " — REVIEW DRAFT", new, "requires a released"),
++            (workflow.CLOSURE_BASELINE, old, "does not match"),
++            (workflow.RECOVERY_BASELINE, new, "does not match"),
++        )
++        for header, template, reason in cases:
++            with self.subTest(header=header):
++                current = self.bind_policy(header, template)
++                with self.assertRaisesRegex(workflow.InvalidRecord, reason):
++                    workflow.packet_new(self.root, current, "SYNTHETIC", True)
++
+     def git(self, *args):
+         p = subprocess.run(["git","-C",str(self.root),*args], capture_output=True, timeout=15)
+         self.assertEqual(p.returncode, 0, p.stderr)
+@@ -275,6 +333,9 @@
+         with self.assertRaisesRegex(workflow.InvalidRecord,"shared scientific aggregate.*workers"):
+             self.account()
+         self.packet["metrics"]["workers"]["aggregate"]=8
++        with self.assertRaisesRegex(workflow.InvalidRecord,"science allocation.*workers"):
++            self.account()
++        self.packet["budget_allocations"]["science"]["workers"]=8
+         self.packet["budget_allocations"]["science"]["cpu_ms"]=9
+         with self.assertRaisesRegex(workflow.InvalidRecord,"science allocation.*cpu_ms"):
+             self.account()
+--- f84b878e62dd2d0470fcb46be8bd06f634326553/tools/lcl_workflow.py
++++ integrated-review-draft/tools/lcl_workflow.py
+@@ -50,6 +50,9 @@
+     "device_memory_bytes": "max",
+ }
+ TEMPLATE = "handoffs/templates/packet_fields.json"
++BASELINE = "docs/LCL_DIRECTOR_POLICY_BASELINE.md"
++RECOVERY_BASELINE = "# LCL — Director policy baseline, revision 9"
++CLOSURE_BASELINE = "# LCL — Director policy baseline, revision 10"
+ SCHEMA_2_SOURCES = SOURCES + (
+     "docs/CONTEXT_PROTOCOL.md", "docs/OPERATIONS.md", "docs/KNOWLEDGE_PROTOCOL.md",
+     "docs/REPOSITORY_CONTINUITY.md", "docs/QUALIFICATION_REGISTER.md",
+@@ -140,9 +143,12 @@
+     if type(schema) is not int or schema not in {1, 2}:
+         raise InvalidRecord("unrecognized frozen packet template schema")
+     if schema == 2:
+-        header = blob(root, commit, "docs/LCL_DIRECTOR_POLICY_BASELINE.md").decode("utf-8").splitlines()[0]
+-        if header != "# LCL — Director policy baseline, revision 9":
+-            raise InvalidRecord("schema 2 requires the released revision 9 baseline at its checkpoint")
++        lines = blob(root, commit, BASELINE).decode("utf-8").splitlines()
++        header = lines[0] if lines else ""
++        if header not in {RECOVERY_BASELINE, CLOSURE_BASELINE}:
++            raise InvalidRecord("schema 2 requires a released revision 9 or 10 baseline at its checkpoint")
++        if ("closure_connection" in packet) != (header == CLOSURE_BASELINE):
++            raise InvalidRecord("packet template does not match the baseline revision at its checkpoint")
+     return packet
+ 
+ 
+@@ -250,8 +256,11 @@
+         raise InvalidRecord("declare valid mode and explicit boolean hybrid")
+     commit = checkpoint(root, packet.get("source_checkpoint", "INVALID"))
+     schema = packet.get("schema")
+-    if type(schema) is not int or schema != committed_template(root, commit)["schema"]:
++    template = committed_template(root, commit)
++    if type(schema) is not int or schema != template["schema"]:
+         raise InvalidRecord("packet schema differs from its frozen checkpoint; no policy migration")
++    if "closure_connection" in template:
++        text_fields(packet, ("closure_connection",))
+     expected = source_bindings(root, commit, schema)
+     if packet.get("sources") != expected:
+         raise InvalidRecord("frozen source bindings do not match their single checkpoint")

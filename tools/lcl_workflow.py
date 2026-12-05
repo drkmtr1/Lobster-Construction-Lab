@@ -50,6 +50,9 @@ STANDARD_METRICS = {
     "device_memory_bytes": "max",
 }
 TEMPLATE = "handoffs/templates/packet_fields.json"
+BASELINE = "docs/LCL_DIRECTOR_POLICY_BASELINE.md"
+RECOVERY_BASELINE = "# LCL — Director policy baseline, revision 9"
+CLOSURE_BASELINE = "# LCL — Director policy baseline, revision 10"
 SCHEMA_2_SOURCES = SOURCES + (
     "docs/CONTEXT_PROTOCOL.md", "docs/OPERATIONS.md", "docs/KNOWLEDGE_PROTOCOL.md",
     "docs/REPOSITORY_CONTINUITY.md", "docs/QUALIFICATION_REGISTER.md",
@@ -140,9 +143,12 @@ def committed_template(root, commit):
     if type(schema) is not int or schema not in {1, 2}:
         raise InvalidRecord("unrecognized frozen packet template schema")
     if schema == 2:
-        header = blob(root, commit, "docs/LCL_DIRECTOR_POLICY_BASELINE.md").decode("utf-8").splitlines()[0]
-        if header != "# LCL — Director policy baseline, revision 9":
-            raise InvalidRecord("schema 2 requires the released revision 9 baseline at its checkpoint")
+        lines = blob(root, commit, BASELINE).decode("utf-8").splitlines()
+        header = lines[0] if lines else ""
+        if header not in {RECOVERY_BASELINE, CLOSURE_BASELINE}:
+            raise InvalidRecord("schema 2 requires a released revision 9 or 10 baseline at its checkpoint")
+        if ("closure_connection" in packet) != (header == CLOSURE_BASELINE):
+            raise InvalidRecord("packet template does not match the baseline revision at its checkpoint")
     return packet
 
 
@@ -250,8 +256,11 @@ def packet_check(root, name, historical=False):
         raise InvalidRecord("declare valid mode and explicit boolean hybrid")
     commit = checkpoint(root, packet.get("source_checkpoint", "INVALID"))
     schema = packet.get("schema")
-    if type(schema) is not int or schema != committed_template(root, commit)["schema"]:
+    template = committed_template(root, commit)
+    if type(schema) is not int or schema != template["schema"]:
         raise InvalidRecord("packet schema differs from its frozen checkpoint; no policy migration")
+    if "closure_connection" in template:
+        text_fields(packet, ("closure_connection",))
     expected = source_bindings(root, commit, schema)
     if packet.get("sources") != expected:
         raise InvalidRecord("frozen source bindings do not match their single checkpoint")

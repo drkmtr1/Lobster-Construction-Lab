@@ -1,10 +1,10 @@
-# Complete research packet — revision 9 procedure — task/campaign ID
+# Complete research packet — revision 10 procedure — task/campaign ID
 
 This is a template, not authority. Fill every applicable field with actual values or justified N/A. Include all task-specific details in the Director's same-response copy-ready prompt. The [baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](../docs/RESEARCH_EXECUTION.md) are incorporated by verified version/source; an issued earlier packet uses its own frozen policy. A reference never replaces missing derivations, premises, limits or actual approval.
 
 ## Reconciliation and authority FIRST
 - Verified current checkpoint and four-source gate; last accepted science, pending dispositions, required acceptance publication/readback; one STATE action; current writer; Owner authority and explicit deviations.
-- Decision-record locator; MT obligations; exact accepted coverage/complement, alternatives and expected outcomes; S07 bridge, remaining gap and exit.
+- Single decision-record locator and current primary milestone closure objective identifier; closure-critical obligation or bounded Discovery uncertainty, hypothesized connection, and exact anticipated effects. Include MT obligations, accepted domains and complement, alternatives and S07 bridge, gap and exit. Link the theorem and dependency map in the single worksheet.
 
 ## Source binding and single-record ownership
 
@@ -35,4 +35,4 @@ A satisfied preauthorized transition needs no extra Owner approval. It still req
 Link the prior immutable qualification record/evidence; state exact source/runtime/config continuity, environmental applicability, changed behavior, excluded/unexercised paths and affected executed checks. Reuse verified unaffected qualification. Retain fresh original freeze, actual-checkout admission and task-specific reviews; a hash match or reported PASS alone is insufficient. This paragraph is a field in the packet, not a new register.
 
 ## Deliverables and STOP
-- Exact evidence/primary proof paths, raw records, tests, reviewer outputs, actual dispositions (provisional vs accepted only by Director), account, qualification/admission records, historical preservation, updated affected ledgers/STATE/roadmap and verified navigation/publication. One integrator. No science outside the registered scope; no automatic successor. At terminal handoff preserve actual evidence and STOP for Director C01/S04. If blocked, report exact scope and preserve partial closeout.
+- Exact evidence/primary proof paths, raw records, tests, reviewer outputs, actual dispositions (provisional vs accepted only by Director), account, qualification/admission records, historical preservation, updated affected ledgers/STATE/roadmap and verified navigation/publication. Supply the observed effects and remaining dependencies to the existing worksheet for Director C01; only an accepted disposition updates closure. At S04 the Director decides RETAIN, CLOSE or SUPERSEDE. One integrator. No science outside the registered scope; no automatic successor. At terminal handoff preserve actual evidence and STOP for Director C01/S04. If blocked, report exact scope and preserve partial closeout.

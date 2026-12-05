@@ -1,0 +1,7 @@
+# Codex handoff · LCL revision 10 / v42 governance integration · December 5, 2026
+
+**STOP for the Director.** The transition record owns the repository release disposition. The new persistent primary milestone closure objective awaits the first permissible Director selection. The Owner alone controls application of the complete Project instructions and the external baseline source. [Revision 10 transition](../evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/README.md) · [Baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Complete v42 mirror](../chatgpt_project/PROJECT_INSTRUCTIONS.md)
+
+D357's original published terminal closeout remains pending independent Director C01/S04. D356's separate acceptance remains the latest scientific acceptance. All D357 counts are PROVISIONAL and the issued packet and exhausted or closed allowances retain their exact historical scope. The governance handoff grants no successor. [D357 closeout](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md) · [D356 acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md) · [Live STATE](../STATE.md)
+
+The Director uses the live E02 gate, the complete-milestone comparison and the single selection worksheet at the next permissible decision. C01/S04 and the complete S06 packet duty remain applicable. [Selection and closeout](../docs/RESEARCH_SELECTION.md)

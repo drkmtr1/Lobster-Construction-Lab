@@ -1,0 +1,162 @@
+{
+  "schema": 2,
+  "kind": "lcl-workflow-packet",
+  "record_state": "DRAFT",
+  "template_notice": "Optional administrative aid. Generate with tools/lcl_workflow.py packet-new at a verified commit. Fill the complete S06 packet and source-backed judgment; lint never authorizes work. No historical contract is migrated.",
+  "source_checkpoint": null,
+  "sources": {},
+  "mode": null,
+  "hybrid": null,
+  "task_id": "",
+  "accepted_checkpoint": "",
+  "owner_authority": "",
+  "decision_record": "",
+  "state_action": "",
+  "objective": "",
+  "domain_and_changed_assumptions": "",
+  "premises_and_mathematics": "",
+  "alternatives_and_leverage": "",
+  "generalization_bridge": "",
+  "remaining_gap": "",
+  "exit_criterion": "",
+  "environment_and_originals": "",
+  "controls_reviews_and_qualification": "",
+  "deferred_checks_and_forbidden_claims": "",
+  "accounting_and_enforcement": "",
+  "deliverables": "",
+  "stop_conditions": "",
+  "metrics": {
+    "workers": {
+      "aggregation": "max",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "cases": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "order": {
+      "aggregation": "max",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "nodes": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "states": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "cpu_ms": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "wall_ms": {
+      "aggregation": "elapsed",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "memory_bytes": {
+      "aggregation": "max",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "output_bytes": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "gpu_ms": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "device_memory_bytes": {
+      "aggregation": "max",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "read_bytes": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "write_bytes": {
+      "aggregation": "sum",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    },
+    "scratch_bytes": {
+      "aggregation": "max",
+      "per_attempt": null,
+      "aggregate": null,
+      "not_applicable_reason": ""
+    }
+  },
+  "budget_allocations": {
+    "science": {},
+    "invalidation-rerun-1": {},
+    "invalidation-rerun-2": {},
+    "invalidation-rerun-3": {}
+  },
+  "invalidation_science_rerun_ceiling": 3,
+  "campaign": {
+    "max_stages": null,
+    "max_depth": null,
+    "max_concurrency": null,
+    "stages": [
+      {
+        "id": "",
+        "objective": "",
+        "owner": "",
+        "transition_predicate": "",
+        "review_and_director_dependencies": "",
+        "bridge_gap_exit": "",
+        "limits": "",
+        "questions": {}
+      }
+    ],
+    "terminal_conditions": "",
+    "reassessment_triggers": ""
+  },
+  "reduced_rerun_authority": "",
+  "support_plan": {
+    "estimated_work": "",
+    "scope_and_permissions": "",
+    "controls_and_evidence": "",
+    "per_job": {
+      "workers": null,
+      "cpu_ms": null,
+      "wall_ms": null,
+      "memory_bytes": null,
+      "output_bytes": null,
+      "read_bytes": null,
+      "write_bytes": null,
+      "scratch_bytes": null
+    }
+  },
+  "safety_limits": {
+    "workers": null,
+    "memory_bytes": null,
+    "scratch_bytes": null,
+    "minimum_free_bytes": null
+  }
+}

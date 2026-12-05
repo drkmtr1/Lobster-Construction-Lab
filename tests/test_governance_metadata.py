@@ -30,6 +30,26 @@ class TestMetadata(unittest.TestCase):
     def test_closeout(self):
         self.put(self.closeout); out=md.render("closeout",self.root,"record.json")
         self.assertIn("PROVISIONAL synthetic observation",out); self.assertIn("not acceptance or qualification",out)
+
+    def test_revision_10_closeout_links_the_existing_decision_record(self):
+        template = Path(__file__).parents[1] / "handoffs/templates/closeout_facts.json"
+        record = json.loads(template.read_bytes())
+        record.update(task_id="FIXTURE", observed_outcome="PROVISIONAL narrow observation",
+                      limitations="Closure awaits an independent accepted result")
+        decision = self.root / "decision.txt"
+        decision.write_bytes(b"Existing synthetic closure map")
+        record["references"]["decision_record"] = {
+            "path": decision.name, "sha256": hashlib.sha256(decision.read_bytes()).hexdigest()}
+        for key in self.closeout["references"]:
+            record["references"][key] = self.refs[key]
+        self.put(record)
+        out = md.render("closeout", self.root, "record.json")
+        self.assertIn('"decision_record": "decision.txt"', out)
+        self.assertIn("PROVISIONAL", out)
+        decision.write_bytes(b"Changed synthetic closure map")
+        with self.assertRaisesRegex(md.InvalidRecord, "identity mismatch: decision_record"):
+            md.render("closeout", self.root, "record.json")
+
     def test_qualification(self):
         self.put(self.qual); self.assertIn("fixture-A",md.render("qualification",self.root,"record.json"))
 

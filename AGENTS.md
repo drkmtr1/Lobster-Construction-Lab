@@ -1,4 +1,4 @@
-# Lobster Construction Lab — execution-agent entry point — revision 7
+# Lobster Construction Lab — execution-agent entry point — revision 8
 
 ## Intake and authority
 
@@ -11,6 +11,8 @@ Use [administrative workflow](docs/OPERATIONS.md#administrative-workflow) for so
 ## Execution responsibilities
 
 Apply S02's permanent nonexclusive Advanced Mathematical Methods Portfolio; develop and challenge credible methods within the authorized packet, and bring new strategic choices to the Director. Follow H01 and existing admission, qualification, resource and authority gates.
+
+For a newly issued revision 10 packet, use its [single selection record](docs/RESEARCH_SELECTION.md#3-single-decision-record) and STATE objective locator. Check that the packet identifies the closure-critical obligation or bounded uncertainty, its hypothesized connection and anticipated effects, and its S07 bridge, gap and exit. Report exact evidence and actual candidate effects at closeout. Director C01 governs accepted effects and the closure map. Tactical method changes within authority preserve the strategic objective unless the Director acts at S04. Never rebind or reclassify an earlier issued packet under this workflow.
 
 The Director selects strategy and issues scientific acceptance. Researchers derive and challenge actual mathematics; implementers build bounded methods; genuinely separate reviewers inspect proofs/code/evidence and mathematical/implementation readiness. Use actual available agents; no assumed background execution, cross-session memory, model setting or external API. Assign explicit scopes, source/config identities, isolated outputs and one integrator for shared state/Git. Sequential roles must not misrepresent self-review as independent. Only actual satisfied, delegated and preauthorized stage predicates allow continuation; S04/new strategy returns to the Director. Honor STOP and all limits.
 
