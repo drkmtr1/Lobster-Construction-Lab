@@ -130,3 +130,5 @@ D350's [single decision record](../evidence/validation/D350_GLOBAL_INTEGER_THRES
 The [separate D350 acceptance](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/D350_ACCEPTANCE.md) accepts exact symbolic scope and preserves the original numerical dispositions and D342-D350 review history.
 
 D351's [single complete-milestone record](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md) compares guarded Boolean-integer feasibility, streamed thresholds and alternate structural and renewable routes. Its [reviewed closeout](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md) retains the provisional comparative outcomes and preserves all D342-D350 related-work and C01/S04 history.
+
+The [separate D351 acceptance](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/D351_ACCEPTANCE.md) accepts exact symbolic scope and completed Discovery custody with no numerical promotion. It preserves D342-D351 related-work history.

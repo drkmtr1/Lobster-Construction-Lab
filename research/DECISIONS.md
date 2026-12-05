@@ -2166,3 +2166,7 @@ The Director accepts exact symbolic projection, reconstruction and the 21 sector
 ## D351 reviewed compact feasibility closeout
 
 The [single selection record](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md) owns the complete milestone and method comparison. The bounded tranche retained 42 provisional uncovered vectors and 21 final-sector named N witnesses. Necessary revision 9 support corrections preserved earlier artifacts and used zero qualifying scientific reruns. Exact guarded feasibility and witness reconstruction received independent symbolic review. The sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md)
+
+## D351 separate Director acceptance and D352 intake
+
+Accept the exact symbolic guarded equality encoding, signed Euclidean semantics and height-one bound. Retain all completed Discovery outcomes as provisional and close D351's allowances. D352 is Owner-forwarded after separate live readback, with S04 PIVOT and C02 KEEP revision 9/v41. [Acceptance](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/D351_ACCEPTANCE.md)

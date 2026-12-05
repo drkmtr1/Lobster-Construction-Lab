@@ -7058,7 +7058,7 @@ Independent review verifies the guarded integer equality encoding, signed Euclid
   "id": "K-D351-BOOLEAN-INTEGER-FEASIBILITY",
   "title": "Guarded integer equality feasibility and compact threshold witnesses",
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D351"
   ],
@@ -7071,7 +7071,7 @@ Independent review verifies the guarded integer equality encoding, signed Euclid
   "mechanism": "Convert Boolean atom truth to exact nonnegative integer equality blocks and bound height-one integral witnesses. Stream exact guarded threshold representatives with last-axis CRT.",
   "input": "Arbitrary finite Boolean affine and fixed-modulus integer formulas, or the exact D350 paired sector predicates.",
   "topology": "Finite structural length universes at fixed pendant complexity; D351 registers S1-S6.",
-  "domain": "Independently reviewed symbolic encoding and bound. The completed Discovery outcomes remain provisional.",
+  "domain": "Director-accepted symbolic encoding and bound. The completed Discovery outcomes remain provisional.",
   "ports": "Literal named D348 paths, ordered marks and host shifts.",
   "resources": "Nonnegative length coordinates, signed quotient pairs, slacks, exact divisibility and both original inventories.",
   "output": "Exact integer feasibility representation and constructive bound, plus 42 provisional mapped vectors and 21 named N witnesses.",
@@ -7097,3 +7097,5 @@ Independent review verifies the guarded integer equality encoding, signed Euclid
   "supersedes": []
 }
 ```
+
+Director acceptance is separate. All numerical outcomes retain PROVISIONAL status. [Acceptance](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/D351_ACCEPTANCE.md)
