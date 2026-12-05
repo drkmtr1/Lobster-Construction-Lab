@@ -1,0 +1,7 @@
+# Separate Director acceptance of D366
+
+The Research Director accepts D366 at exact symbolic scope at the original reviewed closeout `7e473df9953da85ef317e4b2314e1923d3401785`. This includes the independent degree bracket, exact residue restriction, monotone sorting and crossing bound, separated-claw parity obstruction, adjacent-rank and disjoint coordinated total identities, affected-edge ramp identity and finite proposal envelope. [Original proofs](../D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md) · [Original closeout](../D366_BALANCED_ENTRY_COORDINATED_REPAIR/CLOSEOUT.md)
+
+The completed Discovery comparison and reviewed custody are accepted at their actual scopes. All eight computational outcomes remain **PROVISIONAL**, including all checked zero endpoints and bounded nonfindings. Preserve eight sealed initial jobs, the failed support fixture and its correction, zero scientific reruns and all three closed unused reserves. All earlier issued contracts and dispositions remain exact. [Outcomes](../D366_BALANCED_ENTRY_COORDINATED_REPAIR/OUTCOME.md) · [Audit](../D366_BALANCED_ENTRY_COORDINATED_REPAIR/AUDIT_REVIEW.md) · [Recovery](../D366_BALANCED_ENTRY_COORDINATED_REPAIR/RECOVERY.md) · [Reconciled custody](D366_CUSTODY.json)
+
+A4 remains open on the fixed D358 residual. No new universal independent balance, renewable repair, ordinary supplier expansion or numerical promotion follows. D367 is one symbolic retained-evidence investigation after live readback of this separate publication.

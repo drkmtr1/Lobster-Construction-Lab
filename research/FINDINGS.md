@@ -7822,7 +7822,7 @@ D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a t
 
 ## D366 separated balance and coordinated cross-bank comparison
 
-D366 gives exact separated degree extrema and residue, exact summed disjoint adjacent-rank total changes and actual affected-edge ramp accounting. The bounded eight-original comparison found exact starting totals and sixteen checked-zero occurrences at PROVISIONAL scope. In M4 a cross-bank leaf cycle lowered the two fixed bridge entries at a higher P, followed by actual C-B zero. The U3 bounded nonfinding preserves the renewal gap. D366 awaits Director C01/S04. [Proofs](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md) [Mechanisms](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS.md) [Independent audit](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/AUDIT_REVIEW.md)
+D366 gives exact separated degree extrema and residue, exact summed disjoint adjacent-rank total changes and actual affected-edge ramp accounting. The bounded eight-original comparison found exact starting totals and sixteen checked-zero occurrences at PROVISIONAL scope. In M4 a cross-bank leaf cycle lowered the two fixed bridge entries at a higher P, followed by actual C-B zero. The U3 bounded nonfinding preserves the renewal gap. D366 is separately Director-accepted at exact symbolic scope with its Discovery results PROVISIONAL. [Acceptance](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_ACCEPTANCE.md). [Proofs](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md) [Mechanisms](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS.md) [Independent audit](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/AUDIT_REVIEW.md)
 
 ```lcl-capability
 {
@@ -7830,7 +7830,7 @@ D366 gives exact separated degree extrema and residue, exact summed disjoint adj
   "id": "K-D366-BALANCED-ENTRY-COORDINATED-REPAIR",
   "title": "Separated balance bracket, exact move accounting and cross-bank contrast",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D366"
   ],
@@ -7861,6 +7861,7 @@ D366 gives exact separated degree extrema and residue, exact summed disjoint adj
   ],
   "disposition": [
     "research/FINDINGS.md::## D366 separated balance and coordinated cross-bank comparison",
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_ACCEPTANCE.md",
     "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/MATH_REVIEW.md",
     "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/CLOSEOUT.md"
   ],
