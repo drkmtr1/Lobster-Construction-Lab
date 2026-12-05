@@ -7006,7 +7006,7 @@ D350 independently derives exact one-variable projection by integer thresholds a
   "id": "K-D350-INTEGER-THRESHOLD-COVERAGE",
   "title": "Exact integer-threshold elimination and nested coverage synthesis",
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D350"
   ],
@@ -7019,7 +7019,7 @@ D350 independently derives exact one-variable projection by integer thresholds a
   "mechanism": "Project nonnegative integer affine inequalities and constant-modulus atoms via exact threshold and residue representatives, and independently bind witnessed chronological regions.",
   "input": "A fixed marked skeleton and actual quotas, an exact admission sector, and immutable ordered sufficient regions.",
   "topology": "Complete fixed-Q structural length universes in principle. D350 Discovery registers the 21 sectors of S1â€“S6.",
-  "domain": "Independently reviewed symbolic projection and exact sector theorem pending Director disposition. Discovery regions are provisional.",
+  "domain": "Director-accepted exact symbolic projection, witness reconstruction and structural sectors. Discovery regions are provisional.",
   "ports": "Actual hosts and original incidences reconstructed by the exact D348 branch interface.",
   "resources": "Nonnegative normalized lengths, exact affine thresholds, effective gcd/lcm congruences, named label and difference inventories.",
   "output": "Witness-reconstructing arithmetic decisions for complete projections, exact sufficient branch regions and their still unresolved admitted complements.",
@@ -7045,3 +7045,5 @@ D350 independently derives exact one-variable projection by integer thresholds a
   "supersedes": []
 }
 ```
+
+Director acceptance is separate. All eleven regions remain PROVISIONAL, four capped prefixes remain INCOMPLETE, and S3-S6 remain unvisited. [Acceptance](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/D350_ACCEPTANCE.md)

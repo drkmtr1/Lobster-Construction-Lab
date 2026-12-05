@@ -1,0 +1,11 @@
+# Director acceptance of D350
+
+The Director **accepts D350 at exact symbolic scope** for integer-threshold elimination, exact witness reconstruction and the 21 structural admission sectors. The reviewed scientific closeout is `f0ce6ac1d4c7c3fdfd88881c486a5e9a1798cbee`. It follows the separate D349 acceptance `73e92cffbfb76fd8d9c05ec5fa72af54fc7c2455`. Revision 9 deployment `eb2d25512b1029ea5720d0a3ef72552da1de9ccf` carried the D350 review boundary forward. [D350 proof](../D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md) · [D350 closeout](../D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md)
+
+All eleven sufficient regions retain PROVISIONAL status. All four capped projection prefixes retain INCOMPLETE status. S1 and S2 whole-domain coverage remains unresolved, and S3–S6 remain UNVISITED. The accepted ordinary supplier union and every historical packet contract remain unchanged. There is no computational promotion. [D350 outcome](../D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/OUTCOME.md)
+
+The Director directly matched 64 manifested Git identities and sizes totaling 11,364,514 bytes. Independent SHA-256 rehash and ZIP-member replay were outside that Director check. D351 intake independently matched all 64 physical files by length, SHA-256 and Git identity at both reviewed and live checkpoints. The six archive files and their indexes bind 403 members totaling 70,652,933 uncompressed bytes. Members matched complete indexed inventories, exact lengths, hashes and ZIP CRCs. The separate D349 acceptance, protected baseline tag and peel, unchanged checker and both upstream pins matched. [D350 manifest](../D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/MANIFEST.json) · [Physical custody](D350_CUSTODY.json)
+
+The separate read-only custody reviewer `/root/d351_custody` independently reproduced the physical and live checks and reconciled authenticated terminal dispositions. No discrepancies were found.
+
+D351 alone is Owner-forwarded. Development follows separate publication and independent live readback of this acceptance. The operative revision 9, Director v41 role text and verified associated protocols govern D351. Director v41 was read in this session. External baseline-source replacement remains an Owner action. D350's earlier resource contract and spent allowance remain closed. No D350 rerun or new scientific disposition follows.

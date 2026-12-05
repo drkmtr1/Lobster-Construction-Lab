@@ -2158,3 +2158,7 @@ Separately record the [Director-accepted D349 symbolic scope](../evidence/valida
 ## D350 bounded global coverage closeout
 
 One [selection record](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md) owns the complete milestone and source comparison. D349 was accepted and read back before the exact D350 threshold development. The initial tranche and one pinned invalidation rerun retained eleven provisional regions across S1 and S2. S1 reached its round limit, S2's complement remains unresolved after the affected allocation and S3–S6 stayed unvisited. Preserve the two separately used reserves, the unused third reserve, D349's unvisited dispositions and D342–D349 S04 history. C02 KEEP. Sole next action is independent Director C01/S04 review. [Closeout](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/CLOSEOUT.md)
+
+## D350 separate Director acceptance and D351 intake
+
+The Director accepts exact symbolic projection, reconstruction and the 21 sectors. All eleven provisional regions, four incomplete prefixes and unvisited S3-S6 are retained. D351 alone is Owner-forwarded under revision 9/v41 after independent live readback. [Acceptance](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/D350_ACCEPTANCE.md)
