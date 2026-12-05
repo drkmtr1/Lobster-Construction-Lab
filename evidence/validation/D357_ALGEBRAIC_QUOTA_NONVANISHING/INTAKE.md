@@ -1,0 +1,7 @@
+# D357 reconciled authority
+
+Direct GitHub retrieval of the four E02 sources and independent main-only read matched local HEAD and tracking at `bfb0c1cfd4727c94194b9f33f78412a87bc4e7e8`. The single canonical worktree was clean. The targeted native process check found no matching competing project writer. The protected annotated baseline tag and peel, unchanged checker and two read-only upstream pins matched. Operative baseline r9, active Director v41 on the packet and bound mirror, AGENTS r7, execution r7, selection r9, context r6, operations, continuity, knowledge and the revision 9 packet template are bound by their actual identities. [D356 custody and source bindings](D356_CUSTODY.json)
+
+The separate D356 acceptance was published and directly read back at `6ef7c4ffe48aeda8ce91deb96e8ba4d968c79eb8`, parent `bfb0c1cfd4727c94194b9f33f78412a87bc4e7e8`, STATE blob `9f5d1fabde06887aaa27a8804a13ad288b1f354f`, before D357 Development. Independent checks matched the 18 manifested physical files, 90,572 bytes and six actual original/reversal pairs with 46 incidences per direction. The prior symbolic exit and its unvisited computations are preserved. [Separate acceptance](D356_ACCEPTANCE.md)
+
+D357 alone is Owner-forwarded under PIVOT and C02 KEEP. The issued profile definitions were captured before any topology or candidate generator. All predecessor allocations closed. [Packet](ISSUED_PACKET.md) · [Literal roster](ISSUED_ROSTER.json)

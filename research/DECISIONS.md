@@ -2210,3 +2210,7 @@ The [single selection worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEW
 ## Separate D356 Director acceptance and D357 intake
 
 The Director accepts D356's exact symbolic results and closure without Discovery release. PIVOT from bounded local renewal to algebraic quota nonvanishing, with C02 KEEP. [Acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md)
+
+## D357 reviewed algebraic quota closeout
+
+The [single complete-milestone worksheet](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/DECISION.md) records the Director's PIVOT from D356 bounded renewal under C02 KEEP. Independent narrow suppliers and the exact fixed-source consumer advance the original-size route. Universal compatible selection stays open. The one completed eight-original comparison is the attained exit. Preserve D289–D356 history and the full D353–D355 S04 reassessment. STOP for independent Director C01/S04 without selecting a new strategy. [Closeout](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md)

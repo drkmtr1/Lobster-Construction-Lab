@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "fixtures": {
+    "singleton": {
+      "operation": "literal",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a"
+        ],
+        "edges": []
+      },
+      "labels": {
+        "a": 0
+      }
+    },
+    "edge": {
+      "operation": "literal",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ]
+        ]
+      },
+      "labels": {
+        "a": 0,
+        "b": 1
+      }
+    },
+    "three": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "h": {
+        "b": 0
+      },
+      "hosts": [
+        "b"
+      ],
+      "pools": [
+        [
+          "a",
+          "c"
+        ]
+      ],
+      "np": [
+        1,
+        1
+      ],
+      "adverse": false
+    },
+    "four": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ]
+      },
+      "h": {
+        "b": 0,
+        "c": 2
+      },
+      "hosts": [
+        "b",
+        "c"
+      ],
+      "pools": [
+        [
+          "a"
+        ],
+        [
+          "d"
+        ]
+      ],
+      "np": [
+        1,
+        1
+      ],
+      "adverse": true
+    },
+    "hand": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "u",
+          "v",
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "edges": [
+          [
+            "u",
+            "v"
+          ],
+          [
+            "u",
+            "x"
+          ],
+          [
+            "u",
+            "y"
+          ],
+          [
+            "v",
+            "z"
+          ],
+          [
+            "v",
+            "w"
+          ]
+        ]
+      },
+      "h": {
+        "u": 0,
+        "v": 5
+      },
+      "hosts": [
+        "u",
+        "v"
+      ],
+      "pools": [
+        [
+          "x",
+          "y"
+        ],
+        [
+          "w",
+          "z"
+        ]
+      ],
+      "np": [
+        2,
+        0
+      ],
+      "adverse": false
+    },
+    "oracle": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "u",
+          "v",
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "edges": [
+          [
+            "u",
+            "v"
+          ],
+          [
+            "u",
+            "x"
+          ],
+          [
+            "u",
+            "y"
+          ],
+          [
+            "v",
+            "z"
+          ],
+          [
+            "v",
+            "w"
+          ]
+        ]
+      },
+      "h": {
+        "u": 0,
+        "v": 3
+      },
+      "hosts": [
+        "u",
+        "v"
+      ],
+      "pools": [
+        [
+          "x",
+          "y"
+        ],
+        [
+          "w",
+          "z"
+        ]
+      ],
+      "np": [
+        1,
+        1
+      ],
+      "adverse": false
+    },
+    "zero": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "h": {
+        "b": 1
+      },
+      "hosts": [
+        "b"
+      ],
+      "pools": [
+        [
+          "a",
+          "c"
+        ]
+      ],
+      "np": [
+        0,
+        0
+      ],
+      "adverse": false
+    },
+    "parallel": {
+      "operation": "matrix",
+      "expected": "PASS",
+      "terms": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "quotas": [
+        1,
+        0
+      ],
+      "parity": 1
+    },
+    "cycle-even": {
+      "operation": "matrix",
+      "expected": "PASS",
+      "terms": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "quotas": [
+        1,
+        1
+      ],
+      "parity": 0
+    },
+    "empty-coef": {
+      "operation": "matrix",
+      "expected": "PASS",
+      "terms": [],
+      "quotas": [],
+      "parity": 1
+    },
+    "malformed": {
+      "operation": "malformed",
+      "expected": "PASS",
+      "terms": [
+        [
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "quotas": [
+        1
+      ]
+    },
+    "duplicate": {
+      "operation": "duplicate",
+      "expected": "PASS",
+      "h": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "scope": {
+      "operation": "scope",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "identity",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "ipc",
+      "expected": "PASS"
+    },
+    "node-cap": {
+      "operation": "node-cap",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "interrupt",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "wall",
+      "expected": "INCOMPLETE"
+    },
+    "memory": {
+      "operation": "memory",
+      "expected": "PASS"
+    },
+    "accounting": {
+      "operation": "accounting",
+      "expected": "PASS"
+    }
+  },
+  "accounting": {
+    "seed": "D357 fixed native I/O",
+    "bytes": 65536
+  }
+}

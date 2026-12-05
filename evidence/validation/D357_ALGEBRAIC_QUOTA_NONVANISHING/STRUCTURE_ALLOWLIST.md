@@ -1,0 +1,3 @@
+# D357 topology-only administrative allowlist
+
+After independent review of exact identities, the one permitted operation is `structure357.py` with no arguments under isolated Windows Python `-I -S -B` from the canonical checkout. The actual inputs are only the eight original topologies in the literal issued roster and their deterministically transported literal reversal topologies. Verify both graph incidences, witnessing paths, actual core vertices, host quotas, and combinatorial core-menu sizes. Exclusively write REGISTRATION.json. No label coordinates, core-placement enumeration, coefficient recurrence or allocation evaluation is permitted by this allowlist. [Roster](ISSUED_ROSTER.json) · [Source](structure357.py)

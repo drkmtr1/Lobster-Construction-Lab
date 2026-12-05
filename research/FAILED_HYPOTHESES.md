@@ -2003,3 +2003,7 @@ The eight-vertex path supplies exact graceful retained sources that block every 
 ## D356 bounded arbitrary-start structural-potential renewal
 
 For every fixed R the exact residue double-star family starts at η=κ=1 and has no graceful labeling within R transpositions, even with intermediate increases. Radius two refutes the issued arbitrary-state rule. The underlying originals have a literal independent graceful supplier. Canonical-source or otherwise restricted reachable classes, variable horizons and the ordinary residual remain open. [Symbolic obstruction](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/TRAPS.md)
+
+## D357 fixed-core parity cancellation
+
+For the actual double star with quotas (2,2) and centers at 0 and 5, complementary label pairs give exactly two allocations and an even coefficient. Centers 0 and 3 give one exact pool. Odd parity can certify a feasible fixed placement, but a feasible fixed placement can have even parity. This symbolic control only excludes necessity of odd parity at a specified geometry. Universal adaptive odd supply remains open. [Proofs](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md)

@@ -7350,3 +7350,52 @@ Exact rainbow-base overlap gives a polynomial fixed-source consumer with indepen
 ```
 
 Separate Director acceptance covers the exact D356 symbolic scope and its unvisited Discovery boundary. [Acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md)
+
+## D357 algebraic quota fibers and independent odd supplies
+
+The exact quota determinant gives parity of residual named-host allocations, with actual extraction from an odd coefficient. Integer positivity gives exact completion, and component factors preserve the shared host quotas by convolution. Independently placed unique fibers are proved for caterpillars and the stated star-core quota domains. Every registered original had an odd fiber in the completed provisional comparison, and 68 even-positive fibers exhibit cancellation. Universal adaptive placement and the exact ordinary residual remain open. [Proofs](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md) · [Outcomes](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/OUTCOME.md) · [Closeout](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
+  "title": "Exact quota parity on named cores and scoped unique-fiber selection",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D357"
+  ],
+  "aliases": [
+    "quota determinant",
+    "odd fiber",
+    "leaf-pool allocations",
+    "alternating-cycle quota polynomial",
+    "second-moment uniqueness"
+  ],
+  "mechanism": "Colored matching terms match exact actual leaf pools. Modulo two the determinant equals the permanent coefficient, with named extraction by preserving odd residuals. Extremal second moments establish uniqueness for constructed antitone pools.",
+  "input": "A supplied injective actual core placement with distinct core weights and exact named pendant quotas. Independent constructions select the placement on their stated domains.",
+  "topology": "Each actual named lobster core and its pendant pools. Independently selected odd domains include caterpillars and the proved uniform and cycle-compatible star cores.",
+  "domain": "All supplied admissible core placements for the exact consumer. Independent supply on the proved topology and quota domains. The eight-original comparison is PROVISIONAL.",
+  "ports": "Actual host variables and named incidences; preserve parallel host choices and literal reversal transport.",
+  "resources": "Leftover labels, leftover differences, physical quotas, and the signed quota displacements of alternating cycles.",
+  "output": "Exact integer pool-count identity, parity and constructive odd extraction, and scoped independent unique fibers.",
+  "exclusion": "Universal adaptive odd-fiber selection remains open. Fixed-core even-positive cancellation cannot exclude ordinary gracefulness. No ordinary supplier expansion is established.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/SOURCES.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D357 algebraic quota fibers and independent odd supplies",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/MATH_REVIEW.md",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/DECISION.md",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/OUTCOME.md",
+    "handoffs/CODEX-20261205-d357-algebraic-quota-nonvanishing.md"
+  ],
+  "supersedes": []
+}
+```

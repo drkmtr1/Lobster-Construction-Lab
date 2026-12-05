@@ -2000,3 +2000,7 @@ Complete MT-03/04/07 requires independently compatible source selection at some 
 ## D356 auxiliary supply and actual compatible renewal
 
 Original-size numerical rainbow auxiliary supply and exact polynomial overlap evaluation are established. Completing MT-03/04/12/13 needs a universally supplied compatible target class with closure and progress, or an exact alternative. The arbitrary-state fixed-horizon rule fails and base-to-base auxiliary exchange does not repair a physical target move. Preserve D335/D309, exact ordinary complement and independent MT-07 or direct routes. [Worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md) · [Proofs](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/PROOFS.md)
+
+## D357 independent compatible core selection
+
+The quota coefficient is exact and admits literal extraction. Coupled MT-03/04 with MT-11 still needs selection of an admissible odd core across the exact ordinary residual or another exact supplier. Independent unique-fiber proofs apply on the stated domains. MT-06/08–10 discharge is route-conditional, and alternate MT-07 and MT-12/13, D335/D309, and MT-14/15 retain their scope. The completed eight-original comparison stays provisional. [Worksheet](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/DECISION.md) · [Proofs](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md)

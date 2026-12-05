@@ -1,0 +1,18 @@
+# D357 single complete-milestone selection worksheet
+
+Director PIVOT from local renewal after D356's independently checked symbolic exit, C02 KEEP. Separate D356 acceptance was live before Development. D357 targets direct algebraic existence on arbitrary named lobster structures by coupling independent core selection to exact nonvanishing. [Intake](INTAKE.md) · [Packet](ISSUED_PACKET.md) · [Prior scope comparison](SOURCES.md)
+
+| Milestone | Complete criterion and current effect |
+|---|---|
+| MT-01/02/05 | Preserve every named original and both palettes. The coefficient counts actual host pools, and witness extraction restores every named sibling and incidence. Existing exact scopes persist. |
+| MT-03/04 | Complete resolution needs an independently selected admissible h with an odd fiber, or another exact positive certificate, for every actual original in the ordinary residual. The conditional algebra, independent caterpillar and star-core suppliers are proved within scope. |
+| MT-06, MT-08–10 | A complete direct selector would subsume registered sections and arbitrary structural and quota magnitude duties on that route. Current scoped families do not discharge these universal duties. Preserve D335/D309. |
+| MT-07, MT-12/13 | A complete direct-selector route bypasses smaller-source induction and incremental renewal. Alternate smaller-source, general renewable and direct ordinary arguments remain independent OR routes. |
+| MT-11 | An independent selector would supply the full initialized compatible core. Constructing a formal polynomial alone does not select a feasible geometry. |
+| MT-14/15 | Universal ordinary existence or a genuine nongraceful original, plus complete independent review, remain open. The exact residual is U outside the union of accepted ordinary supplier domains. |
+
+The selected AND branch uses structural initialization, exact quota coefficient and compatible adaptive core selection. Matrix parity gives a stronger sufficient predicate than integer positivity and can reveal cancellation; residual path/matching methods, signed-price repair, rainbow overlap and structural reconstruction address different interfaces. The second-moment method gives a genuinely independent selector on its stated families. The bounded comparison tests how often parity selects among exact integer-positive fibers across the entire issued placed-core menu. Even positivity can distinguish insufficiency of a placement from an actual failure of parity under all placements. It does not imply ordinary nongracefulness. [Proofs](PROOFS.md)
+
+S07 bridge is an algebraic existence certificate for all actual lobsters without a smaller-source or renewal premise. Remaining gap is an independently selectable compatible h with odd quota coefficient throughout the residual, or an exact ordinary bypass. Exit upon universal resolution, an exact consequential all-core parity obstruction, or the one completed bounded comparison. Preserve D289–D356 and full D353–D355 reassessment history.
+
+Actual exit is the one completed, admitted bounded comparison. Every original has a PROVISIONAL odd positive. Positive cancellation occurred on five originals. This differentiates adaptive selection from use of a single prescribed placement. The independence result advances the stated caterpillar and star-core scopes, and the fixed-core coefficient is an exact consumer. It leaves the all-structure MT-03/04/11 selector, the route-specific MT-06/08–10 consequences and MT-14/15 open. Keep D335/D309, the ordinary residual and the alternate MT-07 and MT-12/13 routes. C02 KEEP is preserved. STOP for independent Director C01/S04 without a selected successor. [Outcomes](OUTCOME.md) · [Independent review](INDEPENDENT_REVIEW.md)
