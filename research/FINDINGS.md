@@ -7099,3 +7099,50 @@ Independent review verifies the guarded integer equality encoding, signed Euclid
 ```
 
 Director acceptance is separate. All numerical outcomes retain PROVISIONAL status. [Acceptance](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/D351_ACCEPTANCE.md)
+
+## D352 parent-square reduction and adaptive rank reconstruction
+
+A rooted parent-square map independently supplies a named same-order caterpillar with an exact signed inverse and complete rank shuffle. Separate mathematical challenge proves that every actual lobster of diameter at least ten fails the whole two-lane menu, including independently graceful originals. One-lane lifting and the ordinary complement remain open. The exact roster is UNVISITED / NOT RELEASED. A roster-isomorphic P4 preparation traversal is quarantined. [Proofs](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/PROOFS.md) · [Obstruction](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/EXTREMES.md) · [Reviewed closeout](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D352-PARENT-SQUARE-RANK-LIFT",
+  "title": "Named parent-square reduction and two-lane rank reconstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D352"
+  ],
+  "aliases": [
+    "grandparent caterpillar",
+    "parent-square caterpillar",
+    "parity rank lift",
+    "maximum-difference lane obstruction"
+  ],
+  "mechanism": "Reconnect actual names to their rooted grandparents, sweep the resulting caterpillar and weave two original depth-parity lanes subject to source block precedence.",
+  "input": "An actual named finite lobster and any ordered distance-two witnessing path.",
+  "topology": "Same-order auxiliary named caterpillar. Original incidence log retained.",
+  "domain": "Universal structural map and exact relative-order interface. Scoped independent L2 suppliers.",
+  "ports": "Original parent edges and original parity lanes, with both sweep directions and both numeric polarities.",
+  "resources": "Literal vertex alphabet and original edge spectrum, exact source blocks and signed differences.",
+  "output": "Exact named source, signed inverse and complete shuffle; reviewed L2 obstruction for all lobsters of diameter at least ten.",
+  "exclusion": "No universal L2, classification of universal L1, ordinary coverage expansion or computational promotion.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/PROOFS.md",
+    "evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/EXTREMES.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D352 parent-square reduction and adaptive rank reconstruction",
+    "evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/MATH_REVIEW.md",
+    "evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/DECISION.md",
+    "handoffs/CODEX-20261204-d352-parent-square-rank-lift.md"
+  ],
+  "supersedes": []
+}
+```

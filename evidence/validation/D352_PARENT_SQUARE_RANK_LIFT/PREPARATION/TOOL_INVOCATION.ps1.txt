@@ -1,0 +1,71 @@
+@'
+import hashlib
+import json
+import pathlib
+import sys
+from collections import Counter
+from itertools import permutations
+home = pathlib.Path.cwd()/"evidence/validation/D352_PARENT_SQUARE_RANK_LIFT"
+sys.path.insert(0,str(home))
+from rank352 import menu_registry, search, verify_menu_registry, witness_valid, witnessing_paths
+def make(names, edges): return {"vertices":list(names),"edges":[list(e) for e in edges]}
+small=[
+ ("single",make("a",[])),
+ ("edge",make("ab",["ab"])),
+ ("P4",make("abcd",["ab","bc","cd"])),
+ ("mixed-center",make("abcde",["ab","bc","bd","de"])),
+]
+count=Counter()
+def meter(k,v):count[k]+=v
+for name,g in small:
+    k=len(g["vertices"]); m=k-1
+    menus=menu_registry(g,meter)
+    assert len(menus)==4*len(witnessing_paths(g,meter))
+    for menu in menus:
+        orig=list(range(k))
+        lbl=dict(zip((v for b in menu["blocks"] for v in b["vertices"]),orig,strict=True))
+        assert sorted(abs(lbl[a]-lbl[b]) for a,b in menu["source_edges"]) == list(range(1,k))
+        for block in menu["blocks"]:
+            lbl2=dict(lbl); vals=[lbl[v] for v in block["vertices"]]
+            lbl2.update(zip(block["vertices"],reversed(vals),strict=True))
+            assert sorted(abs(lbl2[a]-lbl2[b]) for a,b in menu["source_edges"]) == list(range(1,k))
+    if name=="P4":
+        root=next(x for x in menus if x["path"]==list("abcd"))
+        assert root["derived_spine"]==list("dbac")
+        assert {tuple(sorted(e)) for e in root["source_edges"]}=={tuple("ab"),tuple("ac"),tuple("bd")}
+        def graceful(verts,edges):
+            return sorted(abs(verts[a]-verts[b]) for a,b in edges)==[1,2,3]
+        for values in permutations(range(4)):
+            vals=dict(zip(g["vertices"],values))
+            assert not(graceful(vals,g["edges"]) and graceful(vals,root["source_edges"]))
+    for predicate in ("L2","L1","U"):
+        logs=[]
+        answer=search(g,menus,predicate,meter,logs.append)
+        assert answer is not None and witness_valid(g,menus,predicate,answer,meter)
+        invalid=dict(answer,labels=dict(answer["labels"]))
+        invalid["labels"][g["vertices"][0]]=True
+        assert not witness_valid(g,menus,predicate,invalid,meter)
+        assert logs[0]["kind"]=="predicate_begin" and logs[-1]["kind"]=="predicate_terminal"
+    try:
+        verify_menu_registry(g,menus[:-1],meter)
+    except ValueError as e:
+        assert "incomplete" in str(e)
+    else:
+        raise RuntimeError("omission should be rejected")
+    print(name,len(menus))
+p,groups=small[2][1],menu_registry(small[2][1],meter)
+def limit(k,v):
+    if k=="attempts": raise RuntimeError("fixed interrupted")
+try:
+    search(p,groups,"L2",limit,lambda _:None)
+except RuntimeError as e:
+    assert e.search_cursor["candidate"] and e.search_cursor["counts"]["attempts"]==0
+else:
+    raise RuntimeError("cap should propagate")
+for g in (make("a",["aa"]),make("aab",[]),{"vertices":[True],"edges":[]}):
+    try: menu_registry(g,meter)
+    except ValueError: pass
+    else: raise RuntimeError("bad graph accepted")
+print(dict(count))
+print(hashlib.sha256((home/"rank352.py").read_bytes()).hexdigest())
+'@ | python -I -S -B -

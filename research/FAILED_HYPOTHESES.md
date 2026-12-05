@@ -1983,3 +1983,7 @@ Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/val
 ## D350 projection caps and unresolved global coverage
 
 Four first-sector projections reached the generated DAG-node cap. Their exact retained prefixes imply no infeasibility. The fixed S2 allocation with the IPC defect was unsealed and returned one provisional region after qualifying recovery. D350 established no all-placement N failure or ordinary negative. D347's accepted B obstruction and D349's accepted crossing-interface limitations retain their exact scopes. [D350 dispositions](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/OUTCOME.md)
+
+## D352 universal two-lane parent-square lifting
+
+Endpoint-rooted P4 excludes simultaneous gracefulness under the same labels for its two exact edge lists. The adaptive L2 architecture, even after taking all witnessing paths, sweep entries, polarities and within-block orders, fails for every actual lobster of diameter at least ten. The largest difference cannot occur on an actual edge when both lane precedences are retained. The obstruction includes independently graceful paths and leaves L1, ordinary feasibility and other parent-square lift interfaces separate. [Exact proof and scope](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/EXTREMES.md)

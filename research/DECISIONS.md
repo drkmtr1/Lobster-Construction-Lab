@@ -2170,3 +2170,7 @@ The [single selection record](../evidence/validation/D351_COMPACT_INTEGER_FEASIB
 ## D351 separate Director acceptance and D352 intake
 
 Accept the exact symbolic guarded equality encoding, signed Euclidean semantics and height-one bound. Retain all completed Discovery outcomes as provisional and close D351's allowances. D352 is Owner-forwarded after separate live readback, with S04 PIVOT and C02 KEEP revision 9/v41. [Acceptance](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/D351_ACCEPTANCE.md)
+
+## D352 reviewed parent-square closeout
+
+The Director's C02 KEEP and S04 PIVOT are recorded in the [single selection worksheet](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/DECISION.md). Symbolic Development reaches the independently reviewed all-menu obstruction at diameter at least ten. Discovery is UNVISITED / NOT RELEASED and the preparation scope incident is preserved separately. The sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/CLOSEOUT.md)

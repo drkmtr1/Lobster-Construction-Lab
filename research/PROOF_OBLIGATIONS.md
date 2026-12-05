@@ -1980,3 +1980,7 @@ Complete exact threshold projection gives integer-domain existential elimination
 ## D351 guarded integer feasibility and actual global supply
 
 The exact affine equality interface, determinant bound and compact arithmetic witnesses advance the representation side of MT-03/04 with MT-08/09/10. The 21 final sampled N witnesses remain provisional, and their finite exact complements do not determine universal compatible supply. Preserve alternate MT-07/12/13, D335/D309 and the exact ordinary residual. MT-14 stays open and MT-15 separate. [Proofs](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md) · [Decision](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md)
+
+## D352 joint structural reduction and compatible reconstruction
+
+The independently reviewed named parent-square step is universal, and its signed inverse and parity shuffle are exact. Complete MT-03/04/07 needs a universal lift beyond the D352 L2 restriction, which fails for diameter at least ten. No MT-08–10 or ordinary coverage expansion follows. Retain D335/D309, alternate direct existence and MT-12/13 renewable routes. MT-14 and MT-15 remain separate. [Exact decision and effects](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/DECISION.md)
