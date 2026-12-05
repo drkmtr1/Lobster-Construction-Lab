@@ -7620,7 +7620,7 @@ Ordered quotas telescope into independent named prefix layers. Zero-base cells e
   "id": "K-D362-LATENT-LAYERED-QUOTA-SELECTION",
   "title": "Latent split-run quota layers and the three-arm minimum-base obstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D362"
   ],
@@ -7651,6 +7651,7 @@ Ordered quotas telescope into independent named prefix layers. Zero-base cells e
   ],
   "disposition": [
     "research/FINDINGS.md::## D362 latent layered quota selection and minimum-base obstruction",
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/D362_ACCEPTANCE.md",
     "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CLOSEOUT.md"
   ],
