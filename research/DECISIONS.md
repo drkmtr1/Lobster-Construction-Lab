@@ -2178,3 +2178,7 @@ The Director's C02 KEEP and S04 PIVOT are recorded in the [single selection work
 ## Separate D352 Director acceptance and D353 intake
 
 Accept D352 at exact symbolic scope and reject computational use of the quarantined traversal. S04 PIVOT to necessary largest-spectrum geometry, C02 KEEP. D353 alone follows separate live acceptance readback. [Acceptance](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/D352_ACCEPTANCE.md)
+
+## D353 reviewed largest-spectrum closeout
+
+The [single selection record](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/DECISION.md) owns the completed milestone comparison under S04 PIVOT and C02 KEEP. The lossless shell interface, independent partial largest-spectrum supply and exact circular cut theorem received separate mathematical review. The one admitted tranche reached its positive stops with eight provisional R₀/R pairs, and U stayed unvisited on every original. Preserve historical scopes and return to independent Director C01/S04. [Closeout](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/CLOSEOUT.md)

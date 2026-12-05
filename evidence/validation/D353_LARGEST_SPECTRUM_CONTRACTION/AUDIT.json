@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "status": "COMPLETE_RETAINED_READBACK",
+  "scope": "retained records only",
+  "release_sha256": "9bdec783287aea87b5a2fd3cd04903556fc77f81e10210c07c5200e415b0d02d",
+  "registration_sha256": "955afc688b442944a25a2b66a1239918f1d405887826470acbb9361142ce58f1",
+  "checker_git_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "checker_sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+  "scientific_stop": null,
+  "positive_occurrences": 16,
+  "case_audits": [
+    {
+      "original": "case-01",
+      "job": "science-case-01",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "ffe67010fcedff07d1bf8e59a4b31f27ace14bec2cccb301435f4204561cadf6",
+      "result_sha256": "1423526f85812998efc0dcf153b9deb7feff9fea4788700ba77b61df969479ca",
+      "trace_sha256": "7050c2aa1c5a611b3eccf5cb3b18c2e08b6187b334437b5c28da289c24d10a54",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            4
+          ],
+          "labels_sha256": "49b03d43ca837beab808360b4a1366be499e2a5e8787d5902c0501d8df53065f",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            4
+          ],
+          "labels_sha256": "49b03d43ca837beab808360b4a1366be499e2a5e8787d5902c0501d8df53065f",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-02",
+      "job": "science-case-02",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "e6923ad38e5cd6d30e20447964653f04fba37b439146de3e787e7f990d929608",
+      "result_sha256": "27f5034cf90d312d0d5293e2020dd09e3cba543d9427d71f15e7ebed41b3a26b",
+      "trace_sha256": "8b3d0c98f9b446d5c1f18f87e92d00e65f78020b35ed3aa631f393217cbc9e54",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "A",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            1
+          ],
+          "labels_sha256": "ebcca3901266c3f0377e7ce1124c4dbd056952cbb71630ae03e6bb22a2ec4061",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "A",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            1
+          ],
+          "labels_sha256": "ebcca3901266c3f0377e7ce1124c4dbd056952cbb71630ae03e6bb22a2ec4061",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-03",
+      "job": "science-case-03",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "e79fb098ba21d946d1baba983b07ca4ec94c80a1831bf1faddfcfad94ecee2df",
+      "result_sha256": "1a155dda46620ffc8ebfbc240f2e17926c49e9ef319a2ccf570d1a86b1e1c6e3",
+      "trace_sha256": "077936912c18ee85ff601e3eee44984eef234dd5f780032dda89d563b820afb0",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            2
+          ],
+          "labels_sha256": "5ba5cefff6a49652ce6010ed53c63df5521b2f26d22867637ed207ba5c63aa42",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            2
+          ],
+          "labels_sha256": "5ba5cefff6a49652ce6010ed53c63df5521b2f26d22867637ed207ba5c63aa42",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-04",
+      "job": "science-case-04",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "a32b56bb1cd83e20599d1550fb0d423fa2ebe52184d31609aac4fcd88f912609",
+      "result_sha256": "d2b249fde41ee5d67c00f89579db55a5d2102666e43cb6b2ed11a74845d7c795",
+      "trace_sha256": "e5f9e9aac45f669c5721ce270550c0b3028a169965741bc771824da27d98c45b",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 1,
+          "valid_cuts": [
+            1
+          ],
+          "labels_sha256": "5b555fec935b3cc055ec35db1a2e0cd6bbb6d216da91a1126328ae29be947ffb",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 1,
+          "valid_cuts": [
+            1
+          ],
+          "labels_sha256": "5b555fec935b3cc055ec35db1a2e0cd6bbb6d216da91a1126328ae29be947ffb",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-05",
+      "job": "science-case-05",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "be2f88a34baef4f7b82ef3dea03f05320ef635635ea537e1d37a52cddcf74e89",
+      "result_sha256": "af332d51a1c7946cdcc2c05eed10fad22c7a9314c0462ef3c5419b7e48c1cf6e",
+      "trace_sha256": "57434d087ec5aa79fdfc58ead2c16538364d3ca692368d554b640e6f815b0f22",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "A",
+          "chosen_cut": 1,
+          "valid_cuts": [
+            1,
+            6
+          ],
+          "labels_sha256": "356815b403ed409f4895bb25b8bea54965b9116cbb8bc4be5a6fdd895f8c1d78",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "A",
+          "chosen_cut": 1,
+          "valid_cuts": [
+            1,
+            6
+          ],
+          "labels_sha256": "356815b403ed409f4895bb25b8bea54965b9116cbb8bc4be5a6fdd895f8c1d78",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-06",
+      "job": "science-case-06",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "57ee96dd959075719d7a531219dc0f5ecea480fbde2d07de5ed03de58e9e2d64",
+      "result_sha256": "46e0e1670e49825313f915c8f4d6f66156e4874d3b67c87e0f78d34ba81f4024",
+      "trace_sha256": "f75275dd30fcb889c13578bcb364b75da3cbc8104fc536723cee61dc5566ef3f",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0
+          ],
+          "labels_sha256": "92fc4958cdb4318b37b0abb49a1d57f57cc29cc2b7510362e912b8512bb0b4c8",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0
+          ],
+          "labels_sha256": "92fc4958cdb4318b37b0abb49a1d57f57cc29cc2b7510362e912b8512bb0b4c8",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-07",
+      "job": "science-case-07",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "6b0f8480f5bb8ca6fd2ee237b51d3c4925e040ab31d6a316e2987258fbc26bd1",
+      "result_sha256": "f18ab0c95c44d92859cbeda430c43fe65465341785650d7563acf10ee3cc6d1a",
+      "trace_sha256": "b8d969ca6d0d22d8380ebfce0e0d4002183d63789fe1f017921bf7b9754851f0",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "A",
+          "chosen_cut": 1,
+          "valid_cuts": [
+            1
+          ],
+          "labels_sha256": "eb965ee16b734752b71bda8a183ddf7075654c3f6998ef0237064bb4e1d92b07",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "A",
+          "chosen_cut": 1,
+          "valid_cuts": [
+            1
+          ],
+          "labels_sha256": "eb965ee16b734752b71bda8a183ddf7075654c3f6998ef0237064bb4e1d92b07",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    },
+    {
+      "original": "case-08",
+      "job": "science-case-08",
+      "audit_disposition": "SEALED_READBACK",
+      "native_termination": null,
+      "recorded_status": "PROVISIONAL",
+      "predicate_status": {
+        "R0": "POSITIVE",
+        "R": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "receipt_sha256": "61536613e67a1286bcd9c5df1a5e2be3e65af505a7bbf8f318e0f3dc11dbc506",
+      "result_sha256": "b683c69209b86afeab0d69c25c9643d20e98aa0afaf084c064979e0edeb0ded5",
+      "trace_sha256": "c63e65228716a602e6ec4fe1de630b8661651bf47ce2f46fa6c39f9595ee3434",
+      "positive_records": [
+        {
+          "level": "R",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            6
+          ],
+          "labels_sha256": "351ffedd504e31602b1bedddf5a5d1c10c33530cee8139d581a3517b5aa2590d",
+          "trace_line": 4
+        },
+        {
+          "level": "R0",
+          "shell_id": 1,
+          "pattern": "B",
+          "chosen_cut": 0,
+          "valid_cuts": [
+            0,
+            6
+          ],
+          "labels_sha256": "351ffedd504e31602b1bedddf5a5d1c10c33530cee8139d581a3517b5aa2590d",
+          "trace_line": 5
+        }
+      ],
+      "quotient_closes": {
+        "POSITIVE_STOP": 1
+      },
+      "open_stage": null,
+      "open_shell_id": null,
+      "unfinished_tail_bytes": 0
+    }
+  ],
+  "work": {
+    "trace_bytes": 40568,
+    "original_differences": 160,
+    "reversal_differences": 160,
+    "retained_rotation_differences": 996,
+    "trace_lines": 56
+  },
+  "audit_process_cpu_seconds": 0.109375,
+  "audit_elapsed_seconds": 0.10614740000164602
+}

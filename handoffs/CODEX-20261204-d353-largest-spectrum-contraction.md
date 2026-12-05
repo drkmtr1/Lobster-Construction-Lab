@@ -1,0 +1,7 @@
+# D353 Director handoff
+
+D353 developed exact named largest-spectrum contraction and circular reconstruction. Every actual tree in scope can independently allocate its three largest weights without conflicting with its remaining rank interval. Universal compatible lower-spectrum supply remains open. Caterpillar and once-subdivided-star extreme-root restorations are explicit, and the fixed-shell obstructions distinguish compatible classes from a compatible global cut. [Proofs](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/PROOFS.md) · [Exact limits](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/LIMITS.md)
+
+The one admitted comparison retained eight PROVISIONAL R₀ and eight PROVISIONAL R positives, using eight shared original witnesses. U remained UNVISITED for every case. No case capped, and qualifying reruns were zero. The support-only case 08 transcription correction and its predecessor are retained. The independent audit verified every original and reversal occurrence. [Reviewed closeout](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/CLOSEOUT.md) · [Admission](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/ADMISSION.md) · [Manifest](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/MANIFEST.json)
+
+The verified parent is D352's separately published acceptance `f9d6b9ec286a65bad116b7076b3a36c89869f6b6`. One canonical writer. Resolve the checkpoint containing this handoff from its commit and read it directly from LCL main. **Sole next action: independent Director C01/S04 review of D353.**

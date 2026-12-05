@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "fixtures": {
+    "singleton": {
+      "operation": "tiny_search",
+      "graph": {
+        "vertices": [
+          "s"
+        ],
+        "edges": []
+      },
+      "expected": "PROVISIONAL_POSITIVE"
+    },
+    "edge": {
+      "operation": "tiny_search",
+      "graph": {
+        "vertices": [
+          "a",
+          "b"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ]
+        ]
+      },
+      "expected": "PROVISIONAL_POSITIVE"
+    },
+    "three": {
+      "operation": "tiny_search",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "expected": "PROVISIONAL_POSITIVE"
+    },
+    "shell-maps": {
+      "operation": "hand",
+      "expected": "PASS"
+    },
+    "wrong-witness": {
+      "operation": "hand",
+      "expected": "PASS"
+    },
+    "scope": {
+      "operation": "adverse_rejection",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "adverse_rejection",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "ipc_control",
+      "expected": "PASS"
+    },
+    "node-cap": {
+      "operation": "counter_stop",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "periodic_stop",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "periodic_stop",
+      "expected": "INCOMPLETE"
+    },
+    "memory": {
+      "operation": "memory_stop",
+      "expected": "PASS"
+    }
+  },
+  "hand": {
+    "A": {
+      "vertices": [
+        "p",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "edges": [
+        [
+          "p",
+          "a"
+        ],
+        [
+          "p",
+          "b"
+        ],
+        [
+          "p",
+          "c"
+        ],
+        [
+          "p",
+          "d"
+        ],
+        [
+          "p",
+          "e"
+        ]
+      ],
+      "labels": {
+        "p": 0,
+        "a": 5,
+        "b": 4,
+        "c": 3,
+        "d": 2,
+        "e": 1
+      },
+      "shell": [
+        [
+          "p",
+          "a"
+        ],
+        [
+          "p",
+          "b"
+        ],
+        [
+          "p",
+          "c"
+        ]
+      ],
+      "ranks": {
+        "d": 2,
+        "e": 1
+      },
+      "cuts": [
+        0,
+        1
+      ]
+    },
+    "B": {
+      "vertices": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "e",
+          "f"
+        ]
+      ],
+      "labels": {
+        "a": 5,
+        "b": 0,
+        "c": 4,
+        "d": 1,
+        "e": 3,
+        "f": 2
+      },
+      "shell": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "ranks": {
+        "e": 2,
+        "f": 1
+      },
+      "cuts": [
+        0,
+        2
+      ]
+    },
+    "C": {
+      "vertices": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "e",
+          "f"
+        ]
+      ],
+      "labels": {
+        "a": 4,
+        "b": 0,
+        "c": 5,
+        "d": 2,
+        "e": 1,
+        "f": 3
+      },
+      "shell": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "ranks": {
+        "e": 1,
+        "f": 2
+      },
+      "cuts": [
+        1,
+        2
+      ]
+    }
+  }
+}

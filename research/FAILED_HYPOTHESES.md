@@ -1987,3 +1987,7 @@ Four first-sector projections reached the generated DAG-node cap. Their exact re
 ## D352 universal two-lane parent-square lifting
 
 Endpoint-rooted P4 excludes simultaneous gracefulness under the same labels for its two exact edge lists. The adaptive L2 architecture, even after taking all witnessing paths, sweep entries, polarities and within-block orders, fails for every actual lobster of diameter at least ten. The largest difference cannot occur on an actual edge when both lane precedences are retained. The obstruction includes independently graceful paths and leaves L1, ordinary feasibility and other parent-square lift interfaces separate. [Exact proof and scope](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/EXTREMES.md)
+
+## D353 fixed shell circular compatibility
+
+Exact original restoration and correct complementary-class counts can still leave every global cut impossible for the actual fixed shell and fixed ranks. This holds on the stated infinite independently graceful family. The separate two-port B log shows R versus R₀ at one fixed physical log. The sharpened diameter bound is sharp for the declared oriented-prefix architecture. Alternate adaptive shells and the ordinary residual remain open. [Exact limitations](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/LIMITS.md)

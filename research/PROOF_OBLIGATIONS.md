@@ -1984,3 +1984,7 @@ The exact affine equality interface, determinant bound and compact arithmetic wi
 ## D352 joint structural reduction and compatible reconstruction
 
 The independently reviewed named parent-square step is universal, and its signed inverse and parity shuffle are exact. Complete MT-03/04/07 needs a universal lift beyond the D352 L2 restriction, which fails for diameter at least ten. No MT-08–10 or ordinary coverage expansion follows. Retain D335/D309, alternate direct existence and MT-12/13 renewable routes. MT-14 and MT-15 remain separate. [Exact decision and effects](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/DECISION.md)
+
+## D353 exact shell contraction and unsupplied lower spectrum
+
+The named top-three reduction is lossless, and every actual tree in scope independently supplies the three largest differences within its exact label inventory. Complete MT-03/04/07 still requires an independently compatible smaller source and complete restoration across the ordinary residual, or an alternate exact existence route. The finite eight-case positive comparison remains provisional. Preserve D335/D309 and alternate direct and renewable routes. [Decision](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/DECISION.md)

@@ -1,0 +1,9 @@
+# D353 reviewed closeout
+
+D353 proves a lossless named top-three contraction for ordinary gracefulness, exact residual boundary formulas, a complete linear-size circular-cut test at fixed ranks, and independent partial largest-three supply for every tree in scope. The sharper diameter threshold is exact as a uniform guarantee for the declared oriented prefix. Caterpillars and the stated once-subdivided stars have independent R₀ suppliers. Fixed-shell ranks can balance every circular class and still fail all cuts. On a separate fixed physical log, R is possible and R₀ is impossible. The general adaptive R selector and the ordinary residual remain open. [Primary proofs](PROOFS.md) · [Exact limits](LIMITS.md) · [Separate mathematical review](MATH_REVIEW.md)
+
+The one admitted Discovery tranche ran eight actual jobs. Every named original yielded the same witness for PROVISIONAL R₀ and R, and every unrestricted comparator remained UNVISITED. No resource cap, numerical promotion or qualifying rerun occurred. Independent readback verified both named original and reversed certificates. The original case 08 transcription was recovered during structural support, before labels, and its exact original bytes and reviewed correction remain available. [Outcomes](OUTCOME.md) · [Independent evidence review](INDEPENDENT_REVIEW.md) · [Recovery](RECOVERY.md) · [Admission](ADMISSION.md) · [Manifest](MANIFEST.json)
+
+D352 acceptance was separately published at `f9d6b9ec286a65bad116b7076b3a36c89869f6b6` and read back before D353 Development. Historical scopes and the D342–D352 S04 portfolio continue to apply. D353's exact ordinary residual remains open, and D335/D309 and alternate direct and renewable theories retain their scopes. [Separate acceptance](D352_ACCEPTANCE.md) · [Single decision](DECISION.md)
+
+**Sole next action: independent Director C01/S04 review of D353.**

@@ -1,0 +1,29 @@
+# Independent selectors and fixed-shell limitations
+
+## Prefix threshold and universal entry
+
+The sharper bound for the specified oriented diameter prefix is sharp for k≥3. Write M′=⌊(k−1)/2⌋≥1. Take an actual path of length D=k+M′−1 and add L≥1 leaves at its second name s₁. Its diameter is still D. The prescribed alternating-extreme k-prefix gives s₁ upper offset M′. The q=L+M′−1 outside labels provide only q−M′=L−1 admissible ranks for the L new leaves. This violates interval Hall. It excludes that oriented prefix, while the reversed orientation or another shell remain separate.
+
+Taking k=3 proves an independent partial largest-three assignment for every tree with at least five edges. If Diameter is at least four, use the sharpened path theorem. Diameter at most three is a star or double star, which independently supplies a full labeling. For a double star put one center at 0, its opposite center at its number of own pendants plus one, those pendants at the successive low labels and the remaining pendants at the high labels in order. The remaining differences of the universal partial assignment are at most m−3 and may repeat.
+
+## A second independent R0 supply
+
+Take a once-subdivided star with k≥3 actual arms, hub u, and no extra direct leaves. Choose two actual arms and the B shell terminal₁–center₁–u–center₂. Assign its four names m,0,m−1,1. The quotient has k−2=r subdivided arms and one direct leaf terminal₂. Independently label the quotient root 0, the centers 2i, their terminals 2(r−i)+1 for i=1,…,r, and the direct leaf 2r+1=q. Connectors realize 2,…,2r in steps of two. The terminal differences |4i−2r−1| exhaust the odd weights below q, as in the independently reviewed uniform quota proof. The direct leaf realizes q.
+
+With N=2r+2, the B boundary at the actual hub m−1 replaces the even connector weights 2i by N−2i, a permutation of their exact set. The other boundary at shell label 1 leaves the direct difference q. All internal differences are preserved. Thus t=0 supplies R0 on this family, already within an ordinary supplier domain. [Prior odd-block proof](../D352_PARENT_SQUARE_RANK_LIFT/PROOFS.md)
+
+## Correct complementary counts can still forbid every cut
+
+Fix any N≥7, q=N−1, m=N+2. Use named quotient vertices r,x₁,…,x₍N−1₎ with their ranks indicated. Include the edges (0,1),(1,2),(0,3),(2,N−1),(2,4),(0,N−2) and (1,w+1) for 4≤w≤N−4, interpreting each pair as actual quotient names. The names not on 0–1–2 are leaves as prescribed, so this is a tree with all q edges. Expand r by a named B shell m–0–(m−1)–1. The outside x₁ attaches to shell m−1. The outside x₃ and x₍N−2₎ attach to shell 1. Outside edges remain the same. The actual original is a lobster. A witnessing path passes from shell m through 0 and m−1 to x₁,x₂,x₍N−1₎. The shell endpoint 1 is one step off it, its neighbor leaves two steps, and other nonpath leaves lie one step off.
+
+Restore outside labels rank plus one. The weights corresponding to the first six listed quotient edges are N−1,1,3,N−3,2,N−2. The rest give 4,…,N−4. These exhaust [1,q], including empty tails at N=7. The shell gives the top three. There is a full named original labeling and the circular edge classes balance since the only corrected boundary replaces old weight 1 by N−1 in the same class.
+
+Yet the two class-one edges, old (0,1) and (1,2), can have opposite bits only at cut 1 or 2. For class {3,N−3} the edges (0,3) and (2,N−1) already have complementary differences, so their crossing bits must coincide. The former crosses each of cuts 1 and 2, the latter neither. Thus there is no valid cut of these otherwise compatible ranks. This proves a fixed-shell-and-ranks obstruction for arbitrarily large already graceful originals. It refutes exactly the implication from full restoration plus class counts to the existence of a global cut for those ranks.
+
+There is also a fixed physical B log for which R works but R0 fails for every rank assignment. Use N=5, the actual shell 7–0–6–1, and one side branch at upper safe port 6 of length three and one at lower safe port 1 of length one. In the quotient use path order lower-leaf,r,first-upper,second-upper,third-upper. Since N is odd, changing just one literal difference from d to N−d cannot preserve the inventory. At cut zero exactly the upper root incidence needs this change to agree with the restored spectrum. At cut one every quotient root edge flips, and exactly the lower incidence then disagrees. Thus R0 is impossible for the fixed log. R holds by ranks (4,0,2,3,1). At cut three the quotient differences are (1,2,4,3); after B restoration the original lower differences are (4,3,1,2). This compares the two source restrictions on a physical log. Other shell logs of the same original remain outside the exclusion.
+
+## Necessary parity and class screens
+
+When m is even, N is even and the cut flip d↦N−d preserves weight parity. Thus in an R reconstruction the transition from quotient to original residual spectrum must toggle an even number of parities. In A only exterior incidences at shell m−1 toggle, so its actual degree must be odd. In B only shell 0 and m exterior incidences toggle, so their degrees must have odd sum (their shell degrees sum to three). These are necessary filters for that shell assignment. In particular A fails on the once-subdivided star, while the independent B supply above works on every such star. For either A or B, one can also track actual changes between classes indexed by min(d,N−d). Once the lifted lower spectrum is exactly [1,q], class balance in the quotient is equivalent to zero net flow across every ordered class-bin boundary. Global cut constraints still have to agree.
+
+The general compatible R selector across arbitrary original lobsters remains the unresolved mathematical question. [Decision](DECISION.md)

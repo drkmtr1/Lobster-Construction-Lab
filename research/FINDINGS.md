@@ -7148,3 +7148,51 @@ A rooted parent-square map independently supplies a named same-order caterpillar
 ```
 
 Separate Director acceptance binds the exact symbolic scope and rejects the quarantined preparation outputs as scientific evidence. [Acceptance](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/D352_ACCEPTANCE.md)
+
+## D353 largest-spectrum contraction and circular-source reconstruction
+
+The mandatory named top-three shell gives a lossless original-size reconstruction test and a smaller actual lobster quotient. Exact interval capacity independently supplies the largest three weights. Cut events characterize every valid circular source orientation at fixed ranks. Caterpillars and the stated subdivided stars supply independent R₀. The eight admitted controls yielded provisional R and R₀ positives with U unvisited. General compatible lower supply and the exact ordinary complement remain open. [Proofs](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/PROOFS.md) · [Limits](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/LIMITS.md) · [Reviewed closeout](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D353-LARGEST-SPECTRUM-CONTRACTION",
+  "title": "Named largest-spectrum contraction and circular-cut reconstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D353"
+  ],
+  "aliases": [
+    "top three edge weights",
+    "largest-spectrum alpha shell",
+    "circular-cut selector",
+    "extreme quotient root"
+  ],
+  "mechanism": "Contract the mandatory actual top-three subtree. Restore increasing ranks by exact shell boundary maps and test a common circular cut by edge-class XORs.",
+  "input": "An actual named tree with a chosen top-three shell and a candidate smaller-quotient rank bijection, or a supplied alpha shell for partial supply.",
+  "topology": "Named connected three-edge contraction preserves lobster structure and actual inverse attachment hosts.",
+  "domain": "Exact unrestricted shell reduction, conditional circular source, independent partial top-three supply and scoped exact R0 suppliers.",
+  "ports": "Both normalized root extremes and every global cut, actual shell boundary endpoints, actual rank-one C correction.",
+  "resources": "Complete original and quotient vertex inventories, all original edges, protected upper alphabet, complementary classes and cut events.",
+  "output": "Lossless original reconstruction test and all admissible quotient cuts at fixed ranks. All eight registered endpoints provisional.",
+  "exclusion": "General compatible R supply and ordinary coverage remain open. No promotion of the finite comparison.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/PROOFS.md",
+    "evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/LIMITS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D353 largest-spectrum contraction and circular-source reconstruction",
+    "evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/MATH_REVIEW.md",
+    "evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/SOURCES.md",
+    "evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/DECISION.md",
+    "handoffs/CODEX-20261204-d353-largest-spectrum-contraction.md"
+  ],
+  "supersedes": []
+}
+```
