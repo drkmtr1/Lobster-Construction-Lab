@@ -1,10 +1,11 @@
-# Complete research packet — revision 10 procedure — task/campaign ID
+# Complete research packet — revision 11 procedure — task/campaign ID
 
 This is a template, not authority. Fill every applicable field with actual values or justified N/A. Include all task-specific details in the Director's same-response copy-ready prompt. The [baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](../docs/RESEARCH_EXECUTION.md) are incorporated by verified version/source; an issued earlier packet uses its own frozen policy. A reference never replaces missing derivations, premises, limits or actual approval.
 
 ## Reconciliation and authority FIRST
 - Verified current checkpoint and four-source gate; last accepted science, pending dispositions, required acceptance publication/readback; one STATE action; current writer; Owner authority and explicit deviations.
 - Single decision-record locator and current primary milestone closure objective identifier; closure-critical obligation or bounded Discovery uncertainty, hypothesized connection, and exact anticipated effects. Include MT obligations, accepted domains and complement, alternatives and S07 bridge, gap and exit. Link the theorem and dependency map in the single worksheet.
+- Link the worksheet's Cycle and bottleneck field. Identify the authorized stage and give its task-specific Discovery discriminator and information-based exit, concrete synthesis/proof obligation, exact resolution or bypass, or blocker and remedy as applicable. Keep the stage evidence and leverage rationale in the worksheet.
 
 ## Source binding and single-record ownership
 
@@ -13,6 +14,7 @@ For a new draft, use `python tools/lcl_workflow.py --out <vacant-file> packet-ne
 ## Exact scientific question and mathematics
 - Mode(s), exact named original domain or bounded Discovery uncertainty/envelope, restrictions and changed assumptions; all actual available premises, derivations, formulas, interfaces and counterexamples. Identify independently supplied operands, reconstruction/termination where applicable. Explicitly state what is NOT claimed.
 - Permitted method/environment/runtime identities, seed or nondeterminism, original freeze, controls, separate mathematical and implementation reviews, independent checking/audit route; qualifications reused with evidence and applicability; affected changes to requalify. Discovery deferrals and promotion boundary.
+- For bounded computational Discovery, specify discriminating originals or representations within the actual envelope, matched controls as appropriate, the exact original-bound artifacts to retain, and what would justify the issued information exit. Bind D.1 admission and finite resource authority.
 
 ## Execution authorization and quantitative account
 - Exact per-attempt, branch, stage and aggregate science caps covering applicable workers, cases, order, nodes/states, CPU/wall, memory, I/O/storage/output and accelerator time/device memory. Explain N/A. Record justified allocation size, planned checkpoints, actual enforced limits, account owner, conservative failed/uncertain release charges and evidence headroom.
@@ -36,3 +38,4 @@ Link the prior immutable qualification record/evidence; state exact source/runti
 
 ## Deliverables and STOP
 - Exact evidence/primary proof paths, raw records, tests, reviewer outputs, actual dispositions (provisional vs accepted only by Director), account, qualification/admission records, historical preservation, updated affected ledgers/STATE/roadmap and verified navigation/publication. Supply the observed effects and remaining dependencies to the existing worksheet for Director C01; only an accepted disposition updates closure. At S04 the Director decides RETAIN, CLOSE or SUPERSEDE. One integrator. No science outside the registered scope; no automatic successor. At terminal handoff preserve actual evidence and STOP for Director C01/S04. If blocked, report exact scope and preserve partial closeout.
+- Give the retained artifact locators, contrasts, observed domain and limitations, candidate mechanism or alternative explanation, possible generalization and exact proof duties for C01's existing actual-effect field. Include any unresolved broader bottleneck after a restricted exit.

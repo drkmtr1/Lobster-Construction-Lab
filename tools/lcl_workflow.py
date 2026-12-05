@@ -53,6 +53,8 @@ TEMPLATE = "handoffs/templates/packet_fields.json"
 BASELINE = "docs/LCL_DIRECTOR_POLICY_BASELINE.md"
 RECOVERY_BASELINE = "# LCL — Director policy baseline, revision 9"
 CLOSURE_BASELINE = "# LCL — Director policy baseline, revision 10"
+CYCLE_BASELINE = "# LCL — Director policy baseline, revision 11"
+CYCLE_RELEASE_STATUS = "**Status: OWNER-AUTHORIZED TRACK B AMENDMENT, P04 PASSED.**"
 SCHEMA_2_SOURCES = SOURCES + (
     "docs/CONTEXT_PROTOCOL.md", "docs/OPERATIONS.md", "docs/KNOWLEDGE_PROTOCOL.md",
     "docs/REPOSITORY_CONTINUITY.md", "docs/QUALIFICATION_REGISTER.md",
@@ -145,9 +147,11 @@ def committed_template(root, commit):
     if schema == 2:
         lines = blob(root, commit, BASELINE).decode("utf-8").splitlines()
         header = lines[0] if lines else ""
-        if header not in {RECOVERY_BASELINE, CLOSURE_BASELINE}:
-            raise InvalidRecord("schema 2 requires a released revision 9 or 10 baseline at its checkpoint")
-        if ("closure_connection" in packet) != (header == CLOSURE_BASELINE):
+        if header not in {RECOVERY_BASELINE, CLOSURE_BASELINE, CYCLE_BASELINE}:
+            raise InvalidRecord("schema 2 requires a released revision 9, 10 or 11 baseline at its checkpoint")
+        if header == CYCLE_BASELINE and (len(lines) < 3 or not lines[2].startswith(CYCLE_RELEASE_STATUS)):
+            raise InvalidRecord("revision 11 requires a released baseline at its checkpoint")
+        if ("closure_connection" in packet) != (header in {CLOSURE_BASELINE, CYCLE_BASELINE}):
             raise InvalidRecord("packet template does not match the baseline revision at its checkpoint")
     return packet
 

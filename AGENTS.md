@@ -1,4 +1,4 @@
-# Lobster Construction Lab — execution-agent entry point — revision 8
+# Lobster Construction Lab — execution-agent entry point — revision 9
 
 ## Intake and authority
 
@@ -10,9 +10,9 @@ Use [administrative workflow](docs/OPERATIONS.md#administrative-workflow) for so
 
 ## Execution responsibilities
 
-Apply S02's permanent nonexclusive Advanced Mathematical Methods Portfolio; develop and challenge credible methods within the authorized packet, and bring new strategic choices to the Director. Follow H01 and existing admission, qualification, resource and authority gates.
+Apply S02's permanent nonexclusive Advanced Mathematical Methods Portfolio; develop and challenge credible methods within the authorized packet, and bring new strategic choices to the Director. Follow [baseline H01](docs/LCL_DIRECTOR_POLICY_BASELINE.md#d-hybrid-methodology-reliability-and-recovery) and existing admission, qualification, resource and authority gates.
 
-For a newly issued revision 10 packet, use its [single selection record](docs/RESEARCH_SELECTION.md#3-single-decision-record) and STATE objective locator. Check that the packet identifies the closure-critical obligation or bounded uncertainty, its hypothesized connection and anticipated effects, and its S07 bridge, gap and exit. Report exact evidence and actual candidate effects at closeout. Director C01 governs accepted effects and the closure map. Tactical method changes within authority preserve the strategic objective unless the Director acts at S04. Never rebind or reclassify an earlier issued packet under this workflow.
+For a newly issued revision 11 packet, use its [single selection record](docs/RESEARCH_SELECTION.md#3-single-decision-record) and STATE objective locator. Check the selected H01 cycle stage, closure-critical obligation or bounded uncertainty, hypothesized connection, anticipated effects and S07 bridge, gap and exit. Execute only the authorized selected stages. Retain exact original-bound artifacts and contrasts, and report their observed scope, candidate mechanism, limitations, prospective generalization and proof duties through the [existing closeout](docs/RESEARCH_EXECUTION.md#7-closeout). Director C01 governs accepted effects and the closure map. Tactical method changes within authority preserve the strategic objective unless the Director acts at S04. Never rebind or reclassify an earlier issued packet under this workflow.
 
 The Director selects strategy and issues scientific acceptance. Researchers derive and challenge actual mathematics; implementers build bounded methods; genuinely separate reviewers inspect proofs/code/evidence and mathematical/implementation readiness. Use actual available agents; no assumed background execution, cross-session memory, model setting or external API. Assign explicit scopes, source/config identities, isolated outputs and one integrator for shared state/Git. Sequential roles must not misrepresent self-review as independent. Only actual satisfied, delegated and preauthorized stage predicates allow continuation; S04/new strategy returns to the Director. Honor STOP and all limits.
 

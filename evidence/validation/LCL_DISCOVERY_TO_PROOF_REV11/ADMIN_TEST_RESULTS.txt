@@ -1,0 +1,69 @@
+python -B -m unittest discover -s tests -p test_lcl_workflow.py -v
+Exit: 0
+test_cli_utf8_and_missing_source_fail_closed (test_lcl_workflow.TestWorkflow.test_cli_utf8_and_missing_source_fail_closed) ... ok
+test_draft_generation_uses_actual_headings_and_cannot_pass_lint (test_lcl_workflow.TestWorkflow.test_draft_generation_uses_actual_headings_and_cannot_pass_lint) ... ok
+test_handoff_preserves_explicit_provisional_and_rejects_changed_source (test_lcl_workflow.TestWorkflow.test_handoff_preserves_explicit_provisional_and_rejects_changed_source) ... ok
+test_independent_review_wall_deadline_and_attempt_identity_findings (test_lcl_workflow.TestWorkflow.test_independent_review_wall_deadline_and_attempt_identity_findings) ... ok
+test_ledger_identity_manifest_path_and_exclusive_output (test_lcl_workflow.TestWorkflow.test_ledger_identity_manifest_path_and_exclusive_output) ... ok
+test_missing_fields_boolean_limits_and_reserves_fail_closed (test_lcl_workflow.TestWorkflow.test_missing_fields_boolean_limits_and_reserves_fail_closed) ... ok
+test_no_reset_duplicate_or_extra_uncertain_rerun (test_lcl_workflow.TestWorkflow.test_no_reset_duplicate_or_extra_uncertain_rerun) ... ok
+test_per_attempt_caps_cannot_be_reset_by_splitting_charge_events (test_lcl_workflow.TestWorkflow.test_per_attempt_caps_cannot_be_reset_by_splitting_charge_events) ... ok
+test_protected_checkout_bytes_in_lf_and_crlf_repositories (test_lcl_workflow.TestWorkflow.test_protected_checkout_bytes_in_lf_and_crlf_repositories) ... ok
+test_shared_accounting_uses_sum_peak_and_one_elapsed_clock (test_lcl_workflow.TestWorkflow.test_shared_accounting_uses_sum_peak_and_one_elapsed_clock) ... ok
+test_stale_current_source_blocked_but_frozen_history_preserved (test_lcl_workflow.TestWorkflow.test_stale_current_source_blocked_but_frozen_history_preserved) ... ok
+test_status_and_exact_bundle_preserve_hold_and_committed_sources (test_lcl_workflow.TestWorkflow.test_status_and_exact_bundle_preserve_hold_and_committed_sources) ... ok
+test_unknown_actuals_are_never_zero_or_available_allowance (test_lcl_workflow.TestWorkflow.test_unknown_actuals_are_never_zero_or_available_allowance) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 30.889s
+
+OK
+
+python -B -m unittest discover -s tests -p test_recovery_accounting.py -v
+Exit: 0
+test_archived_v17_and_v8_exact_distinct_contracts (test_recovery_accounting.RecoveryTests.test_archived_v17_and_v8_exact_distinct_contracts) ... ok
+test_checkpoint_and_first_certification_distinct (test_recovery_accounting.RecoveryTests.test_checkpoint_and_first_certification_distinct) ... ok
+test_exact_question_no_rebind_and_reduced_authority (test_recovery_accounting.RecoveryTests.test_exact_question_no_rebind_and_reduced_authority) ... ok
+test_fourth_rerun_rejected_across_stage_and_session (test_recovery_accounting.RecoveryTests.test_fourth_rerun_rejected_across_stage_and_session) ... ok
+test_no_session_reset_or_stale_prefix (test_recovery_accounting.RecoveryTests.test_no_session_reset_or_stale_prefix) ... ok
+test_repair_can_close_without_admission_and_cannot_relaunch (test_recovery_accounting.RecoveryTests.test_repair_can_close_without_admission_and_cannot_relaunch) ... ok
+test_revision_10_draft_and_cross_version_template_are_rejected (test_recovery_accounting.RecoveryTests.test_revision_10_draft_and_cross_version_template_are_rejected) ... ok
+test_revision_10_packet_linkage_keeps_the_revision_9_contract (test_recovery_accounting.RecoveryTests.test_revision_10_packet_linkage_keeps_the_revision_9_contract) ... ok
+test_revision_11_binding_preserves_schema_and_historical_revision_10 (test_recovery_accounting.RecoveryTests.test_revision_11_binding_preserves_schema_and_historical_revision_10) ... ok
+test_same_admission_and_stale_review_or_missing_evidence_fail (test_recovery_accounting.RecoveryTests.test_same_admission_and_stale_review_or_missing_evidence_fail) ... ok
+test_schema_two_checkout_byte_identity_on_windows_and_lf (test_recovery_accounting.RecoveryTests.test_schema_two_checkout_byte_identity_on_windows_and_lf) ... ok
+test_science_simultaneous_peak_and_cumulative_caps (test_recovery_accounting.RecoveryTests.test_science_simultaneous_peak_and_cumulative_caps) ... ok
+test_separate_support_and_three_slots_across_sessions (test_recovery_accounting.RecoveryTests.test_separate_support_and_three_slots_across_sessions) ... ok
+test_stale_evidence_affected_tool_source_and_schema (test_recovery_accounting.RecoveryTests.test_stale_evidence_affected_tool_source_and_schema) ... ok
+test_support_and_physical_caps_apply (test_recovery_accounting.RecoveryTests.test_support_and_physical_caps_apply) ... ok
+test_support_ledger_can_grow_past_legacy_format_limit (test_recovery_accounting.RecoveryTests.test_support_ledger_can_grow_past_legacy_format_limit) ... ok
+test_valid_negative_and_real_cap_are_not_invalidations (test_recovery_accounting.RecoveryTests.test_valid_negative_and_real_cap_are_not_invalidations) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 73.824s
+
+OK
+
+python -B -m unittest discover -s tests -p test_governance_metadata.py -v
+Exit: 0
+test_blank (test_governance_metadata.TestMetadata.test_blank) ... ok
+test_bool_schema (test_governance_metadata.TestMetadata.test_bool_schema) ... ok
+test_cli_utf8_under_ascii_stdio (test_governance_metadata.TestMetadata.test_cli_utf8_under_ascii_stdio) ... ok
+test_closeout (test_governance_metadata.TestMetadata.test_closeout) ... ok
+test_duplicate_key (test_governance_metadata.TestMetadata.test_duplicate_key) ... ok
+test_duplicate_review (test_governance_metadata.TestMetadata.test_duplicate_review) ... ok
+test_missing_source (test_governance_metadata.TestMetadata.test_missing_source) ... ok
+test_modified_source (test_governance_metadata.TestMetadata.test_modified_source) ... ok
+test_nonfinite (test_governance_metadata.TestMetadata.test_nonfinite) ... ok
+test_nonfinite_exponent (test_governance_metadata.TestMetadata.test_nonfinite_exponent) ... ok
+test_path_escape (test_governance_metadata.TestMetadata.test_path_escape) ... ok
+test_qualification (test_governance_metadata.TestMetadata.test_qualification) ... ok
+test_revision_10_closeout_links_the_existing_decision_record (test_governance_metadata.TestMetadata.test_revision_10_closeout_links_the_existing_decision_record) ... ok
+test_untrusted_markdown_fields_are_literal (test_governance_metadata.TestMetadata.test_untrusted_markdown_fields_are_literal) ... ok
+test_wrong_review_role_source (test_governance_metadata.TestMetadata.test_wrong_review_role_source) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.540s
+
+OK
+

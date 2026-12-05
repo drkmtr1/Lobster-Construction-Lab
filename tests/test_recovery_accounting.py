@@ -124,6 +124,45 @@ class RecoveryTests(unittest.TestCase):
                 with self.assertRaisesRegex(workflow.InvalidRecord, reason):
                     workflow.packet_new(self.root, current, "SYNTHETIC", True)
 
+    def test_revision_11_binding_preserves_schema_and_historical_revision_10(self):
+        template = (ROOT / workflow.TEMPLATE).read_bytes()
+        prior_commit = self.bind_policy(workflow.CLOSURE_BASELINE, template)
+        self.packet.update(source_checkpoint=prior_commit,
+                           sources=workflow.source_bindings(self.root, prior_commit, schema=2),
+                           closure_connection="Synthetic closure-critical uncertainty in the worksheet.")
+        self.save_packet()
+        prior_bytes = (self.root / "packet.json").read_bytes()
+        workflow.packet_check(self.root, "packet.json")
+
+        draft_header = workflow.CYCLE_BASELINE + "\n\n**Status: REVIEW DRAFT.**"
+        draft_commit = self.bind_policy(draft_header, template)
+        with self.assertRaisesRegex(workflow.InvalidRecord, "revision 11 requires a released"):
+            workflow.packet_new(self.root, draft_commit, "SYNTHETIC", True)
+
+        release_header = workflow.CYCLE_BASELINE + "\n\n" + workflow.CYCLE_RELEASE_STATUS
+        wrong_pair = self.bind_policy(release_header, REVISION_9_TEMPLATE.read_bytes())
+        with self.assertRaisesRegex(workflow.InvalidRecord, "does not match"):
+            workflow.packet_new(self.root, wrong_pair, "SYNTHETIC", True)
+
+        current = self.bind_policy(release_header, template)
+        draft = workflow.packet_new(self.root, current, "REV11-SYNTHETIC", True)
+        self.assertEqual(draft["schema"], 2)
+        self.assertEqual(draft["closure_connection"], "")
+        self.assertEqual(draft["invalidation_science_rerun_ceiling"], 3)
+        self.assertEqual(draft["budget_allocations"].keys(), self.packet["budget_allocations"].keys())
+        workflow.packet_check(self.root, "packet.json", historical=True)
+        with self.assertRaisesRegex(workflow.InvalidRecord, "stale current source"):
+            workflow.packet_check(self.root, "packet.json")
+        self.assertEqual((self.root / "packet.json").read_bytes(), prior_bytes)
+
+        current_packet = self.packet | {"source_checkpoint": current, "sources": draft["sources"]}
+        self.write("current-packet.json", json.dumps(current_packet))
+        workflow.packet_check(self.root, "current-packet.json")
+        current_packet.pop("closure_connection")
+        self.write("current-packet.json", json.dumps(current_packet))
+        with self.assertRaisesRegex(workflow.InvalidRecord, "closure_connection"):
+            workflow.packet_check(self.root, "current-packet.json")
+
     def git(self, *args):
         p = subprocess.run(["git","-C",str(self.root),*args], capture_output=True, timeout=15)
         self.assertEqual(p.returncode, 0, p.stderr)

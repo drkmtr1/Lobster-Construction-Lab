@@ -1,0 +1,9 @@
+# LCL revision 11 / v43 discovery-to-proof transition
+
+The Owner directed a prospective Track B H01 amendment on December 5, 2026 Hawaiʻi and explicitly resumed integration after D364's original closeout was published. This is the complete review record for that scoped amendment. The six-stage cycle connects symbolic work, the genuine bottleneck, bounded Discovery, mathematical synthesis, independent proof, and integration and reassessment within the persistent A4 objective. [Owner-supplied integration contract](bundle/INTEGRATION.md) · [Reconciled authority and D364 status](RECONCILIATION.md)
+
+**P04 passed on the corrected integrated candidate and exact release-only texts.** The review archive binds the exact supplied package, predecessor, integrated draft and released files. The complete v43 mirror contains **7,916 Unicode characters**, including its final newline. Repository deployment is verified independently against the commit introducing this record. [Complete released baseline](released/docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Complete released v43 instructions](released/chatgpt_project/PROJECT_INSTRUCTIONS.md) · [P04 review](P04_REVIEW.md) · [Findings dispositions](FINDINGS_DISPOSITION.md)
+
+[Archive origins](LINK_ORIGINS.md) · [Source identities](SOURCE_IDENTITIES.json) · [Integrated diff](INTEGRATION.diff) · [Release-only diff](RELEASE_ONLY.diff) · [Clause traceability](CLAUSE_MAP.md) · [Executed administrative validation](VALIDATION.md) · [Manifest](MANIFEST.json)
+
+A4 and its original D358 residual are preserved. The Director's reported scientific disposition of D364 is separate. All four computational outcomes remain PROVISIONAL. This integration performs no research, alters no issued packet, and supplies no successor. Only the Owner can apply the complete Project instructions and update the external baseline source after release and deployment.

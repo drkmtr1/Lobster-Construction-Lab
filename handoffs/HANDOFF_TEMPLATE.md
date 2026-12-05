@@ -49,6 +49,7 @@ Use the [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md), [execution
 
 - Result and scope (not a universal claim unless actually proved):
 - Remaining proof or reproduction obligation, provisional status and promotion requirements:
+- For revision 11 packets, use the synthesis and actual-effect entry in the [common continuity fields](CONTINUITY_TEMPLATE.md#research-status) and link the existing worksheet with the selected H01 stage and unresolved bottleneck.
 - Proposed review disposition (Codex decides): PENDING_CODEX_REVIEW
 - Exactly one next action:
 

@@ -15,6 +15,7 @@ Use the [current baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [executi
 - Accepted findings and authoritative paths:
 - Provisional/conditional claims and their review status:
 - Unresolved proof obligations and authoritative paths:
+- For revision 11 packets, link the existing decision worksheet and retained evidence for the actual-effect and synthesis handoff. Give the observed relationship and exact domain, witnesses or contrasts, mechanism and alternatives, limitations, plausible generalization, remaining proof duties and the proposed next justified stage at the existing Director gate.
 - Exact original target, restrictions, run IDs, source/config/environment and evidence paths (or N/A):
 - Failed, incomplete and superseded work, with exact scope:
 
