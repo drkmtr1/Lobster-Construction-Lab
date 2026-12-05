@@ -2004,3 +2004,7 @@ Original-size numerical rainbow auxiliary supply and exact polynomial overlap ev
 ## D357 independent compatible core selection
 
 The quota coefficient is exact and admits literal extraction. Coupled MT-03/04 with MT-11 still needs selection of an admissible odd core across the exact ordinary residual or another exact supplier. Independent unique-fiber proofs apply on the stated domains. MT-06/08–10 discharge is route-conditional, and alternate MT-07 and MT-12/13, D335/D309, and MT-14/15 retain their scope. The completed eight-original comparison stays provisional. [Worksheet](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/DECISION.md) · [Proofs](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md)
+
+## D358 A4 compatible odd core supply
+
+The Director selects A4, coupled MT-03/04/11, over the exact ordinary residual fixed at intake. Joint independent placement and odd nonvanishing remain unsupplied generally. D358 advances A4.1 with an exact FE consumer, scoped independent selectors and a fixed-frame limitation. The finite comparison is provisional. No general A4, A5 or A6 completion follows. Preserve D309/D335 and structural MT-07 and renewable MT-12/13 alternatives at exact scope. [Single closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [Roadmap](MASTER_THEOREM_ROADMAP.md#algebraic-theorem-closure-route)

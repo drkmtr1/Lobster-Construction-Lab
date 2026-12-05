@@ -1,0 +1,88 @@
+"""Exact stdin controller, freeze, readiness and one D358 Discovery release."""
+
+from pathlib import Path
+import shutil
+import sys
+
+HERE = (Path.cwd() / "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION").resolve()
+sys.path.insert(0, str(HERE))
+import guard358 as gate
+from fiber import read, require, save, sha, verifier
+import driver358
+import worker358
+import coef357
+import pool357
+
+
+def require_stdin():
+    require(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode
+            and not sys.flags.optimize and getattr(sys.modules["__main__"], "__file__", None) == "<stdin>"
+            and HERE == gate.HERE, "WRONG_STDIN_SCOPE")
+
+
+def freeze():
+    require(not gate.SCRATCH.exists() and not (HERE / "SOURCE_FREEZE.json").exists(), "NONEXCLUSIVE_FREEZE")
+    require(gate.SCRATCH.resolve() == gate.SCRATCH, "UNBOUND_SCRATCH_PARENT")
+    require(shutil.disk_usage(HERE).free >= gate.FLOOR + gate.GIB, "DISK_FLOOR_HEADROOM")
+    gate.zip_control()
+    gate.native.bindings()
+    verifier()
+    gate.verify_local_import_paths()
+    old_path = gate.PREVIOUS / "SOURCE_FREEZE.json"
+    require(sha(old_path) == gate.PREVIOUS_FREEZE_SHA, "PREDECESSOR_FREEZE_CHANGED")
+    previous = read(old_path)
+    require(previous["python"] == sys.executable and previous["version"] == sys.version,
+            "PREDECESSOR_RUNTIME_CHANGED")
+    inherited = previous["dependencies"] | {
+        str(gate.PREVIOUS / name): previous["sources"][name] for name in gate.INHERITED_KERNELS
+    }
+    dependencies = {str(path): sha(path) for path in sorted(gate.dependency_paths())}
+    require(dependencies == inherited, "NATIVE_OR_INHERITED_KERNEL_DEPENDENCY_CHANGED")
+    interpreter = Path(sys.executable).parent
+    retained = {p: d for p, d in previous["runtime"].items() if Path(p).is_relative_to(interpreter)}
+    require(all(Path(p).is_file() and sha(Path(p)) == d for p, d in retained.items()), "RUNTIME_CHANGED")
+    extras = {p for p in gate.observed_paths() if Path(p).is_relative_to(interpreter)}
+    runtime = retained | {p: sha(Path(p)) for p in sorted(extras)}
+    allowed = set(runtime) | set(dependencies) | {str(HERE / n) for n in gate.SOURCES}
+    require(gate.observed_paths() <= allowed, "UNBOUND_FREEZE_IMPORTS")
+    data = {"acceptance": gate.ACCEPTANCE, "python": sys.executable, "version": sys.version,
+            "scratch": str(gate.SCRATCH), "sources": {p: sha(HERE / p) for p in gate.SOURCES},
+            "inputs": {p: sha(HERE / p) for p in gate.INPUTS},
+            "dependencies": dependencies, "runtime": runtime}
+    save(HERE / "SOURCE_FREEZE.json", data)
+    gate.SCRATCH.mkdir(exist_ok=False)
+    gate.runtime_gate()
+    print("frozen", sha(HERE / "SOURCE_FREEZE.json"), flush=True)
+
+
+def issue():
+    gate.runtime_gate()
+    receipt = gate.SCRATCH / "QUALIFICATION.json"
+    require(receipt.is_file() and sha(HERE / "QUALIFICATION.json") == sha(receipt),
+            "NO_MATCHING_EXECUTED_NATIVE_QUALIFICATION")
+    report = read(receipt)
+    specs = gate.fixture_specs()
+    require(report["status"] == "EXECUTED_PASS"
+            and list(report["fixtures"]) == list(specs)
+            and [job["id"] for job in report["jobs"]] == ["qual-" + name for name in specs],
+            "INCOMPLETE_QUALIFICATION_RECEIPT")
+    require(all(report["fixtures"][name]["status"] == spec["expected"] for name, spec in specs.items())
+            and all(job.get("termination") == driver358.NATIVE_FIXTURE_STOPS.get(job["id"].removeprefix("qual-"))
+                    for job in report["jobs"]), "UNRESOLVED_QUALIFICATION_TERMINATION")
+    require(report["io_regression"]["fixed_parser_control"]["status"] == "PASS",
+            "MISSING_EXECUTED_CONTROLLER_PARSER_CONTROL")
+    save(HERE / "RELEASE.json", gate.release_document())
+    print("release", sha(HERE / "RELEASE.json"), flush=True)
+
+
+if __name__ == "__main__":
+    require_stdin()
+    args = sys.argv[1:]
+    if args == ["freeze"]:
+        freeze()
+    elif args == ["issue"]:
+        issue()
+    elif args in (["fixtures"], ["discovery"]):
+        driver358.main(args[0])
+    else:
+        raise ValueError("NO_REGISTERED_ENTRY")

@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "task": "D358",
+  "evidence_level": "PROVISIONAL",
+  "sealed_inputs": {
+    "AUDIT.json": "14aa1f6c01010bb2f46b350c9686388811610b4c4ddec5db8f5e32022e159692",
+    "DISCOVERY_START.json": "67d91a89144b767f82e35e89c430a6cdd6fae39e367d650d4a27355382d5c6a6",
+    "DISCOVERY_RESULT.json": "e1524a9ff4b71ab9986b476c93a87b22eb1fb7ba36c8878c660f5312669af899"
+  },
+  "initial_limits": {
+    "read_bytes": 68719476736,
+    "write_bytes": 17179869184,
+    "raw_bytes": 2147483648,
+    "cpu_seconds": 28800,
+    "wall_seconds": 43200,
+    "attempts": 24000000000,
+    "events": 32000000000000
+  },
+  "jobs_started": 8,
+  "qualifying_reruns": 0,
+  "closed_unused_dedicated_reserves": 3,
+  "native_enclosing_observations": {
+    "user_ticks": 39062500,
+    "kernel_ticks": 30937500,
+    "started": 9,
+    "active": 1,
+    "read_bytes": 319774559,
+    "write_bytes": 454706,
+    "peak_process_commit": 16842752,
+    "peak_job_commit": 31653888
+  },
+  "native_enclosing_in_out": {
+    "read_bytes": {
+      "native": 319774559,
+      "job_windows": 295054681,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 24482672
+        },
+        {
+          "job": "science-case-02",
+          "before": 33294
+        },
+        {
+          "job": "science-case-03",
+          "before": 33177
+        },
+        {
+          "job": "science-case-04",
+          "before": 33206
+        },
+        {
+          "job": "science-case-05",
+          "before": 33222
+        },
+        {
+          "job": "science-case-06",
+          "before": 33231
+        },
+        {
+          "job": "science-case-07",
+          "before": 33251
+        },
+        {
+          "job": "science-case-08",
+          "before": 33236
+        }
+      ],
+      "tail": 4589,
+      "reserved": 16777216,
+      "charge": 336551775
+    },
+    "write_bytes": {
+      "native": 454706,
+      "job_windows": 417034,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 708
+        },
+        {
+          "job": "science-case-02",
+          "before": 4685
+        },
+        {
+          "job": "science-case-03",
+          "before": 4568
+        },
+        {
+          "job": "science-case-04",
+          "before": 4597
+        },
+        {
+          "job": "science-case-05",
+          "before": 4613
+        },
+        {
+          "job": "science-case-06",
+          "before": 4622
+        },
+        {
+          "job": "science-case-07",
+          "before": 4642
+        },
+        {
+          "job": "science-case-08",
+          "before": 4627
+        }
+      ],
+      "tail": 4610,
+      "reserved": 16777216,
+      "charge": 17231922
+    }
+  },
+  "aggregate_charges": {
+    "attempts": 101106,
+    "events": 60733742,
+    "reserved_raw_bytes": 1462674
+  },
+  "retained_totals": {
+    "rows": 6557,
+    "R": 4194,
+    "X": 2349,
+    "I": 6,
+    "F": 8,
+    "parity_trials": 2270,
+    "unvisited_core_rows": 873427,
+    "parity_not_run_on_retained_admissible": 93,
+    "positive_certificate_pairs": 9,
+    "original_differences": 82,
+    "reversal_differences": 82
+  },
+  "observed_attributed_windows": [
+    {
+      "id": "science-case-01",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 4046,
+      "events": 1438739,
+      "worker_seconds": 0.484375,
+      "controller_seconds": 0.1875,
+      "wall_seconds": 0.8386289000045508,
+      "read_bytes": 36893440,
+      "write_bytes": 8557,
+      "raw_bytes_before_receipt": 8190,
+      "free_bytes": 1657951047680,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 4,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 4046,
+        "events": 1438739,
+        "reserved_raw_bytes": 139262
+      }
+    },
+    {
+      "id": "science-case-02",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 426,
+      "events": 377131,
+      "worker_seconds": 0.5625,
+      "controller_seconds": 0.15625,
+      "wall_seconds": 0.8144688000029419,
+      "read_bytes": 36714042,
+      "write_bytes": 2979,
+      "raw_bytes_before_receipt": 2612,
+      "free_bytes": 1657951023104,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 4,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 4472,
+        "events": 1815870,
+        "reserved_raw_bytes": 272946
+      }
+    },
+    {
+      "id": "science-case-03",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 1563,
+      "events": 1771980,
+      "worker_seconds": 0.5,
+      "controller_seconds": 0.203125,
+      "wall_seconds": 0.8188793000008445,
+      "read_bytes": 36744613,
+      "write_bytes": 13167,
+      "raw_bytes_before_receipt": 12800,
+      "free_bytes": 1657951002624,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 5,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 6035,
+        "events": 3587850,
+        "reserved_raw_bytes": 416818
+      }
+    },
+    {
+      "id": "science-case-04",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 6988,
+      "events": 2945601,
+      "worker_seconds": 0.515625,
+      "controller_seconds": 0.203125,
+      "wall_seconds": 0.8491069000010611,
+      "read_bytes": 36761237,
+      "write_bytes": 18707,
+      "raw_bytes_before_receipt": 18340,
+      "free_bytes": 1657950973952,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 6,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 13023,
+        "events": 6533451,
+        "reserved_raw_bytes": 566230
+      }
+    },
+    {
+      "id": "science-case-05",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 8535,
+      "events": 12455532,
+      "worker_seconds": 0.578125,
+      "controller_seconds": 0.234375,
+      "wall_seconds": 0.9224214999994729,
+      "read_bytes": 36985360,
+      "write_bytes": 93414,
+      "raw_bytes_before_receipt": 93047,
+      "free_bytes": 1657950830592,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 15,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 21558,
+        "events": 18988983,
+        "reserved_raw_bytes": 790349
+      }
+    },
+    {
+      "id": "science-case-06",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 50006,
+      "events": 32964312,
+      "worker_seconds": 0.828125,
+      "controller_seconds": 0.3125,
+      "wall_seconds": 1.2140169000049355,
+      "read_bytes": 37393650,
+      "write_bytes": 229508,
+      "raw_bytes_before_receipt": 229141,
+      "free_bytes": 1657950593024,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 32,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 71564,
+        "events": 51953295,
+        "reserved_raw_bytes": 1150562
+      }
+    },
+    {
+      "id": "science-case-07",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 25135,
+      "events": 6685725,
+      "worker_seconds": 0.640625,
+      "controller_seconds": 0.265625,
+      "wall_seconds": 1.0306931999948574,
+      "read_bytes": 36817383,
+      "write_bytes": 37421,
+      "raw_bytes_before_receipt": 37054,
+      "free_bytes": 1657950474240,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 8,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 96699,
+        "events": 58639020,
+        "reserved_raw_bytes": 1318688
+      }
+    },
+    {
+      "id": "science-case-08",
+      "limits": {
+        "native_user_s": 3570,
+        "process_slots": 1,
+        "process_memory": 2147483648,
+        "job_memory": 4294967296
+      },
+      "attempts": 4407,
+      "events": 2094722,
+      "worker_seconds": 0.625,
+      "controller_seconds": 0.1875,
+      "wall_seconds": 0.9241819000017131,
+      "read_bytes": 36744956,
+      "write_bytes": 13281,
+      "raw_bytes_before_receipt": 12914,
+      "free_bytes": 1657950420992,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "terminal_poll_checks": 5,
+      "termination": null,
+      "observed_cap_violation": false,
+      "aggregate_section_accounting": {
+        "attempts": 101106,
+        "events": 60733742,
+        "reserved_raw_bytes": 1462674
+      }
+    }
+  ]
+}

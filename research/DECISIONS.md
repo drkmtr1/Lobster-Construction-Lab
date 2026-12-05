@@ -2214,3 +2214,7 @@ The Director accepts D356's exact symbolic results and closure without Discovery
 ## D357 reviewed algebraic quota closeout
 
 The [single complete-milestone worksheet](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/DECISION.md) records the Director's PIVOT from D356 bounded renewal under C02 KEEP. Independent narrow suppliers and the exact fixed-source consumer advance the original-size route. Universal compatible selection stays open. The one completed eight-original comparison is the attained exit. Preserve D289–D356 history and the full D353–D355 S04 reassessment. STOP for independent Director C01/S04 without selecting a new strategy. [Closeout](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md)
+
+## D357 acceptance and D358 closure-objective exit
+
+The Director separately accepts D357 at its exact symbolic scope and preserves the provisional eight-original comparison. The Director selects the persistent A4 objective and the bounded enabling obligation A4.1 under revision 10. D358 completes one admitted comparative tranche with its exact symbolic results and retires no independent route. The existing decision worksheet records the result effects and exact remaining scope. STOP for independent Director C01/S04. [D357 acceptance](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/D357_ACCEPTANCE.md) · [D358 single worksheet](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [Reviewed closeout](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/CLOSEOUT.md)

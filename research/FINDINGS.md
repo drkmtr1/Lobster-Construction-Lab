@@ -7400,3 +7400,53 @@ The exact quota determinant gives parity of residual named-host allocations, wit
   "supersedes": []
 }
 ```
+
+## D358 forced-extremal core certificates and endpoint continuation
+
+D358 proves exact count-preserving forced triples and typed quota-connected components. Literal extremal verification yields a unique pool and odd coefficient. Independent selection is proved within the specified caterpillar, star-core and actual endpoint-extension domains. The completed eight-original provisional comparison gives eight first FE positives and one earlier unique odd non-FE placement. Arbitrary compatible selection remains open. [Proofs](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/PROOFS.md) · [Outcome](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/OUTCOME.md) · [Closeout](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D358-FORCED-EXTREMAL-QUOTA-CERTIFICATE",
+  "title": "Exact forced-extremal quota certificates and scoped physical continuation",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D358"
+  ],
+  "aliases": [
+    "FE quota certificate",
+    "forced quota triple",
+    "extremal second moment",
+    "quota-connected component",
+    "physical endpoint continuation"
+  ],
+  "mechanism": "Peel literal forced triples, factor by typed host-label-difference incidence and certify extremal unique host pools by literal spectra. Exact physical endpoint extensions preserve FE at the supplied rank-zero geometry.",
+  "input": "Actual admissible named core placement and exact host quotas. The independent scopes construct the original placement and optionally append actual nonnegative endpoint quotas.",
+  "topology": "Any actual lobster core for the consumer. Independently supplied caterpillars and stated star cores, and endpoint continuations of FE originals with a rank-zero endpoint on a witnessing spine.",
+  "domain": "Supplied admissible placement generally; symbolic supply only on stated geometry and endpoint domains. The eight-original comparison is provisional and ends at first FE.",
+  "ports": "Actual core hosts and named pendant pools, actual gap and edge indices, rank-zero endpoint and transported reversal.",
+  "resources": "Distinct residual labels, differences, exact quotas, actual parallel colors, forced reductions and extremal squared-difference identity.",
+  "output": "FE success yields unique literal pool reconstruction and odd quota coefficient. Scoped independent supply and exact fixed-frame limitations.",
+  "exclusion": "A fixed unique odd placement can fail FE. Universal adaptive selection, A4 and broader ordinary coverage remain open.",
+  "dependencies": [
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D358 forced-extremal core certificates and endpoint continuation",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/OUTCOME.md",
+    "handoffs/CODEX-20261205-d358-algebraic-certificate-selection.md"
+  ],
+  "supersedes": []
+}
+```

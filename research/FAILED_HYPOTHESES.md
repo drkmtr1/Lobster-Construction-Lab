@@ -2007,3 +2007,7 @@ For every fixed R the exact residue double-star family starts at η=κ=1 and has
 ## D357 fixed-core parity cancellation
 
 For the actual double star with quotas (2,2) and centers at 0 and 5, complementary label pairs give exactly two allocations and an even coefficient. Centers 0 and 3 give one exact pool. Odd parity can certify a feasible fixed placement, but a feasible fixed placement can have even parity. This symbolic control only excludes necessity of odd parity at a specified geometry. Universal adaptive odd supply remains open. [Proofs](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md)
+
+## D358 fixed-core FE incompleteness
+
+With even b≥4, m≥b+1, double-star quotas (m−2,1), and fixed centers (0,b), peel the top exterior differences. The unique residual pool puts only the midpoint at b. Both actual hosts remain in the same live component and its required moment is interior. FE stalls despite N=A=1. A separate extreme double star has N=3 and also stalls. These are fixed-placement obstructions on already supplied caterpillar originals. Adaptive FE and universal A4 selection remain open. [Exact scope](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/PROOFS.md#a-strict-limitation-at-a-supplied-unique-odd-core)
