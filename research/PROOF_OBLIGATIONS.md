@@ -2018,3 +2018,8 @@ The fixed D358 residual still needs independent compatible placement. Named same
 ## D360 A4.2 independent compatible rank-gap supply
 
 Preserve the original D358 residual and the exact D309/D335 cutoffs. Scoped G2 and exact G3 geometry give mathematical leverage. MT-03/04/11 still need independent placement and oddness jointly throughout R₀ or an exact bypass. Retain independent adaptive MT-07, renewable MT-12/13 and A5/A6 dependencies. [Decision](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/DECISION.md)
+
+
+## D361 A4.2/A4.3 base and movement compatibility
+
+The exact D358 residual still needs independently supplied compatible odd placements throughout arbitrary actual structures and quotas. At a supplied common G3 base, guarded affine directions or simultaneous retained slots can realize independent growth. Independent bases/slots in every required support and core structure remain an unproved premise. Preserve the D309/D335 exact tails and MT-07/12/13 alternatives. [Closure worksheet](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md) [Exact growth scope](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md)

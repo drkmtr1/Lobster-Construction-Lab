@@ -2021,3 +2021,8 @@ For each terminal of the actual D321 Control C, a named supplied flattened sourc
 ## D360 all-rank reverse-gap obstruction
 
 For a branched actual core and widths with distinct subset sums, the G2 target complement forces every actual core edge to span the exact corresponding doubling-preimage interval. These prescribed endpoints form the zigzag path. No raw rank permutation of the branched core realizes them. Pairwise distinct quotas already exclude G1 at k at least three. Neither result excludes the larger G3 architecture or ordinary gracefulness. [Exact obstruction](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md#independent-arbitrary-heterogeneous-path-core-g2-and-its-boundary)
+
+
+## D361 aligned growth boundary
+
+On a branched actual core with at most one zero-quota host, no feasible G2 base admits valid retained-slot insertion for every positive host. Simultaneous same-slot insertion into their original reverse gaps would force G2 at superincreasing widths, contrary to D360's exact all-rank obstruction. This excludes full aligned growth from any such base. General split-gap G3 and ordinary supply retain their independent scope. [Exact hypotheses and proof](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md#simultaneous-retained-slot-insertion)

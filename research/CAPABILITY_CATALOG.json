@@ -11026,6 +11026,61 @@
       "title": "Exact quota-aware reverse gaps and extremal core supply",
       "topology": "Any actual lobster core for the exact consumers. All path cores and one-equality branched cores for the scoped independent reverse-gap supplier."
     },
+    "K-D361-AFFINE-BOUNDARY-MATCHING": {
+      "aliases": [
+        "affine boundary matching",
+        "exterior debit",
+        "signed folding",
+        "quota orthant",
+        "retained-slot growth"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D360-QUOTA-AWARE-RANK-GAP-SELECTION",
+        "K-D357-ALGEBRAIC-QUOTA-NONVANISHING"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D361 affine boundary matching and physical growth",
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md",
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:7561",
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md",
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md"
+      ],
+      "domain": "Exact fixed-order affine cells and physical retained-slot growth hypotheses. No uniform arbitrary-core selector established.",
+      "exclusion": "Aligned G2 cannot grow all positive coordinates from any base on the stated branched supports. General G3 and A4 remain open.",
+      "id": "K-D361-AFFINE-BOUNDARY-MATCHING",
+      "input": "Actual named induced core and host quotas, normalized core placement or independently supplied base and scoped movement certificate.",
+      "investigations": [
+        "D361"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Exteriors force actual receipts. Exact endpoint multiplicities check folded ordinal gap/quota blocks. Compatible guarded directions or physical cut-suffix slots propagate a supplied base.",
+      "navigation": [
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md",
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/OUTCOME.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md",
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/OUTCOME.md"
+      ],
+      "origin": "research/FINDINGS.md:7565",
+      "output": "Named G3 witness and unique odd fiber under verified exact premises, or scope-correct guarded failure.",
+      "ports": "Actual core extremes, label slits, literal edge cuts, actual host pools, insertion slots and reversal names.",
+      "primary": [
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md"
+      ],
+      "resources": "Physical labels, differences, exact host quota, integer starts/ends, top spectrum crossing suffix and cell inequalities.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Exact boundary matching and quota growth at supplied physical slots",
+      "topology": "Any actual lobster core for exact feasibility. Path-core reverse gaps independently provide quota axes; the broader physical theorem needs a common independently supplied base with compatible slots."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -13228,9 +13283,29 @@
       "sha256_lf": "2074ee190f264ab4ac9e694e14e8b6c345a3b813a1dae95576b4b59e736778d7",
       "utf8_lf_bytes": 14468
     },
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md": {
+      "sha256_lf": "175699ef88264df26f9d38d9820890ceafbb0fddd745cd324c06af7b92224a8a",
+      "utf8_lf_bytes": 4640
+    },
     "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/D360_ACCEPTANCE.md": {
       "sha256_lf": "817897bafae6534431c53a8c8662e37e9c062ded7833394de5e22e4afea075d3",
       "utf8_lf_bytes": 2347
+    },
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md": {
+      "sha256_lf": "37610331bb6426098575e0d8b7b4a8354549d3eca78e7e1c14ba58a2350e8527",
+      "utf8_lf_bytes": 5618
+    },
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md": {
+      "sha256_lf": "ee0baa85a1d5ffad19b2ab0b78f29c64d14428c12a9eeecbf28715de0bd5afef",
+      "utf8_lf_bytes": 15036
+    },
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/OUTCOME.md": {
+      "sha256_lf": "02b6457fd249ce5ac668c8c0f87a0ccebace9f03dafb2c57a80dd5bd39e76af5",
+      "utf8_lf_bytes": 2444
+    },
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md": {
+      "sha256_lf": "829509497696795c061893423a095d300d4512f455e97539f1643cf9f10f2e27",
+      "utf8_lf_bytes": 14004
     },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
@@ -14001,16 +14076,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "f035e13bc60d35e8a4c7e7daaf8a32e3430978ae73b8c76c2402e6f03d71f2cd",
-      "utf8_lf_bytes": 453366
+      "sha256_lf": "3935b8464781ea911069b1d8dfafd3c375d745d83c4dd72c93d7fa1d7189dd7c",
+      "utf8_lf_bytes": 454192
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "1e406d898403d86b3cbf90c660b5a9da47f8d25c76fe29911ed4503b1c1b3fab",
-      "utf8_lf_bytes": 248723
+      "sha256_lf": "e0967938d2030898fc52066463e80cd4df9cc87ff22497a52ca922dc2a98e535",
+      "utf8_lf_bytes": 249322
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "4042ac04e5a539c5bdee899a63fe49bc5c274e238689c9b0670974f794f0a4a2",
-      "utf8_lf_bytes": 718879
+      "sha256_lf": "f5b50dc7d6817d49f96635c686b8e648c0927ec18fc7ff58c8cf437254c441f5",
+      "utf8_lf_bytes": 721824
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -14081,8 +14156,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "9352e0108563da4c22276b8357939f4aadf8d95c959485b6c31f4bd8bf974b70",
-      "utf8_lf_bytes": 278788
+      "sha256_lf": "d3a555cebbd23e1173fe34c3bc688e48b9dbd1a9dfb62d901020dacd3a38a82e",
+      "utf8_lf_bytes": 279449
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

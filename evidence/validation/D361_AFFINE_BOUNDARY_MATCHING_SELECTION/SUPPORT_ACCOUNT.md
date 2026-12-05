@@ -1,0 +1,7 @@
+# D361 support account and recovery
+
+Administrative, qualification and audit support are separate from science. Intake verified 42 D360 files and 221 archive members. One approved topology-only registration produced 28,981 B; separate review rederived all four actual pairs and exact quotas. Mathematical challenge and scoped roadmap review used only supplied evidence. No research placement was tested as an admission fixture. [Intake](INTAKE.md) [Independent topology check](READINESS_PLAN.md)
+
+The r1 fixed native qualification sealed 24 worker jobs: 21 PASS and three intended cap/interrupt/wall stops. Actual enclosing observations were 887,309,992 B read, 1,170,263 B written, 15.6875 combined native CPU seconds, 17,264,640 B process peak commit and 32,792,576 B simultaneous enclosing peak commit. Archive custody has 199 indexed members. The exact in-budget held-stream Phase A comparison verified the fixed receipt/ACK and never generated a Phase B candidate. [Fixed qualification](QUALIFICATION.json) [Support archive index](QUALIFICATION_R1_RAW_INDEX.json)
+
+During unfrozen static preparation the topology writer's indentation was corrected, and the worker operation wording and alias-denial probe were aligned with the current D361 guard. No executable qualification, science or release used those draft mismatches. H04 applies to any subsequent actual defect. Preserve original bytes, affected regression, separate review, corrected freeze, D.1 and warranted exact allocation. No status or resource reset. [Native and support review](IMPLEMENTATION_REVIEW.md)

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "release_sha256": "1afd948f9167fe4bd1250a03861113cab3985e303a6e4f5082d559fb4b525ef9",
+  "terminal_sha256": "9d53628366b2bbc6ba32198f9ba565c5075f821d61bc98d0e5e0a15c818d78cb",
+  "science": {
+    "phase_a_rows": 19047,
+    "phase_b_rows": 0,
+    "charged_counters": {
+      "attempts": 42307,
+      "events": 493570896,
+      "read_bytes": 181288288,
+      "write_bytes": 8699088,
+      "raw_bytes": 812658
+    },
+    "initial_slots_booked": 4,
+    "qualifying_reruns": 0,
+    "closed_unused_rerun_reserves": 3
+  },
+  "native": {
+    "outer": {
+      "user_ticks": 15156250,
+      "kernel_ticks": 15468750,
+      "started": 5,
+      "active": 1,
+      "read_bytes": 172899680,
+      "write_bytes": 310480,
+      "peak_process_commit": 16330752,
+      "peak_job_commit": 31047680
+    },
+    "windows_and_custody": {
+      "read_bytes": {
+        "native": 172899680,
+        "job_windows": 148041351,
+        "gaps": [
+          {
+            "job": "science-case-01",
+            "before": 24752383
+          },
+          {
+            "job": "science-case-02",
+            "before": 33699
+          },
+          {
+            "job": "science-case-03",
+            "before": 33616
+          },
+          {
+            "job": "science-case-04",
+            "before": 33668
+          }
+        ],
+        "tail": 4963,
+        "reserved": 8388608,
+        "charge": 181288288
+      },
+      "write_bytes": {
+        "native": 310480,
+        "job_windows": 289842,
+        "gaps": [
+          {
+            "job": "science-case-01",
+            "before": 765
+          },
+          {
+            "job": "science-case-02",
+            "before": 5001
+          },
+          {
+            "job": "science-case-03",
+            "before": 4918
+          },
+          {
+            "job": "science-case-04",
+            "before": 4970
+          }
+        ],
+        "tail": 4984,
+        "reserved": 8388608,
+        "charge": 8699088
+      }
+    },
+    "charged_cpu_seconds": 4.0625,
+    "charged_wall_through_last_job_window_seconds": 5.073,
+    "minimum_retained_job_final_free_bytes": 1657910202368,
+    "max_attributed_processes": 2
+  }
+}

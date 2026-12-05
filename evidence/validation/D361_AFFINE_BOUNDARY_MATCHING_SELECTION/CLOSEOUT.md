@@ -1,0 +1,23 @@
+# D361 reviewed closeout
+
+D361 completed the single admitted four-original discriminator. The Director retains A4, coupled MT-03/04/11, on the exact original D358 residual. This task addresses A4.2 and its issued A4.3 connection to arbitrary structure and quota coverage. Universal G3, independent odd nonvanishing throughout R₀ and A4 closure remain open. The next action is independent Director C01/S04. [Single decision worksheet](DECISION.md) [Fixed D358 anchor](../D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+
+## Reviewed symbolic contribution
+
+For every normalized compatible core, all high exterior labels have forced receipts at its actual zero host. Debit without changing the actual core, preserving the pool count and parity, and the retained maximum weight forces the edge between the actual extrema. A positive exterior rules out the monotone orientation when more than one host has positive quota. Antitone signed values strictly increase, and opposite-signed values collide only when their sum is zero. Exact endpoint-event multiset equality characterizes literal G3 partition at each guarded cell.
+
+The fixed-cell orthant theorem combines independent integer axis certifications and preserves all guards. Each nonnegative quota unit must increase exactly one physical gap. Exact fixed weak-order guards force a common gap/host slot for unbounded growth of that axis. The one-slot insertion criterion is exactly a final interval of crossing weights and its boundary new weight. With suitable retained recipient slots at one independently supplied G3 base, simultaneous insertions realize arbitrary independent increases by the literal suffix proof, even when a particular endpoint matching changes. The missing independent base and slot selection matters throughout arbitrary actual cores and supports.
+
+No aligned G2 base in the stated branched supports with at most one zero host can have a valid retained growth slot for every positive coordinate. Its simultaneous aligned growth would reach D360's excluded distinct subset sums. General split-gap G3 and other odd-fiber routes remain open. D360's accepted scopes retain their exact hypotheses. [Proofs](PROOFS.md) [Independent math](MATH_REVIEW.md) [Roadmap review](ROADMAP_REVIEW.md)
+
+## Provisional comparison and actual gates
+
+Each of the four admitted originals reached an antitone G3 positive at normalized ordinal 5,154, 44, 1,455 or 12,394 in case order. The independently checked literal count was one for each. Case 01 uses the accepted G2 exclusion without replay, and its retained G3 witness exhibits the intended comparison. All Phase B parity menus are UNVISITED. The live held-stream A review and B permit were exercised on fixed qualification data. No scientific B gate opened because all four cases stopped on the first G3 positive. [Provisional outcomes](OUTCOME.md) [Raw science index](SCIENCE_R1_RAW_INDEX.json)
+
+The retained audit checked 19,047 exact A rows, independent literal certificate pairs and 45 actual differences in each direction, stage and first-positive boundaries, archives and actual native charges. Candidate, coefficient and integer-count replay were outside the audit. All four initial jobs sealed and drained under the executed r1 admission. No invalidation, cap or qualifying rerun occurred and all three unused reserves close. [Executed admission](ADMISSION.md) [Retained audit](AUDIT.json) [Independent reviewer](INDEPENDENT_REVIEW.md) [Science/native account](SCIENCE_ACCOUNT.json) [Support](SUPPORT_ACCOUNT.md) [Recovery](RECOVERY.md)
+
+## Milestone effects and STOP
+
+The exact exterior and endpoint rules are useful A4.2 consumers. Independently supplied common bases with physical growth slots could connect A4.2 to A4.3 across arbitrarily large quotas; no coverage premise throughout R₀ was proved. MT-03/04/11 remain open on that domain. MT-06 and MT-08–10 retain their exact independent scope and prospective leverage. MT-07 and MT-12/13 remain alternatives with their exact reconstruction and renewal limitations. MT-01/02/05, MT-14/15, A1–A6 and the D309/D335 magnitude reductions keep their established boundaries. Numerical results retain their provisional status. There is no demonstrated strict ordinary expansion.
+
+The S07 bridge is independent selection of a common feasible architecture and quota directions for arbitrary actual core structures. The missing theorem remains this compatibility or a justified ordinary bypass on the fixed residual. The completed one bounded comparison is the attained exit. Preserve the full related-task cadence. C02 KEEP. **STOP for independent Director C01/S04.**

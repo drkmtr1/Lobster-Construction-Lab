@@ -7556,3 +7556,54 @@ Literal reverse-gap weights tile the open interiors in doubling-permuted width o
   "supersedes": []
 }
 ```
+
+
+## D361 affine boundary matching and physical growth
+
+Exterior debit and max-core adjacency give exact necessary screens. Signed folding and endpoint multiplicities give exact literal G3 verification. Guarded integer movement and simultaneous cut-suffix insertion yield independently variable quotas at a supplied common base satisfying the stated hypotheses. The structure-wide independent base and slot selector remains open. [Proofs](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md) [Independent math](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D361-AFFINE-BOUNDARY-MATCHING",
+  "title": "Exact boundary matching and quota growth at supplied physical slots",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D361"
+  ],
+  "aliases": [
+    "affine boundary matching",
+    "exterior debit",
+    "signed folding",
+    "quota orthant",
+    "retained-slot growth"
+  ],
+  "mechanism": "Exteriors force actual receipts. Exact endpoint multiplicities check folded ordinal gap/quota blocks. Compatible guarded directions or physical cut-suffix slots propagate a supplied base.",
+  "input": "Actual named induced core and host quotas, normalized core placement or independently supplied base and scoped movement certificate.",
+  "topology": "Any actual lobster core for exact feasibility. Path-core reverse gaps independently provide quota axes; the broader physical theorem needs a common independently supplied base with compatible slots.",
+  "domain": "Exact fixed-order affine cells and physical retained-slot growth hypotheses. No uniform arbitrary-core selector established.",
+  "ports": "Actual core extremes, label slits, literal edge cuts, actual host pools, insertion slots and reversal names.",
+  "resources": "Physical labels, differences, exact host quota, integer starts/ends, top spectrum crossing suffix and cell inequalities.",
+  "output": "Named G3 witness and unique odd fiber under verified exact premises, or scope-correct guarded failure.",
+  "exclusion": "Aligned G2 cannot grow all positive coordinates from any base on the stated branched supports. General G3 and A4 remain open.",
+  "dependencies": [
+    "K-D360-QUOTA-AWARE-RANK-GAP-SELECTION",
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D361 affine boundary matching and physical growth",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/OUTCOME.md"
+  ],
+  "supersedes": []
+}
+```

@@ -1,0 +1,13 @@
+# D361 executed Discovery admission
+
+The actual r1 fixed native qualification sealed EXECUTED_PASS and separate implementation readiness passed. Exact issued receipt readback remains a distinct gate before Discovery.
+
+1. **Actual originals and limits.** Four literal originals and reversals with independent topology verification, ordered normalized complete A menu and exact authorized B fallback. Case 01 uses the accepted G2 obstruction without replay. [Registration](REGISTRATION.md) [Issued packet](ISSUED_PACKET.md)
+2. **Exact identity and custody.** Windows CPython isolated/no-site/no-bytecode, tested source/import/runtime, unchanged checker, configuration, frozen named graphs and deterministic candidate order. Fresh attributed PID-ready-go and independently bounded live A EOF and B permission with native receipts. [Exact freeze](SOURCE_FREEZE.json)
+3. **Enforceable ceilings.** Same single original budget across both phases; one controller and one serial worker, actual native time/resources, attempts, events, state and custody caps. Distinct stop and incomplete states. [Packet account](PACKET_ACCOUNT.md)
+4. **Executed controls.** All 24 fixed jobs sealed as 21 PASS and three intended cap/interruption/wall stops. Exact exterior/pruning, folding, endpoints, guarded movement, normalized ordinals, L11 parity with separate integer and literal arithmetic, actual held-stream committed phase handoff, old IPC regression and native drain all passed. All 199 qualification archive members were independently checked. [Fixed allowlist](EXECUTION_ALLOWLIST.md) [Qualification](QUALIFICATION.json)
+5. **Separate review.** Candidate authors, the math reviewer, implementation-readiness reviewer and retained-evidence auditor have distinct scopes. Actual source, arithmetic controls, held-file and native resource receipts were independently verified for the four-job initial release. [Math review](MATH_REVIEW.md) [Readiness review](IMPLEMENTATION_REVIEW.md)
+6. **H04 recovery and allowances.** Preserve failed bytes and charge, reproduce, independently review, refreeze and readmit affected paths. Separate support account with no arbitrary cumulative cutoff. Three separately reserved, qualifying one-original same-question reruns, shared across the four originals and both phases. [Support and recovery](SUPPORT_ACCOUNT.md)
+7. **Deferred claims.** Independently audit retained results, ordinal/reason boundaries, conditional A-to-B receipts, named certificates and meters. No independent scientific replay, unrestricted ordinary search, H03 promotion or new roster. Every numerical disposition remains PROVISIONAL.
+
+**D361_D1_EXECUTED_PASS.**
