@@ -2190,3 +2190,7 @@ Accept only the exact D353 symbolic scope and Discovery custody. Advance to D354
 ## D354 reviewed safe-shell closeout
 
 The [single selection record](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/DECISION.md) owns ADVANCE under C02 KEEP, complete-milestone effects and alternative routes. Independent analysis proved safe structural entry, exact source consumers and scoped obstructions. The one bounded tranche completed all six first-source menus. All computational dispositions remain provisional and adaptive P and U are unvisited. Close at the issued S07 boundary for independent Director C01/S04, preserving D342–D353 related-work history. [Closeout](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/CLOSEOUT.md)
+
+## Separate D354 Director acceptance and D355 intake
+
+The Director accepts the exact D354 symbolic scope and evidence custody. The adaptive compatibility gap remains open. D355 pivots to connected deletion and exact rank-gap insertion under C02 KEEP. Separate live acceptance readback precedes Development. [Acceptance](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md)

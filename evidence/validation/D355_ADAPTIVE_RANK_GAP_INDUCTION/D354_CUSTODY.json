@@ -1,0 +1,61 @@
+{
+  "checkpoint": "08e493d599fefba35f0fb555d78b990ad9af654c",
+  "parent": "f527d0b15eb72a4a749363ee9007787f54723910",
+  "artifacts": 41,
+  "bytes": 899637,
+  "protected_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "upstream_main": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "governing": {
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "b96adcc04a2461b7e2a5b04ef82d3e317f9aea7b",
+    "AGENTS.md": "ebe0e9eb2259f9b03c50e7930e4d99417e4d0423",
+    "docs/RESEARCH_EXECUTION.md": "5c390f08ae47ef4d35d50e14098b4f8338231942",
+    "docs/RESEARCH_SELECTION.md": "d0288d067583b851d9e454104a45485231b9aad5",
+    "docs/CONTEXT_PROTOCOL.md": "477c38f8f3f1af731e12ec0f835793c87558de80",
+    "docs/OPERATIONS.md": "b385dcf24f74a1a19a4a975e1144f5a6fd9be9e5",
+    "docs/KNOWLEDGE_PROTOCOL.md": "51434ef741dd16df448bf10a9538ae141e4c0bd6",
+    "docs/REPOSITORY_CONTINUITY.md": "009b7c5339f28bbec6755907b61dba16ebfb6115",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md": "1fcd681f61d78d61eca198bb0aff2d9fe105909b",
+    "handoffs/RESEARCH_PACKET_TEMPLATE.md": "d8c0ec78e113ac652242e6195d641f424113b309",
+    "handoffs/templates/packet_fields.json": "7f22ccbe8dd64734aa797acd8a3d7b419d2cdc61",
+    "handoffs/CONTINUITY_TEMPLATE.md": "be711b37a908518495220c824d843f2167b278e7",
+    "STATE.md": "8a86edf6d1933f14468cd5ce5ec30fd282d9c660",
+    "research/MASTER_THEOREM_ROADMAP.md": "6da88f72e42f9d4d221d1fbd86f8815b490949b3"
+  },
+  "d354_manifest_blob": "29666b4c1e136c9666a028d23c4dda309e866394",
+  "physical_readback": {
+    "artifacts": 41,
+    "physical_bytes": 899637,
+    "manifest_sha256": "96b710a22cc9312ee5102cd7790a43270317980109ec3dab33a1035f5a896aa4",
+    "archive": {
+      "QUALIFICATION": {
+        "members": 100,
+        "uncompressed_bytes": 188045,
+        "sha256": "8622a5724262cbe9f63783724165aaa880f04e3eaa9b443e7830c1ed9bedfd2d"
+      },
+      "SCIENCE": {
+        "members": 50,
+        "uncompressed_bytes": 168202,
+        "sha256": "a50e6eab572035d706e6e6f19e3f6983e344ec9b912c957574054f4778aba640"
+      }
+    },
+    "read_bytes": 291955120,
+    "write_bytes": 12709812
+  },
+  "scope": "D355 intake read-only: physical bytes against predecessor Git blobs, all archived member hashes/CRC/lengths, zero scientific traversal; sole clean main and no matching competing native Git/Python writer observed.",
+  "separate_read_only_review": {
+    "role": "D354 operations and predecessor custody reviewer",
+    "physical_bytes": 899637,
+    "qualification_members": 100,
+    "science_members": 50,
+    "qualification_native_read": 506802235,
+    "qualification_native_write": 133256,
+    "qualification_charged_read": 534065211,
+    "qualification_charged_write": 27396232,
+    "discrepancies": 0
+  }
+}

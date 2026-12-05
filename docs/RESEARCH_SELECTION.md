@@ -142,3 +142,5 @@ D353's [single complete-milestone record](../evidence/validation/D353_LARGEST_SP
 The [separate D353 acceptance](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCEPTANCE.md) preserves all numerical dispositions and records the Director's advance to the safe-shell problem after [accounting reconciliation](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCOUNTING_ADDENDUM.md).
 
 D354's [single complete-milestone worksheet](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/DECISION.md) compares universal safe structural entry and supplied-rank component and pair reconstruction against direct and renewable alternatives. The [reviewed closeout](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/CLOSEOUT.md) records the completed provisional first-source comparison and keeps D342–D353 related-work history for independent Director C01/S04.
+
+The [separate D354 acceptance](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md) closes D354 and records the Director's PIVOT to adaptive deletion induction.

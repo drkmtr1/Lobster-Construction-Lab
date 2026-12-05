@@ -7209,7 +7209,7 @@ An actual safe A or B shell independently exists on every tree with at least fiv
   "id": "K-D354-SAFE-SHELL-PAIR-RECONSTRUCTION",
   "title": "Named safe-shell contraction and exact fixed-source paired reconstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D354"
   ],
@@ -7236,7 +7236,8 @@ An actual safe A or B shell independently exists on every tree with at least fiv
   "disposition": [
     "research/FINDINGS.md::## D354 universal safe shell and complementary-pair reconstruction",
     "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/MATH_REVIEW.md",
-    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/CLOSEOUT.md"
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/CLOSEOUT.md",
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/SOURCES.md",
@@ -7246,3 +7247,5 @@ An actual safe A or B shell independently exists on every tree with at least fiv
   "supersedes": []
 }
 ```
+
+Director acceptance applies to the exact D354 symbolic scope. All comparison dispositions retain their issued evidence level. [Separate acceptance](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md)
