@@ -7674,7 +7674,7 @@ The literal residual matrix separates symmetric reflection from strictly decreas
   "id": "K-D363-REFLECTION-INVOLUTION-NONVANISHING",
   "title": "Reflection cycle cancellation and all-placement grade-zero obstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D363"
   ],
@@ -7705,6 +7705,7 @@ The literal residual matrix separates symmetric reflection from strictly decreas
   ],
   "disposition": [
     "research/FINDINGS.md::## D363 reflection-involution algebra and grade-zero obstruction",
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/D363_ACCEPTANCE.md",
     "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/MATH_REVIEW.md",
     "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/CLOSEOUT.md"
   ],
