@@ -1,0 +1,9 @@
+# Codex handoff · D355 adaptive rank-gap induction · December 5, 2026
+
+D354's exact acceptance and custody were independently verified and separately published at `76cf7554d685c22c25a5d5ede129e1bd8dcce4f5` before Development. The complete named deletion menu and indexed rank-gap test now have independently reviewed proofs. P8 refutes universal arbitrary-source robustness across every deletion log. Adaptive existence on that path is independently supplied, and the universal adaptive question and exact ordinary residual remain open. [D354 acceptance](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md) · [D355 proofs](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/PROOFS.md) · [Exact all-log obstruction](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/ROBUST_OBSTRUCTION.md)
+
+All six admitted originals completed 77 log decisions. Discovery found 77 adaptive positives, 74 mixed logs and three all-liftable exhausted logs. Case 01 had no first-source positives and all 12 of its adaptive logs were positive. All comparisons remain PROVISIONAL, U was unvisited and no reruns occurred. The retained audit verified 77 actual original/reversal pairs and 74 complete adverse grids. [Outcomes](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/OUTCOME.md) · [Audit](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/AUDIT.json) · [Science and support accounts](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md)
+
+The single comparison completed the D355 exit and the D353–D355 related-task cadence. D342–D354 related work, D335/D309 and all prior exact domains and historical dispositions remain recorded. [Selection worksheet](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/DECISION.md) · [Manifest](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/MANIFEST.json)
+
+**Sole next action: independent Director C01/S04 review of D355, including full S04 reassessment.**

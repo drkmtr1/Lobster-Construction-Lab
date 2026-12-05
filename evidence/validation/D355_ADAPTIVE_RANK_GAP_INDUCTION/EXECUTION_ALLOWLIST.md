@@ -1,0 +1,17 @@
+# D355 staged executable support allowlist
+
+The structure-only operation was separately approved by the mathematical reviewer at the exact input/source identities in [MATH_REVIEW.md](MATH_REVIEW.md) before it ran. Its operand is the six exact profile rows and their literal reversed graphs. The operation constructs only named topology and inverse deletion logs. It neither constructs a labeling nor evaluates a rank predicate.
+
+The following stage is subject to separate independent implementation approval of the actual listed operation, topology, source/runtime identities and expected result before launch. Use canonical Windows project root and actual project-local Python 3.13 used at D354, with `-I -S -B`. Run the reviewed source bytes through the actual stdin controller using `Get-Content -Raw <entry355.py> | & <python> -I -S -B - freeze` and separately the same command with `fixtures`. Freeze prebinds all execution/import paths, includes ZIP/CP437 and setup, and performs no search. Fixtures native launch starts one serial attributed worker with exact receipt, identity and reject paths. Inputs, exact hand graphs, incidences, labels and placements are in the fixed fixture file. [Fixed controls](FIXTURES.json) · [Entry](entry355.py) · [Guard](guard355.py) · [Worker](worker355.py) · [Driver](driver355.py) · [Kernel](gap355.py)
+
+| Operand | Permitted support operation and expectation |
+|---|---|
+| Singleton, edge and P3 only | Lexicographic source enumeration of the exact retained graph, 1/2/4 graceful maps. Verify retained literal certificates and reversal. The displayed U witness is a retained tiny map and does not invoke unrestricted search. |
+| Hand star, simultaneous 20, split hosts and chain-good | One prescribed fixed-source, fixed-placement evaluation per explicit physical operand. Match independent literal spectra and complete original/reversal checks. |
+| Chain-bad and duplicate | One prescribed fixed placement per exact graph. Retain literal missing-weight mismatch and duplicate retained difference respectively. The entire chain-bad fixed-source statement rests on its symbolic exact star criterion. |
+| Oracle | One fixed P3 source and one actual P4 pendant restoration. Compare all four literal single-hole placements with the indexed evaluation. No graceful-source search on that original. |
+| Scope, identity | Renamed case-01 original and retained tree, missing release and retained prior identity are rejection-only. Exercise conditional U denial, actual omitted-log absence and wrong checker certificates. No research traversal. |
+| Node, wall, interrupt, memory, IPC | Exact fixed no-graph control loops/payloads. Check stored native stop type, sticky terminal state, worker drain, controlled commit failure and real sharing denial. |
+| Accounting | Exact fixed 64 KiB payload and D355 input read between native windows. Verify whole enclosing read/write telescopes, per-job heads, reserves and adverse synthetic records. |
+
+The production `log` and `ordinary` operations are excluded from support. Scientific release requires all seven executed D.1 elements, separate approval, fresh exact `RELEASE.json`, named operands and actual ready/go. The worker cannot enter U until verified all-log complete absence of E_D. The driver additionally checks the exact actual order and terminal result. Archive only retained declared local paths. Independently audit retained rows, certificates, native receipts and archives without generating new source ranks. [Issued limits](PACKET_ACCOUNT.md)

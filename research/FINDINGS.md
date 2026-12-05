@@ -7249,3 +7249,51 @@ An actual safe A or B shell independently exists on every tree with at least fiv
 ```
 
 Director acceptance applies to the exact D354 symbolic scope. All comparison dispositions retain their issued evidence level. [Separate acceptance](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md)
+
+## D355 rank-gap deletion and adaptive induction
+
+Complete connected one/two-name deletion preserves lobster structure. Ordered rank insertion has exact one-cut suffix and two-cut adjacent-inversion criteria with a polynomial indexed fixed-source test. An independent symbolic all-log P8 obstruction refutes universal arbitrary-source success while every log there has an adaptive example. The six Discovery originals completed 77 log decisions with 77 adaptive positives, 74 mixed and three all-liftable logs. Every numerical disposition remains PROVISIONAL, and U was unvisited. General adaptive compatibility and ordinary coverage remain open. [Proofs](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/PROOFS.md) · [Mathematical obstruction](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/ROBUST_OBSTRUCTION.md) · [Reviewed closeout](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D355-ADAPTIVE-RANK-GAP-INDUCTION",
+  "title": "Connected named deletion and exact one- or two-hole rank-gap reconstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D355"
+  ],
+  "aliases": [
+    "rank gap insertion",
+    "twenty displacement token",
+    "one or two vertex deletion",
+    "robust graceful sources"
+  ],
+  "mechanism": "Classify retained-weight offsets under one or two sorted label cuts and update indexed multiplicities to test every ordered physical hole assignment.",
+  "input": "An actual named tree and one of its connected one/two-name deletion logs with an independently graceful retained labeling.",
+  "topology": "Each finite tree in scope admits a connected deletion. All logs are single leaves, pairs of leaves or terminal leaf/degree-two chains. Connected induced retention preserves lobster structure.",
+  "domain": "Exact fixed-source scope for all named one/two-hole rank-preserving embeddings. All-log P8 robustness obstruction and scoped independently supplied adaptive positives.",
+  "ports": "Each actual retained host and each actual restored physical edge, including split hosts, terminal chains and either order of the inserted names.",
+  "resources": "Complete original labels and differences, indexed old edge weights, one/two missing labels and weights.",
+  "output": "Decide one-source compatibility and reconstruct a compact lift. Two cuts permit adjacent 20 inversions. All 77 Discovery log positives remain PROVISIONAL.",
+  "exclusion": "Universal arbitrary-source success is refuted. Universal existential adaptive selection and ordinary residual coverage remain open.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/PROOFS.md",
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/ROBUST_OBSTRUCTION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D355 rank-gap deletion and adaptive induction",
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/MATH_REVIEW.md",
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/SOURCES.md",
+    "evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/DECISION.md",
+    "handoffs/CODEX-20261205-d355-adaptive-rank-gap-induction.md"
+  ],
+  "supersedes": []
+}
+```

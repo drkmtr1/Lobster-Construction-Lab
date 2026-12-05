@@ -1995,3 +1995,7 @@ Exact original restoration and correct complementary-class counts can still leav
 ## D354 fixed-source and fixed-log safe-shell limitations
 
 Component reflection can restore an exact original whose output ranks have no graceful global quotient cut. Pair swapping can strictly exceed component reflection on a separately constructed fixed source. A fixed star-quotient log with two odd port quotas excludes every rank assignment. The one-port criterion requires a graceful root extreme, with the stated infinite positive and negative domains. These results leave adaptive safe-shell compatibility and ordinary feasibility open. [Exact limitations](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/LIMITS.md)
+
+## D355 independent arbitrary-source robustness
+
+The eight-vertex path supplies exact graceful retained sources that block every actual single-leaf, split two-leaf and terminal-chain log, while a second compatible map exists at every log. This excludes the universal arbitrary-independent-source guarantee. Separately, the root-zero star terminal-path criterion excludes exact fixed-source ranges, and the simultaneous two-cut inversion rules out a factorization of one prescribed lift into two individually graceful ordered unit moves. Universal existential adaptive selection, alternate lifts and the ordinary residual stay open. [All-log proof](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/ROBUST_OBSTRUCTION.md) · [Fixed-source proofs](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/PROOFS.md)

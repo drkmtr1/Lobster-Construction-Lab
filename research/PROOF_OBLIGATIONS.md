@@ -1992,3 +1992,7 @@ The named top-three reduction is lossless, and every actual tree in scope indepe
 ## D354 compatible independent shell and source selection
 
 Every tree in scope admits structural safe entry, and the exact P consumer reconstructs a supplied compatible source in polynomial time. Completing MT-03/04/07 requires independently selecting a compatible source and at least one physical shell throughout the ordinary residual, or an exact alternate ordinary supplier. Prospective leverage across MT-08–10 and a possible bypass of separate MT-12/13 remain conditional. Preserve D335/D309 and the direct and renewable alternatives. [Exact worksheet](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/DECISION.md) · [Reviewed limits](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/LIMITS.md)
+
+## D355 existential adaptive deletion compatibility
+
+Complete MT-03/04/07 requires independently compatible source selection at some actual connected deletion across the ordinary residual, or an exact ordinary bypass. The finite menu and polynomial fixed-source test do not supply that selection. The stronger universal arbitrary-source guarantee fails on P8, and the designated finite comparison remains PROVISIONAL. D335/D309, other structural and direct suppliers, and separate MT-12/13 renewal retain their exact scopes. [Selection](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/DECISION.md) · [Closeout](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md)

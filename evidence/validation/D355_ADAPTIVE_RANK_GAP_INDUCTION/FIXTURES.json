@@ -1,0 +1,756 @@
+{
+  "schema": 1,
+  "fixtures": {
+    "singleton": {
+      "operation": "tiny_sources",
+      "graph": {
+        "vertices": [
+          "a"
+        ],
+        "edges": []
+      },
+      "count": 1,
+      "expected": "PASS"
+    },
+    "edge": {
+      "operation": "tiny_sources",
+      "graph": {
+        "vertices": [
+          "a",
+          "b"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ]
+        ]
+      },
+      "count": 2,
+      "expected": "PASS"
+    },
+    "three": {
+      "operation": "tiny_sources",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      },
+      "count": 4,
+      "expected": "PASS"
+    },
+    "hand": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "x"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "x"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "hand",
+        "removed": [
+          "x"
+        ],
+        "retained": {
+          "vertices": [
+            "a",
+            "b"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "a",
+            "x"
+          ]
+        ]
+      },
+      "labels": {
+        "a": 0,
+        "b": 1
+      },
+      "expect_lift": true,
+      "explicit_cuts": [
+        2
+      ],
+      "explicit_order": [
+        2
+      ]
+    },
+    "twenty": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "x",
+          "y"
+        ],
+        "edges": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "4"
+          ],
+          [
+            "0",
+            "5"
+          ],
+          [
+            "0",
+            "6"
+          ],
+          [
+            "0",
+            "7"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "1",
+            "x"
+          ],
+          [
+            "7",
+            "y"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "twenty",
+        "removed": [
+          "x",
+          "y"
+        ],
+        "retained": {
+          "vertices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "edges": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "4"
+            ],
+            [
+              "0",
+              "5"
+            ],
+            [
+              "0",
+              "6"
+            ],
+            [
+              "0",
+              "7"
+            ],
+            [
+              "2",
+              "4"
+            ],
+            [
+              "3",
+              "6"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "1",
+            "x"
+          ],
+          [
+            "7",
+            "y"
+          ]
+        ]
+      },
+      "labels": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "expect_lift": true,
+      "explicit_cuts": [
+        3,
+        3
+      ],
+      "explicit_order": [
+        3,
+        4
+      ]
+    },
+    "split": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "x",
+          "y"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          [
+            "b",
+            "x"
+          ],
+          [
+            "a",
+            "y"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "split",
+        "removed": [
+          "x",
+          "y"
+        ],
+        "retained": {
+          "vertices": [
+            "a",
+            "b",
+            "c"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "b",
+            "x"
+          ],
+          [
+            "a",
+            "y"
+          ]
+        ]
+      },
+      "labels": {
+        "a": 0,
+        "b": 2,
+        "c": 1
+      },
+      "expect_lift": true,
+      "explicit_cuts": [
+        1,
+        3
+      ],
+      "explicit_order": [
+        1,
+        4
+      ]
+    },
+    "chain-good": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "x",
+          "y"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "c"
+          ],
+          [
+            "a",
+            "d"
+          ],
+          [
+            "a",
+            "e"
+          ],
+          [
+            "b",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "chain-good",
+        "removed": [
+          "x",
+          "y"
+        ],
+        "retained": {
+          "vertices": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "a",
+              "c"
+            ],
+            [
+              "a",
+              "d"
+            ],
+            [
+              "a",
+              "e"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "b",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "labels": {
+        "a": 0,
+        "b": 1,
+        "c": 2,
+        "d": 3,
+        "e": 4
+      },
+      "expect_lift": true,
+      "explicit_cuts": [
+        1,
+        1
+      ],
+      "explicit_order": [
+        1,
+        2
+      ]
+    },
+    "chain-bad": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "x",
+          "y"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "c"
+          ],
+          [
+            "a",
+            "d"
+          ],
+          [
+            "a",
+            "e"
+          ],
+          [
+            "b",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "chain-bad",
+        "removed": [
+          "x",
+          "y"
+        ],
+        "retained": {
+          "vertices": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "a",
+              "c"
+            ],
+            [
+              "a",
+              "d"
+            ],
+            [
+              "a",
+              "e"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "b",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ]
+        ]
+      },
+      "labels": {
+        "a": 0,
+        "b": 3,
+        "c": 1,
+        "d": 2,
+        "e": 4
+      },
+      "expect_lift": false,
+      "explicit_cuts": [
+        0,
+        5
+      ],
+      "explicit_order": [
+        0,
+        6
+      ],
+      "expected_placement": "MISSING_WEIGHT_MISMATCH"
+    },
+    "oracle": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "x"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          [
+            "c",
+            "x"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "oracle",
+        "removed": [
+          "x"
+        ],
+        "retained": {
+          "vertices": [
+            "a",
+            "b",
+            "c"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "c",
+            "x"
+          ]
+        ]
+      },
+      "labels": {
+        "a": 0,
+        "b": 2,
+        "c": 1
+      },
+      "expect_lift": true,
+      "explicit_cuts": null,
+      "explicit_order": null
+    },
+    "scope": {
+      "operation": "scope",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "identity",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "ipc",
+      "expected": "PASS"
+    },
+    "node-cap": {
+      "operation": "node-cap",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "interrupt",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "wall",
+      "expected": "INCOMPLETE"
+    },
+    "memory": {
+      "operation": "memory",
+      "expected": "PASS"
+    },
+    "accounting": {
+      "operation": "accounting",
+      "expected": "PASS"
+    },
+    "duplicate": {
+      "operation": "fixed_map",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "x"
+        ],
+        "edges": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "4"
+          ],
+          [
+            "0",
+            "5"
+          ],
+          [
+            "0",
+            "6"
+          ],
+          [
+            "0",
+            "7"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "1",
+            "x"
+          ]
+        ]
+      },
+      "log": {
+        "id": 1,
+        "kind": "duplicate",
+        "removed": [
+          "x"
+        ],
+        "retained": {
+          "vertices": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "edges": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "4"
+            ],
+            [
+              "0",
+              "5"
+            ],
+            [
+              "0",
+              "6"
+            ],
+            [
+              "0",
+              "7"
+            ],
+            [
+              "2",
+              "4"
+            ],
+            [
+              "3",
+              "6"
+            ]
+          ]
+        },
+        "removed_edges": [
+          [
+            "1",
+            "x"
+          ]
+        ]
+      },
+      "labels": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "expect_lift": false,
+      "explicit_cuts": [
+        3
+      ],
+      "explicit_order": [
+        3
+      ],
+      "expected_placement": "DUPLICATE_RETAINED"
+    }
+  },
+  "accounting": {
+    "seed": "independent D355 I/O fixture",
+    "bytes": 65536
+  }
+}

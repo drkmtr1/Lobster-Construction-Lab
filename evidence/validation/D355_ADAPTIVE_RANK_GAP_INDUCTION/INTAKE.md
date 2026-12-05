@@ -1,0 +1,7 @@
+# D355 reconciled authority
+
+December 5, 2026, Hawaiʻi. Direct GitHub E02 retrieval, local HEAD/tracking, native main-only read and one clean canonical main worktree matched `08e493d599fefba35f0fb555d78b990ad9af654c`. No matching competing project Python/Git writer was observed. The complete operative r9 baseline, Director v41 mirror, AGENTS r7, execution r7, selection r9, context r6, operations, knowledge, continuity and r9 templates are bound in the custody record. The protected tag and peel, unchanged checker and both read-only upstream main checkpoints match. [Custody and governing identities](D354_CUSTODY.json)
+
+A separate reviewer independently rehashed all 41 manifested files and verified 150 archived members. Read/write telescopes and reserves reconcile. D354 allowances are closed. Its exact separate Director acceptance was published and read back at `76cf7554d685c22c25a5d5ede129e1bd8dcce4f5`, parent `08e493d599fefba35f0fb555d78b990ad9af654c`; live STATE blob `fbf89b3a679627c4245dd80aa199bba485153d7a`. The independent GitHub readback also retrieved all four E02 files at that publication. D355 Development began only after this readback. [Separate acceptance](D354_ACCEPTANCE.md)
+
+D355 alone is Owner-forwarded. The literal six profiles were extracted from the issued message into a separate frozen input before candidate generation. One canonical integrator. Director PIVOT and C02 KEEP v41. [Issued packet](ISSUED_PACKET.md) · [Literal issued roster](ISSUED_PROFILES.json)
