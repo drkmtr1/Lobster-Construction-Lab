@@ -1,0 +1,446 @@
+{
+  "status": "PASS_RETAINED_RECORDS",
+  "scope": "retained boundaries and literal witnesses; no count replay",
+  "release_sha256": "18d8d3e1ee080ccfa89c3dc9ab9a4b651b8b35994356bcdb00358fb7a5c101e1",
+  "freeze_sha256": "35a8decf45d5c95080dcbda54c5de34791abef41620630d7336f6ced03f2dd53",
+  "start_sha256": "e2d5bf7be46766f8fea21006bd85a39a142584c7d11b035c0ea54bfcfa7fb6b2",
+  "terminal_sha256": "17773e75ba44ea378bef48e2cba1847c8cbf9a610d6475cba05af6a40b12f199",
+  "checker_sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+  "archive": {
+    "index_sha256": "8c005d34321143c7e280f98dd6ef5ada67ee65753a468aaee720997ecb43d281",
+    "parts": [
+      {
+        "path": "SCIENCE_R1_RAW_01.zip",
+        "sha256": "8fa70fbb884d71e348f21682c72bb284dee74ff69682aa79076dff961031716c",
+        "members": 50,
+        "bytes": 30460,
+        "uncompressed": 90782
+      }
+    ]
+  },
+  "results": [
+    {
+      "original": "case-01",
+      "status": "PROVISIONAL",
+      "outcome": "G2_POSITIVE",
+      "trace": {
+        "phase_a": {
+          "rows": 120,
+          "unvisited": 0,
+          "g1_positive": 12,
+          "g2_positive": 12
+        },
+        "phase_b": {
+          "rows": 0,
+          "unvisited": 15120,
+          "modes": {
+            "R": 0,
+            "X": 0,
+            "M": 0,
+            "T": 0,
+            "B": 0
+          },
+          "parity_trials": 0,
+          "parity_skipped_after_first_odd": 0,
+          "unvisited_due_to_g2": true
+        },
+        "first_ordinals": {
+          "first_g1": 4,
+          "first_g2": 4,
+          "first_g3": null,
+          "first_odd": null
+        },
+        "first_g3_mode": null,
+        "next_row": null
+      },
+      "longest_row": 14,
+      "trace_bytes": 1572,
+      "trace_charge": 2870720,
+      "checked_witnesses": {
+        "occurrences": [
+          {
+            "predicate": "first_g1",
+            "ordinal": 4,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          },
+          {
+            "predicate": "first_g2",
+            "ordinal": 4,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          }
+        ],
+        "distinct_checker_pairs": 1,
+        "differences_per_direction": 9
+      }
+    },
+    {
+      "original": "case-02",
+      "status": "PROVISIONAL",
+      "outcome": "G2_POSITIVE",
+      "trace": {
+        "phase_a": {
+          "rows": 120,
+          "unvisited": 0,
+          "g1_positive": 2,
+          "g2_positive": 3
+        },
+        "phase_b": {
+          "rows": 0,
+          "unvisited": 25200,
+          "modes": {
+            "R": 0,
+            "X": 0,
+            "M": 0,
+            "T": 0,
+            "B": 0
+          },
+          "parity_trials": 0,
+          "parity_skipped_after_first_odd": 0,
+          "unvisited_due_to_g2": true
+        },
+        "first_ordinals": {
+          "first_g1": 28,
+          "first_g2": 28,
+          "first_g3": null,
+          "first_odd": null
+        },
+        "first_g3_mode": null,
+        "next_row": null
+      },
+      "longest_row": 14,
+      "trace_bytes": 1572,
+      "trace_charge": 2870720,
+      "checked_witnesses": {
+        "occurrences": [
+          {
+            "predicate": "first_g1",
+            "ordinal": 28,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          },
+          {
+            "predicate": "first_g2",
+            "ordinal": 28,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          }
+        ],
+        "distinct_checker_pairs": 1,
+        "differences_per_direction": 10
+      }
+    },
+    {
+      "original": "case-03",
+      "status": "PROVISIONAL",
+      "outcome": "G2_POSITIVE",
+      "trace": {
+        "phase_a": {
+          "rows": 120,
+          "unvisited": 0,
+          "g1_positive": 0,
+          "g2_positive": 2
+        },
+        "phase_b": {
+          "rows": 0,
+          "unvisited": 15120,
+          "modes": {
+            "R": 0,
+            "X": 0,
+            "M": 0,
+            "T": 0,
+            "B": 0
+          },
+          "parity_trials": 0,
+          "parity_skipped_after_first_odd": 0,
+          "unvisited_due_to_g2": true
+        },
+        "first_ordinals": {
+          "first_g1": null,
+          "first_g2": 4,
+          "first_g3": null,
+          "first_odd": null
+        },
+        "first_g3_mode": null,
+        "next_row": null
+      },
+      "longest_row": 14,
+      "trace_bytes": 1572,
+      "trace_charge": 2870720,
+      "checked_witnesses": {
+        "occurrences": [
+          {
+            "predicate": "first_g2",
+            "ordinal": 4,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          }
+        ],
+        "distinct_checker_pairs": 1,
+        "differences_per_direction": 9
+      }
+    },
+    {
+      "original": "case-04",
+      "status": "PROVISIONAL",
+      "outcome": "G3_POSITIVE",
+      "trace": {
+        "phase_a": {
+          "rows": 24,
+          "unvisited": 0,
+          "g1_positive": 0,
+          "g2_positive": 0
+        },
+        "phase_b": {
+          "rows": 160,
+          "unvisited": 2720,
+          "modes": {
+            "R": 25,
+            "X": 134,
+            "M": 0,
+            "T": 1,
+            "B": 0
+          },
+          "parity_trials": 15,
+          "parity_skipped_after_first_odd": 119,
+          "unvisited_due_to_g2": false
+        },
+        "first_ordinals": {
+          "first_g1": null,
+          "first_g2": null,
+          "first_g3": 160,
+          "first_odd": 16
+        },
+        "first_g3_mode": "T",
+        "next_row": null
+      },
+      "longest_row": 19,
+      "trace_bytes": 3190,
+      "trace_charge": 4229408,
+      "checked_witnesses": {
+        "occurrences": [
+          {
+            "predicate": "first_g3",
+            "ordinal": 160,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          },
+          {
+            "predicate": "first_odd",
+            "ordinal": 16,
+            "integer_count": 3,
+            "increasing_ok": false,
+            "decreasing_ok": false
+          }
+        ],
+        "distinct_checker_pairs": 2,
+        "differences_per_direction": 20
+      }
+    },
+    {
+      "original": "case-05",
+      "status": "PROVISIONAL",
+      "outcome": "G2_POSITIVE",
+      "trace": {
+        "phase_a": {
+          "rows": 120,
+          "unvisited": 0,
+          "g1_positive": 1,
+          "g2_positive": 6
+        },
+        "phase_b": {
+          "rows": 0,
+          "unvisited": 15120,
+          "modes": {
+            "R": 0,
+            "X": 0,
+            "M": 0,
+            "T": 0,
+            "B": 0
+          },
+          "parity_trials": 0,
+          "parity_skipped_after_first_odd": 0,
+          "unvisited_due_to_g2": true
+        },
+        "first_ordinals": {
+          "first_g1": 41,
+          "first_g2": 11,
+          "first_g3": null,
+          "first_odd": null
+        },
+        "first_g3_mode": null,
+        "next_row": null
+      },
+      "longest_row": 14,
+      "trace_bytes": 1572,
+      "trace_charge": 2870720,
+      "checked_witnesses": {
+        "occurrences": [
+          {
+            "predicate": "first_g1",
+            "ordinal": 41,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          },
+          {
+            "predicate": "first_g2",
+            "ordinal": 11,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          }
+        ],
+        "distinct_checker_pairs": 2,
+        "differences_per_direction": 18
+      }
+    },
+    {
+      "original": "case-06",
+      "status": "PROVISIONAL",
+      "outcome": "G2_POSITIVE",
+      "trace": {
+        "phase_a": {
+          "rows": 720,
+          "unvisited": 0,
+          "g1_positive": 0,
+          "g2_positive": 5
+        },
+        "phase_b": {
+          "rows": 0,
+          "unvisited": 181440,
+          "modes": {
+            "R": 0,
+            "X": 0,
+            "M": 0,
+            "T": 0,
+            "B": 0
+          },
+          "parity_trials": 0,
+          "parity_skipped_after_first_odd": 0,
+          "unvisited_due_to_g2": true
+        },
+        "first_ordinals": {
+          "first_g1": null,
+          "first_g2": 18,
+          "first_g3": null,
+          "first_odd": null
+        },
+        "first_g3_mode": null,
+        "next_row": null
+      },
+      "longest_row": 14,
+      "trace_bytes": 9972,
+      "trace_charge": 15279040,
+      "checked_witnesses": {
+        "occurrences": [
+          {
+            "predicate": "first_g2",
+            "ordinal": 18,
+            "integer_count": 1,
+            "increasing_ok": false,
+            "decreasing_ok": true
+          }
+        ],
+        "distinct_checker_pairs": 1,
+        "differences_per_direction": 10
+      }
+    }
+  ],
+  "outer_aggregate_io": {
+    "read_bytes": {
+      "native": 245255742,
+      "job_windows": 220390838,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 24691305
+        },
+        {
+          "job": "science-case-02",
+          "before": 33731
+        },
+        {
+          "job": "science-case-03",
+          "before": 33761
+        },
+        {
+          "job": "science-case-04",
+          "before": 33590
+        },
+        {
+          "job": "science-case-05",
+          "before": 33800
+        },
+        {
+          "job": "science-case-06",
+          "before": 33747
+        }
+      ],
+      "tail": 4970,
+      "reserved": 12582912,
+      "charge": 257838654
+    },
+    "write_bytes": {
+      "native": 59254,
+      "job_windows": 27877,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 832
+        },
+        {
+          "job": "science-case-02",
+          "before": 5116
+        },
+        {
+          "job": "science-case-03",
+          "before": 5146
+        },
+        {
+          "job": "science-case-04",
+          "before": 4975
+        },
+        {
+          "job": "science-case-05",
+          "before": 5185
+        },
+        {
+          "job": "science-case-06",
+          "before": 5132
+        }
+      ],
+      "tail": 4991,
+      "reserved": 12582912,
+      "charge": 12642166
+    }
+  },
+  "outer_native": {
+    "user_ticks": 10625000,
+    "kernel_ticks": 7968750,
+    "started": 7,
+    "active": 1,
+    "read_bytes": 245255742,
+    "write_bytes": 59254,
+    "peak_process_commit": 16707584,
+    "peak_job_commit": 30457856
+  },
+  "charged_counters": {
+    "attempts": 6236,
+    "events": 45055080,
+    "read_bytes": 257838654,
+    "write_bytes": 12642166,
+    "raw_bytes": 812101
+  },
+  "charged_native_cpu_seconds": 3.359375,
+  "charged_wall_through_last_job_window_seconds": 5.291,
+  "unvisited": [],
+  "stop_gate": null
+}

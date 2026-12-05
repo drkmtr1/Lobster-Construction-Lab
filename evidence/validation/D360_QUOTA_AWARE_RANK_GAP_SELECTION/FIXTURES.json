@@ -1,0 +1,1283 @@
+{
+  "task": "D360",
+  "fixtures": {
+    "single": {
+      "operation": "literal",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a"
+          ],
+          "edges": []
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a"
+          ],
+          "edges": []
+        },
+        "reversal_map": {
+          "a": "rev:a"
+        }
+      },
+      "labels": {
+        "a": 0
+      }
+    },
+    "edge": {
+      "operation": "literal",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a",
+            "b"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a",
+            "rev:b"
+          ],
+          "edges": [
+            [
+              "rev:a",
+              "rev:b"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a": "rev:a",
+          "b": "rev:b"
+        }
+      },
+      "labels": {
+        "a": 0,
+        "b": 1
+      }
+    },
+    "path-anti": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "x0",
+            "x1",
+            "x2",
+            "x3"
+          ],
+          "edges": [
+            [
+              "x1",
+              "x2"
+            ],
+            [
+              "x1",
+              "x0"
+            ],
+            [
+              "x2",
+              "x3"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:x0",
+            "rev:x1",
+            "rev:x2",
+            "rev:x3"
+          ],
+          "edges": [
+            [
+              "rev:x1",
+              "rev:x2"
+            ],
+            [
+              "rev:x1",
+              "rev:x0"
+            ],
+            [
+              "rev:x2",
+              "rev:x3"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "x0": "rev:x0",
+          "x1": "rev:x1",
+          "x2": "rev:x2",
+          "x3": "rev:x3"
+        },
+        "core": [
+          "x1",
+          "x2"
+        ],
+        "core_edges": [
+          [
+            "x1",
+            "x2"
+          ]
+        ],
+        "hosts": [
+          "x1",
+          "x2"
+        ],
+        "pools": [
+          [
+            "x0"
+          ],
+          [
+            "x3"
+          ]
+        ],
+        "quotas": [
+          1,
+          1
+        ],
+        "order": 4,
+        "pendants": 2
+      },
+      "core": [
+        0,
+        2
+      ],
+      "integer": 1,
+      "extreme": [
+        false,
+        true
+      ],
+      "ranks": [
+        0,
+        1
+      ],
+      "reverse_gap": [
+        1,
+        1
+      ],
+      "wrong_map": [
+        "x0",
+        "x3"
+      ]
+    },
+    "reverse-gap": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4"
+          ],
+          "edges": [
+            [
+              "x1",
+              "x2"
+            ],
+            [
+              "x2",
+              "x3"
+            ],
+            [
+              "x1",
+              "x0"
+            ],
+            [
+              "x3",
+              "x4"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:x0",
+            "rev:x1",
+            "rev:x2",
+            "rev:x3",
+            "rev:x4"
+          ],
+          "edges": [
+            [
+              "rev:x1",
+              "rev:x2"
+            ],
+            [
+              "rev:x2",
+              "rev:x3"
+            ],
+            [
+              "rev:x1",
+              "rev:x0"
+            ],
+            [
+              "rev:x3",
+              "rev:x4"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "x0": "rev:x0",
+          "x1": "rev:x1",
+          "x2": "rev:x2",
+          "x3": "rev:x3",
+          "x4": "rev:x4"
+        },
+        "core": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "core_edges": [
+          [
+            "x1",
+            "x2"
+          ],
+          [
+            "x2",
+            "x3"
+          ]
+        ],
+        "hosts": [
+          "x1",
+          "x3"
+        ],
+        "pools": [
+          [
+            "x0"
+          ],
+          [
+            "x4"
+          ]
+        ],
+        "quotas": [
+          1,
+          1
+        ],
+        "order": 5,
+        "pendants": 2
+      },
+      "core": [
+        0,
+        3,
+        1
+      ],
+      "integer": 1,
+      "extreme": [
+        false,
+        true
+      ],
+      "ranks": [
+        0,
+        2,
+        1
+      ],
+      "reverse_gap": [
+        0,
+        1
+      ]
+    },
+    "monotone": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4",
+            "x5"
+          ],
+          "edges": [
+            [
+              "x1",
+              "x2"
+            ],
+            [
+              "x2",
+              "x3"
+            ],
+            [
+              "x3",
+              "x4"
+            ],
+            [
+              "x1",
+              "x0"
+            ],
+            [
+              "x4",
+              "x5"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:x0",
+            "rev:x1",
+            "rev:x2",
+            "rev:x3",
+            "rev:x4",
+            "rev:x5"
+          ],
+          "edges": [
+            [
+              "rev:x1",
+              "rev:x2"
+            ],
+            [
+              "rev:x2",
+              "rev:x3"
+            ],
+            [
+              "rev:x3",
+              "rev:x4"
+            ],
+            [
+              "rev:x1",
+              "rev:x0"
+            ],
+            [
+              "rev:x4",
+              "rev:x5"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "x0": "rev:x0",
+          "x1": "rev:x1",
+          "x2": "rev:x2",
+          "x3": "rev:x3",
+          "x4": "rev:x4",
+          "x5": "rev:x5"
+        },
+        "core": [
+          "x1",
+          "x2",
+          "x3",
+          "x4"
+        ],
+        "core_edges": [
+          [
+            "x1",
+            "x2"
+          ],
+          [
+            "x2",
+            "x3"
+          ],
+          [
+            "x3",
+            "x4"
+          ]
+        ],
+        "hosts": [
+          "x1",
+          "x4"
+        ],
+        "pools": [
+          [
+            "x0"
+          ],
+          [
+            "x5"
+          ]
+        ],
+        "quotas": [
+          1,
+          1
+        ],
+        "order": 6,
+        "pendants": 2
+      },
+      "core": [
+        0,
+        5,
+        1,
+        2
+      ],
+      "integer": 1,
+      "extreme": [
+        true,
+        false
+      ]
+    },
+    "uniform-exception": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "c",
+            "c1",
+            "c2",
+            "u",
+            "u1",
+            "v",
+            "v1"
+          ],
+          "edges": [
+            [
+              "c",
+              "u"
+            ],
+            [
+              "c",
+              "v"
+            ],
+            [
+              "c",
+              "c1"
+            ],
+            [
+              "c",
+              "c2"
+            ],
+            [
+              "u",
+              "u1"
+            ],
+            [
+              "v",
+              "v1"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:c",
+            "rev:c1",
+            "rev:c2",
+            "rev:u",
+            "rev:u1",
+            "rev:v",
+            "rev:v1"
+          ],
+          "edges": [
+            [
+              "rev:c",
+              "rev:u"
+            ],
+            [
+              "rev:c",
+              "rev:v"
+            ],
+            [
+              "rev:c",
+              "rev:c1"
+            ],
+            [
+              "rev:c",
+              "rev:c2"
+            ],
+            [
+              "rev:u",
+              "rev:u1"
+            ],
+            [
+              "rev:v",
+              "rev:v1"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "c": "rev:c",
+          "c1": "rev:c1",
+          "c2": "rev:c2",
+          "u": "rev:u",
+          "u1": "rev:u1",
+          "v": "rev:v",
+          "v1": "rev:v1"
+        },
+        "core": [
+          "c",
+          "u",
+          "v"
+        ],
+        "core_edges": [
+          [
+            "c",
+            "u"
+          ],
+          [
+            "c",
+            "v"
+          ]
+        ],
+        "hosts": [
+          "c",
+          "u",
+          "v"
+        ],
+        "pools": [
+          [
+            "c1",
+            "c2"
+          ],
+          [
+            "u1"
+          ],
+          [
+            "v1"
+          ]
+        ],
+        "quotas": [
+          2,
+          1,
+          1
+        ],
+        "order": 7,
+        "pendants": 4
+      },
+      "core": [
+        0,
+        2,
+        4
+      ],
+      "integer": 1,
+      "extreme": [
+        false,
+        true
+      ],
+      "ranks": [
+        0,
+        1,
+        2
+      ],
+      "reverse_gap": [
+        1,
+        1
+      ]
+    },
+    "branched-g2": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "b1",
+            "b2",
+            "b3",
+            "b4",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "edges": [
+            [
+              "p0",
+              "p4"
+            ],
+            [
+              "p0",
+              "p3"
+            ],
+            [
+              "p1",
+              "p3"
+            ],
+            [
+              "p2",
+              "p3"
+            ],
+            [
+              "p1",
+              "b1"
+            ],
+            [
+              "p2",
+              "b2"
+            ],
+            [
+              "p2",
+              "b3"
+            ],
+            [
+              "p4",
+              "b4"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:b1",
+            "rev:b2",
+            "rev:b3",
+            "rev:b4",
+            "rev:p0",
+            "rev:p1",
+            "rev:p2",
+            "rev:p3",
+            "rev:p4"
+          ],
+          "edges": [
+            [
+              "rev:p0",
+              "rev:p4"
+            ],
+            [
+              "rev:p0",
+              "rev:p3"
+            ],
+            [
+              "rev:p1",
+              "rev:p3"
+            ],
+            [
+              "rev:p2",
+              "rev:p3"
+            ],
+            [
+              "rev:p1",
+              "rev:b1"
+            ],
+            [
+              "rev:p2",
+              "rev:b2"
+            ],
+            [
+              "rev:p2",
+              "rev:b3"
+            ],
+            [
+              "rev:p4",
+              "rev:b4"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "b1": "rev:b1",
+          "b2": "rev:b2",
+          "b3": "rev:b3",
+          "b4": "rev:b4",
+          "p0": "rev:p0",
+          "p1": "rev:p1",
+          "p2": "rev:p2",
+          "p3": "rev:p3",
+          "p4": "rev:p4"
+        },
+        "core": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "core_edges": [
+          [
+            "p0",
+            "p4"
+          ],
+          [
+            "p0",
+            "p3"
+          ],
+          [
+            "p1",
+            "p3"
+          ],
+          [
+            "p2",
+            "p3"
+          ]
+        ],
+        "hosts": [
+          "p1",
+          "p2",
+          "p4"
+        ],
+        "pools": [
+          [
+            "b1"
+          ],
+          [
+            "b2",
+            "b3"
+          ],
+          [
+            "b4"
+          ]
+        ],
+        "quotas": [
+          1,
+          2,
+          1
+        ],
+        "order": 9,
+        "pendants": 4
+      },
+      "core": [
+        0,
+        2,
+        3,
+        6,
+        8
+      ],
+      "integer": 1,
+      "extreme": [
+        false,
+        true
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reverse_gap": [
+        0,
+        1
+      ]
+    },
+    "l7-odd": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "a0",
+            "a1",
+            "a2",
+            "b0",
+            "b1",
+            "b2",
+            "b3",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "u",
+              "v"
+            ],
+            [
+              "u",
+              "a0"
+            ],
+            [
+              "u",
+              "a1"
+            ],
+            [
+              "u",
+              "a2"
+            ],
+            [
+              "v",
+              "b0"
+            ],
+            [
+              "v",
+              "b1"
+            ],
+            [
+              "v",
+              "b2"
+            ],
+            [
+              "v",
+              "b3"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a0",
+            "rev:a1",
+            "rev:a2",
+            "rev:b0",
+            "rev:b1",
+            "rev:b2",
+            "rev:b3",
+            "rev:u",
+            "rev:v"
+          ],
+          "edges": [
+            [
+              "rev:u",
+              "rev:v"
+            ],
+            [
+              "rev:u",
+              "rev:a0"
+            ],
+            [
+              "rev:u",
+              "rev:a1"
+            ],
+            [
+              "rev:u",
+              "rev:a2"
+            ],
+            [
+              "rev:v",
+              "rev:b0"
+            ],
+            [
+              "rev:v",
+              "rev:b1"
+            ],
+            [
+              "rev:v",
+              "rev:b2"
+            ],
+            [
+              "rev:v",
+              "rev:b3"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a0": "rev:a0",
+          "a1": "rev:a1",
+          "a2": "rev:a2",
+          "b0": "rev:b0",
+          "b1": "rev:b1",
+          "b2": "rev:b2",
+          "b3": "rev:b3",
+          "u": "rev:u",
+          "v": "rev:v"
+        },
+        "core": [
+          "u",
+          "v"
+        ],
+        "core_edges": [
+          [
+            "u",
+            "v"
+          ]
+        ],
+        "hosts": [
+          "u",
+          "v"
+        ],
+        "pools": [
+          [
+            "a0",
+            "a1",
+            "a2"
+          ],
+          [
+            "b0",
+            "b1",
+            "b2",
+            "b3"
+          ]
+        ],
+        "quotas": [
+          3,
+          4
+        ],
+        "order": 9,
+        "pendants": 7
+      },
+      "core": [
+        0,
+        5
+      ],
+      "integer": 1,
+      "extreme": [
+        false,
+        true
+      ]
+    },
+    "odd-non-extremal": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "a0",
+            "a1",
+            "b0",
+            "b1",
+            "b2",
+            "b3",
+            "u",
+            "v"
+          ],
+          "edges": [
+            [
+              "u",
+              "v"
+            ],
+            [
+              "u",
+              "a0"
+            ],
+            [
+              "u",
+              "a1"
+            ],
+            [
+              "v",
+              "b0"
+            ],
+            [
+              "v",
+              "b1"
+            ],
+            [
+              "v",
+              "b2"
+            ],
+            [
+              "v",
+              "b3"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a0",
+            "rev:a1",
+            "rev:b0",
+            "rev:b1",
+            "rev:b2",
+            "rev:b3",
+            "rev:u",
+            "rev:v"
+          ],
+          "edges": [
+            [
+              "rev:u",
+              "rev:v"
+            ],
+            [
+              "rev:u",
+              "rev:a0"
+            ],
+            [
+              "rev:u",
+              "rev:a1"
+            ],
+            [
+              "rev:v",
+              "rev:b0"
+            ],
+            [
+              "rev:v",
+              "rev:b1"
+            ],
+            [
+              "rev:v",
+              "rev:b2"
+            ],
+            [
+              "rev:v",
+              "rev:b3"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a0": "rev:a0",
+          "a1": "rev:a1",
+          "b0": "rev:b0",
+          "b1": "rev:b1",
+          "b2": "rev:b2",
+          "b3": "rev:b3",
+          "u": "rev:u",
+          "v": "rev:v"
+        },
+        "core": [
+          "u",
+          "v"
+        ],
+        "core_edges": [
+          [
+            "u",
+            "v"
+          ]
+        ],
+        "hosts": [
+          "u",
+          "v"
+        ],
+        "pools": [
+          [
+            "a0",
+            "a1"
+          ],
+          [
+            "b0",
+            "b1",
+            "b2",
+            "b3"
+          ]
+        ],
+        "quotas": [
+          2,
+          4
+        ],
+        "order": 8,
+        "pendants": 6
+      },
+      "core": [
+        0,
+        7
+      ],
+      "integer": 3,
+      "extreme": [
+        false,
+        false
+      ]
+    },
+    "duplicate-weight": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "x4"
+          ],
+          "edges": [
+            [
+              "x1",
+              "x2"
+            ],
+            [
+              "x2",
+              "x3"
+            ],
+            [
+              "x1",
+              "x0"
+            ],
+            [
+              "x3",
+              "x4"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:x0",
+            "rev:x1",
+            "rev:x2",
+            "rev:x3",
+            "rev:x4"
+          ],
+          "edges": [
+            [
+              "rev:x1",
+              "rev:x2"
+            ],
+            [
+              "rev:x2",
+              "rev:x3"
+            ],
+            [
+              "rev:x1",
+              "rev:x0"
+            ],
+            [
+              "rev:x3",
+              "rev:x4"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "x0": "rev:x0",
+          "x1": "rev:x1",
+          "x2": "rev:x2",
+          "x3": "rev:x3",
+          "x4": "rev:x4"
+        },
+        "core": [
+          "x1",
+          "x2",
+          "x3"
+        ],
+        "core_edges": [
+          [
+            "x1",
+            "x2"
+          ],
+          [
+            "x2",
+            "x3"
+          ]
+        ],
+        "hosts": [
+          "x1",
+          "x3"
+        ],
+        "pools": [
+          [
+            "x0"
+          ],
+          [
+            "x4"
+          ]
+        ],
+        "quotas": [
+          1,
+          1
+        ],
+        "order": 5,
+        "pendants": 2
+      },
+      "core": [
+        0,
+        2,
+        4
+      ],
+      "integer": null,
+      "extreme": null,
+      "duplicate": true
+    },
+    "wrong-spectrum": {
+      "operation": "fixed-selection",
+      "expected": "PASS",
+      "target": {
+        "original": {
+          "vertices": [
+            "x0",
+            "x1",
+            "x2",
+            "x3"
+          ],
+          "edges": [
+            [
+              "x1",
+              "x2"
+            ],
+            [
+              "x1",
+              "x0"
+            ],
+            [
+              "x2",
+              "x3"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:x0",
+            "rev:x1",
+            "rev:x2",
+            "rev:x3"
+          ],
+          "edges": [
+            [
+              "rev:x1",
+              "rev:x2"
+            ],
+            [
+              "rev:x1",
+              "rev:x0"
+            ],
+            [
+              "rev:x2",
+              "rev:x3"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "x0": "rev:x0",
+          "x1": "rev:x1",
+          "x2": "rev:x2",
+          "x3": "rev:x3"
+        },
+        "core": [
+          "x1",
+          "x2"
+        ],
+        "core_edges": [
+          [
+            "x1",
+            "x2"
+          ]
+        ],
+        "hosts": [
+          "x1",
+          "x2"
+        ],
+        "pools": [
+          [
+            "x0"
+          ],
+          [
+            "x3"
+          ]
+        ],
+        "quotas": [
+          1,
+          1
+        ],
+        "order": 4,
+        "pendants": 2
+      },
+      "core": [
+        0,
+        1
+      ],
+      "integer": 0,
+      "extreme": [
+        false,
+        false
+      ]
+    },
+    "prefix-order": {
+      "operation": "prefix-order",
+      "expected": "PASS"
+    },
+    "scope": {
+      "operation": "scope",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "identity",
+      "expected": "PASS"
+    },
+    "accounting": {
+      "operation": "accounting",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "ipc",
+      "expected": "PASS"
+    },
+    "memory": {
+      "operation": "memory",
+      "expected": "PASS"
+    },
+    "node-cap": {
+      "operation": "node-cap",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "interrupt",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "wall",
+      "expected": "INCOMPLETE"
+    }
+  },
+  "accounting": {
+    "seed": "D360-native-paired-read-write ",
+    "bytes": 1048576
+  }
+}

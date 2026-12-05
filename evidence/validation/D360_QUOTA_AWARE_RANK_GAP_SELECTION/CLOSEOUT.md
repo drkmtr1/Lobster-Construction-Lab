@@ -1,0 +1,19 @@
+# D360 reviewed closeout
+
+D360 completed the one admitted discriminator. The Director previously retained A4, coupled MT-03/04/11, on the exact original D358 residual R₀. The D357–D359 related-work boundary prompted a tactical pivot from terminal promotion to direct quota-aware rank geometry, with full S04 comparison in the single worksheet. D360 leaves A4.2 open. [Exact closure decision](DECISION.md) [Roadmap](../../../research/MASTER_THEOREM_ROADMAP.md)
+
+## Reviewed symbolic scope
+
+The exact square-sum moment identifies unique compatible pools at either literal extremum. G1's aligned reverse-gap equations reduce to orbit widths and actual core rank-span rows, including empty gaps and any independently available actual rank-zero host. G2 has an exact unrestricted-rank weighted-core complement from the doubling-permuted widths. Independently chosen zigzag path ranks supply G2 for every actual path-core quota vector. A distinct unbounded branched family permits independent heterogeneous widths under one exact equality. With distinct positive width subset sums, every feasible G2 order forces the core to be the zigzag path, excluding G2 throughout that branched input family. Neither general G3 nor ordinary gracefulness is excluded. G3 is exactly a finite family of guarded integer-affine interval systems at fixed core order, with a scoped independent antitone continuation at its actual endpoint interface. [Proofs](PROOFS.md) [Independent math](MATH_REVIEW.md) [Scoped roadmap review](ROADMAP_REVIEW.md)
+
+## Comparative Discovery and accounting
+
+All six initial jobs sealed. The 1,224 complete A rank vectors give 15 G1 and 28 G2 occurrences. Five originals have first G2 witnesses, and their additional G3 and parity traversals were UNVISITED. Case 04 had no G1/G2 in completed A, then found an earlier odd non-G3 placement at normalized ordinal 16 with integer count three and an antitone G3 witness at normalized ordinal 160 with integer count one. Its normalized B prefix kept 160 frames, used 15 parity trials and skipped 119 later parity calls after the odd positive. The other 254,720 possible B frames were unvisited across the full roster. Every numerical disposition stays **PROVISIONAL**. [Detailed comparison](OUTCOME.md) [Raw evidence](SCIENCE_R1_RAW_INDEX.json)
+
+The separate audit verified retained exact ordinals and phase gates, ten first-positive occurrences and eight distinct original/reversal certificate pairs with 76 actual differences per direction. It inspected retained count receipts and did no pool-count or candidate replay. The executed native qualification and release were separately verified before science. All native jobs drained and three unused qualifying rerun reserves close. [Retained audit](AUDIT.json) [Independent review](INDEPENDENT_REVIEW.md) [Science account](SCIENCE_ACCOUNT.json) [Support and recovery](SUPPORT_ACCOUNT.md)
+
+## Actual effects and STOP
+
+MT-03/04/11 gain exact conditional selection consumers and the independently supplied narrow families. Complete compatible supply throughout fixed R₀ stays open. The phase contrast shows what is lost at the prescribed reverse-gap interface on the bounded comparison, with case 04 requiring a different actual geometry there. MT-06 and MT-08–10 retain their exact scopes and prospective leverage only. MT-07 and MT-12/13 remain independent alternate or enabling routes at their accepted boundaries. MT-01/02/05, D309/D335, MT-14/15 and A5/A6 retain exact original duties and scopes. This packet establishes no strict ordinary expansion or H03 promotion. [Exact portfolio comparison](SOURCES.md)
+
+S07's bridge is independent extremal odd supply on arbitrary physical cores with arbitrary actual quotas. The remaining gap is a universal independent selector on R₀ or a justified alternative. The bounded discriminator is the attained exit. No new task or further branch is released. **STOP for independent Director C01/S04.**

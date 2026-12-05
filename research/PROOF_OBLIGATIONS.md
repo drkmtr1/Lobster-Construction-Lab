@@ -2013,3 +2013,8 @@ The Director selects A4, coupled MT-03/04/11, over the exact ordinary residual f
 ## D359 A4.2 joint compatible odd inputs
 
 The fixed D358 residual still needs independent compatible placement. Named same-order promotion needs odd source supply on all reduced operands used and a compatible adaptive pivot, or an independent ordinary bypass. The proved shared path, uniform star and endpoint rules have exact scopes. Preserve MT-03/04/11, D309/D335, the alternate MT-07 and MT-12/13 routes and separate A5/A6 dependencies. [Exact objective and methods](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/DECISION.md)
+
+
+## D360 A4.2 independent compatible rank-gap supply
+
+Preserve the original D358 residual and the exact D309/D335 cutoffs. Scoped G2 and exact G3 geometry give mathematical leverage. MT-03/04/11 still need independent placement and oddness jointly throughout R₀ or an exact bypass. Retain independent adaptive MT-07, renewable MT-12/13 and A5/A6 dependencies. [Decision](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/DECISION.md)

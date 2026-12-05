@@ -7503,3 +7503,55 @@ At supplied surviving-core coordinates, actual promotion splits target coefficie
   "supersedes": []
 }
 ```
+
+
+## D360 quota-aware rank-gap selection
+
+Literal reverse-gap weights tile the open interiors in doubling-permuted width order. The exact remaining core-weight criterion gives independent G2 supply on arbitrary heterogeneous path cores and a one-equality unbounded branched family. At a normalized supplied rank placement, G3 is an exact finite integer-affine family at fixed core order. Its successful extrema yield unique odd fibers. General independent extremal selection remains open. [Proofs](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md) [Independent mathematics](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D360-QUOTA-AWARE-RANK-GAP-SELECTION",
+  "title": "Exact quota-aware reverse gaps and extremal core supply",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D360"
+  ],
+  "aliases": [
+    "quota-aware rank gap",
+    "reverse-gap width orbit",
+    "extremal gap selector",
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "mechanism": "Positive widths are exact physical quota plus one. The doubling permutation reorders reverse-gap weight intervals. General extremal assignments intersect cumulative physical gaps with actual host-quota blocks.",
+  "input": "An actual named nonleaf caterpillar core, actual quotas, and a supplied rank order or zero-normalized coordinates. The proved suppliers independently choose rank order on their exact domains.",
+  "topology": "Any actual lobster core for the exact consumers. All path cores and one-equality branched cores for the scoped independent reverse-gap supplier.",
+  "domain": "Exact G1/G2 equivalences, G3 fixed core order integer-affine systems, and stated independent sufficient domains only.",
+  "ports": "Actual hosts, raw-rank endpoints, named gap interior, physical weight intervals and literal reversal.",
+  "resources": "Core rank and stretched-coordinate identities, complete actual label and difference alphabets, positive orbit widths and all physical quota slots.",
+  "output": "Exact candidate feasibility and unique odd reconstruction for successful extremal assignments. Independent reverse-gap supply on proved scopes.",
+  "exclusion": "Generic distinct subset sums exclude all reverse-gap orders on a branched core. General G3 and adaptive A4.2 remain open.",
+  "dependencies": [
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
+    "K-D358-FORCED-EXTREMAL-QUOTA-CERTIFICATE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D360 quota-aware rank-gap selection",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/DECISION.md",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/OUTCOME.md"
+  ],
+  "supersedes": []
+}
+```

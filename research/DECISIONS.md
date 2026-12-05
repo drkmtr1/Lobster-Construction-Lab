@@ -2223,3 +2223,8 @@ The Director separately accepts D357 at its exact symbolic scope and preserves t
 ## D358 acceptance and D359 A4.2 exit
 
 The Director separately accepts D358 at its exact symbolic scope and retains A4 over the fixed original residual. D359 advances the A4.2 promotion question with reviewed exact identities, narrow joint independent supply and a completed provisional comparison. The terminal exit is the one registered tranche. All prior related-work cadence, D309/D335 and alternate MT-07/12/13 remain attached. STOP for independent Director C01/S04. [D358 acceptance](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/D358_ACCEPTANCE.md) [D359 single worksheet](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/DECISION.md) [D359 closeout](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/CLOSEOUT.md)
+
+
+## D359 acceptance and D360 A4.2 full S04 decision
+
+At the D357–D359 related-task boundary the Director accepts D359 at its exact symbolic and custody scope, retains the original D358 A4 and tactically pivots from terminal promotion to direct rank-gap geometry. D360 proves exact G1/G2/G3 interfaces, scoped independent reverse-gap supply and an all-rank G2 obstruction in its distinct-subset-sum branched domain. It completes its one six-original comparison at provisional scope. Preserve all prior objective, evidence and alternate-route domains. STOP for independent Director C01/S04. [Separate D359 acceptance](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/D359_ACCEPTANCE.md) [Single selection worksheet](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/DECISION.md) [D360 closeout](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/CLOSEOUT.md)

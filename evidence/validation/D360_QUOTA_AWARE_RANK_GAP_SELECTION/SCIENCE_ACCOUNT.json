@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "release_sha256": "18d8d3e1ee080ccfa89c3dc9ab9a4b651b8b35994356bcdb00358fb7a5c101e1",
+  "terminal_sha256": "17773e75ba44ea378bef48e2cba1847c8cbf9a610d6475cba05af6a40b12f199",
+  "outer_native": {
+    "user_ticks": 10625000,
+    "kernel_ticks": 7968750,
+    "started": 7,
+    "active": 1,
+    "read_bytes": 245255742,
+    "write_bytes": 59254,
+    "peak_process_commit": 16707584,
+    "peak_job_commit": 30457856
+  },
+  "charged_counters": {
+    "attempts": 6236,
+    "events": 45055080,
+    "read_bytes": 257838654,
+    "write_bytes": 12642166,
+    "raw_bytes": 812101
+  },
+  "outer_aggregate_io": {
+    "read_bytes": {
+      "native": 245255742,
+      "job_windows": 220390838,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 24691305
+        },
+        {
+          "job": "science-case-02",
+          "before": 33731
+        },
+        {
+          "job": "science-case-03",
+          "before": 33761
+        },
+        {
+          "job": "science-case-04",
+          "before": 33590
+        },
+        {
+          "job": "science-case-05",
+          "before": 33800
+        },
+        {
+          "job": "science-case-06",
+          "before": 33747
+        }
+      ],
+      "tail": 4970,
+      "reserved": 12582912,
+      "charge": 257838654
+    },
+    "write_bytes": {
+      "native": 59254,
+      "job_windows": 27877,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 832
+        },
+        {
+          "job": "science-case-02",
+          "before": 5116
+        },
+        {
+          "job": "science-case-03",
+          "before": 5146
+        },
+        {
+          "job": "science-case-04",
+          "before": 4975
+        },
+        {
+          "job": "science-case-05",
+          "before": 5185
+        },
+        {
+          "job": "science-case-06",
+          "before": 5132
+        }
+      ],
+      "tail": 4991,
+      "reserved": 12582912,
+      "charge": 12642166
+    }
+  },
+  "charged_native_cpu_seconds": 3.359375,
+  "charged_wall_through_last_job_window_seconds": 5.291,
+  "attributed_process_max": 2,
+  "min_retained_job_final_free_bytes": 1657942269952,
+  "initial_slots_booked": 6,
+  "qualifying_reruns": 0,
+  "closed_unused_rerun_reserves": 3
+}

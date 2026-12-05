@@ -2016,3 +2016,8 @@ With even b≥4, m≥b+1, double-star quotas (m−2,1), and fixed centers (0,b),
 ## D359 arbitrary odd-source promotion robustness
 
 For each terminal of the actual D321 Control C, a named supplied flattened source has a unique pool but its even donor rank and every eligible odd pivot violate the source-feasible congruence at quota one. Thus none of the three terminals is robust under arbitrary odd-source selection on this original. The same original has an independently checked joint odd adaptive choice. This is an already ordinary-supplied example. Universal adaptive promotion and ordinary residual-specific robustness remain open. Odd local counts can also cancel against nonlocal counts at a fixed supplied pivot. [Exact adverse scopes](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/PROOFS.md#exact-adverse-source-boundary) [Independent challenge](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/MATH_REVIEW.md)
+
+
+## D360 all-rank reverse-gap obstruction
+
+For a branched actual core and widths with distinct subset sums, the G2 target complement forces every actual core edge to span the exact corresponding doubling-preimage interval. These prescribed endpoints form the zigzag path. No raw rank permutation of the branched core realizes them. Pairwise distinct quotas already exclude G1 at k at least three. Neither result excludes the larger G3 architecture or ordinary gracefulness. [Exact obstruction](../evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md#independent-arbitrary-heterogeneous-path-core-g2-and-its-boundary)
