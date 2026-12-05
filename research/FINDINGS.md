@@ -7568,7 +7568,7 @@ Exterior debit and max-core adjacency give exact necessary screens. Signed foldi
   "id": "K-D361-AFFINE-BOUNDARY-MATCHING",
   "title": "Exact boundary matching and quota growth at supplied physical slots",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D361"
   ],
@@ -7597,6 +7597,7 @@ Exterior debit and max-core adjacency give exact necessary screens. Signed foldi
   ],
   "disposition": [
     "research/FINDINGS.md::## D361 affine boundary matching and physical growth",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/D361_ACCEPTANCE.md",
     "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md"
   ],
