@@ -7198,3 +7198,51 @@ The mandatory named top-three shell gives a lossless original-size reconstructio
 ```
 
 Separate Director acceptance covers the exact symbolic scope only. Preserve all D353 provisional occurrences and the separate accounting reconciliation. [Acceptance](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCEPTANCE.md)
+
+## D354 universal safe shell and complementary-pair reconstruction
+
+An actual safe A or B shell independently exists on every tree with at least five edges. Its named quotient remains a lobster for lobster originals. Identity restoration, signed component reflection and paired physical compatibility are exact for a supplied circular source. Fixed-source strict separations, fixed-log all-source exclusions and scoped independent suppliers leave universal adaptive compatibility open. All six first-source C/P positives and all other comparison dispositions remain PROVISIONAL, and adaptive P and U are UNVISITED. [Proofs](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/PROOFS.md) · [Limits](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/LIMITS.md) · [Closeout](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D354-SAFE-SHELL-PAIR-RECONSTRUCTION",
+  "title": "Named safe-shell contraction and exact fixed-source paired reconstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D354"
+  ],
+  "aliases": [
+    "safe A/B shell",
+    "whole-component reflection",
+    "complementary rank pairs",
+    "paired quotient reconstruction"
+  ],
+  "mechanism": "Contract the safe largest-three subtree. Solve signed component orientation or a paired option graph with physical GF(2) constraints and restore each named attachment.",
+  "input": "An actual named tree, a safe A or B shell and an independently supplied circular quotient rank bijection.",
+  "topology": "A named safe shell exists for every actual tree with at least five edges and its contraction preserves lobster structure.",
+  "domain": "Universal independent structural entry, exact fixed-source identity/component/pair restoration and exact fixed-log boundary criteria.",
+  "ports": "Two actual lower and upper shell ports, actual root and outside rank owners, fixed midpoint and actual inverse attachment log.",
+  "resources": "Complete original label and edge-difference alphabets, complementary classes and the residual option multigraph.",
+  "output": "Exact polynomial fixed-source decision and named witness when feasible. All six finite C/P positives are provisional.",
+  "exclusion": "Universal adaptive shell and independent source selection remain open. Fixed-log obstructions leave ordinary coverage unchanged.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/PROOFS.md",
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/LIMITS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D354 universal safe shell and complementary-pair reconstruction",
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/SOURCES.md",
+    "evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/DECISION.md",
+    "handoffs/CODEX-20261204-d354-safe-shell-pair-reconstruction.md"
+  ],
+  "supersedes": []
+}
+```

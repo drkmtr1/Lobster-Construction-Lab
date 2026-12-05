@@ -219,3 +219,7 @@ The first structure-only pass had five empty sections in case 08 while the actua
 ## D353 enclosing native read accounting
 
 Per-job windows omitted observed enclosing Job activity before, between and after their snapshots. Retain the original record and charge the full enclosing observation plus the same custody reserves. D354 has an affected aggregate I/O-enforcement requirement. [Independent reconciliation](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/D353_ACCOUNTING_ADDENDUM.md)
+
+## D354 enclosing I/O and qualification scope regression
+
+The executed aggregate-I/O fixture retained native reads outside individual job windows and checked the correctly reserved enclosing total. The D354 science telescope accounts for initial, between-job and tail activity within the original allocations. Operand-topology guards, actual stdin/runtime import binding and fresh closeout receipts passed the applicable qualification controls. Earlier draft issues and rejected evidence remain recorded. [Affected regression](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/IMPLEMENTATION_REVIEW.md) · [Recovery](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/RECOVERY.md) · [Actual science account](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/SCIENCE_ACCOUNT.json)

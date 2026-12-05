@@ -1988,3 +1988,7 @@ The independently reviewed named parent-square step is universal, and its signed
 ## D353 exact shell contraction and unsupplied lower spectrum
 
 The named top-three reduction is lossless, and every actual tree in scope independently supplies the three largest differences within its exact label inventory. Complete MT-03/04/07 still requires an independently compatible smaller source and complete restoration across the ordinary residual, or an alternate exact existence route. The finite eight-case positive comparison remains provisional. Preserve D335/D309 and alternate direct and renewable routes. [Decision](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/DECISION.md)
+
+## D354 compatible independent shell and source selection
+
+Every tree in scope admits structural safe entry, and the exact P consumer reconstructs a supplied compatible source in polynomial time. Completing MT-03/04/07 requires independently selecting a compatible source and at least one physical shell throughout the ordinary residual, or an exact alternate ordinary supplier. Prospective leverage across MT-08–10 and a possible bypass of separate MT-12/13 remain conditional. Preserve D335/D309 and the direct and renewable alternatives. [Exact worksheet](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/DECISION.md) · [Reviewed limits](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/LIMITS.md)

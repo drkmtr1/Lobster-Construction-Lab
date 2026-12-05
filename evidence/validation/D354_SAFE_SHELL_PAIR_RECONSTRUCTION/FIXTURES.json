@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "fixtures": {
+    "singleton": {
+      "operation": "tiny_search",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "s"
+        ],
+        "edges": []
+      }
+    },
+    "edge": {
+      "operation": "tiny_search",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ]
+        ]
+      }
+    },
+    "three": {
+      "operation": "tiny_search",
+      "expected": "PASS",
+      "graph": {
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ]
+        ]
+      }
+    },
+    "hand": {
+      "operation": "fixed_evaluation",
+      "expected": "PASS"
+    },
+    "oracle": {
+      "operation": "tiny_orbit_oracle",
+      "expected": "PASS"
+    },
+    "scope": {
+      "operation": "reject_only",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "reject_only",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "native_ipc",
+      "expected": "PASS"
+    },
+    "node-cap": {
+      "operation": "fixed_meter",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "fixed_stop",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "fixed_stop",
+      "expected": "INCOMPLETE"
+    },
+    "memory": {
+      "operation": "fixed_memory",
+      "expected": "PASS"
+    },
+    "accounting": {
+      "operation": "fixed_io",
+      "expected": "PASS"
+    }
+  },
+  "hand": {
+    "R_s_A": {
+      "original": {
+        "vertices": [
+          "s0",
+          "sM",
+          "sH",
+          "sX",
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "s0",
+            "sX"
+          ],
+          [
+            "s0",
+            "sM"
+          ],
+          [
+            "s0",
+            "sH"
+          ],
+          [
+            "s0",
+            "a"
+          ],
+          [
+            "s0",
+            "b"
+          ],
+          [
+            "s0",
+            "c"
+          ]
+        ]
+      },
+      "quotient": {
+        "vertices": [
+          "r",
+          "a",
+          "b",
+          "c"
+        ],
+        "edges": [
+          [
+            "r",
+            "a"
+          ],
+          [
+            "r",
+            "b"
+          ],
+          [
+            "r",
+            "c"
+          ]
+        ],
+        "root": "r",
+        "attachments": [
+          [
+            "s0",
+            "a"
+          ],
+          [
+            "s0",
+            "b"
+          ],
+          [
+            "s0",
+            "c"
+          ]
+        ]
+      },
+      "shell_map": [
+        "A",
+        {
+          "s0": 0,
+          "sM": 6,
+          "sH": 4,
+          "sX": 5
+        }
+      ],
+      "ranks": {
+        "r": 0,
+        "a": 1,
+        "b": 2,
+        "c": 3
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ]
+    },
+    "C_only_identity_failure": {
+      "original": {
+        "vertices": [
+          "sM",
+          "s0",
+          "sH",
+          "sL",
+          "x1",
+          "x2",
+          "y1",
+          "y2"
+        ],
+        "edges": [
+          [
+            "sM",
+            "s0"
+          ],
+          [
+            "s0",
+            "sH"
+          ],
+          [
+            "sH",
+            "sL"
+          ],
+          [
+            "x1",
+            "x2"
+          ],
+          [
+            "sH",
+            "x2"
+          ],
+          [
+            "sL",
+            "y1"
+          ],
+          [
+            "y1",
+            "y2"
+          ]
+        ]
+      },
+      "quotient": {
+        "vertices": [
+          "x1",
+          "x2",
+          "r",
+          "y1",
+          "y2"
+        ],
+        "edges": [
+          [
+            "x1",
+            "x2"
+          ],
+          [
+            "x2",
+            "r"
+          ],
+          [
+            "r",
+            "y1"
+          ],
+          [
+            "y1",
+            "y2"
+          ]
+        ],
+        "root": "r",
+        "attachments": [
+          [
+            "sH",
+            "x2"
+          ],
+          [
+            "sL",
+            "y1"
+          ]
+        ]
+      },
+      "shell_map": [
+        "B",
+        {
+          "sM": 7,
+          "s0": 0,
+          "sH": 6,
+          "sL": 1
+        }
+      ],
+      "ranks": {
+        "x1": 1,
+        "x2": 4,
+        "r": 0,
+        "y1": 2,
+        "y2": 3
+      },
+      "expected": [
+        false,
+        true,
+        true
+      ]
+    },
+    "odd_ports_parallel_inconsistent": {
+      "original": {
+        "vertices": [
+          "s0",
+          "sM",
+          "sH",
+          "sX",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "edges": [
+          [
+            "s0",
+            "sX"
+          ],
+          [
+            "s0",
+            "sM"
+          ],
+          [
+            "s0",
+            "sH"
+          ],
+          [
+            "s0",
+            "a"
+          ],
+          [
+            "sH",
+            "b"
+          ],
+          [
+            "sH",
+            "c"
+          ],
+          [
+            "sH",
+            "d"
+          ]
+        ]
+      },
+      "quotient": {
+        "vertices": [
+          "r",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "edges": [
+          [
+            "r",
+            "a"
+          ],
+          [
+            "r",
+            "b"
+          ],
+          [
+            "r",
+            "c"
+          ],
+          [
+            "r",
+            "d"
+          ]
+        ],
+        "root": "r",
+        "attachments": [
+          [
+            "s0",
+            "a"
+          ],
+          [
+            "sH",
+            "b"
+          ],
+          [
+            "sH",
+            "c"
+          ],
+          [
+            "sH",
+            "d"
+          ]
+        ]
+      },
+      "shell_map": [
+        "A",
+        {
+          "s0": 0,
+          "sM": 7,
+          "sH": 5,
+          "sX": 6
+        }
+      ],
+      "ranks": {
+        "r": 0,
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "d": 4
+      },
+      "expected": [
+        false,
+        false,
+        false
+      ]
+    },
+    "midpoint_forced_neutral": {
+      "original": {
+        "vertices": [
+          "sM",
+          "s0",
+          "sH",
+          "sL",
+          "x",
+          "y",
+          "z"
+        ],
+        "edges": [
+          [
+            "sM",
+            "s0"
+          ],
+          [
+            "s0",
+            "sH"
+          ],
+          [
+            "sH",
+            "sL"
+          ],
+          [
+            "sL",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ],
+          [
+            "y",
+            "z"
+          ]
+        ]
+      },
+      "quotient": {
+        "vertices": [
+          "r",
+          "x",
+          "y",
+          "z"
+        ],
+        "edges": [
+          [
+            "r",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ],
+          [
+            "y",
+            "z"
+          ]
+        ],
+        "root": "r",
+        "attachments": [
+          [
+            "sL",
+            "x"
+          ]
+        ]
+      },
+      "shell_map": [
+        "B",
+        {
+          "sM": 6,
+          "s0": 0,
+          "sH": 5,
+          "sL": 1
+        }
+      ],
+      "ranks": {
+        "r": 0,
+        "x": 1,
+        "y": 3,
+        "z": 2
+      },
+      "expected": [
+        false,
+        true,
+        true
+      ]
+    }
+  },
+  "accounting": {
+    "bytes": 65536,
+    "seed": "between-native-job-receipts"
+  }
+}

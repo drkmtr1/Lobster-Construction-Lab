@@ -1,0 +1,7 @@
+# D354 source and authority intake
+
+December 4, 2026, 21:35 Hawaiʻi. Canonical main, tracking and directly retrieved GitHub main matched `c33eb5b48cb7ac93748bb68ea55003c37c27424d` with a clean sole-writer boundary. The four E02 sources, complete operative baseline revision 9, active Director v41, AGENTS r7, execution r7, selection r9, context r6, operations, continuity, knowledge and revision 9 packet templates were bound. D353's artifacts and archived members were independently rehashed/read back. [Source bindings](D353_CUSTODY.json)
+
+D353 acceptance and reviewed I/O reconciliation were separately published and directly read back at `f527d0b15eb72a4a749363ee9007787f54723910`. STATE blob `ef3bb1b5836df066f37c93afe42c9e07f06cad77`, acceptance blob `5027abb34c5cb6e033ecafb4b123d74656eaf34f`, accounting addendum blob `eae5b18fd0ab9b79caed8b55f85090d076b5842c`. All predecessor allowances closed. Active Director v41 is directly observed in the packet and reflected in the bound mirror. Only the Owner applies external source uploads. [Acceptance](D353_ACCEPTANCE.md) · [Exact conservative correction](D353_ACCOUNTING_ADDENDUM.md)
+
+D354 alone is Owner-forwarded, Director ADVANCE, C02 KEEP. The user message's six structural profiles were retrieved literally and preserved before generator invocation. No local prototype or other run grants scientific authority. [Literal roster](ISSUED_PROFILES.json)

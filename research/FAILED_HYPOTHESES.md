@@ -1991,3 +1991,7 @@ Endpoint-rooted P4 excludes simultaneous gracefulness under the same labels for 
 ## D353 fixed shell circular compatibility
 
 Exact original restoration and correct complementary-class counts can still leave every global cut impossible for the actual fixed shell and fixed ranks. This holds on the stated infinite independently graceful family. The separate two-port B log shows R versus R₀ at one fixed physical log. The sharpened diameter bound is sharp for the declared oriented-prefix architecture. Alternate adaptive shells and the ordinary residual remain open. [Exact limitations](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/LIMITS.md)
+
+## D354 fixed-source and fixed-log safe-shell limitations
+
+Component reflection can restore an exact original whose output ranks have no graceful global quotient cut. Pair swapping can strictly exceed component reflection on a separately constructed fixed source. A fixed star-quotient log with two odd port quotas excludes every rank assignment. The one-port criterion requires a graceful root extreme, with the stated infinite positive and negative domains. These results leave adaptive safe-shell compatibility and ordinary feasibility open. [Exact limitations](../evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/LIMITS.md)

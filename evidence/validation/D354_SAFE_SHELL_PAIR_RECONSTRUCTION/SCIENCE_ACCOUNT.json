@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "disposition": "CLOSED",
+  "release": "ad112a73a7939e38793b47432d79aa7ad3cbdc108c49ee23fde0b5a94020ab15",
+  "terminal_sha256": "1b906b5d15c0a563b45197e2287d9feb3723cf5f44ea953c4af07664e2012289",
+  "research_jobs": 6,
+  "qualifying_reruns": 0,
+  "uncertain_booked": 0,
+  "incomplete": 0,
+  "elapsed_science_job_windows": 6.005075999972178,
+  "acquired_first_sources": 29,
+  "safe_named_first_logs": 36,
+  "flags_in_order_R_s_C_P": {
+    "000": 22,
+    "111": 10,
+    "011": 4
+  },
+  "measured": {
+    "attempts": 29212,
+    "worker_events": 10282961,
+    "controller_trace_events": 7919088,
+    "worker_cpu": 3.640625,
+    "controller_cpu": 1.609375,
+    "wall": 6.005075999972178,
+    "job_read": 252699658,
+    "job_write": 85925
+  },
+  "charged_events": 18202049,
+  "min_observed_free": 1660094799872,
+  "outer_native": {
+    "user_ticks": 33906250,
+    "kernel_ticks": 23906250,
+    "started": 7,
+    "active": 1,
+    "read_bytes": 279372208,
+    "write_bytes": 126900,
+    "peak_process_commit": 19075072,
+    "peak_job_commit": 34484224
+  },
+  "outer_io": {
+    "read_bytes": {
+      "native": 279372208,
+      "job_windows": 252699658,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 26490545
+        },
+        {
+          "job": "science-case-02",
+          "before": 34686
+        },
+        {
+          "job": "science-case-03",
+          "before": 35112
+        },
+        {
+          "job": "science-case-04",
+          "before": 34334
+        },
+        {
+          "job": "science-case-05",
+          "before": 35910
+        },
+        {
+          "job": "science-case-06",
+          "before": 34349
+        }
+      ],
+      "tail": 7614,
+      "reserved": 12582912,
+      "charge": 291955120
+    },
+    "write_bytes": {
+      "native": 126900,
+      "job_windows": 85925,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 659
+        },
+        {
+          "job": "science-case-02",
+          "before": 6344
+        },
+        {
+          "job": "science-case-03",
+          "before": 6770
+        },
+        {
+          "job": "science-case-04",
+          "before": 5992
+        },
+        {
+          "job": "science-case-05",
+          "before": 7568
+        },
+        {
+          "job": "science-case-06",
+          "before": 6007
+        }
+      ],
+      "tail": 7635,
+      "reserved": 12582912,
+      "charge": 12709812
+    }
+  },
+  "archived_payload_bytes": 168202,
+  "reported_observed_outer_cpu_seconds": 5.78125,
+  "jobs": [
+    {
+      "original": "case-01",
+      "outcomes": {
+        "first_source": "COMPLETE",
+        "first_R_s": "POSITIVE",
+        "first_C": "POSITIVE",
+        "first_P": "POSITIVE",
+        "adaptive": "UNVISITED",
+        "P": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "named_first_logs": 5,
+      "eligible_Q": 4,
+      "flags": {
+        "000": 3,
+        "111": 2
+      },
+      "attempts": 543,
+      "worker_events": 1136632,
+      "controller_trace_events": 1085168,
+      "worker_cpu": 0.5625,
+      "controller_cpu": 0.28125,
+      "wall": 0.9409690999891609,
+      "job_read": 42239149,
+      "job_write": 11564,
+      "free": 1660094955520
+    },
+    {
+      "original": "case-02",
+      "outcomes": {
+        "first_source": "COMPLETE",
+        "first_R_s": "POSITIVE",
+        "first_C": "POSITIVE",
+        "first_P": "POSITIVE",
+        "adaptive": "UNVISITED",
+        "P": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "named_first_logs": 6,
+      "eligible_Q": 5,
+      "flags": {
+        "111": 2,
+        "000": 4
+      },
+      "attempts": 2402,
+      "worker_events": 1296948,
+      "controller_trace_events": 1172368,
+      "worker_cpu": 0.65625,
+      "controller_cpu": 0.234375,
+      "wall": 0.970465399994282,
+      "job_read": 42082208,
+      "job_write": 13451,
+      "free": 1660094926848
+    },
+    {
+      "original": "case-03",
+      "outcomes": {
+        "first_source": "COMPLETE",
+        "first_R_s": "POSITIVE",
+        "first_C": "POSITIVE",
+        "first_P": "POSITIVE",
+        "adaptive": "UNVISITED",
+        "P": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "named_first_logs": 4,
+      "eligible_Q": 3,
+      "flags": {
+        "011": 2,
+        "111": 2
+      },
+      "attempts": 1118,
+      "worker_events": 1706465,
+      "controller_trace_events": 1473824,
+      "worker_cpu": 0.546875,
+      "controller_cpu": 0.296875,
+      "wall": 1.0113896999973804,
+      "job_read": 42130305,
+      "job_write": 10717,
+      "free": 1660094898176
+    },
+    {
+      "original": "case-04",
+      "outcomes": {
+        "first_source": "COMPLETE",
+        "first_R_s": "POSITIVE",
+        "first_C": "POSITIVE",
+        "first_P": "POSITIVE",
+        "adaptive": "UNVISITED",
+        "P": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "named_first_logs": 8,
+      "eligible_Q": 7,
+      "flags": {
+        "000": 5,
+        "111": 2,
+        "011": 1
+      },
+      "attempts": 917,
+      "worker_events": 1977107,
+      "controller_trace_events": 1833120,
+      "worker_cpu": 0.5625,
+      "controller_cpu": 0.28125,
+      "wall": 1.0061224999953993,
+      "job_read": 42129539,
+      "job_write": 19845,
+      "free": 1660094865408
+    },
+    {
+      "original": "case-05",
+      "outcomes": {
+        "first_source": "COMPLETE",
+        "first_R_s": "POSITIVE",
+        "first_C": "POSITIVE",
+        "first_P": "POSITIVE",
+        "adaptive": "UNVISITED",
+        "P": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "named_first_logs": 5,
+      "eligible_Q": 3,
+      "flags": {
+        "000": 3,
+        "111": 2
+      },
+      "attempts": 9038,
+      "worker_events": 1880064,
+      "controller_trace_events": 1168656,
+      "worker_cpu": 0.609375,
+      "controller_cpu": 0.296875,
+      "wall": 1.0117156999913277,
+      "job_read": 42075656,
+      "job_write": 11267,
+      "free": 1660094836736
+    },
+    {
+      "original": "case-06",
+      "outcomes": {
+        "first_source": "COMPLETE",
+        "first_R_s": "NONFINDING",
+        "first_C": "POSITIVE",
+        "first_P": "POSITIVE",
+        "adaptive": "UNVISITED",
+        "P": "POSITIVE",
+        "U": "UNVISITED"
+      },
+      "named_first_logs": 8,
+      "eligible_Q": 7,
+      "flags": {
+        "011": 1,
+        "000": 7
+      },
+      "attempts": 15194,
+      "worker_events": 2285745,
+      "controller_trace_events": 1185952,
+      "worker_cpu": 0.703125,
+      "controller_cpu": 0.21875,
+      "wall": 1.0644136000046274,
+      "job_read": 42042801,
+      "job_write": 19081,
+      "free": 1660094799872
+    }
+  ]
+}
