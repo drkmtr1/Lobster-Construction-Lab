@@ -150,3 +150,5 @@ D355's [single complete-milestone worksheet](../evidence/validation/D355_ADAPTIV
 The [separate D355 acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md) preserves the exact symbolic result and each provisional disposition. At the full S04 boundary the Director pivots from smaller-source rank gaps to independently supplied rainbow bases and topology-aware renewal.
 
 D356's [single complete-milestone worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md) compares original-size rainbow overlap with smaller-source and alternate ordinary routes. Its [reviewed symbolic closeout](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/CLOSEOUT.md) preserves exact auxiliary supply, the precise bounded arbitrary-start obstruction and the unvisited computational comparison.
+
+The [separate D356 acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md) preserves its exact symbolic result and unvisited comparison. The Director pivots to algebraic quota nonvanishing on independently selected core placements.

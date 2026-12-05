@@ -2206,3 +2206,7 @@ The Director accepts D355's exact symbolic scope and evidence custody. Full S04 
 ## D356 reviewed rainbow-basis closeout
 
 The [single selection worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md) records the full S04 intake PIVOT under C02 KEEP. The exact auxiliary score and exchange mechanism stand, while an independent infinite family refutes bounded all-state renewal. The consequential symbolic exit leaves all six registered Discovery predicates unvisited. Preserve D289–D355 history and return for independent Director C01/S04. [Closeout](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/CLOSEOUT.md)
+
+## Separate D356 Director acceptance and D357 intake
+
+The Director accepts D356's exact symbolic results and closure without Discovery release. PIVOT from bounded local renewal to algebraic quota nonvanishing, with C02 KEEP. [Acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md)

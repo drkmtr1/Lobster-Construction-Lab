@@ -7310,7 +7310,7 @@ Exact rainbow-base overlap gives a polynomial fixed-source consumer with indepen
   "id": "K-D356-RAINBOW-BASIS-RENEWAL",
   "title": "Exact rainbow common-base overlap and bounded arbitrary-start renewal obstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D356"
   ],
@@ -7348,3 +7348,5 @@ Exact rainbow-base overlap gives a polynomial fixed-source consumer with indepen
   "supersedes": []
 }
 ```
+
+Separate Director acceptance covers the exact D356 symbolic scope and its unvisited Discovery boundary. [Acceptance](../evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/D356_ACCEPTANCE.md)
