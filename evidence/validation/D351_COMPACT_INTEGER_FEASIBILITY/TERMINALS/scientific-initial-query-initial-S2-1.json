@@ -1,0 +1,175 @@
+{
+  "config_sha256": "08660473a3e10b151aa9ac38868f631a52d05401f55cde24e63af20df51977b1",
+  "native": {
+    "config_sha256": "08660473a3e10b151aa9ac38868f631a52d05401f55cde24e63af20df51977b1",
+    "controller_seconds": 0.0625,
+    "drain": {
+      "basic": {
+        "active": 0,
+        "lifetime": 1,
+        "terminated": 0
+      },
+      "job": {
+        "active": 0,
+        "kernel_ticks": 7500000,
+        "peak_job_commit": 17293312,
+        "peak_process_commit": 17293312,
+        "read_bytes": 25390701,
+        "started": 1,
+        "user_ticks": 3125000,
+        "write_bytes": 1229
+      },
+      "pids": []
+    },
+    "end_ms": 6278,
+    "free_bytes": 1664444252160,
+    "id": "query-initial-S2-1",
+    "limits": {
+      "job_memory": 4294967296,
+      "native_user_s": 174,
+      "process_memory": 2147483648,
+      "process_slots": 1
+    },
+    "observed_cap_violation": false,
+    "raw_bytes": 1410,
+    "read_bytes": 25394043,
+    "ready": {
+      "inner": {
+        "basic": {
+          "active": 1,
+          "lifetime": 1,
+          "terminated": 0
+        },
+        "job": {
+          "active": 1,
+          "kernel_ticks": 6406250,
+          "peak_job_commit": 17293312,
+          "peak_process_commit": 17293312,
+          "read_bytes": 25293182,
+          "started": 1,
+          "user_ticks": 2656250,
+          "write_bytes": 181
+        },
+        "pids": [
+          {
+            "birth_filetime": 134409090778299503,
+            "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+            "pid": 27836
+          }
+        ]
+      },
+      "outer": {
+        "basic": {
+          "active": 2,
+          "lifetime": 5,
+          "terminated": 0
+        },
+        "job": {
+          "active": 2,
+          "kernel_ticks": 40937500,
+          "peak_job_commit": 37109760,
+          "peak_process_commit": 19816448,
+          "read_bytes": 220671327,
+          "started": 5,
+          "user_ticks": 20781250,
+          "write_bytes": 25181
+        },
+        "pids": [
+          {
+            "birth_filetime": 134409090723828162,
+            "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+            "pid": 25684
+          },
+          {
+            "birth_filetime": 134409090778299503,
+            "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+            "pid": 27836
+          }
+        ]
+      }
+    },
+    "result_sha256": "ffeec5bda07b9052243194e963a6a5c1960dcc2815adcdbe88dc05ce294e212c",
+    "returned": 0,
+    "start_ms": 5051,
+    "suspended": {
+      "inner": {
+        "basic": {
+          "active": 1,
+          "lifetime": 1,
+          "terminated": 0
+        },
+        "job": {
+          "active": 1,
+          "kernel_ticks": 0,
+          "peak_job_commit": 385024,
+          "peak_process_commit": 385024,
+          "read_bytes": 0,
+          "started": 1,
+          "user_ticks": 0,
+          "write_bytes": 0
+        },
+        "pids": [
+          {
+            "birth_filetime": 134409090778299503,
+            "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+            "pid": 27836
+          }
+        ]
+      },
+      "outer": {
+        "basic": {
+          "active": 2,
+          "lifetime": 5,
+          "terminated": 0
+        },
+        "job": {
+          "active": 2,
+          "kernel_ticks": 33906250,
+          "peak_job_commit": 37081088,
+          "peak_process_commit": 19816448,
+          "read_bytes": 195377964,
+          "started": 5,
+          "user_ticks": 18125000,
+          "write_bytes": 25000
+        },
+        "pids": [
+          {
+            "birth_filetime": 134409090723828162,
+            "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+            "pid": 25684
+          },
+          {
+            "birth_filetime": 134409090778299503,
+            "image": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+            "pid": 27836
+          }
+        ]
+      }
+    },
+    "termination": null,
+    "wall_seconds": 1.2261982999989414,
+    "worker_seconds": 1.0625,
+    "write_bytes": 2736
+  },
+  "question": "query-initial-S2-1",
+  "result": {
+    "config_sha256": "08660473a3e10b151aa9ac38868f631a52d05401f55cde24e63af20df51977b1",
+    "counts": {
+      "events": 52700,
+      "nodes": 68
+    },
+    "free_witness": [
+      0,
+      9
+    ],
+    "id": "query-initial-S2-1",
+    "lengths": [
+      1,
+      1,
+      10
+    ],
+    "status": "PROVISIONAL_UNCOVERED_VECTOR",
+    "trace_bytes": 720,
+    "trace_sha256": "e277eff118b93443078a5f33cf8f49f390d14aace85a8dbef0408e3a5cda9834"
+  }
+}

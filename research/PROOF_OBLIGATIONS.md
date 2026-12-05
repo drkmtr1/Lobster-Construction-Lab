@@ -1976,3 +1976,7 @@ The repeatable odd and even suppliers settle exact structural or quota domains. 
 ## D350 exact arithmetic selection and remaining global coverage
 
 Complete exact threshold projection gives integer-domain existential elimination and witness reconstruction. The branch synthesis retains eleven guarded regions at provisional evidence level without closing the actual admitted complements of S1 or S2. S3–S6 remain unvisited. Complete independent MT-03/04 selection across MT-08/09/10 still requires a proof on every relevant length and arbitrary quota domain, or an exact direct ordinary bypass. MT-07 and MT-12/13 remain alternate routes. MT-14 stays open and MT-15 separate. Preserve D335/D309 and the exact ordinary residual. [Proofs](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/PROOFS.md) · [Complete milestone comparison](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/DECISION.md)
+
+## D351 guarded integer feasibility and actual global supply
+
+The exact affine equality interface, determinant bound and compact arithmetic witnesses advance the representation side of MT-03/04 with MT-08/09/10. The 21 final sampled N witnesses remain provisional, and their finite exact complements do not determine universal compatible supply. Preserve alternate MT-07/12/13, D335/D309 and the exact ordinary residual. MT-14 stays open and MT-15 separate. [Proofs](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md) · [Decision](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md)

@@ -7047,3 +7047,53 @@ D350 independently derives exact one-variable projection by integer thresholds a
 ```
 
 Director acceptance is separate. All eleven regions remain PROVISIONAL, four capped prefixes remain INCOMPLETE, and S3-S6 remain unvisited. [Acceptance](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/D350_ACCEPTANCE.md)
+
+## D351 compact Boolean-integer feasibility and global compatibility
+
+Independent review verifies the guarded integer equality encoding, signed Euclidean quotient conversion and uniform height-one witness bound. The complete comparative tranche retains 42 provisional uncovered vectors over 25 exact executed representatives and 21 provisional named N witnesses. Exact comparison is relative to the actual initial/final sufficient unions and sector bindings. Universal N and the ordinary residual remain open. [Proofs](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md) · [Outcomes](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/OUTCOME.md) · [Independent review](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/INDEPENDENT_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D351-BOOLEAN-INTEGER-FEASIBILITY",
+  "title": "Guarded integer equality feasibility and compact threshold witnesses",
+  "kind": "exact-extractor",
+  "status": "pending",
+  "investigations": [
+    "D351"
+  ],
+  "aliases": [
+    "Boolean affine congruence",
+    "integral kernel witness bound",
+    "exact streamed feasibility",
+    "compact uncovered sector witnesses"
+  ],
+  "mechanism": "Convert Boolean atom truth to exact nonnegative integer equality blocks and bound height-one integral witnesses. Stream exact guarded threshold representatives with last-axis CRT.",
+  "input": "Arbitrary finite Boolean affine and fixed-modulus integer formulas, or the exact D350 paired sector predicates.",
+  "topology": "Finite structural length universes at fixed pendant complexity; D351 registers S1-S6.",
+  "domain": "Independently reviewed symbolic encoding and bound. The completed Discovery outcomes remain provisional.",
+  "ports": "Literal named D348 paths, ordered marks and host shifts.",
+  "resources": "Nonnegative length coordinates, signed quotient pairs, slacks, exact divisibility and both original inventories.",
+  "output": "Exact integer feasibility representation and constructive bound, plus 42 provisional mapped vectors and 21 named N witnesses.",
+  "exclusion": "No whole-domain N supply, all-placement N obstruction, ordinary coverage expansion or computational promotion.",
+  "dependencies": [
+    "K-D350-INTEGER-THRESHOLD-COVERAGE",
+    "K-D348-CHRONOLOGICAL-GAP-COMPRESSION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md",
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/feas351.py"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D351 compact Boolean-integer feasibility and global compatibility",
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/INDEPENDENT_REVIEW.md",
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md",
+    "handoffs/CODEX-20261204-d351-compact-integer-feasibility.md"
+  ],
+  "supersedes": []
+}
+```

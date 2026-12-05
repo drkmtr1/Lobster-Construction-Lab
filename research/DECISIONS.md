@@ -2162,3 +2162,7 @@ One [selection record](../evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVE
 ## D350 separate Director acceptance and D351 intake
 
 The Director accepts exact symbolic projection, reconstruction and the 21 sectors. All eleven provisional regions, four incomplete prefixes and unvisited S3-S6 are retained. D351 alone is Owner-forwarded under revision 9/v41 after independent live readback. [Acceptance](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/D350_ACCEPTANCE.md)
+
+## D351 reviewed compact feasibility closeout
+
+The [single selection record](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md) owns the complete milestone and method comparison. The bounded tranche retained 42 provisional uncovered vectors and 21 final-sector named N witnesses. Necessary revision 9 support corrections preserved earlier artifacts and used zero qualifying scientific reruns. Exact guarded feasibility and witness reconstruction received independent symbolic review. The sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md)

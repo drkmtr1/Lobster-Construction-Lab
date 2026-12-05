@@ -10463,6 +10463,62 @@
       "title": "Exact integer-threshold elimination and nested coverage synthesis",
       "topology": "Complete fixed-Q structural length universes in principle. D350 Discovery registers the 21 sectors of S1â€“S6."
     },
+    "K-D351-BOOLEAN-INTEGER-FEASIBILITY": {
+      "aliases": [
+        "Boolean affine congruence",
+        "integral kernel witness bound",
+        "exact streamed feasibility",
+        "compact uncovered sector witnesses"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D350-INTEGER-THRESHOLD-COVERAGE",
+        "K-D348-CHRONOLOGICAL-GAP-COMPRESSION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D351 compact Boolean-integer feasibility and global compatibility",
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:7051",
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/INDEPENDENT_REVIEW.md",
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md"
+      ],
+      "domain": "Independently reviewed symbolic encoding and bound. The completed Discovery outcomes remain provisional.",
+      "exclusion": "No whole-domain N supply, all-placement N obstruction, ordinary coverage expansion or computational promotion.",
+      "id": "K-D351-BOOLEAN-INTEGER-FEASIBILITY",
+      "input": "Arbitrary finite Boolean affine and fixed-modulus integer formulas, or the exact D350 paired sector predicates.",
+      "investigations": [
+        "D351"
+      ],
+      "kind": "exact-extractor",
+      "mechanism": "Convert Boolean atom truth to exact nonnegative integer equality blocks and bound height-one integral witnesses. Stream exact guarded threshold representatives with last-axis CRT.",
+      "navigation": [
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md",
+        "handoffs/CODEX-20261204-d351-compact-integer-feasibility.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md",
+        "handoffs/CODEX-20261204-d351-compact-integer-feasibility.md"
+      ],
+      "origin": "research/FINDINGS.md:7055",
+      "output": "Exact integer feasibility representation and constructive bound, plus 42 provisional mapped vectors and 21 named N witnesses.",
+      "ports": "Literal named D348 paths, ordered marks and host shifts.",
+      "primary": [
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md",
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/feas351.py"
+      ],
+      "primary_locators": [
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md",
+        "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/feas351.py"
+      ],
+      "resources": "Nonnegative length coordinates, signed quotient pairs, slacks, exact divisibility and both original inventories.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Guarded integer equality feasibility and compact threshold witnesses",
+      "topology": "Finite structural length universes at fixed pendant complexity; D351 registers S1-S6."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -12429,6 +12485,26 @@
       "sha256_lf": "73b1d5a4cf4f5b587c88d81bdb14e58f979a568c227b7939dab0d1f882eb7c34",
       "utf8_lf_bytes": 8364
     },
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/CLOSEOUT.md": {
+      "sha256_lf": "cf7750c83f4fb24cd8eb71f3373647cf263210bfaf9b14dc7d0e7088dd2b97ef",
+      "utf8_lf_bytes": 2054
+    },
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/DECISION.md": {
+      "sha256_lf": "e7b93a0443b0dd7b0ea685ba172f639960ee61aaea2f9762f955be3581f45f1b",
+      "utf8_lf_bytes": 5801
+    },
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/INDEPENDENT_REVIEW.md": {
+      "sha256_lf": "9384a77d7f5c0b0943c38d693c9f7610e51f26f8d94a0cc60bd286c01e574376",
+      "utf8_lf_bytes": 2447
+    },
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/PROOFS.md": {
+      "sha256_lf": "e3afdb4828a6cfbd7427cf374f10586577c800f28acfcbb4528b0141a700c68c",
+      "utf8_lf_bytes": 5739
+    },
+    "evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/feas351.py": {
+      "sha256_lf": "e7ec9b913695356baf8888b00be575f0fff1e727b1eb5fb7708ab3697c8014b3",
+      "utf8_lf_bytes": 16866
+    },
     "handoffs/CODEX-20261129-d257-relative-cap.md": {
       "sha256_lf": "d5db7dde60d5e5b936302e180ecae63a9c53bdb8628facdc9853810b9f3b2bfb",
       "utf8_lf_bytes": 5172
@@ -12805,6 +12881,10 @@
       "sha256_lf": "f77627962275f2a404ad5613228efa735c538c4861c4100a840e0e101a7a2845",
       "utf8_lf_bytes": 2258
     },
+    "handoffs/CODEX-20261204-d351-compact-integer-feasibility.md": {
+      "sha256_lf": "e22c666212ad7ac377910cefa5486c039b878119122c2f6383c4c91726753947",
+      "utf8_lf_bytes": 1217
+    },
     "references/upstream/bounded/MATHEMATICS.md.archive.md": {
       "sha256_lf": "c89c40c75bfd4aa62d87cc3e0a40021d4a6faf1044f18ff5b845a74bcbe5066c",
       "utf8_lf_bytes": 11477
@@ -13166,16 +13246,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "0379ea2d77f0cd4f6ea1236f685024158c1fe1b3470c3771c7418602906fc684",
-      "utf8_lf_bytes": 444377
+      "sha256_lf": "c3c368a815037c7a1ef08b96830cab426007c333be79b378dab2a056f5d78e9b",
+      "utf8_lf_bytes": 445014
     },
     "research/FAILED_HYPOTHESES.md": {
       "sha256_lf": "37891e06dbeca008b92c0f3e2fbda335dcfadc5a97fe6bb278b4fce813fda8ad",
       "utf8_lf_bytes": 242797
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "750bcb0445c1f5be9ced8423d2937dfcf108b18ef36c27e7b7cc211d4916d967",
-      "utf8_lf_bytes": 685521
+      "sha256_lf": "f57144c26a3e92405235c0ea76b23a59699d387dbc1b7202e1ec7da862f47e12",
+      "utf8_lf_bytes": 688485
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -13246,8 +13326,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "ec2191d665b802f1559c297a96bd599f6df1b7e46f44a89297fd868509513942",
-      "utf8_lf_bytes": 272638
+      "sha256_lf": "e832cf4d079f06bbef9a4e01a619c48a0ed3290b73c4c6a54909c919c7da4b45",
+      "utf8_lf_bytes": 273256
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",
