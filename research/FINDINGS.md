@@ -7361,7 +7361,7 @@ The exact quota determinant gives parity of residual named-host allocations, wit
   "id": "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
   "title": "Exact quota parity on named cores and scoped unique-fiber selection",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D357"
   ],
@@ -7389,7 +7389,8 @@ The exact quota determinant gives parity of residual named-host allocations, wit
   "disposition": [
     "research/FINDINGS.md::## D357 algebraic quota fibers and independent odd supplies",
     "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/MATH_REVIEW.md",
-    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md"
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/CLOSEOUT.md",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/D357_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/DECISION.md",
