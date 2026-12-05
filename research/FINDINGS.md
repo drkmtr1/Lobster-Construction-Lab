@@ -7765,3 +7765,56 @@ D364 gives exact grouped divided-power selection, spine-graded projection and na
   "supersedes": []
 }
 ```
+
+## D365 physical triad transfers and independently balanced entries
+
+D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a two-word factor with outside data fixed, physical elementary split/merge and second-integrated discrepancy. A matched actual bank criterion gives independent balanced entry across arbitrary numbers of supplied pairs, with an exact selectable first triad on the stated domain. The frozen-bank bridge invariant and the elementary trap limit renewal at distinct scopes. D365 awaits Director C01/S04. The underlying D364 Discovery evidence remains PROVISIONAL. [Proofs](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/PROOFS.md) [Independent entry](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/SUPPLY.md) [Review](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D365-TRIAD-BALANCED-ENTRY",
+  "title": "Named triad exchange and independently balanced spine-bank entry",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D365"
+  ],
+  "aliases": [
+    "three-host exchange",
+    "elementary split and merge",
+    "second-integrated discrepancy",
+    "balanced bank entry",
+    "frozen bridge defect"
+  ],
+  "mechanism": "Rotate three actual pendant labels or redistribute two equal-total weights. Use an independent flattened sweep and match weighted center moments for balanced entry.",
+  "input": "Actual original alphabet and physical host incidences. The independent bank supplier uses a witnessing spine with matched demands and actual direct capacity.",
+  "topology": "Any actual named tree for the discrepancy and literal-move identities. The supplier has the stated paired lobster spine domain.",
+  "domain": "Exact common-sign local factor, physical split/merge, balanced potential, scoped independently balanced entry and first improving triad.",
+  "ports": "Named pendant slots, fixed or exchanged actual spine banks, and the weight at the bank boundary.",
+  "resources": "Original label and edge weight inventories, actual quotas, exact first moment and second-integrated discrepancy.",
+  "output": "An exact move test or an independently supplied balanced original-alphabet entry at the proved scope.",
+  "exclusion": "Elementary descent can fail even numerically. The positive bridge discrepancy survives all moves within the stated frozen-bank interface. General renewal and A4 remain open.",
+  "dependencies": [
+    "K-D330-CROSS-SECTION-RESOURCE-TRANSPORT",
+    "K-D336-TAIL-DEFECT-TRANSPORT",
+    "K-D364-DIVIDED-POWER-SPINE-NONVANISHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/PROOFS.md",
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/SUPPLY.md",
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D365 physical triad transfers and independently balanced entries",
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/MATH_REVIEW.md",
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/SOURCES.md",
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/DECISION.md"
+  ],
+  "supersedes": []
+}
+```
