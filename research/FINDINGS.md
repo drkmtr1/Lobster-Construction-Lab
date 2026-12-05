@@ -7260,7 +7260,7 @@ Complete connected one/two-name deletion preserves lobster structure. Ordered ra
   "id": "K-D355-ADAPTIVE-RANK-GAP-INDUCTION",
   "title": "Connected named deletion and exact one- or two-hole rank-gap reconstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D355"
   ],
@@ -7297,3 +7297,5 @@ Complete connected one/two-name deletion preserves lobster structure. Ordered ra
   "supersedes": []
 }
 ```
+
+Separate Director acceptance covers only the exact D355 symbolic scope and provisional evidence custody. [Acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md)

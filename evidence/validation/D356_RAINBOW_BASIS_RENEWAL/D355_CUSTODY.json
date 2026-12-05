@@ -1,0 +1,56 @@
+{
+  "checkpoint": "f1d99d5dbb3be358e3a4ff9dc4ebdbf331e477d1",
+  "parent": "76cf7554d685c22c25a5d5ede129e1bd8dcce4f5",
+  "manifest_blob": "e400a44afea18ffdba666f09084fa2ac834f1092",
+  "physical": {
+    "count": 43,
+    "bytes": 772323,
+    "manifest": "815c52b8b5ebe4bf0c189a3842a9df238df9c0d35936cf2203658d718c4d7403",
+    "archive": {
+      "SCIENCE": {
+        "members": 50,
+        "bytes": 1094170,
+        "sha256": "1e64b5b0c98a3a618d647ddff4b254c3dba963f2cb5fabc339a49c2d36b7d4d9"
+      },
+      "QUALIFICATION": {
+        "members": 135,
+        "bytes": 235032,
+        "sha256": "561f7713603c5f3e9b76aed80250597dcc19031efde786519e5c810516c24bd5"
+      }
+    },
+    "science": {
+      "read_bytes": 339228214,
+      "write_bytes": 13617482
+    },
+    "qualification": {
+      "read_bytes": 714161464,
+      "write_bytes": 37908123
+    }
+  },
+  "pins": {
+    "tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "upstream_main": [
+      "858a8c1fcfda87ba40bb1adee498a6131504a803",
+      "e48b94eec4091b4fe189e325cab2eda464409943"
+    ]
+  },
+  "governing": {
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "b96adcc04a2461b7e2a5b04ef82d3e317f9aea7b",
+    "AGENTS.md": "ebe0e9eb2259f9b03c50e7930e4d99417e4d0423",
+    "docs/RESEARCH_EXECUTION.md": "5c390f08ae47ef4d35d50e14098b4f8338231942",
+    "docs/RESEARCH_SELECTION.md": "4fe32523c0210fb0faa0c97fcbaec7daf2db689e",
+    "docs/CONTEXT_PROTOCOL.md": "477c38f8f3f1af731e12ec0f835793c87558de80",
+    "docs/OPERATIONS.md": "b385dcf24f74a1a19a4a975e1144f5a6fd9be9e5",
+    "docs/KNOWLEDGE_PROTOCOL.md": "51434ef741dd16df448bf10a9538ae141e4c0bd6",
+    "docs/REPOSITORY_CONTINUITY.md": "009b7c5339f28bbec6755907b61dba16ebfb6115",
+    "chatgpt_project/PROJECT_INSTRUCTIONS.md": "1fcd681f61d78d61eca198bb0aff2d9fe105909b",
+    "handoffs/RESEARCH_PACKET_TEMPLATE.md": "d8c0ec78e113ac652242e6195d641f424113b309",
+    "handoffs/templates/packet_fields.json": "7f22ccbe8dd64734aa797acd8a3d7b419d2cdc61",
+    "handoffs/CONTINUITY_TEMPLATE.md": "be711b37a908518495220c824d843f2167b278e7",
+    "STATE.md": "a26f2e63a47dce43d5d8895187fc8d3a7c716072",
+    "research/MASTER_THEOREM_ROADMAP.md": "a6ec454e2d181e47e0b256fae45529c1f50b0ffd"
+  },
+  "physical_observations": "All 43 files rehashed and matched their local Git and independently fetched live tree object identities. Both ZIPs decompressed, all 185 member lengths, CRCs and SHA-256 identities matched, sealed qualification copies compared, and native read/write telescopes reconciled. One canonical clean main worktree; no matching competing Git/Python writer observed in the targeted native query. No predecessor code or candidate search ran."
+}

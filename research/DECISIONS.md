@@ -2198,3 +2198,7 @@ The Director accepts the exact D354 symbolic scope and evidence custody. The ada
 ## D355 reviewed rank-gap closeout
 
 The [single selection worksheet](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/DECISION.md) records PIVOT under C02 KEEP, complete-milestone effects and alternate structural/ordinary/renewable routes. D355's symbolic arbitrary-source obstruction and single completed comparative tranche distinguish robust and adaptive source selection. D353–D355 meet the three-related-task reassessment cadence. Preserve the D342–D354 portfolio and hand off for independent Director C01 and full S04. [Closeout](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md)
+
+## Separate D355 Director acceptance and D356 intake
+
+The Director accepts D355's exact symbolic scope and evidence custody. Full S04 at the D353–D355 boundary pivots to independently available rainbow bases and exact topology-aware renewal. C02 KEEP. [Acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md)

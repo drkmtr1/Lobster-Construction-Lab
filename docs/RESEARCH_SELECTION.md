@@ -146,3 +146,5 @@ D354's [single complete-milestone worksheet](../evidence/validation/D354_SAFE_SH
 The [separate D354 acceptance](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/D354_ACCEPTANCE.md) closes D354 and records the Director's PIVOT to adaptive deletion induction.
 
 D355's [single complete-milestone worksheet](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/DECISION.md) compares exact rank-gap reconstruction with circular/safe-shell and alternate ordinary or renewable routes. Its [reviewed closeout](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md) preserves the distinction between symbolic robustness failure and adaptive compatibility, the completed provisional comparison and the three-related-task full S04 boundary.
+
+The [separate D355 acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md) preserves the exact symbolic result and each provisional disposition. At the full S04 boundary the Director pivots from smaller-source rank gaps to independently supplied rainbow bases and topology-aware renewal.
