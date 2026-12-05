@@ -7463,7 +7463,7 @@ At supplied surviving-core coordinates, actual promotion splits target coefficie
   "id": "K-D359-TERMINAL-CORE-PARITY-PROMOTION",
   "title": "Exact terminal-core promotion and independent joint odd selection at scoped cores",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D359"
   ],
@@ -7492,6 +7492,7 @@ At supplied surviving-core coordinates, actual promotion splits target coefficie
   ],
   "disposition": [
     "research/FINDINGS.md::## D359 named terminal-core parity promotion",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/D359_ACCEPTANCE.md",
     "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/MATH_REVIEW.md",
     "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/CLOSEOUT.md"
   ],
