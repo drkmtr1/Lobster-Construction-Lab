@@ -2031,3 +2031,8 @@ On a branched actual core with at most one zero-quota host, no feasible G2 base 
 ## D362 all-chamber obstruction to one minimum layered base
 
 On the three-arm minimum-support subdivided star, both extremal orientations, all named ranks, all actual quota orders and latent slots including exterior activation fail the persistent minimum-base prefix-unit menu. The literal proof even allows distinct weight orders on the necessary unit layers. The D281 ordinary all-base representative limitation is wider than D361's aligned G2 one, and D282's separated one-slot failure has its own exact guard. General G3, odd-fiber and ordinary supply stay separate. [Crosswalk](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CROSSWALK.md) [Exact symbolic obstruction](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/PROOFS.md#exact-obstruction-on-the-three-arm-minimum-original)
+
+
+## D363 all-placement failure of universal pure-reflection supply
+
+For uniform subdivided stars with p≥3 and Q+2 not dividing p(p−1), every compatible normalized placement uses a positive-host subtraction even if the reflection minor is rectangular. True grade grows in the stated arm-zero regimes alone. The elementary slack allowance grows across both normalization choices on the stated large-quota domain. These independently supplied originals refute the restricted architectures; the positive-grade route and A4 remain open. [Proof and exact guards](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/PROOFS.md) [Independent challenge](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/MATH_CHALLENGE.md)

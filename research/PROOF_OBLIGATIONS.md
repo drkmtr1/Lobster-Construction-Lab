@@ -2028,3 +2028,8 @@ The exact D358 residual still needs independently supplied compatible odd placem
 ## D362 exact remaining A4.2/A4.3 compatibility
 
 Retain independent admissible odd-fiber supply throughout the fixed D358 residual. A common minimum base with primitive quota layers cannot handle every core/support/chamber, even with latent split blocks. Exact guard unions, nonminimal or residue-aware selection, piecewise ranks and general parity may bypass the obstruction. Each still needs independent arbitrary-structure coverage or the exact alternate ordinary route. Preserve D309/D335 and MT-07/12/13. [Full S04 worksheet](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/DECISION.md) [Symbolic scope](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CLOSEOUT.md)
+
+
+## D363 independent positive-grade or ungraded selection
+
+Preserve the independent ungraded odd-fiber theorem required on the exact anchored D358 residual. A graded bypass also needs a theorem of compatible core and grade selection. The unrestricted partial-injection reduction keeps both palettes and actual host colors. Grade zero and elementary slack-controlled universality are excluded at exact scope, but general grade selection, sharper quota-sensitive bounds, piecewise alternatives and a complete alternate ordinary supply remain unresolved. [D363 closure map](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/DECISION.md)

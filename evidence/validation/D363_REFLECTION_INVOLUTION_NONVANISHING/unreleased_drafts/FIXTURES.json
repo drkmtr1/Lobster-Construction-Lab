@@ -1,0 +1,669 @@
+{
+  "task": "D363",
+  "fixtures": {
+    "single": {
+      "operation": "literal",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a"
+          ],
+          "edges": []
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a"
+          ],
+          "edges": []
+        },
+        "reversal_map": {
+          "a": "rev:a"
+        }
+      },
+      "labels": {
+        "a": 0
+      }
+    },
+    "pair": {
+      "operation": "literal",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a",
+            "b"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a",
+            "rev:b"
+          ],
+          "edges": [
+            [
+              "rev:a",
+              "rev:b"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a": "rev:a",
+          "b": "rev:b"
+        }
+      },
+      "labels": {
+        "a": 0,
+        "b": 1
+      }
+    },
+    "physical-reflection": {
+      "operation": "physical-frame",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ],
+            [
+              "c",
+              "d"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a",
+            "rev:b",
+            "rev:c",
+            "rev:d"
+          ],
+          "edges": [
+            [
+              "rev:a",
+              "rev:b"
+            ],
+            [
+              "rev:b",
+              "rev:c"
+            ],
+            [
+              "rev:c",
+              "rev:d"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a": "rev:a",
+          "b": "rev:b",
+          "c": "rev:c",
+          "d": "rev:d"
+        }
+      },
+      "labels": {
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 1
+      },
+      "h": {
+        "b": 0,
+        "c": 2
+      },
+      "quota": {
+        "b": 0,
+        "c": 1
+      },
+      "rows": [
+        1
+      ],
+      "differences": [
+        1
+      ],
+      "counts": [
+        1,
+        0
+      ],
+      "mask": 1,
+      "budget": 0,
+      "s0": 0,
+      "bound": 0,
+      "debit": 1
+    },
+    "physical-subtraction": {
+      "operation": "physical-frame",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ],
+            [
+              "c",
+              "d"
+            ],
+            [
+              "d",
+              "e"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a",
+            "rev:b",
+            "rev:c",
+            "rev:d",
+            "rev:e"
+          ],
+          "edges": [
+            [
+              "rev:a",
+              "rev:b"
+            ],
+            [
+              "rev:b",
+              "rev:c"
+            ],
+            [
+              "rev:c",
+              "rev:d"
+            ],
+            [
+              "rev:d",
+              "rev:e"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a": "rev:a",
+          "b": "rev:b",
+          "c": "rev:c",
+          "d": "rev:d",
+          "e": "rev:e"
+        }
+      },
+      "labels": {
+        "a": 4,
+        "b": 0,
+        "c": 3,
+        "d": 1,
+        "e": 2
+      },
+      "h": {
+        "b": 0,
+        "c": 3,
+        "d": 1
+      },
+      "quota": {
+        "b": 0,
+        "c": 0,
+        "d": 1
+      },
+      "rows": [
+        2
+      ],
+      "differences": [
+        1
+      ],
+      "counts": [
+        0,
+        1
+      ],
+      "mask": 2,
+      "budget": 1,
+      "s0": 0,
+      "bound": 1,
+      "debit": 1
+    },
+    "physical-zero": {
+      "operation": "physical-frame",
+      "expected": "PASS",
+      "graph": {
+        "original": {
+          "vertices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "b",
+              "c"
+            ],
+            [
+              "c",
+              "d"
+            ]
+          ]
+        },
+        "reversal": {
+          "vertices": [
+            "rev:a",
+            "rev:b",
+            "rev:c",
+            "rev:d"
+          ],
+          "edges": [
+            [
+              "rev:a",
+              "rev:b"
+            ],
+            [
+              "rev:b",
+              "rev:c"
+            ],
+            [
+              "rev:c",
+              "rev:d"
+            ]
+          ]
+        },
+        "reversal_map": {
+          "a": "rev:a",
+          "b": "rev:b",
+          "c": "rev:c",
+          "d": "rev:d"
+        }
+      },
+      "h": {
+        "b": 0,
+        "c": 3
+      },
+      "quota": {
+        "b": 1,
+        "c": 1
+      },
+      "rows": [
+        1,
+        2
+      ],
+      "differences": [
+        1,
+        2
+      ],
+      "screen": "B",
+      "debit": 0
+    },
+    "empty": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0
+      },
+      "quota": {
+        "root": 0
+      },
+      "rows": [],
+      "differences": [],
+      "counts": [
+        1
+      ],
+      "mask": 1,
+      "budget": 0,
+      "s0": 0,
+      "bound": 0
+    },
+    "three-cycle": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 9,
+        "b": 10,
+        "c": 11
+      },
+      "quota": {
+        "root": 0,
+        "a": 1,
+        "b": 1,
+        "c": 1
+      },
+      "rows": [
+        4,
+        5,
+        6
+      ],
+      "differences": [
+        4,
+        5,
+        6
+      ],
+      "counts": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "mask": 0,
+      "budget": 0,
+      "s0": 0,
+      "bound": 0
+    },
+    "two-cycle-midpoint": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 9,
+        "b": 12
+      },
+      "quota": {
+        "root": 0,
+        "a": 2,
+        "b": 1
+      },
+      "rows": [
+        4,
+        5,
+        6
+      ],
+      "differences": [
+        4,
+        5,
+        6
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "mask": 1,
+      "budget": 0,
+      "s0": 0,
+      "bound": 0
+    },
+    "parallel-hosts": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 3,
+        "b": 7
+      },
+      "quota": {
+        "root": 0,
+        "a": 1,
+        "b": 1
+      },
+      "rows": [
+        5,
+        6
+      ],
+      "differences": [
+        2,
+        3
+      ],
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "mask": 2,
+      "budget": 3,
+      "s0": 0,
+      "bound": 2
+    },
+    "mixed-cycle": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 2,
+        "b": 10
+      },
+      "quota": {
+        "root": 0,
+        "a": 1,
+        "b": 1
+      },
+      "rows": [
+        4,
+        6
+      ],
+      "differences": [
+        4,
+        6
+      ],
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "mask": 2,
+      "budget": 4,
+      "s0": 0,
+      "bound": 2
+    },
+    "diagonal-alternatives": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 4
+      },
+      "quota": {
+        "root": 1,
+        "a": 1
+      },
+      "rows": [
+        2,
+        3
+      ],
+      "differences": [
+        2,
+        3
+      ],
+      "counts": [
+        1,
+        0,
+        0
+      ],
+      "mask": 1,
+      "budget": 3,
+      "s0": 2,
+      "bound": 1
+    },
+    "graded-even-total": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 2,
+        "b": 4
+      },
+      "quota": {
+        "root": 1,
+        "a": 1,
+        "b": 1
+      },
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "differences": [
+        1,
+        2,
+        3
+      ],
+      "counts": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": 3,
+      "budget": 3,
+      "s0": 1,
+      "bound": 1,
+      "synthetic_overlaps_host_coordinate": true
+    },
+    "zero-host-capacity": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0
+      },
+      "quota": {
+        "root": 1
+      },
+      "rows": [
+        4
+      ],
+      "differences": [
+        2
+      ],
+      "screen": "C"
+    },
+    "negative-budget": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 10
+      },
+      "quota": {
+        "root": 0,
+        "a": 1
+      },
+      "rows": [
+        4
+      ],
+      "differences": [
+        2
+      ],
+      "screen": "B"
+    },
+    "nonintegral-budget": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 8
+      },
+      "quota": {
+        "root": 0,
+        "a": 1
+      },
+      "rows": [
+        4
+      ],
+      "differences": [
+        7
+      ],
+      "screen": "B"
+    },
+    "negative-slack": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {
+        "root": 0,
+        "a": 10
+      },
+      "quota": {
+        "root": 1,
+        "a": 1
+      },
+      "rows": [
+        2,
+        3
+      ],
+      "differences": [
+        2,
+        5
+      ],
+      "screen": "B"
+    },
+    "literal-zero-count": {
+      "operation": "arithmetic-frame",
+      "expected": "PASS",
+      "h": {"root": 0, "a": 3},
+      "quota": {"root": 0, "a": 1},
+      "rows": [5],
+      "differences": [4],
+      "counts": [0, 0],
+      "mask": 0,
+      "budget": 3,
+      "s0": 0,
+      "bound": 2
+    },
+    "ordinal": {
+      "operation": "ordinal",
+      "expected": "PASS"
+    },
+    "scope": {
+      "operation": "scope",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "identity",
+      "expected": "PASS"
+    },
+    "accounting": {
+      "operation": "accounting",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "ipc",
+      "expected": "PASS"
+    },
+    "memory": {
+      "operation": "memory",
+      "expected": "PASS"
+    },
+    "node-cap": {
+      "operation": "node-cap",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "interrupt",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "wall",
+      "expected": "INCOMPLETE"
+    }
+  },
+  "accounting": {
+    "bytes": 65536,
+    "seed": "D363-custody"
+  }
+}

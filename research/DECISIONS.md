@@ -2238,3 +2238,8 @@ The Director separately accepts D360 at exact symbolic and custody scope. D361 r
 ## D361 separate acceptance and D362 full S04 return
 
 The Director separately accepts D361 at exact symbolic and custody scope, with all numerical outcomes provisional. D362 retains A4 on the original D358 residual. The independently challenged all-chamber minimum-base obstruction is the selected symbolic exit. The four initial jobs and 19 computational chambers were never released. D360–D362 meet the full S04 cadence. The complete worksheet preserves the D357–D359 reassessment and C02 KEEP. STOP for Director C01/S04. [D361 acceptance](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/D361_ACCEPTANCE.md) [Single decision](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/DECISION.md) [D362 closeout](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CLOSEOUT.md)
+
+
+## D362 separate acceptance and D363 symbolic exit
+
+The Director separately accepts D362 at exact symbolic scope and retires persistent-minimum-base layered G3 at its exact refuted scope. D360–D362 complete their full S04 reassessment. RETAIN A4 and the original D358 residual, and pivot tactically to general reflection and subtraction nonvanishing. D363 then reaches the reviewed symbolic all-placement pure-reflection/slack obstruction. All four jobs remain unreleased. General graded supply and A4 remain open. C02 KEEP, with independent Director C01/S04 as sole next action. [D362 acceptance](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/D362_ACCEPTANCE.md) [D363 single worksheet](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/DECISION.md) [Closeout](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/CLOSEOUT.md)

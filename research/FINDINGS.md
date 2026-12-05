@@ -7662,3 +7662,56 @@ Ordered quotas telescope into independent named prefix layers. Zero-base cells e
   "supersedes": []
 }
 ```
+
+
+## D363 reflection-involution algebra and grade-zero obstruction
+
+The literal residual matrix separates symmetric reflection from strictly decreasing positive-host subtraction. Pure long cycles cancel at fixed grade and actual quotas. Odd graded coefficients give exact named extraction, including an independent strict separation from ungraded parity. Uniform subdivided stars with the stated divisibility obstruction exclude every normalized grade-zero placement, and the elementary slack bound cannot uniformly certify few defects. Known ordinary and odd supply survives on that family. [D363 proof](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/PROOFS.md) [Independent review](../evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D363-REFLECTION-INVOLUTION-NONVANISHING",
+  "title": "Reflection cycle cancellation and all-placement grade-zero obstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D363"
+  ],
+  "aliases": [
+    "subtractive defect",
+    "reflection involution",
+    "graded quota coefficient",
+    "grade-zero obstruction",
+    "signed budget"
+  ],
+  "mechanism": "Separate symmetric reflection and decreasing positive-host subtraction, cancel pure long cycles at fixed actual grade, and extract named receipts from an odd coefficient.",
+  "input": "Actual nonleaf core, named host quotas, normalized affine coordinates and exact residual labels and weights after any physical exterior debit.",
+  "topology": "Any actual lobster core for the fixed-placement identities. The independent all-placement grade-zero obstruction concerns uniform subdivided stars on its exact quota domain.",
+  "domain": "Unrestricted actual host order, balanced or rectangular reflection minor. Arm-zero true-grade bounds are scoped to their normalization. General positive-grade selection and A4 on fixed R₀ remain open.",
+  "ports": "Actual zero host, positive hosts, midpoint loops, required path endpoints and all physical original incidences.",
+  "resources": "Complete label and difference alphabets, actual color quotas, subtraction grades and exact signed budgets.",
+  "output": "Exact graded parity and named completion at a supplied odd degree, or the scoped architectural obstruction.",
+  "exclusion": "Universal grade-zero selection fails. The elementary slack upper estimate cannot uniformly certify small grade. Neither conclusion excludes general graded or ordinary supply.",
+  "dependencies": [
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
+    "K-D358-FORCED-EXTREMAL-QUOTA-CERTIFICATE",
+    "K-D361-AFFINE-BOUNDARY-MATCHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/PROOFS.md",
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/MATH_CHALLENGE.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D363 reflection-involution algebra and grade-zero obstruction",
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/MATH_REVIEW.md",
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/DECISION.md",
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/OUTCOME.md"
+  ],
+  "supersedes": []
+}
+```
