@@ -2202,3 +2202,7 @@ The [single selection worksheet](../evidence/validation/D355_ADAPTIVE_RANK_GAP_I
 ## Separate D355 Director acceptance and D356 intake
 
 The Director accepts D355's exact symbolic scope and evidence custody. Full S04 at the D353–D355 boundary pivots to independently available rainbow bases and exact topology-aware renewal. C02 KEEP. [Acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md)
+
+## D356 reviewed rainbow-basis closeout
+
+The [single selection worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md) records the full S04 intake PIVOT under C02 KEEP. The exact auxiliary score and exchange mechanism stand, while an independent infinite family refutes bounded all-state renewal. The consequential symbolic exit leaves all six registered Discovery predicates unvisited. Preserve D289–D355 history and return for independent Director C01/S04. [Closeout](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/CLOSEOUT.md)

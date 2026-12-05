@@ -7299,3 +7299,52 @@ Complete connected one/two-name deletion preserves lobster structure. Ordered ra
 ```
 
 Separate Director acceptance covers only the exact D355 symbolic scope and provisional evidence custody. [Acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md)
+
+## D356 rainbow-basis overlap and arbitrary-start transposition obstruction
+
+Exact rainbow-base overlap gives a polynomial fixed-source consumer with independent auxiliary supply, constructive suffix extension and color-indexed exchanges between supplied bases. An independently ordinary-supplied double-star family has η=κ=1 with no graceful labeling within any prescribed fixed number of actual transpositions. This refutes the arbitrary-start two-step policy. Restricted initialized renewal and ordinary existence remain open. All D356 Discovery is UNVISITED / NOT RELEASED. [Proofs](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/PROOFS.md) · [Trap family](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/TRAPS.md) · [Reviewed closeout](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D356-RAINBOW-BASIS-RENEWAL",
+  "title": "Exact rainbow common-base overlap and bounded arbitrary-start renewal obstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D356"
+  ],
+  "aliases": [
+    "rainbow spanning tree",
+    "weighted matroid intersection",
+    "structural potential eta",
+    "bounded transposition trap",
+    "Rado extension"
+  ],
+  "mechanism": "Score exact maximum target overlap by weighted graphic/partition common bases. Extend prescribed largest-color suffixes and use reduced-incidence principal minors to connect supplied bases. Explicit double stars obstruct every fixed arbitrary-start transposition horizon at potential one.",
+  "input": "Any supplied bijection of an actual original and the independent numerical complete-graph color classes. Forest extension optionally takes a supplied exact rainbow forest.",
+  "topology": "Target topology stays unchanged. The separate auxiliary ranges over feasible numerical rainbow spanning trees. The obstruction uses named ordinary-supplied double stars.",
+  "domain": "All orders for auxiliary supply and fixed-f optimization, all suffix rainbow forests for greedy extension, and the proved residue double-star family for the state obstruction.",
+  "ports": "Actual numeric edge endpoints and color ownership, physical target names, label transpositions and original/reversal transport.",
+  "resources": "Complete vertex and difference alphabets, overlapping edge identity, both matroid ranks and actual component incidence.",
+  "output": "Exact polynomial fixed-source eta, constructive suffix extension and supplied-base exchange, exact arbitrary-state bounded-horizon counterexample.",
+  "exclusion": "No universal compatible initialized progression or ordinary coverage expansion. All six D356 scientific predicates remain unvisited.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/PROOFS.md",
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/TRAPS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D356 rainbow-basis overlap and arbitrary-start transposition obstruction",
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/MATH_REVIEW.md",
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/SOURCES.md",
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md",
+    "handoffs/CODEX-20261205-d356-rainbow-basis-renewal.md"
+  ],
+  "supersedes": []
+}
+```

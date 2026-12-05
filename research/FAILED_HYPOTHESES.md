@@ -1999,3 +1999,7 @@ Component reflection can restore an exact original whose output ranks have no gr
 ## D355 independent arbitrary-source robustness
 
 The eight-vertex path supplies exact graceful retained sources that block every actual single-leaf, split two-leaf and terminal-chain log, while a second compatible map exists at every log. This excludes the universal arbitrary-independent-source guarantee. Separately, the root-zero star terminal-path criterion excludes exact fixed-source ranges, and the simultaneous two-cut inversion rules out a factorization of one prescribed lift into two individually graceful ordered unit moves. Universal existential adaptive selection, alternate lifts and the ordinary residual stay open. [All-log proof](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/ROBUST_OBSTRUCTION.md) · [Fixed-source proofs](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/PROOFS.md)
+
+## D356 bounded arbitrary-start structural-potential renewal
+
+For every fixed R the exact residue double-star family starts at η=κ=1 and has no graceful labeling within R transpositions, even with intermediate increases. Radius two refutes the issued arbitrary-state rule. The underlying originals have a literal independent graceful supplier. Canonical-source or otherwise restricted reachable classes, variable horizons and the ordinary residual remain open. [Symbolic obstruction](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/TRAPS.md)

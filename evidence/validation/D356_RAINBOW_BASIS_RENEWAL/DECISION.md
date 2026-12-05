@@ -1,0 +1,18 @@
+# D356 single complete-milestone selection worksheet
+
+The Director performed full S04 after the D353–D355 related three-task boundary and chose PIVOT, C02 KEEP. Independent smaller-source compatibility was the shared open premise. The new selected bridge uses an independently supplied original-size numerical rainbow basis, an exact potential and repeated progress on the *unchanged actual target*. The live D355 acceptance preceded Development. [Intake](INTAKE.md) · [Issued packet](ISSUED_PACKET.md) · [Exact source comparison](SOURCES.md)
+
+| Complete obligation | Prerequisites, leverage and actual boundary |
+|---|---|
+| MT-01/02 | Exact original names and both literal palettes. A zero overlap deficit forces equality with the auxiliary and recovers the exact incidences. No auxiliary-only certificate. |
+| MT-03/04 | Universal independent numerical supply AND joint compatibility on the complete named domain. The feasible auxiliary and polynomial consumer are proved. They do not supply compatibility. |
+| MT-05/06 | Preserve all accepted scopes and the exact registered four-section domain. The arbitrary-start obstruction is on already ordinary-supplied originals. |
+| MT-07 | A complete original-size renewal would bypass the smaller-quotient construction on that route. Structural reconstruction remains an OR branch, with its existing source boundaries. |
+| MT-08–10 | A compatible original-size construction on every actual lobster could subsume structural, length and magnitude composition duties for that route. D335/D309 keep their separate exact sufficient domains. |
+| MT-11 | Accepted original initializers and the independently supplied numerical auxiliary remain available. Neither is a proof of closure of a renewal family. |
+| MT-12/13 | The selected AND branch requires a closed strict/plateau progression on each actual target plus termination. A bounded arbitrary-state progress rule is disproved for every fixed horizon, even at η=1. A separately proved canonical-source invariant or other independent route remains possible. |
+| MT-14/15 | Ordinary proof/true counterexample and independent complete audit remain open. The exact residual is U minus the union of accepted actual original supplier domains. |
+
+Weighted graphic/partition intersection gives exact polynomial optimization at one bijection. Rado and the largest-suffix construction give independently verifiable auxiliary extensions. The exchange-cycle proof connects supplied numerical bases, which is a different graph from the actual permutation move graph. The D340 family shows genuine signal separation, with strict η decrease where κ cannot decrease, but a bounded horizon still fails on a different domain. Prior smaller-source reconstruction, direct ordinary existence or other exact renewable states remain credible alternatives. Independence of an original-size auxiliary removes only one premise and does not favor repeated local optimization by itself. [Proofs](PROOFS.md) · [Obstruction](TRAPS.md)
+
+**Actual exit.** The mathematical obstruction is complete for the declared all-state two-step policy, and in fact for arbitrary fixed move horizons. It applies with a full independently known ordinary supplier and leaves initialization-specific or variable-horizon renewal open. This is the issued consequential symbolic exit. The six-original Discovery comparison and qualification remain UNVISITED / NOT RELEASED. No numerical claim, budget transfer, ordinary expansion or successor follows. S07 retains original-size exact auxiliary supply and compatibility as a bridge, and the missing general progress or direct ordinary bypass as its gap. Preserve the D289–D355 portfolio and S04 history. [Closeout](CLOSEOUT.md)

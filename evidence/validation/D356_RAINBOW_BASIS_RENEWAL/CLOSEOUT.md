@@ -1,0 +1,13 @@
+# D356 reviewed symbolic closeout
+
+**The arbitrary-state two-step η-renewal rule is refuted.** For every fixed R, an explicit, independently graceful named double star has κ=η=1 at the prescribed start and no graceful labeling at transposition distance at most R, even when intermediate increases are allowed. Along the displayed family at least order √m transpositions may be necessary. This exact obstruction concerns arbitrary starts on the unchanged actual original. D336-initialized closed classes, order-dependent horizons and alternate ordinary routes remain open. [Independent theorem](TRAPS.md) · [Review](MATH_REVIEW.md)
+
+D356 also proves the exact Rado extension condition, independent highest-color suffix extension, polynomial fixed-source weighted common-base score, color-preserving exchange decomposition and exact local incidence change bounds. On the D340 reservoir family η distinguishes a strict decrease from a κ plateau. These results supply exact tools and an independent original-size numerical auxiliary for all orders. They do not produce a universally compatible actual selector or expand the accepted ordinary supplier union. [Proofs](PROOFS.md) · [Prior and external primary sources](SOURCES.md)
+
+D355 was accepted separately at `cc0f7b594adb0570808d96a1a1a3431f4ac394d3` and read back before Development. Both custody checks matched its 43 physical artifacts, all 185 archive members, the recovery bindings and native I/O. Preserve its exact symbolic scope, provisional numerical dispositions, U unvisited and all closed allowances. [Acceptance](D355_ACCEPTANCE.md) · [Intake and physical custody](INTAKE.md)
+
+D356 reached its symbolic exit. The six diagnostic originals and literal reversals were frozen through a narrow independently reviewed topology-only operation. All six catalogue and neighborhood comparisons remain UNVISITED / NOT RELEASED. No D.1 admission, changed-path runtime qualification, scientific release, rerun, cap or numerical promotion occurred. The ordinary residual remains U minus the union of accepted actual original suppliers. [Register](REGISTRATION.md) · [Execution and support account](EXECUTION_STATUS.md)
+
+The complete MT-03/04 and MT-12/13 bridge still needs a compatible closed progression or an exact ordinary bypass. The established auxiliary supply and consumer strengthen its premises. The proof refutes bounded arbitrary-state progress without deciding other renewal architectures. Retain independent MT-07 alternatives, exact MT-06 and MT-11 scopes, D335/D309, open MT-14/15 and the full D289–D355 review history. [Selection worksheet](DECISION.md)
+
+All D356 allowances close. **Sole next action: independent Director C01/S04 review of D356.** [Manifest](MANIFEST.json)

@@ -1996,3 +1996,7 @@ Every tree in scope admits structural safe entry, and the exact P consumer recon
 ## D355 existential adaptive deletion compatibility
 
 Complete MT-03/04/07 requires independently compatible source selection at some actual connected deletion across the ordinary residual, or an exact ordinary bypass. The finite menu and polynomial fixed-source test do not supply that selection. The stronger universal arbitrary-source guarantee fails on P8, and the designated finite comparison remains PROVISIONAL. D335/D309, other structural and direct suppliers, and separate MT-12/13 renewal retain their exact scopes. [Selection](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/DECISION.md) · [Closeout](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/CLOSEOUT.md)
+
+## D356 auxiliary supply and actual compatible renewal
+
+Original-size numerical rainbow auxiliary supply and exact polynomial overlap evaluation are established. Completing MT-03/04/12/13 needs a universally supplied compatible target class with closure and progress, or an exact alternative. The arbitrary-state fixed-horizon rule fails and base-to-base auxiliary exchange does not repair a physical target move. Preserve D335/D309, exact ordinary complement and independent MT-07 or direct routes. [Worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md) · [Proofs](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/PROOFS.md)

@@ -1,0 +1,9 @@
+# Codex handoff · D356 rainbow basis and structural renewal · December 5, 2026
+
+D356 proves an exact obstruction to all-state two-step η renewal. For every fixed move horizon R, an independently graceful double star starts at κ=η=1 and cannot reach any graceful labeling within R actual label transpositions. The candidate predicate is refuted at its stated scope. Independently supplied or order-dependent renewal remains open. [Exact proofs](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/PROOFS.md) · [Bounded-horizon family](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/TRAPS.md) · [Independent mathematical review](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/MATH_REVIEW.md)
+
+The separate Director acceptance of D355 and its complete custody were live at `cc0f7b594adb0570808d96a1a1a3431f4ac394d3` before Development. D356 reached the consequential symbolic exit. All six diagnostic cases have frozen original and literal reversal identities, and all catalogue and neighborhood predicates remain UNVISITED / NOT RELEASED. Zero science, zero reruns, no computational promotion or ordinary coverage expansion. [D355 acceptance](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/D355_ACCEPTANCE.md) · [Register](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/REGISTRATION.md) · [Account](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/EXECUTION_STATUS.md)
+
+The exact fixed-f optimizer, auxiliary extension and base-to-base exchange remain available, with ordinary alternate and related-work scopes preserved. [Complete-milestone worksheet](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/DECISION.md) · [Closeout](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/CLOSEOUT.md) · [Manifest](../evidence/validation/D356_RAINBOW_BASIS_RENEWAL/MANIFEST.json)
+
+**Sole next action: independent Director C01/S04 review of D356.**

@@ -1,0 +1,7 @@
+# D356 reconciled authority
+
+Direct retrieval of live STATE, AGENTS, roadmap and selection matched canonical local main and independent main-only read at `f1d99d5dbb3be358e3a4ff9dc4ebdbf331e477d1`. A single canonical worktree was clean. The targeted native observation found no matching concurrent project process. Protected baseline tag and peel, unchanged original checker and both read-only upstream pins matched. The operative baseline revision 9, active Director v41 as stated in the packet and bound mirror, AGENTS r7, execution r7, selection r9, context r6, operations, continuity, knowledge and r9 packet templates are bound. [Exact governing identities](D355_CUSTODY.json)
+
+The integrator and separate custody reviewer each matched D355's 43 manifested artifacts and 185 archive members, exact qualification-summary restoration and both native I/O telescopes. The separate D355 acceptance and exact custody were published at `cc0f7b594adb0570808d96a1a1a3431f4ac394d3` and directly read back before Development. Parent `f1d99d5dbb3be358e3a4ff9dc4ebdbf331e477d1`, STATE Git blob `b7702b2c38d78a36d16f07b642f241ce299ffacf`. All D355 allowances closed. [Separate acceptance](D355_ACCEPTANCE.md)
+
+D356 alone is Owner-forwarded under full S04 PIVOT and C02 KEEP. The exact issued input rows were retained before structure generation. No other task or policy revision was opened. [Packet](ISSUED_PACKET.md) · [Issued roster](ISSUED_ROSTER.json)

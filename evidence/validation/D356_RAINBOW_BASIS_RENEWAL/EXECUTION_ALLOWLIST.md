@@ -1,0 +1,5 @@
+# D356 structure-only administrative allowlist
+
+Allowed after exact independent read-only review: run `structure356.py` once from the canonical project directory with the unchanged Windows Python interpreter and `-I -S -B`, no arguments. It reads only the six literal issued original topology definitions and uses the existing graph model, constructs exactly those original/reversal identities, verifies their actual incidences, order and distance-two spine witnesses, and exclusively writes `REGISTRATION.json`. Expected orders are 8,9,9,9,8,9. Case 06's transport is explicitly i↦8−i, with literal transport of every actual edge. The script contains no labeling, score, basis catalogue, candidate traversal, fixture or research operation.
+
+There is no authorized executable D356 fixture support or scientific release after the reviewed symbolic obstruction. All candidate predicates remain UNVISITED / NOT RELEASED. No readiness PASS or D.1 admission is declared. [Exact issued definition](ISSUED_ROSTER.json) · [Structure source](structure356.py) · [Obstruction](TRAPS.md)
