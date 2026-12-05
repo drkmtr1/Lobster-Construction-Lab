@@ -7515,7 +7515,7 @@ Literal reverse-gap weights tile the open interiors in doubling-permuted width o
   "id": "K-D360-QUOTA-AWARE-RANK-GAP-SELECTION",
   "title": "Exact quota-aware reverse gaps and extremal core supply",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D360"
   ],
@@ -7545,6 +7545,7 @@ Literal reverse-gap weights tile the open interiors in doubling-permuted width o
   ],
   "disposition": [
     "research/FINDINGS.md::## D360 quota-aware rank-gap selection",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/D360_ACCEPTANCE.md",
     "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/CLOSEOUT.md"
   ],
