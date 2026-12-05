@@ -1,0 +1,7 @@
+# D362 publication preflight custody
+
+The first publication preflight stopped at the physical manifest guard before staging. The separate reviewer had completed a formatting-only change of four inline-math delimiter bytes after reporting the initial review hash. Git's staging area remained empty, and local main and origin/main remained the exact separate D361 acceptance. The reviewed claims and PASS disposition were unchanged. This was a support-side snapshot mismatch with zero scientific charge or recovery release.
+
+The reviewer announced the final review SHA-256 and sealed the file. The integrator compared the two versions and validated both exact byte counts and hashes. [Original preflight manifest](prior/MANIFEST_PREFLIGHT_REFUSED.json) retains SHA-256 `f6222e0621978829489a4414ab91127730a4cb8855ecc2766e314c1cc34da29f`. [Initial review bytes](prior/CLOSEOUT_REVIEW_PRE_FORMAT.md), reconstructed by undoing exactly the four delimiter bytes and verified against the original announced hash, are 8,330 bytes with SHA-256 `510af9856c226a17d23615746b4ff92d593c80b419a9feb4536ab47a38c89c75`. [Sealed review](CLOSEOUT_REVIEW.md) is 8,334 bytes with SHA-256 `566129ce161e381f0a9d5252f9f7681f19a3a77deaf6c2f4ffc1f917fd932f06`.
+
+The refreshed manifest binds the sealed review, predecessor snapshot and this record. Publication reruns the exact-parent, scoped stage, manifest and GitHub readback guards.

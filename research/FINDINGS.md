@@ -7560,7 +7560,7 @@ Literal reverse-gap weights tile the open interiors in doubling-permuted width o
 
 ## D361 affine boundary matching and physical growth
 
-Exterior debit and max-core adjacency give exact necessary screens. Signed folding and endpoint multiplicities give exact literal G3 verification. Guarded integer movement and simultaneous cut-suffix insertion yield independently variable quotas at a supplied common base satisfying the stated hypotheses. The structure-wide independent base and slot selector remains open. [Proofs](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md) [Independent math](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md)
+Exterior debit and max-core adjacency give exact necessary screens. Signed folding and endpoint multiplicities give exact literal G3 verification. Guarded integer movement and simultaneous cut-suffix insertion yield independently variable quotas at a supplied common base satisfying the stated hypotheses. The structure-wide independent base and slot selector remains open. The D362 crosswalk recovers D281's ordinary all-base prohibition for the retained-representative specialization beyond aligned G2. [Crosswalk](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CROSSWALK.md) [Proofs](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md) [Independent math](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/MATH_REVIEW.md)
 
 ```lcl-capability
 {
@@ -7604,6 +7604,59 @@ Exterior debit and max-core adjacency give exact necessary screens. Signed foldi
   "navigation": [
     "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md",
     "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/OUTCOME.md"
+  ],
+  "supersedes": []
+}
+```
+
+
+## D362 latent layered quota selection and minimum-base obstruction
+
+Ordered quotas telescope into independent named prefix layers. Zero-base cells embed any ordered gap/host pattern into a finite path. D282 weighted intervals extend through latent boundaries and the exact common vector order certifies the entire chamber. D360 supplies this for every path-core chamber. The literal three-arm proof and alternative coefficient argument exclude every named chamber from one minimum base, including split/latent exterior possibilities. General G3 and odd selection remain open. [Proof](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/PROOFS.md) [Crosswalk](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CROSSWALK.md) [Independent review](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D362-LATENT-LAYERED-QUOTA-SELECTION",
+  "title": "Latent split-run quota layers and the three-arm minimum-base obstruction",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D362"
+  ],
+  "aliases": [
+    "latent split blocks",
+    "nested quota layers",
+    "common affine weight order",
+    "minimum-support quota growth"
+  ],
+  "mechanism": "Represent ordered quotas by nested prefix units, allow zero-base gap/host cells, and check exact weight-start vectors in a shared order.",
+  "input": "Actual named nonleaf core and fixed support, quota-order chamber, physical gap/host path, minimum base and named prefix direction choices.",
+  "topology": "Any actual lobster core for the guarded certificate. Actual path cores have independent D360 supply. The minimum three-arm subdivided star refutes the universal layered architecture even with separately ordered necessary unit layers.",
+  "domain": "Fixed physical core rank and extremal host orientation. All six named minimum three-arm quota-order chambers are excluded. General G3 selection and A4 remain open.",
+  "ports": "Actual core vertices, physical gaps, ordered host pools, zero-base latent cells and the possible forced exterior at the zero host.",
+  "resources": "Width coefficients, scalar start order, exact affine prefix vectors, physical label and difference inventories, literal receipt ownership.",
+  "output": "Exact named G3 and odd-fiber certificate when the affine premises hold; symbolic exclusion at the minimum three-arm architecture scope.",
+  "exclusion": "Universal minimum-base layered supply fails. Other independently selected bases, divided coverage and general odd fibers remain open.",
+  "dependencies": [
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
+    "K-D360-QUOTA-AWARE-RANK-GAP-SELECTION",
+    "K-D361-AFFINE-BOUNDARY-MATCHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/PROOFS.md",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CROSSWALK.md",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/MATH_CHALLENGE.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D362 latent layered quota selection and minimum-base obstruction",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/DECISION.md",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/OUTCOME.md"
   ],
   "supersedes": []
 }

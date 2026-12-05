@@ -15468,6 +15468,26 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261205-d362-layered-affine-quota-selection.md": [
+      {
+        "end": 9,
+        "heading": "D362 handoff — latent split-block layered quota selection",
+        "identifiers": [
+          "D362"
+        ],
+        "mentions": [
+          "C01",
+          "C02",
+          "D281",
+          "D282",
+          "D332",
+          "D358",
+          "D360",
+          "D361"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
       {
         "end": 7,
@@ -34178,7 +34198,7 @@
         "start": 2228
       },
       {
-        "end": 2235,
+        "end": 2237,
         "heading": "D360 acceptance and D361 fixed-domain exit",
         "identifiers": [
           "D360",
@@ -34189,6 +34209,23 @@
           "D358"
         ],
         "start": 2233
+      },
+      {
+        "end": 2240,
+        "heading": "D361 separate acceptance and D362 full S04 return",
+        "identifiers": [
+          "D361",
+          "D362"
+        ],
+        "mentions": [
+          "C01",
+          "C02",
+          "D357",
+          "D358",
+          "D359",
+          "D360"
+        ],
+        "start": 2238
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -37574,7 +37611,7 @@
         "start": 2021
       },
       {
-        "end": 2028,
+        "end": 2030,
         "heading": "D361 aligned growth boundary",
         "identifiers": [
           "D361"
@@ -37583,6 +37620,19 @@
           "D360"
         ],
         "start": 2026
+      },
+      {
+        "end": 2033,
+        "heading": "D362 all-chamber obstruction to one minimum layered base",
+        "identifiers": [
+          "D362"
+        ],
+        "mentions": [
+          "D281",
+          "D282",
+          "D361"
+        ],
+        "start": 2031
       }
     ],
     "research/FINDINGS.md": [
@@ -43135,17 +43185,32 @@
         "start": 7508
       },
       {
-        "end": 7610,
+        "end": 7612,
         "heading": "D361 affine boundary matching and physical growth",
         "identifiers": [
           "D361"
         ],
         "mentions": [
+          "D281",
           "D357",
           "D360",
           "D362"
         ],
         "start": 7561
+      },
+      {
+        "end": 7663,
+        "heading": "D362 latent layered quota selection and minimum-base obstruction",
+        "identifiers": [
+          "D362"
+        ],
+        "mentions": [
+          "D282",
+          "D357",
+          "D360",
+          "D361"
+        ],
+        "start": 7613
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -44290,7 +44355,8 @@
           "D358",
           "D359",
           "D360",
-          "D361"
+          "D361",
+          "D362"
         ],
         "start": 1
       },
@@ -44470,7 +44536,8 @@
           "D358",
           "D359",
           "D360",
-          "D361"
+          "D361",
+          "D362"
         ],
         "start": 117
       },
@@ -44972,7 +45039,7 @@
         "start": 331
       },
       {
-        "end": 337,
+        "end": 339,
         "heading": "D361 A4.2 and the A4.3 structural coverage connection",
         "identifiers": [
           "D361"
@@ -44982,6 +45049,21 @@
           "D360"
         ],
         "start": 335
+      },
+      {
+        "end": 342,
+        "heading": "D362 layered quota selection and A4.3 obstruction",
+        "identifiers": [
+          "D362"
+        ],
+        "mentions": [
+          "D281",
+          "D282",
+          "D332",
+          "D360",
+          "D361"
+        ],
+        "start": 340
       }
     ],
     "research/NEXT_TASK.md": [
@@ -56792,7 +56874,7 @@
         "start": 2018
       },
       {
-        "end": 2025,
+        "end": 2027,
         "heading": "D361 A4.2/A4.3 base and movement compatibility",
         "identifiers": [
           "D361"
@@ -56803,6 +56885,19 @@
           "D358"
         ],
         "start": 2023
+      },
+      {
+        "end": 2030,
+        "heading": "D362 exact remaining A4.2/A4.3 compatibility",
+        "identifiers": [
+          "D362"
+        ],
+        "mentions": [
+          "D309",
+          "D335",
+          "D358"
+        ],
+        "start": 2028
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -62192,6 +62287,11 @@
       "sha256_lf": "b54d251cc1b7ab25014946eb7aa86deb6681b92a035b66f842944317a4e206df",
       "utf8_lf_bytes": 1253
     },
+    "handoffs/CODEX-20261205-d362-layered-affine-quota-selection.md": {
+      "entries": 1,
+      "sha256_lf": "bae1bef48e1dd38f7f6c2340352fb30c0df24f87dff4697c4975717792aa332e",
+      "utf8_lf_bytes": 2179
+    },
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
       "entries": 1,
       "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
@@ -62943,9 +63043,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 594,
-      "sha256_lf": "3935b8464781ea911069b1d8dfafd3c375d745d83c4dd72c93d7fa1d7189dd7c",
-      "utf8_lf_bytes": 454192
+      "entries": 595,
+      "sha256_lf": "6f28db6c7f6a78f3c2a19c09edc1dffa883e1f454c335196d679db8a10a3932f",
+      "utf8_lf_bytes": 454997
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -62953,14 +63053,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 300,
-      "sha256_lf": "e0967938d2030898fc52066463e80cd4df9cc87ff22497a52ca922dc2a98e535",
-      "utf8_lf_bytes": 249322
+      "entries": 301,
+      "sha256_lf": "0cd769a1d2a338b8e25fda8d9e2915a95aad8dc6aca8d87a9283e2ef41c792b3",
+      "utf8_lf_bytes": 250131
     },
     "research/FINDINGS.md": {
-      "entries": 432,
-      "sha256_lf": "eea0ada5c665ca1670b6d89b751d95c4a76f923c5d8c5741bcf790b192708268",
-      "utf8_lf_bytes": 721907
+      "entries": 433,
+      "sha256_lf": "0d3309ad5221d97ee7cb72a0af15af578ee12233c5a301fe105c4eba777f2cbd",
+      "utf8_lf_bytes": 725606
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -63028,9 +63128,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 51,
-      "sha256_lf": "e792482b901d8aaadc5805ed969f2f47361aaea2da316d94975e46bd68c4a697",
-      "utf8_lf_bytes": 84611
+      "entries": 52,
+      "sha256_lf": "8a24a9b87f9256f4c7368964ee12e6f79a4e10e54e5a41d219ffde463b48b938",
+      "utf8_lf_bytes": 86085
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -63568,9 +63668,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 292,
-      "sha256_lf": "d3a555cebbd23e1173fe34c3bc688e48b9dbd1a9dfb62d901020dacd3a38a82e",
-      "utf8_lf_bytes": 279449
+      "entries": 293,
+      "sha256_lf": "163757e81a79bd6b0651ba6fe8837a0a899a8a164eacccec1c414b3d3ed23b95",
+      "utf8_lf_bytes": 280143
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,

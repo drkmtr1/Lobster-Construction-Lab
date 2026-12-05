@@ -2233,3 +2233,8 @@ At the D357–D359 related-task boundary the Director accepts D359 at its exact 
 ## D360 acceptance and D361 fixed-domain exit
 
 The Director separately accepts D360 at exact symbolic and custody scope. D361 retains the one original A4 closure objective and develops exact affine boundary matching and quota-growth conditions at A4.2 with the issued A4.3 coverage connection. The four-original discriminator completed and its outcomes remain provisional. Preserve D358's fixed residual, all established milestones and alternate routes, and the exact prior task cadence. STOP for independent Director C01/S04. [D360 acceptance](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/D360_ACCEPTANCE.md) [D361 single worksheet](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md) [Reviewed closeout](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md)
+
+
+## D361 separate acceptance and D362 full S04 return
+
+The Director separately accepts D361 at exact symbolic and custody scope, with all numerical outcomes provisional. D362 retains A4 on the original D358 residual. The independently challenged all-chamber minimum-base obstruction is the selected symbolic exit. The four initial jobs and 19 computational chambers were never released. D360–D362 meet the full S04 cadence. The complete worksheet preserves the D357–D359 reassessment and C02 KEEP. STOP for Director C01/S04. [D361 acceptance](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/D361_ACCEPTANCE.md) [Single decision](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/DECISION.md) [D362 closeout](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CLOSEOUT.md)

@@ -2023,3 +2023,8 @@ Preserve the original D358 residual and the exact D309/D335 cutoffs. Scoped G2 a
 ## D361 A4.2/A4.3 base and movement compatibility
 
 The exact D358 residual still needs independently supplied compatible odd placements throughout arbitrary actual structures and quotas. At a supplied common G3 base, guarded affine directions or simultaneous retained slots can realize independent growth. Independent bases/slots in every required support and core structure remain an unproved premise. Preserve the D309/D335 exact tails and MT-07/12/13 alternatives. [Closure worksheet](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/DECISION.md) [Exact growth scope](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md)
+
+
+## D362 exact remaining A4.2/A4.3 compatibility
+
+Retain independent admissible odd-fiber supply throughout the fixed D358 residual. A common minimum base with primitive quota layers cannot handle every core/support/chamber, even with latent split blocks. Exact guard unions, nonminimal or residue-aware selection, piecewise ranks and general parity may bypass the obstruction. Each still needs independent arbitrary-structure coverage or the exact alternate ordinary route. Preserve D309/D335 and MT-07/12/13. [Full S04 worksheet](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/DECISION.md) [Symbolic scope](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CLOSEOUT.md)

@@ -2026,3 +2026,8 @@ For a branched actual core and widths with distinct subset sums, the G2 target c
 ## D361 aligned growth boundary
 
 On a branched actual core with at most one zero-quota host, no feasible G2 base admits valid retained-slot insertion for every positive host. Simultaneous same-slot insertion into their original reverse gaps would force G2 at superincreasing widths, contrary to D360's exact all-rank obstruction. This excludes full aligned growth from any such base. General split-gap G3 and ordinary supply retain their independent scope. [Exact hypotheses and proof](../evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md#simultaneous-retained-slot-insertion)
+
+
+## D362 all-chamber obstruction to one minimum layered base
+
+On the three-arm minimum-support subdivided star, both extremal orientations, all named ranks, all actual quota orders and latent slots including exterior activation fail the persistent minimum-base prefix-unit menu. The literal proof even allows distinct weight orders on the necessary unit layers. The D281 ordinary all-base representative limitation is wider than D361's aligned G2 one, and D282's separated one-slot failure has its own exact guard. General G3, odd-fiber and ordinary supply stay separate. [Crosswalk](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/CROSSWALK.md) [Exact symbolic obstruction](../evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/PROOFS.md#exact-obstruction-on-the-three-arm-minimum-original)
