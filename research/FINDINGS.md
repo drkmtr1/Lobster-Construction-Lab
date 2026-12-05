@@ -7719,7 +7719,7 @@ The literal residual matrix separates symmetric reflection from strictly decreas
 
 ## D364 divided-power spine projection and all-pin cancellation
 
-D364 gives exact grouped divided-power selection, spine-graded projection and named extraction at supplied nonzero coefficients. On the stated infinite independently supplied two-arm family all pins cancel despite an odd actual core. Four complete diagnostics remain PROVISIONAL and show grading rescue, within-fiber cancellation and cross-core cancellation. D364 awaits Director C01/S04. [Proofs](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/PROOFS.md) [Review](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/MATH_REVIEW.md) [Outcomes](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/OUTCOME.md)
+D364 gives exact grouped divided-power selection, spine-graded projection and named extraction at supplied nonzero coefficients. On the stated infinite independently supplied two-arm family all pins cancel despite an odd actual core. Four complete diagnostics remain PROVISIONAL and show grading rescue, within-fiber cancellation and cross-core cancellation. D364 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/D364_ACCEPTANCE.md). [Proofs](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/PROOFS.md) [Review](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/MATH_REVIEW.md) [Outcomes](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/OUTCOME.md)
 
 ```lcl-capability
 {
@@ -7727,7 +7727,7 @@ D364 gives exact grouped divided-power selection, spine-graded projection and na
   "id": "K-D364-DIVIDED-POWER-SPINE-NONVANISHING",
   "title": "Divided-power branch projection and all-pin graded cancellation",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D364"
   ],
@@ -7755,6 +7755,7 @@ D364 gives exact grouped divided-power selection, spine-graded projection and na
   ],
   "disposition": [
     "research/FINDINGS.md::## D364 divided-power spine projection and all-pin cancellation",
+    "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/D364_ACCEPTANCE.md",
     "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/CLOSEOUT.md"
   ],
   "navigation": [
