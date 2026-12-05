@@ -7411,7 +7411,7 @@ D358 proves exact count-preserving forced triples and typed quota-connected comp
   "id": "K-D358-FORCED-EXTREMAL-QUOTA-CERTIFICATE",
   "title": "Exact forced-extremal quota certificates and scoped physical continuation",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D358"
   ],
@@ -7439,6 +7439,7 @@ D358 proves exact count-preserving forced triples and typed quota-connected comp
   ],
   "disposition": [
     "research/FINDINGS.md::## D358 forced-extremal core certificates and endpoint continuation",
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/D358_ACCEPTANCE.md",
     "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/CLOSEOUT.md"
   ],
