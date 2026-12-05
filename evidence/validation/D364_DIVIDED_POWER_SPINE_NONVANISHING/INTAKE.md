@@ -1,0 +1,9 @@
+# D364 intake and separate D363 acceptance
+
+The exact Owner-forwarded [issued authority](ISSUED_PACKET.md) is 28,800 bytes, SHA-256 `4a98756a93d608f2dee69ac3b49cf9dc1020b98128975ea83b69391469d59c8d`. D364 is the sole scientific authority. C02 KEEP revision 10/v42.
+
+The four E02 sources were retrieved directly from live GitHub and reconciled at `4c549f49d6eda202f26a94526b405bcdc2f5da40`. Operative baseline 10, Director instructions mirror v42, AGENTS 8, execution 8, selection 10, context 7, continuity, operations, knowledge and packet procedures have their exact committed identities in custody. External Project settings were not inspected or modified. [Exact live source and physical custody bindings](D363_CUSTODY.json)
+
+The integrator independently verified all 21 physical D363 artifacts and hashes totaling 148,700 bytes against the manifested Git blobs and exact lengths. One clean canonical Windows worktree, no matching competing scientific worker, 1,657,847,799,808 bytes free, and the protected tag, peel, original checker, and both live read-only upstream pins were observed. The D363 archive and unreleased allowances remain immutable. [D363 closeout](../D363_REFLECTION_INVOLUTION_NONVANISHING/CLOSEOUT.md) [D363 handoff](../../../handoffs/CODEX-20261205-d363-reflection-involution-nonvanishing.md)
+
+The separate D363 acceptance was published at `fb605c4eeecbd9c5d7c218d28cfc95f7e867c551` and directly read back before Development. GitHub compared one ahead and zero behind the D363 terminal checkpoint. The live STATE blob `9df2dd1bf44393eccd288795f2bee5163af55cfc`, acceptance `a3b5b7096a4c47d2ac48b88b0bd4b06c51da002a` and custody `60f373bfed379dc886ed74cae159afccb5a8a662` match the local committed identities. The exact separate D362 acceptance remains the prior ancestor of the D363 terminal checkpoint. [Separate D363 acceptance](D363_ACCEPTANCE.md)

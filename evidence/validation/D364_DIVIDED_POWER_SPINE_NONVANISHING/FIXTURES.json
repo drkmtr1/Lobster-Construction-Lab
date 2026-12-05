@@ -1,0 +1,1505 @@
+{
+  "fixtures": {
+    "binary-mask": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "binary"
+    },
+    "grade-rescue": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "physical",
+      "case": {
+        "profile": [
+          [
+            1,
+            2
+          ]
+        ],
+        "original": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              2
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "l:0:1:1"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:1"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "l:0:1:1": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 1
+            }
+          }
+        },
+        "reversal": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              2
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "l:0:1:1"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:1"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "l:0:1:1": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 1
+            }
+          }
+        },
+        "reversal_map": {
+          "s:0": "s:0",
+          "b:0:0": "b:0:0",
+          "l:0:0:0": "l:0:0:0",
+          "b:0:1": "b:0:1",
+          "l:0:1:0": "l:0:1:0",
+          "l:0:1:1": "l:0:1:1"
+        },
+        "core": [
+          "b:0:0",
+          "b:0:1",
+          "s:0"
+        ],
+        "core_edges": [
+          [
+            "b:0:0",
+            "s:0"
+          ],
+          [
+            "b:0:1",
+            "s:0"
+          ]
+        ],
+        "path": [
+          "s:0"
+        ],
+        "groups": [
+          {
+            "parent": "s:0",
+            "quota": 1,
+            "centers": [
+              "b:0:0"
+            ]
+          },
+          {
+            "parent": "s:0",
+            "quota": 2,
+            "centers": [
+              "b:0:1"
+            ]
+          }
+        ],
+        "quotas": {
+          "b:0:0": 1,
+          "b:0:1": 2,
+          "s:0": 0
+        },
+        "original_sha256": "9e11b3980682b2897531ca3815f809d4568c6104ca302b9f331f5d2db57e62cc",
+        "reversal_sha256": "9e11b3980682b2897531ca3815f809d4568c6104ca302b9f331f5d2db57e62cc"
+      },
+      "checks": [
+        {
+          "pin": [
+            4
+          ],
+          "counts": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "mask": 5
+        },
+        {
+          "pin": [
+            3
+          ],
+          "counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mask": 2
+        }
+      ]
+    },
+    "cancel-across-core": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "physical",
+      "case": {
+        "profile": [
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "original": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "b:0:2",
+            "b:0:3"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "s:0",
+              "b:0:2"
+            ],
+            [
+              "s:0",
+              "b:0:3"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "b:0:2": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 2
+            },
+            "b:0:3": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 3
+            }
+          }
+        },
+        "reversal": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "b:0:2",
+            "b:0:3"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "s:0",
+              "b:0:2"
+            ],
+            [
+              "s:0",
+              "b:0:3"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "b:0:2": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 2
+            },
+            "b:0:3": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 3
+            }
+          }
+        },
+        "reversal_map": {
+          "s:0": "s:0",
+          "b:0:0": "b:0:0",
+          "l:0:0:0": "l:0:0:0",
+          "b:0:1": "b:0:1",
+          "l:0:1:0": "l:0:1:0",
+          "b:0:2": "b:0:2",
+          "b:0:3": "b:0:3"
+        },
+        "core": [
+          "b:0:0",
+          "b:0:1",
+          "s:0"
+        ],
+        "core_edges": [
+          [
+            "b:0:0",
+            "s:0"
+          ],
+          [
+            "b:0:1",
+            "s:0"
+          ]
+        ],
+        "path": [
+          "s:0"
+        ],
+        "groups": [
+          {
+            "parent": "s:0",
+            "quota": 1,
+            "centers": [
+              "b:0:0",
+              "b:0:1"
+            ]
+          }
+        ],
+        "quotas": {
+          "b:0:0": 1,
+          "b:0:1": 1,
+          "s:0": 2
+        },
+        "original_sha256": "6518cc7f9c52c66e1db8223c48742a26b2121529bc816f45f52b4869861d818d",
+        "reversal_sha256": "6518cc7f9c52c66e1db8223c48742a26b2121529bc816f45f52b4869861d818d"
+      },
+      "checks": [
+        {
+          "pin": [
+            0
+          ],
+          "counts": [
+            2,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": 0
+        },
+        {
+          "pin": [
+            5
+          ],
+          "counts": [
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "mask": 0
+        },
+        {
+          "pin": [
+            6
+          ],
+          "counts": [
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          "mask": 1
+        }
+      ]
+    },
+    "zero-normalization": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "physical",
+      "case": {
+        "profile": [
+          [
+            1,
+            1
+          ]
+        ],
+        "original": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              1
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            }
+          }
+        },
+        "reversal": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              1
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            }
+          }
+        },
+        "reversal_map": {
+          "s:0": "s:0",
+          "b:0:0": "b:0:0",
+          "l:0:0:0": "l:0:0:0",
+          "b:0:1": "b:0:1",
+          "l:0:1:0": "l:0:1:0"
+        },
+        "core": [
+          "b:0:0",
+          "b:0:1",
+          "s:0"
+        ],
+        "core_edges": [
+          [
+            "b:0:0",
+            "s:0"
+          ],
+          [
+            "b:0:1",
+            "s:0"
+          ]
+        ],
+        "path": [
+          "s:0"
+        ],
+        "groups": [
+          {
+            "parent": "s:0",
+            "quota": 1,
+            "centers": [
+              "b:0:0",
+              "b:0:1"
+            ]
+          }
+        ],
+        "quotas": {
+          "b:0:0": 1,
+          "b:0:1": 1,
+          "s:0": 0
+        },
+        "original_sha256": "afa6f04c9d4d877e28c467e77a011bb1bf5b1c573e81c6c9cd0000d308d0b841",
+        "reversal_sha256": "afa6f04c9d4d877e28c467e77a011bb1bf5b1c573e81c6c9cd0000d308d0b841"
+      },
+      "checks": [
+        {
+          "pin": [
+            0
+          ],
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "mask": 2
+        },
+        {
+          "pin": [
+            4
+          ],
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "mask": 1
+        }
+      ]
+    },
+    "invalid-direct-empty": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "physical",
+      "case": {
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [],
+          [
+            1
+          ]
+        ],
+        "original": {
+          "schema_version": 1,
+          "profile": [
+            [
+              0,
+              1
+            ],
+            [],
+            [
+              1
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "s:1",
+            "s:2",
+            "b:2:0",
+            "l:2:0:0"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "s:1"
+            ],
+            [
+              "s:1",
+              "s:2"
+            ],
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "s:2",
+              "b:2:0"
+            ],
+            [
+              "b:2:0",
+              "l:2:0:0"
+            ]
+          ],
+          "spine": [
+            "s:0",
+            "s:1",
+            "s:2"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "s:1": {
+              "kind": "spine",
+              "section": 1
+            },
+            "s:2": {
+              "kind": "spine",
+              "section": 2
+            },
+            "b:2:0": {
+              "kind": "branch",
+              "section": 2,
+              "branch": 0
+            },
+            "l:2:0:0": {
+              "kind": "leaf",
+              "section": 2,
+              "branch": 0,
+              "leaf": 0
+            }
+          }
+        },
+        "reversal": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1
+            ],
+            [],
+            [
+              0,
+              1
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "s:1",
+            "s:2",
+            "b:2:0",
+            "b:2:1",
+            "l:2:1:0"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "s:1"
+            ],
+            [
+              "s:1",
+              "s:2"
+            ],
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:2",
+              "b:2:0"
+            ],
+            [
+              "s:2",
+              "b:2:1"
+            ],
+            [
+              "b:2:1",
+              "l:2:1:0"
+            ]
+          ],
+          "spine": [
+            "s:0",
+            "s:1",
+            "s:2"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "s:1": {
+              "kind": "spine",
+              "section": 1
+            },
+            "s:2": {
+              "kind": "spine",
+              "section": 2
+            },
+            "b:2:0": {
+              "kind": "branch",
+              "section": 2,
+              "branch": 0
+            },
+            "b:2:1": {
+              "kind": "branch",
+              "section": 2,
+              "branch": 1
+            },
+            "l:2:1:0": {
+              "kind": "leaf",
+              "section": 2,
+              "branch": 1,
+              "leaf": 0
+            }
+          }
+        },
+        "reversal_map": {
+          "s:0": "s:2",
+          "b:0:0": "b:2:0",
+          "b:0:1": "b:2:1",
+          "l:0:1:0": "l:2:1:0",
+          "s:1": "s:1",
+          "s:2": "s:0",
+          "b:2:0": "b:0:0",
+          "l:2:0:0": "l:0:0:0"
+        },
+        "core": [
+          "b:0:1",
+          "b:2:0",
+          "s:0",
+          "s:1",
+          "s:2"
+        ],
+        "core_edges": [
+          [
+            "b:0:1",
+            "s:0"
+          ],
+          [
+            "b:2:0",
+            "s:2"
+          ],
+          [
+            "s:0",
+            "s:1"
+          ],
+          [
+            "s:1",
+            "s:2"
+          ]
+        ],
+        "path": [
+          "s:0",
+          "s:1",
+          "s:2"
+        ],
+        "groups": [
+          {
+            "parent": "s:0",
+            "quota": 1,
+            "centers": [
+              "b:0:1"
+            ]
+          },
+          {
+            "parent": "s:2",
+            "quota": 1,
+            "centers": [
+              "b:2:0"
+            ]
+          }
+        ],
+        "quotas": {
+          "b:0:1": 1,
+          "b:2:0": 1,
+          "s:0": 1,
+          "s:1": 0,
+          "s:2": 0
+        },
+        "original_sha256": "86ef604748e374f29d83969bb27ba526dc46c345ae9d4e9f22b496457d9cff8d",
+        "reversal_sha256": "3c3fdbd27b34774eefc1729d8232fdc1016c9ed415d64b5eb93657132372e9a6"
+      },
+      "checks": [
+        {
+          "pin": [
+            0,
+            1,
+            2
+          ],
+          "invalid": true,
+          "mask": null
+        }
+      ]
+    },
+    "wrong-parent": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "wrong_group",
+      "case": {
+        "profile": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "original": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "s:1",
+            "b:1:0",
+            "l:1:0:0"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "s:1"
+            ],
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:1",
+              "b:1:0"
+            ],
+            [
+              "b:1:0",
+              "l:1:0:0"
+            ]
+          ],
+          "spine": [
+            "s:0",
+            "s:1"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "s:1": {
+              "kind": "spine",
+              "section": 1
+            },
+            "b:1:0": {
+              "kind": "branch",
+              "section": 1,
+              "branch": 0
+            },
+            "l:1:0:0": {
+              "kind": "leaf",
+              "section": 1,
+              "branch": 0,
+              "leaf": 0
+            }
+          }
+        },
+        "reversal": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "s:1",
+            "b:1:0",
+            "l:1:0:0"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "s:1"
+            ],
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:1",
+              "b:1:0"
+            ],
+            [
+              "b:1:0",
+              "l:1:0:0"
+            ]
+          ],
+          "spine": [
+            "s:0",
+            "s:1"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "s:1": {
+              "kind": "spine",
+              "section": 1
+            },
+            "b:1:0": {
+              "kind": "branch",
+              "section": 1,
+              "branch": 0
+            },
+            "l:1:0:0": {
+              "kind": "leaf",
+              "section": 1,
+              "branch": 0,
+              "leaf": 0
+            }
+          }
+        },
+        "reversal_map": {
+          "s:0": "s:1",
+          "b:0:0": "b:1:0",
+          "l:0:0:0": "l:1:0:0",
+          "s:1": "s:0",
+          "b:1:0": "b:0:0",
+          "l:1:0:0": "l:0:0:0"
+        },
+        "core": [
+          "b:0:0",
+          "b:1:0",
+          "s:0",
+          "s:1"
+        ],
+        "core_edges": [
+          [
+            "b:0:0",
+            "s:0"
+          ],
+          [
+            "b:1:0",
+            "s:1"
+          ],
+          [
+            "s:0",
+            "s:1"
+          ]
+        ],
+        "path": [
+          "s:0",
+          "s:1"
+        ],
+        "groups": [
+          {
+            "parent": "s:0",
+            "quota": 1,
+            "centers": [
+              "b:0:0"
+            ]
+          },
+          {
+            "parent": "s:1",
+            "quota": 1,
+            "centers": [
+              "b:1:0"
+            ]
+          }
+        ],
+        "quotas": {
+          "b:0:0": 1,
+          "b:1:0": 1,
+          "s:0": 0,
+          "s:1": 0
+        },
+        "original_sha256": "96f271f19f74a12c74d7c135981c986876d58ce91669df3080b8b4f17c0be83e",
+        "reversal_sha256": "96f271f19f74a12c74d7c135981c986876d58ce91669df3080b8b4f17c0be83e"
+      },
+      "pin": [
+        0,
+        3
+      ]
+    },
+    "wrong-quota": {
+      "operation": "math",
+      "expected": "PASS",
+      "control": "wrong_group",
+      "case": {
+        "profile": [
+          [
+            1,
+            2
+          ]
+        ],
+        "original": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              2
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "l:0:1:1"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:1"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "l:0:1:1": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 1
+            }
+          }
+        },
+        "reversal": {
+          "schema_version": 1,
+          "profile": [
+            [
+              1,
+              2
+            ]
+          ],
+          "vertices": [
+            "s:0",
+            "b:0:0",
+            "l:0:0:0",
+            "b:0:1",
+            "l:0:1:0",
+            "l:0:1:1"
+          ],
+          "edges": [
+            [
+              "s:0",
+              "b:0:0"
+            ],
+            [
+              "b:0:0",
+              "l:0:0:0"
+            ],
+            [
+              "s:0",
+              "b:0:1"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:0"
+            ],
+            [
+              "b:0:1",
+              "l:0:1:1"
+            ]
+          ],
+          "spine": [
+            "s:0"
+          ],
+          "roles": {
+            "s:0": {
+              "kind": "spine",
+              "section": 0
+            },
+            "b:0:0": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 0
+            },
+            "l:0:0:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 0,
+              "leaf": 0
+            },
+            "b:0:1": {
+              "kind": "branch",
+              "section": 0,
+              "branch": 1
+            },
+            "l:0:1:0": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 0
+            },
+            "l:0:1:1": {
+              "kind": "leaf",
+              "section": 0,
+              "branch": 1,
+              "leaf": 1
+            }
+          }
+        },
+        "reversal_map": {
+          "s:0": "s:0",
+          "b:0:0": "b:0:0",
+          "l:0:0:0": "l:0:0:0",
+          "b:0:1": "b:0:1",
+          "l:0:1:0": "l:0:1:0",
+          "l:0:1:1": "l:0:1:1"
+        },
+        "core": [
+          "b:0:0",
+          "b:0:1",
+          "s:0"
+        ],
+        "core_edges": [
+          [
+            "b:0:0",
+            "s:0"
+          ],
+          [
+            "b:0:1",
+            "s:0"
+          ]
+        ],
+        "path": [
+          "s:0"
+        ],
+        "groups": [
+          {
+            "parent": "s:0",
+            "quota": 1,
+            "centers": [
+              "b:0:0"
+            ]
+          },
+          {
+            "parent": "s:0",
+            "quota": 2,
+            "centers": [
+              "b:0:1"
+            ]
+          }
+        ],
+        "quotas": {
+          "b:0:0": 1,
+          "b:0:1": 2,
+          "s:0": 0
+        },
+        "original_sha256": "9e11b3980682b2897531ca3815f809d4568c6104ca302b9f331f5d2db57e62cc",
+        "reversal_sha256": "9e11b3980682b2897531ca3815f809d4568c6104ca302b9f331f5d2db57e62cc"
+      },
+      "pin": [
+        4
+      ]
+    },
+    "node-cap": {
+      "operation": "node-cap",
+      "expected": "INCOMPLETE"
+    },
+    "state-cap": {
+      "operation": "state-cap",
+      "expected": "INCOMPLETE"
+    },
+    "interrupt": {
+      "operation": "interrupt",
+      "expected": "INCOMPLETE"
+    },
+    "wall": {
+      "operation": "wall",
+      "expected": "INCOMPLETE"
+    },
+    "memory": {
+      "operation": "memory",
+      "expected": "PASS"
+    },
+    "ipc": {
+      "operation": "ipc",
+      "expected": "PASS"
+    },
+    "scope": {
+      "operation": "scope",
+      "expected": "PASS"
+    },
+    "identity": {
+      "operation": "identity",
+      "expected": "PASS"
+    },
+    "accounting": {
+      "operation": "accounting",
+      "expected": "PASS"
+    }
+  }
+}

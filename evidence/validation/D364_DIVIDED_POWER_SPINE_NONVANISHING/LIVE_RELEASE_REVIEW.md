@@ -1,0 +1,5 @@
+# D364 independent live release readback
+
+After executed native readiness and the separate fixed audit PASS, the implementation reviewer independently read the actual release and rehashed all twelve direct bindings. Receipt SHA-256 `2f6050f8bfc7b02590db41f1fe906b2ec1b1351f5580dd1c2cd44f37860e75df`. Exact task D364, four initial slots, separate D363 acceptance and local/origin main identity `fb605c4eeecbd9c5d7c218d28cfc95f7e867c551`, one canonical checkout, and bound actual CPython313. The fixed audit source and executed receipt nested within ADMISSION matched their actual bytes. Observed free storage at review 1,657,829,502,976 bytes. No DISCOVERY or science marker existed in the exact r1 scratch.
+
+The reviewer approved one initial invocation under the exact source-loading stdin wrapper, `-I -S -B - discovery 2f6050f8bfc7b02590db41f1fe906b2ec1b1351f5580dd1c2cd44f37860e75df`, from the canonical checkout. This release is limited to the four named original jobs already in the packet. No rerun or additional tranche was included. [Immutable receipt](RELEASE.json) [Executed D.1](ADMISSION.md) [Independent readiness](IMPLEMENTATION_REVIEW.md)

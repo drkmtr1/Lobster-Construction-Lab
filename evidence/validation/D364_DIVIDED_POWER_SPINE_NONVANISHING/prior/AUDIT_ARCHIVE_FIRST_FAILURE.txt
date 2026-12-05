@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\D364_DIVIDED_POWER_SPINE_NONVANISHING\audit364.py", line 679, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\D364_DIVIDED_POWER_SPINE_NONVANISHING\audit364.py", line 670, in main
+    report = archive_readback(HERE / sys.argv[2])
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\D364_DIVIDED_POWER_SPINE_NONVANISHING\audit364.py", line 545, in archive_readback
+    need(case == registration["originals"][i]
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         and case["pins"] == profiles["pins"][i] and case["placements"] == profiles["placements"][i],
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         "actual graph, path, core, grouped ownership or capacity mismatch")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\evidence\validation\D364_DIVIDED_POWER_SPINE_NONVANISHING\audit364.py", line 27, in need
+    raise ValueError(message)
+ValueError: actual graph, path, core, grouped ownership or capacity mismatch

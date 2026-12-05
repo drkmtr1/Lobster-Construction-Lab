@@ -7716,3 +7716,51 @@ The literal residual matrix separates symmetric reflection from strictly decreas
   "supersedes": []
 }
 ```
+
+## D364 divided-power spine projection and all-pin cancellation
+
+D364 gives exact grouped divided-power selection, spine-graded projection and named extraction at supplied nonzero coefficients. On the stated infinite independently supplied two-arm family all pins cancel despite an odd actual core. Four complete diagnostics remain PROVISIONAL and show grading rescue, within-fiber cancellation and cross-core cancellation. D364 awaits Director C01/S04. [Proofs](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/PROOFS.md) [Review](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/MATH_REVIEW.md) [Outcomes](../evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/OUTCOME.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D364-DIVIDED-POWER-SPINE-NONVANISHING",
+  "title": "Divided-power branch projection and all-pin graded cancellation",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D364"
+  ],
+  "aliases": [
+    "divided powers",
+    "spine-projected parity",
+    "all-pin graded cancellation"
+  ],
+  "mechanism": "Group commuting square-zero factors by actual same-parent equal-quota centers and condition an odd coefficient on the remaining physical core coordinates.",
+  "input": "Named original lobster, actual inner core path and an injective spine pin with its exact differences.",
+  "topology": "General actual caterpillar cores for the conditional identity. The all-pin obstruction concerns the specified two-arm path-core family.",
+  "domain": "Exact two-inventory grouped branch selection and extraction at a supplied odd ungraded or graded coefficient. Universal supply on the fixed D358 residual remains open.",
+  "ports": "Pinned path coordinates, actual same-parent branch groups and physical pendant hosts.",
+  "resources": "Exact labels, differences, grouped quotas, subtraction grades and optional additive support prices.",
+  "output": "Exact canonical integer and graded coefficients with named reconstruction at a supported odd coefficient.",
+  "exclusion": "All pins cancel on the stated already supplied infinite family even with an odd core. Strict additive support prices need not exist for a uniquely feasible abstract product.",
+  "dependencies": [
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
+    "K-D363-REFLECTION-INVOLUTION-NONVANISHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/PROOFS.md",
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/MATH_REVIEW.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D364 divided-power spine projection and all-pin cancellation",
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/DECISION.md",
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/OUTCOME.md"
+  ],
+  "supersedes": []
+}
+```

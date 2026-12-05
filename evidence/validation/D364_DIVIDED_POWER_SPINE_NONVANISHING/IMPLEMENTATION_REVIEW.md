@@ -1,0 +1,48 @@
+# D364 independent implementation-readiness review
+
+**PASS for the frozen r1 arithmetic, native execution and evidence-stream boundary.** I was separate from the kernel, comparator, control and native-controller authorship. I reviewed the exact support operations before execution and inspected the sealed native controls afterward. This review is one prerequisite for the executed D.1 record. The independently authored retained-audit control and its separately reviewed PASS remain prerequisites before issue and Discovery. The issued initial comparison remains bounded and its results will be provisional. [Fixed allowlist](EXECUTION_ALLOWLIST.md) [Separate mathematical review](MATH_REVIEW.md) [Feasibility and audit boundary](FEASIBILITY.md)
+
+## Exact scope and computational semantics
+
+The issued attachment and the retained packet match at 28,800 bytes. The four frozen originals have orders 10, 10, 11 and 10. The arithmetic fixture graphs have orders 5 through 8, the fixed controller parser uses a hand-bound order-five graph, and the unchanged-checker identity control uses order three. The synthetic binary-mask control has no research graph operand. The scope fixture reaches a frozen research identity only in denial paths before candidate dispatch. The executable support commands bound the actual compiled stdin wrapper, absolute CPython, named fixture operations and exclusive r1 scratch. Qualification used fixture plans with a null release. [Issued packet](ISSUED_PACKET.md) [Named roster](REGISTRATION.json) [Fixture data](FIXTURES.json)
+
+I reviewed physical resource conservation in the actual primary source. Each pinned core path edge reserves its literal difference, and every actual branch or pendant contribution spends one label and one weight per physical incidence. A pendant pool uses increasing distinct positive labels. A branch center may use zero, so the complete residual label-mask target enforces normalization without excluding zero at an actual off-path center. Choosing a center scans its coordinate once and updates group-count levels in descending order. Each multiplication requires disjoint label and difference masks, with XOR carryless multiplication retaining grade parity. Terminal complement lookup preserves the exact product coefficient. Duplicate path differences are invalid and carry the matching comparator disposition. [Primary kernel](kernel364.py)
+
+I independently checked that the literal comparator derives the actual nonleaf core and path from literal edges and rejects grouping across parents or distinct quotas. It covers the requested normalized canonical injections and uses a separate literal host-word recursion with exact quotas and used differences. No parity-only cancellation prunes its integer counts. The issued 930 pins and 153,720 normalized core placements follow from the actual roster. An independent coarse comparator count using at most \(pL(L!/\prod q_u!)\) attempted host choices per canonical placement, plus \(n\) coordinate proposals per core prefix and full-frame entry charges, gives at most 135,183,050 attempts across the roster. The reviewed feasibility bound is more conservative. Its simultaneous-key calculation includes both live join tables, local group levels, temporary branch pools and bridge maps. The independent comparator uses a bounded-depth recursion and no competing mask-state store. These are prospective envelopes, with actual runtime, native commit, events, and storage still enforced independently. [Independent comparator](compare364.py) [Feasibility](FEASIBILITY.md)
+
+## Executed records and native controls
+
+I physically rehashed all 9 program files (101,844 bytes), 6 frozen inputs (92,960 bytes), 6 exact dependencies (56,657 bytes) and 160 runtime paths (11,118,947 bytes) against the actual freeze. The interpreter is the bound CPython 3.13.17 x64 executable in the allowlist. The six native and checker dependencies match the accepted D361 freeze. The D364 controller exercises a fresh current stdin context, frozen imports and ZIP decoding. I read the actual saved program plan for each of the 16 fixtures, rehashed it against both result and controller receipt, and matched both physical ready/go records to the attributed identity. Each reported fixture result and stream matches its physical bytes. Every inner Job drained to zero processes, with one started worker, zero exit code and no cap violation. [Source freeze](SOURCE_FREEZE.json) [Native controller](driver364.py) [Sealed qualification](QUALIFICATION.json)
+
+Twelve fixtures passed. Four stopped as intended with preserved incomplete results: assignment-attempt cap, live-state cap, native interruption and active wall stop. The two native stops retained their exact reasons and stopped workers through the bound signal path. The 192 MiB fixed native process-commit control refused its requested 256 MiB allocation. Recorded support peaks were 19,968,000 process-commit bytes and 35,721,216 enclosing Job-commit bytes. The minimum observed support free space was 1,657,829,797,888 bytes. These are fixed-control observations, while the scientific settings remain 2 GiB process commit, 4 GiB enclosing commit and a 16 GiB storage floor. The unchanged original-target checker accepted the literal fixed certificates and rejected the deliberately malformed controls. The parser accepted the exact prewritten six-fiber prefix with its one actual original/reversal witness and rejected a false complete status, corrupt totals, truncated records and oversized rows. [Qualification and parser observations](QUALIFICATION.json)
+
+The corrected IPC controller retained one bounded typed row with the two ordered actual ready/go sharing controls. Each reported the real Windows committed-file denial as PermissionError with EACCES 13, bounded failure while held, valid retry after release and mismatch rejection. The retained files match the configuration-bound native identity. I verified the three executed malformed-record adverses for swapped signal order, integer in place of a Boolean, and unrelated Winerror. The preserved reviewed pre-correction controller source is separate from the executed typed repair. This was preparation before any release and used no scientific invalidation reserve. [Current controller](driver364.py) [Preserved earlier source](prior/driver364.before-typed-ipc.py) [Actual qualification](QUALIFICATION.json)
+
+I independently telescoped both complete enclosing native observations, including gaps and tails, and checked the conservative 2 MiB per booked job in each direction. This prevented attributing intervening activity to a specific job without evidence. All values below are bytes from the current qualification account. [Native reports](QUALIFICATION.json)
+
+| Direction | Job windows | Before-job gaps | Tail | Native total | Reserve | Inclusive charge |
+|---|---:|---:|---:|---:|---:|---:|
+| Read | 572,477,779 | 24,914,425 | 11,491,769 | 608,883,973 | 33,554,432 | 642,438,405 |
+| Write | 288,805 | 55,971 | 3,651 | 348,427 | 33,554,432 | 33,902,859 |
+
+I checked the 58,535-byte exact ZIP and index, decompressed all 130 ordered members and matched length, CRC, SHA-256 and the actual sealed scratch file for each. The decompressed content totals 419,595 bytes. The 71,168-byte qualification summary matches across scratch, archive and the tracked copy. [Qualification index](QUALIFICATION_R1_RAW_INDEX.json) [Qualification archive](QUALIFICATION_R1_RAW_01.zip)
+
+## Release and review limitations
+
+The controller checks exact pin/fiber identity, order, raw stream seals, arithmetic totals, overlapping predicates and literal checker certificates. Its bounded trace validator accepts a demonstrable prefix on interruption. Detailed first-occurrence, exact retained grade, host-word and cancellation-pair bindings are assigned to the separately authored retained-only audit. That audit must pass its separately approved fixed adverse controls before D.1 and must verify all produced witness bindings before closeout. It may inspect retained evidence without repeating either candidate traversal. The qualification proves the observed fixed controls under the current frozen source. It does not establish exhaustion, performance, or mathematical outcomes on any research original. At review time release and science-start receipts were absent. [Evidence contract](FEASIBILITY.md)
+
+## Bound identities
+
+| File | SHA-256 |
+|---|---|
+| [Issued packet](ISSUED_PACKET.md) | `4a98756a93d608f2dee69ac3b49cf9dc1020b98128975ea83b69391469d59c8d` |
+| [Execution allowlist](EXECUTION_ALLOWLIST.md) | `d533d971d4ba50a8ab71e3b272c146cdb40a538dc0123778d05e7a02f75f802b` |
+| [Actual named registry](REGISTRATION.json) | `c4a94c10c44fd13dd964c93590c54524bcadb2f2fcd1e44a1b0d08db11c61f69` |
+| [Fixed settings and operands](FIXTURES.json) | `2306a9304130015f7a0c13a0dbcd559565b889c2f652199cbbc7ab4d3ed3d86c` |
+| [Current source/runtime freeze](SOURCE_FREEZE.json) | `11c5204be3d9f869a4d95ff0cbddf9e76d14a06b27fb1eb739713374e153399d` |
+| [Executed qualification](QUALIFICATION.json) | `628e9dfc6a14397302823639ac59902872c0a732a1c3230a3ac76197ef0167f7` |
+| [Qualification index](QUALIFICATION_R1_RAW_INDEX.json) | `56468b5c2dc73748a5df56bd988e587d6cfb8ec42d0c15554fd5840c22267a22` |
+| [Qualification archive](QUALIFICATION_R1_RAW_01.zip) | `2ba6f6a6b9e615cb46004e5803c34eada0a8b34d79e7eb704161881eeb133cdf` |
+| [Current controller](driver364.py) | `69138a4ecde2cec4ee465284a3db555a54f5f2e430b4f95b7eb2609790bafad3` |
+| [Separate mathematical review](MATH_REVIEW.md) | `998926e1763b1afc242ff04e40cab8e4a9f703b1c2cd1f5a1c462a780a61a264` |
+| [Feasibility](FEASIBILITY.md) | `a2e43f390e9c69d0be98849183e9ec6953e0bbe74a9a983ed4256930bcc6a5ba` |

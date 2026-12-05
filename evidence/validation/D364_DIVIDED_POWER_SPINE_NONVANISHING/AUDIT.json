@@ -1,0 +1,236 @@
+{
+  "task": "D364",
+  "release_sha256": "2f6050f8bfc7b02590db41f1fe906b2ec1b1351f5580dd1c2cd44f37860e75df",
+  "archive_index_sha256": "75cbbaf3fe3385779b6e767039b02fc9d9759195ec49fd1d35c44ea3667b9f9f",
+  "parts": [
+    {
+      "path": "SCIENCE_R1_RAW_01.zip",
+      "bytes": 760833,
+      "sha256": "585f94b510ea153922570ea24029c89aa3830bc4f0035b7463e3f003e0a4c70d"
+    }
+  ],
+  "indexed_members": 42,
+  "cases": [
+    {
+      "case": "case-01",
+      "pins_completed": 10,
+      "placements": 2520,
+      "admissible": 1824,
+      "witnesses": 4,
+      "categories": {
+        "odd_and_aggregate_odd": 2,
+        "odd_but_aggregate_even": 2,
+        "graded_rescue": 1,
+        "graded_but_aggregate_zero": 1,
+        "positive_all_individual_graded_zero": 0,
+        "zero_count": 6,
+        "invalid_frame": 0
+      },
+      "status": "PROVISIONAL",
+      "unjoined_fibers": 0,
+      "partial_pin": null,
+      "first_flags": [
+        "odd_and_aggregate_odd",
+        "odd_but_aggregate_even",
+        "graded_but_aggregate_zero",
+        "graded_rescue"
+      ],
+      "missing_boundary_flags": [],
+      "witness_items": 7,
+      "exact_grade_totals_completed_pins": [
+        8,
+        23,
+        32,
+        27,
+        2,
+        0
+      ],
+      "odd_fibers": 38,
+      "graded_fibers": 40,
+      "positive_fibers": 65,
+      "pins_without_complete_row": 0,
+      "placements_without_completed_pin": 0,
+      "unrecorded_fibers": 0
+    },
+    {
+      "case": "case-02",
+      "pins_completed": 90,
+      "placements": 15120,
+      "admissible": 8788,
+      "witnesses": 5,
+      "categories": {
+        "odd_and_aggregate_odd": 18,
+        "odd_but_aggregate_even": 13,
+        "graded_rescue": 11,
+        "graded_but_aggregate_zero": 2,
+        "positive_all_individual_graded_zero": 3,
+        "zero_count": 56,
+        "invalid_frame": 0
+      },
+      "status": "PROVISIONAL",
+      "unjoined_fibers": 0,
+      "partial_pin": null,
+      "first_flags": [
+        "odd_and_aggregate_odd",
+        "positive_all_individual_graded_zero",
+        "odd_but_aggregate_even",
+        "graded_rescue",
+        "graded_but_aggregate_zero"
+      ],
+      "missing_boundary_flags": [],
+      "witness_items": 9,
+      "exact_grade_totals_completed_pins": [
+        32,
+        36,
+        26,
+        11,
+        14,
+        3
+      ],
+      "odd_fibers": 104,
+      "graded_fibers": 104,
+      "positive_fibers": 113,
+      "pins_without_complete_row": 0,
+      "placements_without_completed_pin": 0,
+      "unrecorded_fibers": 0
+    },
+    {
+      "case": "case-03",
+      "pins_completed": 110,
+      "placements": 90720,
+      "admissible": 35016,
+      "witnesses": 5,
+      "categories": {
+        "odd_and_aggregate_odd": 21,
+        "odd_but_aggregate_even": 25,
+        "graded_rescue": 19,
+        "graded_but_aggregate_zero": 6,
+        "positive_all_individual_graded_zero": 1,
+        "zero_count": 63,
+        "invalid_frame": 0
+      },
+      "status": "PROVISIONAL",
+      "unjoined_fibers": 0,
+      "partial_pin": null,
+      "first_flags": [
+        "odd_but_aggregate_even",
+        "graded_but_aggregate_zero",
+        "graded_rescue",
+        "odd_and_aggregate_odd",
+        "positive_all_individual_graded_zero"
+      ],
+      "missing_boundary_flags": [],
+      "witness_items": 9,
+      "exact_grade_totals_completed_pins": [
+        58,
+        146,
+        177,
+        129,
+        50,
+        15
+      ],
+      "odd_fibers": 351,
+      "graded_fibers": 389,
+      "positive_fibers": 451,
+      "pins_without_complete_row": 0,
+      "placements_without_completed_pin": 0,
+      "unrecorded_fibers": 0
+    },
+    {
+      "case": "case-04",
+      "pins_completed": 720,
+      "placements": 45360,
+      "admissible": 12856,
+      "witnesses": 4,
+      "categories": {
+        "odd_and_aggregate_odd": 86,
+        "odd_but_aggregate_even": 46,
+        "graded_rescue": 40,
+        "graded_but_aggregate_zero": 6,
+        "positive_all_individual_graded_zero": 0,
+        "zero_count": 548,
+        "invalid_frame": 40
+      },
+      "status": "PROVISIONAL",
+      "unjoined_fibers": 0,
+      "partial_pin": null,
+      "first_flags": [
+        "odd_and_aggregate_odd",
+        "odd_but_aggregate_even",
+        "graded_rescue",
+        "graded_but_aggregate_zero"
+      ],
+      "missing_boundary_flags": [],
+      "witness_items": 7,
+      "exact_grade_totals_completed_pins": [
+        64,
+        145,
+        117,
+        22,
+        0
+      ],
+      "odd_fibers": 322,
+      "graded_fibers": 331,
+      "positive_fibers": 335,
+      "pins_without_complete_row": 0,
+      "placements_without_completed_pin": 0,
+      "unrecorded_fibers": 0
+    }
+  ],
+  "retained_disposition_sha256": "4d9f65ac47bb2ede5311aa2c826b98cfe54e07f821d2248b717e771ff27aa6ce",
+  "outer_io": {
+    "read_bytes": {
+      "native": 188421707,
+      "job_windows": 163506666,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 24809594
+        },
+        {
+          "job": "science-case-02",
+          "before": 33471
+        },
+        {
+          "job": "science-case-03",
+          "before": 33506
+        },
+        {
+          "job": "science-case-04",
+          "before": 33534
+        }
+      ],
+      "tail": 4936,
+      "reserved": 8388608,
+      "charge": 196810315
+    },
+    "write_bytes": {
+      "native": 5472584,
+      "job_windows": 5452172,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 675
+        },
+        {
+          "job": "science-case-02",
+          "before": 4894
+        },
+        {
+          "job": "science-case-03",
+          "before": 4929
+        },
+        {
+          "job": "science-case-04",
+          "before": 4957
+        }
+      ],
+      "tail": 4957,
+      "reserved": 8388608,
+      "charge": 13861192
+    }
+  },
+  "science_searches": 0,
+  "pool_counts_recomputed": 0,
+  "scope": "literal retained records, aggregate reconstruction and physical certificates only"
+}

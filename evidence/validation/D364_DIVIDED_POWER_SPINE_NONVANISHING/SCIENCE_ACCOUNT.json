@@ -1,0 +1,244 @@
+{
+  "release_sha256": "2f6050f8bfc7b02590db41f1fe906b2ec1b1351f5580dd1c2cd44f37860e75df",
+  "discovery_result_sha256": "4d9f65ac47bb2ede5311aa2c826b98cfe54e07f821d2248b717e771ff27aa6ce",
+  "archive_index_sha256": "75cbbaf3fe3385779b6e767039b02fc9d9759195ec49fd1d35c44ea3667b9f9f",
+  "observed_native_outer": {
+    "user_ticks": 228593750,
+    "kernel_ticks": 45781250,
+    "started": 5,
+    "active": 1,
+    "read_bytes": 188421707,
+    "write_bytes": 5472584,
+    "peak_process_commit": 16293888,
+    "peak_job_commit": 31363072
+  },
+  "native_io_telescope": {
+    "read_bytes": {
+      "native": 188421707,
+      "job_windows": 163506666,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 24809594
+        },
+        {
+          "job": "science-case-02",
+          "before": 33471
+        },
+        {
+          "job": "science-case-03",
+          "before": 33506
+        },
+        {
+          "job": "science-case-04",
+          "before": 33534
+        }
+      ],
+      "tail": 4936,
+      "reserved": 8388608,
+      "charge": 196810315
+    },
+    "write_bytes": {
+      "native": 5472584,
+      "job_windows": 5452172,
+      "gaps": [
+        {
+          "job": "science-case-01",
+          "before": 675
+        },
+        {
+          "job": "science-case-02",
+          "before": 4894
+        },
+        {
+          "job": "science-case-03",
+          "before": 4929
+        },
+        {
+          "job": "science-case-04",
+          "before": 4957
+        }
+      ],
+      "tail": 4957,
+      "reserved": 8388608,
+      "charge": 13861192
+    }
+  },
+  "jobs": [
+    {
+      "id": "science-case-01",
+      "attempts": 178555,
+      "events": 28833550,
+      "controller_seconds": 0.359375,
+      "worker_seconds": 1.421875,
+      "wall_seconds": 2.0572758000053,
+      "read_bytes": 37191128,
+      "write_bytes": 93882,
+      "raw_bytes_before_receipt": 93495,
+      "free_bytes": 1657829281792,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "counter_basis": "WORKER_AND_CONTROLLER",
+      "aggregate_section_accounting": {
+        "attempts": 178555,
+        "events": 28833550,
+        "reserved_raw_bytes": 224567
+      },
+      "peak_live_states": 1992,
+      "summary": {
+        "pins_completed": 10,
+        "placements": 2520,
+        "admissible": 1824,
+        "witnesses": 4,
+        "categories": {
+          "odd_and_aggregate_odd": 2,
+          "odd_but_aggregate_even": 2,
+          "graded_rescue": 1,
+          "graded_but_aggregate_zero": 1,
+          "positive_all_individual_graded_zero": 0,
+          "zero_count": 6,
+          "invalid_frame": 0
+        }
+      }
+    },
+    {
+      "id": "science-case-02",
+      "attempts": 398221,
+      "events": 138408442,
+      "controller_seconds": 0.796875,
+      "worker_seconds": 2.984375,
+      "wall_seconds": 3.837349699999322,
+      "read_bytes": 38335503,
+      "write_bytes": 529539,
+      "raw_bytes_before_receipt": 529152,
+      "free_bytes": 1657828704256,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "counter_basis": "WORKER_AND_CONTROLLER",
+      "aggregate_section_accounting": {
+        "attempts": 576776,
+        "events": 167241992,
+        "reserved_raw_bytes": 884791
+      },
+      "peak_live_states": 941,
+      "summary": {
+        "pins_completed": 90,
+        "placements": 15120,
+        "admissible": 8788,
+        "witnesses": 5,
+        "categories": {
+          "odd_and_aggregate_odd": 18,
+          "odd_but_aggregate_even": 13,
+          "graded_rescue": 11,
+          "graded_but_aggregate_zero": 2,
+          "positive_all_individual_graded_zero": 3,
+          "zero_count": 56,
+          "invalid_frame": 0
+        }
+      }
+    },
+    {
+      "id": "science-case-03",
+      "attempts": 2126346,
+      "events": 794615175,
+      "controller_seconds": 2.796875,
+      "worker_seconds": 13.03125,
+      "wall_seconds": 16.097250900013023,
+      "read_bytes": 46549272,
+      "write_bytes": 3267460,
+      "raw_bytes_before_receipt": 3267073,
+      "free_bytes": 1657825251328,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "counter_basis": "WORKER_AND_CONTROLLER",
+      "aggregate_section_accounting": {
+        "attempts": 2703122,
+        "events": 961857167,
+        "reserved_raw_bytes": 4282936
+      },
+      "peak_live_states": 2875,
+      "summary": {
+        "pins_completed": 110,
+        "placements": 90720,
+        "admissible": 35016,
+        "witnesses": 5,
+        "categories": {
+          "odd_and_aggregate_odd": 21,
+          "odd_but_aggregate_even": 25,
+          "graded_rescue": 19,
+          "graded_but_aggregate_zero": 6,
+          "positive_all_individual_graded_zero": 1,
+          "zero_count": 63,
+          "invalid_frame": 0
+        }
+      }
+    },
+    {
+      "id": "science-case-04",
+      "attempts": 751078,
+      "events": 385381596,
+      "controller_seconds": 1.484375,
+      "worker_seconds": 4.0625,
+      "wall_seconds": 5.6564392000000225,
+      "read_bytes": 41430763,
+      "write_bytes": 1561291,
+      "raw_bytes_before_receipt": 1560904,
+      "free_bytes": 1657823707136,
+      "conservative_custody": {
+        "read_bytes": 2097152,
+        "write_bytes": 2097152,
+        "cpu_seconds": 0.25,
+        "wall_seconds": 0.5
+      },
+      "counter_basis": "WORKER_AND_CONTROLLER",
+      "aggregate_section_accounting": {
+        "attempts": 3454200,
+        "events": 1347238763,
+        "reserved_raw_bytes": 5974912
+      },
+      "peak_live_states": 314,
+      "summary": {
+        "pins_completed": 720,
+        "placements": 45360,
+        "admissible": 12856,
+        "witnesses": 4,
+        "categories": {
+          "odd_and_aggregate_odd": 86,
+          "odd_but_aggregate_even": 46,
+          "graded_rescue": 40,
+          "graded_but_aggregate_zero": 6,
+          "positive_all_individual_graded_zero": 0,
+          "zero_count": 548,
+          "invalid_frame": 40
+        }
+      }
+    }
+  ],
+  "initial_jobs": 4,
+  "qualifying_reruns": 0,
+  "closed_unused_reserves": 3,
+  "unvisited_jobs": [],
+  "incomplete_jobs": [],
+  "normalized_unvisited_pins": 0,
+  "canonical_unvisited_placements": 0,
+  "archive_members": 42,
+  "archive_uncompressed_bytes": 5493196,
+  "total_attempts": 3454200,
+  "total_events": 1347238763,
+  "summed_attributed_job_cpu_seconds": 26.9375,
+  "summed_attributed_job_wall_seconds": 27.648315600017668,
+  "charged_raw_bytes": 5974912,
+  "count_evidence_level": "PROVISIONAL"
+}

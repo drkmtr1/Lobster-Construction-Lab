@@ -1,0 +1,244 @@
+{
+  "checkpoint": "fb605c4eeecbd9c5d7c218d28cfc95f7e867c551",
+  "operation": "Terminal administrative custody validation of retained D364 bytes",
+  "issued_packet_sha256": "4a98756a93d608f2dee69ac3b49cf9dc1020b98128975ea83b69391469d59c8d",
+  "retained_disposition_sha256": "4d9f65ac47bb2ede5311aa2c826b98cfe54e07f821d2248b717e771ff27aa6ce",
+  "scope": {
+    "sealed_initial": 4,
+    "qualifying_reruns": 0,
+    "closed_unused_reserves": 3,
+    "unvisited": 0,
+    "incomplete": 0,
+    "pins": 930,
+    "canonical_placements": 153720
+  },
+  "matched_local_and_live_source_blobs": {
+    "STATE.md": "9df2dd1bf44393eccd288795f2bee5163af55cfc",
+    "AGENTS.md": "9b321f05d101aaeab011e17deb5281d828bcf7fd",
+    "research/MASTER_THEOREM_ROADMAP.md": "941b81f38aa81ed568a59a561938244eff61fbd1",
+    "docs/RESEARCH_SELECTION.md": "724cf0d22b3fbea3758dfc9a11ed69dc63efa209",
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/D363_ACCEPTANCE.md": "a3b5b7096a4c47d2ac48b88b0bd4b06c51da002a",
+    "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7"
+  },
+  "archive_rehash": {
+    "science": [
+      42,
+      5493196
+    ],
+    "fixed_native_qualification": [
+      130,
+      419595
+    ]
+  },
+  "reconciled_native_io": {
+    "scientific": {
+      "read_bytes": {
+        "native": 188421707,
+        "job_windows": 163506666,
+        "gaps": [
+          {
+            "job": "science-case-01",
+            "before": 24809594
+          },
+          {
+            "job": "science-case-02",
+            "before": 33471
+          },
+          {
+            "job": "science-case-03",
+            "before": 33506
+          },
+          {
+            "job": "science-case-04",
+            "before": 33534
+          }
+        ],
+        "tail": 4936,
+        "reserved": 8388608,
+        "charge": 196810315
+      },
+      "write_bytes": {
+        "native": 5472584,
+        "job_windows": 5452172,
+        "gaps": [
+          {
+            "job": "science-case-01",
+            "before": 675
+          },
+          {
+            "job": "science-case-02",
+            "before": 4894
+          },
+          {
+            "job": "science-case-03",
+            "before": 4929
+          },
+          {
+            "job": "science-case-04",
+            "before": 4957
+          }
+        ],
+        "tail": 4957,
+        "reserved": 8388608,
+        "charge": 13861192
+      }
+    },
+    "fixed_qualification": {
+      "read_bytes": {
+        "native": 608883973,
+        "job_windows": 572477779,
+        "gaps": [
+          {
+            "job": "qual-binary-mask",
+            "before": 24430530
+          },
+          {
+            "job": "qual-grade-rescue",
+            "before": 32203
+          },
+          {
+            "job": "qual-cancel-across-core",
+            "before": 32218
+          },
+          {
+            "job": "qual-zero-normalization",
+            "before": 32241
+          },
+          {
+            "job": "qual-invalid-direct-empty",
+            "before": 32242
+          },
+          {
+            "job": "qual-wrong-parent",
+            "before": 32238
+          },
+          {
+            "job": "qual-wrong-quota",
+            "before": 32230
+          },
+          {
+            "job": "qual-node-cap",
+            "before": 32226
+          },
+          {
+            "job": "qual-state-cap",
+            "before": 32226
+          },
+          {
+            "job": "qual-interrupt",
+            "before": 32235
+          },
+          {
+            "job": "qual-wall",
+            "before": 32247
+          },
+          {
+            "job": "qual-memory",
+            "before": 32233
+          },
+          {
+            "job": "qual-ipc",
+            "before": 32234
+          },
+          {
+            "job": "qual-scope",
+            "before": 32666
+          },
+          {
+            "job": "qual-identity",
+            "before": 32224
+          },
+          {
+            "job": "qual-accounting",
+            "before": 32232
+          }
+        ],
+        "tail": 11491769,
+        "reserved": 33554432,
+        "charge": 642438405
+      },
+      "write_bytes": {
+        "native": 348427,
+        "job_windows": 288805,
+        "gaps": [
+          {
+            "job": "qual-binary-mask",
+            "before": 1046
+          },
+          {
+            "job": "qual-grade-rescue",
+            "before": 3605
+          },
+          {
+            "job": "qual-cancel-across-core",
+            "before": 3620
+          },
+          {
+            "job": "qual-zero-normalization",
+            "before": 3643
+          },
+          {
+            "job": "qual-invalid-direct-empty",
+            "before": 3644
+          },
+          {
+            "job": "qual-wrong-parent",
+            "before": 3640
+          },
+          {
+            "job": "qual-wrong-quota",
+            "before": 3632
+          },
+          {
+            "job": "qual-node-cap",
+            "before": 3628
+          },
+          {
+            "job": "qual-state-cap",
+            "before": 3628
+          },
+          {
+            "job": "qual-interrupt",
+            "before": 3637
+          },
+          {
+            "job": "qual-wall",
+            "before": 3649
+          },
+          {
+            "job": "qual-memory",
+            "before": 3635
+          },
+          {
+            "job": "qual-ipc",
+            "before": 3636
+          },
+          {
+            "job": "qual-scope",
+            "before": 4068
+          },
+          {
+            "job": "qual-identity",
+            "before": 3626
+          },
+          {
+            "job": "qual-accounting",
+            "before": 3634
+          }
+        ],
+        "tail": 3651,
+        "reserved": 33554432,
+        "charge": 33902859
+      }
+    }
+  },
+  "protected_tag_and_peel": [
+    "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "36ea1603602491bf3c1c5b81ed4c23aaa2210e70"
+  ],
+  "direct_github_upstream_readback": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "candidate_or_qualification_execution": false
+}
