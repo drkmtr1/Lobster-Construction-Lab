@@ -1,0 +1,18 @@
+# D359 independent mathematical and strategy closeout review
+
+**PASS at the retained-record and symbolic scopes.** The primary proof and earlier mathematical challenge support strict same-order terminal flattening, the exact partition into local and nonlocal target words, the local reflection binomial test and the isolated two-host factor under its hypotheses. The independent path-core and uniform-star selectors and shared rank-zero continuation have the stated domains. Each terminal of D321 Control C has an adverse supplied odd source. That same original admits an adaptive odd source and target. The example refutes arbitrary-source robustness there and leaves general adaptive selection open. [Proofs](PROOFS.md) [Mathematical challenge](MATH_REVIEW.md)
+
+The outcome table agrees with the six audited r3 rows. All six seal a first joint odd positive in the first terminal log, with four `(1,0)` and two `(0,1)` first winning pivots. The 155 source rows split into 41 repeated-weight rejections, 105 even coefficients and nine odd coefficients. The 31 tested pivots split into 25 `(0,0)`, two `(0,1)`, four `(1,0)` and zero `(1,1)`. There are 12 unvisited terminal logs, 324,925 unvisited source placements and 12 known skipped eligible pivots at the final sources. The six conditional target comparator menus, comprising 501,984 possible target frames, remain UNVISITED. Every case stopped on a positive. The underlying audit reports 16 named certificate checks and 139 actual edge differences in each direction across first sources, targets and local merges. The present review reconciles retained records and did not replay coefficient counts or candidate traversal. All six outcomes are PROVISIONAL. [Audit](AUDIT.json) [Outcomes](OUTCOME.md)
+
+The r2 case 01 combinations iterator violated the ordered-injection contract. Its invalidation and full original allocation are preserved, and its corrected same-question r3 job used the first dedicated reserve. Cases 02–06 used their original initial allocations. Two remaining reserves closed unused. The closeout distinguishes the support defects from the invalidated science and records six corrected positive dispositions. [Recovery](RECOVERY.md) [Science account](SCIENCE_ACCOUNT.json) [Closeout](CLOSEOUT.md)
+
+The D358 worksheet retains ownership of A4 and the fixed residual `R₀ = U ∖ A₀`. The D359 decision and roadmap record a scoped A4.2 advance in coupled MT-03/04/11. Independent compatible selection throughout R₀ and supply on the actual reduced operands remain open. D309/D335, D357's supplied-core extraction, D358's sufficient FE certificate and the alternate reconstruction and renewal routes retain their scopes. The scientific exit is the completed bounded discriminator, with the ordinary supplier union unchanged. The related-work cadence and C02 KEEP carry forward to independent Director C01/S04. [Anchored closure map](../D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) [Selection and actual effects](DECISION.md) [Roadmap](../../../research/MASTER_THEOREM_ROADMAP.md)
+
+| Reviewed input | SHA-256 |
+|---|---|
+| `CLOSEOUT.md` | `00c0383c631d6134ad12a0f90a7b4fce5f4a522ab346e9693d06a4f6f5d95f58` |
+| `OUTCOME.md` | `23db7ee836983dad63953e190c4c579c6c634c113cac3cfbaa3a040f907fa78c` |
+| `DECISION.md` | `14e2e8fd9a32db54d1f1a0e25a56b0d4ea1d9c207dcce6a368ac08817eac62c8` |
+| `AUDIT.json` | `9b98ca468b80403c3c6a1d9b66a84b83d15b6ebde7f0651e298e90cf9a99f687` |
+| `PROOFS.md` | `62297a6e93954712ef0a1feff46eae8e167129e959839964e6e237833c48a5bf` |
+| `research/MASTER_THEOREM_ROADMAP.md` | `5b8e46fc41da0b3fd67bbf61bd1d2dbfc1e1e27ad36296542546b55ded4d14e6` |

@@ -2011,3 +2011,8 @@ For the actual double star with quotas (2,2) and centers at 0 and 5, complementa
 ## D358 fixed-core FE incompleteness
 
 With even b≥4, m≥b+1, double-star quotas (m−2,1), and fixed centers (0,b), peel the top exterior differences. The unique residual pool puts only the midpoint at b. Both actual hosts remain in the same live component and its required moment is interior. FE stalls despite N=A=1. A separate extreme double star has N=3 and also stalls. These are fixed-placement obstructions on already supplied caterpillar originals. Adaptive FE and universal A4 selection remain open. [Exact scope](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/PROOFS.md#a-strict-limitation-at-a-supplied-unique-odd-core)
+
+
+## D359 arbitrary odd-source promotion robustness
+
+For each terminal of the actual D321 Control C, a named supplied flattened source has a unique pool but its even donor rank and every eligible odd pivot violate the source-feasible congruence at quota one. Thus none of the three terminals is robust under arbitrary odd-source selection on this original. The same original has an independently checked joint odd adaptive choice. This is an already ordinary-supplied example. Universal adaptive promotion and ordinary residual-specific robustness remain open. Odd local counts can also cancel against nonlocal counts at a fixed supplied pivot. [Exact adverse scopes](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/PROOFS.md#exact-adverse-source-boundary) [Independent challenge](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/MATH_REVIEW.md)

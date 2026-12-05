@@ -7451,3 +7451,54 @@ D358 proves exact count-preserving forced triples and typed quota-connected comp
   "supersedes": []
 }
 ```
+
+
+## D359 named terminal-core parity promotion
+
+At supplied surviving-core coordinates, actual promotion splits target coefficient and pool counts by literal promoted-host minors. The exact local part uses D321 reflection and the independently required nonlocal part. D359 provides joint odd supply on path-core and uniform star-core cases, and conditional common-endpoint continuation. A4 remains open on the fixed D358 residual. [Proofs](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/PROOFS.md) [Independent challenge](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D359-TERMINAL-CORE-PARITY-PROMOTION",
+  "title": "Exact terminal-core promotion and independent joint odd selection at scoped cores",
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "investigations": [
+    "D359"
+  ],
+  "aliases": [
+    "terminal-core parity",
+    "local minor",
+    "nonlocal parity",
+    "paired endpoint continuation",
+    "isolated donor block"
+  ],
+  "mechanism": "Expand the actual target coefficient by the promoted host pool, test local literal donor merges and use quota-connected component parity. Independent path-core or uniform star-core constructions can supply both operands jointly.",
+  "input": "Actual named original and terminal log, admissible surviving-core coordinates and eligible pivot. Scoped independent selection supplies these jointly on the stated core families.",
+  "topology": "Any actual lobster core for the consumer, with terminal removal and actual retained donor. Scoped supply on path cores and uniform star cores with a supported common endpoint interface.",
+  "domain": "Exact characteristic-two and integer counts on any supplied admissible source coordinates and pivot. Joint odd selection on the proved core families and conditional physical continuations only.",
+  "ports": "Actual donor u, promoted terminal v, actual moved named incidences and literal original/reversal pairs.",
+  "resources": "Source/target label and weight complements, actual host quotas, reflection pairs, midpoint and nonlocal target fibers.",
+  "output": "Exact target fiber partition, actual named extraction, isolated-component parity and scoped joint independent odd selection.",
+  "exclusion": "Odd source does not imply promotion robustness. A4 remains open, independent selector over the exact residual needed.",
+  "dependencies": [
+    "K-D357-ALGEBRAIC-QUOTA-NONVANISHING",
+    "K-D358-FORCED-EXTREMAL-QUOTA-CERTIFICATE"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D359 named terminal-core parity promotion",
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/MATH_REVIEW.md",
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/DECISION.md",
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/OUTCOME.md"
+  ],
+  "supersedes": []
+}
+```

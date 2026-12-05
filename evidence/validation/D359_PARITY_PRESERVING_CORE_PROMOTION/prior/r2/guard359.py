@@ -1,0 +1,159 @@
+"""Identity, frozen scope and admission for the bounded D359 comparison."""
+
+from io import BytesIO
+import os
+from pathlib import Path
+import sys
+from zipfile import ZipFile
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+PREVIOUS = HERE.parent / "D358_ALGEBRAIC_CERTIFICATE_SELECTION"
+KERNELS = HERE.parent / "D357_ALGEBRAIC_QUOTA_NONVANISHING"
+NATIVE = HERE.parent / "D337_CORE_FIBER_REPAIR"
+IPC = HERE.parent / "D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE" / "RECOVERY_2"
+sys.path[:0] = [str(HERE), str(KERNELS), str(NATIVE), str(IPC)]
+
+from fiber import read, require, sha
+import ipc350
+import native
+
+ACCEPTANCE = "08e5f5e511e7f2c6ea1dfb153398727cdf30ae11"
+PREVIOUS_FREEZE_SHA = "f3e197c553ea4c2a7822e70acb4325f4698a8f70182dae854ec57a58968e327b"
+GIB, MIB = 1 << 30, 1 << 20
+FLOOR = 16 * GIB
+SCRATCH = ROOT / "runs" / "d359-20261205-r2"
+SOURCES = ("guard359.py", "promotion359.py", "worker359.py", "driver359.py", "entry359.py", "archive359.py")
+INHERITED_KERNELS = ("coef357.py", "pool357.py")
+INPUTS = ("REGISTRATION.json", "ISSUED_ROSTER.json", "ISSUED_PACKET.md",
+          "FIXTURES.json", "EXECUTION_ALLOWLIST.md")
+ADMISSION = ("SOURCE_FREEZE.json", *INPUTS, "QUALIFICATION.json",
+             "MATH_REVIEW.md", "IMPLEMENTATION_REVIEW.md", "ADMISSION.md")
+CASE_IDS = tuple(f"case-{i:02d}" for i in range(1, 7))
+
+
+def dependency_paths():
+    return {Path(native.__file__).resolve(), Path(ipc350.__file__).resolve(),
+            Path(sys.modules["fiber"].__file__).resolve(), native.LEGACY,
+            native.BINDING, ROOT / "lcl" / "verify.py",
+            *(KERNELS / name for name in INHERITED_KERNELS)}
+
+
+def observed_paths():
+    return {str(Path(path).resolve()) for module in tuple(sys.modules.values())
+            for path in (getattr(module, "__file__", None), getattr(module, "__cached__", None))
+            if path and Path(path).is_file()}
+
+
+def verify_local_import_paths():
+    require(not any((p / "__pycache__").exists() for p in (HERE, KERNELS, NATIVE, IPC)),
+            "UNBOUND_LOCAL_BYTECODE")
+    for file in INHERITED_KERNELS:
+        module = sys.modules.get(Path(file).stem)
+        if module is not None:
+            require(Path(module.__file__).resolve() == KERNELS / file, "WRONG_INHERITED_KERNEL")
+
+
+def zip_control():
+    buffer = BytesIO()
+    with ZipFile(buffer, "w") as archive:
+        archive.writestr("control.txt", b"D359")
+    buffer.seek(0)
+    with ZipFile(buffer) as archive:
+        require(archive.read("control.txt") == b"D359", "ZIP_CODEC_NOT_BOUND")
+
+
+def runtime_gate():
+    require(sys.flags.isolated and sys.flags.no_site and sys.flags.dont_write_bytecode
+            and not sys.flags.optimize, "UNVERIFIED_PYTHON_FLAGS")
+    zip_control()
+    frozen = read(HERE / "SOURCE_FREEZE.json")
+    require(frozen["acceptance"] == ACCEPTANCE and frozen["python"] == sys.executable
+            and frozen["version"] == sys.version and frozen["scratch"] == str(SCRATCH),
+            "STALE_RUNTIME_OR_SCRATCH")
+    require(set(frozen["sources"]) == set(SOURCES) and set(frozen["inputs"]) == set(INPUTS)
+            and set(frozen["dependencies"]) == {str(p) for p in dependency_paths()},
+            "STALE_SOURCE_INVENTORY")
+    for area in ("sources", "inputs", "dependencies", "runtime"):
+        for name, digest in frozen[area].items():
+            p = (HERE / name).resolve()
+            require(p.is_file() and sha(p) == digest, "STALE_" + area.upper() + " " + name)
+    verify_local_import_paths()
+    allowed = set(frozen["dependencies"]) | set(frozen["runtime"]) | {str(HERE / p) for p in SOURCES}
+    require(observed_paths() <= allowed, "UNBOUND_IMPORT_CLOSURE")
+    require(SCRATCH.is_dir() and SCRATCH.resolve() == SCRATCH, "UNBOUND_SCRATCH")
+    return frozen
+
+
+def fixture_specs():
+    return read(HERE / "FIXTURES.json")["fixtures"]
+
+
+def registry():
+    document = read(HERE / "REGISTRATION.json")
+    rows = document["originals"]
+    require(document["task"] == "D359" and tuple(row["id"] for row in rows) == CASE_IDS,
+            "WRONG_FROZEN_SCIENCE_ROSTER")
+    return rows
+
+
+def science_limits():
+    return dict(cpu=3600, wall=5400, read=8 * GIB, write=2 * GIB, raw=512 * MIB,
+                memory=2 * GIB, attempts=3_000_000_000, events=4_000_000_000_000)
+
+
+def fixture_limits(operand):
+    return dict(cpu=60, wall=90, read=GIB, write=128 * MIB, raw=4 * MIB,
+                memory=192 * MIB if operand == "memory" else 2 * GIB,
+                attempts=1 if operand == "node-cap" else 4000, events=40_000_000)
+
+
+def release_document():
+    require(read(HERE / "QUALIFICATION.json")["status"] == "EXECUTED_PASS", "QUALIFICATION_NOT_PASSED")
+    admission = (HERE / "ADMISSION.md").read_text(encoding="utf-8").splitlines()
+    require(admission and admission[-1] == "**D359_D1_EXECUTED_PASS.**", "NO_EXECUTED_ADMISSION")
+    return {"task": "D359", "identity": ACCEPTANCE, "initial_jobs": len(CASE_IDS),
+            "bindings": {name: sha(HERE / name) for name in ADMISSION}}
+
+
+def check_release(digest):
+    receipt = HERE / "RELEASE.json"
+    require(type(digest) is str and receipt.is_file() and sha(receipt) == digest
+            and read(receipt) == release_document(), "NO_CURRENT_D359_ADMISSION")
+
+
+def validate_config(config):
+    require(type(config) is dict and set(config) == {"id", "mode", "operand", "freeze", "release", "limits"},
+            "BAD_CONFIG")
+    require(type(config["limits"]) is dict and all(type(n) is int for n in config["limits"].values()),
+            "NONINTEGER_CONFIGURATION_LIMIT")
+    mode, operand = config["mode"], config["operand"]
+    require(type(operand) is str and mode in {"fixture", "science"}, "BAD_MODE")
+    require(config["freeze"] == sha(HERE / "SOURCE_FREEZE.json"), "CONFIG_FREEZE_MISMATCH")
+    if mode == "fixture":
+        require(operand in fixture_specs() and config["id"] == "qual-" + operand
+                and config["release"] is None and config["limits"] == fixture_limits(operand), "FIXTURE_SCOPE")
+    else:
+        check_release(config["release"])
+        require(operand in CASE_IDS and config["id"] == "science-" + operand
+                and config["limits"] == science_limits(), "SCIENCE_SCOPE")
+    return mode
+
+
+def admit(ctx, operation, operand):
+    require(type(ctx) is dict and set(ctx) == {"configuration", "out", "plan", "plan_sha256"},
+            "NO_WORKER_ADMISSION_CONTEXT")
+    cfg = ctx["configuration"]
+    mode = validate_config(cfg)
+    out, plan = Path(ctx["out"]), Path(ctx["plan"])
+    require(out == SCRATCH / cfg["id"] and plan == SCRATCH / (cfg["id"] + ".json")
+            and out.resolve() == out and plan.resolve() == plan and sha(plan) == ctx["plan_sha256"]
+            and read(plan) == cfg, "WORKER_PLAN_CUSTODY")
+    state = {"pid": os.getpid(), "config_sha256": ctx["plan_sha256"], "python": sys.executable}
+    require(read(out / "ready.json") == state and read(out / "go.json") == state, "ACTUAL_READY_GO_REQUIRED")
+    if mode == "science":
+        expected = next(row for row in registry() if row["id"] == cfg["operand"])
+        require(operation == "promotion-traversal" and operand == expected, "SCIENCE_NAMED_ORIGINAL_CHANGED")
+    else:
+        expected = fixture_specs()[cfg["operand"]]
+        require(operation == expected["operation"] and operand == expected, "FIXTURE_OPERAND_OR_TOPOLOGY")

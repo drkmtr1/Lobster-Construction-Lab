@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "release": "d2312f05f7017f0d79a47f757c43a5584586b81e4d2e7a921df26329ce586f83",
+  "terminal": "3733ef546cce418497526a36adb41b1e5f01a24f5288a5ab07eceeacf5dd5505",
+  "actual_native_r3": {
+    "user_ticks": 25625000,
+    "kernel_ticks": 23125000,
+    "started": 7,
+    "active": 1,
+    "read_bytes": 255667635,
+    "write_bytes": 51002,
+    "peak_process_commit": 16166912,
+    "peak_job_commit": 30175232
+  },
+  "r3_charged": {
+    "attempts": 7757,
+    "events": 8268266,
+    "read_bytes": 268250547,
+    "write_bytes": 12633914,
+    "raw_bytes": 797687
+  },
+  "r3_io": {
+    "read_bytes": {
+      "native": 255667635,
+      "job_windows": 230243919,
+      "tail": 5672,
+      "reserved": 12582912,
+      "charge": 268250547,
+      "gap_total": 25418044
+    },
+    "write_bytes": {
+      "native": 51002,
+      "job_windows": 13457,
+      "tail": 5696,
+      "reserved": 12582912,
+      "charge": 12633914,
+      "gap_total": 31849
+    }
+  },
+  "charged_native_cpu_seconds": 6.375,
+  "charged_wall_through_last_job_window_seconds": 8.432,
+  "prior_invalidated_r2": {
+    "terminal_sha256": "99b0b3cdf11a80bcf25708f7ea5c646f37102b99733e2f429e43b79b69fe5de9",
+    "charged_full_initial_allocation": {
+      "cpu": 3600,
+      "wall": 5400,
+      "read": 8589934592,
+      "write": 2147483648,
+      "raw": 536870912,
+      "memory": 2147483648,
+      "attempts": 3000000000,
+      "events": 4000000000000
+    },
+    "recovery_count": 1,
+    "native_observation": {
+      "read_bytes": {
+        "native": 62708550,
+        "job_windows": 37744523,
+        "gaps": [
+          {
+            "job": "science-case-01",
+            "before": 24960010
+          }
+        ],
+        "tail": 4017,
+        "reserved": 2097152,
+        "charge": 64805702
+      },
+      "write_bytes": {
+        "native": 24584,
+        "job_windows": 19729,
+        "gaps": [
+          {
+            "job": "science-case-01",
+            "before": 809
+          }
+        ],
+        "tail": 4046,
+        "reserved": 2097152,
+        "charge": 2121736
+      }
+    },
+    "archives": {
+      "index_sha256": "f1737280d120ed5b2c14e90888c8bd0c42e2bef55850f4e89ac3372457afb7be",
+      "archives": [
+        {
+          "path": "SCIENCE_R2_RAW_01.zip",
+          "sha256": "9b264fc77aade381872fc638fdd2f17e8f1dedbb4288d3a3887c879fe70998c4",
+          "bytes": 8318,
+          "members": 11,
+          "uncompressed": 29433
+        }
+      ]
+    }
+  },
+  "joint_allocation_account": {
+    "prior_invalidated": {
+      "release": "78f36c24d0b8664fcbcb0b00857569b4461dacf5b9495b6c756996a5234a127b",
+      "job": "science-case-01",
+      "allocation": "initial-01",
+      "charged": {
+        "read_bytes": 8589934592,
+        "write_bytes": 2147483648,
+        "raw_bytes": 536870912,
+        "cpu_seconds": 3600,
+        "wall_seconds": 5400,
+        "attempts": 3000000000,
+        "events": 4000000000000
+      }
+    },
+    "current_bookings": {
+      "science-case-01": "rerun-01",
+      "science-case-02": "initial-02",
+      "science-case-03": "initial-03",
+      "science-case-04": "initial-04",
+      "science-case-05": "initial-05",
+      "science-case-06": "initial-06"
+    },
+    "current_reserved_maxima": {
+      "read_bytes": 51539607552,
+      "write_bytes": 12884901888,
+      "raw_bytes": 3221225472,
+      "cpu_seconds": 21600,
+      "wall_seconds": 32400,
+      "attempts": 18000000000,
+      "events": 24000000000000
+    },
+    "packet_initial_slots_booked": 6,
+    "packet_rerun_slots_booked": 1,
+    "packet_charged_plus_reserved_maxima": {
+      "read_bytes": 60129542144,
+      "write_bytes": 15032385536,
+      "raw_bytes": 3758096384,
+      "cpu_seconds": 25200,
+      "wall_seconds": 37800,
+      "attempts": 21000000000,
+      "events": 28000000000000
+    },
+    "packet_combined_limits": {
+      "read_bytes": 77309411328,
+      "write_bytes": 19327352832,
+      "raw_bytes": 4831838208,
+      "cpu_seconds": 32400,
+      "wall_seconds": 48600,
+      "attempts": 27000000000,
+      "events": 36000000000000
+    }
+  },
+  "closed_unused_rerun_reserves": 2,
+  "minimum_retained_job_final_free_bytes": 1657872498688,
+  "simultaneous_attributed_processes_maximum": 2
+}

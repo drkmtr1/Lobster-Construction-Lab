@@ -2008,3 +2008,8 @@ The quota coefficient is exact and admits literal extraction. Coupled MT-03/04 w
 ## D358 A4 compatible odd core supply
 
 The Director selects A4, coupled MT-03/04/11, over the exact ordinary residual fixed at intake. Joint independent placement and odd nonvanishing remain unsupplied generally. D358 advances A4.1 with an exact FE consumer, scoped independent selectors and a fixed-frame limitation. The finite comparison is provisional. No general A4, A5 or A6 completion follows. Preserve D309/D335 and structural MT-07 and renewable MT-12/13 alternatives at exact scope. [Single closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [Roadmap](MASTER_THEOREM_ROADMAP.md#algebraic-theorem-closure-route)
+
+
+## D359 A4.2 joint compatible odd inputs
+
+The fixed D358 residual still needs independent compatible placement. Named same-order promotion needs odd source supply on all reduced operands used and a compatible adaptive pivot, or an independent ordinary bypass. The proved shared path, uniform star and endpoint rules have exact scopes. Preserve MT-03/04/11, D309/D335, the alternate MT-07 and MT-12/13 routes and separate A5/A6 dependencies. [Exact objective and methods](../evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/DECISION.md)

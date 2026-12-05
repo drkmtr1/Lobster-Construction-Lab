@@ -15423,6 +15423,20 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261205-d359-parity-preserving-core-promotion.md": [
+      {
+        "end": 7,
+        "heading": "D359 Director handoff",
+        "identifiers": [
+          "D359"
+        ],
+        "mentions": [
+          "C01",
+          "D358"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
       {
         "end": 7,
@@ -34093,7 +34107,7 @@
         "start": 2214
       },
       {
-        "end": 2220,
+        "end": 2222,
         "heading": "D357 acceptance and D358 closure-objective exit",
         "identifiers": [
           "D357",
@@ -34103,6 +34117,20 @@
           "C01"
         ],
         "start": 2218
+      },
+      {
+        "end": 2225,
+        "heading": "D358 acceptance and D359 A4.2 exit",
+        "identifiers": [
+          "D358",
+          "D359"
+        ],
+        "mentions": [
+          "C01",
+          "D309",
+          "D335"
+        ],
+        "start": 2223
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -37459,13 +37487,24 @@
         "start": 2007
       },
       {
-        "end": 2013,
+        "end": 2015,
         "heading": "D358 fixed-core FE incompleteness",
         "identifiers": [
           "D358"
         ],
         "mentions": [],
         "start": 2011
+      },
+      {
+        "end": 2018,
+        "heading": "D359 arbitrary odd-source promotion robustness",
+        "identifiers": [
+          "D359"
+        ],
+        "mentions": [
+          "D321"
+        ],
+        "start": 2016
       }
     ],
     "research/FINDINGS.md": [
@@ -42979,7 +43018,7 @@
         "start": 7354
       },
       {
-        "end": 7453,
+        "end": 7455,
         "heading": "D358 forced-extremal core certificates and endpoint continuation",
         "identifiers": [
           "D358"
@@ -42989,6 +43028,19 @@
           "D359"
         ],
         "start": 7404
+      },
+      {
+        "end": 7504,
+        "heading": "D359 named terminal-core parity promotion",
+        "identifiers": [
+          "D359"
+        ],
+        "mentions": [
+          "D321",
+          "D357",
+          "D358"
+        ],
+        "start": 7456
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -44130,7 +44182,8 @@
           "D355",
           "D356",
           "D357",
-          "D358"
+          "D358",
+          "D359"
         ],
         "start": 1
       },
@@ -44777,13 +44830,25 @@
         "start": 319
       },
       {
-        "end": 325,
+        "end": 326,
         "heading": "D358 A4.1 forced-extremal enabling result",
         "identifiers": [
           "D358"
         ],
         "mentions": [],
         "start": 323
+      },
+      {
+        "end": 329,
+        "heading": "D359 A4.2 terminal-core promotion",
+        "identifiers": [
+          "D359"
+        ],
+        "mentions": [
+          "D321",
+          "D358"
+        ],
+        "start": 327
       }
     ],
     "research/NEXT_TASK.md": [
@@ -56556,7 +56621,7 @@
         "start": 2004
       },
       {
-        "end": 2010,
+        "end": 2012,
         "heading": "D358 A4 compatible odd core supply",
         "identifiers": [
           "D358"
@@ -56566,6 +56631,19 @@
           "D335"
         ],
         "start": 2008
+      },
+      {
+        "end": 2015,
+        "heading": "D359 A4.2 joint compatible odd inputs",
+        "identifiers": [
+          "D359"
+        ],
+        "mentions": [
+          "D309",
+          "D335",
+          "D358"
+        ],
+        "start": 2013
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -61940,6 +62018,11 @@
       "sha256_lf": "1acca7d88e972cfa3c5b5c5c0c5cf68bdfcd91e597f94c94b5543d0c4d0ca6b5",
       "utf8_lf_bytes": 1661
     },
+    "handoffs/CODEX-20261205-d359-parity-preserving-core-promotion.md": {
+      "entries": 1,
+      "sha256_lf": "53a78cffcef660b9dadcf594dea1ce77add5c39115c03b11e9af279391863cf7",
+      "utf8_lf_bytes": 1347
+    },
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
       "entries": 1,
       "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
@@ -62691,9 +62774,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 591,
-      "sha256_lf": "fa88460929e52f8dc061d7888be615539db259afa326d43d8680aa43a0c775a4",
-      "utf8_lf_bytes": 451718
+      "entries": 592,
+      "sha256_lf": "0b53b9796bebb47bdcd4dfdb78ddf97b054eeb8195dd135a3b250d3c234b0956",
+      "utf8_lf_bytes": 452479
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -62701,14 +62784,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 297,
-      "sha256_lf": "72b14eef09f585408313c04903f468b6067675267a384498f7d054cd25581e9b",
-      "utf8_lf_bytes": 247221
+      "entries": 298,
+      "sha256_lf": "d218fa233f3dad5f936d3f5ecaa37225ee3158f46ceaf008c4eb817c24c05a5c",
+      "utf8_lf_bytes": 248092
     },
     "research/FINDINGS.md": {
-      "entries": 429,
-      "sha256_lf": "5d6b80aca26854a67e5352746b9e49b0138fb91119c54be4c363b7cb316e46a6",
-      "utf8_lf_bytes": 712563
+      "entries": 430,
+      "sha256_lf": "d18d1d92918c20ccedb066c4751e163bf21428434582ae9f9714e2cdbb41d379",
+      "utf8_lf_bytes": 715674
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -62776,9 +62859,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 48,
-      "sha256_lf": "590fafc96eef2f997be1e129f9b7c9e4736c3f33b57e5a641deb70abeb481a30",
-      "utf8_lf_bytes": 81360
+      "entries": 49,
+      "sha256_lf": "5b8e46fc41da0b3fd67bbf61bd1d2dbfc1e1e27ad36296542546b55ded4d14e6",
+      "utf8_lf_bytes": 82491
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -63316,9 +63399,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 289,
-      "sha256_lf": "2250ae42b8416e9b5ffadb2962f0df73f3fe7f3c199395596174d0877864a021",
-      "utf8_lf_bytes": 277795
+      "entries": 290,
+      "sha256_lf": "9bf8fd150ad226021bd19082dfb55acc7768b3ec5c9a22dff0943e16a71dcbfb",
+      "utf8_lf_bytes": 278342
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,
