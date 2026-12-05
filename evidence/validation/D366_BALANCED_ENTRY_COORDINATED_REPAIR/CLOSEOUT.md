@@ -1,0 +1,13 @@
+# D366 terminal closeout
+
+**Completed the one admitted bounded comparison.** D365 was separately Director-accepted in `1a87e9932b2d186bf3353df2423afa0fc7878555` at its exact symbolic scope before Development. D364's four provisional outcomes and all closed allocations remain historical. Baseline revision 11/v43 governs this packet. [Intake](INTAKE.md) [Separate acceptance](D365_ACCEPTANCE.md) [Issued contract](ISSUED_PACKET.md)
+
+D366 proves the independent separated degree bracket and exact residue restriction, the adjacent-rank and coupled disjoint total formulas, and the affected-edge ramp relation. The seven-vertex subdivided claw cannot reach the target total in either separated orientation. One actual retained nonseparated move reaches that total in U4. The approved roster and three repair policies supplied a bounded comparison of independent entry, bridge movement and checked zero. [Proofs](PROOFS.md) [Outcomes](OUTCOME.md)
+
+All eight originals attained exact balance and all 24 repair arms ran. There were 16 independently checked zero occurrences across seven originals. The M4 C-B lineage clears the two fixed bridge cuts with a physical three-leaf move that raises P, then reaches a checked zero. Its L and C arms clear the bridges and remain nonzero within their beams. U3 attains exact bracket balance and yields no zero in the three bounded repair lanes. These results motivate an exact carrier-and-sign hypothesis and a separate renewal obligation. They establish neither general coverage nor a promoted numerical finding. [Mechanisms and generalization gap](SYNTHESIS.md) [Independent synthesis review](SYNTHESIS_REVIEW.md) [Independent audit](AUDIT_REVIEW.md)
+
+All eight initial jobs sealed PROVISIONAL at their legitimate bounded or checked-zero boundary. Actual work totals 1,576,116 evaluations, 8,007,508 edge evaluations and 524 expansions. Zero resource-INCOMPLETE or invalidated scopes, zero reserve releases and three unused reserves closed. Qualification recovery and scientific accounting remain separate. [Admission](ADMISSION.md) [Recovery](RECOVERY.md) [Account](ACCOUNT.md) [Manifest](MANIFEST.json)
+
+A4 remains the sole persistent objective on the original D358 residual. The comparison constrains alternate direct ordinary renewal and leaves independent compatible entry, physical selection and closed continuation open. At the independent review gate compare every open milestone's complete-resolution leverage and preserve all alternative routes and related-work evidence. C02 KEEP. No further Discovery, Certification, acceptance, promotion or successor is authorized by this closeout. [Single worksheet](DECISION.md)
+
+**STOP for independent Director C01/S04 review of D366.**

@@ -1,0 +1,61 @@
+$ErrorActionPreference = 'Stop'
+$root = 'runs/d366-initial-v1'
+$evidence = 'evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR'
+$exe = 'C:/Users/Will/AppData/Local/Programs/Python/Python313/python.exe'
+$worker = "$evidence/worker366.py"
+if (Test-Path -LiteralPath $root) { throw 'An initial campaign directory already exists' }
+if ((Get-PSDrive C).Free -lt 32GB) { throw 'Storage floor blocked release' }
+$freeze = (Get-FileHash -LiteralPath "$evidence/SOURCE_FREEZE.json").Hash.ToLowerInvariant()
+$release = (Get-FileHash -LiteralPath "$evidence/RELEASE.json").Hash.ToLowerInvariant()
+if ($freeze -ne 'dc23b099220b640d443af12b4614d97a59de7a50450c9180b1db4f5912def6a6') {
+    throw 'Source freeze changed before release'
+}
+New-Item -ItemType Directory -Path $root | Out-Null
+$limits = @{candidates=16000000L; edges=640000000L; expansions=2048L; raw=1GB;
+            read=4GB; write=4GB; cpu=4800.0; wall=7200.0}
+$used = @{}
+foreach ($key in $limits.Keys) { $used[$key] = 0 }
+$case_limits = @{candidates=2000000L; edges=80000000L; expansions=256L; raw=128MB;
+                 read=512MB; write=512MB; cpu=600.0; wall=900.0}
+$ledger = "$root/CONTROLLER.jsonl"
+foreach ($case in 'M1','M2','M3','M4','U1','U2','U3','U4') {
+    if ((Get-PSDrive C).Free -lt 32GB) { throw 'Storage floor interrupted release' }
+    foreach ($key in $limits.Keys) {
+        if ($used[$key] + $case_limits[$key] -gt $limits[$key]) {
+            throw "Initial aggregate cannot book the next original: $key"
+        }
+    }
+    @{event='booked'; case=$case; envelope='INITIAL'; release=$release;
+      utc=[DateTime]::UtcNow.ToString('o')} | ConvertTo-Json -Compress | Add-Content -LiteralPath $ledger -Encoding utf8
+    $clock = [Diagnostics.Stopwatch]::StartNew()
+    & $exe -I -S -B $worker run $case $freeze $release
+    $exit = $LASTEXITCODE
+    $clock.Stop()
+    $dir = "$root/$case"
+    $sealed = Test-Path -LiteralPath "$dir/SEAL.json"
+    if (-not $sealed) {
+        foreach ($key in $limits.Keys) { $used[$key] += $case_limits[$key] }
+        @{event='uncertain'; case=$case; exit=$exit; charged_maximum=$case_limits;
+          used=$used; process_wall=$clock.Elapsed.TotalSeconds} | ConvertTo-Json -Depth 5 -Compress |
+            Add-Content -LiteralPath $ledger -Encoding utf8
+        throw "Stop after unsealed worker: $case"
+    }
+    $sum = Get-Content -LiteralPath "$dir/SUMMARY.json" -Raw | ConvertFrom-Json
+    $seal = Get-Content -LiteralPath "$dir/SEAL.json" -Raw | ConvertFrom-Json
+    if ($seal.summary_sha256 -ne (Get-FileHash -LiteralPath "$dir/SUMMARY.json").Hash.ToLowerInvariant()) {
+        throw 'Summary/seal digest mismatch'
+    }
+    $actual = @{}
+    foreach ($key in 'candidates','edges','expansions','raw') { $actual[$key] = $sum.account.$key }
+    foreach ($key in 'read','write','cpu') { $actual[$key] = $seal.native_post_summary.$key }
+    $actual.wall = $sum.elapsed_after_setup_s
+    foreach ($key in $limits.Keys) { $used[$key] += $actual[$key] }
+    @{event='sealed'; case=$case; worker_exit=$exit; status=$sum.status;
+      actual=$actual; used=$used; process_wall=$clock.Elapsed.TotalSeconds;
+      observed_excess=$seal.observed_excess} | ConvertTo-Json -Depth 5 -Compress |
+        Add-Content -LiteralPath $ledger -Encoding utf8
+    if ($exit -ne 0 -or $seal.observed_excess -or $sum.status -eq 'INVALIDATED' -or
+        ($sum.arms | Where-Object {$_.result.reason -eq 'KeyboardInterrupt' -or $_.outer_stop -eq 'KeyboardInterrupt'})) {
+        throw "Stop for scope and retained evidence review: $case"
+    }
+}

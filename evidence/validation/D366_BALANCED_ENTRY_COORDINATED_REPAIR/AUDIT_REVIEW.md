@@ -1,0 +1,15 @@
+# D366 separate retained-evidence and terminal accounting reviews
+
+**PASS for retained custody, literal recomputation and the sealed initial account.** These checks preserve PROVISIONAL status. They do not exercise H03 or imply scientific acceptance.
+
+## Independently authored retained-only audit
+
+Reviewer `/root/d366_audit` authored an independent retained-only checker and did not author, stage or rerun the scientific worker. Its one exact post-drain invocation used the stated Python 3.13 runtime with `-I -S -B`, reading the sealed initial run root and writing the exclusive audit report. The invoked source SHA-256 is `eb023d20d7991e86fa0a5912f90af2bbfe21cb1982285dacf62810a58dd4e137`. The executed report SHA-256 is `91d04feda7b781785588cfad466f0a4320c67d66cc6ff4a973dfda86d67e30bc`. The independent auditor obtained `PASS_RETAINED_ONLY` on exit zero, with no retry, against the actual frozen graphs, release and runtime. [Audit source](audit366.py) [Executed report](AUDIT.json)
+
+It independently checked 668 retained maps including matched entries, 75 contrasts, 79 recorded bracket steps and all 16 unchanged-checker zero certificates. It calculated actual literal label and edge inventories, totals, histograms, λ and affected edge unions. It also checked 1,575,992 candidate receipts for structure, move ordering and accounting, and reconciled 505 recorded complete-parent menus. It did not independently recompute unretained candidate scores, replay beam selection or top-eight deduplication, or certify unrestricted exhaustion. Its source and raw bounds are retained with the archive. [Archive index](ARCHIVE_INDEX.json)
+
+## Separate terminal accounting and scope
+
+Reviewer `/root/d366_readiness` independently matched all sixteen initial controller rows, all per-case seals and actual observed native limits, each lane's binary count and JSONL byte lengths, release and freeze hashes, and the cumulative running observations. This review checked the account without executing candidate work or a second audit. The controller SHA-256 is `a1e55cb620df796b4020ac46702519622ed9aab48200f9ad81d11dc871a54cba`. All 32 setup, entry and repair stages stayed within their envelopes, with no observed excess, unsealed booking, invalidation, reserve use or scientific redo. The first support fixture mismatch closed in support. Native post-summary and outer process-wall observation scopes are explicit. [Independent readiness](IMPLEMENTATION_REVIEW.md) [Scientific and support account](ACCOUNT.md)
+
+The integrator preserved all 88 actual raw case members in eight zip archives and checked each decoded length, CRC and SHA-256 against the sealed sources. Separate index and controller bytes are retained. All archived records are for this one authorized initial comparison. Seven registered originals have at least one checked original zero certificate. The eighth and all other no-zero scopes retain only their actual bounded no-finding. No numerical promotion, ordinary coverage expansion, residual membership or generalized renewal is established. [Outcomes](OUTCOME.md) [Observed mechanisms](SYNTHESIS.md)

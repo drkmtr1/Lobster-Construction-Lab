@@ -7819,3 +7819,55 @@ D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a t
   "supersedes": []
 }
 ```
+
+## D366 separated balance and coordinated cross-bank comparison
+
+D366 gives exact separated degree extrema and residue, exact summed disjoint adjacent-rank total changes and actual affected-edge ramp accounting. The bounded eight-original comparison found exact starting totals and sixteen checked-zero occurrences at PROVISIONAL scope. In M4 a cross-bank leaf cycle lowered the two fixed bridge entries at a higher P, followed by actual C-B zero. The U3 bounded nonfinding preserves the renewal gap. D366 awaits Director C01/S04. [Proofs](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md) [Mechanisms](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS.md) [Independent audit](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/AUDIT_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D366-BALANCED-ENTRY-COORDINATED-REPAIR",
+  "title": "Separated balance bracket, exact move accounting and cross-bank contrast",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D366"
+  ],
+  "aliases": [
+    "degree residue",
+    "fixed bridge cuts",
+    "bridge-first score",
+    "adjacent-rank total",
+    "balanced-entry beam"
+  ],
+  "mechanism": "Use actual bipartition degree slots for independent balance extrema and exact affected-edge ramp updates for literal moves.",
+  "input": "Named finite original, actual degree and incidence data, and optional fixed numerical bridge cuts.",
+  "topology": "Any nontrivial actual tree for the separated bracket and residue identities. Discovery observations are restricted to the eight frozen diagnostic lobsters.",
+  "domain": "Exact bracket and residue, disjoint adjacent-rank total and affected-edge ramp relations, and a bounded provisional comparison.",
+  "ports": "Actual leaf, branch and spine incidences with fixed cuts from a supplied matched-bank start.",
+  "resources": "Complete original label alphabet, exact total, original weight histogram, integrated discrepancy and fixed-cut score.",
+  "output": "Exact arithmetic tests and bounded provisional repair contrasts on the frozen scope.",
+  "exclusion": "The separated subdivided claw cannot attain its total within either separated orientation. Bounded lanes and their actual checked zeros do not supply universal entry or renewal.",
+  "dependencies": [
+    "K-D330-CROSS-SECTION-RESOURCE-TRANSPORT",
+    "K-D336-TAIL-DEFECT-TRANSPORT",
+    "K-D365-TRIAD-BALANCED-ENTRY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md",
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D366 separated balance and coordinated cross-bank comparison",
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/MATH_REVIEW.md",
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/OUTCOME.md",
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/DECISION.md"
+  ],
+  "supersedes": []
+}
+```

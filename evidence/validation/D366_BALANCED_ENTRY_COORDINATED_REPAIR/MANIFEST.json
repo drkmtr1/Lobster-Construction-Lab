@@ -1,0 +1,374 @@
+{
+  "task": "D366",
+  "intake_main": "be38c280a3cbb1d6eecd58a4f9510d1bffe4de37",
+  "separate_d365_acceptance": "1a87e9932b2d186bf3353df2423afa0fc7878555",
+  "acceptance_readback": {
+    "head": "1a87e9932b2d186bf3353df2423afa0fc7878555",
+    "parent": "be38c280a3cbb1d6eecd58a4f9510d1bffe4de37",
+    "blobs": {
+      "STATE.md": "02bc177db17836e96414c2d3b3127b9d50792d44",
+      "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_ACCEPTANCE.md": "5397023668fdd4ee1f71f65a420fac61d73a71d3",
+      "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_CUSTODY.json": "4453f83058361337ad7a1a2cd62b27c36170f984"
+    }
+  },
+  "policy": "LCL revision 11 / Director v43",
+  "predecessor_d365_manifest": {
+    "path": "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/MANIFEST.json",
+    "bytes": 6298,
+    "sha256": "963c4b9cf200d337bfd348b5265057c03743f259e811a2c8196436e96037e6fd",
+    "git_blob": "eef2e331ed3b1822e765b0baaddaa1773db7d7a3"
+  },
+  "protected": {
+    "tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "checker": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "upstream": [
+      "858a8c1fcfda87ba40bb1adee498a6131504a803",
+      "e48b94eec4091b4fe189e325cab2eda464409943"
+    ]
+  },
+  "source_freeze_sha256": "dc23b099220b640d443af12b4614d97a59de7a50450c9180b1db4f5912def6a6",
+  "initial_release_sha256": "85824d752d625f9c3bbef99cda44d1977fdec1576c4018ba633a50a7c5260498",
+  "scope": {
+    "science_release": "INITIAL",
+    "sealed_originals": 8,
+    "repair_lanes": 24,
+    "checked_zero_occurrences": 16,
+    "d366_provisional": true,
+    "resource_incomplete": 0,
+    "invalidated": 0,
+    "reruns": 0,
+    "closed_unused_reserves": 3,
+    "retained_maps_checked": 668,
+    "raw_archive_members": 88
+  },
+  "sole_action": "STOP for independent Director C01/S04 review of D366.",
+  "artifact_count": 54,
+  "artifact_bytes": 10630488,
+  "artifacts": [
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/ACCOUNT.md",
+      "bytes": 2661,
+      "sha256": "c3f50ca036c861712a05aafb4c9e8c0357c356df2c21b31d0264c850993345ab",
+      "git_blob": "25e58db6701537683b5c23cb5891c48541db0d48"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/ADMISSION.md",
+      "bytes": 5713,
+      "sha256": "0723c601041c8f21f3d7a609acb90a8b4774dc2adfb073cc4ca6634b15f31cb8",
+      "git_blob": "def503ab4304cccabe6c9bb60ebdfedafb1b7af7"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/archive366.py",
+      "bytes": 2435,
+      "sha256": "1ff531a216a84d107e252a3b432fdafec45991025f2fc98c5e325fde1b25e9d0",
+      "git_blob": "9490b07beaeaca8174a1d6f9c78f7f42c89a092f"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/ARCHIVE_INDEX.json",
+      "bytes": 19131,
+      "sha256": "2d97ca6a5e7dcbfa05318da4a1d6027a761c5ccaef481b38be01888dbb8a2afc",
+      "git_blob": "ba6724f04c1cc1c7e0eccfde31e321bb9cde6aa5"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/AUDIT.json",
+      "bytes": 26071,
+      "sha256": "91d04feda7b781785588cfad466f0a4320c67d66cc6ff4a973dfda86d67e30bc",
+      "git_blob": "bfb4ebf74c000e789c2f8058961a9fc03f402dab"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/audit366.py",
+      "bytes": 38910,
+      "sha256": "eb023d20d7991e86fa0a5912f90af2bbfe21cb1982285dacf62810a58dd4e137",
+      "git_blob": "fa895e0fe5821685c5c4320257d5a888ebd447b4"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/AUDIT_REVIEW.md",
+      "bytes": 3116,
+      "sha256": "945117442480bde77833217a227b5873e14071a4e4dcaf561af087a165415126",
+      "git_blob": "38303a1b72322f101895833a7ab0de1ce6e399fc"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/CLOSEOUT.md",
+      "bytes": 2726,
+      "sha256": "05fd56e094748eee12a1b6a80875067dad654ca9a346ba20163a0d0aaae60c71",
+      "git_blob": "8d265db2d71e7120d0b3e1e38ae1761289586c7b"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/CONTROLLER.jsonl",
+      "bytes": 4661,
+      "sha256": "a1e55cb620df796b4020ac46702519622ed9aab48200f9ad81d11dc871a54cba",
+      "git_blob": "0b3164690a160ac7f92c077520481946a415bc0b"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/controls366.py",
+      "bytes": 6207,
+      "sha256": "f8b14ad6ca55d87bb79343ea3c9dc07070edbaac0af9a8e73afef9893fd668a2",
+      "git_blob": "7d772297a343f26452a0db87619f3c5beb328ac4"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_ACCEPTANCE.md",
+      "bytes": 1214,
+      "sha256": "6c0c4ff80e9a20cec76278882bc8884fd4036450412c433e323a7bccbf0d414b",
+      "git_blob": "5397023668fdd4ee1f71f65a420fac61d73a71d3"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_CUSTODY.json",
+      "bytes": 2543,
+      "sha256": "a5d3b525fb74e4d8d33c32cd4914a7f6c4797f64b0c7278b9ad9936e92a5266e",
+      "git_blob": "4453f83058361337ad7a1a2cd62b27c36170f984"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/DECISION.md",
+      "bytes": 8477,
+      "sha256": "5e9e3e0bf55b7bee5414fe005ed4b031770848fc9b20c1f27f1f6f0588369d32",
+      "git_blob": "ba79acd5089a664b8ad214dd3ab7719d1d3bd03d"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/engine366.py",
+      "bytes": 14349,
+      "sha256": "7b98081c8316dd565c3d808a85543ff7105c2b355a108206f009ff7445e41f55",
+      "git_blob": "0203e7e904b40db9a727f2c3f72cfc9659832438"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/FROZEN_ROSTER.json",
+      "bytes": 32511,
+      "sha256": "2036408468d3ebcb189e0bc04bc1297662b878e9877110c2ed2f513340e8d481",
+      "git_blob": "05f514f838f8a5ec8558a0c6326d992f1ea63fe2"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/IMPLEMENTATION_REVIEW.md",
+      "bytes": 3435,
+      "sha256": "7ddae0711239404442060b9f4d16ff938b188f3bbf854d6269961a595c67b380",
+      "git_blob": "be9495c41d3739dca9b06fd9d9508a4b68627cd0"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_M1.zip",
+      "bytes": 83858,
+      "sha256": "56be655f733f9d0562501b541e6132309117152af9969be0cdeec1a2126218bc",
+      "git_blob": "7bf069b7b8e247bd9122453258bf7ff19703eab6"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_M2.zip",
+      "bytes": 1728604,
+      "sha256": "5249ee0c0adbbdfede25a8f1cb096afe43cda30185d3bdbf84f857f76c6bb6b0",
+      "git_blob": "792e5bb6cb416dd8ebed5334aab30ad64a10a457"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_M3.zip",
+      "bytes": 737026,
+      "sha256": "d550dd756250bff4b0368dc9568b17ec5bdb1e1e0950cb0e2b248bdaf3be35e5",
+      "git_blob": "ed8688fcc61d098795333b33d80e07152c5cc95d"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_M4.zip",
+      "bytes": 5461326,
+      "sha256": "3a592260d773ced52ece7615d005ccadf0d64b5141aedb4bac29b77435b98615",
+      "git_blob": "f612bbf754840a96aaaf263398b69750fac54eef"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_U1.zip",
+      "bytes": 6594,
+      "sha256": "47934dee3ed067429c4e464278844730dc7fd0c5360227918ef8b883539c76b3",
+      "git_blob": "be2b78f5723a6258b2436b8937397986ca9592b9"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_U2.zip",
+      "bytes": 104061,
+      "sha256": "bf9a71a3541bbf6fb508a5c5f1942defb5b82e159e1289e54af782df99a26852",
+      "git_blob": "ac8dbe37b7f7b64edc345d9b2b79a8dfdaba16c6"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_U3.zip",
+      "bytes": 2177897,
+      "sha256": "b8dc37d36b8fa10057ee5cc0ea39f59d972862b39f145300769cebb0bd3aac0d",
+      "git_blob": "6519b140b807cdd8eaaae663f8d48e97e229ce23"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INITIAL_U4.zip",
+      "bytes": 6199,
+      "sha256": "0d69e1eae23e611c9fcc80a851e4eafc1e27c07eac27e0dce8bc59b26b73bb1e",
+      "git_blob": "912585c1fa12119ff302e1439a04523e239dab34"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/INTAKE.md",
+      "bytes": 1706,
+      "sha256": "151544995011a7c328a9c8177403fbd1e8249e31a957a1b5c31c7f35e7f8df78",
+      "git_blob": "4fd99e4303e37962cbbfbd494e844bc379fc12fd"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/ISSUED_PACKET.md",
+      "bytes": 11939,
+      "sha256": "533fa1ea9ebd2bb10edaae4e1e9a6d504110a52da2e40107bb82af45f79c72a1",
+      "git_blob": "9fd767e31c860da52d52c8e70822478c3f8f3e7d"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/MATH_REVIEW.md",
+      "bytes": 1973,
+      "sha256": "d8974d2f08876741c253eec5a0d3af570aa0d897f0ee0a59f176913ef8eae7e0",
+      "git_blob": "5694b3bb1aa3981ca1d7689f6b7b4c23229b03dd"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/OUTCOME.md",
+      "bytes": 3963,
+      "sha256": "6cf4ac838d0fb5dd57a886515d4d5ef8d3bfb4c4d5c9c9222d5753fe43ecd636",
+      "git_blob": "6c5f868bfea7cb4d266d97a62035fc1d7000d10f"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/prior/SUPPORT_V1/C.bin",
+      "bytes": 24,
+      "sha256": "05fa9c9fc6ec12cc42e44ba2b5f5e2055ab8b9aee795e2fa75f9f56ebd089147",
+      "git_blob": "8a460923796697823901a54ae4ebc77a079060db"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/prior/SUPPORT_V1/C.jsonl",
+      "bytes": 557,
+      "sha256": "9fa66d24f184b97b8d11e65d957b4924a6ac6919f445693aebec635d3b086883",
+      "git_blob": "b367ed34e34d0a944cb79a87ad52238210b8040d"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/prior/SUPPORT_V1/controls366.py",
+      "bytes": 5822,
+      "sha256": "97cfdaa6fc05e35076d0ff629f6e4d220f7122050d0231ce2b91c27df07e4136",
+      "git_blob": "08bef6a71e62dead95636f0f69978e5ae4fbbfd2"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/prior/SUPPORT_V1/ENTRY.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/prior/SUPPORT_V1/ENTRY.jsonl",
+      "bytes": 315,
+      "sha256": "ff876fd31897cf9c1255bf0581995c44a68caebd9ef6509d87d715c1d972b920",
+      "git_blob": "3baa14d81a8f91d9ea05d61d504b76fa7a290957"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/prior/SUPPORT_V1/worker366.py",
+      "bytes": 14382,
+      "sha256": "b79561f3e21a4d944649cd2993bae7073bcc83d7077497de6215590eefe46f20",
+      "git_blob": "eb91985d2487774800a28e024165b6492d611d12"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md",
+      "bytes": 6483,
+      "sha256": "4d54ad0ae818bcf42b09e4b22c7fbd984431c951e86db28ca3a94e688b3769f7",
+      "git_blob": "ac8f36dfba7172ee6925e5d29529e3ad6cf8c6f8"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/C-B.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/C-B.jsonl",
+      "bytes": 39,
+      "sha256": "b872db0c667cbf2b191c019e49f9496e4c0a3972912b0fd9fad3330322382758",
+      "git_blob": "f7054af341d922364b7a21bea0b8a5055e2f89f5"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/C.bin",
+      "bytes": 24,
+      "sha256": "77760a1a9313887a0e6b2e4a2c4c11926431d35004e35e712cf1de41ae8a5b88",
+      "git_blob": "5c88f3e0cfc7239ea8e9eacb0da830e41cf4a250"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/C.jsonl",
+      "bytes": 243,
+      "sha256": "196677f0c6a24d0e37ea321ac5dbf32883ad3bcc907f3907190503ef5564dc09",
+      "git_blob": "03f48848248daa11fa68c2673b1ff6a0c203f555"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/CONTROLS.json",
+      "bytes": 30314,
+      "sha256": "06a4ce54a61d31890619384a811dce5225a478539b402ab04598aed39538aee6",
+      "git_blob": "5b4038d9ed7f75adb5ec06ee802b2cb11f06ef96"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/ENTRY.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/ENTRY.jsonl",
+      "bytes": 315,
+      "sha256": "ff876fd31897cf9c1255bf0581995c44a68caebd9ef6509d87d715c1d972b920",
+      "git_blob": "3baa14d81a8f91d9ea05d61d504b76fa7a290957"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/L.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/qualification/L.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/RECOVERY.md",
+      "bytes": 1668,
+      "sha256": "1523816a61f8d716c1a86253e27d8f07ad81c5da1f03284f20117405ad415e33",
+      "git_blob": "59d780e726f0f0cee434f7cc994d605b486e90ff"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/RELEASE.json",
+      "bytes": 810,
+      "sha256": "85824d752d625f9c3bbef99cda44d1977fdec1576c4018ba633a50a7c5260498",
+      "git_blob": "9561543b48f704baaa0e02f90675c652154af96a"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/roster366.py",
+      "bytes": 7017,
+      "sha256": "4bcaabcbd9cb264f0011babf152d25a0a5e462727430df5f83666913828672e5",
+      "git_blob": "561bd1ddf643ae27b47cb6f4fb3371eff2c21a53"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SERIAL_LAUNCH.txt",
+      "bytes": 3540,
+      "sha256": "f6604aaa4ddbdc19476fce6d31c79b7a70175961ed48c96f9a736dc562e87a4a",
+      "git_blob": "bbd8b45a5ec06ceff80ed6d16b68aa49818baf1d"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SOURCE_FREEZE.json",
+      "bytes": 27345,
+      "sha256": "dc23b099220b640d443af12b4614d97a59de7a50450c9180b1db4f5912def6a6",
+      "git_blob": "4265be49afdcff0e4b66b8a73a2621d5608e3b85"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/support366.py",
+      "bytes": 8609,
+      "sha256": "c00d747b0a1273d621efad354c93ac7677a6a85b0b722a00d3644c9aa1910f33",
+      "git_blob": "9905e491a322a594f33650875d0e4d1a7b58c5bd"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS.md",
+      "bytes": 6020,
+      "sha256": "b6936d90a63642ae409b6c271ba3160876240ba9d686757fb06d876bbe652814",
+      "git_blob": "15d5468d848e337020407b45e3a482ea99cb8212"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS_REVIEW.md",
+      "bytes": 1260,
+      "sha256": "448a0f1889502296a98ac01467b95cd05b9f6a54937782450ff148a45d1e6f16",
+      "git_blob": "3c1a7d4b21c916af79e50e95e5b9c6e204bcc4be"
+    },
+    {
+      "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/worker366.py",
+      "bytes": 14382,
+      "sha256": "84229587368728d4cb0d9e8c9f155f1aaca0c1ed9ba297199b4e1feb0cf8d684",
+      "git_blob": "e84a8596d71abfe9408ae9d402c4efbdd3240110"
+    },
+    {
+      "path": "handoffs/CODEX-20261205-d366-balanced-entry-coordinated-repair.md",
+      "bytes": 2013,
+      "sha256": "a605ce7707ea2ea8f249cf2b426272a82bf83000f5a856522b0a74c259b92a3f",
+      "git_blob": "1a9937445a078a7a05bacc68e802c90f52eb5e27"
+    }
+  ]
+}
