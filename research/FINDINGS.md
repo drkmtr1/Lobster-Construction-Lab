@@ -7110,7 +7110,7 @@ A rooted parent-square map independently supplies a named same-order caterpillar
   "id": "K-D352-PARENT-SQUARE-RANK-LIFT",
   "title": "Named parent-square reduction and two-lane rank reconstruction",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D352"
   ],
@@ -7146,3 +7146,5 @@ A rooted parent-square map independently supplies a named same-order caterpillar
   "supersedes": []
 }
 ```
+
+Separate Director acceptance binds the exact symbolic scope and rejects the quarantined preparation outputs as scientific evidence. [Acceptance](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/D352_ACCEPTANCE.md)

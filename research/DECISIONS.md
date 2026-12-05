@@ -2174,3 +2174,7 @@ Accept the exact symbolic guarded equality encoding, signed Euclidean semantics 
 ## D352 reviewed parent-square closeout
 
 The Director's C02 KEEP and S04 PIVOT are recorded in the [single selection worksheet](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/DECISION.md). Symbolic Development reaches the independently reviewed all-menu obstruction at diameter at least ten. Discovery is UNVISITED / NOT RELEASED and the preparation scope incident is preserved separately. The sole next action is independent Director C01/S04. [Closeout](../evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/CLOSEOUT.md)
+
+## Separate D352 Director acceptance and D353 intake
+
+Accept D352 at exact symbolic scope and reject computational use of the quarantined traversal. S04 PIVOT to necessary largest-spectrum geometry, C02 KEEP. D353 alone follows separate live acceptance readback. [Acceptance](../evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/D352_ACCEPTANCE.md)
