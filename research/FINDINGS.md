@@ -7768,7 +7768,7 @@ D364 gives exact grouped divided-power selection, spine-graded projection and na
 
 ## D365 physical triad transfers and independently balanced entries
 
-D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a two-word factor with outside data fixed, physical elementary split/merge and second-integrated discrepancy. A matched actual bank criterion gives independent balanced entry across arbitrary numbers of supplied pairs, with an exact selectable first triad on the stated domain. The frozen-bank bridge invariant and the elementary trap limit renewal at distinct scopes. D365 awaits Director C01/S04. The underlying D364 Discovery evidence remains PROVISIONAL. [Proofs](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/PROOFS.md) [Independent entry](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/SUPPLY.md) [Review](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/MATH_REVIEW.md)
+D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a two-word factor with outside data fixed, physical elementary split/merge and second-integrated discrepancy. A matched actual bank criterion gives independent balanced entry across arbitrary numbers of supplied pairs, with an exact selectable first triad on the stated domain. The frozen-bank bridge invariant and the elementary trap limit renewal at distinct scopes. D365 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_ACCEPTANCE.md). The underlying D364 Discovery evidence remains PROVISIONAL. [Proofs](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/PROOFS.md) [Independent entry](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/SUPPLY.md) [Review](../evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/MATH_REVIEW.md)
 
 ```lcl-capability
 {
@@ -7776,7 +7776,7 @@ D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a t
   "id": "K-D365-TRIAD-BALANCED-ENTRY",
   "title": "Named triad exchange and independently balanced spine-bank entry",
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D365"
   ],
@@ -7808,6 +7808,7 @@ D365's reviewed symbolic synthesis gives exact physical same-sign rotations, a t
   ],
   "disposition": [
     "research/FINDINGS.md::## D365 physical triad transfers and independently balanced entries",
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_ACCEPTANCE.md",
     "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/MATH_REVIEW.md",
     "evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/CLOSEOUT.md"
   ],
