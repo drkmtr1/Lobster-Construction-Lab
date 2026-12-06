@@ -9032,7 +9032,7 @@ D391 proves two-residue renewal, ordered physical phase edges and exact fixed-ke
 
 ## D392 adaptive deletion classes and cyclic rank reconstruction
 
-**Status:** Independently reviewed symbolic Development complete. Director C01/S04 pending. Single bounded comparison and independent retained audit complete at PROVISIONAL scope. [Closeout](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/CLOSEOUT.md)
+**Status:** Director-accepted at exact symbolic scope. The bounded comparison and independent retained audit remain PROVISIONAL. [Separate acceptance](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/D392_ACCEPTANCE.md) [Closeout](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/CLOSEOUT.md)
 
 D392 gives exact complementary-class balance, common-origin selection, named R/C reconstruction and a strict fixed-source separation, plus correlated class supply via maximum-edge support. [Proofs](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/PROOFS.md) · [Selector](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md)
 
@@ -9042,7 +9042,7 @@ D392 gives exact complementary-class balance, common-origin selection, named R/C
   "id": "K-D392-CYCLIC-DELETION-CLASSES",
   "title": "Circular rank reconstruction and correlated deletion classes",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D392"
   ],
@@ -9055,7 +9055,7 @@ D392 gives exact complementary-class balance, common-origin selection, named R/C
   "mechanism": "Test exact unordered difference classes and common numerical origins on an actual circular insertion; correlate actual leaf deletions by rooted isomorphism.",
   "input": "An actual named original with its retained leaf-deleted class and a graceful representative source.",
   "topology": "One actual leaf insertion with named rooted transports; independent maximum-support conditions apply only on their exact domains.",
-  "domain": "Independent symbolic review complete. Discovery remains PROVISIONAL. Director C01/S04 pending.",
+  "domain": "Director-accepted at exact symbolic scope. Discovery remains PROVISIONAL.",
   "ports": "Actual deleted leaf and retained parent, circular cut, and old or new origin.",
   "resources": "Both complete vertex and edge inventories, complementary classes, literal maximum-edge support.",
   "output": "Exact E0/L/E1/R/C relations, strict fixed-source R/C example, and guarded sufficient class selection.",
