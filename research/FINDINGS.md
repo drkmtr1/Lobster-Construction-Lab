@@ -7876,7 +7876,7 @@ D366 gives exact separated degree extrema and residue, exact summed disjoint adj
 
 ## D367 balance reservoirs and separable carrier transport
 
-D367 supplies universal parity-correct near-balance and exact balance under explicit actual reserve capacity and parity conditions. Signed tents decompose on separated support; a fixed balanced caterpillar family shows that a descending packet of disjoint physical swaps can have no nonincreasing component order. The derived M4 prefix connects the same named endpoints as the retained two-cycle prefix. Symbolic review is complete and separate Director disposition is pending. All D366 computational results remain PROVISIONAL. [Proofs](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md) [Supply](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md) [Closeout](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md)
+D367 supplies universal parity-correct near-balance and exact balance under explicit actual reserve capacity and parity conditions. Signed tents decompose on separated support; a fixed balanced caterpillar family shows that a descending packet of disjoint physical swaps can have no nonincreasing component order. The derived M4 prefix connects the same named endpoints as the retained two-cycle prefix. D367 is separately Director-accepted at exact symbolic scope. All eight D366 computational results remain PROVISIONAL. [Acceptance](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/D367_ACCEPTANCE.md). [Proofs](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md) [Supply](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md) [Closeout](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -7884,7 +7884,7 @@ D367 supplies universal parity-correct near-balance and exact balance under expl
   "id": "K-D367-BALANCE-RESERVOIRS-CARRIER-TRANSPORT",
   "title": "Parity-correct near-balance, actual balance reservoirs and separable carrier transport",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D367"
   ],
@@ -7898,7 +7898,7 @@ D367 supplies universal parity-correct near-balance and exact balance under expl
   "mechanism": "Independently bracket the original total by degree sorting, correct parity on actual adjacent ranks, or insert literal reserve slots into a retained scaffold. Track physical swaps through the second-integrated discrepancy.",
   "input": "An actual tree and actual reserve slots for the scoped exact-total suppliers. A supplied literal labeling and disjoint physical leaf positions for composition.",
   "topology": "Any finite tree for parity-correct near-balance. The splice and distributed reserve hypotheses apply to the same actual retained scaffold.",
-  "domain": "Reviewed symbolic results pending separate Director disposition. D366 observations remain provisional.",
+  "domain": "Director-accepted exact symbolic results. D366 observations remain provisional.",
   "ports": "Disjoint named pendant positions and fixed actual hosts, with real labels used once.",
   "resources": "Original label alphabet, total, discrepancy and actual capacities.",
   "output": "Parity-correct near-balance, exact-total constructions on explicit reserve domains and exact physical composition rules.",
