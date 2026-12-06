@@ -1,0 +1,7 @@
+# Separate Director acceptance of D373
+
+The Research Director accepts D373 at its exact symbolic scope at reviewed terminal checkpoint `3d4dd8d6989def0597bb527ba1ce8b7c3a37d094`. The accepted results are the four-host binomial and general reflection-folded parity quotient, exact single and simultaneous cut expansion, the six-edge cut guarantee and its sharpness, fixed-port interference, adaptive growing-base multiple-block ordinary supply, mixed auxiliary forcing and full-core oddness on the proved three-junction domain, and the seven-core-leaf obstruction for the mixed single-quartet architecture. [Proofs](../D373_REFLECTED_CUT_EXPANSION/PROOFS.md) [Independent supply](../D373_REFLECTED_CUT_EXPANSION/SUPPLY.md)
+
+All 16 manifested files and their 152,122 bytes, exact four-record retained scope and separate reviews remain in custody. No new scientific evaluation, recount, rerun, promotion or strict ordinary-union expansion was accepted. Historical Discovery evidence remains PROVISIONAL. [Closeout](../D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md) [Manifest](../D373_REFLECTED_CUT_EXPANSION/MANIFEST.json) [Verified custody](D373_CUSTODY.json)
+
+The sole newly authorized contract is symbolic D374. Development is conditional on verified live publication of this separate acceptance. A4 remains the coupled objective on the original D358 residual. [Anchored decision](../D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)

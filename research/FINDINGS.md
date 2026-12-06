@@ -8193,7 +8193,7 @@ D372 completed one bounded Discovery panel and separate reviews. Candidate symbo
 
 ## D373 reflection folding and independent cut expansion
 
-D373 gives exact four-host binomial and general reflected fixed-word parity, a sharp six-edge D290 guarantee for the stated penultimate cut, and scoped independently supplied full-core odd allocations with three junctions and unbounded heterogeneous anchor quotas. The wider adaptive composition gives ordinary witnesses. No strict ordinary-union expansion or A4 closure is claimed. The four selected D372 records retain their PROVISIONAL counts. D373 awaits independent Director C01/S04. [Proofs](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/PROOFS.md) [Supply](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md) [Closeout](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md)
+D373 gives exact four-host binomial and general reflected fixed-word parity, a sharp six-edge D290 guarantee for the stated penultimate cut, and scoped independently supplied full-core odd allocations with three junctions and unbounded heterogeneous anchor quotas. The wider adaptive composition gives ordinary witnesses. No strict ordinary-union expansion or A4 closure is claimed. The four selected D372 records retain their PROVISIONAL counts. D373 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_ACCEPTANCE.md). [Proofs](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/PROOFS.md) [Supply](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md) [Closeout](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8201,7 +8201,7 @@ D373 gives exact four-host binomial and general reflected fixed-word parity, a s
   "id": "K-D373-REFLECTED-CUT-EXPANSION",
   "title": "Reflected parity and independent cut expansion",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D373"
   ],
