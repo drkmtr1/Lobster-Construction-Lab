@@ -8513,4 +8513,6 @@ D378 proves guarded interior and mirrored exact spectral-cut transport, a shared
 
 ## D379 symmetric compression and ordinary positivity
 
+**Director ACCEPTED** at the [separately published symbolic scope](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/D379_ACCEPTANCE.md). All numerical classifications remain PROVISIONAL.
+
 Independently reviewed symbolic Development gives period-two positivity at L≥8(m+1)(K+2) for the stated supplied cut frame and single receiving host, even without terminal-suffix or separated-band conditions. Literal named reconstruction, both orientations, and a fixed-frame period-two sharpness example are established. The single eight-original comparison reported 868 target counts and checked 82 positive target witnesses. All numerical outcomes are PROVISIONAL, with Director C01/S04 pending. [Proof](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/PROOFS.md) · [Synthesis](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/SYNTHESIS.md) · [Independent retained audit](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/AUDIT_REVIEW.md)
