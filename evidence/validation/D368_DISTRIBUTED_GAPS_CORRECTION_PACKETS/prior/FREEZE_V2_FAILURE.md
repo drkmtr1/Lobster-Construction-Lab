@@ -1,0 +1,3 @@
+# V2 freeze denial and exact import difference
+
+The valid fixed controls passed, but the separate v2 freeze invocation stopped with AssertionError and wrote no freeze or release. Read-only diagnosis found equal source identities and two additional controlled files, encodings/cp437.py and its CPython 3.13 bytecode, loaded by the fixed ZIP member lifecycle check. The reviewed correction explicitly imports the existing standard-library decoder in the shared worker closure and reruns fixed qualification at fresh support identity v3. [Original worker](worker368.pre-explicit-archive-codec.py) [Original receipt](CONTROLS_V2_PASS_FREEZE_DENIED.json)

@@ -1,0 +1,3 @@
+# D368 independent post-Discovery mathematical review
+
+Separate mathematician `/root/d368_math` independently derived the supplied-frame parity law, signed total-overlap formula and symmetric ramp-overlap formula, and checked endpoint-touching and a literal P4 disjoint-interval, shared-incidence boundary. The shifted single hinge in the draft was corrected to use the negative shift; the symmetric formula and conclusions were unchanged. The reviewer checked the corrected [synthesis](SYNTHESIS.md) at SHA-256 `94ab5e1298d50e65b8c732d71f470094fd4673caf24321de75eeb8a1e0d0f06c` and passed at exact symbolic scope. No remaining finding. The review did not replay any scientific move. All retained numerical results are PROVISIONAL. [Separate retained audit](AUDIT_REVIEW.md)

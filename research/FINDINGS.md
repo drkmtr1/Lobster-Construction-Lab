@@ -7925,3 +7925,56 @@ D367 supplies universal parity-correct near-balance and exact balance under expl
   "supersedes": []
 }
 ```
+
+
+## D368 distributed gaps and compatible correction packets
+
+The source-bound D368 one-gap and capacity-DP rules exactly test scalar totals. The gap-transfer parity and shared-edge signed overlap laws exactly evaluate supplied frames and coupled moves. The seven-original comparison and all 50 checked-zero occurrences are PROVISIONAL. Matching scalar or full histogram data did not determine the retained actual U3 continuation menus. Symbolic scope awaits separate Director disposition. [Proofs](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/PROOFS.md) [Synthesis](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md) [Outcome](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/OUTCOME.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D368-DISTRIBUTED-GAPS-CORRECTION-PACKETS",
+  "title": "Distributed exact-total gaps and named correction packet coupling",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D368"
+  ],
+  "aliases": [
+    "scalar capacity bitset",
+    "rank-gap parity",
+    "shared incidence overlap",
+    "balanced correction packet",
+    "renewable carrier"
+  ],
+  "mechanism": "Allocate actual label gaps under host capacities, then evaluate physical disjoint transpositions by actual affected-edge union and signed overlap.",
+  "input": "Literal finite named tree, core ranks and actual original quotas; literal balanced placement for correction.",
+  "topology": "Actual named originals retained; symbolic scalar and coupling tests apply at stated hypotheses.",
+  "domain": "Exact conditional symbolic results with independently reviewed provisional seven-original comparison.",
+  "ports": "Actual pendant hosts and named moved vertex pairs, including shared physical incidences.",
+  "resources": "Original label and difference inventories, fixed actual capacities, exact total, integrated discrepancy.",
+  "output": "Scalar reachability and named witnesses on supplied gap frames, exact pair balance and ramp factorization, retained comparison.",
+  "exclusion": "Provisional U3 C57 nonfinding is strict-move and state specific. Universal compatible supply, closed renewal and A4 remain open.",
+  "dependencies": [
+    "K-D367-BALANCE-RESERVOIRS-CARRIER-TRANSPORT",
+    "K-D366-BALANCED-ENTRY-COORDINATED-REPAIR"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/PROOFS.md",
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D368 distributed gaps and compatible correction packets",
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/DECISION.md",
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/OUTCOME.md",
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

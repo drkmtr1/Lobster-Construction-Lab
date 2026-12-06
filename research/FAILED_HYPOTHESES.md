@@ -2053,3 +2053,8 @@ The seven-vertex subdivided claw has only even totals in either separated orient
 ## D367 ordering of overlapping physical carriers
 
 Actual disjoint pendant swaps preserve total and commute on the stated balanced caterpillar family. Their overlapping opposite signed tents make either first swap raise P from 4 to 5, while the joint move lowers P to 2. Thus arbitrary descending physical packets need not admit component-by-component nonincreasing order. This is a symbolic packet obstruction. Other move choices, alternate initialization and ordinary gracefulness remain open at their applicable scopes. [Proof](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md#2-composition-separation-and-interference)
+
+
+## D368 provisional limitations of scalar and additive renewal screens
+
+Retained U3 C57 is balanced, with P=3 and no strict move in the exact issued finite menu. Other same-original states at P=3 had strict follow-up. Two selected U3 successors had equal spectra with differing actual correction classes. For coupled moves, signed common edges can invalidate both separate total and separate ramp predictions, including an exact balanced endpoint missed by additive prediction. The symbolic overlap correction and the provisional movement comparisons have separate evidence scopes. No arbitrary-start or other-move exclusion is asserted. [Exact mechanism and bounded contrasts](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md)

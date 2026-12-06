@@ -1,0 +1,1975 @@
+[
+  {
+    "event": "dp_layer",
+    "frame": "fixture-5",
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-5",
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "8"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-5",
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "14"
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        "4"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-5",
+    "layer": 3,
+    "states": [
+      [
+        [
+          2,
+          1
+        ],
+        "a8"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-4",
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-4",
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "8"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-4",
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "14"
+      ],
+      [
+        [
+          2,
+          0
+        ],
+        "4"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": "fixture-4",
+    "layer": 3,
+    "states": [
+      [
+        [
+          2,
+          1
+        ],
+        "a8"
+      ]
+    ]
+  },
+  {
+    "core": [
+      "s:0",
+      "s:1",
+      "s:2"
+    ],
+    "core_edges": [
+      [
+        "s:0",
+        "s:1"
+      ],
+      [
+        "s:1",
+        "s:2"
+      ]
+    ],
+    "core_path": [
+      "s:0",
+      "s:1",
+      "s:2"
+    ],
+    "distinct_scaffolds": [
+      "D336_FIRST",
+      "D336_OTHER"
+    ],
+    "event": "entry_scope",
+    "goal": 10,
+    "names": [
+      "b:0:0",
+      "b:2:0",
+      "s:0",
+      "s:1",
+      "s:2"
+    ],
+    "pendants": {
+      "s:0": [
+        "b:0:0"
+      ],
+      "s:1": [],
+      "s:2": [
+        "b:2:0"
+      ]
+    },
+    "planned_scaffolds": [
+      [
+        "D336_FIRST",
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      [
+        "D336_OTHER",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      [
+        "D366_MIN",
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      [
+        "D366_MAX",
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      [
+        "D367_NEAR",
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "C_r": 0,
+    "H_r": 1,
+    "S_core_g": 3,
+    "c": 0,
+    "deficit": 3,
+    "delta": -3,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      7,
+      7
+    ],
+    "method": "D336_FIRST",
+    "nearest": 7,
+    "parity": 1,
+    "primary": 0,
+    "radius": 0,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 0,
+    "selected": false,
+    "v": 2
+  },
+  {
+    "C_r": 1,
+    "H_r": 0,
+    "S_core_g": 3,
+    "c": 1,
+    "deficit": 1,
+    "delta": -2,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      7,
+      9
+    ],
+    "method": "D336_FIRST",
+    "nearest": 9,
+    "parity": 1,
+    "primary": 1,
+    "radius": 1,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 0,
+    "selected": false,
+    "v": 1
+  },
+  {
+    "C_r": 2,
+    "H_r": 1,
+    "S_core_g": 3,
+    "c": 2,
+    "deficit": -1,
+    "delta": 1,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      11,
+      11
+    ],
+    "method": "D336_FIRST",
+    "nearest": 11,
+    "parity": 1,
+    "primary": 2,
+    "radius": 0,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 0,
+    "selected": false,
+    "v": 0
+  },
+  {
+    "C_r": 0,
+    "H_r": 3,
+    "S_core_g": 3,
+    "c": 2,
+    "deficit": 1,
+    "delta": -1,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      9,
+      9
+    ],
+    "method": "D336_FIRST",
+    "nearest": 9,
+    "parity": 1,
+    "primary": 3,
+    "radius": 0,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 0,
+    "selected": false,
+    "v": 0
+  },
+  {
+    "C_r": 0,
+    "H_r": 1,
+    "S_core_g": 3,
+    "c": 0,
+    "deficit": 3,
+    "delta": -3,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      7,
+      7
+    ],
+    "method": "D336_OTHER",
+    "nearest": 7,
+    "parity": 1,
+    "primary": 0,
+    "radius": 0,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 1,
+    "selected": false,
+    "v": 2
+  },
+  {
+    "C_r": 1,
+    "H_r": 0,
+    "S_core_g": 3,
+    "c": 1,
+    "deficit": 1,
+    "delta": -2,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      7,
+      9
+    ],
+    "method": "D336_OTHER",
+    "nearest": 9,
+    "parity": 1,
+    "primary": 1,
+    "radius": 1,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 1,
+    "selected": false,
+    "v": 1
+  },
+  {
+    "C_r": 2,
+    "H_r": 1,
+    "S_core_g": 3,
+    "c": 2,
+    "deficit": -1,
+    "delta": 1,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      11,
+      11
+    ],
+    "method": "D336_OTHER",
+    "nearest": 11,
+    "parity": 1,
+    "primary": 2,
+    "radius": 0,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 1,
+    "selected": false,
+    "v": 0
+  },
+  {
+    "C_r": 0,
+    "H_r": 3,
+    "S_core_g": 3,
+    "c": 2,
+    "deficit": 1,
+    "delta": -1,
+    "event": "single",
+    "exact": false,
+    "extrema": [
+      9,
+      9
+    ],
+    "method": "D336_OTHER",
+    "nearest": 9,
+    "parity": 1,
+    "primary": 3,
+    "radius": 0,
+    "radius_failure": true,
+    "residue_failure": true,
+    "scaffold": 1,
+    "selected": false,
+    "v": 0
+  },
+  {
+    "event": "entry_two_menu",
+    "frames": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ]
+    ],
+    "primaries": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "core_labels": [
+      1,
+      4,
+      3
+    ],
+    "core_total": 4,
+    "event": "two_begin",
+    "frame": 0,
+    "free": [
+      0,
+      2
+    ],
+    "hosts": [
+      "s:0",
+      "s:2"
+    ],
+    "moved": 1,
+    "primary": 1,
+    "quota": [
+      1,
+      1
+    ],
+    "scaffold": 0,
+    "secondary": 0,
+    "target_pendant": 6
+  },
+  {
+    "event": "dp_layer",
+    "frame": 0,
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 0,
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "8"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 0,
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "14"
+      ]
+    ]
+  },
+  {
+    "deficit": 2,
+    "event": "two_done",
+    "exact": false,
+    "extrema": [
+      6,
+      8
+    ],
+    "frame": 0,
+    "nearest": 8,
+    "pointers": [],
+    "selected": false,
+    "state_count": 4,
+    "total_parities": [
+      0
+    ],
+    "witness": null
+  },
+  {
+    "core_labels": [
+      0,
+      4,
+      2
+    ],
+    "core_total": 6,
+    "event": "two_begin",
+    "frame": 1,
+    "free": [
+      1,
+      3
+    ],
+    "hosts": [
+      "s:0",
+      "s:2"
+    ],
+    "moved": 1,
+    "primary": 1,
+    "quota": [
+      1,
+      1
+    ],
+    "scaffold": 0,
+    "secondary": 2,
+    "target_pendant": 4
+  },
+  {
+    "event": "dp_layer",
+    "frame": 1,
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 1,
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "2"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 1,
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "14"
+      ]
+    ]
+  },
+  {
+    "deficit": 0,
+    "event": "two_done",
+    "exact": true,
+    "extrema": [
+      8,
+      10
+    ],
+    "frame": 1,
+    "nearest": 10,
+    "pointers": [
+      [
+        2,
+        [
+          1,
+          1
+        ],
+        4,
+        0,
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        1,
+        [
+          0,
+          1
+        ],
+        1,
+        1,
+        [
+          0,
+          0
+        ],
+        0
+      ]
+    ],
+    "selected": true,
+    "state_count": 4,
+    "total_parities": [
+      0
+    ],
+    "witness": [
+      3,
+      1,
+      0,
+      4,
+      2
+    ]
+  },
+  {
+    "core_labels": [
+      0,
+      3,
+      2
+    ],
+    "core_total": 4,
+    "event": "two_begin",
+    "frame": 2,
+    "free": [
+      1,
+      4
+    ],
+    "hosts": [
+      "s:0",
+      "s:2"
+    ],
+    "moved": 1,
+    "primary": 1,
+    "quota": [
+      1,
+      1
+    ],
+    "scaffold": 0,
+    "secondary": 3,
+    "target_pendant": 6
+  },
+  {
+    "event": "dp_layer",
+    "frame": 2,
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 2,
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "2"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 2,
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "28"
+      ]
+    ]
+  },
+  {
+    "deficit": 1,
+    "event": "two_done",
+    "exact": false,
+    "extrema": [
+      7,
+      9
+    ],
+    "frame": 2,
+    "nearest": 9,
+    "pointers": [],
+    "selected": false,
+    "state_count": 4,
+    "total_parities": [
+      1
+    ],
+    "witness": null
+  },
+  {
+    "core_labels": [
+      0,
+      4,
+      2
+    ],
+    "core_total": 6,
+    "event": "two_begin",
+    "frame": 3,
+    "free": [
+      1,
+      3
+    ],
+    "hosts": [
+      "s:0",
+      "s:2"
+    ],
+    "moved": 1,
+    "primary": 2,
+    "quota": [
+      1,
+      1
+    ],
+    "scaffold": 0,
+    "secondary": 1,
+    "target_pendant": 4
+  },
+  {
+    "event": "dp_layer",
+    "frame": 3,
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 3,
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "2"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 3,
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "14"
+      ]
+    ]
+  },
+  {
+    "deficit": 0,
+    "event": "two_done",
+    "exact": true,
+    "extrema": [
+      8,
+      10
+    ],
+    "frame": 3,
+    "nearest": 10,
+    "pointers": [
+      [
+        2,
+        [
+          1,
+          1
+        ],
+        4,
+        0,
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        1,
+        [
+          0,
+          1
+        ],
+        1,
+        1,
+        [
+          0,
+          0
+        ],
+        0
+      ]
+    ],
+    "selected": false,
+    "state_count": 4,
+    "total_parities": [
+      0
+    ],
+    "witness": [
+      3,
+      1,
+      0,
+      4,
+      2
+    ]
+  },
+  {
+    "core_labels": [
+      0,
+      3,
+      1
+    ],
+    "core_total": 5,
+    "event": "two_begin",
+    "frame": 4,
+    "free": [
+      2,
+      4
+    ],
+    "hosts": [
+      "s:0",
+      "s:2"
+    ],
+    "moved": 1,
+    "primary": 2,
+    "quota": [
+      1,
+      1
+    ],
+    "scaffold": 0,
+    "secondary": 3,
+    "target_pendant": 5
+  },
+  {
+    "event": "dp_layer",
+    "frame": 4,
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 4,
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "2"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "4"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 4,
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "20"
+      ]
+    ]
+  },
+  {
+    "deficit": 0,
+    "event": "two_done",
+    "exact": true,
+    "extrema": [
+      10,
+      10
+    ],
+    "frame": 4,
+    "nearest": 10,
+    "pointers": [
+      [
+        2,
+        [
+          1,
+          1
+        ],
+        5,
+        0,
+        [
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        1,
+        [
+          0,
+          1
+        ],
+        1,
+        1,
+        [
+          0,
+          0
+        ],
+        0
+      ]
+    ],
+    "selected": false,
+    "state_count": 4,
+    "total_parities": [
+      0
+    ],
+    "witness": [
+      4,
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "core_labels": [
+      1,
+      4,
+      2
+    ],
+    "core_total": 5,
+    "event": "two_begin",
+    "frame": 5,
+    "free": [
+      0,
+      3
+    ],
+    "hosts": [
+      "s:0",
+      "s:2"
+    ],
+    "moved": 1,
+    "primary": 2,
+    "quota": [
+      1,
+      1
+    ],
+    "scaffold": 0,
+    "secondary": 0,
+    "target_pendant": 5
+  },
+  {
+    "event": "dp_layer",
+    "frame": 5,
+    "layer": 0,
+    "states": [
+      [
+        [
+          0,
+          0
+        ],
+        "1"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 5,
+    "layer": 1,
+    "states": [
+      [
+        [
+          0,
+          1
+        ],
+        "4"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2"
+      ]
+    ]
+  },
+  {
+    "event": "dp_layer",
+    "frame": 5,
+    "layer": 2,
+    "states": [
+      [
+        [
+          1,
+          1
+        ],
+        "14"
+      ]
+    ]
+  },
+  {
+    "deficit": 1,
+    "event": "two_done",
+    "exact": false,
+    "extrema": [
+      7,
+      9
+    ],
+    "frame": 5,
+    "nearest": 9,
+    "pointers": [],
+    "selected": false,
+    "state_count": 4,
+    "total_parities": [
+      1
+    ],
+    "witness": null
+  },
+  {
+    "event": "entry_complete",
+    "one_exact": false,
+    "single_frames": 8,
+    "two_exact": true,
+    "two_frames": 6
+  },
+  {
+    "classes": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "E": 4,
+      "S": 0
+    },
+    "dispositions": {
+      "balanced_nonstrict": 1,
+      "strict": 2,
+      "wrong_total": 0
+    },
+    "event": "correction_codec",
+    "flags": {
+      "additive_ramp_disagrees": 512,
+      "additive_total_disagrees": 256,
+      "left_initial_nonincrease": 8,
+      "left_then_right_nonincrease": 32,
+      "opposing_overlap": 4,
+      "requires_joint": 128,
+      "right_initial_nonincrease": 16,
+      "right_then_left_nonincrease": 64,
+      "same_sign_overlap": 2,
+      "separated": 1
+    },
+    "header": "<HHhHBBH",
+    "single": 65535,
+    "union_count": "unsigned one-byte row count",
+    "union_row": [
+      "edge",
+      "new"
+    ]
+  },
+  {
+    "P": 2,
+    "S": 10,
+    "event": "correction_state",
+    "id": 0,
+    "labels": [
+      0,
+      3,
+      1,
+      4,
+      2
+    ],
+    "lambda": [
+      0,
+      0,
+      -1,
+      -1,
+      0
+    ],
+    "origin": {
+      "depth": 0,
+      "seed": "fixture"
+    },
+    "weights": [
+      3,
+      2,
+      3,
+      2
+    ]
+  },
+  {
+    "event": "correction_constituents",
+    "id": 0,
+    "swaps": [
+      {
+        "P": 1,
+        "affected": [
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "delta_s": -1,
+        "move": [
+          0,
+          1
+        ]
+      },
+      {
+        "P": 3,
+        "affected": [
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "delta_s": 1,
+        "move": [
+          0,
+          2
+        ]
+      },
+      {
+        "P": 8,
+        "affected": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          2,
+          4,
+          4
+        ],
+        "delta_s": -4,
+        "move": [
+          0,
+          3
+        ]
+      },
+      {
+        "P": 0,
+        "affected": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            4
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "delta_s": 0,
+        "move": [
+          0,
+          4
+        ]
+      },
+      {
+        "P": 8,
+        "affected": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          2,
+          4,
+          4
+        ],
+        "delta_s": -4,
+        "move": [
+          1,
+          2
+        ]
+      },
+      {
+        "P": 0,
+        "affected": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "delta_s": 0,
+        "move": [
+          1,
+          3
+        ]
+      },
+      {
+        "P": 6,
+        "affected": [
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          2,
+          3,
+          3
+        ],
+        "delta_s": -3,
+        "move": [
+          1,
+          4
+        ]
+      },
+      {
+        "P": 4,
+        "affected": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        "delta_s": -2,
+        "move": [
+          2,
+          3
+        ]
+      },
+      {
+        "P": 1,
+        "affected": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "delta_s": -1,
+        "move": [
+          2,
+          4
+        ]
+      },
+      {
+        "P": 3,
+        "affected": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "delta_s": -2,
+        "move": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "checker": {
+      "claim": "finite certificate for this exact named target only",
+      "edge_differences": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "errors": [],
+      "graph_digest": "110127ffdce67489053ce8d71c7daa805ebdc033f31338bfa45cdbabdb5b56d4",
+      "m": 4,
+      "n": 5,
+      "valid": true
+    },
+    "event": "correction_zero",
+    "labels": [
+      2,
+      3,
+      1,
+      4,
+      0
+    ],
+    "parent": 0,
+    "swaps": [
+      3
+    ]
+  },
+  {
+    "checker": {
+      "claim": "finite certificate for this exact named target only",
+      "edge_differences": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "errors": [],
+      "graph_digest": "110127ffdce67489053ce8d71c7daa805ebdc033f31338bfa45cdbabdb5b56d4",
+      "m": 4,
+      "n": 5,
+      "valid": true
+    },
+    "event": "correction_zero",
+    "labels": [
+      0,
+      4,
+      1,
+      3,
+      2
+    ],
+    "parent": 0,
+    "swaps": [
+      5
+    ]
+  },
+  {
+    "count": 25,
+    "event": "correction_move_block",
+    "first": 0,
+    "id": 0,
+    "packed": "AAD/////AQAAAAAAAAEA//8BAAMAAAAAAAACAP///P8IAAAAAAAAAwD//wAAAAACAAAAAAQA///8/wgAAAAAAAAFAP//AAAAAAIAAAAABgD///3/BgAAAAAAAAcA///+/wQAAAAAAAAIAP////8BAAAAAAAACQD///7/AwAAAAAAAAAABwABAAIAAAMAAwQAAwEEAgMDAQEABQABAAIAAAMAAgQAAwEEAgMDAQIABAAAAAIAAQMAAwQAAwECAgMDAgAACAAAAAIAAQMAAwQAAwECAgIDAwEABgD+/wUAAAMAAAQAAQECAgQDAQMABAD+/wUAAAMAAwQAAQECAgEDBAAACQD9/wYAAAQAAAACAAYA/f8GAAADAAMEAAIBAQIBAwMDAAUAAAACAAEDAAIEAAIBAwICAwMBAAkA//8CAAADAAIEAAIBAwICAwICAAgA+/8LAAADAAAEAAEBAQICAwEDAAcA/P8JAAADAAMEAAEBAQIDAwEEAAkA/P8IAAADAAMEAAEBAgIBAwIFAAgA//8CAAADAAIEAAQBAgIBAwIGAAcA//8CAAADAAMEAAIBAgIDAwI="
+  },
+  {
+    "best": {
+      "S": {
+        "P": 0,
+        "S": 10,
+        "class": "S",
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "delta_s": 0,
+        "flags": 0,
+        "labels": [
+          0,
+          4,
+          1,
+          3,
+          2
+        ],
+        "lambda": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "moves": [
+          [
+            1,
+            3
+          ]
+        ],
+        "predicted_delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "predicted_delta_s": 0,
+        "swaps": [
+          5
+        ],
+        "union": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    "contrasts": [
+      {
+        "P": 0,
+        "S": 10,
+        "class": "S",
+        "delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "delta_s": 0,
+        "flags": 0,
+        "labels": [
+          2,
+          3,
+          1,
+          4,
+          0
+        ],
+        "lambda": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "moves": [
+          [
+            0,
+            4
+          ]
+        ],
+        "predicted_delta_lambda": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "predicted_delta_s": 0,
+        "swaps": [
+          3
+        ],
+        "union": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            4
+          ]
+        ]
+      }
+    ],
+    "counts": {
+      "A": [
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0
+      ],
+      "C": [
+        11,
+        3,
+        0
+      ],
+      "E": [
+        1,
+        0,
+        0
+      ],
+      "S": [
+        8,
+        0,
+        2
+      ]
+    },
+    "event": "correction_menu_complete",
+    "id": 0,
+    "proposals": 25,
+    "start_P": 2,
+    "zero_occurrences": 2
+  },
+  {
+    "event": "correction_seed_complete",
+    "first_menu": {
+      "best": {
+        "S": {
+          "P": 0,
+          "S": 10,
+          "class": "S",
+          "delta_lambda": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "delta_s": 0,
+          "flags": 0,
+          "labels": [
+            0,
+            4,
+            1,
+            3,
+            2
+          ],
+          "lambda": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "moves": [
+            [
+              1,
+              3
+            ]
+          ],
+          "predicted_delta_lambda": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "predicted_delta_s": 0,
+          "swaps": [
+            5
+          ],
+          "union": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        }
+      },
+      "counts": {
+        "A": [
+          0,
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0
+        ],
+        "C": [
+          11,
+          3,
+          0
+        ],
+        "E": [
+          1,
+          0,
+          0
+        ],
+        "S": [
+          8,
+          0,
+          2
+        ]
+      },
+      "id": 0,
+      "proposals": 25,
+      "start_P": 2,
+      "zero_occurrences": 2
+    },
+    "seed": "fixture",
+    "successors": {
+      "A": {
+        "status": "no_strict_first"
+      },
+      "B": {
+        "status": "no_strict_first"
+      },
+      "C": {
+        "status": "no_strict_first"
+      },
+      "S": {
+        "first": {
+          "P": 0,
+          "S": 10,
+          "class": "S",
+          "delta_lambda": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "delta_s": 0,
+          "flags": 0,
+          "labels": [
+            0,
+            4,
+            1,
+            3,
+            2
+          ],
+          "lambda": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "moves": [
+            [
+              1,
+              3
+            ]
+          ],
+          "predicted_delta_lambda": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "predicted_delta_s": 0,
+          "swaps": [
+            5
+          ],
+          "union": [
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ]
+        },
+        "status": "checked_zero"
+      }
+    }
+  },
+  {
+    "classes": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "E": 4,
+      "S": 0
+    },
+    "dispositions": {
+      "balanced_nonstrict": 1,
+      "strict": 2,
+      "wrong_total": 0
+    },
+    "event": "correction_codec",
+    "flags": {
+      "additive_ramp_disagrees": 512,
+      "additive_total_disagrees": 256,
+      "left_initial_nonincrease": 8,
+      "left_then_right_nonincrease": 32,
+      "opposing_overlap": 4,
+      "requires_joint": 128,
+      "right_initial_nonincrease": 16,
+      "right_then_left_nonincrease": 64,
+      "same_sign_overlap": 2,
+      "separated": 1
+    },
+    "header": "<HHhHBBH",
+    "single": 65535,
+    "union_count": "unsigned one-byte row count",
+    "union_row": [
+      "edge",
+      "new"
+    ]
+  }
+]

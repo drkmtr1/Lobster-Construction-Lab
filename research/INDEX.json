@@ -15571,6 +15571,25 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261205-d368-distributed-gaps-correction-packets.md": [
+      {
+        "end": 9,
+        "heading": "D368 terminal handoff — distributed gaps and compatible correction packets",
+        "identifiers": [
+          "D368"
+        ],
+        "mentions": [
+          "C01",
+          "C57",
+          "D309",
+          "D335",
+          "D358",
+          "D366",
+          "D367"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
       {
         "end": 7,
@@ -34370,7 +34389,7 @@
         "start": 2255
       },
       {
-        "end": 2262,
+        "end": 2264,
         "heading": "D366 separate acceptance and D367 symbolic synthesis exit",
         "identifiers": [
           "D366",
@@ -34383,6 +34402,19 @@
           "D365"
         ],
         "start": 2260
+      },
+      {
+        "end": 2267,
+        "heading": "D367 separate acceptance and D368 completed Discovery",
+        "identifiers": [
+          "D367",
+          "D368"
+        ],
+        "mentions": [
+          "D358",
+          "D366"
+        ],
+        "start": 2265
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -37828,13 +37860,24 @@
         "start": 2048
       },
       {
-        "end": 2055,
+        "end": 2057,
         "heading": "D367 ordering of overlapping physical carriers",
         "identifiers": [
           "D367"
         ],
         "mentions": [],
         "start": 2053
+      },
+      {
+        "end": 2060,
+        "heading": "D368 provisional limitations of scalar and additive renewal screens",
+        "identifiers": [
+          "D368"
+        ],
+        "mentions": [
+          "C57"
+        ],
+        "start": 2058
       }
     ],
     "research/FINDINGS.md": [
@@ -43472,7 +43515,7 @@
         "start": 7823
       },
       {
-        "end": 7927,
+        "end": 7929,
         "heading": "D367 balance reservoirs and separable carrier transport",
         "identifiers": [
           "D367"
@@ -43483,6 +43526,19 @@
           "D368"
         ],
         "start": 7877
+      },
+      {
+        "end": 7980,
+        "heading": "D368 distributed gaps and compatible correction packets",
+        "identifiers": [
+          "D368"
+        ],
+        "mentions": [
+          "C57",
+          "D366",
+          "D367"
+        ],
+        "start": 7930
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -44634,7 +44690,8 @@
           "D364",
           "D365",
           "D366",
-          "D367"
+          "D367",
+          "D368"
         ],
         "start": 1
       },
@@ -44820,7 +44877,8 @@
           "D364",
           "D365",
           "D366",
-          "D367"
+          "D367",
+          "D368"
         ],
         "start": 117
       },
@@ -45399,13 +45457,24 @@
         "start": 357
       },
       {
-        "end": 364,
+        "end": 366,
         "heading": "D367 independent balance reservoirs and physical composition",
         "identifiers": [
           "D367"
         ],
         "mentions": [],
         "start": 362
+      },
+      {
+        "end": 369,
+        "heading": "D368 distributed gap selection and physical correction",
+        "identifiers": [
+          "D368"
+        ],
+        "mentions": [
+          "D366"
+        ],
+        "start": 367
       }
     ],
     "research/NEXT_TASK.md": [
@@ -57289,7 +57358,7 @@
         "start": 2045
       },
       {
-        "end": 2052,
+        "end": 2054,
         "heading": "D367 co-selection of actual capacity and renewable physical correction",
         "identifiers": [
           "D367"
@@ -57298,6 +57367,17 @@
           "D358"
         ],
         "start": 2050
+      },
+      {
+        "end": 2057,
+        "heading": "D368 compatible sparse-gap balance and renewable packets",
+        "identifiers": [
+          "D368"
+        ],
+        "mentions": [
+          "D358"
+        ],
+        "start": 2055
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -62717,6 +62797,11 @@
       "sha256_lf": "f0ca4b77c4bb18a8745c386cfb81390ac7f52dbda57f6bf96b5fcc05bdb0ab45",
       "utf8_lf_bytes": 2200
     },
+    "handoffs/CODEX-20261205-d368-distributed-gaps-correction-packets.md": {
+      "entries": 1,
+      "sha256_lf": "35a6bf0618d36394e71095d54b41c20d63084fdf300ce1e2f44817751610cc68",
+      "utf8_lf_bytes": 1868
+    },
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
       "entries": 1,
       "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
@@ -63468,9 +63553,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 600,
-      "sha256_lf": "052a8dff0e89958c5c3a82a3eb38d058e678609c2473b9d2e2d4fb0b8fd6dacf",
-      "utf8_lf_bytes": 459201
+      "entries": 601,
+      "sha256_lf": "62ca8803494a5242b57be6413a52c9de9b32f314c3177aac176521ca48874884",
+      "utf8_lf_bytes": 459958
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -63478,14 +63563,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 306,
-      "sha256_lf": "f69032880ca0026e0cd8a7e3c797193298c0c155f59ebd3b451e86efec41dd36",
-      "utf8_lf_bytes": 254159
+      "entries": 307,
+      "sha256_lf": "07d0cdc5c24cfc48fd0622d2d55c5ea1e5d0d53bb6bb3ae031595537fa99ff28",
+      "utf8_lf_bytes": 254917
     },
     "research/FINDINGS.md": {
-      "entries": 438,
-      "sha256_lf": "686af57c8c70d0c354f0ff298c1cddecdc39233ab4db6633baf75ff7b8656b7e",
-      "utf8_lf_bytes": 742752
+      "entries": 439,
+      "sha256_lf": "31c3bd27857195540fabafd3d7e08045dad659db9f1c64d5ed91baf09c4bf571",
+      "utf8_lf_bytes": 745848
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -63553,9 +63638,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 57,
-      "sha256_lf": "9fc695dfc37ff5e4d04c11754cccfe0f4f818da91b75d9f9c27f858c7925cf54",
-      "utf8_lf_bytes": 93842
+      "entries": 58,
+      "sha256_lf": "466d573f7b0e910a3b7e83c525d84d0855dcf2a9d657ca3af5dd1e2e1c9bffa3",
+      "utf8_lf_bytes": 95192
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -64093,9 +64178,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 298,
-      "sha256_lf": "41afcbabe0bb91364f858147ffba1c4e08dae1e1ef9a28d27179f76cd35bd6c3",
-      "utf8_lf_bytes": 284222
+      "entries": 299,
+      "sha256_lf": "a794a134e9e27e96f7a9f1ce5b504beea85eb54272577d77580f1a0729f5a297",
+      "utf8_lf_bytes": 285039
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,

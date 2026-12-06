@@ -2050,3 +2050,8 @@ A4.2/A4.3 on original R₀ remain open. A prospective ordinary bypass needs inde
 ## D367 co-selection of actual capacity and renewable physical correction
 
 A4.2/A4.3 remain open on R₀ at the original D358 anchor. Independent balance on all applicable originals would require selecting real slots, outside coordinates, and a feasible radius and residue together, including sparse quotas and absent direct leaves. An ordinary bypass separately requires selecting a balanced physical ramp packet compatible with the current discrepancy AND a successor invariant that supplies the next correction AND termination. Exact balance, separable M4 tents and a selected descending packet do not give those premises. [Single worksheet](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/DECISION.md) [Independent supply and missing relation](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md)
+
+
+## D368 compatible sparse-gap balance and renewable packets
+
+Retain A4.2/A4.3 on the original fixed D358 residual. An ordinary bypass needs independent joint scaffold and actual quota/label gap selection AND selection of an exact-total descending physical packet with named compatible successor AND well-founded termination. Parity correction and a scalar DP are supplied-frame tools. A carrier invariant must preserve more than a weight histogram, including actual incidence owners and future move capacity. Universal coverage, closure and the alternate MT-07 and MT-12/13 interfaces remain open at their previous scope. [Exact gap and falsifiers](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md) [Decision](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/DECISION.md)

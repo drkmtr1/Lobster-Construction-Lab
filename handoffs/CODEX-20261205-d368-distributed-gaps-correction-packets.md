@@ -1,0 +1,9 @@
+# D368 terminal handoff — distributed gaps and compatible correction packets
+
+D368 completed the initial seven-original comparison. The separately published D367 acceptance was verified at `d536d3a4674b5a764e4350274b56474180c33250` before Development. D366's eight computational outcomes retain their original PROVISIONAL disposition. [Intake](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/INTAKE.md) [Closeout](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/CLOSEOUT.md)
+
+Both issued entry menus supplied exact-total starts on all seven originals. All 54 selected distinct maps completed their correction menus. Six originals had a checked zero at some retained root or strict endpoint. The U3 retained C57 diagnostic had no strict balanced correction in its declared menu, while its independent starts had strict continuation. All numerical findings remain PROVISIONAL. [Outcome](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/OUTCOME.md) [Retained audit](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/AUDIT_REVIEW.md)
+
+The reviewed synthesis states exact gap-transfer parity and signed overlap corrections for coupled physical packets. It identifies the still-missing compatible selection and renewable carrier invariants. Preserve A4 at the original D358 residual, D309/D335 scopes and the alternate MT-07 and MT-12/13 routes. Zero reruns. D366–D368 reach full S04. [Proof and synthesis](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md) [Decision](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/DECISION.md) [Accounts](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/ACCOUNT.md) [Manifest](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/MANIFEST.json)
+
+**STOP for independent Director C01/S04 review of D368.**

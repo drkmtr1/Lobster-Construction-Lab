@@ -2260,3 +2260,8 @@ The Director completed the full D363–D365 S04 at the D366 selection under orig
 ## D366 separate acceptance and D367 symbolic synthesis exit
 
 D366 was separately Director-accepted and read back before D367 Development. D367 completed symbolic synthesis and structural supply investigation under revision 11/v43, with zero scientific execution and no promotion. A4 remains on the exact D358 residual. D366–D367 are two related tasks since the previous full D363–D365 S04. The sole next action is independent Director C01/S04 review of D367. [Separate acceptance](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_ACCEPTANCE.md) [Single decision](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/DECISION.md) [Terminal closeout](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md)
+
+
+## D367 separate acceptance and D368 completed Discovery
+
+D367 was separately Director-accepted and read live before D368 Development. D368 closed its original initial seven-case comparison under revision 11/v43. All computations are PROVISIONAL, zero qualifying reruns and three closed unused reserves. The exact symbolic synthesis is submitted for separate Director disposition. A4 retains its D358 domain. The D366–D368 related-task boundary triggers full S04. [Acceptance](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/D367_ACCEPTANCE.md) [Single decision](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/DECISION.md) [Terminal closeout](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/CLOSEOUT.md)

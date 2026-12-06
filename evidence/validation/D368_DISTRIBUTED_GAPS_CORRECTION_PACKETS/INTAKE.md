@@ -1,0 +1,7 @@
+# D368 live intake
+
+The Owner-forwarded D368 packet is the sole selected investigation. GitHub main and the clean canonical Windows checkout were initially at `06bcb28c0d274ec5c1214b40a993f36adb86f746`. Direct E02 retrieval, protected tag and peel, unchanged checker, both live upstream pins and the single worktree matched. The targeted process query found no competing LCL Python or Git process. The 16 D367 artifacts (180,726 bytes) and the bound D366 manifest matched physical SHA-256, length and Git identity. [Source bindings and custody](D367_CUSTODY.json)
+
+Separate D367 acceptance was published at `d536d3a4674b5a764e4350274b56474180c33250` and read back before Development. The GitHub comparison was one ahead and zero behind. STATE blob `4c200e2446ef53d1902e3c805b3221f969d9e8a7`, acceptance blob `592e7be455e7bb2b1c7aab37a66f5dc6110f30e6` and custody blob `45967dee8669f2cfe27c6175f605a126301edb40` matched. D367 had zero science. All eight D366 computational outcomes, original accounts, fixture correction and three closed unused reserves retain their original scope. [Separate acceptance](D367_ACCEPTANCE.md)
+
+Apply policy r11, v43, AGENTS r9, selection r11, execution r9, context r8 and packet template r11. The original A4 residual and all alternate routes remain fixed. D368 is targeted hybrid Discovery, conditional on executed admission and separate mathematical and implementation review. [Decision and closure map](DECISION.md)
