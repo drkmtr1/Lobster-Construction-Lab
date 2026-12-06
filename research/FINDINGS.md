@@ -8352,7 +8352,7 @@ D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-
 
 ## D376 quota-transfer circuits and cut-minor selection
 
-D376 proves shared-host cut-minor and quota truncation identities, the exact fixed B1/B2 polynomial contrast and a guaranteed-anchor-only paired-cut obstruction. Independent uniform-frame quota paths select compatible given originals under exact prefix guards. A single adjacent unit transfer gives full oddness under its stated hypotheses. A4 remains open and all D375 numerical data remain PROVISIONAL. Await independent Director disposition. [Proofs](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SYNTHESIS.md) · [Supply](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md) · [Closeout](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CLOSEOUT.md)
+D376 proves shared-host cut-minor and quota truncation identities, the exact fixed B1/B2 polynomial contrast and a guaranteed-anchor-only paired-cut obstruction. Independent uniform-frame quota paths select compatible given originals under exact prefix guards. A single adjacent unit transfer gives full oddness under its stated hypotheses. A4 remains open and all D375 numerical data remain PROVISIONAL. D376 is separately Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/D376_ACCEPTANCE.md). [Proofs](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SYNTHESIS.md) · [Supply](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md) · [Closeout](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8360,7 +8360,7 @@ D376 proves shared-host cut-minor and quota truncation identities, the exact fix
   "id": "K-D376-QUOTA-TRANSFER-CUT-SELECTION",
   "title": "Quota-aware cut minors and physical quota-transfer selection",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D376"
   ],
@@ -8392,6 +8392,7 @@ D376 proves shared-host cut-minor and quota truncation identities, the exact fix
   "disposition": [
     "research/FINDINGS.md::## D376 quota-transfer circuits and cut-minor selection",
     "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/D376_ACCEPTANCE.md",
     "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CLOSEOUT.md"
   ],
   "navigation": [
