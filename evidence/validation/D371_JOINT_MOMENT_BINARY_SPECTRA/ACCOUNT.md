@@ -1,0 +1,13 @@
+# D371 resource and administrative account
+
+| Activity | Logical input | Measured native read | CPU s | Active wall s | Peak commit |
+|---|---:|---:|---:|---:|---:|
+| Separate D370 custody, earlier gate | 6,233,648 B decoded members plus the manifested physical files | 1,318,234 B | 0.015625 | 0.0191779 | 19,632,128 B |
+| D371 exact nine-frame reader | 6,164,310 B including archive, indexed trace, index and roster bytes | 921,124 B | 0.015625 | 0.0250921 | 22,560,768 B |
+| Separate D371 custody reread of receipt and bound reader source | 393,811 B | 386,413 B sampled, plus 7,398 B reader-source bytes read after sample | 0.015625 | 0.0135426 | 13,332,480 B |
+
+Each measured reader had an enforced native 1 GiB process-commit limit and a one-active-process limit, ran serially, and stayed below the 64 MiB logical retained-input ceiling per invocation. The primary reader reported zero native writes in its sampled window. The integrator separately retained the 346,230 B receipt. The independent review reader was read-only and recorded zero writes. The predecessor custody read validated lengths, CRC and hashes rather than evaluating any candidate. [Predecessor custody](D370_CUSTODY.json) [Primary reader receipt](RETAINED_SELECTION.json) [Separate custody check](CUSTODY_REVIEW.md)
+
+Preparation and primary reading comprised administrative source identities, E02 reconciliation and proof drafting. The separate reviews challenge literal hypotheses and manually check named examples. Manifest validation, navigation maintenance, Git publication and remote readback are administrative. No combined native telescope or attributable CPU measurement was captured for ordinary editor, reviewer conversation, Git and remote connector activity; those activities are outside the three measured process windows above. All retained new files are measured individually and in aggregate in the manifest, far below 16 MiB. No failed D371 scientific or retained-reader job required recovery. Historical D370 fixture failure, correction and original science accounts remain at their original identities. [Manifest](MANIFEST.json) [D370 recovery](../D370_EXCEPTIONAL_LABEL_NONVANISHING/RECOVERY.md) [D370 account](../D370_EXCEPTIONAL_LABEL_NONVANISHING/ACCOUNT.md)
+
+D371 charged zero scientific candidate evaluations, newly evaluated research originals, solver calls, DP/DFS replay, scientific releases and reruns. No science allocation was available or used. D370 retained exactly six sealed initial jobs, zero reruns and three closed unused reserves. [Issued limits](ISSUED_PACKET.md) [D370 acceptance](D370_ACCEPTANCE.md)

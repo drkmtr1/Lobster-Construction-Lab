@@ -1,0 +1,215 @@
+{
+  "task": "D371",
+  "policy": "LCL r11 / Director v43",
+  "intake_main": "8a26eeeaed5fef85a1f85a0456fe23aea8b8e184",
+  "separate_d370_acceptance": "0ae8ea94a30bd2e941701b7241929726816bbfd3",
+  "acceptance_readback": {
+    "head": "0ae8ea94a30bd2e941701b7241929726816bbfd3",
+    "parent": "8a26eeeaed5fef85a1f85a0456fe23aea8b8e184",
+    "blobs": {
+      "STATE.md": "8d70d55d5fbe8c49db890a5a7ae2912d1e00a909",
+      "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_ACCEPTANCE.md": "2da6b173e71a036f9c9e29663358c3c3ea137614",
+      "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_CUSTODY.json": "5a24e9030bdce979e4a991a0622faa7248edfd84"
+    }
+  },
+  "protected_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "issued_chat_item": "01a24952-b71d-7db1-870e-f4f28e354886",
+  "scope": {
+    "release": "NOT APPLICABLE — symbolic retained-only",
+    "originals_newly_evaluated": 0,
+    "selected_d370_frames": {
+      "E1": [
+        "G1:001",
+        "G1:016",
+        "G2:013"
+      ],
+      "E4": [
+        "G2:027",
+        "G1:007",
+        "G1:008"
+      ],
+      "E3": [
+        "G1:027"
+      ],
+      "M2": [
+        "G0:015"
+      ],
+      "M1": [
+        "G0:003"
+      ]
+    },
+    "selected_d370_frame_count": 9,
+    "eligible_exceptional_debits": 24,
+    "recorded_forced_receipts": 6,
+    "retained_witness_receipt_occurrences": 20,
+    "predecessor_discovery_status": "PROVISIONAL",
+    "coefficient_or_traversal_replay": 0,
+    "reruns": 0,
+    "related_task_ordinal_after_s04": 3,
+    "a4": "OPEN on the original fixed D358 residual"
+  },
+  "reviews": {
+    "mathematical": "/root/d371_math",
+    "custody_and_scope": "/root/d371_custody"
+  },
+  "prior_d370_manifest": {
+    "path": "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/MANIFEST.json",
+    "bytes": 15012,
+    "sha256": "3f1296080b1ab686d5ce7d10bc8f7854bf738486f10a316a2026085162e765ce",
+    "git_blob": "f1bf54e52408850774d108e0ba1b27378923148f"
+  },
+  "primary_source_bindings": {
+    "evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md": "642650ea2aa3bded42aeeb888ffecfaf9e3b97ff",
+    "evidence/validation/D321_SAME_ORDER_CORE_DESCENT/PROOFS.md": "60316d3baef3b2e26eafcd1e73664a975dcad883",
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/PROOFS.md": "c21fefab2c29c1ff0d343f54107385a4d92ad3d8",
+    "evidence/validation/D328_RANK_MOMENT_SELECTION/SUPPLY.md": "6d224088fb2d1b654168dfc6763ab87ce350b9b0",
+    "evidence/validation/D329_MIXED_QUOTA_RESOURCE_CYCLES/PROOFS.md": "8413b6d9e51e50474123e54916fd397f3f3c1da9",
+    "evidence/validation/D330_CROSS_SECTION_RESOURCE_TRANSPORT/PROOFS.md": "00d3fcb8714677d08458140335c70667180a67f2",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md": "62aded01ce2767cb5142267ca8174d183b90a129",
+    "evidence/validation/D336_TAIL_DEFECT_TRANSPORT/PROOFS.md": "027d37ff8e2c96909b11f4a0eab50ba676d3af99",
+    "evidence/validation/D337_CORE_FIBER_REPAIR/PROOFS.md": "f567e922502a4a454229b6912fe5a78689789019",
+    "evidence/validation/D338_DUAL_PRICED_RENEWAL/PROOFS.md": "768c6ad8949c17a101b5f927c6762b4cb9068bdb",
+    "evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/PROOFS.md": "1ef1328aded3a99f1d9e0b5801d2a6a01b8defba",
+    "evidence/validation/D341_LINEAR_MIGRATION_CODES/PROOFS.md": "a1312b67c2568826aadf9facda6a99cd1961b970",
+    "evidence/validation/D356_RAINBOW_BASIS_RENEWAL/TRAPS.md": "d6db7bb715f2d81a7b95ab8746161c51951e1e21",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md": "0d290264740dc84c649c1016a8cbe9e770479c79",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/PROOFS.md": "63c80da9ab61c2b51d120b3cf6f5e4e7a39e4fc4",
+    "evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/PROOFS.md": "ad5c9f634390536fe5d7bde8297bfc8b5cc850f5",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md": "7f1a4a1443049e12d0ec1a87fd79ddc6a5050d9e",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md": "3569b4a3de70b5e497b292fa38c88b02e5d94a71",
+    "evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/PROOFS.md": "a5cd0d04493636f99ad6d3a7b783f67b6dcab9c1",
+    "evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/PROOFS.md": "44075bdb64eeb809811bb165349a9b0b0b5f7a1f",
+    "evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/PROOFS.md": "2ee8108479cd5ede7f25037f7dbfca4664204572",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md": "cea37116ec558cbfe61aea9eba79e7fe72fe495d",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md": "400c220d034953df886cc7e6b650bc76f9d8f5a0",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/ARCHIVE_INDEX.json": "e13920f6c1167d550e2684a24ac13fcadd794c34",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/AUDIT_REVIEW.md": "6720c4fbcdc809a227fe45b2e64a4d7125f7bd3d",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/FROZEN_ROSTER.json": "261592d82707e0ae4f5dc8923a626e1ed1478309",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/MATH_REVIEW.md": "04a1c971522f97a749f38204df5f258498ccf3f7",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/OUTCOME.md": "864efbdefca456739e236b052f91e4118d44e4c6",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md": "e28ae57b424e9a1f4ef6a14dd1cd01c9b9307b9e",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md": "cb83657a9ac1a05d081029893a8a6e066c995a36",
+    "research/ALPHA_LOWER_BLOCK_LEAF_INSERTION.md": "3be9cb5241906164cea98a60d44599535a2b6277",
+    "research/ALPHA_MINIMUM_HIGH_LEAF_EXTENSION.md": "e8a748b6129ed5035077b8395e4929045baed333",
+    "research/D290_ADAPTIVE_RECURSIVE_PHASE.md": "df76b724a539d70824cd496dd9bdef973d8db844"
+  },
+  "administrative_checks": {
+    "link_occurrences_excluding_manifest": 155,
+    "reviewed_source_digests": "matched",
+    "MT_rows_unchanged": 15,
+    "state_actions": 1,
+    "research_index_and_catalogue": "matched generated navigation"
+  },
+  "artifacts": [
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/ACCOUNT.md",
+      "bytes": 2619,
+      "sha256": "28c92086d0f12bda27f02ac4b82295c81b54928f7900cfa07b25e6adb33cba3b",
+      "git_blob": "f6422790f7f156211aba4f6d050b52e0d3dabde3"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md",
+      "bytes": 2291,
+      "sha256": "17115c625930cbe794a67eb4b9a30f9583c7a106aa51068d347db2dd8a1f7a19",
+      "git_blob": "45002f2641464b63c4d63b109927b949633761a9"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CUSTODY_REVIEW.md",
+      "bytes": 2340,
+      "sha256": "c8d7be9625caa572d49ac8c689d7d2b73d49ba9e96372afd603f10b6782f6148",
+      "git_blob": "a355e2a067aea01ef87af15d5e25ada529339e25"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_ACCEPTANCE.md",
+      "bytes": 1130,
+      "sha256": "0067b76e8aeccfc3004cb484e00195f61efe45018895b1f30ba58fe88ccc6050",
+      "git_blob": "2da6b173e71a036f9c9e29663358c3c3ea137614"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_CUSTODY.json",
+      "bytes": 2651,
+      "sha256": "03f3fcde71ee0f66dcfc8b81ff707e99c9225d8bede0c9407b91ef1b2ad5302d",
+      "git_blob": "5a24e9030bdce979e4a991a0622faa7248edfd84"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/DECISION.md",
+      "bytes": 6322,
+      "sha256": "997fc92ab8ee7a16b9f8ac0264444d1f58907cc7dacd130a3be2da3958401ef2",
+      "git_blob": "2ae6ddd5047f2d1f8c8f3ca866d614cdf5978f75"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/INTAKE.md",
+      "bytes": 3905,
+      "sha256": "8b25bfa2dfc6f6a5bcde97ee7fb347ddbf0df21aac678c2a2543915547872392",
+      "git_blob": "2c71af070163727cf5270432965f59821152347d"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/ISSUED_INPUT.txt",
+      "bytes": 11210,
+      "sha256": "1ebe73268d37f3f29745a6f24ebc961f816c1b2e0c2705b463240ac423a6b3be",
+      "git_blob": "640585985b8814cc09e87520a1fd27dc4694eee6"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/ISSUED_PACKET.md",
+      "bytes": 10953,
+      "sha256": "5827fb3ac8960c5990ea94f4089e05cf854ecbbfd278d142a3b543fe9b277fcc",
+      "git_blob": "53216f18031d19fd10d628cf34e5dc3d9f7dc56d"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/MATH_REVIEW.md",
+      "bytes": 1575,
+      "sha256": "2954e1363f23257a91cba0f5a0231b291619cb45e2e0f9f435520118ae2cfcb0",
+      "git_blob": "10fc42bf0400f925bf91d11d92219ab4dc50a397"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md",
+      "bytes": 15299,
+      "sha256": "d389dfd14e53c41a28b9eee17cde9cf98e0b0c458ef9c8209397e3bfef829a98",
+      "git_blob": "69db337c01551333036b5e92ba1534057eccdb4c"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/retained371.py",
+      "bytes": 7398,
+      "sha256": "8c2bc0cc349b698a9d1819b7cda45507ef45048f2290271bdf13038ad92c5816",
+      "git_blob": "42065fc98306915e9548c4687258be503ffcc03c"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/RETAINED_SELECTION.json",
+      "bytes": 346230,
+      "sha256": "4fbbeefcad470c60492d07fae50cc4d6941780e6112b0ad4bbcd2b5f587a2468",
+      "git_blob": "d895692b9516ae62b3c5f0624e714efdf0b503d1"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SOURCES.md",
+      "bytes": 5166,
+      "sha256": "486066ddb2c10cbab8232356d4650c9f75b4b9685ca6a2a6b60285a79279df94",
+      "git_blob": "f15103f16c80248025d598e243885a84d8148be8"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md",
+      "bytes": 7813,
+      "sha256": "155a6579c30a09597343229005636ac4fe4c5172c527c788892551ef75c8711f",
+      "git_blob": "74121e8c41c4c4fa1f92e5314a3b90ec227efc90"
+    },
+    {
+      "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md",
+      "bytes": 4561,
+      "sha256": "3a9a959d40fa813d277ed67cee398c759ff8a14f0efdbf250ba79d3f4330f589",
+      "git_blob": "bffc5f193a4b50df6273de9ec9ceda6ef7435415"
+    },
+    {
+      "path": "handoffs/CODEX-20261205-d371-joint-moment-binary-spectra.md",
+      "bytes": 2224,
+      "sha256": "d75a3b48163a54c3c4cf71dcecc98519781921ecae401b8e778f3022047193de",
+      "git_blob": "a8e53c9449e36b3c8d88312943c88137903b6cd9"
+    }
+  ],
+  "artifact_count": 17,
+  "artifact_bytes": 433687
+}

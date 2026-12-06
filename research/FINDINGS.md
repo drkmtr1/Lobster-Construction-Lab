@@ -8083,3 +8083,56 @@ D370 gives exact scalar progression unions with a singleton gap, named exception
   "supersedes": []
 }
 ```
+
+
+## D371 joint-moment pinning and binary spectral factorization
+
+D371 independently reviewed exact joint moments, conditional extrema, binary row support with shared quotas, holey two-host factorization, antitone largest-first forcing and a scoped moving alpha port. A4 remains open. Nine specified D370 frames were read at their original PROVISIONAL scope. D371 is pending independent Director C01/S04. [Primary proofs](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Independent supply](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md) [Closeout](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D371-JOINT-MOMENT-BINARY-SPECTRA",
+  "title": "Joint-moment pinning and binary spectral factorization",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D371"
+  ],
+  "aliases": [
+    "joint moments",
+    "binary support",
+    "antitone forcing",
+    "spectral cycle factors",
+    "moving alpha port"
+  ],
+  "mechanism": "Couple physical side sums and host-coordinate moments, then count difference-graph component choices with exact shared quotas.",
+  "input": "Admissible named actual core frame with literal residual resources.",
+  "topology": "Conditioned exterior hosts for moment formulas, binary row support for graph factors, scoped independent antitone suppliers.",
+  "domain": "Exact reviewed conditional rules and independent suppliers only at their proved inputs.",
+  "ports": "Actual labels, distinct differences, literal host endpoints and movement port.",
+  "resources": "Named remaining quotas, actual eligible triples and exact integer pool count.",
+  "output": "Exact moment tests, literal factorization and quota extraction, antitone forcing and scoped odd-fiber supply.",
+  "exclusion": "The architecture does not independently select universal compatible geometry throughout R₀.",
+  "dependencies": [
+    "K-D370-EXCEPTIONAL-LABEL-NONVANISHING",
+    "K-D369-GAP-PARITY-FIBER-CONNECTIVITY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D371 joint-moment pinning and binary spectral factorization",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/MATH_REVIEW.md",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/DECISION.md",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CUSTODY_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

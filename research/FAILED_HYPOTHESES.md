@@ -2068,3 +2068,8 @@ All core permutations and actual one-gap choices fail total parity on the proved
 ## D370 singleton parity and screened spectral failures
 
 The odd-distance law excludes every even-distance singleton transfer on the exact all-even nonleaf parity-obstructed domain. Retained screened E1 and E4 examples illustrate different failures after necessary conditions pass, including an interior residual moment with impossible actual quota ownership and a forced residual beyond the moment bound. Other sampled frames show odd conditioned contributions canceling and a single positive conditioned host with even count. All recorded outcomes remain PROVISIONAL. [Exact mechanisms and limitations](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md)
+
+
+## D371 fixed-frame moment and factorization limits
+
+Interior second moment does not imply compatibility. The prescribed E1 G2:013 weight-9 branch fails the joint congruence on literal residual data. The E4 G2:027 forced branch fails its first moment even though the unconditioned scalar screen succeeds. Shared physical hosts prevent independent quota coefficient extraction across difference components without proved disjointness or forced local loads. Retained canonical-subset parity mismatches and exceptional-host cancellations remain PROVISIONAL counts. No universal obstruction to ordinary or odd labeling follows. [Derivations](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Nine-frame synthesis](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md)

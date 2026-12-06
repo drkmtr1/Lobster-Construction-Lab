@@ -2065,3 +2065,8 @@ A4.2/A4.3 remain open on the original D358 residual. A general proof must jointl
 ## D370 independent exceptional-label compatibility
 
 A4.2/A4.3 on the original D358 residual still need independent core/gap geometry with distinct actual core differences and odd full physical allocations. A fixed-frame sufficient selection would force an actual compatible exceptional host and independently supply an odd residual, or control parity across actual branches. Finite successes, correct scalar parity, support matching, host capacity and square moments do not supply these jointly across arbitrary structures. Preserve all alternate route duties. [Single decision](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/DECISION.md) [Synthesis and precise gap](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md)
+
+
+## D371 independent geometry and full quota compatibility
+
+For A4 on the original fixed D358 residual, independently choose an admissible actual core and jointly compatible odd allocation. A binary route must first produce literal forced receipts and balanced components with an odd count at the shared quota vector. A nonbinary coefficient or an exact independent ordinary bypass remains available. The existing antitone and moving-port supply covers only its proved domains. [Single decision](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/DECISION.md) [Exact supply and remaining selection](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md)

@@ -1,0 +1,11 @@
+# D371 terminal handoff — joint moments and binary spectral factorization
+
+D371 completed symbolic Development and review on the exact nine D370 records. The separate D370 acceptance was verified live at `0ae8ea94a30bd2e941701b7241929726816bbfd3` before Development. D370's six Discovery outcomes and earlier D366/D368 outcomes remain PROVISIONAL. [Intake and readback](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/INTAKE.md) [D370 acceptance](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_ACCEPTANCE.md)
+
+D371 proves exact joint moments and slot pinning, conditional extremal characterization, exact binary factorization with shared actual quotas, and the holey two-host path and reflection formulas. It gives a largest-first forcing certificate for antitone completion and a scoped independent moving endpoint that preserves alpha and antitone unique odd fibers. The D358 and D360 ordinary-supply overlap is explicit. [Primary proofs](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Independent supply](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md) [Nine-frame synthesis](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md)
+
+Separate mathematical and custody/scope reviews passed. Zero science or replay. The native reader limits and coverage of measurements are in the account. [Math review](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/MATH_REVIEW.md) [Custody review](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CUSTODY_REVIEW.md) [Account](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/ACCOUNT.md) [Manifest](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/MANIFEST.json)
+
+A4 remains open on its original D358 residual. The missing relation is independent admissible geometry jointly compatible with a literal odd allocation. The worksheet records downstream dependencies and a future bounded discriminator for the Director to consider. D369–D371 now require full S04. [Decision](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/DECISION.md) [Closeout](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md)
+
+**STOP for independent Director C01/S04 review of D371.**
