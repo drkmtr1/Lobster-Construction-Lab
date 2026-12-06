@@ -1,0 +1,79 @@
+{
+  "navigation": {
+    "administrative_tests": 28,
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 76.546875,
+      "memory_limit": 1073741824,
+      "peak_commit": 53395456,
+      "read": 42729728,
+      "wall": 196573.6902276,
+      "write": 2775779
+    },
+    "logical_input": 38653287,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 794204,
+        "sha256": "f3d896a78b7008cae43bf3d9fbd3a2f7178a45cf546266623f0df012938b3343"
+      },
+      "research/INDEX.json": {
+        "bytes": 1486191,
+        "sha256": "14f4854b2ff5a79084380db1e7b75abe6b762f0d5e76f23e8fdccb22a1838d82"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.296875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10461184,
+      "read": 1213670,
+      "wall": 196495.0381706,
+      "write": 0
+    },
+    "status": "validated",
+    "test_output": "............................\n----------------------------------------------------------------------\nRan 28 tests in 4.347s\n\nOK\n"
+  },
+  "edits": {
+    "before": {
+      "read": 863920,
+      "write": 0,
+      "cpu": 0.1875,
+      "wall": 196355.9906104,
+      "peak_commit": 9576448,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 1878379,
+      "write": 1002044,
+      "cpu": 0.203125,
+      "wall": 196356.0300591,
+      "peak_commit": 16031744,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "independent": {
+    "status": "PASS",
+    "meter": {
+      "read_delta": 1073510,
+      "stdout_bytes": 63565,
+      "cpu_delta": 0,
+      "wall_delta": 0.0116695,
+      "peak_commit": 14741504,
+      "elapsed": 0.4905598
+    },
+    "scope": "Exact final roadmap, code, fixture and custody inputs, including completed/accepted/action/objective and locator consistency. Authoritative STATE alone."
+  },
+  "affected_hashes": [
+    "d7450c5c6d4062d86b7d917cbb0a7d6ce93d4a0ab931f7c13cf4a1cb74f999b9 lcl\\research_context.py",
+    "7aa339176d8ac8731712479666b76bc091a806aba74be1b9d0457f8c91320869 lcl\\__main__.py",
+    "154b1772a5577864a52833832273c311c9a811813b6335bb78b6ff00b9e53e87 tests\\test_research_context.py",
+    "7fa8c25279f0d0c348f7851ad9655b9efae4c960646aa3a508cce468fea33e0f tests\\test_knowledge.py",
+    "1c1044b407e173a627c97ef997b1fdf1af727bffba8c01d47c3cc22294ce4fa8 docs\\KNOWLEDGE_PROTOCOL.md",
+    "256dc2cbcab2198e036888c45880c4adb9eb0907d729f032ed3f84349818240f research\\MASTER_THEOREM_ROADMAP.md",
+    "28cf6c6668518812586fef5bf53b3c22b661ee3015e791d7470f91e31c679717 STATE.md",
+    "c301c9010e2db65b2221385933d5d8455d351936c7589e56b7edddd5ebcbdd0f evidence\\validation\\D387_STRUCTURAL_EXCEPTION_BUDGETS\\NAVIGATION_CORRECTION.md"
+  ],
+  "initial_control_failure": "27/28 passed. Existing old fixture lacked the state/roadmap inputs now checked. Fixture supplied and both checks plus all 28 passed. No scientific execution."
+}

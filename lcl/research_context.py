@@ -63,6 +63,75 @@ def identity(text):
     raw = text.encode("utf-8")
     return {"sha256_lf": sha256(raw).hexdigest(), "utf8_lf_bytes": len(raw)}
 
+ROADMAP = "research/MASTER_THEOREM_ROADMAP.md"
+CHECKPOINT_FIELDS = ("Latest completed", "Latest Director acceptance")
+
+
+def check_roadmap_checkpoint(project):
+    """Compare roadmap navigation to explicit STATE references, without adjudicating them."""
+    state = read_text(project / "STATE.md")
+    roadmap = read_text(project / ROADMAP)
+    opening, boundary, _ = roadmap.partition("\n## A. Universal objective\n")
+    if not boundary or "## Current navigation\n" not in opening:
+        raise ValueError("roadmap checkpoint: missing current navigation block")
+
+    def field(body, name):
+        rows = re.findall(rf"^- \*\*{re.escape(name)}:\*\* (.+)$", body, re.MULTILINE)
+        if len(rows) != 1:
+            raise ValueError(f"roadmap checkpoint: expected one {name} line")
+        return rows[0]
+
+    def target(path, literal):
+        url = urlsplit(literal)
+        if url.scheme or url.netloc or url.query or not url.path:
+            raise ValueError(f"roadmap checkpoint: expected local locator: {literal}")
+        resolved = (project / PurePosixPath(path).parent / unquote(url.path)).resolve()
+        if not resolved.is_relative_to(project.resolve()) or not resolved.is_file():
+            raise ValueError(f"roadmap checkpoint: unresolved locator: {literal}")
+        if url.fragment:
+            anchor = unquote(url.fragment)
+            body = read_text(resolved)
+            headings = (match[1].lower() for line in body.splitlines()
+                        if (match := HEADING.fullmatch(line)))
+            slugs = (re.sub(r"[^\w -]", "", heading).replace(" ", "-") for heading in headings)
+            if anchor not in slugs and f'id="{anchor}"' not in body:
+                raise ValueError(f"roadmap checkpoint: unresolved fragment: {literal}")
+        return resolved, unquote(url.fragment)
+
+    for name in CHECKPOINT_FIELDS:
+        expected = field(state, name)
+        recorded = field(opening, name)
+        left = LINK.findall(expected)
+        right = LINK.findall(recorded)
+        if (expected.split(" [", 1)[0] != recorded.split(" [", 1)[0] or len(left) != 1 or len(right) != 1
+                or target("STATE.md", left[0]) != target(ROADMAP, right[0])):
+            raise ValueError(f"roadmap checkpoint: {name} disagrees with STATE")
+        investigation = re.match(r"D\d+\b", expected)
+        record, _ = target("STATE.md", left[0])
+        if investigation is None:
+            raise ValueError(f"roadmap checkpoint: missing investigation for {name}")
+        record_name = ("CLOSEOUT.md" if name == "Latest completed"
+                       else f"{investigation[0]}_ACCEPTANCE.md")
+        if record.name != record_name or not re.search(
+                rf"\b{investigation[0]}\b", read_text(record).split("\n", 1)[0]):
+            raise ValueError(f"roadmap checkpoint: wrong {name} record")
+
+    action_links = LINK.findall(field(opening, "Current action"))
+    if len(action_links) != 1 or target(ROADMAP, action_links[0]) != (
+            (project / "STATE.md").resolve(), "one-next-action"):
+        raise ValueError("roadmap checkpoint: current action must link to STATE's one next action")
+    objective_row = field(opening, "Primary objective")
+    source_row = field(state, "Primary milestone closure objective")
+    if re.findall(r"\bA\d+\b", objective_row.split(" [", 1)[0]) != re.findall(
+            r"\bA\d+\b", source_row.split(" [", 1)[0]):
+        raise ValueError("roadmap checkpoint: primary objective disagrees with STATE")
+    objective = LINK.findall(objective_row)
+    source = LINK.findall(source_row)
+    if not objective or not source or target(ROADMAP, objective[0]) != target("STATE.md", source[0]):
+        raise ValueError("roadmap checkpoint: primary objective locator disagrees with STATE")
+    for literal in objective[1:]:
+        target(ROADMAP, literal)
+
 
 def corpus(project):
     files = [*LEDGERS, *GUIDES, *STATE_ARCHIVES]

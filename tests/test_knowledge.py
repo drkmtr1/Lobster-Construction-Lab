@@ -144,6 +144,20 @@ class KnowledgeTests(unittest.TestCase):
     def test_deterministic_generation_and_index_check(self):
         first, second = self.root / "one.json", self.root / "two.json"
         self.register(self.record())
+        self.put("evidence/D250/CLOSEOUT.md", "# D250 closeout\n")
+        self.put("evidence/D250/D250_ACCEPTANCE.md", "# Director acceptance of D250\n")
+        checkpoint = (
+            "- **Latest completed:** D250. [Closeout](evidence/D250/CLOSEOUT.md)\n"
+            "- **Latest Director acceptance:** D250. [Acceptance](evidence/D250/D250_ACCEPTANCE.md)\n"
+        )
+        self.put("STATE.md", checkpoint
+                 + "- **Primary milestone closure objective:** A4. [Map](research/DECISIONS.md)\n"
+                 + "\n## One next action\n\nSTOP.\n")
+        self.put("research/MASTER_THEOREM_ROADMAP.md", "## Current navigation\n\n"
+                 + checkpoint.replace("(evidence/", "(../evidence/")
+                 + "- **Primary objective:** A4. [Map](DECISIONS.md)\n"
+                 + "- **Current action:** [STATE](../STATE.md#one-next-action)\n"
+                 + "\n## A. Universal objective\n")
         self.assertEqual(self.call("research-catalog", "--out", str(first))[0], 0)
         self.assertEqual(self.call("research-catalog", "--out", str(second))[0], 0)
         self.assertEqual(first.read_bytes(), second.read_bytes())

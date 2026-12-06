@@ -47,6 +47,38 @@ class ResearchContextTests(unittest.TestCase):
     def make_index(self):
         return self.put(INDEX, index_document(self.root))
 
+    def test_roadmap_checkpoint_matches_explicit_state_and_resolves_locators(self):
+        self.put("evidence/D250/CLOSEOUT.md", "# D250 closeout\n")
+        self.put("evidence/D251/D249_ACCEPTANCE.md", "# Separate Director acceptance of D249\n")
+        self.put("evidence/D249/DECISION.md", "# D249 closure map\n")
+        state_rows = (
+            "- **Latest completed:** D250. [Closeout](evidence/D250/CLOSEOUT.md)\n"
+            "- **Latest Director acceptance:** D249 at `abc`. [Acceptance](evidence/D251/D249_ACCEPTANCE.md)\n"
+        )
+        self.put("STATE.md", state_rows
+                 + "- **Primary milestone closure objective:** A4. [Map](evidence/D249/DECISION.md)\n"
+                 + "\n## One next action\n\nSTOP.\n")
+        roadmap = ("# Roadmap\n\n## Current navigation\n\n"
+                   + state_rows.replace("(evidence/", "(../evidence/")
+                   + "- **Primary objective:** A4. [Map](../evidence/D249/DECISION.md)\n"
+                   + "- **Current action:** [STATE](../STATE.md#one-next-action)\n"
+                   + "\n## A. Universal objective\n")
+        self.put(research_context.ROADMAP, roadmap)
+        self.make_index()
+        self.assertEqual(self.call("research-index", "--check")[0], 0)
+        for old, new, reason in (
+            ("D250. [Closeout]", "D248. [Closeout]", "Latest completed disagrees"),
+            ("D249 at `abc`", "D250 at `abc`", "Latest Director acceptance disagrees"),
+            ("Primary objective:** A4", "Primary objective:** A5", "primary objective disagrees"),
+            ("#one-next-action", "#absent-action", "unresolved fragment"),
+            ("DECISION.md", "ABSENT.md", "unresolved locator"),
+        ):
+            with self.subTest(reason=reason):
+                self.put(research_context.ROADMAP, roadmap.replace(old, new))
+                self.make_index()
+                with self.assertRaisesRegex(ValueError, reason):
+                    research_context.check_roadmap_checkpoint(self.root)
+
     def call(self, *args):
         output = StringIO()
         with patch.object(cli, "PROJECT", self.root), redirect_stdout(output):

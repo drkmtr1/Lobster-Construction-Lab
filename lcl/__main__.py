@@ -190,12 +190,14 @@ def main(argv=None):
             emit_context(lookup(PROJECT, args.query, direct=args.source), args.out)
             return 0
         if args.command == "research-index":
-            from .research_context import INDEX, index_document, read_text
+            from .research_context import INDEX, check_roadmap_checkpoint, index_document, read_text
+            if args.check:
+                check_roadmap_checkpoint(PROJECT)
             document = index_document(PROJECT)
             if args.check:
                 if read_text(PROJECT / INDEX) != document:
                     raise ValueError("research index stale or inconsistent; regenerate from sources")
-                emit_context("Research index matches its sources.\n")
+                emit_context("Research index matches its sources and the roadmap checkpoint agrees with STATE.\n")
             else:
                 emit_context(document, args.out)
             return 0
