@@ -1,0 +1,15 @@
+# D390 independent mathematical review
+
+**PASS at exact symbolic scope.** Reviewer `/root/d375_math` independently derived the Director candidates and checked the integrator's written proof, guards and retained A/B/E operands. Review distinguished the original actual graph, specified cut and marked source from general independent supply. The fixed arithmetic used exact compact pinned roster/audit records without a checker or historical archive read.
+
+| Bound document | Bytes | SHA-256 |
+|---|---:|---|
+| PROOFS.md | 11,396 | `4ae64a3ef741db7ae2788d0eaea510a12a2127791bffbc4fdaf5789d7cff1244` |
+| SELECTOR.md | 10,210 | `2e1b1ff1e82c1fc1b2ebcc592323a74559ad3697c738cb88086a46f63a512632` |
+| SYNTHESIS.md | 7,391 | `03e3012492f216841dc910b438496e8c2d460a3e2d4336956e083db0c0d3945a` |
+
+The proposed subdivided-star bound, closure of the true banks under renewal, opposite-host parity criterion and absent-weight identities hold at their stated scopes. Facing-zero peeling needs the actual boundary weight. The reviewer independently checked the adverse A leaf whose crossing weight is 3 while the least high weight is 2. The review covered empty banks and endpoints, the singleton, exact residue chains, the two gap assignments and same-bank hosts sharing actual quotas. The A fixed target has both original inventories and the literal extended spine, while B and E preserve their physical nonprefix low edge after the stated actual transfers.
+
+**Role and findings disposition.** The reviewer independently proposed the sharpened pinned arm-count bound, the Euler construction for multiple actual terminal-arm hosts, and the positive-t direct-prefix restriction. The integrator separately rederived and verified those contributions. Specifically, the exact fixed-count moment deficit and its maximum over low-budget arm counts were checked algebraically, including the high-budget interval endpoints. For the Euler rule, the integrator checked the sign of both phase moves, the exact correspondence between unused named arm edges and gap assignments, the sufficiency of the trail criterion, empty and disconnected cases, and withholding the last actual pair. For the direct-prefix restriction, the integrator independently checked the weight-1 guard and the duplicate-2 alternatives. The reviewer then verified transcription and final identities of those contributions without claiming independent review of the reviewer's own derivations.
+
+The review examined 28,997 final document bytes and 479,677 bytes across the two compact pinned predecessor files. There was no local review process, raw archive traversal, mathematical implementation, scientific candidate evaluation or checker/solver execution. No unresolved proof defect remains within the stated conclusions. Universal compatible smaller-source selection, alternative choices beyond the fixed-kernel theorem, acceptance of D390 and all numerical promotions are outside this disposition. [Source identities](SOURCES.json) · [Single worksheet](DECISION.md)

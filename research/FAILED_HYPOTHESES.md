@@ -2152,3 +2152,7 @@ The A-template projected path J(q,1,{3},{2}) is impossible at its prescribed roo
 ## D389 one-leaf selection restrictions
 
 One-bank prefix restoration forces every removed leaf to have the same actual facing-zero parent. A passing two-bank quota moment does not suffice to supply every prefix difference. Global clean-cut readiness permits nonpendant low edges and allocations outside the independent K0 sweep. D355's arbitrary-source obstruction remains exact on its stated target. Keep symbolic limitations distinct from the finite PROVISIONAL search outcomes. [Proofs](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SYNTHESIS.md)
+
+## D390 readiness budget and inverse limits
+
+No fixed low-edge budget supplies clean-cut one-name readiness at the prescribed center of every subdivided star. The stars are independently graceful, with no inference about a different actual deletion. A facing-zero leaf also needs the exact boundary weight to peel at the inherited cut. The terminal-arm selector can fail for an independently supplied kernel when its actual reserve graph is disconnected or has incompatible phase parity. Positive-t residue renewal does not admit the single-host direct-prefix batch. Each restriction has its exact architecture scope. [Proofs](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/PROOFS.md) · [Selector](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/SELECTOR.md)

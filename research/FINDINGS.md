@@ -8931,3 +8931,52 @@ The exact global clean-cut and attachment-pin theorem reduces one-leaf reconstru
   "supersedes": []
 }
 ```
+
+## D390 global readiness transport and adaptive simultaneous restoration
+
+**Status:** independently reviewed symbolic Development pending Director C01/S04. Zero scientific execution.
+
+D390 proves structure-dependent readiness budgets, exact named leaf renewal and inverse, and coincident-gap residue-chain compatibility. An independently supplied marked kernel with real terminal arm reserves admits exact multihost selection by a named trail. A7 remains open on original fixed D358 R₀. [Proofs](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/PROOFS.md) · [Selector](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/SELECTOR.md) · [Synthesis](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D390-GLOBAL-READINESS-TRANSPORT",
+  "title": "Global readiness transfer and terminal-arm residue renewal",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D390"
+  ],
+  "aliases": [
+    "ready host renewal",
+    "coincident gaps",
+    "even low-prefix",
+    "terminal-arm Euler selector"
+  ],
+  "mechanism": "Use exact bank offsets and residue chains to restore named leaves and interpret renewable terminal-arm choices as traversals of real quota edges on the integer line.",
+  "input": "Actual named smaller source with a qualifying clean or residue-chain cut and actual attached names. Multihost supply starts from an independently supplied qualifying kernel.",
+  "topology": "Clean-cut single leaf and two-name restoration; terminal arms at actual kernel vertices in the stated independent selection domain.",
+  "domain": "Symbolic scope independently reviewed, pending Director acceptance. Historical Discovery remains PROVISIONAL.",
+  "ports": "Actual bank-facing host offsets with whole-source alphabet and incidence ownership.",
+  "resources": "Both exact bank inventories, full original difference spectrum and real terminal/direct quota names.",
+  "output": "Guarded forward and inverse readiness, exact same-cut two-name lift and independently selected last terminal arm on qualifying kernels.",
+  "exclusion": "No universal source availability, certified exhaustion, fixed-budget readiness at every prescribed host or numerical promotion.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/PROOFS.md",
+    "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D390 global readiness transport and adaptive simultaneous restoration",
+    "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/MATH_REVIEW.md",
+    "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/DECISION.md",
+    "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

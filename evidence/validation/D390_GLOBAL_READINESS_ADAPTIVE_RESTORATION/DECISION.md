@@ -37,3 +37,9 @@ Smaller-tree ordinary gracefulness does not assert a compatible marked source. A
 H01 selects one symbolic Development stage and independent challenge using the informative retained D389 contrasts. There is no scientific release. Expected effects are sharp restrictions on fixed readiness budgets, exact named transfer and restoration criteria, and independently supplied structural cases or precise limits. [D389 synthesis](../D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SYNTHESIS.md)
 
 **S07 bridge** Select structural attachment compatibility and adaptive simultaneous restoration while preserving real original resources. **Gap** Prove adaptive selection throughout fixed original R₀ under smaller-tree existence. **Exit** Reviewed symbolic work, exact remaining dependencies and STOP at Director C01/S04.
+
+## Actual reviewed effect
+
+The reviewed results give a topology-derived obstruction to fixed small one-name readiness budgets at prescribed centers, exact named ready-host transport and inverse, and exact same-cut simultaneous two-name conditions. The fixed A operand realizes two distinct hosts without either one-name pin at that cut. The B and E controls preserve actual nonprefix geometry under transport. A marked residue kernel and actual terminal-arm reserves give an independent host/deletion selector by a trail with exact connectivity and parity criteria. This supplies MT-03/04/07 on the proven guarded domain. The broader joint implication throughout original R₀ remains missing. A4 and alternate routes remain exact and open at their recorded scopes. No accepted ordinary union or milestone is enlarged at executor closeout.
+
+Zero scientific actions were released. All earlier computational outcomes retain PROVISIONAL status. D390 ends at its selected symbolic exit. **STOP for independent Director C01/S04 review.** [Proofs](PROOFS.md) · [Selector](SELECTOR.md) · [Synthesis](SYNTHESIS.md) · [Independent review](MATH_REVIEW.md)

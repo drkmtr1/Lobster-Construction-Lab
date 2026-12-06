@@ -1,0 +1,165 @@
+{
+  "task": "D390",
+  "scientific": {
+    "candidate_cases": 0,
+    "candidate_states": 0,
+    "solver_calls": 0,
+    "checker_executions": 0,
+    "archive_traversals": 0,
+    "scientific_jobs": 0,
+    "scientific_cpu_seconds": 0,
+    "scientific_reruns": 0,
+    "numerical_promotions": 0
+  },
+  "intake": {
+    "method": "Direct live GitHub Connector pinned raw text, verified ref and object identities, matched sole local canonical worktree",
+    "sources": 48,
+    "tree_metadata_git_tool_wall_s": 0.3284291,
+    "connector_retry": "One read batch encountered a disconnect; affected live texts subsequently retrieved and reconciled before acceptance.",
+    "transport_telemetry": "GitHub connector did not expose remote service or full transport process/byte data."
+  },
+  "acceptance": {
+    "separate": {
+      "head": "c53230ef566070843957ef85027900c0c0d0182d",
+      "parent": "86a226c27f5321494a89bea5e737a5f47c4e16f0",
+      "live_ref": "refs/heads/main",
+      "reader": "GitHub Connector live ref, pinned raw files and Git object trees",
+      "scope": {
+        ".gitattributes": "a0237f49eab7edd47e7254b75adaafb88c95c656",
+        "STATE.md": "acad790969670dc94f5f333217316f6f03c616e0",
+        "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/D389_ACCEPTANCE.md": "8d8228f486b4aae40388d8d722b55059a14eab86",
+        "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/D389_CUSTODY.json": "fcec2d044261a6d173776336f8ae8c12cf95f383",
+        "evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/DECISION.md": "d95e93574a1ea55ede15fa401dc246d6e1df603b",
+        "research/CAPABILITY_CATALOG.json": "0e83d35c7fc94ee98b8e7b33a3c88276d61d0e16",
+        "research/FINDINGS.md": "9df6f40678be5f9754cddb2756e58dd81104a8bb",
+        "research/INDEX.json": "ef136f88245b445d56d6a6fbc453c6099878da05",
+        "research/MASTER_THEOREM_ROADMAP.md": "8dd2920494c4e0e36741b63fd64836d1f1890690"
+      },
+      "prior_D389_tree": "96352785d9c187055fd81c99e4bf91b1647a068e",
+      "prior_D388_tree": "2a3800960b6e47b73b96172a5076ddf3b0679e1a",
+      "D388_acceptance": "b1701cf519891b03d0ffc06c0ff23fc6d6128223",
+      "protected_tree": "c4e476d7ef0cc6792fcf20d3332eb555a67b1dee",
+      "gate": "D389_ACCEPTANCE_LIVE_VERIFIED_BEFORE_D390_DEVELOPMENT"
+    },
+    "navigation": {
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 25.421875,
+        "memory_limit": 1073741824,
+        "peak_commit": 48267264,
+        "read": 40989928,
+        "wall": 205206.0580403,
+        "write": 2301263
+      },
+      "logical_input": 38404165,
+      "outputs": {
+        "research/CAPABILITY_CATALOG.json": {
+          "bytes": 808742,
+          "sha256": "e7665e75c77c582d8ff8c607e7c75a0d247f24a63ff747067af695b85e9f5390"
+        },
+        "research/INDEX.json": {
+          "bytes": 1492521,
+          "sha256": "1b67a9b79dc06816dc7639ab034f336acaa9af7cc13409a213a530da171519a1"
+        }
+      },
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.078125,
+        "memory_limit": 1073741824,
+        "peak_commit": 10379264,
+        "read": 1213268,
+        "wall": 205180.5922747,
+        "write": 0
+      },
+      "status": "validated"
+    },
+    "git_orchestration_parent_only": {
+      "cpu": 0.09375,
+      "wall": 5.331089099985547,
+      "read": 2609729,
+      "write": 805
+    }
+  },
+  "support_correction": {
+    "failed": "Windows single-process Native cap prevented child creation for combined source metadata plus hashing (WinError 1816). No source data or files were modified by that command.",
+    "resolution": "Read Git tree metadata as a separate standalone read-only Git call, then verified review file hashes in one Native-contained process. No tree expansion or science."
+  },
+  "proof_binding": {
+    "checked": {
+      "PROOFS.md": {
+        "bytes": 11396,
+        "sha256": "4ae64a3ef741db7ae2788d0eaea510a12a2127791bffbc4fdaf5789d7cff1244"
+      },
+      "SELECTOR.md": {
+        "bytes": 10210,
+        "sha256": "2e1b1ff1e82c1fc1b2ebcc592323a74559ad3697c738cb88086a46f63a512632"
+      },
+      "SYNTHESIS.md": {
+        "bytes": 7391,
+        "sha256": "03e3012492f216841dc910b438496e8c2d460a3e2d4336956e083db0c0d3945a"
+      },
+      "DECISION.md": {
+        "bytes": 5307,
+        "sha256": "eeb50bd19fa3d9dec4bd111ce2a5e1e0897eab90e8dbb442c8ad1257e381a5cf"
+      }
+    },
+    "start": {
+      "read": 866255,
+      "write": 0,
+      "cpu": 0.0625,
+      "wall": 205639.9358321,
+      "peak_commit": 9777152,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 900559,
+      "write": 0,
+      "cpu": 0.0625,
+      "wall": 205639.9561773,
+      "peak_commit": 9777152,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "independent_math_review": {
+    "final_documents_logical_bytes": 28997,
+    "compact_pinned_logical_bytes": 479677,
+    "native_process": false,
+    "checker": false,
+    "archive_traversal": false
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 26.203125,
+      "memory_limit": 1073741824,
+      "peak_commit": 48742400,
+      "read": 41112282,
+      "wall": 205803.769884,
+      "write": 2307504
+    },
+    "logical_input": 38526519,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 813109,
+        "sha256": "203a4955fcffc4918fc2aa4697c297f4e9fad4f04e04fc1182830865aaaef5ba"
+      },
+      "research/INDEX.json": {
+        "bytes": 1494395,
+        "sha256": "604b0fdf204d22a8d80e310538d2410ed4aa1ebaccb2bd771d98df41fef2bd4c"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10391552,
+      "read": 1213268,
+      "wall": 205777.3233641,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "measurement_scope": "Sample intervals retain native process boundaries and standalone Git tool wall. Editor reasoning and unexposed Git child/transport aggregates are not reconstructed. Terminal Git publication and final custody measurements reported after manifest."
+}
