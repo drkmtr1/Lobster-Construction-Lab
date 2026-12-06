@@ -1,0 +1,7 @@
+# Separate Director acceptance of D371
+
+The Research Director accepts D371 at exact symbolic scope at its reviewed terminal checkpoint `84de5460f2850a8957ba773775dc0ccc6ef0e892`. The accepted results are joint first and second moments, congruence and actual slot pinning; conditional moment extrema and uniqueness; binary multigraph factorization with shared host quotas; hole-preserving two-host allocation formulas; largest-first antitone forcing and scoped moving alpha endpoint supply. [Proofs](../D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Supply](../D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md)
+
+The Director accepts the reviewed nine-frame synthesis and custody at their actual scopes. The predecessor manifest binds 17 artifacts and 433,687 bytes, the original limits, independent reviews, terminal STOP, and zero scientific executions or reruns. No strict ordinary supplier expansion was established. All D370 and earlier Discovery outcomes retain PROVISIONAL status. [Synthesis](../D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md) [Closeout](../D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md) [Verified custody](D371_CUSTODY.json)
+
+The forwarded D372 contract retains A4 coupled to MT-03/04/11 on the original D358 residual after full D369–D371 S04. D372 alone is authorized, with Development conditional on verified live readback of this record and Discovery subject to the original packet's executed admission. [Anchored decision](../D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)

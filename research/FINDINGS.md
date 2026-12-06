@@ -8087,7 +8087,7 @@ D370 gives exact scalar progression unions with a singleton gap, named exception
 
 ## D371 joint-moment pinning and binary spectral factorization
 
-D371 independently reviewed exact joint moments, conditional extrema, binary row support with shared quotas, holey two-host factorization, antitone largest-first forcing and a scoped moving alpha port. A4 remains open. Nine specified D370 frames were read at their original PROVISIONAL scope. D371 is pending independent Director C01/S04. [Primary proofs](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Independent supply](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md) [Closeout](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md)
+D371 independently reviewed exact joint moments, conditional extrema, binary row support with shared quotas, holey two-host factorization, antitone largest-first forcing and a scoped moving alpha port. A4 remains open. Nine specified D370 frames were read at their original PROVISIONAL scope. D371 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_ACCEPTANCE.md). [Primary proofs](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Independent supply](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md) [Closeout](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8095,7 +8095,7 @@ D371 independently reviewed exact joint moments, conditional extrema, binary row
   "id": "K-D371-JOINT-MOMENT-BINARY-SPECTRA",
   "title": "Joint-moment pinning and binary spectral factorization",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D371"
   ],
