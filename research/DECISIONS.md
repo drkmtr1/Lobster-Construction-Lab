@@ -2255,3 +2255,8 @@ D364's exact symbolic results were separately Director-accepted and read back be
 ## D365 separate acceptance and D366 completed hybrid comparison
 
 The Director completed the full D363–D365 S04 at the D366 selection under original A4. D365 was separately accepted and read back before Development. D366's one initial matched comparison is complete at PROVISIONAL scope. All eight originals sealed, no invalidations or reserve releases, and three unused reserves close. Preserve scope and the observed M4 and U4 mechanisms for C01 and mathematical synthesis. C02 KEEP revision 11/v43. No automatic successor, promotion or numerical expansion. [Separate acceptance](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/D365_ACCEPTANCE.md) [Decision](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/DECISION.md) [Terminal closeout](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/CLOSEOUT.md)
+
+
+## D366 separate acceptance and D367 symbolic synthesis exit
+
+D366 was separately Director-accepted and read back before D367 Development. D367 completed symbolic synthesis and structural supply investigation under revision 11/v43, with zero scientific execution and no promotion. A4 remains on the exact D358 residual. D366–D367 are two related tasks since the previous full D363–D365 S04. The sole next action is independent Director C01/S04 review of D367. [Separate acceptance](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_ACCEPTANCE.md) [Single decision](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/DECISION.md) [Terminal closeout](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md)

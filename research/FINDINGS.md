@@ -7872,3 +7872,56 @@ D366 gives exact separated degree extrema and residue, exact summed disjoint adj
   "supersedes": []
 }
 ```
+
+
+## D367 balance reservoirs and separable carrier transport
+
+D367 supplies universal parity-correct near-balance and exact balance under explicit actual reserve capacity and parity conditions. Signed tents decompose on separated support; a fixed balanced caterpillar family shows that a descending packet of disjoint physical swaps can have no nonincreasing component order. The derived M4 prefix connects the same named endpoints as the retained two-cycle prefix. Symbolic review is complete and separate Director disposition is pending. All D366 computational results remain PROVISIONAL. [Proofs](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md) [Supply](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md) [Closeout](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D367-BALANCE-RESERVOIRS-CARRIER-TRANSPORT",
+  "title": "Parity-correct near-balance, actual balance reservoirs and separable carrier transport",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D367"
+  ],
+  "aliases": [
+    "parity-correct near-balance",
+    "consecutive reservoir",
+    "marked degree parity",
+    "signed Monge tent",
+    "overlap obstruction"
+  ],
+  "mechanism": "Independently bracket the original total by degree sorting, correct parity on actual adjacent ranks, or insert literal reserve slots into a retained scaffold. Track physical swaps through the second-integrated discrepancy.",
+  "input": "An actual tree and actual reserve slots for the scoped exact-total suppliers. A supplied literal labeling and disjoint physical leaf positions for composition.",
+  "topology": "Any finite tree for parity-correct near-balance. The splice and distributed reserve hypotheses apply to the same actual retained scaffold.",
+  "domain": "Reviewed symbolic results pending separate Director disposition. D366 observations remain provisional.",
+  "ports": "Disjoint named pendant positions and fixed actual hosts, with real labels used once.",
+  "resources": "Original label alphabet, total, discrepancy and actual capacities.",
+  "output": "Parity-correct near-balance, exact-total constructions on explicit reserve domains and exact physical composition rules.",
+  "exclusion": "Separated numerical support does not establish carrier availability. A balanced descending overlap packet can have no nonincreasing component ordering. Universal compatible initialization and renewal remain open.",
+  "dependencies": [
+    "K-D365-TRIAD-BALANCED-ENTRY",
+    "K-D366-BALANCED-ENTRY-COORDINATED-REPAIR"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md",
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md",
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D367 balance reservoirs and separable carrier transport",
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/MATH_REVIEW.md",
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/DECISION.md",
+    "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/RETAINED_SELECTION.json"
+  ],
+  "supersedes": []
+}
+```

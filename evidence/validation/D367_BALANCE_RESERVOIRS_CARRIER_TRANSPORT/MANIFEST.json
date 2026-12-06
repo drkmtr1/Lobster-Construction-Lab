@@ -1,0 +1,151 @@
+{
+  "task": "D367",
+  "policy": "LCL revision 11 / Director v43",
+  "intake_main": "7e473df9953da85ef317e4b2314e1923d3401785",
+  "separate_d366_acceptance": "36dd51aad111272abce8db50ea15d230f1ff69cc",
+  "acceptance_readback": {
+    "head": "36dd51aad111272abce8db50ea15d230f1ff69cc",
+    "parent": "7e473df9953da85ef317e4b2314e1923d3401785",
+    "blobs": {
+      "STATE.md": "ae19bb8cda962d18b4ecfc854eaaf230c6f4c415",
+      "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_ACCEPTANCE.md": "7180bfaf807836131595d0104f5b206bbd633171",
+      "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_CUSTODY.json": "79d136073eee5ceccfbd191ce73daddbc4063d69"
+    }
+  },
+  "protected_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "scope": {
+    "scientific_workers": 0,
+    "scientific_attempts": 0,
+    "scientific_releases": 0,
+    "scientific_reruns": 0,
+    "d366_provisional_computational_outcomes": 8,
+    "predecessor_reserves_closed_unused": 3,
+    "retained_logical_input_bytes": 8084640,
+    "retained_generated_output_bytes": 114593,
+    "review": "independently reviewed symbolic synthesis; pending Director C01/S04"
+  },
+  "independent_reviewers": {
+    "math": "/root/d367_structural_review",
+    "custody": "/root/d367_custody"
+  },
+  "predecessor_d366_manifest": {
+    "path": "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/MANIFEST.json",
+    "bytes": 16676,
+    "sha256": "bb4b932bc61fd583ae62b7429a70389340c4bc17b2e3720e5768d236a8699159",
+    "git_blob": "4dffbb8cf807c56b2d6f077678c8f0f6645de536"
+  },
+  "artifacts": [
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/ACCOUNT.md",
+      "bytes": 2136,
+      "sha256": "6c17a49ea208cdb496977f13f4362016efa69fd7e91e44359ea9b01497f28e97",
+      "git_blob": "8f1dd3d200abfa934448943a5b6ecf583d0061eb"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CLOSEOUT.md",
+      "bytes": 2183,
+      "sha256": "eefb1d35e58a88fe075f4587f8222a391c4c0107fb4eddec3060025f6aeadb3a",
+      "git_blob": "37ff3a43af8f2a893bc4405ac708f7cdd4056828"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/CUSTODY_REVIEW.md",
+      "bytes": 2461,
+      "sha256": "95520283f4919ce76a2381d48edf2cc317b28de674f45961d81c57f70d8bae63",
+      "git_blob": "efa9c9a33d00b2497ee62818b631a8dd03a6237b"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_ACCEPTANCE.md",
+      "bytes": 1514,
+      "sha256": "e547ef84ef05a76fc3d33df46ff0eb70eb430ade60ff0ea42267073e3481596f",
+      "git_blob": "7180bfaf807836131595d0104f5b206bbd633171"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/D366_CUSTODY.json",
+      "bytes": 3269,
+      "sha256": "c9b5902427ba2b7920aabe36f0c1c689b07391a244bd2ebcb71525a5043ed46a",
+      "git_blob": "79d136073eee5ceccfbd191ce73daddbc4063d69"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/DECISION.md",
+      "bytes": 5834,
+      "sha256": "4a4832a400c18d88b9296bd2012225cd9972df82febeb19a03b5e490b2157ded",
+      "git_blob": "6e180fbc1559e2569137e04fe0d8b612c76e438b"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/INTAKE.md",
+      "bytes": 1947,
+      "sha256": "bccc3f1dead0fc50416d361c6061c50bd208444ed916c34d81e684758d544bcc",
+      "git_blob": "1affbf2e52180fead475702cebf78b715fabc12f"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/ISSUED_PACKET.md",
+      "bytes": 8888,
+      "sha256": "be81e7726fb368cf615165655eafa971c7fa48126250cd41fd285db776beeb2c",
+      "git_blob": "96a974e79731972a46bb9cd222df5a5fc6efbe10"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/MATH_REVIEW.md",
+      "bytes": 1549,
+      "sha256": "f1e8d1803e697e604465135b40fdc5622e54fd4cd4a750a8107d2d1b93aca022",
+      "git_blob": "52b50a642b2c0c9f745bce5bad22aa48693ee0a1"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md",
+      "bytes": 7401,
+      "sha256": "0e8c65d03e99433f6076ff8f71f080ddcdc4ab65ba7795567e084f0745b13559",
+      "git_blob": "2f9ec5fdd80c88add068296f591cad638934056f"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/RETAINED_SELECTION.json",
+      "bytes": 114593,
+      "sha256": "3028780c84f466b2fb3b62f518b4dcdec833dc64ddb591e36931c72530001aa7",
+      "git_blob": "f33f52a6a3840c1131b76d737c87ef1757b92143"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SOURCES.md",
+      "bytes": 4897,
+      "sha256": "6ec30dd0ca83fce346c7166bd4a3422833b48b8020fe5c6a145702c247cd9b06",
+      "git_blob": "7e1176d02c5342ae56cc3a2e61c8c3f203af6105"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md",
+      "bytes": 8090,
+      "sha256": "ab5479e2ed78320d2d8bbe8162945e1b57c02a26f2015da4b04e0dd928b56f67",
+      "git_blob": "8e77d760590cb13a34cb8800977071952ee4b2f2"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SYNTHESIS.md",
+      "bytes": 6608,
+      "sha256": "6e94d048f066ed692c3eeba446f62d7a09ef4af74e9d3d1c85e4b5ebc4f78fb7",
+      "git_blob": "40b445b45072ba8c645b80ad9391db44e0aa23e5"
+    },
+    {
+      "path": "evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/retained367.py",
+      "bytes": 7156,
+      "sha256": "6d3c5b101a72e1f5f5124403e7d7ef828e0a07951796a47a2ea274a439769e7d",
+      "git_blob": "189e1fb40ad5cf8a42534892bf70477fda166171"
+    },
+    {
+      "path": "handoffs/CODEX-20261205-d367-balance-reservoirs-carrier-transport.md",
+      "bytes": 2200,
+      "sha256": "f0ca4b77c4bb18a8745c386cfb81390ac7f52dbda57f6bf96b5fcc05bdb0ab45",
+      "git_blob": "8e62fca05c91783484d634f6c1c56ee51c1e64df"
+    }
+  ],
+  "artifact_count": 16,
+  "artifact_bytes": 180726,
+  "administrative_checks": {
+    "relative_link_occurrences": 95,
+    "reviewed_hashes": "matched",
+    "operative_sources_and_checker": "unchanged",
+    "master_theorem_rows_identical": 15,
+    "state_stop_actions": 1,
+    "index_and_catalog": "reconstructed and checked"
+  }
+}

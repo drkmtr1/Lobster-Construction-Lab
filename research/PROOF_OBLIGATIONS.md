@@ -2045,3 +2045,8 @@ A4.2/A4.3 on the fixed original D358 residual still require independent compatib
 ## D366 independent entry and renewable actual correction
 
 A4.2/A4.3 on original R₀ remain open. A prospective ordinary bypass needs independent original-alphabet balance, actual selectable cross-bank or coupled progress, and closed terminating continuation. D366 supplies independent degree extrema and new exact arithmetic, but exact coset attainment is not universal within separated starts. The retained M4 response identifies shared actual carrier and sign inequalities plus a need for continuation beyond clearing fixed cuts. Preserve D309/D335 and alternate MT-07 and MT-12/13 at their prior exact domains. [Single worksheet](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/DECISION.md) [Actual conditional response](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/SYNTHESIS.md)
+
+
+## D367 co-selection of actual capacity and renewable physical correction
+
+A4.2/A4.3 remain open on R₀ at the original D358 anchor. Independent balance on all applicable originals would require selecting real slots, outside coordinates, and a feasible radius and residue together, including sparse quotas and absent direct leaves. An ordinary bypass separately requires selecting a balanced physical ramp packet compatible with the current discrepancy AND a successor invariant that supplies the next correction AND termination. Exact balance, separable M4 tents and a selected descending packet do not give those premises. [Single worksheet](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/DECISION.md) [Independent supply and missing relation](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/SUPPLY.md)

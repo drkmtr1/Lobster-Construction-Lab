@@ -2048,3 +2048,8 @@ An independently placed caterpillar family has exact total and two positive inte
 ## D366 separated-balance obstruction and bounded bridge distinctions
 
 The seven-vertex subdivided claw has only even totals in either separated orientation, while its required total is odd. The exact degree-difference coset does not guarantee all lattice values are attained. The U4 recorded nonseparated escape preserves this obstruction. The M2 and M4 bounded lanes show zero fixed-cut score with a nonzero original-spectrum defect. Those are PROVISIONAL diagnostic contrasts, not an original-level exclusion. [Symbolic obstruction](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/PROOFS.md) [Observed outcomes](../evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/OUTCOME.md)
+
+
+## D367 ordering of overlapping physical carriers
+
+Actual disjoint pendant swaps preserve total and commute on the stated balanced caterpillar family. Their overlapping opposite signed tents make either first swap raise P from 4 to 5, while the joint move lowers P to 2. Thus arbitrary descending physical packets need not admit component-by-component nonincreasing order. This is a symbolic packet obstruction. Other move choices, alternate initialization and ordinary gracefulness remain open at their applicable scopes. [Proof](../evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/PROOFS.md#2-composition-separation-and-interference)
