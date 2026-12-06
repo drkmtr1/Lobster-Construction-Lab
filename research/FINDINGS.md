@@ -8779,3 +8779,54 @@ Exact long unit transitions compress to two-port alpha certificates at q≥max(1
   "supersedes": []
 }
 ```
+
+## D387 structural exception budgets and endpoint transport
+
+**Status:** independently reviewed symbolic Development pending Director C01/S04. All Discovery is PROVISIONAL.
+
+D387 proves arbitrary-slack high-forest compression and an exact central deletion budget. Named endpoint templates transport on the exact collision guards, with independently supplied even-bank bypasses and exact terminal star or supplied path reconstruction. The bounded evidence and its mechanistic limits are in the single synthesis. The original D358 R₀ and A4 remain open. [Theorems](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/PROOFS.md) · [Independent selectors](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SELECTOR.md) · [Synthesis](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D387-STRUCTURAL-EXCEPTION-BUDGETS",
+  "title": "Structural exception budgets and exact endpoint template transport",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D387"
+  ],
+  "aliases": [
+    "all-central hole budget",
+    "arbitrary slack forest",
+    "endpoint hole transport",
+    "independent zigzag insertion"
+  ],
+  "mechanism": "Separate high weights into a forest of offset sums, derive absolute deletion budgets for central holes and transport named endpoint compatibility by affine offsets.",
+  "input": "Actual named rooted frontier, exact incoming and outgoing palettes, actual hole and exceptional-edge supports.",
+  "topology": "Arbitrary qualifying windows, with scoped constructive one- and two-section suppliers.",
+  "domain": "Independent symbolic review, pending Director acceptance. Registered Discovery outcomes PROVISIONAL.",
+  "ports": "Actual incoming root, outgoing boundary leaf and original exceptional incidences.",
+  "resources": "Exact full-alphabet partitions, physical central and endpoint holes, inherited owners and distinct exceptional weights.",
+  "output": "General high-forest model, all-central reduction, exact magnitude transport and scoped independent suppliers.",
+  "exclusion": "Universal independent reachability, intrinsic fixed-slack necessity, arbitrary path labeling classification or coefficient parity.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/PROOFS.md",
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SELECTOR.md",
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/ENDPOINT_SUPPLIER.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D387 structural exception budgets and endpoint transport",
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/MATH_REVIEW.md",
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/DECISION.md",
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md",
+    "evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

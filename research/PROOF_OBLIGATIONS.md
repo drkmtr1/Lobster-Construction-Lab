@@ -2137,3 +2137,7 @@ A4.2/A4.3 still require independent admissibility and physical quota/spectrum su
 ## D386 independent compatibility of frontier ports and holes
 
 A4.2/A4.3 still need independent admissible geometry and literal quota/spectrum supply throughout fixed D358 R₀. The exact compressed consumer does not supply the two alpha ports or exceptional-edge compatibility in arbitrary topology. Prove a complete renewable or terminal selection rule across unmatched banks, empty sections and heterogeneous branching, or a justified complete ordinary bypass. D309/D335, D357, D360, MT-07 and MT-12/13 remain intact. [Decision](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/DECISION.md) · [Remaining selection duty](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SELECTOR.md#3-composition-and-the-missing-renewal-theorem)
+
+## D387 independent structural exception selection
+
+A4.2/A4.3 still need independent joint geometry and actual quota/spectrum supply throughout fixed D358 R₀, or a complete justified ordinary bypass. Select a compatible template against actual support and renewable suffix needs across asymmetric quotas, absent directs and arbitrary window topology. General fixed small slack, root and window-width sufficiency are open. Keep prior exact domains and MT-07/MT-12/13. [Decision](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/DECISION.md) · [Remaining selection tests](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md)

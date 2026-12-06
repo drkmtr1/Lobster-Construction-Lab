@@ -1,0 +1,7 @@
+# D387 support correction and qualifying invalidation history
+
+The administrative navigation fixture failure, corrected implementation and subsequent 28-test qualification are retained in the separate pre-Development publication. [Navigation recovery](NAVIGATION_CORRECTION.md) · [Executed qualification](NAVIGATION_QUALIFICATION.json)
+
+**Scientific preparation hold, before release.** An iterator could pull a hull or permutation before the entry precharge rejected it. The original source and fixed qualification bytes are preserved. In the executed fixed reproducer at a two-entry total the old path pulled two permutations while the corrected path pulled exactly one after the hull entry. The new finite loop bounds follow from the hull combination count and k−1 factorial, and both iterators now pull only after successful charging. No research original was used, and there was no released science to invalidate. The amended path re-executes the oracle, caps, exact precharge and retention controls and is rebound in the standalone freeze and independent affected-path review. [Preserved regression](recovery-precharge-v1/REGRESSION.json) · [Final controls](CONTROL_RECEIPT.json) · [Readiness](IMPLEMENTATION_REVIEW.md)
+
+R1, R2 and R3 are distinct single-job reservations only after an actual outcome invalidation, affected review, regression, refreeze and fresh admission. No retry is implied from a valid INCOMPLETE. [Issued authority](ISSUED_INPUT.txt)

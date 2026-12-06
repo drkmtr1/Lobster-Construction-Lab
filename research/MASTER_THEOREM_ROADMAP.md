@@ -2,12 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D386. [Closeout](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/CLOSEOUT.md)
+- **Latest completed:** D387. [Closeout](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/CLOSEOUT.md)
 - **Latest Director acceptance:** D386 at `cd7cf0c7743f03a67f772e80109603145884c91e`. [Acceptance](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/D386_ACCEPTANCE.md)
-- **Primary objective:** RETAIN A4 coupled MT-03/04/11 on original D358 R₀. [Original closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [D386 decision](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/DECISION.md)
+- **Primary objective:** RETAIN A4 coupled MT-03/04/11 on original D358 R₀. [Original closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [D387 decision](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-D386's acceptance is symbolic and its scientific execution was zero. D385 Discovery stays PROVISIONAL. Full D384–D386 S04 is complete. [Historical navigation at intake](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/cd7cf0c7743f03a67f772e80109603145884c91e/research/MASTER_THEOREM_ROADMAP.md) · [Navigation correction](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/NAVIGATION_CORRECTION.md)
+D387's symbolic review and 12-job comparison are complete. D387 Discovery stays PROVISIONAL and awaits independent Director C01/S04. D386's separate acceptance remains symbolic. D387 is investigation one after full D384–D386 S04. [Historical navigation at intake](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/cd7cf0c7743f03a67f772e80109603145884c91e/research/MASTER_THEOREM_ROADMAP.md) · [Navigation correction](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/NAVIGATION_CORRECTION.md)
 
 Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) for the single Director decision record. Primary proofs, accepted dispositions and topic ledgers own exact mathematics. [AGENTS](../AGENTS.md) · [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Execution protocol](../docs/RESEARCH_EXECUTION.md).
 
@@ -458,3 +458,7 @@ D384 is separately [Director-accepted](../evidence/validation/D385_FRONTIER_STAT
 D385 is separately [Director-accepted](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/D385_ACCEPTANCE.md), with numerical evidence PROVISIONAL. D386 symbolically compresses long unit windows to exact named alpha ports, and long U/H windows to actual offset-sum forests with literal resource holes and at most one exceptional edge. Guarded independent launches, returns and matched multi-branch banks connect to an ordinary pathway at MT-03/04/11. A4.2/A4.3 remain open throughout original D358 R₀; preserve A1–A6, D309/D335, D357, D360 and alternate MT-07 and MT-12/13. Full D384–D386 S04 was due at terminal handoff and is now complete. [Proofs](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/PROOFS.md) · [Decision](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/DECISION.md) · [Synthesis](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SYNTHESIS.md)
 
 [D386 separate Director acceptance](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/D386_ACCEPTANCE.md) records the exact accepted symbolic scope.
+
+## D387 structural exception budgets and magnitude-independent frontier selection
+
+D387 symbolically compresses arbitrary-slack high forests, derives exact all-central budgets and gives independently supplied endpoint escape on actual even-branch capacities. Endpoint templates transport under a literal affine collision criterion. The single bounded comparison retains the distinctions among local compatibility, exact star and a supplied path. Its numerical results are PROVISIONAL. A4.2/A4.3 remain open on original D358 R₀ through MT-03/04/11; D309/D335, D357, D360 and alternate MT-07 and MT-12/13 remain intact. [Exact proofs](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/PROOFS.md) · [Selection](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SELECTOR.md) · [Synthesis](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md) · [Decision](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/DECISION.md)

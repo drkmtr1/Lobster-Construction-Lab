@@ -2140,3 +2140,7 @@ The exact t=1 one-hole launch may leave an immediately impossible star suffix ev
 ## D386 exact scoped limits of frontier compression and return
 
 The unit alpha necessity fails at q=k−2 by a named one-section construction. In the long regime any branched one-section U return fails; a two-section U return with exactly one branched section fails the signed offset moment regardless of directs. The precise H→U return with an empty first section and one second branch requires t=1 or t=q+1. Distinct holes, broader windows and different original labelings are outside these restrictions. [Proofs](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/PROOFS.md) · [Structural exclusions](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SELECTOR.md)
+
+## D387 central-hole and supplied-path limitations
+
+An all-central transition in a qualifying window compresses to an exact two-port alpha tree after deleting actual owners. One-section and genuinely one-sided two-section arithmetic requires slack at least the total actual terminal branch pendant quota. Exact endpoint constructions bypass that budget on scoped real direct capacities. A failed zigzag insertion match excludes only that supplied path construction. Restricted execution scopes remain provisional. [Proofs](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/PROOFS.md) · [Endpoint bypass](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/ENDPOINT_SUPPLIER.md) · [Observed limits](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md)

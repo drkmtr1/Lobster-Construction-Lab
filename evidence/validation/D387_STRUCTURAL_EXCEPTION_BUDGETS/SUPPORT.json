@@ -1,0 +1,252 @@
+{
+  "scope": "Documentary and qualification support, apart from separately released science in ACCOUNT and RESULTS. This record holds actual operation-specific observations.",
+  "source_binding": {
+    "source_count": 73,
+    "parent": {
+      "cpu": 0.03125,
+      "wall": 0.07467410000390373,
+      "read": 304972,
+      "write": 10858
+    }
+  },
+  "acceptance_and_navigation": "D386_READBACK.json and NAVIGATION_QUALIFICATION.json",
+  "original_freeze": {
+    "read": 1586577,
+    "write": 18700,
+    "cpu": 0.1875,
+    "wall": 197097.2946348,
+    "peak_commit": 14909440,
+    "memory_limit": 1073741824,
+    "active_process_limit": 1
+  },
+  "independent_original": "ORIGINAL_REVIEW.json",
+  "mathematical_review_source": {
+    "logical_bytes": 24031,
+    "native_cpu_delta": 0,
+    "native_wall_delta": 0.0174388,
+    "peak_commit": 10035200,
+    "scope": "First independent proof/selector source read. Later editor-scoped review and mathematical reasoning not instrumented."
+  },
+  "implementation_review": "IMPLEMENTATION_REVIEW.md",
+  "qualification": {
+    "final_controls": {
+      "chunk_id": "75ecd3",
+      "wall_time_seconds": 0.5635951,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    "affected_regression": {
+      "scope": "fixed nonresearch one-section star fixture",
+      "preserved_old_pulls": 2,
+      "corrected_pulls": 1,
+      "before": {
+        "read": 1209629,
+        "write": 57744,
+        "cpu": 0.09375,
+        "wall": 197198.6179742,
+        "peak_commit": 12320768,
+        "memory_limit": 1073741824,
+        "active_process_limit": 1
+      },
+      "after": {
+        "read": 1217184,
+        "write": 69806,
+        "cpu": 0.09375,
+        "wall": 197198.6219005,
+        "peak_commit": 13242368,
+        "memory_limit": 1073741824,
+        "active_process_limit": 1
+      }
+    },
+    "actual_stop_receipt": "STOP_RECEIPT.json",
+    "stale_denial": {
+      "chunk_id": "f7f054",
+      "wall_time_seconds": 0.3683927,
+      "exit_code": 1,
+      "original_token_count": 173,
+      "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D387_STRUCTURAL_EXCEPTION_BUDGETS\\worker387.py\", line 421, in <module>\r\n    main(sys.argv[1:])\r\n    ~~~~^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D387_STRUCTURAL_EXCEPTION_BUDGETS\\worker387.py\", line 408, in main\r\n    gate(freeze,release)\r\n    ~~~~^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D387_STRUCTURAL_EXCEPTION_BUDGETS\\worker387.py\", line 94, in gate\r\n    raise ValueError(\"no fresh independently reviewed release\")\r\nValueError: no fresh independently reviewed release\r\n"
+    },
+    "freeze_tool": {
+      "chunk_id": "b9e9d8",
+      "wall_time_seconds": 0.5284312,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
+  },
+  "release_job": {
+    "freeze": "8924c09c5fe7a2a24854b4015a434330a506cbac992e69a1c22e4a652cf9b075",
+    "release": "60e67d403a99c2f003512ee853fd17f998d22e6aab5c6459fa58ab7310fb5b8d",
+    "gates": {
+      "SOURCE_FREEZE.json": "8924c09c5fe7a2a24854b4015a434330a506cbac992e69a1c22e4a652cf9b075",
+      "CONTROL_RECEIPT.json": "e777161adf8ec5369ff6cb36398b2cbd5c503385ee73164eb6658d0efd28f921",
+      "STOP_RECEIPT.json": "eb7ed031a0f42221a0d6fbd62d4325e4af2275e4f6dbdb43698d730eb6111a84",
+      "ADMISSION.md": "0585da38355af5b99e519ae52c40d1944452766862f7412722a6baff05ca9fc6",
+      "MATH_REVIEW.md": "2ea0cfede42288a150478a25792a3c5d47e6f8e1a3c088287b6dcda6f1a2b1aa",
+      "IMPLEMENTATION_REVIEW.md": "9398ec2dbdbf115695961bd9255aa9b38ffb5def342992c416ea8fb5ed8ad035",
+      "ORIGINAL_REVIEW.json": "ab4b8e3ac0d88319e0ecd95053c86b3fb26530ee7a7e108043edcc5ef0ca63b2"
+    },
+    "storage_free_bytes": 1482982572032,
+    "before": {
+      "read": 867002,
+      "write": 0,
+      "cpu": 0.0625,
+      "wall": 197382.4717335,
+      "peak_commit": 9760768,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 945193,
+      "write": 799,
+      "cpu": 0.0625,
+      "wall": 197382.4918866,
+      "peak_commit": 9785344,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "retained_audit": {
+    "read_delta": 1146408,
+    "write_delta": 133986,
+    "cpu_delta": 0.140625,
+    "native_sample_wall_delta": 0.1413384,
+    "peak_commit": 13697024,
+    "tool_wall": 0.359475,
+    "copy_note": "Both hashes and copied bytes matched before the copy-summary command hit a wrong JSON field name. The following metered audit-summary reader used exact reviewed_cases and preserved the compact findings."
+  },
+  "retained_summary": {
+    "before": {
+      "read": 867297,
+      "write": 0,
+      "cpu": 0.046875,
+      "wall": 197585.1434949,
+      "peak_commit": 9965568,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 1001283,
+      "write": 10723,
+      "cpu": 0.046875,
+      "wall": 197585.1450713,
+      "peak_commit": 10235904,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "selected_receipts": {
+    "before": {
+      "read": 858639,
+      "write": 0,
+      "cpu": 0.078125,
+      "wall": 197604.888444,
+      "peak_commit": 9416704,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 1060801,
+      "write": 6520,
+      "cpu": 0.078125,
+      "wall": 197604.8908279,
+      "peak_commit": 9687040,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "archive": {
+    "cases": [
+      "A-6",
+      "A-12",
+      "B-6",
+      "B-12",
+      "C-6",
+      "C-12",
+      "D-6",
+      "D-12",
+      "E-7",
+      "E-14",
+      "F-7",
+      "F-14"
+    ],
+    "logical_raw_bytes": 1043342,
+    "start": {
+      "read": 1014857,
+      "write": 0,
+      "cpu": 0.078125,
+      "wall": 197560.9824022,
+      "peak_commit": 10317824,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 2327675,
+      "write": 96379,
+      "cpu": 0.15625,
+      "wall": 197561.1074596,
+      "peak_commit": 11563008,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "ledger": {
+    "before": {
+      "read": 867973,
+      "write": 0,
+      "cpu": 0.0625,
+      "wall": 197726.2887011,
+      "peak_commit": 9601024,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 3012491,
+      "write": 2151200,
+      "cpu": 0.078125,
+      "wall": 197726.3055981,
+      "peak_commit": 15249408,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "status": "synchronized terminal state and roadmap"
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 31.1875,
+      "memory_limit": 1073741824,
+      "peak_commit": 48934912,
+      "read": 40724154,
+      "wall": 197762.0728248,
+      "write": 2287176
+    },
+    "logical_input": 38138391,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 799045,
+        "sha256": "4b9e8abe61f80f50a536e50b5dc75e9a6dde5dc2acda33dfc558bb4383eeedeb"
+      },
+      "research/INDEX.json": {
+        "bytes": 1488131,
+        "sha256": "42325ed55d048fe3592edeada30ad94896d51a269247398e560e5ddbb3360bc0"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.046875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10371072,
+      "read": 1213268,
+      "wall": 197730.6660703,
+      "write": 0
+    },
+    "status": "validated",
+    "checks": [
+      "research-index --check including roadmap checkpoint",
+      "research-catalog --check"
+    ]
+  },
+  "limitations": "Cumulative process baseline values are not cross-process totals. Git parent, child, transport and host-wall measurements are distinct; inaccessible child or transport totals are not backfilled."
+}

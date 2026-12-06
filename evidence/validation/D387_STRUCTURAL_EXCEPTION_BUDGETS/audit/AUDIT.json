@@ -1,0 +1,5680 @@
+{
+  "aggregate_receipts": {
+    "certificates_checked": 154,
+    "event_rows": 3680,
+    "original_differences_checked": 2415,
+    "raw_bytes": 1039007
+  },
+  "dispositions": {
+    "COMPLETE": 36,
+    "UNVISITED": 0
+  },
+  "endpoint_note": "Comparison of analytically transported retained keys only. A missing mate is not an exclusion, and suffix statuses are recorded separately.",
+  "freeze": "8924c09c5fe7a2a24854b4015a434330a506cbac992e69a1c22e4a652cf9b075",
+  "local_retained_endpoint_key_transport": {
+    "A": {
+      "1/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 17,
+          "matched_retained_key": 17,
+          "retained_endpoint_keys": 17,
+          "supplier_status_changes": 2
+        },
+        "first_examples": {
+          "supplier_status_changes": {
+            "key_sha256": "e5730da2dce06074b3a56c783ff0d821cc08e3ec49acc031e50a02f8fa1d0e67",
+            "raw_offset": 2852,
+            "suffix_status": [
+              "",
+              "P"
+            ],
+            "target_raw_offset": 2701,
+            "transported_sha256": "e5730da2dce06074b3a56c783ff0d821cc08e3ec49acc031e50a02f8fa1d0e67"
+          }
+        }
+      },
+      "1/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 17,
+          "matched_retained_key": 17,
+          "retained_endpoint_keys": 17,
+          "supplier_status_changes": 2
+        },
+        "first_examples": {
+          "supplier_status_changes": {
+            "key_sha256": "e5730da2dce06074b3a56c783ff0d821cc08e3ec49acc031e50a02f8fa1d0e67",
+            "raw_offset": 2701,
+            "suffix_status": [
+              "P",
+              ""
+            ],
+            "target_raw_offset": 2852,
+            "transported_sha256": "e5730da2dce06074b3a56c783ff0d821cc08e3ec49acc031e50a02f8fa1d0e67"
+          }
+        }
+      },
+      "2/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 18,
+          "matched_retained_key": 18,
+          "retained_endpoint_keys": 18
+        },
+        "first_examples": {}
+      },
+      "2/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 18,
+          "matched_retained_key": 18,
+          "retained_endpoint_keys": 18
+        },
+        "first_examples": {}
+      }
+    },
+    "B": {
+      "1/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 9,
+          "matched_retained_key": 9,
+          "retained_endpoint_keys": 9
+        },
+        "first_examples": {}
+      },
+      "1/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 9,
+          "matched_retained_key": 9,
+          "retained_endpoint_keys": 9
+        },
+        "first_examples": {}
+      },
+      "2/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 8,
+          "matched_retained_key": 8,
+          "retained_endpoint_keys": 8
+        },
+        "first_examples": {}
+      },
+      "2/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 8,
+          "matched_retained_key": 8,
+          "retained_endpoint_keys": 8
+        },
+        "first_examples": {}
+      }
+    },
+    "C": {
+      "1/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 5,
+          "matched_retained_key": 5,
+          "retained_endpoint_keys": 5
+        },
+        "first_examples": {}
+      },
+      "1/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 5,
+          "matched_retained_key": 5,
+          "retained_endpoint_keys": 5
+        },
+        "first_examples": {}
+      },
+      "2/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 3,
+          "matched_retained_key": 3,
+          "retained_endpoint_keys": 3
+        },
+        "first_examples": {}
+      },
+      "2/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 3,
+          "matched_retained_key": 3,
+          "retained_endpoint_keys": 3
+        },
+        "first_examples": {}
+      }
+    },
+    "D": {
+      "1/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 6,
+          "matched_retained_key": 6,
+          "retained_endpoint_keys": 6
+        },
+        "first_examples": {}
+      },
+      "1/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 6,
+          "matched_retained_key": 6,
+          "retained_endpoint_keys": 6
+        },
+        "first_examples": {}
+      },
+      "2/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 11,
+          "matched_retained_key": 11,
+          "retained_endpoint_keys": 11
+        },
+        "first_examples": {}
+      },
+      "2/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 11,
+          "matched_retained_key": 11,
+          "retained_endpoint_keys": 11
+        },
+        "first_examples": {}
+      }
+    },
+    "E": {
+      "1/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 23,
+          "matched_retained_key": 23,
+          "retained_endpoint_keys": 23
+        },
+        "first_examples": {}
+      },
+      "1/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 23,
+          "matched_retained_key": 23,
+          "retained_endpoint_keys": 23
+        },
+        "first_examples": {}
+      },
+      "2/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 94,
+          "matched_retained_key": 94,
+          "retained_endpoint_keys": 94
+        },
+        "first_examples": {}
+      },
+      "2/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 94,
+          "matched_retained_key": 94,
+          "retained_endpoint_keys": 94
+        },
+        "first_examples": {}
+      }
+    },
+    "F": {
+      "1/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 22,
+          "matched_retained_key": 22,
+          "retained_endpoint_keys": 22
+        },
+        "first_examples": {}
+      },
+      "1/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 22,
+          "matched_retained_key": 22,
+          "retained_endpoint_keys": 22
+        },
+        "first_examples": {}
+      },
+      "2/2q_to_q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 28,
+          "matched_retained_key": 28,
+          "retained_endpoint_keys": 28
+        },
+        "first_examples": {}
+      },
+      "2/q_to_2q": {
+        "counts": {
+          "matched_and_inverse_key_exact": 28,
+          "matched_retained_key": 28,
+          "retained_endpoint_keys": 28
+        },
+        "first_examples": {}
+      }
+    }
+  },
+  "logical_inputs": 1146408,
+  "native_before": {
+    "active_process_limit": 1,
+    "cpu": 0.09375,
+    "memory_limit": 1073741824,
+    "peak_commit": 12062720,
+    "read": 1103603,
+    "wall": 197529.968897,
+    "write": 0
+  },
+  "native_before_output": {
+    "active_process_limit": 1,
+    "cpu": 0.21875,
+    "memory_limit": 1073741824,
+    "peak_commit": 13246464,
+    "read": 2250011,
+    "wall": 197530.1086609,
+    "write": 0
+  },
+  "ordered_journal_sha256": "9ffed5f5e3971d087bfe164baed82a035d02456815b48406267bcfe0f3bfab42",
+  "release": "60e67d403a99c2f003512ee853fd17f998d22e6aab5c6459fa58ab7310fb5b8d",
+  "reviewed_cases": {
+    "A-12": {
+      "case": "A-12",
+      "certificates_checked": 16,
+      "controller": {
+        "case": "A-12",
+        "controller_io": {
+          "read": 143637,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 14336
+        },
+        "seal": "1f6d21fee48b9ef5928e1b1d1e5d56eeaedb9b979be9fcec94a44128425fb7d6"
+      },
+      "event_rows": 511,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 253,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "4353a006dfec8a1711adee4afde827b6faa068211b3a3565dbad2f2f9eeb18ca",
+            "events": 1471,
+            "ops": 338016,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.010909700009506196,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 6123,
+          "charged_menu_bound": 14520,
+          "measurement": {
+            "cpu": 0.09375,
+            "digest": "340dc27343824e49affff92adb8107a7f55dd6002e6f65b99a49fcf64433c550",
+            "events": 14705,
+            "ops": 3888864,
+            "pending": null,
+            "state_stack": [],
+            "states": 14520,
+            "wall": 0.09508550001191907,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 5,
+              "representatives": 17
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 136417,
+          "charged_menu_bound": 75504,
+          "measurement": {
+            "cpu": 0.515625,
+            "digest": "2c6a8684fda282e4fffa4e764124044d2eadc6a25c1e04e5837a3db4c23e3a5a",
+            "events": 77626,
+            "ops": 23179136,
+            "pending": null,
+            "state_stack": [],
+            "states": 75504,
+            "wall": 0.6030693000066094,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 2,
+              "S": 0,
+              "representatives": 200
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 18
+            },
+            "mixed": {
+              "P": 2,
+              "S": 5,
+              "representatives": 269
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 93802,
+        "ops": 27406016,
+        "states": 91476
+      },
+      "original_differences_checked": 288,
+      "original_digests": {
+        "P": "b802f1827d2c58b004ea852b6131c41985924667aee27bfb56075aea8cb0f14f",
+        "S": "ab91936db14ce385d2faf340999708a6534689a12445d5a3b442be6b89ac6ad7"
+      },
+      "raw_bytes": 139303,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 96,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12
+          ],
+          "raw_event_offset": 1075,
+          "sign": 1,
+          "witness_key_sha256": "7d6861282bdd87b3ea3f953c85aff203d53fafd5935561eda84e68bea643d856"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 34,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12
+          ],
+          "raw_event_offset": 595,
+          "sign": 1,
+          "witness_key_sha256": "3f8d647e3700b70fe3a35e3309b7635facff264fe5762f1ebe8f74b4f4c088d0"
+        },
+        "2/central/P": {
+          "G": [
+            5,
+            8
+          ],
+          "S": [
+            9,
+            11
+          ],
+          "a": 1,
+          "charged_state": 8443,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              5,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              8,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              10,
+              "l:b:u:1:0"
+            ],
+            [
+              12,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            5,
+            8
+          ],
+          "raw_event_offset": 68149,
+          "sign": 1,
+          "witness_key_sha256": "aa6718e93bc9b7dd1ae97cef3943afdd573175f343dbe718a1959048dab34d5f"
+        },
+        "2/central/local-only": {
+          "G": [
+            12,
+            14
+          ],
+          "S": [
+            3,
+            4
+          ],
+          "a": 1,
+          "charged_state": 2877,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              12,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              14,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:1:0"
+            ],
+            [
+              5,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            8,
+            9
+          ],
+          "raw_event_offset": 23650,
+          "sign": 1,
+          "witness_key_sha256": "4dfa259d1f691f353940ecf7a340e8e6005169dc92f832abd9b53b3e0df77326"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 3,
+          "charged_state": 56603,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              2,
+              [
+                "u",
+                "v"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              15,
+              "l:b:u:0:0"
+            ],
+            [
+              16,
+              "b:u:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 134783,
+          "sign": -1,
+          "witness_key_sha256": "c10260b7fdc0aab9856e76181b32909ced60e8583d3477405df41abe0cb032e2"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            2,
+            13
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 10,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ],
+            [
+              13,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:u:0"
+            ],
+            [
+              3,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 6516,
+          "sign": 1,
+          "witness_key_sha256": "417198f1dee6dace8c2beb27b308ae26135af541d1f989f6db1b5fc65c69771d"
+        },
+        "2/mixed/P": {
+          "G": [
+            5,
+            11
+          ],
+          "S": [
+            2,
+            10
+          ],
+          "a": 1,
+          "charged_state": 2345,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              5,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              11,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:1:0"
+            ],
+            [
+              11,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            5,
+            11
+          ],
+          "raw_event_offset": 18882,
+          "sign": 1,
+          "witness_key_sha256": "c36bc080878aad9dd27833f2f9dd530c69abf7021f4a0d83a5d613576c49f26f"
+        },
+        "2/mixed/S": {
+          "G": [
+            8,
+            13
+          ],
+          "S": [
+            8,
+            13
+          ],
+          "a": 2,
+          "charged_state": 27075,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ],
+            [
+              13,
+              [
+                "v",
+                "w"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              10,
+              "l:b:u:1:0"
+            ],
+            [
+              15,
+              "v"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            12
+          ],
+          "raw_event_offset": 108333,
+          "sign": 1,
+          "witness_key_sha256": "cbd15dcf89102e2515aab040d8adb371e43b36795cd85d9463ebfbfa93cf7a07"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            2,
+            12
+          ],
+          "S": [
+            1,
+            3
+          ],
+          "a": 1,
+          "charged_state": 131,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ],
+            [
+              12,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:u:0"
+            ],
+            [
+              4,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            10,
+            13
+          ],
+          "raw_event_offset": 7560,
+          "sign": 1,
+          "witness_key_sha256": "319c85608513ec0558d8ce8a26e200ad6fee9bf16cf366648fd6ce9f1f60f174"
+        }
+      },
+      "seal_sha256": "1f6d21fee48b9ef5928e1b1d1e5d56eeaedb9b979be9fcec94a44128425fb7d6",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.75,
+        "memory_limit": 1073741824,
+        "peak_commit": 15831040,
+        "read": 13138277,
+        "wall": 1.8617654999834485,
+        "write": 1195641
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.75,
+        "memory_limit": 1073741824,
+        "peak_commit": 15831040,
+        "read": 11951048,
+        "wall": 0.8617654999834485,
+        "write": 147065
+      }
+    },
+    "A-6": {
+      "case": "A-6",
+      "certificates_checked": 22,
+      "controller": {
+        "case": "A-6",
+        "controller_io": {
+          "read": 57432,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 6144
+        },
+        "seal": "228a5ca6954133643e43a0e1e62b9c1e50d9768cf8534f820616055f22ad9d56"
+      },
+      "event_rows": 187,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 251,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "259a09bc7cf85a6cf91afaa94cd7c21784049ddb1e483ad122e17066c87f7890",
+            "events": 1471,
+            "ops": 338016,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.010721200000261888,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 6199,
+          "charged_menu_bound": 7260,
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "a9da76f80c21f32302367d28d8d60ae357fed815967765018b840fb9e0ebd2da",
+            "events": 7387,
+            "ops": 2093248,
+            "pending": null,
+            "state_stack": [],
+            "states": 7260,
+            "wall": 0.050237699993886054,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 2,
+              "S": 5,
+              "representatives": 17
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 51543,
+          "charged_menu_bound": 20328,
+          "measurement": {
+            "cpu": 0.15625,
+            "digest": "44ddf65753855c486342dcf8f9bec96f51fe7417657cd101f6d1c2874e36b7f6",
+            "events": 21014,
+            "ops": 6768064,
+            "pending": null,
+            "state_stack": [],
+            "states": 20328,
+            "wall": 0.1506523999851197,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 2,
+              "S": 0,
+              "representatives": 32
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 18
+            },
+            "mixed": {
+              "P": 6,
+              "S": 5,
+              "representatives": 113
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 29872,
+        "ops": 9199328,
+        "states": 29040
+      },
+      "original_differences_checked": 264,
+      "original_digests": {
+        "P": "13c0637bcf0a8f2c92a701a748126d5de830d792c5c22ba6a5553dbc81288e61",
+        "S": "6474b729a81975c741c7108116bd44780106b434773b75832a2f14b912a013b5"
+      },
+      "raw_bytes": 54419,
+      "sample_receipts": {
+        "1/endpoint/P": {
+          "G": [
+            2
+          ],
+          "S": [
+            3
+          ],
+          "a": 1,
+          "charged_state": 336,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            2
+          ],
+          "raw_event_offset": 2701,
+          "sign": 1,
+          "witness_key_sha256": "e5730da2dce06074b3a56c783ff0d821cc08e3ec49acc031e50a02f8fa1d0e67"
+        },
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 96,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6
+          ],
+          "raw_event_offset": 1069,
+          "sign": 1,
+          "witness_key_sha256": "7d6861282bdd87b3ea3f953c85aff203d53fafd5935561eda84e68bea643d856"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 34,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6
+          ],
+          "raw_event_offset": 593,
+          "sign": 1,
+          "witness_key_sha256": "3f8d647e3700b70fe3a35e3309b7635facff264fe5762f1ebe8f74b4f4c088d0"
+        },
+        "2/central/P": {
+          "G": [
+            3,
+            6
+          ],
+          "S": [
+            5,
+            7
+          ],
+          "a": 1,
+          "charged_state": 2393,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              3,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              6,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              6,
+              "l:b:u:1:0"
+            ],
+            [
+              8,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            3,
+            6
+          ],
+          "raw_event_offset": 20627,
+          "sign": 1,
+          "witness_key_sha256": "4fe4cfbba468ea92bc1a04701f4d2448b1bcbc72a3cf5f10cc8d8f3714d171a8"
+        },
+        "2/central/local-only": {
+          "G": [
+            6,
+            8
+          ],
+          "S": [
+            3,
+            4
+          ],
+          "a": 1,
+          "charged_state": 1425,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              8,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:1:0"
+            ],
+            [
+              5,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            2,
+            3
+          ],
+          "raw_event_offset": 13715,
+          "sign": 1,
+          "witness_key_sha256": "b39128ca33a47fbbe9b4f6ff93339f22843cb8607187594ac6d767c2ae96942a"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 3,
+          "charged_state": 15221,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              2,
+              [
+                "u",
+                "v"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              9,
+              "l:b:u:0:0"
+            ],
+            [
+              10,
+              "b:u:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 50065,
+          "sign": -1,
+          "witness_key_sha256": "c10260b7fdc0aab9856e76181b32909ced60e8583d3477405df41abe0cb032e2"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            2,
+            7
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 10,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ],
+            [
+              7,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:u:0"
+            ],
+            [
+              3,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 6591,
+          "sign": 1,
+          "witness_key_sha256": "5d91177455d6740dcc56a308f2fa35a432dffa43a9c4bc969d0a4f5b15ad1f9e"
+        },
+        "2/mixed/P": {
+          "G": [
+            3,
+            6
+          ],
+          "S": [
+            5,
+            7
+          ],
+          "a": 1,
+          "charged_state": 2726,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              3,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ],
+            [
+              4,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            6
+          ],
+          "raw_event_offset": 23393,
+          "sign": -1,
+          "witness_key_sha256": "85058b6c52f894944c87ecd2cb5df122cacbe118a1ef84b0abdb89fc5978cb91"
+        },
+        "2/mixed/S": {
+          "G": [
+            5,
+            7
+          ],
+          "S": [
+            5,
+            7
+          ],
+          "a": 2,
+          "charged_state": 7473,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              5,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ],
+            [
+              7,
+              [
+                "v",
+                "w"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              7,
+              "l:b:u:1:0"
+            ],
+            [
+              9,
+              "v"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            6
+          ],
+          "raw_event_offset": 37782,
+          "sign": 1,
+          "witness_key_sha256": "ef32dd4fbf5010d8984bcb5374e40add0e90bd47ca919fbe47061029f06f5a11"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            2,
+            6
+          ],
+          "S": [
+            1,
+            3
+          ],
+          "a": 1,
+          "charged_state": 131,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ],
+            [
+              6,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:u:0"
+            ],
+            [
+              4,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            4,
+            7
+          ],
+          "raw_event_offset": 7619,
+          "sign": 1,
+          "witness_key_sha256": "4f88449020d018fd92752dddd6b668553326b6bd75ff88fb2c00352ee04df417"
+        }
+      },
+      "seal_sha256": "228a5ca6954133643e43a0e1e62b9c1e50d9768cf8534f820616055f22ad9d56",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.40625,
+        "memory_limit": 1073741824,
+        "peak_commit": 15499264,
+        "read": 12968143,
+        "wall": 1.3717574999900535,
+        "write": 1106190
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.40625,
+        "memory_limit": 1073741824,
+        "peak_commit": 15499264,
+        "read": 11865801,
+        "wall": 0.3717574999900535,
+        "write": 57614
+      }
+    },
+    "B-12": {
+      "case": "B-12",
+      "certificates_checked": 4,
+      "controller": {
+        "case": "B-12",
+        "controller_io": {
+          "read": 88901,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 14336
+        },
+        "seal": "40f517e69453b37bee6d24dd38ae11dd5c5f73b278484a7d981041a08078c48c"
+      },
+      "event_rows": 315,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 1065,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "9834f9229f0c439b2babddc90a017baaf71c9207675c6c40dec00cf44294c02c",
+            "events": 1476,
+            "ops": 488896,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.010913599980995059,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "unit": {
+              "P": 1,
+              "S": 1,
+              "representatives": 1
+            }
+          }
+        },
+        "1": {
+          "attempt_finish_raw_offset": 3613,
+          "charged_menu_bound": 14520,
+          "measurement": {
+            "cpu": 0.09375,
+            "digest": "3b4338ae0eb4aa695aa9942ec3a28fad107671309aaeaf79e2f32a1049da0233",
+            "events": 14673,
+            "ops": 3455168,
+            "pending": null,
+            "state_stack": [],
+            "states": 14520,
+            "wall": 0.09342419999302365,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 0,
+              "representatives": 9
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 81690,
+          "charged_menu_bound": 75504,
+          "measurement": {
+            "cpu": 0.546875,
+            "digest": "4bd6e6ed57de446baef02c7dbbfcb16a4b880c932a9d71dde01188842e514719",
+            "events": 77029,
+            "ops": 20633024,
+            "pending": null,
+            "state_stack": [],
+            "states": 75504,
+            "wall": 0.5517926000175066,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 0,
+              "S": 0,
+              "representatives": 100
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 1,
+              "representatives": 8
+            },
+            "mixed": {
+              "P": 0,
+              "S": 1,
+              "representatives": 190
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 93178,
+        "ops": 24577088,
+        "states": 91476
+      },
+      "original_differences_checked": 72,
+      "original_digests": {
+        "P": "161938f37dada45e34ab9d5602350dea528b3bc49caa7ff25643e13fb2b6330d",
+        "S": "2b87235a98306bc133e18d0461b9eec03ade58c96cdf22ee92aa8a8eaf196eb1"
+      },
+      "raw_bytes": 84629,
+      "sample_receipts": {
+        "0/unit/PS": {
+          "G": [],
+          "S": [],
+          "a": 3,
+          "charged_state": 589,
+          "complete": "PS",
+          "difference_hole_owners": [],
+          "label_hole_owners": [],
+          "location": "unit",
+          "path_G": [],
+          "raw_event_offset": 253,
+          "sign": 1,
+          "witness_key_sha256": "d44d0da86e825c02cca2fb0a6cf22a0fcea2ecd797a4c81072dd43d7cc41d866"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 28,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12
+          ],
+          "raw_event_offset": 1452,
+          "sign": 1,
+          "witness_key_sha256": "3f8d647e3700b70fe3a35e3309b7635facff264fe5762f1ebe8f74b4f4c088d0"
+        },
+        "2/central/local-only": {
+          "G": [
+            4,
+            14
+          ],
+          "S": [
+            2,
+            3
+          ],
+          "a": 2,
+          "charged_state": 20426,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              14,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              4,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ],
+            [
+              5,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            10,
+            11
+          ],
+          "raw_event_offset": 32886,
+          "sign": 1,
+          "witness_key_sha256": "1b554e3fb809a95cb2f904a26e560d8b344b9040102f8d38f5d8e62e28e4726d"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 100,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 4527,
+          "sign": 1,
+          "witness_key_sha256": "66c355fdb859d39f9a8dd0e0b9f1c74fe2ce11ef16d51bec8c7447da591d33d7"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            3,
+            13
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 26,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              13,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HL"
+            ],
+            [
+              3,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "b:u:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 4005,
+          "sign": 1,
+          "witness_key_sha256": "2bb5854fc4740ef0558eaecba7af47085b635ffe9f4facf7c5e51bffe23b5061"
+        },
+        "2/mixed/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 2,
+          "charged_state": 37681,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              14,
+              "l:b:u:0:0"
+            ],
+            [
+              15,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 75444,
+          "sign": -1,
+          "witness_key_sha256": "47617812a3547ee7a6288e7ae39cbc384bb636646257bc64ca55542fde023bf7"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            4,
+            12
+          ],
+          "S": [
+            1,
+            3
+          ],
+          "a": 1,
+          "charged_state": 147,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              12,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              4,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              4,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            10,
+            13
+          ],
+          "raw_event_offset": 5336,
+          "sign": 1,
+          "witness_key_sha256": "be4a7c9d28bca5c6f8b0086bc92f3871ad432a3c5798ec84d9612c0300325635"
+        }
+      },
+      "seal_sha256": "40f517e69453b37bee6d24dd38ae11dd5c5f73b278484a7d981041a08078c48c",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.828125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16150528,
+        "read": 13029639,
+        "wall": 1.8112868999887723,
+        "write": 1140956
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.828125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16150528,
+        "read": 11897090,
+        "wall": 0.8112868999887723,
+        "write": 92380
+      }
+    },
+    "B-6": {
+      "case": "B-6",
+      "certificates_checked": 6,
+      "controller": {
+        "case": "B-6",
+        "controller_io": {
+          "read": 37440,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 4096
+        },
+        "seal": "6df481f78e41a06d3e3844fb6b36219d88a3f60ff635e012136d10b58b061fb2"
+      },
+      "event_rows": 123,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 920,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "90ea0146f7dc97dbcce2f59bcbc7ea4f925f9b9be0b84d9586af985c783ab1b9",
+            "events": 1476,
+            "ops": 419008,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.0105829999956768,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "unit": {
+              "P": 1,
+              "S": 1,
+              "representatives": 1
+            }
+          }
+        },
+        "1": {
+          "attempt_finish_raw_offset": 3441,
+          "charged_menu_bound": 7260,
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "853f0ce02ff19ef528d6c846657ba943c066fbe7bf8c3d32d0691670b68c9b96",
+            "events": 7353,
+            "ops": 1766816,
+            "pending": null,
+            "state_stack": [],
+            "states": 7260,
+            "wall": 0.04567189997760579,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 0,
+              "representatives": 9
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 31683,
+          "charged_menu_bound": 20328,
+          "measurement": {
+            "cpu": 0.125,
+            "digest": "396170bfed444dfee8052e62fe2d2682a080d2041f8e51bae718d94e2fa9b8b1",
+            "events": 20823,
+            "ops": 5839872,
+            "pending": null,
+            "state_stack": [],
+            "states": 20328,
+            "wall": 0.13974620000226423,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 0,
+              "S": 0,
+              "representatives": 16
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 1,
+              "representatives": 8
+            },
+            "mixed": {
+              "P": 2,
+              "S": 1,
+              "representatives": 82
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 29652,
+        "ops": 8025696,
+        "states": 29040
+      },
+      "original_differences_checked": 72,
+      "original_digests": {
+        "P": "8ba678ccec983170d3da1fbb15f088832111cfdf0fc049d415a3e8fcd28a94a3",
+        "S": "58663b1896a4f9093d6e06653bc10f921bbc3a9c8b6ee51fe8a1de0da5513b54"
+      },
+      "raw_bytes": 34587,
+      "sample_receipts": {
+        "0/unit/PS": {
+          "G": [],
+          "S": [],
+          "a": 3,
+          "charged_state": 589,
+          "complete": "PS",
+          "difference_hole_owners": [],
+          "label_hole_owners": [],
+          "location": "unit",
+          "path_G": [],
+          "raw_event_offset": 251,
+          "sign": 1,
+          "witness_key_sha256": "d44d0da86e825c02cca2fb0a6cf22a0fcea2ecd797a4c81072dd43d7cc41d866"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 28,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6
+          ],
+          "raw_event_offset": 1300,
+          "sign": 1,
+          "witness_key_sha256": "3f8d647e3700b70fe3a35e3309b7635facff264fe5762f1ebe8f74b4f4c088d0"
+        },
+        "2/central/local-only": {
+          "G": [
+            4,
+            8
+          ],
+          "S": [
+            2,
+            3
+          ],
+          "a": 2,
+          "charged_state": 5906,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              4,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ],
+            [
+              5,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            4,
+            5
+          ],
+          "raw_event_offset": 17237,
+          "sign": 1,
+          "witness_key_sha256": "e410aceb33684126533388a05e4335dfa6be81fe065e43933f0511f938024b59"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 100,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 4345,
+          "sign": 1,
+          "witness_key_sha256": "66c355fdb859d39f9a8dd0e0b9f1c74fe2ce11ef16d51bec8c7447da591d33d7"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            3,
+            7
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 26,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              7,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HL"
+            ],
+            [
+              3,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "b:u:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 3831,
+          "sign": 1,
+          "witness_key_sha256": "6213308a25b1f09f35824f8d2938dabd9e4394d91cd6443c792d4f0b3d2ae85a"
+        },
+        "2/mixed/P": {
+          "G": [
+            3,
+            7
+          ],
+          "S": [
+            1,
+            6
+          ],
+          "a": 1,
+          "charged_state": 510,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              3,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              7,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              7,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            7
+          ],
+          "raw_event_offset": 7366,
+          "sign": 1,
+          "witness_key_sha256": "573045956850e225fffa7611da805a83ccc491dce936919b6a122297f4699b33"
+        },
+        "2/mixed/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 2,
+          "charged_state": 10093,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              8,
+              "l:b:u:0:0"
+            ],
+            [
+              9,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 28667,
+          "sign": -1,
+          "witness_key_sha256": "47617812a3547ee7a6288e7ae39cbc384bb636646257bc64ca55542fde023bf7"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            4,
+            6
+          ],
+          "S": [
+            1,
+            3
+          ],
+          "a": 1,
+          "charged_state": 147,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              4,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              4,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            4,
+            7
+          ],
+          "raw_event_offset": 5080,
+          "sign": 1,
+          "witness_key_sha256": "1ebe5919567817a7128ae058c3c267a54221019327d41aa304fa2bd89a70a335"
+        }
+      },
+      "seal_sha256": "6df481f78e41a06d3e3844fb6b36219d88a3f60ff635e012136d10b58b061fb2",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.328125,
+        "memory_limit": 1073741824,
+        "peak_commit": 14979072,
+        "read": 12929197,
+        "wall": 1.3488317000155803,
+        "write": 1086356
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.328125,
+        "memory_limit": 1073741824,
+        "peak_commit": 14979072,
+        "read": 11846689,
+        "wall": 0.3488317000155803,
+        "write": 37780
+      }
+    },
+    "C-12": {
+      "case": "C-12",
+      "certificates_checked": 5,
+      "controller": {
+        "case": "C-12",
+        "controller_io": {
+          "read": 45132,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 12288
+        },
+        "seal": "edb4b378713c2db43906f010f60e852ff9bd683613d29ef2c19da493153b87b7"
+      },
+      "event_rows": 144,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 253,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "4353a006dfec8a1711adee4afde827b6faa068211b3a3565dbad2f2f9eeb18ca",
+            "events": 1471,
+            "ops": 338016,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.01112090001697652,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 3282,
+          "charged_menu_bound": 14520,
+          "measurement": {
+            "cpu": 0.09375,
+            "digest": "80bdcbae71c2401c07c4c999e0de43caafa466a741b182bbfb436e77eef8e59a",
+            "events": 14679,
+            "ops": 3771424,
+            "pending": null,
+            "state_stack": [],
+            "states": 14520,
+            "wall": 0.0963832999987062,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 5,
+              "representatives": 5
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 38341,
+          "charged_menu_bound": 75504,
+          "measurement": {
+            "cpu": 0.515625,
+            "digest": "0cd8dee1331e761b6456ffc359bdf18e332fb1d76d83ce618e34903690b7b45e",
+            "events": 76595,
+            "ops": 18842176,
+            "pending": null,
+            "state_stack": [],
+            "states": 75504,
+            "wall": 0.5038444000238087,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 0,
+              "representatives": 3
+            },
+            "mixed": {
+              "P": 0,
+              "S": 0,
+              "representatives": 129
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 92745,
+        "ops": 22951616,
+        "states": 91476
+      },
+      "original_differences_checked": 90,
+      "original_digests": {
+        "P": "298831330bd110268f67ea0e55346ee306d00bcf06d8c09442de2cc195e30a21",
+        "S": "820e5603b216ebbf52c4eed4d08870edd244a7c872b4e2c47fb0863f14a18cd2"
+      },
+      "raw_bytes": 41142,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 2,
+          "charged_state": 3003,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12
+          ],
+          "raw_event_offset": 599,
+          "sign": 1,
+          "witness_key_sha256": "a5a49eda18bdcd2f7b757103e324ff2cbc49ab236ca06e55a4728a8fae359b7e"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            2,
+            12
+          ],
+          "S": [
+            12,
+            13
+          ],
+          "a": 3,
+          "charged_state": 47168,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "HH"
+            ],
+            [
+              12,
+              [
+                "v",
+                "w"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              15,
+              "v"
+            ],
+            [
+              16,
+              "l:b:u:0:2"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            11,
+            12
+          ],
+          "raw_event_offset": 28843,
+          "sign": 1,
+          "witness_key_sha256": "ea1b0625d6669dda399c30c5359486250c11aef09f44f5b9332922b27e38be1c"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            2,
+            14
+          ],
+          "S": [
+            2,
+            3
+          ],
+          "a": 1,
+          "charged_state": 1550,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              14,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:0"
+            ],
+            [
+              4,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            10,
+            11
+          ],
+          "raw_event_offset": 3673,
+          "sign": 1,
+          "witness_key_sha256": "6fa0e14167f4e3d0f5ad14e5c2c161849d2d6279b41b547963f56c0907306a36"
+        }
+      },
+      "seal_sha256": "edb4b378713c2db43906f010f60e852ff9bd683613d29ef2c19da493153b87b7",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.765625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16285696,
+        "read": 12943390,
+        "wall": 1.767121999990195,
+        "write": 1097472
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.765625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16285696,
+        "read": 11854326,
+        "wall": 0.767121999990195,
+        "write": 48896
+      }
+    },
+    "C-6": {
+      "case": "C-6",
+      "certificates_checked": 8,
+      "controller": {
+        "case": "C-6",
+        "controller_io": {
+          "read": 24978,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 6144
+        },
+        "seal": "53be3f093b1457e2efe252c25568c96fd695668ecaa8484a50d85d2bc3c2676f"
+      },
+      "event_rows": 72,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 251,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "259a09bc7cf85a6cf91afaa94cd7c21784049ddb1e483ad122e17066c87f7890",
+            "events": 1471,
+            "ops": 338016,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.010413599986350164,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 2931,
+          "charged_menu_bound": 7260,
+          "measurement": {
+            "cpu": 0.046875,
+            "digest": "13f47d2d9e03fb7e104f041063f4d407c97a783be4c4a4acf2cace5cc79501af",
+            "events": 7359,
+            "ops": 1913344,
+            "pending": null,
+            "state_stack": [],
+            "states": 7260,
+            "wall": 0.04997049999656156,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 5,
+              "representatives": 5
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 19480,
+          "charged_menu_bound": 20328,
+          "measurement": {
+            "cpu": 0.140625,
+            "digest": "47a6cbdeb7fd2181e18f03d9adcbb9df626d495bdd61a3c1afd1412ac444da6a",
+            "events": 20714,
+            "ops": 5386240,
+            "pending": null,
+            "state_stack": [],
+            "states": 20328,
+            "wall": 0.14346479999949224,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 0,
+              "representatives": 3
+            },
+            "mixed": {
+              "P": 3,
+              "S": 0,
+              "representatives": 57
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 29544,
+        "ops": 7637600,
+        "states": 29040
+      },
+      "original_differences_checked": 96,
+      "original_digests": {
+        "P": "025e130ba0a6a911f7c4a01f31abfe086ecb5405ae4e31c794b6feb3709c6b29",
+        "S": "8048abd947a559627750e45ca608209a882b678733f32c062daba8de67054d6c"
+      },
+      "raw_bytes": 22278,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 2,
+          "charged_state": 1551,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6
+          ],
+          "raw_event_offset": 598,
+          "sign": 1,
+          "witness_key_sha256": "a5a49eda18bdcd2f7b757103e324ff2cbc49ab236ca06e55a4728a8fae359b7e"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            2,
+            6
+          ],
+          "S": [
+            6,
+            7
+          ],
+          "a": 3,
+          "charged_state": 12683,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "HH"
+            ],
+            [
+              6,
+              [
+                "v",
+                "w"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              9,
+              "v"
+            ],
+            [
+              10,
+              "l:b:u:0:2"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            5,
+            6
+          ],
+          "raw_event_offset": 14134,
+          "sign": 1,
+          "witness_key_sha256": "1f8cc6cbc99c31cf8ab87196d4803531c7b0373912eb40aa5ebc3bc094a26ecc"
+        },
+        "2/mixed/P": {
+          "G": [
+            2,
+            5
+          ],
+          "S": [
+            2,
+            4
+          ],
+          "a": 3,
+          "charged_state": 14739,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              5,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              7,
+              "l:b:u:0:2"
+            ],
+            [
+              9,
+              "v"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            2,
+            5
+          ],
+          "raw_event_offset": 17239,
+          "sign": -1,
+          "witness_key_sha256": "ccfcdd00eb42d2d3d2b08555d390a9be42d6c2461b7b439a090bd2e72748e87c"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            2,
+            8
+          ],
+          "S": [
+            2,
+            3
+          ],
+          "a": 1,
+          "charged_state": 824,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:2"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:0"
+            ],
+            [
+              4,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            4,
+            5
+          ],
+          "raw_event_offset": 3322,
+          "sign": 1,
+          "witness_key_sha256": "ebbb2a45d26fb35baf8f9e3cc41bf47fdec8a0e8316d69a9098c3c0059c249a7"
+        }
+      },
+      "seal_sha256": "53be3f093b1457e2efe252c25568c96fd695668ecaa8484a50d85d2bc3c2676f",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.359375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15572992,
+        "read": 12905302,
+        "wall": 1.364867600001162,
+        "write": 1074048
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.359375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15572992,
+        "read": 11835102,
+        "wall": 0.3648676000011619,
+        "write": 25472
+      }
+    },
+    "D-12": {
+      "case": "D-12",
+      "certificates_checked": 19,
+      "controller": {
+        "case": "D-12",
+        "controller_io": {
+          "read": 102683,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 14336
+        },
+        "seal": "aead5e23c1137fa951b182d52a93922880e7a43b46bf8c0fa099312d9e506e4b"
+      },
+      "event_rows": 351,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 253,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "4353a006dfec8a1711adee4afde827b6faa068211b3a3565dbad2f2f9eeb18ca",
+            "events": 1471,
+            "ops": 338016,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.011113299988210201,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 3486,
+          "charged_menu_bound": 14520,
+          "measurement": {
+            "cpu": 0.09375,
+            "digest": "4131149df115d5d78f9bdba346ebe24ad999d74bcf6828c07fed40fbfaca851c",
+            "events": 14673,
+            "ops": 3778336,
+            "pending": null,
+            "state_stack": [],
+            "states": 14520,
+            "wall": 0.09436930000083521,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 5,
+              "representatives": 6
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 95443,
+          "charged_menu_bound": 75504,
+          "measurement": {
+            "cpu": 0.53125,
+            "digest": "c32fe3d15aa00c4c5aa1eb9ec54b7b93b0cf9a404119659644ea438002149eb3",
+            "events": 77185,
+            "ops": 21889472,
+            "pending": null,
+            "state_stack": [],
+            "states": 75504,
+            "wall": 0.5748285000154283,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 0,
+              "S": 8,
+              "representatives": 110
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 1,
+              "representatives": 11
+            },
+            "mixed": {
+              "P": 0,
+              "S": 5,
+              "representatives": 217
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 93329,
+        "ops": 26005824,
+        "states": 91476
+      },
+      "original_differences_checked": 342,
+      "original_digests": {
+        "P": "b8945c3ede492564f99439a5cf1b5625caae697a93317be11f9e7c82880aa551",
+        "S": "3ef324973683892ebffed1b8f91079a1a8c3575e9cb23fdfdea121675079b05c"
+      },
+      "raw_bytes": 98339,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 2,
+          "charged_state": 3003,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "l:v:0",
+                "v"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12
+          ],
+          "raw_event_offset": 600,
+          "sign": 1,
+          "witness_key_sha256": "31e2acbb0e3d14bed3cae539810c42faef268a45c46e7c96d66a0174dedd6eca"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            12
+          ],
+          "a": 3,
+          "charged_state": 7334,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            11
+          ],
+          "raw_event_offset": 2184,
+          "sign": -1,
+          "witness_key_sha256": "aa80412858b1fa37a6cf46984241680e327ef1e8069c19b07f0feb9744f31561"
+        },
+        "2/central/S": {
+          "G": [
+            4,
+            12
+          ],
+          "S": [
+            4,
+            12
+          ],
+          "a": 2,
+          "charged_state": 23822,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              12,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              4,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              6,
+              "l:b:u:0:0"
+            ],
+            [
+              14,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            6,
+            10
+          ],
+          "raw_event_offset": 44553,
+          "sign": 1,
+          "witness_key_sha256": "0be233f38d7d31d1160a1eb77ebb7fd36b0136ba2102b09fff5c06587b5cf569"
+        },
+        "2/central/local-only": {
+          "G": [
+            13,
+            14
+          ],
+          "S": [
+            2,
+            3
+          ],
+          "a": 2,
+          "charged_state": 20434,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              14,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              13,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ],
+            [
+              5,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            10,
+            11
+          ],
+          "raw_event_offset": 28403,
+          "sign": 1,
+          "witness_key_sha256": "f518ec70cc6470a42485d87d1787a561222544c27e7e0b495637d9a7e964346b"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 3,
+          "charged_state": 56606,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "l:v:0",
+                "v"
+              ],
+              "HH"
+            ],
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              15,
+              "v"
+            ],
+            [
+              16,
+              "l:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 94891,
+          "sign": -1,
+          "witness_key_sha256": "094b3576975a8072785623e7fe24cea5ec06a5f777ae4dc984c7013a6a3a5fc2"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            1,
+            14
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 52,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              14,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HL"
+            ],
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:0:0"
+            ],
+            [
+              3,
+              "l:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12,
+            13
+          ],
+          "raw_event_offset": 3878,
+          "sign": 1,
+          "witness_key_sha256": "d0adb4c11d888f795f84e44717636f4ff73dd93b760424956d73c86e1a949b50"
+        },
+        "2/mixed/S": {
+          "G": [
+            2,
+            8
+          ],
+          "S": [
+            2,
+            8
+          ],
+          "a": 1,
+          "charged_state": 2157,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ],
+            [
+              8,
+              [
+                "l:v:0",
+                "v"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:0"
+            ],
+            [
+              9,
+              "l:v:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            1,
+            11
+          ],
+          "raw_event_offset": 18531,
+          "sign": 1,
+          "witness_key_sha256": "2a11244a86cf182c4ea8ed69d1c6b2dedfb7bbb4e9914e7ca962824379ee417a"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            2,
+            14
+          ],
+          "S": [
+            1,
+            3
+          ],
+          "a": 1,
+          "charged_state": 227,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              14,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:v:0"
+            ],
+            [
+              4,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            10,
+            13
+          ],
+          "raw_event_offset": 4400,
+          "sign": 1,
+          "witness_key_sha256": "32c8d246f63fcea29c11c17057a468cb74d2f9b7e7cac84b5492f441a984b117"
+        }
+      },
+      "seal_sha256": "aead5e23c1137fa951b182d52a93922880e7a43b46bf8c0fa099312d9e506e4b",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.84375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15732736,
+        "read": 13058503,
+        "wall": 1.8321522999904118,
+        "write": 1154666
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.84375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15732736,
+        "read": 11912243,
+        "wall": 0.8321522999904118,
+        "write": 106090
+      }
+    },
+    "D-6": {
+      "case": "D-6",
+      "certificates_checked": 17,
+      "controller": {
+        "case": "D-6",
+        "controller_io": {
+          "read": 44481,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 4096
+        },
+        "seal": "7db37b5ba2b7bcb8c7f9a397b9f82645757f851dc2eaba164a8bfaffdfba1577"
+      },
+      "event_rows": 141,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 251,
+          "charged_menu_bound": 1452,
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "259a09bc7cf85a6cf91afaa94cd7c21784049ddb1e483ad122e17066c87f7890",
+            "events": 1471,
+            "ops": 338016,
+            "pending": null,
+            "state_stack": [],
+            "states": 1452,
+            "wall": 0.010726400010753423,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 3134,
+          "charged_menu_bound": 7260,
+          "measurement": {
+            "cpu": 0.046875,
+            "digest": "dfe4f6a400814624ecc783676666457b6162ce48181b73390e97dc72dc763a87",
+            "events": 7353,
+            "ops": 1919488,
+            "pending": null,
+            "state_stack": [],
+            "states": 7260,
+            "wall": 0.047766299976501614,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 5,
+              "representatives": 6
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 38762,
+          "charged_menu_bound": 20328,
+          "measurement": {
+            "cpu": 0.140625,
+            "digest": "662a00c1bd7371e10a54db263e961674435442b0b0a4cd12d0fc94be08112c45",
+            "events": 20909,
+            "ops": 6335680,
+            "pending": null,
+            "state_stack": [],
+            "states": 20328,
+            "wall": 0.14626869998755865,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 0,
+              "S": 2,
+              "representatives": 20
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 1,
+              "representatives": 11
+            },
+            "mixed": {
+              "P": 4,
+              "S": 5,
+              "representatives": 97
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 29733,
+        "ops": 8593184,
+        "states": 29040
+      },
+      "original_differences_checked": 204,
+      "original_digests": {
+        "P": "f79f868c9ce861bf66780112f89510f1d9efaf3636530d61ac7330b3e7518658",
+        "S": "c827ed857c9b1a34aa9bdf6833451f4f4fd182513a5ec044ca0ba6e456d7aa1b"
+      },
+      "raw_bytes": 41649,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 2,
+          "charged_state": 1551,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "l:v:0",
+                "v"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6
+          ],
+          "raw_event_offset": 598,
+          "sign": 1,
+          "witness_key_sha256": "31e2acbb0e3d14bed3cae539810c42faef268a45c46e7c96d66a0174dedd6eca"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            6
+          ],
+          "a": 3,
+          "charged_state": 3704,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            5
+          ],
+          "raw_event_offset": 1975,
+          "sign": -1,
+          "witness_key_sha256": "29d733309e5f84d6c56fa2f701ceaaa704daa5e0dab465706cdac5422a7fca8e"
+        },
+        "2/central/S": {
+          "G": [
+            4,
+            6
+          ],
+          "S": [
+            4,
+            6
+          ],
+          "a": 2,
+          "charged_state": 7124,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              4,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              6,
+              "l:b:u:0:0"
+            ],
+            [
+              8,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            1,
+            4
+          ],
+          "raw_event_offset": 22412,
+          "sign": 1,
+          "witness_key_sha256": "3d2db697761416b6c51dfb5992b49a409f0dc5a078db9a7bc60d8932965a15a9"
+        },
+        "2/central/local-only": {
+          "G": [
+            7,
+            8
+          ],
+          "S": [
+            2,
+            3
+          ],
+          "a": 2,
+          "charged_state": 5914,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              7,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ],
+            [
+              5,
+              "l:b:u:0:1"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            4,
+            5
+          ],
+          "raw_event_offset": 15866,
+          "sign": 1,
+          "witness_key_sha256": "206d1d14d6f2c91b2666339e899c2fe176b396e5fb44c5b38b78b64246d24250"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 3,
+          "charged_state": 15224,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "l:v:0",
+                "v"
+              ],
+              "HH"
+            ],
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              9,
+              "v"
+            ],
+            [
+              10,
+              "l:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 38282,
+          "sign": -1,
+          "witness_key_sha256": "094b3576975a8072785623e7fe24cea5ec06a5f777ae4dc984c7013a6a3a5fc2"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            1,
+            8
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 52,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HL"
+            ],
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:0:0"
+            ],
+            [
+              3,
+              "l:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            7
+          ],
+          "raw_event_offset": 3526,
+          "sign": 1,
+          "witness_key_sha256": "ec6d1c699f364c7682d3ac9855b02351c1899f3d810a9f2838500dfdb5be2c78"
+        },
+        "2/mixed/P": {
+          "G": [
+            2,
+            7
+          ],
+          "S": [
+            1,
+            4
+          ],
+          "a": 1,
+          "charged_state": 348,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              7,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:v:0"
+            ],
+            [
+              5,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            2,
+            7
+          ],
+          "raw_event_offset": 4548,
+          "sign": 1,
+          "witness_key_sha256": "d4b4fea30e8d06af8dd2914e502f1775e1cfdb2e6283e38afe89a48bdc0945ce"
+        },
+        "2/mixed/S": {
+          "G": [
+            2,
+            5
+          ],
+          "S": [
+            2,
+            5
+          ],
+          "a": 1,
+          "charged_state": 1068,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ],
+            [
+              5,
+              [
+                "l:v:0",
+                "v"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:0:0"
+            ],
+            [
+              6,
+              "l:v:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            1,
+            5
+          ],
+          "raw_event_offset": 10844,
+          "sign": 1,
+          "witness_key_sha256": "08bbed1a6fdb24a5bc906e0a989bc66154f57843e3e9189596341f4ab125ef4c"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            2,
+            8
+          ],
+          "S": [
+            1,
+            3
+          ],
+          "a": 1,
+          "charged_state": 227,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:v:0"
+            ],
+            [
+              4,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            4,
+            7
+          ],
+          "raw_event_offset": 4040,
+          "sign": 1,
+          "witness_key_sha256": "58c1df99980a031fcf834591a44b4ae06f4a4d343a239968094d19b9934eb4d5"
+        }
+      },
+      "seal_sha256": "7db37b5ba2b7bcb8c7f9a397b9f82645757f851dc2eaba164a8bfaffdfba1577",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15810560,
+        "read": 12944775,
+        "wall": 1.3560351000051014,
+        "write": 1093424
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 0.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15810560,
+        "read": 11855199,
+        "wall": 0.3560351000051014,
+        "write": 44848
+      }
+    },
+    "E-14": {
+      "case": "E-14",
+      "certificates_checked": 19,
+      "controller": {
+        "case": "E-14",
+        "controller_io": {
+          "read": 257246,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 131072
+        },
+        "seal": "f160ab1d7db350ed47c820907dca19935c270baa2a15dfe198cde578e5c4fb15"
+      },
+      "event_rows": 831,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 253,
+          "charged_menu_bound": 10094,
+          "measurement": {
+            "cpu": 0.078125,
+            "digest": "91f5d13622050bfe4af8315c962efff848503a9f615212062248ea610153634e",
+            "events": 10116,
+            "ops": 2584944,
+            "pending": null,
+            "state_stack": [],
+            "states": 10094,
+            "wall": 0.08688029999029823,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 7121,
+          "charged_menu_bound": 121128,
+          "measurement": {
+            "cpu": 0.8125,
+            "digest": "8020683ed173ee74fe1c87d32857e9a7c0390c560cbb381946d1bb65611b4bc6",
+            "events": 121399,
+            "ops": 31432192,
+            "pending": null,
+            "state_stack": [],
+            "states": 121128,
+            "wall": 0.8889187999884598,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 23
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 232619,
+          "charged_menu_bound": 757050,
+          "measurement": {
+            "cpu": 5.34375,
+            "digest": "3b256ae82c71a166fedecd7e40b447240a523d375bc3885fb510fb7611db7c9e",
+            "events": 760667,
+            "ops": 203668368,
+            "pending": null,
+            "state_stack": [],
+            "states": 757050,
+            "wall": 5.744723900017561,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 4,
+              "representatives": 94
+            },
+            "mixed": {
+              "P": 4,
+              "S": 9,
+              "representatives": 707
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 892182,
+        "ops": 237685504,
+        "states": 888272
+      },
+      "original_differences_checked": 399,
+      "original_digests": {
+        "P": "977b3e064ab1dd7990a691b585dc3be88b0542b6cb8c0ea9d9b6027f719e7b3e",
+        "S": "962f09d3ff3a340ad85cb6843a0ebc69a46219b5c1c02601476cb6613535df59"
+      },
+      "raw_bytes": 235438,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            2
+          ],
+          "S": [
+            2
+          ],
+          "a": 2,
+          "charged_state": 21488,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            12
+          ],
+          "raw_event_offset": 1872,
+          "sign": 1,
+          "witness_key_sha256": "1cd9bc33d48a6f5b26b09b7524a931e46c01ed33f728af75e1fd758306f6edfb"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 2,
+          "charged_state": 20904,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:1:1"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            14
+          ],
+          "raw_event_offset": 602,
+          "sign": 1,
+          "witness_key_sha256": "005a51c811e433cc37e200592f315931be4f3643527050572929ec9b500f5844"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            15
+          ],
+          "S": [
+            1,
+            15
+          ],
+          "a": 2,
+          "charged_state": 161259,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              15,
+              [
+                "v",
+                "w"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:1:1"
+            ],
+            [
+              17,
+              "v"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            13,
+            15
+          ],
+          "raw_event_offset": 135917,
+          "sign": 1,
+          "witness_key_sha256": "80f8202024978aab09d2c2e1c5bef36216e1749ea7ae397fcf2800ebd7b2e1cd"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            2,
+            3
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 110,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ],
+            [
+              3,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:u:0"
+            ],
+            [
+              3,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            14,
+            15
+          ],
+          "raw_event_offset": 7515,
+          "sign": 1,
+          "witness_key_sha256": "4acea639ecffc559242bb72d472b827bf892e774669a065237c0b172dd8d7a8c"
+        },
+        "2/mixed/P": {
+          "G": [
+            2,
+            11
+          ],
+          "S": [
+            3,
+            8
+          ],
+          "a": 1,
+          "charged_state": 23049,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              11,
+              [
+                "b:u:1",
+                "l:b:u:1:0"
+              ],
+              "CH"
+            ],
+            [
+              2,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ],
+            [
+              9,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            2,
+            11
+          ],
+          "raw_event_offset": 90173,
+          "sign": 1,
+          "witness_key_sha256": "3b74c9c8d981236364fa109f19b8f925d5382e4f7d6407dc4460aca1eb497b66"
+        },
+        "2/mixed/S": {
+          "G": [
+            1,
+            10
+          ],
+          "S": [
+            1,
+            10
+          ],
+          "a": 1,
+          "charged_state": 6364,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              10,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ],
+            [
+              11,
+              "l:b:u:1:1"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            15
+          ],
+          "raw_event_offset": 34815,
+          "sign": 1,
+          "witness_key_sha256": "5199a78e8171bfa2a30802e025bbfe2b7f3a78083527e2f669ed110b42ce9403"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            1,
+            13
+          ],
+          "S": [
+            1,
+            4
+          ],
+          "a": 1,
+          "charged_state": 1738,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              13,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              1,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ],
+            [
+              5,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            10,
+            15
+          ],
+          "raw_event_offset": 13031,
+          "sign": 1,
+          "witness_key_sha256": "485559d35f2599bbaad06526c2664f1c8073cfa67fbffc458a572e27039ab4e9"
+        }
+      },
+      "seal_sha256": "f160ab1d7db350ed47c820907dca19935c270baa2a15dfe198cde578e5c4fb15",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 7.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15585280,
+        "read": 13333435,
+        "wall": 7.879957600001944,
+        "write": 1352073
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 6.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15585280,
+        "read": 12050071,
+        "wall": 6.879957600001944,
+        "write": 303497
+      }
+    },
+    "E-7": {
+      "case": "E-7",
+      "certificates_checked": 22,
+      "controller": {
+        "case": "E-7",
+        "controller_io": {
+          "read": 126323,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 38912
+        },
+        "seal": "9a505107af8483220a68ad2603f5fb9bf09b5d3630e75fe30b89082632297a6b"
+      },
+      "event_rows": 412,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 251,
+          "charged_menu_bound": 10094,
+          "measurement": {
+            "cpu": 0.078125,
+            "digest": "dcece6136db50d8ef50515a7d125c2c46a35af835689685488fe4728d518575e",
+            "events": 10116,
+            "ops": 2584944,
+            "pending": null,
+            "state_stack": [],
+            "states": 10094,
+            "wall": 0.08877139998367056,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 6918,
+          "charged_menu_bound": 60564,
+          "measurement": {
+            "cpu": 0.40625,
+            "digest": "7b174a0d7cb1ddb2d098d922a982d7b8ab359b42a368296871805fbe04207187",
+            "events": 60751,
+            "ops": 15819168,
+            "pending": null,
+            "state_stack": [],
+            "states": 60564,
+            "wall": 0.43733630000497214,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 23
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 115532,
+          "charged_menu_bound": 201880,
+          "measurement": {
+            "cpu": 1.3125,
+            "digest": "bf04a2e1235da48817e64e94f576464bd0f0eadd09e7a4b59e31be573cf1ce27",
+            "events": 203404,
+            "ops": 56225120,
+            "pending": null,
+            "state_stack": [],
+            "states": 201880,
+            "wall": 1.501328199985437,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 4,
+              "representatives": 94
+            },
+            "mixed": {
+              "P": 8,
+              "S": 8,
+              "representatives": 288
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 274271,
+        "ops": 74629232,
+        "states": 272538
+      },
+      "original_differences_checked": 308,
+      "original_digests": {
+        "P": "821005a841644a79a6a7d7e3eeb5fd3c689bb1edaf8b8c56d7ef6790175c1148",
+        "S": "e6da3d186fe4b8411fceaced41e972ac30c86142f926038f0bd2da26dbe019ac"
+      },
+      "raw_bytes": 118347,
+      "sample_receipts": {
+        "1/endpoint/S": {
+          "G": [
+            2
+          ],
+          "S": [
+            2
+          ],
+          "a": 2,
+          "charged_state": 11394,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            5
+          ],
+          "raw_event_offset": 1865,
+          "sign": 1,
+          "witness_key_sha256": "1cd9bc33d48a6f5b26b09b7524a931e46c01ed33f728af75e1fd758306f6edfb"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 2,
+          "charged_state": 10810,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:1:1"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            7
+          ],
+          "raw_event_offset": 600,
+          "sign": 1,
+          "witness_key_sha256": "005a51c811e433cc37e200592f315931be4f3643527050572929ec9b500f5844"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            8
+          ],
+          "S": [
+            1,
+            8
+          ],
+          "a": 2,
+          "charged_state": 45178,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              8,
+              [
+                "v",
+                "w"
+              ],
+              "HL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              3,
+              "l:b:u:1:1"
+            ],
+            [
+              10,
+              "v"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            6,
+            8
+          ],
+          "raw_event_offset": 68259,
+          "sign": 1,
+          "witness_key_sha256": "e849ed4a20a73e4025dab39f064182e8699c9c844bbcabcfb99aa02dd23deddb"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            2,
+            3
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 110,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ],
+            [
+              3,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:u:0"
+            ],
+            [
+              3,
+              "l:b:u:1:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            7,
+            8
+          ],
+          "raw_event_offset": 7312,
+          "sign": 1,
+          "witness_key_sha256": "4acea639ecffc559242bb72d472b827bf892e774669a065237c0b172dd8d7a8c"
+        },
+        "2/mixed/P": {
+          "G": [
+            1,
+            8
+          ],
+          "S": [
+            1,
+            5
+          ],
+          "a": 1,
+          "charged_state": 2759,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              8,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "CH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ],
+            [
+              6,
+              "l:b:u:1:1"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            1,
+            8
+          ],
+          "raw_event_offset": 18626,
+          "sign": 1,
+          "witness_key_sha256": "e1122c22fa4e460f6b53767f6f1d188dae07c3a945b93dd4cc2b72a971b3fdcc"
+        },
+        "2/mixed/S": {
+          "G": [
+            1,
+            5
+          ],
+          "S": [
+            1,
+            5
+          ],
+          "a": 1,
+          "charged_state": 2459,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              5,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              1,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ],
+            [
+              6,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            1,
+            8
+          ],
+          "raw_event_offset": 15980,
+          "sign": 1,
+          "witness_key_sha256": "a873510e87a129cbcf7b14efab5d73d96e97d86f7ad238a89297856c26319b9b"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            1,
+            6
+          ],
+          "S": [
+            1,
+            4
+          ],
+          "a": 1,
+          "charged_state": 1738,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              1,
+              [
+                "b:u:1",
+                "l:b:u:1:1"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "l:b:u:1:0"
+            ],
+            [
+              5,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            8
+          ],
+          "raw_event_offset": 12752,
+          "sign": 1,
+          "witness_key_sha256": "af2b7dd65d30dab1289fa73bf749788362bf2e4d737117e35fb21dff8e41c09a"
+        }
+      },
+      "seal_sha256": "9a505107af8483220a68ad2603f5fb9bf09b5d3630e75fe30b89082632297a6b",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 2.96875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15507456,
+        "read": 13098881,
+        "wall": 3.1842074999876786,
+        "write": 1188130
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 1.96875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15507456,
+        "read": 11932613,
+        "wall": 2.1842074999876786,
+        "write": 139554
+      }
+    },
+    "F-14": {
+      "case": "F-14",
+      "certificates_checked": 8,
+      "controller": {
+        "case": "F-14",
+        "controller_io": {
+          "read": 134637,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 124928
+        },
+        "seal": "a8950be93b40dd9c594621d0d43df7819e489679b25b2ea94ec00797e7a75e84"
+      },
+      "event_rows": 401,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 253,
+          "charged_menu_bound": 10094,
+          "measurement": {
+            "cpu": 0.0625,
+            "digest": "91f5d13622050bfe4af8315c962efff848503a9f615212062248ea610153634e",
+            "events": 10116,
+            "ops": 2584944,
+            "pending": null,
+            "state_stack": [],
+            "states": 10094,
+            "wall": 0.0677187999826856,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 12618,
+          "charged_menu_bound": 121128,
+          "measurement": {
+            "cpu": 0.8125,
+            "digest": "173ce0a44d2e4b29c51a5e81bc44c6b9d7f0f3c5be3ea6c0d0873c0e9ed312ae",
+            "events": 121439,
+            "ops": 31807616,
+            "pending": null,
+            "state_stack": [],
+            "states": 121128,
+            "wall": 0.8615654000022914,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 2,
+              "S": 0,
+              "representatives": 20
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 22
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 110724,
+          "charged_menu_bound": 757050,
+          "measurement": {
+            "cpu": 4.921875,
+            "digest": "c3b3f99f648e35fc3b8aa5b2e0f9cb59ae882c46012551b8fcd6633f4d940d2f",
+            "events": 759218,
+            "ops": 197771728,
+            "pending": null,
+            "state_stack": [],
+            "states": 757050,
+            "wall": 5.5185453000012785,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 28
+            },
+            "mixed": {
+              "P": 0,
+              "S": 2,
+              "representatives": 324
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 890773,
+        "ops": 232164288,
+        "states": 888272
+      },
+      "original_differences_checked": 168,
+      "original_digests": {
+        "P": "65ca0bb487593687898acc8aba3c2ba1b0656cf25ab3b1b57a149d5677f99e68",
+        "S": "4439a394837e04e5d4ebf21ab4a1abaa54caa309708c0e3bec5133f325687585"
+      },
+      "raw_bytes": 113592,
+      "sample_receipts": {
+        "1/central/P": {
+          "G": [
+            6
+          ],
+          "S": [
+            5
+          ],
+          "a": 3,
+          "charged_state": 43887,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              8,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            6
+          ],
+          "raw_event_offset": 5562,
+          "sign": 1,
+          "witness_key_sha256": "669a3f75c465e160e7985f4d2d86c07d2dd9ac00ed78efa863318d6aa55938fd"
+        },
+        "1/central/local-only": {
+          "G": [
+            4
+          ],
+          "S": [
+            3
+          ],
+          "a": 3,
+          "charged_state": 42445,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              4,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              6,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            10
+          ],
+          "raw_event_offset": 4556,
+          "sign": 1,
+          "witness_key_sha256": "f03aa4a1a7d5eb13272f5d84c7ac44f4bfe516083eeca6ae5d66a5ab4abd8b2b"
+        },
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 3,
+          "charged_state": 40888,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            14
+          ],
+          "raw_event_offset": 1876,
+          "sign": 1,
+          "witness_key_sha256": "25175862bd7fc34660593a167fff9fefa99418cb81f21b2130ea9def389691ca"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 128,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            14
+          ],
+          "raw_event_offset": 599,
+          "sign": 1,
+          "witness_key_sha256": "3f8d647e3700b70fe3a35e3309b7635facff264fe5762f1ebe8f74b4f4c088d0"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 254,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            14,
+            15
+          ],
+          "raw_event_offset": 13333,
+          "sign": 1,
+          "witness_key_sha256": "66c355fdb859d39f9a8dd0e0b9f1c74fe2ce11ef16d51bec8c7447da591d33d7"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            3,
+            15
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 122,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              15,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HL"
+            ],
+            [
+              3,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "b:u:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            14,
+            15
+          ],
+          "raw_event_offset": 13057,
+          "sign": 1,
+          "witness_key_sha256": "b26e6bf7f0d06997f23ffa3bf74982cdee31132ca5a7d38bff6dc00aa96ac1e9"
+        },
+        "2/mixed/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 3,
+          "charged_state": 303350,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ],
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:1"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "b:v:0"
+            ],
+            [
+              5,
+              "l:b:v:0:1"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            14,
+            15
+          ],
+          "raw_event_offset": 82701,
+          "sign": 1,
+          "witness_key_sha256": "8e33a776469d8a6fa1bf1a7c8c323b592b9aaaeb05cdc258a05e6b3cebe5b799"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            5,
+            13
+          ],
+          "S": [
+            1,
+            4
+          ],
+          "a": 1,
+          "charged_state": 1564,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              13,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              5,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              5,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            10,
+            15
+          ],
+          "raw_event_offset": 15909,
+          "sign": 1,
+          "witness_key_sha256": "1f7d04f2bc11ef74d798bdf137f800c74ce8519877362299543094c0068eefe4"
+        }
+      },
+      "seal_sha256": "a8950be93b40dd9c594621d0d43df7819e489679b25b2ea94ec00797e7a75e84",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 6.984375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15396864,
+        "read": 13090459,
+        "wall": 7.61984569998458,
+        "write": 1230213
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 5.984375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15396864,
+        "read": 11928945,
+        "wall": 6.61984569998458,
+        "write": 181637
+      }
+    },
+    "F-7": {
+      "case": "F-7",
+      "certificates_checked": 8,
+      "controller": {
+        "case": "F-7",
+        "controller_io": {
+          "read": 63539,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 40960
+        },
+        "seal": "eb56289002e7800ff46141f247c35b5d31a619860fa9446bc6edead5359e2229"
+      },
+      "event_rows": 192,
+      "lane_scopes": {
+        "0": {
+          "attempt_finish_raw_offset": 251,
+          "charged_menu_bound": 10094,
+          "measurement": {
+            "cpu": 0.0625,
+            "digest": "dcece6136db50d8ef50515a7d125c2c46a35af835689685488fe4728d518575e",
+            "events": 10116,
+            "ops": 2584944,
+            "pending": null,
+            "state_stack": [],
+            "states": 10094,
+            "wall": 0.06627589999698102,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {}
+        },
+        "1": {
+          "attempt_finish_raw_offset": 8161,
+          "charged_menu_bound": 60564,
+          "measurement": {
+            "cpu": 0.390625,
+            "digest": "ba471f203ead488db1a00c22a423ecc808e862283c2eec729b6c6406c3592901",
+            "events": 60747,
+            "ops": 15859232,
+            "pending": null,
+            "state_stack": [],
+            "states": 60564,
+            "wall": 0.4061568999895826,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "central": {
+              "P": 0,
+              "S": 0,
+              "representatives": 6
+            },
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 22
+            }
+          }
+        },
+        "2": {
+          "attempt_finish_raw_offset": 52424,
+          "charged_menu_bound": 201880,
+          "measurement": {
+            "cpu": 1.359375,
+            "digest": "50b219d2c1ce4aac5390848ad365c2722e419abbf6552924810dbc5658a18d43",
+            "events": 202668,
+            "ops": 53434336,
+            "pending": null,
+            "state_stack": [],
+            "states": 201880,
+            "wall": 1.5669716999982484,
+            "within_time": true
+          },
+          "status": "COMPLETE",
+          "tally_checked": {
+            "endpoint": {
+              "P": 0,
+              "S": 2,
+              "representatives": 28
+            },
+            "mixed": {
+              "P": 2,
+              "S": 2,
+              "representatives": 129
+            }
+          }
+        }
+      },
+      "ordered_counts": {
+        "attempts": 3,
+        "events": 273531,
+        "ops": 71878512,
+        "states": 272538
+      },
+      "original_differences_checked": 112,
+      "original_digests": {
+        "P": "f093390e207aa0cd92e54be09c795968075bb28a522e1591d667d119149d5f89",
+        "S": "71c0361617579d1108802279eae782aeff28a239bab1c3dec3d62cd29427fdf3"
+      },
+      "raw_bytes": 55284,
+      "sample_receipts": {
+        "1/central/local-only": {
+          "G": [
+            4
+          ],
+          "S": [
+            3
+          ],
+          "a": 3,
+          "charged_state": 22257,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              4,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              6,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "central",
+          "path_G": [
+            3
+          ],
+          "raw_event_offset": 4377,
+          "sign": 1,
+          "witness_key_sha256": "f03aa4a1a7d5eb13272f5d84c7ac44f4bfe516083eeca6ae5d66a5ab4abd8b2b"
+        },
+        "1/endpoint/S": {
+          "G": [
+            1
+          ],
+          "S": [
+            1
+          ],
+          "a": 3,
+          "charged_state": 20700,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            7
+          ],
+          "raw_event_offset": 1867,
+          "sign": 1,
+          "witness_key_sha256": "25175862bd7fc34660593a167fff9fefa99418cb81f21b2130ea9def389691ca"
+        },
+        "1/endpoint/local-only": {
+          "G": [
+            2
+          ],
+          "S": [
+            1
+          ],
+          "a": 1,
+          "charged_state": 128,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            7
+          ],
+          "raw_event_offset": 598,
+          "sign": 1,
+          "witness_key_sha256": "3f8d647e3700b70fe3a35e3309b7635facff264fe5762f1ebe8f74b4f4c088d0"
+        },
+        "2/endpoint/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 254,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HH"
+            ],
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            7,
+            8
+          ],
+          "raw_event_offset": 8871,
+          "sign": 1,
+          "witness_key_sha256": "66c355fdb859d39f9a8dd0e0b9f1c74fe2ce11ef16d51bec8c7447da591d33d7"
+        },
+        "2/endpoint/local-only": {
+          "G": [
+            3,
+            8
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 1,
+          "charged_state": 122,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              8,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "HL"
+            ],
+            [
+              3,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "LL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              3,
+              "b:u:0"
+            ]
+          ],
+          "location": "endpoint",
+          "path_G": [
+            7,
+            8
+          ],
+          "raw_event_offset": 8599,
+          "sign": 1,
+          "witness_key_sha256": "2213ec6222b193345b66a414d2d29489461765d89e45d6477a21cb51f3bd97fe"
+        },
+        "2/mixed/P": {
+          "G": [
+            2,
+            5
+          ],
+          "S": [
+            5,
+            7
+          ],
+          "a": 2,
+          "charged_state": 66934,
+          "complete": "P",
+          "difference_hole_owners": [
+            [
+              5,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "CL"
+            ],
+            [
+              2,
+              [
+                "v",
+                "w"
+              ],
+              "HH"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "l:b:u:0:0"
+            ],
+            [
+              6,
+              "l:b:v:0:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            2,
+            5
+          ],
+          "raw_event_offset": 35497,
+          "sign": -1,
+          "witness_key_sha256": "2f971e44f00fbd957f1947d41132af6ed2028576cdf4331933ad01fadfff99c5"
+        },
+        "2/mixed/S": {
+          "G": [
+            1,
+            2
+          ],
+          "S": [
+            1,
+            2
+          ],
+          "a": 3,
+          "charged_state": 81282,
+          "complete": "S",
+          "difference_hole_owners": [
+            [
+              2,
+              [
+                "b:v:0",
+                "l:b:v:0:0"
+              ],
+              "LL"
+            ],
+            [
+              1,
+              [
+                "b:v:0",
+                "l:b:v:0:1"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              4,
+              "b:v:0"
+            ],
+            [
+              5,
+              "l:b:v:0:1"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            7,
+            8
+          ],
+          "raw_event_offset": 40078,
+          "sign": 1,
+          "witness_key_sha256": "8e33a776469d8a6fa1bf1a7c8c323b592b9aaaeb05cdc258a05e6b3cebe5b799"
+        },
+        "2/mixed/local-only": {
+          "G": [
+            5,
+            6
+          ],
+          "S": [
+            1,
+            4
+          ],
+          "a": 1,
+          "charged_state": 1564,
+          "complete": "",
+          "difference_hole_owners": [
+            [
+              6,
+              [
+                "b:u:0",
+                "l:b:u:0:0"
+              ],
+              "CH"
+            ],
+            [
+              5,
+              [
+                "b:u:0",
+                "u"
+              ],
+              "CL"
+            ]
+          ],
+          "label_hole_owners": [
+            [
+              2,
+              "b:v:0"
+            ],
+            [
+              5,
+              "b:u:0"
+            ]
+          ],
+          "location": "mixed",
+          "path_G": [
+            3,
+            8
+          ],
+          "raw_event_offset": 11269,
+          "sign": 1,
+          "witness_key_sha256": "13d2fa7caf1bcb8064b1a2cab5dfa13257c9e11f22086fd86eb0df3cbdbe89fc"
+        }
+      },
+      "seal_sha256": "eb56289002e7800ff46141f247c35b5d31a619860fa9446bc6edead5359e2229",
+      "status": "SEALED",
+      "unvisited_lanes": [],
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 2.953125,
+        "memory_limit": 1073741824,
+        "peak_commit": 15273984,
+        "read": 12973488,
+        "wall": 3.19268429998192,
+        "write": 1125119
+      },
+      "worker_native": {
+        "active_process_limit": 1,
+        "cpu": 1.953125,
+        "memory_limit": 1073741824,
+        "peak_commit": 15273984,
+        "read": 11870279,
+        "wall": 2.19268429998192,
+        "write": 76543
+      }
+    }
+  },
+  "roster": {
+    "bytes": 18700,
+    "sha256": "0b2466d7a635da989739b3525e7188ba585d7f884120752e5a94161256f9f717"
+  },
+  "scope": "Actual frozen originals and literal retained receipts only. Recorded traversal counts are not independent exhaustion. Path is the sole registered supplier.",
+  "source_sha256": "3e6cd09c8e087d0798910084ed49a306a657dc8a7a0f66e96a29e0c907064642",
+  "status": "PASS_RETAINED_SCOPE",
+  "totals": {
+    "attempts": 36,
+    "events": 2822612,
+    "ops": 750753888,
+    "states": 2803684
+  },
+  "unsealed": null,
+  "unvisited": []
+}
