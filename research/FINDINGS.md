@@ -8782,7 +8782,7 @@ Exact long unit transitions compress to two-port alpha certificates at q≥max(1
 
 ## D387 structural exception budgets and endpoint transport
 
-**Status:** independently reviewed symbolic Development pending Director C01/S04. All Discovery is PROVISIONAL.
+**Status:** Director-accepted at separate exact symbolic scope. All Discovery stays PROVISIONAL. [D387 acceptance](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/D387_ACCEPTANCE.md)
 
 D387 proves arbitrary-slack high-forest compression and an exact central deletion budget. Named endpoint templates transport on the exact collision guards, with independently supplied even-bank bypasses and exact terminal star or supplied path reconstruction. The bounded evidence and its mechanistic limits are in the single synthesis. The original D358 R₀ and A4 remain open. [Theorems](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/PROOFS.md) · [Independent selectors](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SELECTOR.md) · [Synthesis](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md)
 
@@ -8792,7 +8792,7 @@ D387 proves arbitrary-slack high-forest compression and an exact central deletio
   "id": "K-D387-STRUCTURAL-EXCEPTION-BUDGETS",
   "title": "Structural exception budgets and exact endpoint template transport",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D387"
   ],
@@ -8805,7 +8805,7 @@ D387 proves arbitrary-slack high-forest compression and an exact central deletio
   "mechanism": "Separate high weights into a forest of offset sums, derive absolute deletion budgets for central holes and transport named endpoint compatibility by affine offsets.",
   "input": "Actual named rooted frontier, exact incoming and outgoing palettes, actual hole and exceptional-edge supports.",
   "topology": "Arbitrary qualifying windows, with scoped constructive one- and two-section suppliers.",
-  "domain": "Independent symbolic review, pending Director acceptance. Registered Discovery outcomes PROVISIONAL.",
+  "domain": "Director-accepted at exact symbolic scope. Registered Discovery outcomes PROVISIONAL.",
   "ports": "Actual incoming root, outgoing boundary leaf and original exceptional incidences.",
   "resources": "Exact full-alphabet partitions, physical central and endpoint holes, inherited owners and distinct exceptional weights.",
   "output": "General high-forest model, all-central reduction, exact magnitude transport and scoped independent suppliers.",
