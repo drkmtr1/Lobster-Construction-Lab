@@ -8189,3 +8189,56 @@ D372 completed one bounded Discovery panel and separate reviews. Candidate symbo
   "supersedes": []
 }
 ```
+
+
+## D373 reflection folding and independent cut expansion
+
+D373 gives exact four-host binomial and general reflected fixed-word parity, a sharp six-edge D290 guarantee for the stated penultimate cut, and scoped independently supplied full-core odd allocations with three junctions and unbounded heterogeneous anchor quotas. The wider adaptive composition gives ordinary witnesses. No strict ordinary-union expansion or A4 closure is claimed. The four selected D372 records retain their PROVISIONAL counts. D373 awaits independent Director C01/S04. [Proofs](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/PROOFS.md) [Supply](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md) [Closeout](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D373-REFLECTED-CUT-EXPANSION",
+  "title": "Reflected parity and independent cut expansion",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D373"
+  ],
+  "aliases": [
+    "four-host block",
+    "reflection folded coefficient",
+    "independent D290 cut",
+    "heterogeneous auxiliary widths",
+    "three-junction odd fibers"
+  ],
+  "mechanism": "Fold physical resource and host reflections to factor parity, and construct independent D290 band inventories with exact forced debits.",
+  "input": "Actual named caterpillar base or a reflected literal residual with compatible physical quotas.",
+  "topology": "Exact independent branched family with three junctions, general conditional literal quotient, and bounded single-quartet structural scope.",
+  "domain": "Independently reviewed symbolic four-host, reflected quotient, ordinary augmentation and full-core supplier under stated guards.",
+  "ports": "Actual reflected host identities, exact cut thresholds, enlarged labels and actual auxiliary anchors.",
+  "resources": "Named old edge spectrum, free labels, difference bands, physical quotas and shared load coefficients.",
+  "output": "Exact binomial or fixed-word parity and independently supplied full-core odd frames on the proved family.",
+  "exclusion": "Fixed-base earlier-width interference, and seven-core-leaf obstruction for the mixed single-quartet route. A4 remains open.",
+  "dependencies": [
+    "K-D372-QUOTA-SUPPORTED-GEOMETRY",
+    "K-D371-JOINT-MOMENT-BINARY-SPECTRA"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/PROOFS.md",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D373 reflection folding and independent cut expansion",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/MATH_REVIEW.md",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/RETAINED_SYNTHESIS.md",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/DECISION.md",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/CUSTODY_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

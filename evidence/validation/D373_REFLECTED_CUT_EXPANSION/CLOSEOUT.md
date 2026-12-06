@@ -1,0 +1,11 @@
+# D373 terminal closeout
+
+D373 completed the authorized symbolic synthesis and independent-supply investigation. Separate D372 Director acceptance was published and independently verified before Development. All six D372 Discovery outcomes, their support corrections, seals, and every older contract and evidence classification retain exact roles and scopes. The original four requested frame records were inspected, with no new scientific evaluations, counts or reruns. [Intake](INTAKE.md) [Prior acceptance](D372_ACCEPTANCE.md) [Retained synthesis](RETAINED_SYNTHESIS.md)
+
+- The four-host coefficient is exactly binomial when the stated divisibility holds. General physical reflection yields a half-sized fixed-word parity coefficient, including holes, midpoints and shared actual variables.
+- Six D290 spine edges suffice for the penultimate cut with the required quartet. The five-edge path shows sharpness for this guarantee. Exact larger-threshold auxiliary anchors give mixed ordinary supply, while port separation bounds fixed-base prior-width growth.
+- The explicit independent three-junction construction forces auxiliary labels through literal largest-weight debits and retains the exact binomial full original-core coefficient for arbitrarily many heterogeneous actual host quotas. A separate growing-base construction supplies arbitrary finite numbers of reflected blocks at ordinary scope. The mixed single-quartet architecture excludes seven or more actual core leaves, without excluding other solution routes. [Proofs](PROOFS.md) [Independent supply and limits](SUPPLY.md)
+
+Separate mathematical and custody reviews passed. No numerical promotion or strict ordinary-union enlargement is claimed. A4 remains open on the original D358 residual. The remaining missing theorem is an independent selector supplying compatible geometry and a full odd allocation across arbitrary actual structures, or an exact ordinary bypass. D373 is the second related task since the Director's full D369–D371 S04. No successor is selected. [Mathematical review](MATH_REVIEW.md) [Custody review](CUSTODY_REVIEW.md) [Decision](DECISION.md) [Account](ACCOUNT.md) [Manifest](MANIFEST.json)
+
+**STOP for independent Director C01/S04 review of D373.**

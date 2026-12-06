@@ -2075,3 +2075,8 @@ For A4 on the original fixed D358 residual, independently choose an admissible a
 ## D372 independent simultaneous selection
 
 A4.2 still needs an independent rule translating actual topology and quotas into compatible geometric labels, exact eligible support and an odd target load. A4.3 must cover arbitrary actual quota, branch and spine structure throughout the original residual. A repeat-direction argument additionally needs literal cycle options, a proved target layer and parity compatibility across every shared component. Nonbinary, reconstruction, renewal and exact ordinary alternatives remain available. [Closure worksheet](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/DECISION.md) [Synthesis](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md)
+
+
+## D373 independent structured geometry throughout the original residual
+
+Jointly supply the actual independent geometry and odd allocation across the fixed D358 R₀, or prove an exact ordinary bypass. Folded parity requires reflected literal resources and invariant actual quotas. The explicit mixed debits give full-fiber oddness on the proved three-junction family only. A4.3 still requires arbitrary actual branch distributions and quota support, especially beyond the seven-core-leaf boundary for the single-quartet construction. The compatible nonbinary and reconstruction interfaces remain available. [Existing closure worksheet](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/DECISION.md) [S07 gap](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md)

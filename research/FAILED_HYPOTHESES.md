@@ -2078,3 +2078,8 @@ Interior second moment does not imply compatibility. The prescribed E1 G2:013 we
 ## D372 provisional support and parity contrasts
 
 In the admitted retained panels, support and quota-capacity screens could pass with a recorded zero. C3-B's binary zero switch records positive-even count, while C2-A's repeated nonzero receipt directions record odd count at the shared quota target. The declared B panel had no qualifying adjacent pair in the recorded menu. This does not exclude zero-switch frames or establish a general obstruction. [Exact scope and alternatives](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md) [Audit limitations](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/AUDIT_REVIEW.md)
+
+
+## D373 reflected-band interference and core-leaf obstruction
+
+Earlier-threshold widths change the required reflected anchor separation twice as fast as fixed old port means can move. An exact bounded-span inequality also applies to adaptive old port choices on a fixed base when later widths stay bounded. A mixed single-quartet design with D344 guaranteed one-anchor auxiliaries cannot reach a target nonleaf core with seven or more leaves. These are exact architecture scopes; growing-base adaptive ordinary supply and other spectrum routes remain available. [Limits and constructions](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md)

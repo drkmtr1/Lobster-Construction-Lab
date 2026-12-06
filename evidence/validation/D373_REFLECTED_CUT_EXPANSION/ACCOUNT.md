@@ -1,0 +1,10 @@
+# D373 bounded retained-only support account
+
+| Activity | Logical input and scope | Native read and write | CPU and wall | Peak process commit |
+|---|---|---|---|---:|
+| D373 retained reader | Conservative 16,154,082 B including indexed full logical member lengths, compressed archives and metadata. Only four frame records were parsed. | 2,721,844 B read delta; zero sampled writes before output. | 0.015625 CPU s, 0.0165351 active wall s | 22,126,592 B |
+| Independent custody reread | 157,019 B of the retained receipt and seven pinned metadata files only. No trace or archive reopened. | 157,019 B read delta; zero writes | 0 CPU s at resolution, 0.0023567 active wall s | 12,677,120 B |
+
+Both observed serial readers queried and enforced 1 GiB process commit and an active-process limit of one. Neither exceeded 64 MiB logical input. The external parent saved the primary receipt after the native prewrite sample, at 67,404 B. The terminal manifest accounts for all retained new bytes, below the 16 MiB limit. The two trace members had existing full-length SHA and CRC custody from D372. The primary reader matched the whole compressed archive bytes, bound member metadata, and checked only the exact four line records with required seal and panel receipts. Its logical bound includes the unparsed prefixes used by the compressed seeks. [Retained receipt](RETAINED_SELECTION.json) [Custody review](CUSTODY_REVIEW.md) [Manifest](MANIFEST.json)
+
+E02, the acceptance readback, source retrieval, document preparation, independent mathematical review, manifest checks and publication are separately scoped administrative actions with no encompassing native telescope. No D373 support run failed or required replacement. There were zero new scientific original evaluations, solver calls, searches, DFS/DP, coefficient replays, trials, releases, reruns or numerical promotions. D373 has no scientific-admission or rerun envelope. Historical D372 science and support charges remain unchanged. [D372 account](../D372_QUOTA_SUPPORTED_GEOMETRY/ACCOUNT.md) [Issued limits](ISSUED_PACKET.md)

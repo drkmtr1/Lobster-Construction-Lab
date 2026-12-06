@@ -1,0 +1,9 @@
+# D373 terminal handoff — reflection folding and independent cut expansion
+
+D373 completed independently reviewed symbolic synthesis of exactly four D372 retained frames. D372's separate acceptance was verified live at `6ab29aa059b99f8e7b38de61d0c87e9f7095a22c` before Development. Every prior Discovery outcome remains PROVISIONAL. No new scientific evaluations, coefficient recount, reruns or promotions occurred. [Intake and readback](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/INTAKE.md) [Four retained records](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/RETAINED_SYNTHESIS.md)
+
+The reflection quotient gives exact physical parity and, on the four-host block, an exact binomial. The sharpened D290 cut guarantee and the mixed band forcing create independently chosen full original-core odd fibers on a three-junction domain with unbounded heterogeneous actual host quotas. Fixed-port interference and the seven-core-leaf obstruction preserve the wider selection gap. [Proofs](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/PROOFS.md) [Supply](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md)
+
+Independent mathematical and custody reviews passed at their stated scopes. D373 establishes no strict ordinary-union expansion. A4 remains open on the original fixed D358 residual. This is the second related task since full D369–D371 S04. [Single decision](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/DECISION.md) [Closeout](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md) [Reviews](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/MATH_REVIEW.md) [Custody](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CUSTODY_REVIEW.md) [Account](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/ACCOUNT.md) [Manifest](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/MANIFEST.json)
+
+**STOP for independent Director C01/S04 review of D373.**

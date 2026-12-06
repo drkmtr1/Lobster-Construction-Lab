@@ -2285,3 +2285,8 @@ D370 was separately accepted and read back live before D371 Development. D371 fi
 ## D371 separate acceptance and D372 terminal Discovery
 
 D371 was separately Director-accepted and verified live before Development. The new D372 completed its reviewed initial comparison under r11/v43. All six initial originals sealed, three unused separately allocated reserves closed and zero reruns. A4 stays on its original fixed residual. D372 is first after the completed full D369–D371 reassessment. Await independent C01/S04. [Acceptance](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_ACCEPTANCE.md) [Single decision](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/DECISION.md) [Closeout](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md)
+
+
+## D372 separate acceptance and D373 reviewed symbolic synthesis
+
+D372 was separately accepted and read back live before D373 Development. D373 completed its authorized four-frame synthesis and symbolic supply derivations with no new science, recount or promotion. A4 retains its original D358 scope. D373 is second after full D369–D371 S04. Await independent Director C01/S04. [Acceptance](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/D372_ACCEPTANCE.md) [Decision](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/DECISION.md) [Closeout](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md)
