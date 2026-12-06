@@ -8300,7 +8300,7 @@ D374 independently reviewed exact same-side monotone block formulas and unit ful
 
 ## D375 cross-band circulation and independent geometry
 
-D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-graded quota coefficients and balanced band circulation on supplied nested geometry. Six bounded original jobs sealed and all numerical outcomes remain PROVISIONAL. Shared host loads distinguish matched frames with the same geometry and own-band projection. Independent selection remains open throughout original R₀. Await independent Director disposition. [Proofs](../evidence/validation/D375_CROSS_BAND_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md) · [Closeout](../evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md)
+D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-graded quota coefficients and balanced band circulation on supplied nested geometry. Six bounded original jobs sealed and all numerical outcomes remain PROVISIONAL. Shared host loads distinguish matched frames with the same geometry and own-band projection. Independent selection remains open throughout original R₀. D375 is separately Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/D375_ACCEPTANCE.md). [Proofs](../evidence/validation/D375_CROSS_BAND_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md) · [Closeout](../evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8308,7 +8308,7 @@ D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-
   "id": "K-D375-CROSS-BAND-CIRCULATION",
   "title": "Cross-band circulation and crossing-graded quota coefficients",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D375"
   ],
@@ -8338,6 +8338,7 @@ D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-
   "disposition": [
     "research/FINDINGS.md::## D375 cross-band circulation and independent geometry",
     "evidence/validation/D375_CROSS_BAND_CIRCULATION/MATH_REVIEW.md",
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/D375_ACCEPTANCE.md",
     "evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md"
   ],
   "navigation": [
