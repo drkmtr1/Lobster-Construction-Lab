@@ -8242,3 +8242,57 @@ D373 gives exact four-host binomial and general reflected fixed-word parity, a s
   "supersedes": []
 }
 ```
+
+
+## D374 arbitrary-quota monotone blocks and inverse selection
+
+D374 independently reviewed exact same-side monotone block formulas and unit full-core supply on an explicit family with unbounded heterogeneous physical junctions. Exact given-original affine and cumulative selection is supported at its stated input scope. Unit subdivided stars refute the specified nested whole-band architecture, with an exact same-frame odd cross-band bypass. A4 remains open. D374 awaits Director C01 and full S04. [Proofs](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/PROOFS.md) [Inverse selection](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md) [Closeout](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D374-MONOTONE-BLOCK-SELECTION",
+  "title": "Arbitrary-quota monotone blocks and inverse structural selection",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D374"
+  ],
+  "aliases": [
+    "same-side monotone block",
+    "cumulative auxiliary selector",
+    "arbitrary core junctions",
+    "nested whole-band obstruction",
+    "shared quota isolation"
+  ],
+  "mechanism": "Use exact monotone host coordinates with forced physical receipts and ordered inverse quota allocation on independently swept bases.",
+  "input": "Given actual named original and its nonleaf core, or an exact consecutive physical block with actual quotas.",
+  "topology": "Full-core heterogeneous supplier with unbounded junction count; given-original cumulative selector under precise anchor guards; subdivided-star architecture obstruction.",
+  "domain": "Independently reviewed symbolic results at exact conditional or constructive scopes.",
+  "ports": "Actual named base leaves, physical receiving hosts, nested cut thresholds and saturated auxiliary slots.",
+  "resources": "Actual original labels, weights, whole bands, actual named quotas and joint host coefficient.",
+  "output": "Exact unit block and full-core cases, explicit inverse elimination and cumulative cut selection, and literal cross-band bypass.",
+  "exclusion": "Specified nested whole-band mixture fails on unit subdivided stars. No universal selection or A4 closure.",
+  "dependencies": [
+    "K-D373-REFLECTED-CUT-EXPANSION",
+    "K-D372-QUOTA-SUPPORTED-GEOMETRY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/PROOFS.md",
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/SUPPLY.md",
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D374 arbitrary-quota monotone blocks and inverse selection",
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/SEPARATION.md",
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/DECISION.md",
+    "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CUSTODY_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

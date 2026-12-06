@@ -2290,3 +2290,8 @@ D371 was separately Director-accepted and verified live before Development. The 
 ## D372 separate acceptance and D373 reviewed symbolic synthesis
 
 D372 was separately accepted and read back live before D373 Development. D373 completed its authorized four-frame synthesis and symbolic supply derivations with no new science, recount or promotion. A4 retains its original D358 scope. D373 is second after full D369–D371 S04. Await independent Director C01/S04. [Acceptance](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/D372_ACCEPTANCE.md) [Decision](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/DECISION.md) [Closeout](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/CLOSEOUT.md)
+
+
+## D373 separate acceptance and D374 terminal symbolic Development
+
+D373 was separately accepted and read back live before D374 Development. D374 completed the authorized symbolic proofs and independent documentary review with no scientific execution or trace replay. A4 stays on the fixed D358 residual. D372–D374 require full independent Director S04 before further selection. [Separate acceptance](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_ACCEPTANCE.md) [Single decision](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/DECISION.md) [Closeout](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md)

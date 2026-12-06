@@ -2083,3 +2083,8 @@ In the admitted retained panels, support and quota-capacity screens could pass w
 ## D373 reflected-band interference and core-leaf obstruction
 
 Earlier-threshold widths change the required reflected anchor separation twice as fast as fixed old port means can move. An exact bounded-span inequality also applies to adaptive old port choices on a fixed base when later widths stay bounded. A mixed single-quartet design with D344 guaranteed one-anchor auxiliaries cannot reach a target nonleaf core with seven or more leaves. These are exact architecture scopes; growing-base adaptive ordinary supply and other spectrum routes remain available. [Limits and constructions](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md)
+
+
+## D374 whole-band unit-star obstruction
+
+For actual unit subdivided stars with at least three arms, no nested frame assembled from the declared full same-side monotone, one-anchor and four-host reflected bands succeeds. The exact same inverse endpoint-debit stretch admits a unique odd full-core cross-band allocation. The obstruction concerns these full-band interfaces and does not exclude other band allocations or frames. [Inverse proof and bypass](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md)

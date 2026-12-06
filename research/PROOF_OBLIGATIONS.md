@@ -2080,3 +2080,8 @@ A4.2 still needs an independent rule translating actual topology and quotas into
 ## D373 independent structured geometry throughout the original residual
 
 Jointly supply the actual independent geometry and odd allocation across the fixed D358 R₀, or prove an exact ordinary bypass. Folded parity requires reflected literal resources and invariant actual quotas. The explicit mixed debits give full-fiber oddness on the proved three-junction family only. A4.3 still requires arbitrary actual branch distributions and quota support, especially beyond the seven-core-leaf boundary for the single-quartet construction. The compatible nonbinary and reconstruction interfaces remain available. [Existing closure worksheet](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/DECISION.md) [S07 gap](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md)
+
+
+## D374 arbitrary given-original geometry and quota selection
+
+A4.2 and A4.3 still require independent actual compatible geometry and odd allocation throughout the fixed D358 R₀, or an exact ordinary bypass. The cumulative selector requires an actual eligible primary cut and supported ordered anchor quotas; beyond it, physical branch multiplicity and heterogeneous magnitudes still lack a general selection theorem. Cross-band cycles and nonnested geometry remain credible mechanisms. Preserve the issued STOP and full S04 cadence. [Decision](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/DECISION.md) [Inverse limitations](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md)

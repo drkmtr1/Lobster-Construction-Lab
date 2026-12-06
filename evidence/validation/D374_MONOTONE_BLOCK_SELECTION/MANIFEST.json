@@ -1,0 +1,194 @@
+{
+  "task": "D374",
+  "policy": "LCL r11 / Director v43",
+  "intake_main": "3d4dd8d6989def0597bb527ba1ce8b7c3a37d094",
+  "separate_d373_acceptance": "d1f93abd5497d21da0afa67a3e92c9c1af3f4ccf",
+  "acceptance_readback": {
+    "head": "d1f93abd5497d21da0afa67a3e92c9c1af3f4ccf",
+    "parent": "3d4dd8d6989def0597bb527ba1ce8b7c3a37d094",
+    "blobs": {
+      "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_ACCEPTANCE.md": "98c9c83021bad5ca9ec1d3f7c8f0fe1e97e1c764",
+      "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_CUSTODY.json": "5d2322e040be76f63af415a12292ec5e0be58f07",
+      "STATE.md": "0271f4284015976c5240793876559b9b12703536"
+    }
+  },
+  "protected_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "issued_chat_item": "01a249c3-d069-7d80-a485-0fbb5d195ad1",
+  "predecessor_d373_manifest": {
+    "path": "evidence/validation/D373_REFLECTED_CUT_EXPANSION/MANIFEST.json",
+    "bytes": 9847,
+    "sha256": "f77f7c4c39ea4d16c221cd17597d7f8edbcada201cb14763ba273379b0e92d52",
+    "git_blob": "e6e35bba071e5eb223777a1b26cbd57545f8ccfe"
+  },
+  "primary_source_bindings": {
+    "research/D290_ADAPTIVE_RECURSIVE_PHASE.md": "df76b724a539d70824cd496dd9bdef973d8db844",
+    "evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/PROOFS.md": "52ad210aaf3a6b9498d387a60b1c74217c8eb590",
+    "evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/PROOFS.md": "a0c7e63da2a653698863539d15ea51b9d5bcd11f",
+    "evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/PROOFS.md": "da604dea0a1fcf8b2cda3e1f6360d52f45837337",
+    "evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/PROOFS.md": "3ac315968115b5d4aede1246fcd03d47acc51470",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md": "0d290264740dc84c649c1016a8cbe9e770479c79",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md": "7f1a4a1443049e12d0ec1a87fd79ddc6a5050d9e",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/PROOFS.md": "3569b4a3de70b5e497b292fa38c88b02e5d94a71",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md": "74121e8c41c4c4fa1f92e5314a3b90ec227efc90",
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md": "521bfc7b4af32b5d2cee81bf71f22a0db7adebda",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/SUPPLY.md": "9aca22073a559a9f0f1c22b5bd6714af73469089",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md": "306c044dd345a64787b10fb3a6b6f89e531e6f8a",
+    "evidence/validation/D313_DUAL_LANE_EMBEDDINGS/PROOFS.md": "62130a8b5a7f6063c64f753b85e13c80a81f0796",
+    "evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md": "642650ea2aa3bded42aeeb888ffecfaf9e3b97ff",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md": "62aded01ce2767cb5142267ca8174d183b90a129",
+    "evidence/validation/D373_REFLECTED_CUT_EXPANSION/PROOFS.md": "94d47c96ac74d0f743171ba0ea613a13c51a5746"
+  },
+  "scope": {
+    "mode": "symbolic Development",
+    "new_original_evaluations": 0,
+    "old_trace_or_count_replay": 0,
+    "scientific_execution": 0,
+    "reruns": 0,
+    "promotion": 0,
+    "prior_evidence": "PROVISIONAL unchanged",
+    "objective": "A4 OPEN on original D358 residual",
+    "full_S04_due_for": [
+      "D372",
+      "D373",
+      "D374"
+    ]
+  },
+  "reviews": {
+    "mathematical_block_and_supply": "/root/d374_construct",
+    "inverse_and_separation": "/root/d374_inverse",
+    "custody_and_scope": "/root/d374_custody"
+  },
+  "administrative_checks": {
+    "MT_rows_unchanged": 15,
+    "relative_doc_links_excluding_manifest": 119,
+    "one_state_action": true,
+    "terminal_navigation": "separate native NAVIGATION_CHECK.json",
+    "manifest_reader": {
+      "logical_input": 2597595,
+      "start": {
+        "read": 1019744,
+        "write": 0,
+        "cpu": 0.046875,
+        "wall": 151052.5935176,
+        "peak_commit": 11096064,
+        "memory_limit": 1073741824,
+        "active_process_limit": 1
+      },
+      "prewrite": {
+        "read": 3617339,
+        "write": 0,
+        "cpu": 0.109375,
+        "wall": 151052.6448811,
+        "peak_commit": 12582912,
+        "memory_limit": 1073741824,
+        "active_process_limit": 1
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/ACCOUNT.md",
+      "bytes": 2325,
+      "sha256": "16cf07436bce82f9c97d9acc0a16b6529edb87d7f913105d24e7316d67c42d85",
+      "git_blob": "a61308869d97433ab5158f4680d47a7320158dda"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md",
+      "bytes": 1971,
+      "sha256": "1b92ea296c5215f4261534b288031ba3257dca3352d293dbf3f89195dd6e2805",
+      "git_blob": "b2ab06101aa147749360ba35503c262e37d92583"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CUSTODY_REVIEW.md",
+      "bytes": 2158,
+      "sha256": "3d72732cd390d768c722a8243e28ff523e8b2beae55aa7ee748b1d504be4a778",
+      "git_blob": "eeab100ac4ed334935946883ebea271c35f2e2df"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_ACCEPTANCE.md",
+      "bytes": 1429,
+      "sha256": "74f763adaba1e53c98d207f870077f5af3ecb66b1c188383782d8f480670c565",
+      "git_blob": "98c9c83021bad5ca9ec1d3f7c8f0fe1e97e1c764"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_CUSTODY.json",
+      "bytes": 1485,
+      "sha256": "9a0c7bb306eacd2b931fbd55b5b3ad70395d544b4b76d55ca0f4b94b13fbcca3",
+      "git_blob": "5d2322e040be76f63af415a12292ec5e0be58f07"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/DECISION.md",
+      "bytes": 5379,
+      "sha256": "1aadc0404a7246ddafa394eef4865278069173684e08a17df1fbc1ad24ebab09",
+      "git_blob": "daa9af3dcf03279aa12a39559383bb03ba8fc248"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INTAKE.md",
+      "bytes": 4622,
+      "sha256": "ad0d47a06449da313d3df62f404cfed315540fe2733fee49dc3f0df2e8dbe830",
+      "git_blob": "632d868e07e74e8b3d6197d68ecba194f475d476"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md",
+      "bytes": 15307,
+      "sha256": "7c1ae47e9bf1b9ea54eb845b91142271ca4c2e4d4032c63f215a0dfd09f71e34",
+      "git_blob": "189e04189b6dfdf64f1457d04a881c578d0e6707"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/ISSUED_INPUT.txt",
+      "bytes": 11435,
+      "sha256": "c5d8fbc6fc062d447c6cdc27a0304100a3ed16bcafb3e8f25d3c686916127ab7",
+      "git_blob": "3dd65e675c8ca950f1229d9336b61ab036b8a310"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/ISSUED_PACKET.md",
+      "bytes": 11130,
+      "sha256": "a8e51661761123072287e9adddd9db4b63d5adffd8eb9d12fa7be7cd1c748730",
+      "git_blob": "1c084c1e96a1b51323302c48d45ddde6af27a095"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/MATH_REVIEW.md",
+      "bytes": 1953,
+      "sha256": "e0013d421b120e2fa90be09e7fc58b6245c1a48bab4167fcada84566252328df",
+      "git_blob": "e5bc4e77d14c5f684543c1a8939e2a65b6dda2cc"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/NAVIGATION_CHECK.json",
+      "bytes": 767,
+      "sha256": "f975c4903441520953089edfa513e331a5858c4a45363dad56972c4d32525b54",
+      "git_blob": "aea8406a5a05bcc9d1207c820f935b5b9b1cc9df"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/PROOFS.md",
+      "bytes": 5025,
+      "sha256": "b286e644122fb78be9d211c2f36ac8eb6f36710c6a0719b530b5b202f9625574",
+      "git_blob": "3f9e9715741d96b77c5f6170b7af59e4eb1b5cae"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/SEPARATION.md",
+      "bytes": 5525,
+      "sha256": "e6c16e5c38ac3fb4106affbad9383f6a3ce10daef86606d055d2299058e61ec5",
+      "git_blob": "2ac5cc39dd5e79ab3b2f1c2acdc6ec179ca64b8a"
+    },
+    {
+      "path": "evidence/validation/D374_MONOTONE_BLOCK_SELECTION/SUPPLY.md",
+      "bytes": 6713,
+      "sha256": "b31db4bb82a4512f3df19102f94fa49dba5a68579daf37aa255f15951c020ac7",
+      "git_blob": "f95207043c4e1479720f544cf955ac47be56c448"
+    },
+    {
+      "path": "handoffs/CODEX-20261205-d374-monotone-block-selection.md",
+      "bytes": 2072,
+      "sha256": "70385ee59dfaf9647379308dfe17f9cf33d5242e86535bb8b6d6eb1c9956ebb0",
+      "git_blob": "a2d4cd2eb1fcf40889db1e752911248fba3cb74a"
+    }
+  ],
+  "artifact_count": 16,
+  "artifact_bytes": 79296
+}
