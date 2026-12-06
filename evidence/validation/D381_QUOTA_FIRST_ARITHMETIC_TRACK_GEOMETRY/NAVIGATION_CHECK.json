@@ -1,0 +1,59 @@
+{
+  "generated": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 11.921875,
+      "memory_limit": 1073741824,
+      "peak_commit": 37232640,
+      "read": 21836224,
+      "wall": 168428.2448718,
+      "write": 4271899
+    },
+    "logical_input": 18626161,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 771071,
+        "sha256": "9451815c8835a26d11a127ea71e21f790dccc707329b23fb88657539f48d7022"
+      },
+      "research/INDEX.json": {
+        "bytes": 1476733,
+        "sha256": "ea589d37952807f2130634708d9bc107a98d51259466bfc74d157ed4edc65551"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.109375,
+      "memory_limit": 1073741824,
+      "peak_commit": 11890688,
+      "read": 3210063,
+      "wall": 168416.3093316,
+      "write": 2024095
+    },
+    "status": "validated"
+  },
+  "status": "PASS",
+  "validated_commands": [
+    "research-index --check",
+    "research-catalog --check"
+  ],
+  "window": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 11.6875,
+      "memory_limit": 1073741824,
+      "peak_commit": 41619456,
+      "read": 21225560,
+      "wall": 168512.5538853,
+      "write": 0
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.15625,
+      "memory_limit": 1073741824,
+      "peak_commit": 17215488,
+      "read": 2417190,
+      "wall": 168500.9366047,
+      "write": 0
+    }
+  }
+}

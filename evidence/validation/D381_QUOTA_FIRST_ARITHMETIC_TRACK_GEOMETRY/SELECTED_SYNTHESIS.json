@@ -1,0 +1,3631 @@
+{
+  "cases": {
+    "A": {
+      "frames": {
+        "0": {
+          "comparator": {
+            "offset": 226843,
+            "row": {
+              "id": 0,
+              "result": {
+                "options": 29,
+                "prefixes": 10,
+                "status": "EXHAUSTED"
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 79,
+            "row": {
+              "h": [
+                0,
+                11,
+                8,
+                9,
+                7,
+                10
+              ],
+              "id": 0,
+              "inventory": {
+                "D": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "R": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "core_weights": [
+                  11,
+                  3,
+                  1,
+                  4,
+                  2
+                ],
+                "dh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "lh": [
+                  0,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6
+                ]
+              },
+              "lineage": [
+                [
+                  0,
+                  "nested",
+                  "sparse",
+                  [
+                    6,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [
+            {
+              "lineage": [
+                1,
+                "nested",
+                "sparse",
+                [
+                  6,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "offset": 81185
+            }
+          ],
+          "visited": {
+            "offset": 2584,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 0,
+              "obstruction": {
+                "capacity": 1,
+                "classes": {
+                  "2": 6
+                },
+                "demand": 6,
+                "host_mask": 2,
+                "lane": "C2",
+                "ordinal": 1
+              },
+              "results": {
+                "C2": {
+                  "attempted": 24,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 12,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        }
+      },
+      "sha256": {
+        "EVENTS.jsonl": "2f60a9afc329d340c5b21e41bb29ade46514ca3461ee2f309e7841c2a1f6f58a",
+        "GEOMETRY.jsonl": "df9446338da9f927c66b0f6ab83b35f9f9cddfebea95d2e12c3e9863c7e671fa"
+      }
+    },
+    "B": {
+      "frames": {
+        "2": {
+          "comparator": {
+            "offset": 1302736,
+            "row": {
+              "id": 2,
+              "result": {
+                "options": 10447,
+                "prefixes": 1502,
+                "status": "EXHAUSTED"
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 747,
+            "row": {
+              "h": [
+                0,
+                16,
+                2,
+                14,
+                13,
+                1,
+                15,
+                12
+              ],
+              "id": 2,
+              "inventory": {
+                "D": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "R": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  16,
+                  14,
+                  12,
+                  1,
+                  15,
+                  13,
+                  2
+                ],
+                "dh": [
+                  0,
+                  0,
+                  9,
+                  9,
+                  9,
+                  9,
+                  9
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  9,
+                  9,
+                  9,
+                  9,
+                  9
+                ]
+              },
+              "lineage": [
+                [
+                  0,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    9,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [
+            {
+              "lineage": [
+                1,
+                "nested",
+                "sparse",
+                [
+                  0,
+                  0,
+                  9,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "offset": 602630
+            }
+          ],
+          "visited": {
+            "offset": 5345,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 2,
+              "obstruction": {
+                "capacity": 1,
+                "classes": {
+                  "1": 6,
+                  "129": 1,
+                  "3": 1,
+                  "9": 1
+                },
+                "demand": 7,
+                "host_mask": 3,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 42,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 18,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        }
+      },
+      "sha256": {
+        "EVENTS.jsonl": "d99a1761e4ea5f24e0c7cfd467e57687ab3002a18ae82fd92adde21f80c3ced3",
+        "GEOMETRY.jsonl": "903cbe697fd805ff899f48714945fd21859d0c47f60e7990a9287b1afaba062f"
+      }
+    },
+    "C": {
+      "frames": {
+        "399": {
+          "comparator": {
+            "offset": 426952,
+            "row": {
+              "id": 399,
+              "result": {
+                "in_menus": [],
+                "labels": {
+                  "b1": 2,
+                  "b2": 1,
+                  "b3": 10,
+                  "l:b1:0": 8,
+                  "l:b2:0": 5,
+                  "l:b2:1": 6,
+                  "l:b3:0": 7,
+                  "l:p0:0": 9,
+                  "l:p2:0": 3,
+                  "l:p2:1": 4,
+                  "p0": 0,
+                  "p1": 12,
+                  "p2": 11
+                },
+                "options": 69,
+                "pairing": [
+                  5,
+                  4,
+                  1,
+                  2,
+                  0,
+                  3,
+                  6
+                ],
+                "prefixes": 19,
+                "status": "POSITIVE",
+                "tracks": [
+                  [
+                    0,
+                    1,
+                    5,
+                    -1,
+                    2
+                  ],
+                  [
+                    2,
+                    1,
+                    1,
+                    1,
+                    2
+                  ],
+                  [
+                    4,
+                    1,
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    5,
+                    1,
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    6,
+                    1,
+                    6,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 117275,
+            "row": {
+              "h": [
+                0,
+                12,
+                11,
+                2,
+                1,
+                10
+              ],
+              "id": 399,
+              "inventory": {
+                "D": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "R": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "core_weights": [
+                  12,
+                  1,
+                  10,
+                  11,
+                  2
+                ],
+                "dh": [
+                  0,
+                  0,
+                  7,
+                  7,
+                  7
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  7,
+                  7,
+                  7
+                ]
+              },
+              "lineage": [
+                [
+                  1,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    7,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "visited": {
+            "offset": 144929,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 399,
+              "obstruction": {
+                "capacity": 1,
+                "classes": {
+                  "1": 5,
+                  "3": 1,
+                  "33": 1
+                },
+                "demand": 6,
+                "host_mask": 3,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 30,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 14,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        },
+        "665": {
+          "frame": {
+            "offset": 195479,
+            "row": {
+              "h": [
+                0,
+                12,
+                9,
+                4,
+                1,
+                8
+              ],
+              "id": 665,
+              "inventory": {
+                "D": [
+                  1,
+                  2,
+                  5,
+                  6,
+                  7,
+                  9,
+                  10
+                ],
+                "R": [
+                  2,
+                  3,
+                  5,
+                  6,
+                  7,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  12,
+                  3,
+                  8,
+                  11,
+                  4
+                ],
+                "dh": [
+                  2,
+                  2,
+                  5,
+                  7,
+                  7
+                ],
+                "lh": [
+                  0,
+                  0,
+                  2,
+                  5,
+                  5,
+                  7
+                ]
+              },
+              "lineage": [
+                [
+                  1,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    2,
+                    3,
+                    0,
+                    2,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "positive-C2": {
+            "offset": 239140,
+            "row": {
+              "cells": [
+                {
+                  "A": 2,
+                  "B": 2,
+                  "hi": 2,
+                  "hits": [],
+                  "lo": 0,
+                  "ordinary_mask": 4,
+                  "terms": [
+                    [
+                      2,
+                      -5
+                    ],
+                    [
+                      0,
+                      9
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    4,
+                    -1,
+                    5
+                  ]
+                },
+                {
+                  "A": 3,
+                  "B": 2,
+                  "hi": 3,
+                  "hits": [
+                    [
+                      2,
+                      1
+                    ]
+                  ],
+                  "lo": 2,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      2,
+                      -4
+                    ],
+                    [
+                      0,
+                      10
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    4,
+                    -1,
+                    5
+                  ]
+                },
+                {
+                  "A": 3,
+                  "B": 0,
+                  "hi": 5,
+                  "hits": [
+                    [
+                      3,
+                      40
+                    ]
+                  ],
+                  "lo": 3,
+                  "ordinary_mask": 32,
+                  "terms": [
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      0,
+                      8
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    4,
+                    -1,
+                    5
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 3,
+                  "hi": 2,
+                  "hits": [],
+                  "lo": 0,
+                  "ordinary_mask": 16,
+                  "terms": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      19
+                    ]
+                  ],
+                  "track": [
+                    5,
+                    1,
+                    5,
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "classes": {
+                "1": 1,
+                "16": 2,
+                "32": 1,
+                "4": 2,
+                "40": 1
+              },
+              "id": 665,
+              "labels": {
+                "b1": 4,
+                "b2": 1,
+                "b3": 8,
+                "l:b1:0": 6,
+                "l:b2:0": 10,
+                "l:b2:1": 11,
+                "l:b3:0": 7,
+                "l:p0:0": 5,
+                "l:p2:0": 2,
+                "l:p2:1": 3,
+                "p0": 0,
+                "p1": 12,
+                "p2": 9
+              },
+              "lane": "C2",
+              "ordinal": 23,
+              "pairing": [
+                4,
+                3,
+                2,
+                1,
+                0,
+                5,
+                6
+              ],
+              "quota_flow": {
+                "1": {
+                  "0": 1
+                },
+                "16": {
+                  "4": 2
+                },
+                "32": {
+                  "5": 1
+                },
+                "4": {
+                  "2": 2
+                },
+                "40": {
+                  "3": 1
+                }
+              },
+              "tracks": [
+                [
+                  0,
+                  1,
+                  4,
+                  -1,
+                  5
+                ],
+                [
+                  5,
+                  1,
+                  5,
+                  1,
+                  2
+                ]
+              ],
+              "type": "positive"
+            }
+          },
+          "visited": {
+            "offset": 239935,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 665,
+              "obstruction": {
+                "capacity": 3,
+                "classes": {
+                  "1": 2,
+                  "16": 4,
+                  "3": 1
+                },
+                "demand": 7,
+                "host_mask": 19,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 24,
+                  "status": "POSITIVE",
+                  "unvisited": 6
+                },
+                "P": {
+                  "attempted": 14,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": null,
+              "type": "visited"
+            }
+          }
+        },
+        "1193": {
+          "comparator": {
+            "offset": 427451,
+            "row": {
+              "id": 1193,
+              "result": {
+                "in_menus": [],
+                "labels": {
+                  "b1": 1,
+                  "b2": 10,
+                  "b3": 2,
+                  "l:b1:0": 4,
+                  "l:b2:0": 5,
+                  "l:b2:1": 6,
+                  "l:b3:0": 8,
+                  "l:p0:0": 3,
+                  "l:p2:0": 7,
+                  "l:p2:1": 9,
+                  "p0": 11,
+                  "p1": 12,
+                  "p2": 0
+                },
+                "options": 58,
+                "pairing": [
+                  5,
+                  0,
+                  2,
+                  1,
+                  4,
+                  3,
+                  6
+                ],
+                "prefixes": 16,
+                "status": "POSITIVE",
+                "tracks": [
+                  [
+                    0,
+                    1,
+                    5,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    2,
+                    -1,
+                    2
+                  ],
+                  [
+                    4,
+                    1,
+                    4,
+                    -1,
+                    2
+                  ],
+                  [
+                    6,
+                    1,
+                    6,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 344784,
+            "row": {
+              "h": [
+                11,
+                12,
+                0,
+                1,
+                10,
+                2
+              ],
+              "id": 1193,
+              "inventory": {
+                "D": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "R": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "core_weights": [
+                  1,
+                  12,
+                  11,
+                  2,
+                  10
+                ],
+                "dh": [
+                  0,
+                  0,
+                  7,
+                  7,
+                  7
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  7,
+                  7,
+                  7
+                ]
+              },
+              "lineage": [
+                [
+                  3,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    7,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "visited": {
+            "offset": 345285,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 1193,
+              "obstruction": {
+                "capacity": 2,
+                "classes": {
+                  "20": 1,
+                  "4": 5,
+                  "6": 1
+                },
+                "demand": 6,
+                "host_mask": 6,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 30,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 14,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        },
+        "1253": {
+          "frame": {
+            "offset": 362484,
+            "row": {
+              "h": [
+                11,
+                12,
+                0,
+                1,
+                6,
+                2
+              ],
+              "id": 1253,
+              "inventory": {
+                "D": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  7,
+                  8,
+                  9
+                ],
+                "R": [
+                  3,
+                  4,
+                  5,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "core_weights": [
+                  1,
+                  12,
+                  11,
+                  6,
+                  10
+                ],
+                "dh": [
+                  0,
+                  4,
+                  7,
+                  7,
+                  7
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  3,
+                  7,
+                  7
+                ]
+              },
+              "lineage": [
+                [
+                  3,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    3,
+                    4,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "positive-P": {
+            "offset": 366532,
+            "row": {
+              "cells": [
+                {
+                  "A": 3,
+                  "B": 1,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      0,
+                      20
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 4,
+                  "terms": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      6
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 4,
+                  "B": 2,
+                  "hi": 3,
+                  "hits": [],
+                  "lo": 2,
+                  "ordinary_mask": 4,
+                  "terms": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      8
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 3,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      48
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 32,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      6
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    0,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 4,
+                  "B": 1,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "lo": 1,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      4,
+                      7
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    0,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 4,
+                  "B": 2,
+                  "hi": 3,
+                  "hits": [],
+                  "lo": 2,
+                  "ordinary_mask": 32,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      8
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    0,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 4,
+                  "B": 2,
+                  "hi": 1,
+                  "hits": [],
+                  "lo": 0,
+                  "ordinary_mask": 8,
+                  "terms": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      19
+                    ]
+                  ],
+                  "track": [
+                    6,
+                    1,
+                    6,
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "classes": {
+                "1": 1,
+                "20": 1,
+                "32": 1,
+                "4": 2,
+                "48": 1,
+                "8": 1
+              },
+              "id": 1253,
+              "labels": {
+                "b1": 1,
+                "b2": 6,
+                "b3": 2,
+                "l:b1:0": 10,
+                "l:b2:0": 3,
+                "l:b2:1": 4,
+                "l:b3:0": 9,
+                "l:p0:0": 7,
+                "l:p2:0": 5,
+                "l:p2:1": 8,
+                "p0": 11,
+                "p1": 12,
+                "p2": 0
+              },
+              "lane": "P",
+              "ordinal": 0,
+              "pairing": [
+                1,
+                0,
+                3,
+                2,
+                5,
+                4,
+                6
+              ],
+              "quota_flow": {
+                "1": {
+                  "0": 1
+                },
+                "20": {
+                  "4": 1
+                },
+                "32": {
+                  "5": 1
+                },
+                "4": {
+                  "2": 2
+                },
+                "48": {
+                  "4": 1
+                },
+                "8": {
+                  "3": 1
+                }
+              },
+              "tracks": [
+                [
+                  0,
+                  2,
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  1,
+                  6,
+                  1,
+                  1
+                ]
+              ],
+              "type": "positive"
+            }
+          },
+          "visited": {
+            "offset": 367550,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 1253,
+              "obstruction": {
+                "capacity": 1,
+                "classes": {
+                  "34": 1,
+                  "8": 6
+                },
+                "demand": 6,
+                "host_mask": 8,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 30,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 1,
+                  "status": "POSITIVE",
+                  "unvisited": 13
+                }
+              },
+              "screens": null,
+              "type": "visited"
+            }
+          }
+        }
+      },
+      "sha256": {
+        "EVENTS.jsonl": "2233bf70ecda51532a744cfbfbd3e60594805bf5c91d0869d97ff7bcf25ab03d",
+        "GEOMETRY.jsonl": "c4854fec43d4f25dc435acb13401cc401a4e602215ea9d18640496fe96cfd722"
+      }
+    },
+    "D": {
+      "frames": {
+        "2": {
+          "comparator": {
+            "offset": 735872,
+            "row": {
+              "id": 2,
+              "result": {
+                "in_menus": [],
+                "labels": {
+                  "b1": 1,
+                  "b2": 12,
+                  "l:b1:0": 6,
+                  "l:b1:1": 7,
+                  "l:b2:0": 8,
+                  "l:p0:0": 9,
+                  "l:p3:0": 3,
+                  "l:p3:1": 5,
+                  "l:p5:0": 4,
+                  "p0": 0,
+                  "p1": 14,
+                  "p2": 2,
+                  "p3": 13,
+                  "p4": 10,
+                  "p5": 11
+                },
+                "options": 34,
+                "pairing": [
+                  6,
+                  3,
+                  4,
+                  1,
+                  2,
+                  0,
+                  5
+                ],
+                "prefixes": 11,
+                "status": "POSITIVE",
+                "tracks": [
+                  [
+                    0,
+                    1,
+                    6,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    3,
+                    1,
+                    2
+                  ],
+                  [
+                    3,
+                    1,
+                    1,
+                    1,
+                    2
+                  ],
+                  [
+                    5,
+                    1,
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    6,
+                    1,
+                    5,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 723,
+            "row": {
+              "h": [
+                0,
+                14,
+                2,
+                13,
+                10,
+                11,
+                1,
+                12
+              ],
+              "id": 2,
+              "inventory": {
+                "D": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                "R": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "core_weights": [
+                  14,
+                  12,
+                  11,
+                  3,
+                  1,
+                  13,
+                  2
+                ],
+                "dh": [
+                  0,
+                  0,
+                  0,
+                  7,
+                  7,
+                  7,
+                  7
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  7,
+                  7,
+                  7,
+                  7,
+                  7
+                ]
+              },
+              "lineage": [
+                [
+                  0,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    7,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [
+            {
+              "lineage": [
+                1,
+                "nested",
+                "sparse",
+                [
+                  0,
+                  0,
+                  7,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "offset": 327786
+            }
+          ],
+          "visited": {
+            "offset": 4014,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 2,
+              "obstruction": {
+                "capacity": 2,
+                "classes": {
+                  "72": 1,
+                  "8": 6
+                },
+                "demand": 6,
+                "host_mask": 8,
+                "lane": "C2",
+                "ordinal": 1
+              },
+              "results": {
+                "C2": {
+                  "attempted": 30,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 14,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        },
+        "2750": {
+          "frame": {
+            "offset": 1000128,
+            "row": {
+              "h": [
+                6,
+                4,
+                13,
+                2,
+                14,
+                0,
+                12,
+                1
+              ],
+              "id": 2750,
+              "inventory": {
+                "D": [
+                  1,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  10
+                ],
+                "R": [
+                  3,
+                  5,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  2,
+                  9,
+                  11,
+                  12,
+                  14,
+                  8,
+                  13
+                ],
+                "dh": [
+                  1,
+                  6,
+                  6,
+                  7,
+                  7,
+                  7,
+                  7
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  7,
+                  7,
+                  7
+                ]
+              },
+              "lineage": [
+                [
+                  3,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    5,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [
+            {
+              "lineage": [
+                4,
+                "nested",
+                "sparse",
+                [
+                  0,
+                  0,
+                  1,
+                  1,
+                  5,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "offset": 1214775
+            }
+          ],
+          "positive-C2": {
+            "offset": 625122,
+            "row": {
+              "cells": [
+                {
+                  "A": 3,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      33
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 32,
+                  "terms": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      6
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 4,
+                  "B": 1,
+                  "hi": 2,
+                  "hits": [],
+                  "lo": 1,
+                  "ordinary_mask": 128,
+                  "terms": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      7
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 1,
+                  "hi": 5,
+                  "hits": [
+                    [
+                      2,
+                      72
+                    ],
+                    [
+                      3,
+                      24
+                    ]
+                  ],
+                  "lo": 2,
+                  "ordinary_mask": 8,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      2,
+                      8
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 3,
+                  "hi": 6,
+                  "hits": [],
+                  "lo": 5,
+                  "ordinary_mask": 32,
+                  "terms": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      10
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 0,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      64
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      0,
+                      10
+                    ],
+                    [
+                      2,
+                      12
+                    ]
+                  ],
+                  "track": [
+                    6,
+                    1,
+                    0,
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "classes": {
+                "128": 1,
+                "24": 1,
+                "32": 1,
+                "33": 1,
+                "64": 1,
+                "72": 1,
+                "8": 1
+              },
+              "id": 2750,
+              "labels": {
+                "b1": 12,
+                "b2": 1,
+                "l:b1:0": 7,
+                "l:b1:1": 11,
+                "l:b2:0": 5,
+                "l:p0:0": 3,
+                "l:p3:0": 8,
+                "l:p3:1": 9,
+                "l:p5:0": 10,
+                "p0": 6,
+                "p1": 4,
+                "p2": 13,
+                "p3": 2,
+                "p4": 14,
+                "p5": 0
+              },
+              "lane": "C2",
+              "ordinal": 29,
+              "pairing": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "quota_flow": {
+                "128": {
+                  "7": 1
+                },
+                "24": {
+                  "3": 1
+                },
+                "32": {
+                  "5": 1
+                },
+                "33": {
+                  "0": 1
+                },
+                "64": {
+                  "6": 1
+                },
+                "72": {
+                  "6": 1
+                },
+                "8": {
+                  "3": 1
+                }
+              },
+              "tracks": [
+                [
+                  0,
+                  1,
+                  1,
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  1,
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "type": "positive"
+            }
+          },
+          "visited": {
+            "offset": 626086,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 2750,
+              "obstruction": {
+                "capacity": 0,
+                "classes": {
+                  "132": 1,
+                  "4": 4,
+                  "64": 2
+                },
+                "demand": 4,
+                "host_mask": 4,
+                "lane": "C2",
+                "ordinal": 1
+              },
+              "results": {
+                "C2": {
+                  "attempted": 30,
+                  "status": "POSITIVE",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 14,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": null,
+              "type": "visited"
+            }
+          }
+        }
+      },
+      "sha256": {
+        "EVENTS.jsonl": "1dbe01902ee2a0f48ba208fa5bed03844e3fcf961b3b78a4b8ca755161f60f52",
+        "GEOMETRY.jsonl": "349c334e664eb6595f5b107dabb22457dde7024ce24459a43c1e2fd0716d068e"
+      }
+    },
+    "E": {
+      "frames": {
+        "1087": {
+          "frame": {
+            "offset": 373992,
+            "row": {
+              "h": [
+                0,
+                15,
+                2,
+                14,
+                5,
+                13,
+                12,
+                1,
+                3,
+                9
+              ],
+              "id": 1087,
+              "inventory": {
+                "D": [
+                  2,
+                  3,
+                  5,
+                  6,
+                  7,
+                  10
+                ],
+                "R": [
+                  4,
+                  6,
+                  7,
+                  8,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  15,
+                  13,
+                  12,
+                  9,
+                  8,
+                  1,
+                  14,
+                  11,
+                  4
+                ],
+                "dh": [
+                  0,
+                  2,
+                  5,
+                  5,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  4,
+                  6,
+                  6,
+                  6,
+                  6
+                ]
+              },
+              "lineage": [
+                [
+                  0,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    3,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [
+            {
+              "lineage": [
+                1,
+                "nested",
+                "sparse",
+                [
+                  0,
+                  0,
+                  0,
+                  1,
+                  3,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "offset": 680251
+            }
+          ],
+          "positive-P": {
+            "offset": 394841,
+            "row": {
+              "cells": [
+                {
+                  "A": 4,
+                  "B": 2,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      512
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      4,
+                      9
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 2,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      1,
+                      9
+                    ]
+                  ],
+                  "lo": 1,
+                  "ordinary_mask": 1,
+                  "terms": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      10
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "A": 6,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      64
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      0,
+                      8
+                    ],
+                    [
+                      4,
+                      12
+                    ]
+                  ],
+                  "track": [
+                    4,
+                    2,
+                    0,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      768
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 256,
+                  "terms": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      4,
+                      9
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 2,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      1,
+                      12
+                    ]
+                  ],
+                  "lo": 1,
+                  "ordinary_mask": 4,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      10
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 6,
+                  "B": 4,
+                  "hi": 3,
+                  "hits": [],
+                  "lo": 2,
+                  "ordinary_mask": 128,
+                  "terms": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      13
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "classes": {
+                "12": 1,
+                "128": 1,
+                "512": 1,
+                "64": 1,
+                "768": 1,
+                "9": 1
+              },
+              "id": 1087,
+              "labels": {
+                "b1": 1,
+                "b2": 3,
+                "b3": 9,
+                "l:b1:0": 11,
+                "l:b2:0": 6,
+                "l:b3:0": 4,
+                "l:p0:0": 7,
+                "l:p3:0": 8,
+                "l:p6:0": 10,
+                "p0": 0,
+                "p1": 15,
+                "p2": 2,
+                "p3": 14,
+                "p4": 5,
+                "p5": 13,
+                "p6": 12
+              },
+              "lane": "P",
+              "ordinal": 2,
+              "pairing": [
+                2,
+                1,
+                4,
+                3,
+                0,
+                5
+              ],
+              "quota_flow": {
+                "12": {
+                  "3": 1
+                },
+                "128": {
+                  "7": 1
+                },
+                "512": {
+                  "9": 1
+                },
+                "64": {
+                  "6": 1
+                },
+                "768": {
+                  "8": 1
+                },
+                "9": {
+                  "0": 1
+                }
+              },
+              "tracks": [
+                [
+                  0,
+                  2,
+                  2,
+                  2,
+                  2
+                ],
+                [
+                  4,
+                  2,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  2,
+                  3
+                ]
+              ],
+              "type": "positive"
+            }
+          },
+          "visited": {
+            "offset": 395907,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 1087,
+              "obstruction": {
+                "capacity": 0,
+                "classes": {
+                  "12": 1,
+                  "128": 1,
+                  "256": 1,
+                  "4": 1,
+                  "68": 1,
+                  "768": 1
+                },
+                "demand": 1,
+                "host_mask": 4,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 24,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 3,
+                  "status": "POSITIVE",
+                  "unvisited": 9
+                }
+              },
+              "screens": null,
+              "type": "visited"
+            }
+          }
+        },
+        "3959": {
+          "frame": {
+            "offset": 1529570,
+            "row": {
+              "h": [
+                12,
+                13,
+                5,
+                14,
+                2,
+                15,
+                0,
+                9,
+                3,
+                1
+              ],
+              "id": 3959,
+              "inventory": {
+                "D": [
+                  2,
+                  3,
+                  5,
+                  6,
+                  7,
+                  10
+                ],
+                "R": [
+                  4,
+                  6,
+                  7,
+                  8,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  1,
+                  8,
+                  9,
+                  12,
+                  13,
+                  15,
+                  4,
+                  11,
+                  14
+                ],
+                "dh": [
+                  0,
+                  2,
+                  5,
+                  5,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  4,
+                  6,
+                  6,
+                  6,
+                  6
+                ]
+              },
+              "lineage": [
+                [
+                  3,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    0,
+                    1,
+                    3,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [
+            {
+              "lineage": [
+                4,
+                "nested",
+                "sparse",
+                [
+                  0,
+                  0,
+                  0,
+                  1,
+                  3,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "offset": 1836939
+            }
+          ],
+          "positive-P": {
+            "offset": 916814,
+            "row": {
+              "cells": [
+                {
+                  "A": 4,
+                  "B": 2,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      128
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      4,
+                      9
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 2,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      1,
+                      72
+                    ]
+                  ],
+                  "lo": 1,
+                  "ordinary_mask": 64,
+                  "terms": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      10
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "A": 6,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      0,
+                      8
+                    ],
+                    [
+                      4,
+                      12
+                    ]
+                  ],
+                  "track": [
+                    4,
+                    2,
+                    0,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      384
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 256,
+                  "terms": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      4,
+                      9
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 2,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      1,
+                      24
+                    ]
+                  ],
+                  "lo": 1,
+                  "ordinary_mask": 16,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      4,
+                      10
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "A": 6,
+                  "B": 4,
+                  "hi": 3,
+                  "hits": [],
+                  "lo": 2,
+                  "ordinary_mask": 512,
+                  "terms": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      13
+                    ]
+                  ],
+                  "track": [
+                    1,
+                    2,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "classes": {
+                "1": 1,
+                "128": 1,
+                "24": 1,
+                "384": 1,
+                "512": 1,
+                "72": 1
+              },
+              "id": 3959,
+              "labels": {
+                "b1": 9,
+                "b2": 3,
+                "b3": 1,
+                "l:b1:0": 4,
+                "l:b2:0": 6,
+                "l:b3:0": 11,
+                "l:p0:0": 10,
+                "l:p3:0": 8,
+                "l:p6:0": 7,
+                "p0": 12,
+                "p1": 13,
+                "p2": 5,
+                "p3": 14,
+                "p4": 2,
+                "p5": 15,
+                "p6": 0
+              },
+              "lane": "P",
+              "ordinal": 2,
+              "pairing": [
+                2,
+                1,
+                4,
+                3,
+                0,
+                5
+              ],
+              "quota_flow": {
+                "1": {
+                  "0": 1
+                },
+                "128": {
+                  "7": 1
+                },
+                "24": {
+                  "3": 1
+                },
+                "384": {
+                  "8": 1
+                },
+                "512": {
+                  "9": 1
+                },
+                "72": {
+                  "6": 1
+                }
+              },
+              "tracks": [
+                [
+                  0,
+                  2,
+                  2,
+                  2,
+                  2
+                ],
+                [
+                  4,
+                  2,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  2,
+                  3
+                ]
+              ],
+              "type": "positive"
+            }
+          },
+          "visited": {
+            "offset": 917882,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 3959,
+              "obstruction": {
+                "capacity": 0,
+                "classes": {
+                  "16": 1,
+                  "17": 1,
+                  "24": 1,
+                  "256": 1,
+                  "384": 1,
+                  "512": 1
+                },
+                "demand": 1,
+                "host_mask": 16,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 24,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 3,
+                  "status": "POSITIVE",
+                  "unvisited": 9
+                }
+              },
+              "screens": null,
+              "type": "visited"
+            }
+          }
+        }
+      },
+      "sha256": {
+        "EVENTS.jsonl": "c0ebe73af7f9a1b61d2a9d12257ac8a6afb12ed0b05cb1f410bcb56e673f1885",
+        "GEOMETRY.jsonl": "4391d2c677546cf8f76dcf8252398ac7faf54e7c7a752b5a725bebcff43a1e68"
+      }
+    },
+    "F": {
+      "frames": {
+        "1615": {
+          "frame": {
+            "offset": 552920,
+            "row": {
+              "h": [
+                0,
+                16,
+                3,
+                15,
+                14,
+                1,
+                2,
+                6,
+                12
+              ],
+              "id": 1615,
+              "inventory": {
+                "D": [
+                  2,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  10,
+                  11
+                ],
+                "R": [
+                  4,
+                  5,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  13
+                ],
+                "core_weights": [
+                  16,
+                  13,
+                  12,
+                  1,
+                  15,
+                  14,
+                  9,
+                  3
+                ],
+                "dh": [
+                  0,
+                  1,
+                  6,
+                  8,
+                  8,
+                  8,
+                  8,
+                  8
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  7,
+                  8,
+                  8,
+                  8
+                ]
+              },
+              "lineage": [
+                [
+                  0,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    5,
+                    1,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "positive-C2": {
+            "offset": 585285,
+            "row": {
+              "cells": [
+                {
+                  "A": 4,
+                  "B": 1,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      192
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 64,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      2,
+                      6
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 4,
+                  "B": 2,
+                  "hi": 2,
+                  "hits": [],
+                  "lo": 1,
+                  "ordinary_mask": 32,
+                  "terms": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      7
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 2,
+                  "hi": 6,
+                  "hits": [
+                    [
+                      2,
+                      320
+                    ],
+                    [
+                      3,
+                      80
+                    ],
+                    [
+                      4,
+                      66
+                    ]
+                  ],
+                  "lo": 2,
+                  "ordinary_mask": 64,
+                  "terms": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      2,
+                      8
+                    ]
+                  ],
+                  "track": [
+                    0,
+                    1,
+                    0,
+                    1,
+                    6
+                  ]
+                },
+                {
+                  "A": 5,
+                  "B": 3,
+                  "hi": 1,
+                  "hits": [
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "lo": 0,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      0,
+                      22
+                    ]
+                  ],
+                  "track": [
+                    6,
+                    1,
+                    7,
+                    -1,
+                    2
+                  ]
+                },
+                {
+                  "A": 6,
+                  "B": 3,
+                  "hi": 2,
+                  "hits": [
+                    [
+                      1,
+                      4
+                    ]
+                  ],
+                  "lo": 1,
+                  "ordinary_mask": 0,
+                  "terms": [
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      0,
+                      23
+                    ]
+                  ],
+                  "track": [
+                    6,
+                    1,
+                    7,
+                    -1,
+                    2
+                  ]
+                }
+              ],
+              "classes": {
+                "1": 1,
+                "192": 1,
+                "32": 1,
+                "320": 1,
+                "4": 1,
+                "64": 1,
+                "66": 1,
+                "80": 1
+              },
+              "id": 1615,
+              "labels": {
+                "b1": 1,
+                "b2": 2,
+                "b3": 6,
+                "b4": 12,
+                "l:b1:0": 5,
+                "l:b2:0": 9,
+                "l:b2:1": 10,
+                "l:b3:0": 4,
+                "l:b4:0": 7,
+                "l:p0:0": 11,
+                "l:p2:0": 13,
+                "l:p4:0": 8,
+                "p0": 0,
+                "p1": 16,
+                "p2": 3,
+                "p3": 15,
+                "p4": 14
+              },
+              "lane": "C2",
+              "ordinal": 28,
+              "pairing": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                6
+              ],
+              "quota_flow": {
+                "1": {
+                  "0": 1
+                },
+                "192": {
+                  "7": 1
+                },
+                "32": {
+                  "5": 1
+                },
+                "320": {
+                  "8": 1
+                },
+                "4": {
+                  "2": 1
+                },
+                "64": {
+                  "6": 1
+                },
+                "66": {
+                  "6": 1
+                },
+                "80": {
+                  "4": 1
+                }
+              },
+              "tracks": [
+                [
+                  0,
+                  1,
+                  0,
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  1,
+                  7,
+                  -1,
+                  2
+                ]
+              ],
+              "type": "positive"
+            }
+          },
+          "visited": {
+            "offset": 586305,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 1615,
+              "obstruction": {
+                "capacity": 3,
+                "classes": {
+                  "192": 1,
+                  "32": 2,
+                  "320": 1,
+                  "64": 2,
+                  "66": 1,
+                  "80": 1
+                },
+                "demand": 5,
+                "host_mask": 98,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 29,
+                  "status": "POSITIVE",
+                  "unvisited": 7
+                },
+                "P": {
+                  "attempted": 16,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": null,
+              "type": "visited"
+            }
+          }
+        },
+        "2029": {
+          "comparator": {
+            "offset": 2945283,
+            "row": {
+              "id": 2029,
+              "result": {
+                "in_menus": [],
+                "labels": {
+                  "b1": 2,
+                  "b2": 1,
+                  "b3": 12,
+                  "b4": 13,
+                  "l:b1:0": 6,
+                  "l:b2:0": 9,
+                  "l:b2:1": 10,
+                  "l:b3:0": 5,
+                  "l:b4:0": 7,
+                  "l:p0:0": 11,
+                  "l:p2:0": 8,
+                  "l:p4:0": 4,
+                  "p0": 0,
+                  "p1": 16,
+                  "p2": 3,
+                  "p3": 15,
+                  "p4": 14
+                },
+                "options": 461,
+                "pairing": [
+                  6,
+                  3,
+                  0,
+                  2,
+                  1,
+                  4,
+                  5,
+                  7
+                ],
+                "prefixes": 79,
+                "status": "POSITIVE",
+                "tracks": [
+                  [
+                    0,
+                    1,
+                    6,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    3,
+                    1,
+                    2,
+                    -1,
+                    2
+                  ],
+                  [
+                    5,
+                    1,
+                    4,
+                    1,
+                    2
+                  ],
+                  [
+                    7,
+                    1,
+                    7,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 694922,
+            "row": {
+              "h": [
+                0,
+                16,
+                3,
+                15,
+                14,
+                2,
+                1,
+                12,
+                13
+              ],
+              "id": 2029,
+              "inventory": {
+                "D": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "R": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  16,
+                  13,
+                  12,
+                  1,
+                  14,
+                  15,
+                  3,
+                  2
+                ],
+                "dh": [
+                  0,
+                  0,
+                  0,
+                  8,
+                  8,
+                  8,
+                  8,
+                  8
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  8,
+                  8,
+                  8,
+                  8,
+                  8
+                ]
+              },
+              "lineage": [
+                [
+                  1,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    0,
+                    8,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "visited": {
+            "offset": 736911,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 2029,
+              "obstruction": {
+                "capacity": 1,
+                "classes": {
+                  "1": 5,
+                  "129": 1,
+                  "17": 1,
+                  "3": 1
+                },
+                "demand": 6,
+                "host_mask": 3,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 36,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 16,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        },
+        "6081": {
+          "comparator": {
+            "offset": 2945835,
+            "row": {
+              "id": 6081,
+              "result": {
+                "in_menus": [],
+                "labels": {
+                  "b1": 12,
+                  "b2": 13,
+                  "b3": 1,
+                  "b4": 2,
+                  "l:b1:0": 6,
+                  "l:b2:0": 5,
+                  "l:b2:1": 8,
+                  "l:b3:0": 10,
+                  "l:b4:0": 9,
+                  "l:p0:0": 4,
+                  "l:p2:0": 7,
+                  "l:p4:0": 11,
+                  "p0": 14,
+                  "p1": 15,
+                  "p2": 3,
+                  "p3": 16,
+                  "p4": 0
+                },
+                "options": 240,
+                "pairing": [
+                  6,
+                  4,
+                  2,
+                  0,
+                  1,
+                  3,
+                  5,
+                  7
+                ],
+                "prefixes": 43,
+                "status": "POSITIVE",
+                "tracks": [
+                  [
+                    0,
+                    1,
+                    6,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    4,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    2,
+                    1,
+                    1
+                  ],
+                  [
+                    3,
+                    1,
+                    0,
+                    1,
+                    2
+                  ],
+                  [
+                    5,
+                    1,
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    6,
+                    1,
+                    5,
+                    1,
+                    1
+                  ],
+                  [
+                    7,
+                    1,
+                    7,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "type": "comparator"
+            }
+          },
+          "frame": {
+            "offset": 1960514,
+            "row": {
+              "h": [
+                14,
+                15,
+                3,
+                16,
+                0,
+                12,
+                13,
+                1,
+                2
+              ],
+              "id": 6081,
+              "inventory": {
+                "D": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "R": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "core_weights": [
+                  1,
+                  12,
+                  13,
+                  16,
+                  3,
+                  2,
+                  15,
+                  14
+                ],
+                "dh": [
+                  0,
+                  0,
+                  0,
+                  8,
+                  8,
+                  8,
+                  8,
+                  8
+                ],
+                "lh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  8,
+                  8,
+                  8,
+                  8,
+                  8
+                ]
+              },
+              "lineage": [
+                [
+                  3,
+                  "nested",
+                  "sparse",
+                  [
+                    0,
+                    0,
+                    0,
+                    8,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              "type": "frame"
+            }
+          },
+          "lineage_additions": [],
+          "visited": {
+            "offset": 1473922,
+            "row": {
+              "active_groups": [
+                "nested"
+              ],
+              "id": 6081,
+              "obstruction": {
+                "capacity": 1,
+                "classes": {
+                  "16": 5,
+                  "17": 1,
+                  "24": 1,
+                  "48": 1
+                },
+                "demand": 6,
+                "host_mask": 24,
+                "lane": "C2",
+                "ordinal": 0
+              },
+              "results": {
+                "C2": {
+                  "attempted": 36,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                },
+                "P": {
+                  "attempted": 16,
+                  "status": "EXHAUSTED",
+                  "unvisited": 0
+                }
+              },
+              "screens": {
+                "individual_capacity": true,
+                "projected_matching": true
+              },
+              "type": "visited"
+            }
+          }
+        }
+      },
+      "sha256": {
+        "EVENTS.jsonl": "ce43c03951c53ef4fc020445bcfc4eb563ec992ff5c56831b2c90a7cc1d35a80",
+        "GEOMETRY.jsonl": "d0c6423262ae83babefbdfd34b8a1d1a3108d94565bf6cdcf01d56cd1c28458c"
+      }
+    }
+  },
+  "receipt_root": "d381-initial-v2",
+  "scope": "Selected sealed records only, no geometry generation or reevaluation.",
+  "support_native": {
+    "prewrite": {
+      "active_process_limit": 1,
+      "cpu": 0.34375,
+      "memory_limit": 1073741824,
+      "peak_commit": 24027136,
+      "read": 19184299,
+      "wall": 168248.2269715,
+      "write": 0
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10473472,
+      "read": 859631,
+      "wall": 168247.9376692,
+      "write": 0
+    }
+  }
+}

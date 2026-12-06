@@ -2116,3 +2116,7 @@ The exact two-host fixed-frame example excludes eventual period one for positivi
 ## D380 fixed-frame B parity and zero-upper-growth exclusions
 
 At the exact stretched B frame, both opposite-receiver amounts odd violate the residual length-sum parity. With zero p2 growth and p3 growth L≥10 a separate literal forcing contradiction excludes the full fiber. Below the independent transfer threshold, failure of the reflected capacity alone excludes only the fixed-old transfer. The two D source-zero/target-positive proofs exclude universal source positivity at their exact paired frames, with no conclusion on all other geometries. [Exact scopes](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/SUPPLY.md) · [D cases](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/SYNTHESIS.md)
+
+## D381 contiguous-run and fixed-menu limitations
+
+D344's fixed adjacent-pairing construction requires one contiguous signed-unit run per pair despite its two arithmetic tracks. D375's long signed-doubling cycles have short arithmetic descriptions. Five retained fixed-frame unrestricted positives lie beyond C2 and P at their evaluated geometries. These latter instances remain PROVISIONAL and do not exclude any ordinary original or any different geometry. [Proofs and controls](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/PROOFS.md) · [Matched selected contrasts](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/SYNTHESIS.md)
