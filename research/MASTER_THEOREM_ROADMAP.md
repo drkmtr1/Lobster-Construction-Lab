@@ -3,11 +3,11 @@
 ## Current navigation
 
 - **Latest completed:** D389. [Closeout](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/CLOSEOUT.md)
-- **Latest Director acceptance:** D388 at `00dbe2af60ec285b92b1c2cd49a8f138b076f434`. [Acceptance](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/D388_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Latest Director acceptance:** D389 at `86a226c27f5321494a89bea5e737a5f47c4e16f0`. [Acceptance](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/D389_ACCEPTANCE.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-D387’s symbolic scope is separately Director-accepted. Its 12-job Discovery result stays PROVISIONAL. D388 is separately Director-accepted at exact symbolic scope and ran zero science. Early full S04 completed after the D387–D388 cadence. A7 is primary and A4 remains open as an alternate. D389 completed its exact symbolic and bounded provisional comparison scopes. The current action is Director C01 and full strategic S04; STATE is authoritative. [Historical navigation at intake](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/cd7cf0c7743f03a67f772e80109603145884c91e/research/MASTER_THEOREM_ROADMAP.md) · [Navigation correction](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/NAVIGATION_CORRECTION.md)
+D387’s symbolic scope is separately Director-accepted. Its 12-job Discovery result stays PROVISIONAL. D388 is separately Director-accepted at exact symbolic scope and ran zero science. Early full S04 completed after the D387–D388 cadence. A7 is primary and A4 remains open as an alternate. D389 completed its exact symbolic and bounded provisional comparison scopes. Full D389 strategic S04 is complete and D389 is separately Director-accepted at exact symbolic scope. The current action is D390 symbolic Development after verified acceptance readback; STATE is authoritative. [Historical navigation at intake](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/cd7cf0c7743f03a67f772e80109603145884c91e/research/MASTER_THEOREM_ROADMAP.md) · [Navigation correction](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/NAVIGATION_CORRECTION.md)
 
 Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) for the single Director decision record. Primary proofs, accepted dispositions and topic ledgers own exact mathematics. [AGENTS](../AGENTS.md) · [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Execution protocol](../docs/RESEARCH_EXECUTION.md).
 
@@ -123,7 +123,7 @@ The current common question is independent **joint** compatibility: on the chose
 <a id="algebraic-theorem-closure-route"></a>
 ### Algebraic theorem-closure route
 
-The Director selected **A4**, coupled MT-03/04/11, as the persistent primary objective. The single D358 worksheet owns the exact theorem, accepted domain union, remaining complement, dependencies, full-milestone comparison and eventual effects. A1 and A2 organize independent inputs or restrict the unresolved domain. A3 consumes a supplied placement. [Single closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [Exact predecessor and link origins](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/ROADMAP_ORIGINS.md)
+**A7 adaptive structural induction** is the current persistent primary objective, coupled MT-07 and necessary MT-03/04 on the original fixed D358 R₀. The Director previously selected A4, coupled MT-03/04/11, as primary and preserved it OPEN as an alternate after the early S04 following D388. Full D389 S04 retained A7. [Current A7 closure worksheet](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/DECISION.md) The single D358 worksheet owns the exact theorem, accepted domain union, remaining complement, dependencies, full-milestone comparison and eventual effects. A1 and A2 organize independent inputs or restrict the unresolved domain. A3 consumes a supplied placement. [Single closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [Exact predecessor and link origins](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/ROADMAP_ORIGINS.md)
 
 | Route milestone | Exact purpose and boundary |
 |---|---|
@@ -134,7 +134,7 @@ The Director selected **A4**, coupled MT-03/04/11, as the persistent primary obj
 | A5 | Combine the exact accepted ordinary coverage and complete independent remaining supply, using the representation and extraction to restore actual originals. |
 | A6 | Independently audit the whole mathematical argument and its exact domain and premises. |
 
-A2 and A3 are compatible foundations without a sequential implication between them. The exact ordinary residual uses the supplier union in §C and its accepted dispositions. A2 bounds magnitudes in that residual, with no effective classifier claimed here. The alternative MT-07 structural reconstruction and MT-12/13 renewable routes remain available, as does another exact ordinary result. None of the route names adds a proof condition, accepts an open claim or grants execution.
+A2 and A3 are compatible foundations without a sequential implication between them. The exact ordinary residual uses the supplier union in §C and its accepted dispositions. A2 bounds magnitudes in that residual, with no effective classifier claimed here. MT-07 structural reconstruction is primary through A7. The MT-12/13 renewable routes remain available, as does another exact ordinary result. None of the route names adds a proof condition, accepts an open claim or grants execution.
 
 <a id="4-the-critical-decision-after-a-result-is-solved"></a>
 ## G. Research decision and outcome crosswalk

@@ -8884,7 +8884,7 @@ The forced-extremal theorem proves exact rooted-path sensitivity in the A templa
 
 ## D389 global clean cuts and adaptive structural induction
 
-**Status:** symbolic Development independently reviewed and pending Director C01/S04. The six-job Discovery comparison remains PROVISIONAL.
+**Status:** Director-accepted at exact symbolic scope. The six-job Discovery comparison remains PROVISIONAL. [Separate acceptance](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/D389_ACCEPTANCE.md)
 
 The exact global clean-cut and attachment-pin theorem reduces one-leaf reconstruction to two physical bank inventories and a low-edge forest. Independent D290 kernels and literal prefix allocation yield a scoped supplier with a converse. A7 remains open on the original D358 R₀. [Proofs](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/PROOFS.md) · [Selectors](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SELECTOR.md) · [Synthesis](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SYNTHESIS.md)
 
@@ -8894,7 +8894,7 @@ The exact global clean-cut and attachment-pin theorem reduces one-leaf reconstru
   "id": "K-D389-GLOBAL-CLEAN-CUT",
   "title": "Global clean-cut and pruned alpha-kernel named leaf restoration",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D389"
   ],
@@ -8907,7 +8907,7 @@ The exact global clean-cut and attachment-pin theorem reduces one-leaf reconstru
   "mechanism": "Balance the actual within-bank low differences and cross-bank high sums, or build a clean source by restoring named pendants onto an independently supplied alpha kernel.",
   "input": "Actual named smaller tree, actual attachment host, both complete alphabets, plus either an exact bank allocation or an independently supplied alpha kernel and feasible named prefix allocation.",
   "topology": "Actual one-leaf Q to T reconstruction with scoped pruned-kernel supplier.",
-  "domain": "Symbolic scope independently reviewed, pending Director acceptance. The bounded Discovery stays PROVISIONAL.",
+  "domain": "Director-accepted at exact symbolic scope. The bounded Discovery stays PROVISIONAL.",
   "ports": "Named retained attachment host at facing offset equal to the number of actual noncrossing edges.",
   "resources": "Exact within-bank differences, crossing sums, actual leaf quota ownership, retained labels and missing rank gap.",
   "output": "Exact named insertion and a guarded independently supplied clean-cut source.",
