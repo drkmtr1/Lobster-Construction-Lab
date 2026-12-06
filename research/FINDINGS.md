@@ -8531,7 +8531,7 @@ Separate mathematical review verifies the actual quota-flow criterion for prescr
 
 ## D382 full-spectrum parent blocks and independent recursive selection
 
-Independently reviewed symbolic Development establishes the exact full-spectrum rooted parent-block equivalence and named reconstruction, quota-prefix and fixed-stride Presburger compatibility, the 4k²J+k−1 conversion from feasible D381 tracks, and an independent recursive reflected-promotion supplier with at most 2k−1 consecutive signed blocks on its exact child-order capacity domain. The residue obstruction is scoped to a single consecutive parent block. D382 awaits independent Director C01/S04. D381 Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/PROOFS.md) · [Selector](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SELECTOR.md) · [Retained synthesis](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SYNTHESIS.md)
+Independently reviewed symbolic Development establishes the exact full-spectrum rooted parent-block equivalence and named reconstruction, quota-prefix and fixed-stride Presburger compatibility, the 4k²J+k−1 conversion from feasible D381 tracks, and an independent recursive reflected-promotion supplier with at most 2k−1 consecutive signed blocks on its exact child-order capacity domain. The residue obstruction is scoped to a single consecutive parent block. The Director ACCEPTED the [exact symbolic scope](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/D382_ACCEPTANCE.md). D381 Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/PROOFS.md) · [Selector](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SELECTOR.md) · [Retained synthesis](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -8539,7 +8539,7 @@ Independently reviewed symbolic Development establishes the exact full-spectrum 
   "id": "K-D382-ROOTED-PARENT-BLOCKS",
   "title": "Full-spectrum rooted parent blocks and recursive quota selection",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D382"
   ],
@@ -8553,7 +8553,7 @@ Independently reviewed symbolic Development establishes the exact full-spectrum 
   "mechanism": "Partition both complete alphabets into signed physical-parent blocks. Independently allocate consecutive distance pools and reflected terminal promotions under exact quota deadlines.",
   "input": "Actual named nonleaf caterpillar core, its actual pendant quotas and core edges. Generic block and track conversion also uses a supplied feasible schema.",
   "topology": "Any actual caterpillar-core shape on the exact recursive capacity domain; endpoint-rooted path cores recover their accepted quota coverage.",
-  "domain": "Independently reviewed symbolic Development pending Director C01/S04.",
+  "domain": "Director-accepted at the exact separate symbolic scope.",
   "ports": "Physical parent, actual child and pendant names, core root and signed child-label pools.",
   "resources": "Full child-label and edge-difference alphabets [1,m] and actual physical child counts.",
   "output": "Named ordinary completion in at most 2k−1 consecutive signed blocks on the guarded domain, plus exact inverse compatibility and bounded arithmetic-track conversion.",
