@@ -9029,3 +9029,52 @@ D391 proves two-residue renewal, ordered physical phase edges and exact fixed-ke
   "supersedes": []
 }
 ```
+
+## D392 adaptive deletion classes and cyclic rank reconstruction
+
+**Status:** Independently reviewed symbolic Development complete. Director C01/S04 pending. Single bounded comparison and independent retained audit complete at PROVISIONAL scope. [Closeout](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/CLOSEOUT.md)
+
+D392 gives exact complementary-class balance, common-origin selection, named R/C reconstruction and a strict fixed-source separation, plus correlated class supply via maximum-edge support. [Proofs](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/PROOFS.md) · [Selector](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D392-CYCLIC-DELETION-CLASSES",
+  "title": "Circular rank reconstruction and correlated deletion classes",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D392"
+  ],
+  "aliases": [
+    "complementary class balance",
+    "origin XOR",
+    "graceful deletion compression",
+    "maximum-edge hitting"
+  ],
+  "mechanism": "Test exact unordered difference classes and common numerical origins on an actual circular insertion; correlate actual leaf deletions by rooted isomorphism.",
+  "input": "An actual named original with its retained leaf-deleted class and a graceful representative source.",
+  "topology": "One actual leaf insertion with named rooted transports; independent maximum-support conditions apply only on their exact domains.",
+  "domain": "Independent symbolic review complete. Discovery remains PROVISIONAL. Director C01/S04 pending.",
+  "ports": "Actual deleted leaf and retained parent, circular cut, and old or new origin.",
+  "resources": "Both complete vertex and edge inventories, complementary classes, literal maximum-edge support.",
+  "output": "Exact E0/L/E1/R/C relations, strict fixed-source R/C example, and guarded sufficient class selection.",
+  "exclusion": "Universal source robustness, arbitrary compatible source supply, ordinary nongracefulness, fixed-residual membership and promoted numerical reliance.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/PROOFS.md",
+    "evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D392 adaptive deletion classes and cyclic rank reconstruction",
+    "evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/MATH_REVIEW.md",
+    "evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/DECISION.md",
+    "evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

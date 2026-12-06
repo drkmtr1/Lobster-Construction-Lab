@@ -1,0 +1,207 @@
+{
+  "scope": "All rows concern D392 administrative and documentary work. They are not additional research evaluations. Parent-only, connector, process increments and command durations have distinct scopes. Different stages can share fixed source preparation costs; do not total incomparable metrics.",
+  "acceptance_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 26.296875,
+      "memory_limit": 1073741824,
+      "peak_commit": 48644096,
+      "read": 41223804,
+      "wall": 214169.8498701,
+      "write": 2313555
+    },
+    "logical_input": 38638041,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 817256,
+        "sha256": "a916859eb792c7a442efa5d89a93924a54950079f6016108fba783e6ac50ca24"
+      },
+      "research/INDEX.json": {
+        "bytes": 1496299,
+        "sha256": "a6921cf847fe96d4515ecd4ba027808a2438c12cca75a4201024ffe5080572b3"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10403840,
+      "read": 1213268,
+      "wall": 214143.3766124,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "acceptance_git_orchestration_parent_only": {
+    "cpu": 0.171875,
+    "wall": 5.355651399993803,
+    "read": 2621949,
+    "write": 757
+  },
+  "acceptance_connector_readback": {
+    "scope": "Live ref, native Git object metadata and governing text checked from the independent GitHub connector. Its subprocess and transport native I/O are unavailable.",
+    "receipt": "D391_READBACK.json"
+  },
+  "original_freeze": {
+    "native_read_increment": 49642,
+    "native_write_increment": 33825,
+    "cpu_seconds": 0.015625,
+    "active_wall_seconds": 0.0108123,
+    "peak_commit": 11972608,
+    "command_wall_seconds": 0.209436,
+    "receipt": "ORIGINAL_REVIEW.json"
+  },
+  "precorrection_command_wall_seconds": 0.7308011,
+  "qualification_command_wall_seconds": {
+    "controls": 0.6077825,
+    "stop-fixture": 1.6579654000000001,
+    "freeze": 0.5156401,
+    "stale_release_denial": 0.3965588
+  },
+  "qualification_native_receipts": [
+    "CONTROL_RECEIPT.json",
+    "STOP_RECEIPT.json",
+    "SOURCE_FREEZE.json"
+  ],
+  "readiness_challenge": {
+    "cpu_seconds": 0.234375,
+    "active_wall_seconds": 0.348713,
+    "peak_commit": 45182976,
+    "receipt": "IMPLEMENTATION_REVIEW.md"
+  },
+  "current_seal_extraction": {
+    "after": {
+      "active_process_limit": 1,
+      "cpu": 0.125,
+      "memory_limit": 1073741824,
+      "peak_commit": 14467072,
+      "read": 4053479,
+      "wall": 215052.9753334,
+      "write": 0
+    },
+    "before": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10080256,
+      "read": 862288,
+      "wall": 215052.9166377,
+      "write": 0
+    },
+    "logical_bound_input": 3192356
+  },
+  "retained_audit": {
+    "native_read_increment": 3331744,
+    "native_write_increment": 217461,
+    "cpu_seconds": 0.359375,
+    "active_wall_seconds": 0.3713311,
+    "peak_commit": 14761984,
+    "command_wall_seconds": 0.573199,
+    "receipt": "audit/AUDIT.json"
+  },
+  "archive": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "logical_raw_bytes": 3192356,
+    "start": {
+      "read": 1014857,
+      "write": 0,
+      "cpu": 0.078125,
+      "wall": 215143.6612871,
+      "peak_commit": 10166272,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 4681473,
+      "write": 144812,
+      "cpu": 0.09375,
+      "wall": 215143.749556,
+      "peak_commit": 13615104,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 27.640625,
+      "memory_limit": 1073741824,
+      "peak_commit": 48156672,
+      "read": 41333643,
+      "wall": 215609.902319,
+      "write": 2319532
+    },
+    "logical_input": 38747880,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 821354,
+        "sha256": "f661c9011a26b47156a17811cf7dc0886a7923cca1290e3a97bb40bd15e6c8a1"
+      },
+      "research/INDEX.json": {
+        "bytes": 1498178,
+        "sha256": "2490016273a3559b3d8a25cf1600366b14264c5b3231a2d16ccc3066d6c93b80"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10379264,
+      "read": 1213268,
+      "wall": 215581.8771302,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "terminal_publication_scope": "Publication measures its actual local orchestration parent on command return. Manifest and publication are separate bounded work. The self-publication measurement is returned with the live Git checkpoint, outside the already frozen manifest. Git child and GitHub connector transport totals are unavailable.",
+  "control_and_publication_limitations": "No H03 qualification for authoritative numerical reliance. No independent source generation, anchor exhaustion replay, or earlier archive replay. The remote connector supplies its actual readback and no fabricated resource numbers.",
+  "terminal_navigation_before_review_document_split": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 27.5,
+      "memory_limit": 1073741824,
+      "peak_commit": 48820224,
+      "read": 41335419,
+      "wall": 215461.8161905,
+      "write": 2319532
+    },
+    "logical_input": 38749656,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 821354,
+        "sha256": "08a528d14bac087f9af51e9751fe26de63c4934e6011fcfe7f499c1b509e39fc"
+      },
+      "research/INDEX.json": {
+        "bytes": 1498178,
+        "sha256": "2490016273a3559b3d8a25cf1600366b14264c5b3231a2d16ccc3066d6c93b80"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10420224,
+      "read": 1213268,
+      "wall": 215434.1262535,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "custody_preflight_before_review_document_split": {
+    "native_read_increment": 3514070,
+    "stdout_write_increment": 22639,
+    "cpu_seconds": 0.03125,
+    "active_wall_seconds": 0.0375106,
+    "peak_commit": 16576512,
+    "command_wall_seconds": 0.286389,
+    "scope": "Exact provisional manifest and administrative custody. Git status was a short separate read outside the native sample."
+  },
+  "closeout_document_correction": "A supplementary synthesis review was initially appended to the release-bound mathematical review during closeout. Exact pre-release bytes and the original RELEASE.json identity were restored before staging; the supplemental review is separately tracked. The superseded unpublished manifest remains in local support custody. Both navigation checks were refreshed and final custody was requested on the new manifest. No science or release bytes changed."
+}

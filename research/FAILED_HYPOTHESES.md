@@ -2160,3 +2160,7 @@ No fixed low-edge budget supplies clean-cut one-name readiness at the prescribed
 ## D391 fixed-history and quota limitations
 
 Even host-type totals are sufficient for unconstrained pairing only. Exact support can disconnect, and projected demand parity requires at most two odd-offset runs. Under the inherited midpoint history all actual arm pairs precede the first separate-leaf pair. Failing those registered assumptions does not exclude other actual deletions, cut embeddings or direct ordinary suppliers. [Proofs](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/PROOFS.md) · [Structural screens](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/SELECTOR.md) · [Observed contrasts](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/SYNTHESIS.md)
+
+## D392 root coverage and cyclic reconstruction restrictions
+
+The exact P8 source has no circular completion at either eligible host of its single deletion class. Exact P7 circular reconstruction can also have nongraceful actual deletion compression, so target success alone does not imply D355 compatibility. Class balance alone can leave incompatible origin conditions. The provisional six-job comparison gives further adverse operands at the retained scope, with no all-source or ordinary exclusion. [Proofs](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/PROOFS.md) · [Selector](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md) · [Synthesis](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SYNTHESIS.md)

@@ -1,0 +1,9 @@
+# D392 terminal closeout
+
+D392 completed independently reviewed circular insertion balance and origin selection, exact graceful-compression correspondence, strict fixed-source C over R, and correlated physical deletion classes with a structural maximum-support certificate on its proved domain. A symbolic all-host adverse source limits the stronger universal-source route. [Proofs](PROOFS.md) · [Selector](SELECTOR.md) · [Mathematical review](MATH_REVIEW.md)
+
+One independently admitted six-job comparison sealed with 21 deletion classes, 194 visited anchors, 191 two-order sample stops and three zero-source anchor exhaustions at their recorded scopes. The independent retained audit checked 2,309 mapped target witnesses. Two host menus required a source rotation to obtain a linear lift. There were zero circular-only observations and zero nongraceful retained compressions. All numerical evidence stays PROVISIONAL. Zero reruns and three reserves closed unused. [Synthesis](SYNTHESIS.md) · [Audit](AUDIT_REVIEW.md) · [Account](ACCOUNT.md)
+
+D391’s separate Director acceptance was live-verified before D392 Development. D392 now awaits independent Director acceptance and reassessment. A7 remains primary and OPEN through MT-07 and necessary MT-03/04 on original fixed D358 R₀, and A4 remains OPEN as the exact alternate. MT-15 remains separate. The remaining duty is to prove independent compatible selection of some actual deletion and graceful smaller source throughout the fixed residual under smaller-tree gracefulness, or an exact ordinary bypass. [D391 separate acceptance](D391_ACCEPTANCE.md) · [Readback](D391_READBACK.json) · [Single worksheet](DECISION.md) · [Manifest](MANIFEST.json)
+
+**STOP for independent Director C01/S04 review of D392.** Scientific authority is closed. [Authoritative STATE](../../../STATE.md#one-next-action)

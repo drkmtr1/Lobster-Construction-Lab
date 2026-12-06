@@ -2371,3 +2371,7 @@ Director ACCEPTED D389 at exact symbolic scope and completed full D389 strategic
 ## Separate D390 acceptance and D391 strategic review boundary
 
 Director ACCEPTED D390 at exact symbolic scope. RETAIN A7 on original D358 R₀ through MT-07 and necessary MT-03/04, preserving D389 reassessment history and A4 OPEN alternate. C02 KEEP r11/v43. D391 completed reviewed symbolic Development and its one independently admitted bounded comparison. All D391 numerical outcomes are PROVISIONAL. STOP for independent Director C01 and full strategic S04. [Separate acceptance](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/D390_ACCEPTANCE.md) · [Decision](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d391-joint-eulerian-quota-adaptive-kernel.md)
+
+## Separate D391 acceptance and D392 terminal review boundary
+
+Director ACCEPTED D391 at exact symbolic scope and completed full D391 S04. RETAIN A7 on original fixed D358 R₀ through MT-07 and necessary MT-03/04, with A4 OPEN as alternate and C02 KEEP r11/v43. D392 has reached its symbolic and bounded Discovery exit with all numerical evidence PROVISIONAL. STOP for independent Director C01/S04. [Separate acceptance](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/D391_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d392-adaptive-deletion-cyclic-rank.md)

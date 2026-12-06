@@ -1,0 +1,4542 @@
+{
+  "all_features": {
+    "C": 341,
+    "E0": 122,
+    "E1": 122,
+    "L": 339,
+    "R": 341,
+    "R_beyond_E1": 219,
+    "R_only": 2,
+    "all_negative": 351,
+    "balanced_no_origin": 256,
+    "host_switch_C": 121,
+    "host_switch_R": 121,
+    "no_balanced_gap": 209,
+    "source_no_C": 111,
+    "source_no_R": 111
+  },
+  "all_scopes": {
+    "EXHAUSTED": 3,
+    "TWO_ORDERS": 191,
+    "anchor_finish": 194,
+    "anchor_start": 194,
+    "attempt_finish": 6,
+    "attempt_start": 6,
+    "class_finish": 21,
+    "class_start": 21,
+    "frozen_original": 6,
+    "host_menu": 692,
+    "observed_anchor_hit": 61,
+    "observed_anchor_miss": 130,
+    "retained_anchor_positive": 191,
+    "source_complete": 382,
+    "source_start": 382,
+    "zero-source-exhausted": 3
+  },
+  "cases": {
+    "A": {
+      "anchors": [
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 19939,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 35039,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:1"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 50147,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 61326,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 72274,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 87460,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 104812,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 115898,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 126872,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 147783,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 168534,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:1"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 189257,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 210015,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 221761,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 233568,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 250824,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 262598,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:1:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 279986,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 305156,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 0,
+          "event": "anchor_finish",
+          "offset": 305444,
+          "repeats": 0,
+          "retained": 0,
+          "status": "EXHAUSTED"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 336705,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:1"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 367975,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 389299,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 420485,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 445383,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 466415,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p2:0:0",
+          "class_index": 2,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 497609,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 507992,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 520646,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 2,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 528799,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:1"
+          ],
+          "anchor_index": 3,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 536960,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 4,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 549518,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 5,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 555530,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 565786,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 7,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 578342,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 8,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 584384,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 590563,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 598759,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 2,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 606889,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:1"
+          ],
+          "anchor_index": 3,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 615027,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 4,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 621047,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 5,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 631311,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 643879,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 7,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 654055,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 8,
+          "class": "p3",
+          "class_index": 4,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 666529,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        }
+      ],
+      "classes": {
+        "l:b:p1:0:0": {
+          "host_C": 11,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 11,
+          "host_R": 11,
+          "host_R_beyond_E1": 7,
+          "host_all_negative": 25,
+          "host_balanced_no_origin": 17,
+          "host_menus": 36,
+          "host_no_balanced_gap": 12,
+          "source_C": 10,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 10,
+          "source_R": 10,
+          "source_no_C": 8,
+          "source_no_E0": 14,
+          "source_no_E1": 14,
+          "source_no_L": 8,
+          "source_no_R": 8,
+          "sources": 18
+        },
+        "l:b:p1:1:0": {
+          "host_C": 12,
+          "host_E0": 8,
+          "host_E1": 8,
+          "host_L": 12,
+          "host_R": 12,
+          "host_R_beyond_E1": 4,
+          "host_all_negative": 24,
+          "host_balanced_no_origin": 19,
+          "host_menus": 36,
+          "host_no_balanced_gap": 12,
+          "source_C": 11,
+          "source_E0": 8,
+          "source_E1": 8,
+          "source_L": 11,
+          "source_R": 11,
+          "source_no_C": 7,
+          "source_no_E0": 10,
+          "source_no_E1": 10,
+          "source_no_L": 7,
+          "source_no_R": 7,
+          "sources": 18
+        },
+        "l:b:p2:0:0": {
+          "host_C": 20,
+          "host_E0": 8,
+          "host_E1": 8,
+          "host_L": 20,
+          "host_R": 20,
+          "host_R_beyond_E1": 12,
+          "host_all_negative": 44,
+          "host_balanced_no_origin": 34,
+          "host_menus": 64,
+          "host_no_balanced_gap": 26,
+          "source_C": 12,
+          "source_E0": 8,
+          "source_E1": 8,
+          "source_L": 12,
+          "source_R": 12,
+          "source_no_C": 4,
+          "source_no_E0": 8,
+          "source_no_E1": 8,
+          "source_no_L": 4,
+          "source_no_R": 4,
+          "sources": 16
+        },
+        "p0": {
+          "host_C": 12,
+          "host_E0": 6,
+          "host_E1": 6,
+          "host_L": 12,
+          "host_R": 12,
+          "host_R_beyond_E1": 6,
+          "host_all_negative": 6,
+          "host_balanced_no_origin": 8,
+          "host_menus": 18,
+          "host_no_balanced_gap": 4,
+          "source_C": 12,
+          "source_E0": 6,
+          "source_E1": 6,
+          "source_L": 12,
+          "source_R": 12,
+          "source_no_C": 6,
+          "source_no_E0": 12,
+          "source_no_E1": 12,
+          "source_no_L": 6,
+          "source_no_R": 6,
+          "sources": 18
+        },
+        "p3": {
+          "host_C": 11,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 11,
+          "host_R": 11,
+          "host_R_beyond_E1": 7,
+          "host_all_negative": 7,
+          "host_balanced_no_origin": 12,
+          "host_menus": 18,
+          "host_no_balanced_gap": 1,
+          "source_C": 11,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 11,
+          "source_R": 11,
+          "source_no_C": 7,
+          "source_no_E0": 14,
+          "source_no_E1": 14,
+          "source_no_L": 7,
+          "source_no_R": 7,
+          "sources": 18
+        }
+      },
+      "features": {
+        "C": 66,
+        "E0": 30,
+        "E1": 30,
+        "L": 66,
+        "R": 66,
+        "R_beyond_E1": 36,
+        "all_negative": 106,
+        "balanced_no_origin": 90,
+        "host_switch_C": 31,
+        "host_switch_R": 31,
+        "no_balanced_gap": 55,
+        "source_no_C": 32,
+        "source_no_R": 32
+      },
+      "outcome": {
+        "bindings": {
+          "classes": "e08f3658f37114d0b83cd6f434304b07a4428ade043cd8db8f2f4d389482c7e0",
+          "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+          "logs": "1d814e2067f3a59d83a0d5cb03859be3d98b80158a57928ff7ef79505e9ca5e1",
+          "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7",
+          "target": "058f866230836df9db7e6165835da58527f07d8adfabff338d7ca507deebace7"
+        },
+        "case": "A",
+        "counters": {
+          "attempts": 1,
+          "events": 150787,
+          "ops": 185509768,
+          "states": 145683
+        },
+        "lane_counters": {
+          "C": {
+            "attempts": 1,
+            "cpu": 1.46875,
+            "events": 150787,
+            "ops": 185509768,
+            "states": 145683,
+            "wall": 1.5543286000029184
+          }
+        },
+        "lanes": {
+          "C": {
+            "measurement": {
+              "cpu": 1.46875,
+              "digest": "5c8f3a2c0f65496faa9f460204b4c61c7afeb3e63ac331f026432e03f6fc4bb6",
+              "events": 150787,
+              "ops": 185509768,
+              "pending": {
+                "anchor": [
+                  "p1",
+                  "p2"
+                ],
+                "anchor_index": 8,
+                "class": "p3",
+                "class_index": 4
+              },
+              "state_stack": [
+                [
+                  "b:p1:0",
+                  1
+                ],
+                [
+                  "b:p1:1",
+                  6
+                ],
+                [
+                  "b:p2:0",
+                  2
+                ],
+                [
+                  "l:b:p1:0:0",
+                  5
+                ],
+                [
+                  "l:b:p1:1:0",
+                  4
+                ],
+                [
+                  "l:b:p1:1:1",
+                  3
+                ],
+                [
+                  "l:b:p2:0:0",
+                  7
+                ],
+                [
+                  "p0",
+                  8
+                ]
+              ],
+              "states": 145683,
+              "wall": 1.5543286000029184,
+              "within_time": true
+            },
+            "reason": null,
+            "status": "COMPLETE",
+            "tally": {
+              "complete_source_menus": 88
+            }
+          }
+        }
+      },
+      "scope": {
+        "EXHAUSTED": 1,
+        "TWO_ORDERS": 44,
+        "anchor_finish": 45,
+        "anchor_start": 45,
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "class_finish": 5,
+        "class_start": 5,
+        "frozen_original": 1,
+        "host_menu": 172,
+        "observed_anchor_hit": 15,
+        "observed_anchor_miss": 29,
+        "retained_anchor_positive": 44,
+        "source_complete": 88,
+        "source_start": 88,
+        "zero-source-exhausted": 1
+      },
+      "seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 2.640625,
+          "memory_limit": 1073741824,
+          "peak_commit": 16003072,
+          "read": 14275105,
+          "wall": 2.760017599997809,
+          "write": 1733208
+        },
+        "case": "A",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 667266,
+            "sha256": "70c186dc01e3527954776fc2c54c5a471c3deb0bec6c51152a4f8f1f44483d25"
+          },
+          "OUTCOME.json": {
+            "bytes": 1102,
+            "sha256": "303b3ec1ba8e5b352c41d9ab633b787762888cf0bddcefd72103882d4a9455a9"
+          },
+          "PULSE.json": {
+            "bytes": 195,
+            "sha256": "5dbfa5777edf370f1d8518d0e0bd0a9eba19c18dae87f4d40d08aefc5078f74d"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 1.640625,
+          "memory_limit": 1073741824,
+          "peak_commit": 16003072,
+          "read": 12557966,
+          "wall": 1.7600175999978092,
+          "write": 684632
+        }
+      }
+    },
+    "B": {
+      "anchors": [
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:1"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 39970,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 79604,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 103530,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 127464,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 151406,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p0:0",
+            "p0"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 190838,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p3:0",
+            "p3"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 205142,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 244752,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 259230,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 9,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 292924,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 306394,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:1"
+          ],
+          "anchor_index": 1,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 319696,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 2,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 326730,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 3,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 333748,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 4,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 340774,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 5,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 347858,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p3:0",
+            "p3"
+          ],
+          "anchor_index": 6,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 354790,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 7,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 371758,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 8,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 384980,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 9,
+          "class": "l:p0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 398134,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        }
+      ],
+      "classes": {
+        "l:b:p1:0:0": {
+          "host_C": 26,
+          "host_E0": 8,
+          "host_E1": 8,
+          "host_L": 26,
+          "host_R": 26,
+          "host_R_beyond_E1": 18,
+          "host_all_negative": 14,
+          "host_balanced_no_origin": 6,
+          "host_menus": 40,
+          "host_no_balanced_gap": 12,
+          "source_C": 16,
+          "source_E0": 8,
+          "source_E1": 8,
+          "source_L": 16,
+          "source_R": 16,
+          "source_no_C": 4,
+          "source_no_E0": 12,
+          "source_no_E1": 12,
+          "source_no_L": 4,
+          "source_no_R": 4,
+          "sources": 20
+        },
+        "l:p0:0": {
+          "host_C": 10,
+          "host_E0": 2,
+          "host_E1": 2,
+          "host_L": 10,
+          "host_R": 10,
+          "host_R_beyond_E1": 8,
+          "host_all_negative": 10,
+          "host_balanced_no_origin": 2,
+          "host_menus": 20,
+          "host_no_balanced_gap": 8,
+          "source_C": 10,
+          "source_E0": 2,
+          "source_E1": 2,
+          "source_L": 10,
+          "source_R": 10,
+          "source_no_C": 10,
+          "source_no_E0": 18,
+          "source_no_E1": 18,
+          "source_no_L": 10,
+          "source_no_R": 10,
+          "sources": 20
+        }
+      },
+      "features": {
+        "C": 36,
+        "E0": 10,
+        "E1": 10,
+        "L": 36,
+        "R": 36,
+        "R_beyond_E1": 26,
+        "all_negative": 24,
+        "balanced_no_origin": 8,
+        "host_switch_C": 6,
+        "host_switch_R": 6,
+        "no_balanced_gap": 20,
+        "source_no_C": 14,
+        "source_no_R": 14
+      },
+      "outcome": {
+        "bindings": {
+          "classes": "8349e452f7f69426d5bce69dd63b94ac830d55aae756f9313e2a1249e9410c39",
+          "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+          "logs": "da7b49a5c9402b384eb9b956776f4ca079c9f1511636ca850e10f2e97baf54dc",
+          "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7",
+          "target": "12cb69b63b34454300e5fcb4e51e24bbcb77573f5da41968e8b6eae0c4cb3850"
+        },
+        "case": "B",
+        "counters": {
+          "attempts": 1,
+          "events": 124367,
+          "ops": 112800560,
+          "states": 121930
+        },
+        "lane_counters": {
+          "C": {
+            "attempts": 1,
+            "cpu": 1.078125,
+            "events": 124367,
+            "ops": 112800560,
+            "states": 121930,
+            "wall": 1.2024153000093065
+          }
+        },
+        "lanes": {
+          "C": {
+            "measurement": {
+              "cpu": 1.078125,
+              "digest": "4b60710172d4bec2619acc8aee06074387fae70215206263a0e316e4a48efd83",
+              "events": 124367,
+              "ops": 112800560,
+              "pending": {
+                "anchor": [
+                  "p2",
+                  "p3"
+                ],
+                "anchor_index": 9,
+                "class": "l:p0:0",
+                "class_index": 1
+              },
+              "state_stack": [
+                [
+                  "b:p2:0",
+                  1
+                ],
+                [
+                  "l:b:p2:0:0",
+                  5
+                ],
+                [
+                  "l:b:p2:0:1",
+                  8
+                ],
+                [
+                  "l:p3:0",
+                  2
+                ],
+                [
+                  "p1",
+                  9
+                ],
+                [
+                  "b:p1:0",
+                  4
+                ],
+                [
+                  "l:b:p1:0:0",
+                  7
+                ],
+                [
+                  "l:b:p1:0:1",
+                  6
+                ],
+                [
+                  "p0",
+                  3
+                ]
+              ],
+              "states": 121930,
+              "wall": 1.2024153000093065,
+              "within_time": true
+            },
+            "reason": null,
+            "status": "COMPLETE",
+            "tally": {
+              "complete_source_menus": 40
+            }
+          }
+        }
+      },
+      "scope": {
+        "TWO_ORDERS": 20,
+        "anchor_finish": 20,
+        "anchor_start": 20,
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "class_finish": 2,
+        "class_start": 2,
+        "frozen_original": 1,
+        "host_menu": 60,
+        "observed_anchor_hit": 5,
+        "observed_anchor_miss": 15,
+        "retained_anchor_positive": 20,
+        "source_complete": 40,
+        "source_start": 40
+      },
+      "seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 2.265625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15466496,
+          "read": 13738746,
+          "wall": 2.405998100002762,
+          "write": 1462558
+        },
+        "case": "B",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 398893,
+            "sha256": "b4b6460336ae7b48c8fd60ebc5117aff67c1cb9b5b6a46faf16da10dcc20922e"
+          },
+          "OUTCOME.json": {
+            "bytes": 1117,
+            "sha256": "9e5d5270fd6ed7404e43a60c039842992e09fa8df6769faa564acd52f62cf120"
+          },
+          "PULSE.json": {
+            "bytes": 195,
+            "sha256": "30fb2b3a8b4e955a05e3c5ecc84de8c327e29b5a098b934e34b5d44830422d88"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 1.265625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15466496,
+          "read": 12289965,
+          "wall": 1.405998100002762,
+          "write": 413982
+        }
+      }
+    },
+    "C": {
+      "anchors": [
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 31051,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 61673,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 92303,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 116931,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 141713,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 172291,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 196871,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 0,
+          "event": "anchor_finish",
+          "offset": 197143,
+          "repeats": 0,
+          "retained": 0,
+          "status": "EXHAUSTED"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 221742,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 236192,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 247964,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 273377,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 293582,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 305237,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 319513,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 331261,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 356821,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 376880,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 387075,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 397067,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 405088,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 3,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 413117,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 425271,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 435145,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 447295,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 459503,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:p2:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 469383,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 479566,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 491846,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 499832,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 3,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 507826,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 517797,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p2:0",
+            "p2"
+          ],
+          "anchor_index": 5,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 523827,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 535934,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 545948,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "p0",
+          "class_index": 3,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 551872,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 565752,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 580662,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 595490,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          "anchor_index": 3,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 610326,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 627120,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p2:0",
+            "p2"
+          ],
+          "anchor_index": 5,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 646248,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 661032,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 7,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 672000,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 8,
+          "class": "p4",
+          "class_index": 4,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 692990,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        }
+      ],
+      "classes": {
+        "l:b:p1:0:0": {
+          "host_C": 24,
+          "host_E0": 8,
+          "host_E1": 8,
+          "host_L": 24,
+          "host_R": 24,
+          "host_R_beyond_E1": 16,
+          "host_all_negative": 40,
+          "host_balanced_no_origin": 36,
+          "host_menus": 64,
+          "host_no_balanced_gap": 16,
+          "source_C": 16,
+          "source_E0": 8,
+          "source_E1": 8,
+          "source_L": 16,
+          "source_R": 16,
+          "source_no_E0": 8,
+          "source_no_E1": 8,
+          "sources": 16
+        },
+        "l:b:p2:0:0": {
+          "host_C": 14,
+          "host_E0": 8,
+          "host_E1": 8,
+          "host_L": 14,
+          "host_R": 14,
+          "host_R_beyond_E1": 6,
+          "host_all_negative": 22,
+          "host_balanced_no_origin": 14,
+          "host_menus": 36,
+          "host_no_balanced_gap": 17,
+          "source_C": 10,
+          "source_E0": 8,
+          "source_E1": 8,
+          "source_L": 10,
+          "source_R": 10,
+          "source_no_C": 8,
+          "source_no_E0": 10,
+          "source_no_E1": 10,
+          "source_no_L": 8,
+          "source_no_R": 8,
+          "sources": 18
+        },
+        "l:p2:0": {
+          "host_C": 16,
+          "host_E0": 6,
+          "host_E1": 6,
+          "host_L": 16,
+          "host_R": 16,
+          "host_R_beyond_E1": 10,
+          "host_all_negative": 2,
+          "host_balanced_no_origin": 5,
+          "host_menus": 18,
+          "host_no_balanced_gap": 2,
+          "source_C": 16,
+          "source_E0": 6,
+          "source_E1": 6,
+          "source_L": 16,
+          "source_R": 16,
+          "source_no_C": 2,
+          "source_no_E0": 12,
+          "source_no_E1": 12,
+          "source_no_L": 2,
+          "source_no_R": 2,
+          "sources": 18
+        },
+        "p0": {
+          "host_C": 12,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 12,
+          "host_R": 12,
+          "host_R_beyond_E1": 8,
+          "host_all_negative": 6,
+          "host_balanced_no_origin": 7,
+          "host_menus": 18,
+          "host_no_balanced_gap": 2,
+          "source_C": 12,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 12,
+          "source_R": 12,
+          "source_no_C": 6,
+          "source_no_E0": 14,
+          "source_no_E1": 14,
+          "source_no_L": 6,
+          "source_no_R": 6,
+          "sources": 18
+        },
+        "p4": {
+          "host_C": 20,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 18,
+          "host_R": 20,
+          "host_R_beyond_E1": 16,
+          "host_R_only": 2,
+          "host_all_negative": 16,
+          "host_balanced_no_origin": 15,
+          "host_menus": 36,
+          "host_no_balanced_gap": 9,
+          "source_C": 16,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 14,
+          "source_R": 16,
+          "source_no_C": 2,
+          "source_no_E0": 14,
+          "source_no_E1": 14,
+          "source_no_L": 4,
+          "source_no_R": 2,
+          "sources": 18
+        }
+      },
+      "features": {
+        "C": 86,
+        "E0": 30,
+        "E1": 30,
+        "L": 84,
+        "R": 86,
+        "R_beyond_E1": 56,
+        "R_only": 2,
+        "all_negative": 86,
+        "balanced_no_origin": 77,
+        "host_switch_C": 34,
+        "host_switch_R": 34,
+        "no_balanced_gap": 46,
+        "source_no_C": 18,
+        "source_no_R": 18
+      },
+      "outcome": {
+        "bindings": {
+          "classes": "f3a56d6e617da9be5637d7588e6f04691aab0007963acbb33057d905142cecf9",
+          "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+          "logs": "1801d8d6d1f51340d75d36f75c45963d05c77e2082d55203c5b859b63132a927",
+          "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7",
+          "target": "8fa69b3aa53285b5bfd52561261e95afd0d206046b0f4f00444855fac4c37c2b"
+        },
+        "case": "C",
+        "counters": {
+          "attempts": 1,
+          "events": 148196,
+          "ops": 187326088,
+          "states": 142899
+        },
+        "lane_counters": {
+          "C": {
+            "attempts": 1,
+            "cpu": 1.40625,
+            "events": 148196,
+            "ops": 187326088,
+            "states": 142899,
+            "wall": 1.5420364000019617
+          }
+        },
+        "lanes": {
+          "C": {
+            "measurement": {
+              "cpu": 1.40625,
+              "digest": "1869f296d567df58e37e16fd4becebfc70678df516295a589cd41a3b8077aa79",
+              "events": 148196,
+              "ops": 187326088,
+              "pending": {
+                "anchor": [
+                  "p2",
+                  "p3"
+                ],
+                "anchor_index": 8,
+                "class": "p4",
+                "class_index": 4
+              },
+              "state_stack": [
+                [
+                  "b:p2:0",
+                  1
+                ],
+                [
+                  "l:b:p2:0:0",
+                  6
+                ],
+                [
+                  "l:b:p2:0:1",
+                  3
+                ],
+                [
+                  "l:p2:0",
+                  7
+                ],
+                [
+                  "p1",
+                  8
+                ],
+                [
+                  "b:p1:0",
+                  2
+                ],
+                [
+                  "l:b:p1:0:0",
+                  5
+                ],
+                [
+                  "p0",
+                  4
+                ]
+              ],
+              "states": 142899,
+              "wall": 1.5420364000019617,
+              "within_time": true
+            },
+            "reason": null,
+            "status": "COMPLETE",
+            "tally": {
+              "complete_source_menus": 88
+            }
+          }
+        }
+      },
+      "scope": {
+        "EXHAUSTED": 1,
+        "TWO_ORDERS": 44,
+        "anchor_finish": 45,
+        "anchor_start": 45,
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "class_finish": 5,
+        "class_start": 5,
+        "frozen_original": 1,
+        "host_menu": 172,
+        "observed_anchor_hit": 15,
+        "observed_anchor_miss": 29,
+        "retained_anchor_positive": 44,
+        "source_complete": 88,
+        "source_start": 88,
+        "zero-source-exhausted": 1
+      },
+      "seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 2.640625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15953920,
+          "read": 14328708,
+          "wall": 2.768214399984572,
+          "write": 1759503
+        },
+        "case": "C",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 693719,
+            "sha256": "733c2e89b5b8b25d3fd3d3364c119a0ed352a05ddc5696dfbaa863c85868b81c"
+          },
+          "OUTCOME.json": {
+            "bytes": 1094,
+            "sha256": "b95a78a6e005dc4bc1b8a462c81eee5d8fb29d95923de777f8a70d7dda39ea20"
+          },
+          "PULSE.json": {
+            "bytes": 195,
+            "sha256": "6950e9fbaeab6cca8a62742bf0b48790d6fcc4d9c17b15e61838dbe747047709"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 1.640625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15953920,
+          "read": 12585124,
+          "wall": 1.768214399984572,
+          "write": 710927
+        }
+      }
+    },
+    "D": {
+      "anchors": [
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 23305,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 40151,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 51809,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p3:0",
+            "l:b:p3:0:0"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 68803,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p3:0",
+            "p3"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 80445,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 103307,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 117649,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 140059,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 157045,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 165258,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 171357,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 183453,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p3:0",
+            "l:b:p3:0:0"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 189531,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p3:0",
+            "p3"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 195589,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 201661,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 209651,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 217670,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p2:0:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 223756,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 235794,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 250906,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 262794,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p2:0",
+            "p2"
+          ],
+          "anchor_index": 3,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 271884,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p3:0",
+            "l:b:p3:0:0"
+          ],
+          "anchor_index": 4,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 278198,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p3:0",
+            "p3"
+          ],
+          "anchor_index": 5,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 290041,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 305147,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 317011,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 328822,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        }
+      ],
+      "classes": {
+        "l:b:p1:0:0": {
+          "host_C": 17,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 17,
+          "host_R": 17,
+          "host_R_beyond_E1": 13,
+          "host_all_negative": 19,
+          "host_balanced_no_origin": 11,
+          "host_menus": 36,
+          "host_no_balanced_gap": 12,
+          "source_C": 13,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 13,
+          "source_R": 13,
+          "source_no_C": 5,
+          "source_no_E0": 14,
+          "source_no_E1": 14,
+          "source_no_L": 5,
+          "source_no_R": 5,
+          "sources": 18
+        },
+        "l:b:p2:0:0": {
+          "host_C": 5,
+          "host_E0": 2,
+          "host_E1": 2,
+          "host_L": 5,
+          "host_R": 5,
+          "host_R_beyond_E1": 3,
+          "host_all_negative": 13,
+          "host_balanced_no_origin": 8,
+          "host_menus": 18,
+          "host_no_balanced_gap": 6,
+          "source_C": 5,
+          "source_E0": 2,
+          "source_E1": 2,
+          "source_L": 5,
+          "source_R": 5,
+          "source_no_C": 13,
+          "source_no_E0": 16,
+          "source_no_E1": 16,
+          "source_no_L": 13,
+          "source_no_R": 13,
+          "sources": 18
+        },
+        "p0": {
+          "host_C": 15,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 15,
+          "host_R": 15,
+          "host_R_beyond_E1": 11,
+          "host_all_negative": 3,
+          "host_balanced_no_origin": 5,
+          "host_menus": 18,
+          "source_C": 15,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 15,
+          "source_R": 15,
+          "source_no_C": 3,
+          "source_no_E0": 14,
+          "source_no_E1": 14,
+          "source_no_L": 3,
+          "source_no_R": 3,
+          "sources": 18
+        }
+      },
+      "features": {
+        "C": 37,
+        "E0": 10,
+        "E1": 10,
+        "L": 37,
+        "R": 37,
+        "R_beyond_E1": 27,
+        "all_negative": 35,
+        "balanced_no_origin": 24,
+        "host_switch_C": 9,
+        "host_switch_R": 9,
+        "no_balanced_gap": 18,
+        "source_no_C": 21,
+        "source_no_R": 21
+      },
+      "outcome": {
+        "bindings": {
+          "classes": "2c08f8a5547e4db4295b97e1e24d738a89b5a7bbd860250ce99d3e68b42f6179",
+          "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+          "logs": "1f897d03d1b3859cd4dbf08fe9e73edb33a7f25059cd3cb6c31e1af9cce844a9",
+          "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7",
+          "target": "dc61bb12a02bfc4ee35fa9cf8f0814f11b2f9dfc0646f509a21d5311d6732e21"
+        },
+        "case": "D",
+        "counters": {
+          "attempts": 1,
+          "events": 90763,
+          "ops": 93682376,
+          "states": 88427
+        },
+        "lane_counters": {
+          "C": {
+            "attempts": 1,
+            "cpu": 0.890625,
+            "events": 90763,
+            "ops": 93682376,
+            "states": 88427,
+            "wall": 0.9526880999910645
+          }
+        },
+        "lanes": {
+          "C": {
+            "measurement": {
+              "cpu": 0.890625,
+              "digest": "63fee2c67f01e284843ecaf9b4691dd2d456faaf0b7b3543e25760b55b8c37c8",
+              "events": 90763,
+              "ops": 93682376,
+              "pending": {
+                "anchor": [
+                  "p3",
+                  "p4"
+                ],
+                "anchor_index": 8,
+                "class": "p0",
+                "class_index": 2
+              },
+              "state_stack": [
+                [
+                  "b:p3:0",
+                  3
+                ],
+                [
+                  "l:b:p3:0:0",
+                  7
+                ],
+                [
+                  "p2",
+                  8
+                ],
+                [
+                  "b:p2:0",
+                  2
+                ],
+                [
+                  "l:b:p2:0:0",
+                  4
+                ],
+                [
+                  "p1",
+                  1
+                ],
+                [
+                  "b:p1:0",
+                  6
+                ],
+                [
+                  "l:b:p1:0:0",
+                  5
+                ]
+              ],
+              "states": 88427,
+              "wall": 0.9526880999910645,
+              "within_time": true
+            },
+            "reason": null,
+            "status": "COMPLETE",
+            "tally": {
+              "complete_source_menus": 54
+            }
+          }
+        }
+      },
+      "scope": {
+        "TWO_ORDERS": 27,
+        "anchor_finish": 27,
+        "anchor_start": 27,
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "class_finish": 3,
+        "class_start": 3,
+        "frozen_original": 1,
+        "host_menu": 72,
+        "observed_anchor_hit": 5,
+        "observed_anchor_miss": 22,
+        "retained_anchor_positive": 27,
+        "source_complete": 54,
+        "source_start": 54
+      },
+      "seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 2.109375,
+          "memory_limit": 1073741824,
+          "peak_commit": 15962112,
+          "read": 13600705,
+          "wall": 2.140652800007956,
+          "write": 1389226
+        },
+        "case": "D",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 329549,
+            "sha256": "ff2863779af8fb0e8e1d39bd1f2ce71ac88c7a6ff84b39dbba4c8ccc45c15f01"
+          },
+          "OUTCOME.json": {
+            "bytes": 1087,
+            "sha256": "2869ad388aeb72604e60fc0e919cc1475b3edcfd66a1226144e81a568b846e6c"
+          },
+          "PULSE.json": {
+            "bytes": 192,
+            "sha256": "04e992d1073ca21ff52e206290b7757388d310877b7de021549707c535eea8a2"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 1.109375,
+          "memory_limit": 1073741824,
+          "peak_commit": 15962112,
+          "read": 12221301,
+          "wall": 1.140652800007956,
+          "write": 340650
+        }
+      }
+    },
+    "E": {
+      "anchors": [
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 31855,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 65761,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 0,
+          "event": "anchor_finish",
+          "offset": 66049,
+          "repeats": 0,
+          "retained": 0,
+          "status": "EXHAUSTED"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "l:b:p1:2:0"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 100130,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "l:b:p1:2:1"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 134220,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 162498,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p1:0",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 199936,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 237350,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 8,
+          "event": "anchor_finish",
+          "offset": 274856,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 313057,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 345197,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 383201,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 415215,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "l:b:p1:2:1"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 453219,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 485233,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p1:0",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 508095,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 530937,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:2:0",
+          "class_index": 1,
+          "complete_host_menus": 6,
+          "event": "anchor_finish",
+          "offset": 553893,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 568522,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 587538,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "anchor_index": 2,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 601992,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:1",
+            "p1"
+          ],
+          "anchor_index": 3,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 621008,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "l:b:p1:2:0"
+          ],
+          "anchor_index": 4,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 635358,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "l:b:p1:2:1"
+          ],
+          "anchor_index": 5,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 649716,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:2",
+            "p1"
+          ],
+          "anchor_index": 6,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 668836,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 7,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 687784,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 8,
+          "class": "l:p1:0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 706632,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        }
+      ],
+      "classes": {
+        "l:b:p1:0:0": {
+          "host_C": 28,
+          "host_E0": 8,
+          "host_E1": 8,
+          "host_L": 28,
+          "host_R": 28,
+          "host_R_beyond_E1": 20,
+          "host_all_negative": 36,
+          "host_balanced_no_origin": 24,
+          "host_menus": 64,
+          "host_no_balanced_gap": 22,
+          "source_C": 16,
+          "source_E0": 8,
+          "source_E1": 8,
+          "source_L": 16,
+          "source_R": 16,
+          "source_no_E0": 8,
+          "source_no_E1": 8,
+          "sources": 16
+        },
+        "l:b:p1:2:0": {
+          "host_C": 36,
+          "host_E0": 12,
+          "host_E1": 12,
+          "host_L": 36,
+          "host_R": 36,
+          "host_R_beyond_E1": 24,
+          "host_all_negative": 18,
+          "host_balanced_no_origin": 18,
+          "host_menus": 54,
+          "host_no_balanced_gap": 8,
+          "source_C": 18,
+          "source_E0": 12,
+          "source_E1": 12,
+          "source_L": 18,
+          "source_R": 18,
+          "source_no_E0": 6,
+          "source_no_E1": 6,
+          "sources": 18
+        },
+        "l:p1:0": {
+          "host_C": 18,
+          "host_E0": 10,
+          "host_E1": 10,
+          "host_L": 18,
+          "host_R": 18,
+          "host_R_beyond_E1": 8,
+          "host_balanced_no_origin": 2,
+          "host_menus": 18,
+          "source_C": 18,
+          "source_E0": 10,
+          "source_E1": 10,
+          "source_L": 18,
+          "source_R": 18,
+          "source_no_E0": 8,
+          "source_no_E1": 8,
+          "sources": 18
+        }
+      },
+      "features": {
+        "C": 82,
+        "E0": 30,
+        "E1": 30,
+        "L": 82,
+        "R": 82,
+        "R_beyond_E1": 52,
+        "all_negative": 54,
+        "balanced_no_origin": 44,
+        "host_switch_C": 28,
+        "host_switch_R": 28,
+        "no_balanced_gap": 30
+      },
+      "outcome": {
+        "bindings": {
+          "classes": "11f0f2af5dabb092c13a50e9985f506a163cbf2eb98d0241cb7a7a8ed0b8e2ae",
+          "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+          "logs": "d9c5d40a04febd34f4b0a8242ef3d31cad4f74058ed588d709e7d896d222328c",
+          "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7",
+          "target": "d93c104e5fa3f3c7e31fd06ebfafc414990a299a5750f6cae32d9273f3a53db7"
+        },
+        "case": "E",
+        "counters": {
+          "attempts": 1,
+          "events": 97926,
+          "ops": 153499592,
+          "states": 93163
+        },
+        "lane_counters": {
+          "C": {
+            "attempts": 1,
+            "cpu": 1.21875,
+            "events": 97926,
+            "ops": 153499592,
+            "states": 93163,
+            "wall": 1.2873475000087637
+          }
+        },
+        "lanes": {
+          "C": {
+            "measurement": {
+              "cpu": 1.21875,
+              "digest": "4740f35d89e1d31ff49acb03aedc1a4c45055fffe994760ecad2cddc1d2b11b0",
+              "events": 97926,
+              "ops": 153499592,
+              "pending": {
+                "anchor": [
+                  "p1",
+                  "p2"
+                ],
+                "anchor_index": 8,
+                "class": "l:p1:0",
+                "class_index": 2
+              },
+              "state_stack": [
+                [
+                  "b:p1:0",
+                  1
+                ],
+                [
+                  "b:p1:1",
+                  3
+                ],
+                [
+                  "b:p1:2",
+                  8
+                ],
+                [
+                  "l:b:p1:0:0",
+                  6
+                ],
+                [
+                  "l:b:p1:1:0",
+                  5
+                ],
+                [
+                  "l:b:p1:2:0",
+                  4
+                ],
+                [
+                  "l:b:p1:2:1",
+                  2
+                ],
+                [
+                  "p0",
+                  7
+                ]
+              ],
+              "states": 93163,
+              "wall": 1.2873475000087637,
+              "within_time": true
+            },
+            "reason": null,
+            "status": "COMPLETE",
+            "tally": {
+              "complete_source_menus": 52
+            }
+          }
+        }
+      },
+      "scope": {
+        "EXHAUSTED": 1,
+        "TWO_ORDERS": 26,
+        "anchor_finish": 27,
+        "anchor_start": 27,
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "class_finish": 3,
+        "class_start": 3,
+        "frozen_original": 1,
+        "host_menu": 136,
+        "observed_anchor_hit": 15,
+        "observed_anchor_miss": 11,
+        "retained_anchor_positive": 26,
+        "source_complete": 52,
+        "source_start": 52,
+        "zero-source-exhausted": 1
+      },
+      "seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 2.390625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15962112,
+          "read": 14356749,
+          "wall": 2.520262600010028,
+          "write": 1767992
+        },
+        "case": "E",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 707379,
+            "sha256": "3f5c0d3d53d670f1a1b90325f5a968b4f1953324b8dbcc7cddfaf190f534e787"
+          },
+          "OUTCOME.json": {
+            "bytes": 1100,
+            "sha256": "15715b9ea481952a07c0d01e4d4753dfd9fb32bfd4f8346ddc65329cc2281805"
+          },
+          "PULSE.json": {
+            "bytes": 193,
+            "sha256": "aacdcdaf7c9da7f97311be622d8f2cf94436dabad047e0b0b8d7671c8951c6f4"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 1.390625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15962112,
+          "read": 12599501,
+          "wall": 1.520262600010028,
+          "write": 719416
+        }
+      }
+    },
+    "F": {
+      "anchors": [
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 0,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 21924,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p4:0",
+            "l:b:p4:0:0"
+          ],
+          "anchor_index": 1,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 34678,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p4:0",
+            "p4"
+          ],
+          "anchor_index": 2,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 47464,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p2:0",
+            "p2"
+          ],
+          "anchor_index": 3,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 63023,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p3:0",
+            "p3"
+          ],
+          "anchor_index": 4,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 81197,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 102673,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 120930,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 133626,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 151920,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p4",
+            "p5"
+          ],
+          "anchor_index": 9,
+          "class": "l:b:p1:0:0",
+          "class_index": 0,
+          "complete_host_menus": 4,
+          "event": "anchor_finish",
+          "offset": 170222,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 182923,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 195476,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p4:0",
+            "l:b:p4:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 202381,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p4:0",
+            "p4"
+          ],
+          "anchor_index": 3,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 209310,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p3:0",
+            "p3"
+          ],
+          "anchor_index": 4,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 216182,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p0",
+            "p1"
+          ],
+          "anchor_index": 5,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 228587,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 244460,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 260312,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 267230,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p4",
+            "p5"
+          ],
+          "anchor_index": 9,
+          "class": "l:p2:0",
+          "class_index": 1,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 276928,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "l:b:p1:0:0"
+          ],
+          "anchor_index": 0,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 289663,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p1:0",
+            "p1"
+          ],
+          "anchor_index": 1,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 305583,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p4:0",
+            "l:b:p4:0:0"
+          ],
+          "anchor_index": 2,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 315343,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "b:p4:0",
+            "p4"
+          ],
+          "anchor_index": 3,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 325105,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p2:0",
+            "p2"
+          ],
+          "anchor_index": 4,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 334825,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "l:p3:0",
+            "p3"
+          ],
+          "anchor_index": 5,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 341680,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p1",
+            "p2"
+          ],
+          "anchor_index": 6,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 357569,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p2",
+            "p3"
+          ],
+          "anchor_index": 7,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 367249,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p3",
+            "p4"
+          ],
+          "anchor_index": 8,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 374129,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        },
+        {
+          "anchor": [
+            "p4",
+            "p5"
+          ],
+          "anchor_index": 9,
+          "class": "p0",
+          "class_index": 2,
+          "complete_host_menus": 2,
+          "event": "anchor_finish",
+          "offset": 380995,
+          "repeats": 0,
+          "retained": 2,
+          "status": "TWO_ORDERS"
+        }
+      ],
+      "classes": {
+        "l:b:p1:0:0": {
+          "host_C": 13,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 13,
+          "host_R": 13,
+          "host_R_beyond_E1": 9,
+          "host_all_negative": 27,
+          "host_balanced_no_origin": 6,
+          "host_menus": 40,
+          "host_no_balanced_gap": 25,
+          "source_C": 13,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 13,
+          "source_R": 13,
+          "source_no_C": 7,
+          "source_no_E0": 16,
+          "source_no_E1": 16,
+          "source_no_L": 7,
+          "source_no_R": 7,
+          "sources": 20
+        },
+        "l:p2:0": {
+          "host_C": 11,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 11,
+          "host_R": 11,
+          "host_R_beyond_E1": 7,
+          "host_all_negative": 9,
+          "host_balanced_no_origin": 4,
+          "host_menus": 20,
+          "host_no_balanced_gap": 7,
+          "source_C": 11,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 11,
+          "source_R": 11,
+          "source_no_C": 9,
+          "source_no_E0": 16,
+          "source_no_E1": 16,
+          "source_no_L": 9,
+          "source_no_R": 9,
+          "sources": 20
+        },
+        "p0": {
+          "host_C": 10,
+          "host_E0": 4,
+          "host_E1": 4,
+          "host_L": 10,
+          "host_R": 10,
+          "host_R_beyond_E1": 6,
+          "host_all_negative": 10,
+          "host_balanced_no_origin": 3,
+          "host_menus": 20,
+          "host_no_balanced_gap": 8,
+          "source_C": 10,
+          "source_E0": 4,
+          "source_E1": 4,
+          "source_L": 10,
+          "source_R": 10,
+          "source_no_C": 10,
+          "source_no_E0": 16,
+          "source_no_E1": 16,
+          "source_no_L": 10,
+          "source_no_R": 10,
+          "sources": 20
+        }
+      },
+      "features": {
+        "C": 34,
+        "E0": 12,
+        "E1": 12,
+        "L": 34,
+        "R": 34,
+        "R_beyond_E1": 22,
+        "all_negative": 46,
+        "balanced_no_origin": 13,
+        "host_switch_C": 13,
+        "host_switch_R": 13,
+        "no_balanced_gap": 40,
+        "source_no_C": 26,
+        "source_no_R": 26
+      },
+      "outcome": {
+        "bindings": {
+          "classes": "52c49ae143d63acde5f210012d688bf4fcd7648eff6165de6d9cf15b04b2c4d0",
+          "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+          "logs": "0e2933fa20bffb1bcbbb0ebdfb8eef5933f35a4fecf4352cd260d60262122c0f",
+          "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7",
+          "target": "de4d542f989ac0f0c7c38db99f88bf612c5ecaaa5ed700cf1786c8a14c648015"
+        },
+        "case": "F",
+        "counters": {
+          "attempts": 1,
+          "events": 339811,
+          "ops": 209634320,
+          "states": 337070
+        },
+        "lane_counters": {
+          "C": {
+            "attempts": 1,
+            "cpu": 2.890625,
+            "events": 339811,
+            "ops": 209634320,
+            "states": 337070,
+            "wall": 3.0982528000022285
+          }
+        },
+        "lanes": {
+          "C": {
+            "measurement": {
+              "cpu": 2.890625,
+              "digest": "6de1874622a5b04431df10d0de6bd218df54e0dc214820b8e71c9ecb555925cd",
+              "events": 339811,
+              "ops": 209634320,
+              "pending": {
+                "anchor": [
+                  "p4",
+                  "p5"
+                ],
+                "anchor_index": 9,
+                "class": "p0",
+                "class_index": 2
+              },
+              "state_stack": [
+                [
+                  "b:p4:0",
+                  3
+                ],
+                [
+                  "l:b:p4:0:0",
+                  5
+                ],
+                [
+                  "p3",
+                  9
+                ],
+                [
+                  "l:p3:0",
+                  4
+                ],
+                [
+                  "p2",
+                  1
+                ],
+                [
+                  "l:p2:0",
+                  8
+                ],
+                [
+                  "p1",
+                  7
+                ],
+                [
+                  "b:p1:0",
+                  6
+                ],
+                [
+                  "l:b:p1:0:0",
+                  2
+                ]
+              ],
+              "states": 337070,
+              "wall": 3.0982528000022285,
+              "within_time": true
+            },
+            "reason": null,
+            "status": "COMPLETE",
+            "tally": {
+              "complete_source_menus": 60
+            }
+          }
+        }
+      },
+      "scope": {
+        "TWO_ORDERS": 30,
+        "anchor_finish": 30,
+        "anchor_start": 30,
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "class_finish": 3,
+        "class_start": 3,
+        "frozen_original": 1,
+        "host_menu": 80,
+        "observed_anchor_hit": 6,
+        "observed_anchor_miss": 24,
+        "retained_anchor_positive": 30,
+        "source_complete": 60,
+        "source_start": 60
+      },
+      "seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 4.125,
+          "memory_limit": 1073741824,
+          "peak_commit": 15683584,
+          "read": 13705814,
+          "wall": 4.330250900005922,
+          "write": 1467381
+        },
+        "case": "F",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 381730,
+            "sha256": "92d3296a89c09fbb16d20cd8929ce826d6d9966f702b848c3623309081754ac6"
+          },
+          "OUTCOME.json": {
+            "bytes": 1101,
+            "sha256": "26f18d4e581d618c864dd88af278353f41e93c150684659cccc2b927fd780c6b"
+          },
+          "PULSE.json": {
+            "bytes": 195,
+            "sha256": "7547b190bac76c937fcbca4ee13ff02c278bea210e383d1e63a7713c0dde748b"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 3.125,
+          "memory_limit": 1073741824,
+          "peak_commit": 15683584,
+          "read": 12274212,
+          "wall": 3.3302509000059217,
+          "write": 418805
+        }
+      }
+    }
+  },
+  "independent_audit": {
+    "bytes": 217461,
+    "path": "audit/AUDIT.json",
+    "sha256": "eb36b32db3b3fc2e448afaec90e9072fe2235b3a06bfb18e8f216c64a8ace88f"
+  },
+  "journal": [
+    {
+      "case": "A",
+      "event": "book",
+      "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+      "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7"
+    },
+    {
+      "case": "A",
+      "controller_io": {
+        "read": 673123,
+        "write": 0
+      },
+      "event": "sealed",
+      "poll": {
+        "booked_bytes": 10240
+      },
+      "seal": "011787ad6e86fd22df0aead411eb69170b482b55a1d4294f053064d462c01f10"
+    },
+    {
+      "case": "B",
+      "event": "book",
+      "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+      "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7"
+    },
+    {
+      "case": "B",
+      "controller_io": {
+        "read": 404405,
+        "write": 0
+      },
+      "event": "sealed",
+      "poll": {
+        "booked_bytes": 8192
+      },
+      "seal": "7dfac0f7f7483db3a1db7c237d3ad7fcfa7b7df5c414a15a2e89249dd3f903c5"
+    },
+    {
+      "case": "C",
+      "event": "book",
+      "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+      "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7"
+    },
+    {
+      "case": "C",
+      "controller_io": {
+        "read": 699383,
+        "write": 0
+      },
+      "event": "sealed",
+      "poll": {
+        "booked_bytes": 10240
+      },
+      "seal": "02f4f05edf731028d51ec1a2b6d14cadcf4e2925294d740832607a868fae1d52"
+    },
+    {
+      "case": "D",
+      "event": "book",
+      "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+      "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7"
+    },
+    {
+      "case": "D",
+      "controller_io": {
+        "read": 334467,
+        "write": 0
+      },
+      "event": "sealed",
+      "poll": {
+        "booked_bytes": 6144
+      },
+      "seal": "631e00182f28238349a56fdb847ce81241b9e6e763092e35ba51bdc956ab8e0c"
+    },
+    {
+      "case": "E",
+      "event": "book",
+      "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+      "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7"
+    },
+    {
+      "case": "E",
+      "controller_io": {
+        "read": 713256,
+        "write": 0
+      },
+      "event": "sealed",
+      "poll": {
+        "booked_bytes": 10240
+      },
+      "seal": "887e0ffffba2bcb3f36dfb08655db0ff78181c95752b6c5227deb48ae9084282"
+    },
+    {
+      "case": "F",
+      "event": "book",
+      "freeze": "708ccd7e70e930d336c67082b5a8dbbe7e3e44f20e1b068445b82a8d6d9865e2",
+      "release": "1d6f4711c760e0dca6dec4c47bb35c16ad2c3e393bbe753e91013d9d6e1490c7"
+    },
+    {
+      "case": "F",
+      "controller_io": {
+        "read": 389539,
+        "write": 0
+      },
+      "event": "sealed",
+      "poll": {
+        "booked_bytes": 20480
+      },
+      "seal": "5a9f1fd5af68b0e33bf5ab25aaaa5624a325913ebebc72a2c6394b4413952015"
+    }
+  ],
+  "manifest_science": {
+    "C_beyond_R": 0,
+    "R_beyond_L": 2,
+    "actual_lane_attempts": 6,
+    "deletion_classes": 21,
+    "graceful_actual_compressions_checked": 2309,
+    "historical_archive_traversals": 0,
+    "host_menus": 692,
+    "incomplete_lanes": 0,
+    "independently_checked_mapped_sources": 1192,
+    "independently_checked_named_targets": 2309,
+    "initial_sealed_jobs": 6,
+    "invalidations": 0,
+    "nongraceful_compressions": 0,
+    "numerical_promotions": 0,
+    "reruns": 0,
+    "reserves_closed_unused": 3,
+    "source_observations": 382,
+    "two_order_stops": 191,
+    "visited_anchors": 194,
+    "zero_source_exhausted_anchors": 3
+  },
+  "support": {
+    "after": {
+      "active_process_limit": 1,
+      "cpu": 0.125,
+      "memory_limit": 1073741824,
+      "peak_commit": 14467072,
+      "read": 4053479,
+      "wall": 215052.9753334,
+      "write": 0
+    },
+    "before": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10080256,
+      "read": 862288,
+      "wall": 215052.9166377,
+      "write": 0
+    },
+    "logical_bound_input": 3192356
+  }
+}

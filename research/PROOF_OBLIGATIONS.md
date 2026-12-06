@@ -2157,3 +2157,7 @@ For every actual T in the original fixed D358 R₀ and under gracefulness of all
 ## A7 compatible smaller source after D391
 
 Preserve original fixed D358 R₀. Prove that every actual target has some physical one/two-name deletion and compatible graceful smaller source under strong induction. D391 resolves exact supplied-state and guarded fixed-kernel selection subproblems. General existence of a suitable marked source, actual ordered reserves and remaining heterogeneous quota support, or a different exact ordinary bypass, remains open. A4 remains OPEN as an alternate. MT-15 is separate. [Current closure worksheet](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/DECISION.md)
+
+## A7 adaptive deletion classes after D392
+
+Prove that each actual T in the original fixed D358 residual has some connected actual one/two-name deletion and a compatible graceful smaller source under smaller-lobster gracefulness, or supply an exact ordinary bypass. Correlated rooted classes allow independent support-hit certificates at their proved scope. Graceful rotation can improve source compatibility, while a target-only circular completion requires its own ordinary proof when compression fails. No independent compatible choice throughout R₀ follows. A4 remains OPEN as alternate. MT-15 is separate. [Single worksheet](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/DECISION.md) · [Independent selector](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md)
