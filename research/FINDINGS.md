@@ -8402,3 +8402,55 @@ D376 proves shared-host cut-minor and quota truncation identities, the exact fix
   "supersedes": []
 }
 ```
+
+
+## D377 modular factorization and adaptive receipt selection
+
+D377 proves the exact paired/self residue polynomial, characteristic-two quota reduction and uniform-stride divisibility obstruction with forced exterior receipts. The one independently audited comparison sealed ten cases, counted 138 panel frames and retained widened W positives. All numerical results remain PROVISIONAL. A4 remains open throughout the original fixed D358 residual. [Proofs](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D377-MODULAR-QUOTA-SELECTION",
+  "title": "Modular quota factorization and adaptive receipt selection",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D377"
+  ],
+  "aliases": [
+    "paired residue determinant",
+    "modular quota Frobenius",
+    "widened paired-receipt lane",
+    "uniform stride obstruction",
+    "non-guaranteed auxiliary receipts"
+  ],
+  "mechanism": "Factor actual quota-word polynomials by unsigned residue pair, and compare matched independent nested/non-nested representations under literal receipt restrictions.",
+  "input": "A given actual original and its independently placed nonleaf core, with actual full quotas and paired or nonuniform literal inventories.",
+  "topology": "Uniform-stride parity reduction over arbitrary core ranks with exact quota divisibility and scoped ordinary lifting; bounded independent geometry/receipt comparison.",
+  "domain": "Independently reviewed symbolic Development and a ten-original provisional comparison pending Director C01 and full S04.",
+  "ports": "Actual core hosts, guaranteed anchors, band reflection receivers and named auxiliary receipts.",
+  "resources": "Full label and difference alphabets, shared physical quota variables, band grades and exact predebit quotas.",
+  "output": "Exact modular parity and scoped reconstruction, plus bounded W/O/G, unmatched comparator and reference frames.",
+  "exclusion": "Uniform obstruction is architecture-specific. Full independent odd supply and A4 remain open; numerical work is PROVISIONAL.",
+  "dependencies": [
+    "K-D376-QUOTA-TRANSFER-CUT-SELECTION",
+    "K-D375-CROSS-BAND-CIRCULATION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/PROOFS.md",
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D377 modular factorization and adaptive receipt selection",
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/DECISION.md",
+    "evidence/validation/D377_MODULAR_QUOTA_SELECTION/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

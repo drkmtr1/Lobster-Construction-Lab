@@ -2098,3 +2098,8 @@ The D374 endpoint-debit unit-star stretches have fixed frames whose unique alloc
 ## D376 guaranteed-anchor pairing and fixed-receipt scope
 
 On the independently swept B=C+v₀, any nonempty menu of full reflected same-anchor paired cuts with guaranteed-anchor-only auxiliary receipts strands an actual positive-quota core leaf. The obstruction includes both orientations together. It does not refute more general auxiliary suppliers or circulation. The B1/B2 fixed-frame contrast also separates a specified compensating pair from a separate one-cycle realization of the same physical quota relocation. [Exact obstruction](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md) · [Receipt synthesis](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SYNTHESIS.md)
+
+
+## D377 uniform oddness and isolated-entry limitations
+
+Full stride-(a+1) uniform geometry has even coefficient whenever an actual quota fails divisibility by the power-of-two part of a. This does not exclude positive-even ordinary allocation or nonuniform independent geometry. Widened receipt screens and projected feasibility remain necessary at their stated scopes. Preserve both isolated sibling-import support failures and actual corrected standalone paths. Neither caused scientific invalidation or rerun. [Exact proof](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/PROOFS.md) · [Comparison](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md) · [Recovery](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/RECOVERY.md)

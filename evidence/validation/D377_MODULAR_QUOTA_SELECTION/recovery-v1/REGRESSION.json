@@ -1,0 +1,14 @@
+{
+  "meaning": "Actual standalone -I -S -B restored sibling import and denied stale release before booking or output creation.",
+  "prior_error": "ModuleNotFoundError roster377",
+  "regression": {
+    "chunk_id": "6d8250",
+    "wall_time_seconds": 0.5702641,
+    "exit_code": 0,
+    "original_token_count": 150,
+    "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D377_MODULAR_QUOTA_SELECTION\\controller377.py\", line 115, in <module>\r\n    raise SystemExit(run(*sys.argv[1:]))\r\n                     ~~~^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D377_MODULAR_QUOTA_SELECTION\\controller377.py\", line 73, in run\r\n    raise ValueError(\"invalid release or inadequate retention headroom\")\r\nValueError: invalid release or inadequate retention headroom\r\nstandalone stale release denied before booking, exit=1\r\n"
+  },
+  "freeze_v2": "ddaac10644b44be7980184295a4235e5b186b62adf165c629e845982a163ea86",
+  "controls_v2": "7ee2a1992e5cee715b9ba3eea77bcdaf90f43014a68c791884d06f5f93837e84",
+  "no_science": true
+}

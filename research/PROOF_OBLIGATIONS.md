@@ -2095,3 +2095,8 @@ A4.2 still requires independently selected admissible ranks and cuts on the give
 ## D376 jointly selectable cuts and actual host receipts
 
 A4.2 needs independently selectable admissible target geometry. A4.3 needs a simultaneous actual quota and full spectral selector across the fixed D358 residual. The uniform-frame prefix route has exact but restricted path quotas. To generalize cross-band pairing, feed the physical non-anchor hosts using actual non-guaranteed auxiliary receipts or another complete allocation mechanism, then prove full parity or ordinary reconstruction. Preserve alternate reconstruction and renewal routes. [Decision](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/DECISION.md) · [Scope and next discriminator](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md)
+
+
+## D377 independently compatible nonuniform geometry
+
+A4.2 needs independent admissible geometry on each actual original in the fixed residual. A4.3 needs arbitrary topology and actual quota coverage. Adaptive cuts must retain actual feasibility and provide a joint host-receipt realization with full oddness, or a complete ordinary bypass. The modular formula supplies exact recognition within its guards. Neither finite W/O/G evidence nor a nonuniform parity change establishes universal selection. [Closure worksheet](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/DECISION.md) · [Specific proof duties and falsifiers](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md)

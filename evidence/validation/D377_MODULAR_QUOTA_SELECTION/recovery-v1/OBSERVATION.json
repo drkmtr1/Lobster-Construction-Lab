@@ -1,0 +1,62 @@
+{
+  "archived_bytes": {
+    "ADMISSION.md": {
+      "bytes": 4210,
+      "sha256": "0ec40a1a1fcedcbd81e0dc63a9b25a770e43c7980b80c0eaf5a2ead8df5c25fb"
+    },
+    "CONTROL_RECEIPT.json": {
+      "bytes": 29829,
+      "sha256": "17190017e4103ac200c4aa840fe0d10a9749cd0d274be1872d0d75ae35d2b20d"
+    },
+    "IMPLEMENTATION_REVIEW.md": {
+      "bytes": 2007,
+      "sha256": "da0fd4d31aa82e5d3b580baa112f350b21029197de56625f3e385d76622a869d"
+    },
+    "MATH_REVIEW.md": {
+      "bytes": 2111,
+      "sha256": "c5c1f626d52a56b3e4b6ae936d62722e1470468e85261c0c65206fd67a2a4829"
+    },
+    "RELEASE.json": {
+      "bytes": 1294,
+      "sha256": "b389fa772a1b07384c0c2a15ec30967bd2b21d35ca9036fe0b59460ad29af58c"
+    },
+    "SOURCE_FREEZE.json": {
+      "bytes": 27986,
+      "sha256": "b0f9800352b4a2a9294e0eff791cbfc2a55f51cc1f822b96f303fef967ab0523"
+    },
+    "controller377.py": {
+      "bytes": 5467,
+      "sha256": "c87721b8bccf4704e0cb81aa10c0c71365c5603c630c6dd16c1cc5c96c0b245d"
+    },
+    "worker377.py": {
+      "bytes": 13078,
+      "sha256": "2d4f046de6bcd42984455e71ad3f8f1d260715955c6e25091238c581c515965d"
+    }
+  },
+  "cause": "Isolated standalone controller import path did not contain its own source directory.",
+  "controller_booked": 0,
+  "error": "ModuleNotFoundError: No module named 'roster377' at top-level import",
+  "exit": 1,
+  "native_preserve_prewrite": {
+    "active_process_limit": 1,
+    "cpu": 0.046875,
+    "memory_limit": 1073741824,
+    "peak_commit": 10416128,
+    "read": 964043,
+    "wall": 156689.3600884,
+    "write": 104556
+  },
+  "native_preserve_start": {
+    "active_process_limit": 1,
+    "cpu": 0.046875,
+    "memory_limit": 1073741824,
+    "peak_commit": 10330112,
+    "read": 859516,
+    "wall": 156689.3536065,
+    "write": 0
+  },
+  "observed_invocation_wall_s": 0.3575281,
+  "predecessor_controls": "runs/d377-controls-v1 (fixed support only, retained separately)",
+  "science_charge": "zero, failure was before run() or output root creation",
+  "workers_started": 0
+}
