@@ -7929,7 +7929,7 @@ D367 supplies universal parity-correct near-balance and exact balance under expl
 
 ## D368 distributed gaps and compatible correction packets
 
-The source-bound D368 one-gap and capacity-DP rules exactly test scalar totals. The gap-transfer parity and shared-edge signed overlap laws exactly evaluate supplied frames and coupled moves. The seven-original comparison and all 50 checked-zero occurrences are PROVISIONAL. Matching scalar or full histogram data did not determine the retained actual U3 continuation menus. Symbolic scope awaits separate Director disposition. [Proofs](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/PROOFS.md) [Synthesis](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md) [Outcome](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/OUTCOME.md)
+The source-bound D368 one-gap and capacity-DP rules exactly test scalar totals. The gap-transfer parity and shared-edge signed overlap laws exactly evaluate supplied frames and coupled moves. The seven-original comparison and all 50 checked-zero occurrences are PROVISIONAL. Matching scalar or full histogram data did not determine the retained actual U3 continuation menus. D368 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/D368_ACCEPTANCE.md). [Proofs](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/PROOFS.md) [Synthesis](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md) [Outcome](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/OUTCOME.md)
 
 ```lcl-capability
 {
@@ -7937,7 +7937,7 @@ The source-bound D368 one-gap and capacity-DP rules exactly test scalar totals. 
   "id": "K-D368-DISTRIBUTED-GAPS-CORRECTION-PACKETS",
   "title": "Distributed exact-total gaps and named correction packet coupling",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D368"
   ],
