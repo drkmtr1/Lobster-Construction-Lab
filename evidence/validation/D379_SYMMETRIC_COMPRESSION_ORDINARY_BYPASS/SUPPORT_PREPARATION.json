@@ -1,0 +1,49 @@
+{
+  "estimates": {
+    "geometry_proposals_max_by_core": {
+      "A": 192,
+      "B": 288,
+      "C": 224,
+      "D": 240
+    },
+    "count_prefixes_per_frame": 100000,
+    "max_case_slots": 8,
+    "storage_floor_bytes": 25769803776,
+    "observed_storage_free_bytes": 1516275372032
+  },
+  "observations": {
+    "original_registry": "{\"active_process_limit\": 1, \"cpu\": 0.3125, \"memory_limit\": 1073741824, \"peak_commit\": 14254080, \"read\": 1504128, \"wall\": 163219.0070281, \"write\": 13146}",
+    "first_freeze_failure": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS\\worker379.py\", line 356, in <module>\r\n    main(sys.argv[1:])\r\n    ~~~~^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS\\worker379.py\", line 328, in main\r\n    raise ValueError(\"control environment changed\")\r\nValueError: control environment changed",
+    "intermediate_pass": [
+      "No exact reviewed release",
+      "26",
+      "{\"active_process_limit\":1,\"cpu\":0.3125,\"memory_limit\":1073741824,\"peak_commit\":14360576,\"read\":1623090,\"wall\":163347.8880939,\"write\":26657}"
+    ],
+    "final_control": [
+      "No exact reviewed release",
+      "32",
+      "{\"active_process_limit\":1,\"cpu\":0.5,\"memory_limit\":1073741824,\"peak_commit\":14430208,\"read\":1827846,\"wall\":163539.4884503,\"write\":16878110}"
+    ],
+    "archive": {
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 0.1875,
+        "memory_limit": 1073741824,
+        "peak_commit": 11157504,
+        "read": 1131105,
+        "wall": 163415.6686777,
+        "write": 216
+      },
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.1875,
+        "memory_limit": 1073741824,
+        "peak_commit": 11157504,
+        "read": 1130638,
+        "wall": 163415.6295025,
+        "write": 0
+      }
+    }
+  },
+  "scope": "Support only. No generated ranks for the frozen research originals during qualification. Actual per-process sample wall has the host monotonic clock origin unless expressly differenced."
+}

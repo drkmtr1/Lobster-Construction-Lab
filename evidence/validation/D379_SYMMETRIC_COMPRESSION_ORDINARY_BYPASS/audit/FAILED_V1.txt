@@ -1,0 +1,13 @@
+D379 independent retained-only audit reader failure. No scientific launch, recount, archive, or modified seal.
+Exit 1; invocation wall 0.7790918 s. Script had dictionary checks where Counter was intended. Exact tool observation follows.
+AUDIT_SUPPORT_FAILURE_NATIVE {'read': 1127761, 'write': 0, 'cpu': 0.15625, 'wall': 163665.4507113, 'peak_commit': 14315520, 'memory_limit': 1073741824, 'active_process_limit': 1} {'read': 1318637, 'write': 0, 'cpu': 0.171875, 'wall': 163665.4799234, 'peak_commit': 14315520, 'memory_limit': 1073741824, 'active_process_limit': 1}
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\runs\d379-independent-audit\audit379.py", line 524, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\runs\d379-independent-audit\audit379.py", line 497, in main
+    entry=audit_one(c,roster[c],done,run,graphs,known)
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\runs\d379-independent-audit\audit379.py", line 363, in audit_one
+    checks.update(flags)
+    ~~~~~~~~~~~~~^^^^^^^
+ValueError: dictionary update sequence element #0 has length 15; 2 is required

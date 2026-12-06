@@ -2108,3 +2108,7 @@ Full stride-(a+1) uniform geometry has even coefficient whenever an actual quota
 ## D378 spectral-cut boundary and repeated insertion
 
 An empty crossed suffix cannot authorize shifting the designated zero receipt. The proof uses an actual nonempty interior cut/suffix. The B growth theorem applies directly at every width from its fixed seed, while its positive offset at b3 makes the same strict-distance guard fail on the first inserted label after nonzero growth. A different valid endpoint cut gives a sequential two-host supplier at the verified scope. Small first-moment slack alone does not establish literal distance feasibility or oddness. [Exact guard and count](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PROOFS.md) · [Limits](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md)
+
+## D379 limits of source positivity and band separation
+
+The exact two-host fixed-frame example excludes eventual period one for positivity. In the registered provisional comparison, actual old complete-frame positivity, a terminal suffix, and the use of nonreceiver colors on new rows are each unnecessary in their identified matched positive instances. Failure of a D378 guard is local to the frame and does not exclude alternate placements. This gives no parity or topology-wide exclusion. [Proof](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/PROOFS.md) · [Retained mechanisms](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/SYNTHESIS.md)

@@ -1,0 +1,70 @@
+{
+  "readback": {
+    "head": "2c83edd3279fcabc1b07fcde942f5a8ec4c962d7",
+    "parent": "5f74e69be647288dfa35f3fe0c1e55cf2908fc86",
+    "files": [
+      {
+        "path": "evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/D378_ACCEPTANCE.md",
+        "sha": "5d3663b285ce87761f7ddc9aae0f11e4b39fab6c",
+        "bytes": 1980
+      },
+      {
+        "path": "evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/D378_CUSTODY.json",
+        "sha": "2e534ec8f882689a14cbb9651744252bec4523a3",
+        "bytes": 4072
+      }
+    ],
+    "live_state_action": "D379 symbolic Development after verifying the separate D378 acceptance live."
+  },
+  "acceptance_publication": {
+    "head": "2c83edd3279fcabc1b07fcde942f5a8ec4c962d7",
+    "parent": "5f74e69be647288dfa35f3fe0c1e55cf2908fc86",
+    "blobs": {
+      ".gitattributes": "dca86c155a91dc516e6bed2f3ae26a1800af73e8",
+      "STATE.md": "fbffeeecd7005ca4a849a49b8e247cd04f0e2a57",
+      "evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/D378_ACCEPTANCE.md": "5d3663b285ce87761f7ddc9aae0f11e4b39fab6c",
+      "evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/D378_CUSTODY.json": "2e534ec8f882689a14cbb9651744252bec4523a3",
+      "research/CAPABILITY_CATALOG.json": "ea4352c52e8b70624068e6b77bca7c12dca50c4b",
+      "research/FINDINGS.md": "b4ab27322dbdabda50975d0b72aec8e851e2bee9",
+      "research/INDEX.json": "15380f2ffd80731251fe754f72875661c30882fa"
+    },
+    "git_orchestration_parent_only": {
+      "cpu": 0.1875,
+      "wall": 7.582782200013753,
+      "read": 185994,
+      "write": 0
+    }
+  },
+  "navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 37.578125,
+      "memory_limit": 1073741824,
+      "peak_commit": 38428672,
+      "read": 20650599,
+      "wall": 162727.6734916,
+      "write": 3116461
+    },
+    "logical_input": 18590214,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 771071,
+        "sha256": "f9c773fe5334efcb7187e67c16264db41a91f0a20d2dbba9800a5848969f064a"
+      },
+      "research/INDEX.json": {
+        "bytes": 1470488,
+        "sha256": "6bf1943beabdf56335933949446ae35c7012ce02319f27696917ce10d3e3ad97"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.3125,
+      "memory_limit": 1073741824,
+      "peak_commit": 13930496,
+      "read": 2060385,
+      "wall": 162689.9696657,
+      "write": 874902
+    },
+    "status": "validated"
+  }
+}

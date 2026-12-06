@@ -1,0 +1,33 @@
+# D379 Discovery synthesis
+
+**All numerical results below are PROVISIONAL.** The one registered menu completed for all eight targets. A complete frame count is an outcome of the admitted worker. The independent reviewer checked retained witnesses, scope and custody without recounting. No negative or parity claim is promoted.
+
+| Actual target | Fully counted frames | Odd | Positive even | Zero | Positive stretch outside all its recorded D378 lineages | Guarded stretch positive |
+|---|---:|---:|---:|---:|---:|---:|
+| A-L2 | 92 | 10 | 3 | 79 | 13 | 0 |
+| A-L5 | 92 | 9 | 6 | 77 | 14 | 0 |
+| B-L2 | 132 | 11 | 8 | 113 | 18 | 1 |
+| B-L5 | 132 | 9 | 8 | 115 | 16 | 1 |
+| C-L2 | 92 | 2 | 0 | 90 | 2 | 0 |
+| C-L5 | 86 | 4 | 4 | 78 | 8 | 0 |
+| D-L2 | 124 | 1 | 2 | 121 | 2 | 0 |
+| D-L5 | 118 | 3 | 2 | 113 | 5 | 0 |
+| Total | 868 | 49 | 33 | 786 | 78 | 2 |
+
+There were 20 direct-lane positives, including 18 also reached as stretches and two direct-only positives. All eight cases found an outside-guard stretch. There were 42 source-result events (29 actual counts and 13 sealed memo reuses), with 12 recorded odd, 10 positive even, and 20 zero events. There were no incomplete or unvisited admissible target count scopes in the issued menu. An inadmissible stretch is not counted, and a source count without any requested target-positive lineage is outside the selected source follow-up. Geometries outside these recipes were not visited. [Every sealed case and original](archive/ARCHIVE_INDEX.json) · [Frozen registration](REGISTRATION.md) · [Audit](AUDIT_REVIEW.md)
+
+## Actual mechanisms
+
+- **Guarded comparison, B-L2 frame 121 (source 16, cut 2).** The original crossed spectrum is exactly 11–14 with the designated p4 pendant at zero. All six old free labels shift with their actual hosts, preserving their six weights. The new labels 2,3 both go to p2, taking 12,11. The recorded count is 1 at the source and target. This is within the prior independently proved D378 B domain.
+- **Different cuts on one exact base, B-L2 source 2.** Cut 4 (frame 17) crosses the suffix 9–14, yet has no designated debit and fails the placement and old-resource guards. Both new labels go to nonreceivers b3 and p0 below the cut, with weights 2 and 4. The recorded target count is 30. Cut 12 (frame 18) is not a suffix cut: it also crosses weight 1. Its retained word sends one new label to high-side b2 at weight 2, and old label 8 at that host changes weight from 5 to 7. The recorded target count is 7, from the same recorded source count 2. A suffix alone neither selects compatible receipts nor decides parity.
+- **Mixed physical carriers from a recorded zero source, A-L2 frame 2 and C-L5 frame 7.** A's cut 7 crosses 1,2,3,4,9. Its two gap labels go to actual p0 and p3 on opposite sides. The recorded source/target counts are 0/1. C's cut 3 crosses a suffix 9–11, but fails the debit, side, receiver and eligibility tests. New labels 6 and 5 go to p0 and p2 at weights 6 and 4. Four old labels 12–15 go to b2 and supply weights 10–13. The recorded source/target counts are 0/4. These show two ways of changing the allocation by choosing independently generated cut geometry.
+- **The receiver can use the entire new label interval without separated spectra, D-L2 frame 18.** The old residual weight set is {1,2,3,4,5}. In the retained word both new labels 10,11 go to p3 with differences 3,2, so the old rows consume {1,4,5,7,8}. Old label 4 at b2 moves from difference 6 to 8 across the cut. Old label 7 at p0 keeps weight 7 even though weight 7 was excluded from the old fiber. The recorded source is zero and the full target has count 4. The all-receiver condition does not preserve the old palette or identify the full target count. The parity of the restricted all-receiver subfiber was unmeasured.
+- **The opposite extreme, D-L5 frame 67.** Cut 5 crosses the nonsuffix {2,3,4,10,11,12}. All five new labels go to nonreceiver hosts on both sides. They realize {2,3,4,5,6}. The five shifted old labels 12–16 all go to p3 and realize 10–14 across the cut. This is the entire receiver demand, with recorded source 0 and target 1. In any such complete exchange, all q_U+K old rows go to U and no new row does, so its target quota q_U+L requires L=K. Partial exchanges need not meet that condition.
+
+The compact source, exact cuts, literal pools, trace member hashes and byte offsets are preserved together. The distinct receipts are not multiplicities from alternative names for the same siblings. [Seven retained contrasts](SELECTED_SYNTHESIS.json)
+
+## Selection hypothesis and proof boundary
+
+There are two distinct kinds of freedom to exploit. A new row may use a nonreceiver host, changing the remaining color quotas. Separately, even an all-receiver new block may remove a different difference set, leaving old rows a new palette. D-L2 separates these mechanisms. D-L5 shows that a small interval can transfer one whole receipt block between the two row families. Thus neither separated bands nor source positivity should be a universal selector premise. The differing B counts at the same base also rule out using source count parity as a predictor on those fixed cut choices. These are frame-level observations.
+
+A plausible broader route is to choose a cut and its old-label crossing pattern directly from the actual core and quota placement. Prescribe an independently producible new-row word or a short receipt exchange from the actual capacities. Debit its literal differences, then solve the actual resulting old palette with quota targets q+Le_U minus the new-row loads. On old rows each chosen weight is its old distance or that distance plus L, by its actual side relation. A sufficient supplier would select the cut, new receipts and that old completion simultaneously from the given original and verify both alphabets and named reconstruction. The finite tail theorem then reduces growth on that supplied ray to positive representatives. Requiring a positive source excludes the specified A, C and D frames with recorded source count zero. Requiring a nonreceiver new receipt excludes the retained D-L2 word. The guarded B word shows that no load exchange is needed on that frame. These limits concern exact frames and words; a selector may find a different placement. Quota compatibility, exact spectral holes and both reflection signs are the unresolved joint selection constraint. No uniform one-receiver selection theorem, independent parity supplier, simultaneous-variable growth theorem or proof of coverage of the original D358 residual follows. The two widths do not test periodicity.

@@ -1,0 +1,7 @@
+# Independent terminal synthesis challenge
+
+The separate mathematical reviewer verified the compact selected D379 receipts against the written mechanism analysis. The read-only challenge covered the D-L2 palette displacement, D-L5 target-only exchange of old and new physical loads, and B's same-source cut-dependent target parity. It did not regenerate frames, recount coefficients or open any prior raw archive.
+
+The reviewer identified that the D-L2 preserved all-receiver witness says nothing about the parity of the restricted all-receiver subfiber. The synthesis now states exactly that limitation and separates the B full-count parity contrast. The D-L5 exact optional guard is also stated with its scope. If all q_U+K old rows go to U and no new row does, the target quota q_U+L forces L=K. This relation follows by counting the physical rows and is not required for partial exchanges. Source-zero/target-positive statements concern the designated frame pair and do not exclude alternative placements. These corrections affect the documentary synthesis only. [Corrected synthesis](SYNTHESIS.md) · [Selected retained inputs](SELECTED_SYNTHESIS.json)
+
+The reviewer measured a 54,337 byte read delta, zero writes, 0.0344781 s sample elapsed and 10,297,344 bytes peak commit in its one-process 1 GiB documentary Job. The compact input SHA-256 was `a34ac97580f6671f29843f8bc260ba855845e3261c5782f5fb66ca90f67a8c48`.

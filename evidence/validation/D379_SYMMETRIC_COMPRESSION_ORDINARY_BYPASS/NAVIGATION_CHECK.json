@@ -1,0 +1,59 @@
+{
+  "generated": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 50.375,
+      "memory_limit": 1073741824,
+      "peak_commit": 36700160,
+      "read": 21801939,
+      "wall": 163951.8362202,
+      "write": 4257762
+    },
+    "logical_input": 18601496,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 771071,
+        "sha256": "29a329ea36e84da77af8f2f782095a0fc203c60792a71573ac59ab1e32b83a98"
+      },
+      "research/INDEX.json": {
+        "bytes": 1472441,
+        "sha256": "88a9ce080abafd865cde70c36218886f9bf3f769a9b3165d969350bf2c42be60"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.265625,
+      "memory_limit": 1073741824,
+      "peak_commit": 11845632,
+      "read": 3200443,
+      "wall": 163901.0902179,
+      "write": 2014250
+    },
+    "status": "validated"
+  },
+  "validated": {
+    "start": {
+      "read": 849629,
+      "write": 0,
+      "cpu": 0.171875,
+      "wall": 164017.6306686,
+      "peak_commit": 10457088,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 21139696,
+      "write": 0,
+      "cpu": 40.0625,
+      "wall": 164057.8706159,
+      "peak_commit": 41684992,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "status": "PASS"
+  },
+  "actual_commands": [
+    "lcl research-index --check",
+    "lcl research-catalog --check"
+  ]
+}

@@ -1,0 +1,2304 @@
+{
+  "cases": {
+    "A-L2": {
+      "archive_member": "A-L2/trace.jsonl",
+      "selected": [
+        {
+          "N_source": 0,
+          "N_target": 1,
+          "cut": 7,
+          "frame": 2,
+          "lineage": {
+            "cut": 7,
+            "guard": {
+              "crossed": [
+                1,
+                2,
+                3,
+                4,
+                9
+              ],
+              "mirrored": false,
+              "pass": false,
+              "reasons": [
+                "designated-max-receipt",
+                "crossed-suffix",
+                "old-resources-side",
+                "receiver",
+                "old-target-host-eligibility"
+              ],
+              "threshold": 1
+            },
+            "lane": "stretch",
+            "source": 0
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 7,
+            "exceptional_new": [
+              [
+                1,
+                "p0",
+                "low",
+                8
+              ],
+              [
+                0,
+                "p3",
+                "high",
+                2
+              ]
+            ],
+            "old_receipts": [
+              [
+                4,
+                4,
+                "b1",
+                "low",
+                1,
+                1
+              ],
+              [
+                3,
+                3,
+                "b2",
+                "high",
+                7,
+                5
+              ],
+              [
+                1,
+                1,
+                "p1",
+                "high",
+                10,
+                8
+              ],
+              [
+                2,
+                2,
+                "p1",
+                "high",
+                9,
+                7
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 0,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 10134,
+            "source": 122,
+            "source_count": 83614,
+            "target_count": 82979
+          },
+          "source": 0,
+          "source_coordinates": {
+            "b1": 5,
+            "b2": 8,
+            "p0": 0,
+            "p1": 9,
+            "p2": 6,
+            "p3": 7
+          },
+          "source_inventory": {
+            "D": [
+              5,
+              6,
+              7,
+              8
+            ],
+            "R": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0"
+              ],
+              "b2": [
+                "l:b2:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [
+                "l:p3:0"
+              ]
+            },
+            "weights": [
+              4,
+              2,
+              9,
+              3,
+              1
+            ]
+          },
+          "source_v0": null,
+          "target_coordinates": {
+            "b1": 5,
+            "b2": 10,
+            "p0": 0,
+            "p1": 11,
+            "p2": 6,
+            "p3": 9
+          },
+          "target_inventory": {
+            "D": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10
+            ],
+            "R": [
+              1,
+              2,
+              3,
+              4,
+              7,
+              8
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0"
+              ],
+              "b2": [
+                "l:b2:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [
+                "l:p1:0",
+                "l:p1:1"
+              ],
+              "p2": [],
+              "p3": [
+                "l:p3:0"
+              ]
+            },
+            "weights": [
+              6,
+              4,
+              11,
+              5,
+              3
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 5,
+              "b2": 10,
+              "l:b1:0": 4,
+              "l:b2:0": 3,
+              "l:p0:0": 8,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p3:0": 7,
+              "p0": 0,
+              "p1": 11,
+              "p2": 6,
+              "p3": 9
+            },
+            "pools": {
+              "b1": [
+                4
+              ],
+              "b2": [
+                3
+              ],
+              "p0": [
+                8
+              ],
+              "p1": [
+                1,
+                2
+              ],
+              "p3": [
+                7
+              ]
+            }
+          }
+        }
+      ],
+      "sha256": "9ef3b595ae85daae6f2e42f5439457c0560f3c6e1b5161696cd2ca0bc3d768bd"
+    },
+    "B-L2": {
+      "archive_member": "B-L2/trace.jsonl",
+      "selected": [
+        {
+          "N_source": 1,
+          "N_target": 1,
+          "cut": 2,
+          "frame": 121,
+          "lineage": {
+            "cut": 2,
+            "guard": {
+              "crossed": [
+                11,
+                12,
+                13,
+                14
+              ],
+              "mirrored": false,
+              "pass": true,
+              "reasons": [],
+              "threshold": 11
+            },
+            "lane": "stretch",
+            "source": 16
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 2,
+            "exceptional_new": [],
+            "old_receipts": [
+              [
+                6,
+                4,
+                "b1",
+                "high",
+                3,
+                3
+              ],
+              [
+                8,
+                6,
+                "b1",
+                "high",
+                1,
+                1
+              ],
+              [
+                11,
+                9,
+                "b2",
+                "high",
+                7,
+                7
+              ],
+              [
+                12,
+                10,
+                "b2",
+                "high",
+                8,
+                8
+              ],
+              [
+                10,
+                8,
+                "b3",
+                "high",
+                5,
+                5
+              ],
+              [
+                13,
+                11,
+                "p0",
+                "high",
+                6,
+                6
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 16,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 127950,
+            "source": 10063,
+            "source_count": 181788,
+            "target_count": 181073
+          },
+          "source": 16,
+          "source_coordinates": {
+            "b1": 7,
+            "b2": 2,
+            "b3": 13,
+            "l:p4:0": 0,
+            "p0": 5,
+            "p1": 3,
+            "p2": 12,
+            "p3": 1,
+            "p4": 14
+          },
+          "source_inventory": {
+            "D": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8
+            ],
+            "R": [
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "b3",
+                "p3"
+              ],
+              [
+                "l:p4:0",
+                "p4"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [],
+              "p4": []
+            },
+            "weights": [
+              4,
+              10,
+              12,
+              14,
+              2,
+              9,
+              11,
+              13
+            ]
+          },
+          "source_v0": "l:p4:0",
+          "target_coordinates": {
+            "b1": 9,
+            "b2": 4,
+            "b3": 15,
+            "l:p4:0": 0,
+            "p0": 7,
+            "p1": 5,
+            "p2": 14,
+            "p3": 1,
+            "p4": 16
+          },
+          "target_inventory": {
+            "D": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              11,
+              12
+            ],
+            "R": [
+              2,
+              3,
+              6,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "b3",
+                "p3"
+              ],
+              [
+                "l:p4:0",
+                "p4"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [
+                "l:p2:0",
+                "l:p2:1"
+              ],
+              "p3": [],
+              "p4": []
+            },
+            "weights": [
+              4,
+              10,
+              14,
+              16,
+              2,
+              9,
+              13,
+              15
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 9,
+              "b2": 4,
+              "b3": 15,
+              "l:b1:0": 6,
+              "l:b1:1": 8,
+              "l:b2:0": 11,
+              "l:b2:1": 12,
+              "l:b3:0": 10,
+              "l:p0:0": 13,
+              "l:p2:0": 2,
+              "l:p2:1": 3,
+              "l:p4:0": 0,
+              "p0": 7,
+              "p1": 5,
+              "p2": 14,
+              "p3": 1,
+              "p4": 16
+            },
+            "pools": {
+              "b1": [
+                6,
+                8
+              ],
+              "b2": [
+                11,
+                12
+              ],
+              "b3": [
+                10
+              ],
+              "p0": [
+                13
+              ],
+              "p2": [
+                2,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "N_source": 2,
+          "N_target": 30,
+          "cut": 4,
+          "frame": 17,
+          "lineage": {
+            "cut": 4,
+            "guard": {
+              "crossed": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+              ],
+              "mirrored": true,
+              "pass": false,
+              "reasons": [
+                "designated-max-receipt",
+                "old-resources-side",
+                "receiver",
+                "old-target-host-eligibility"
+              ],
+              "threshold": 9
+            },
+            "lane": "stretch",
+            "source": 2
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 4,
+            "exceptional_new": [
+              [
+                1,
+                "b3",
+                "low",
+                2
+              ],
+              [
+                0,
+                "p0",
+                "low",
+                4
+              ]
+            ],
+            "old_receipts": [
+              [
+                7,
+                5,
+                "b1",
+                "low",
+                6,
+                4
+              ],
+              [
+                11,
+                9,
+                "b1",
+                "low",
+                10,
+                8
+              ],
+              [
+                6,
+                4,
+                "b2",
+                "high",
+                9,
+                9
+              ],
+              [
+                12,
+                10,
+                "b2",
+                "high",
+                3,
+                3
+              ],
+              [
+                9,
+                7,
+                "p2",
+                "low",
+                7,
+                5
+              ],
+              [
+                10,
+                8,
+                "p2",
+                "low",
+                8,
+                6
+              ],
+              [
+                8,
+                6,
+                "p4",
+                "high",
+                5,
+                5
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 2,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 26835,
+            "source": 1345,
+            "source_count": 144434,
+            "target_count": 144936
+          },
+          "source": 2,
+          "source_coordinates": {
+            "b1": 1,
+            "b2": 13,
+            "b3": 3,
+            "p0": 0,
+            "p1": 14,
+            "p2": 2,
+            "p3": 12,
+            "p4": 11
+          },
+          "source_inventory": {
+            "D": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "R": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "b3",
+                "p3"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [],
+              "p4": [
+                "l:p4:0"
+              ]
+            },
+            "weights": [
+              13,
+              11,
+              9,
+              14,
+              12,
+              10,
+              1
+            ]
+          },
+          "source_v0": null,
+          "target_coordinates": {
+            "b1": 1,
+            "b2": 15,
+            "b3": 3,
+            "p0": 0,
+            "p1": 16,
+            "p2": 2,
+            "p3": 14,
+            "p4": 13
+          },
+          "target_inventory": {
+            "D": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "R": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "b3",
+                "p3"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [
+                "l:p2:0",
+                "l:p2:1"
+              ],
+              "p3": [],
+              "p4": [
+                "l:p4:0"
+              ]
+            },
+            "weights": [
+              15,
+              13,
+              11,
+              16,
+              14,
+              12,
+              1
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 1,
+              "b2": 15,
+              "b3": 3,
+              "l:b1:0": 7,
+              "l:b1:1": 11,
+              "l:b2:0": 6,
+              "l:b2:1": 12,
+              "l:b3:0": 5,
+              "l:p0:0": 4,
+              "l:p2:0": 9,
+              "l:p2:1": 10,
+              "l:p4:0": 8,
+              "p0": 0,
+              "p1": 16,
+              "p2": 2,
+              "p3": 14,
+              "p4": 13
+            },
+            "pools": {
+              "b1": [
+                7,
+                11
+              ],
+              "b2": [
+                6,
+                12
+              ],
+              "b3": [
+                5
+              ],
+              "p0": [
+                4
+              ],
+              "p2": [
+                9,
+                10
+              ],
+              "p4": [
+                8
+              ]
+            }
+          }
+        },
+        {
+          "N_source": 2,
+          "N_target": 7,
+          "cut": 12,
+          "frame": 18,
+          "lineage": {
+            "cut": 12,
+            "guard": {
+              "crossed": [
+                1,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+              ],
+              "mirrored": true,
+              "pass": false,
+              "reasons": [
+                "designated-max-receipt",
+                "crossed-suffix",
+                "old-resources-side",
+                "receiver",
+                "old-target-host-eligibility"
+              ],
+              "threshold": 1
+            },
+            "lane": "stretch",
+            "source": 2
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 12,
+            "exceptional_new": [
+              [
+                1,
+                "b2",
+                "high",
+                2
+              ]
+            ],
+            "old_receipts": [
+              [
+                5,
+                5,
+                "b1",
+                "low",
+                4,
+                4
+              ],
+              [
+                7,
+                7,
+                "b1",
+                "low",
+                6,
+                6
+              ],
+              [
+                8,
+                8,
+                "b2",
+                "high",
+                7,
+                5
+              ],
+              [
+                4,
+                4,
+                "b3",
+                "low",
+                1,
+                1
+              ],
+              [
+                9,
+                9,
+                "p0",
+                "low",
+                9,
+                9
+              ],
+              [
+                10,
+                10,
+                "p2",
+                "low",
+                8,
+                8
+              ],
+              [
+                6,
+                6,
+                "p4",
+                "low",
+                5,
+                5
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 2,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 29761,
+            "source": 1345,
+            "source_count": 144434,
+            "target_count": 148043
+          },
+          "source": 2,
+          "source_coordinates": {
+            "b1": 1,
+            "b2": 13,
+            "b3": 3,
+            "p0": 0,
+            "p1": 14,
+            "p2": 2,
+            "p3": 12,
+            "p4": 11
+          },
+          "source_inventory": {
+            "D": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "R": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "b3",
+                "p3"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [],
+              "p4": [
+                "l:p4:0"
+              ]
+            },
+            "weights": [
+              13,
+              11,
+              9,
+              14,
+              12,
+              10,
+              1
+            ]
+          },
+          "source_v0": null,
+          "target_coordinates": {
+            "b1": 1,
+            "b2": 15,
+            "b3": 3,
+            "p0": 0,
+            "p1": 16,
+            "p2": 2,
+            "p3": 14,
+            "p4": 11
+          },
+          "target_inventory": {
+            "D": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "R": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p2"
+              ],
+              [
+                "b3",
+                "p3"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [
+                "l:p2:0",
+                "l:p2:1"
+              ],
+              "p3": [],
+              "p4": [
+                "l:p4:0"
+              ]
+            },
+            "weights": [
+              15,
+              13,
+              11,
+              16,
+              14,
+              12,
+              3
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 1,
+              "b2": 15,
+              "b3": 3,
+              "l:b1:0": 5,
+              "l:b1:1": 7,
+              "l:b2:0": 8,
+              "l:b2:1": 13,
+              "l:b3:0": 4,
+              "l:p0:0": 9,
+              "l:p2:0": 10,
+              "l:p2:1": 12,
+              "l:p4:0": 6,
+              "p0": 0,
+              "p1": 16,
+              "p2": 2,
+              "p3": 14,
+              "p4": 11
+            },
+            "pools": {
+              "b1": [
+                5,
+                7
+              ],
+              "b2": [
+                8,
+                13
+              ],
+              "b3": [
+                4
+              ],
+              "p0": [
+                9
+              ],
+              "p2": [
+                10,
+                12
+              ],
+              "p4": [
+                6
+              ]
+            }
+          }
+        }
+      ],
+      "sha256": "ae934be0034a76edd161df725dfc890a40473845a6ad57b27fe986bd3f8a6658"
+    },
+    "C-L5": {
+      "archive_member": "C-L5/trace.jsonl",
+      "selected": [
+        {
+          "N_source": 0,
+          "N_target": 4,
+          "cut": 3,
+          "frame": 7,
+          "lineage": {
+            "cut": 3,
+            "guard": {
+              "crossed": [
+                9,
+                10,
+                11
+              ],
+              "mirrored": true,
+              "pass": false,
+              "reasons": [
+                "designated-max-receipt",
+                "old-resources-side",
+                "receiver",
+                "old-target-host-eligibility"
+              ],
+              "threshold": 9
+            },
+            "lane": "stretch",
+            "source": 1
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 3,
+            "exceptional_new": [
+              [
+                3,
+                "p0",
+                "low",
+                6
+              ],
+              [
+                2,
+                "p2",
+                "high",
+                4
+              ]
+            ],
+            "old_receipts": [
+              [
+                10,
+                5,
+                "b1",
+                "low",
+                9,
+                4
+              ],
+              [
+                12,
+                7,
+                "b2",
+                "low",
+                10,
+                5
+              ],
+              [
+                13,
+                8,
+                "b2",
+                "low",
+                11,
+                6
+              ],
+              [
+                14,
+                9,
+                "b2",
+                "low",
+                12,
+                7
+              ],
+              [
+                15,
+                10,
+                "b2",
+                "low",
+                13,
+                8
+              ],
+              [
+                11,
+                6,
+                "b3",
+                "high",
+                3,
+                3
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 1,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 14774,
+            "source": 623,
+            "source_count": 98699,
+            "target_count": 97935
+          },
+          "source": 1,
+          "source_coordinates": {
+            "b1": 1,
+            "b2": 2,
+            "b3": 3,
+            "p0": 0,
+            "p1": 11,
+            "p2": 4
+          },
+          "source_inventory": {
+            "D": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "R": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p1"
+              ],
+              [
+                "b3",
+                "p1"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [
+                "l:p2:0"
+              ]
+            },
+            "weights": [
+              10,
+              9,
+              8,
+              11,
+              7
+            ]
+          },
+          "source_v0": null,
+          "target_coordinates": {
+            "b1": 1,
+            "b2": 2,
+            "b3": 8,
+            "p0": 0,
+            "p1": 16,
+            "p2": 9
+          },
+          "target_inventory": {
+            "D": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "R": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p1"
+              ],
+              [
+                "b3",
+                "p1"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0"
+              ],
+              "b2": [
+                "l:b2:0",
+                "l:b2:1",
+                "l:b2:2",
+                "l:b2:3",
+                "l:b2:4",
+                "l:b2:5",
+                "l:b2:6"
+              ],
+              "b3": [
+                "l:b3:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [
+                "l:p2:0"
+              ]
+            },
+            "weights": [
+              15,
+              14,
+              8,
+              16,
+              7
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 1,
+              "b2": 2,
+              "b3": 8,
+              "l:b1:0": 10,
+              "l:b2:0": 3,
+              "l:b2:1": 4,
+              "l:b2:2": 7,
+              "l:b2:3": 12,
+              "l:b2:4": 13,
+              "l:b2:5": 14,
+              "l:b2:6": 15,
+              "l:b3:0": 11,
+              "l:p0:0": 6,
+              "l:p2:0": 5,
+              "p0": 0,
+              "p1": 16,
+              "p2": 9
+            },
+            "pools": {
+              "b1": [
+                10
+              ],
+              "b2": [
+                3,
+                4,
+                7,
+                12,
+                13,
+                14,
+                15
+              ],
+              "b3": [
+                11
+              ],
+              "p0": [
+                6
+              ],
+              "p2": [
+                5
+              ]
+            }
+          }
+        }
+      ],
+      "sha256": "07ef253c5838453f6ce409befb4e7ccad1d830acbcfe31d17bb96f7e57f0d8f9"
+    },
+    "D-L2": {
+      "archive_member": "D-L2/trace.jsonl",
+      "selected": [
+        {
+          "N_source": 0,
+          "N_target": 4,
+          "cut": 10,
+          "frame": 18,
+          "lineage": {
+            "cut": 10,
+            "guard": {
+              "crossed": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "mirrored": false,
+              "pass": false,
+              "reasons": [
+                "designated-max-receipt",
+                "old-resources-side",
+                "receiver",
+                "old-target-host-eligibility"
+              ],
+              "threshold": 7
+            },
+            "lane": "stretch",
+            "source": 2
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 10,
+            "exceptional_new": [],
+            "old_receipts": [
+              [
+                5,
+                5,
+                "b1",
+                "low",
+                4,
+                4
+              ],
+              [
+                6,
+                6,
+                "b1",
+                "low",
+                5,
+                5
+              ],
+              [
+                4,
+                4,
+                "b2",
+                "high",
+                8,
+                6
+              ],
+              [
+                7,
+                7,
+                "p0",
+                "low",
+                7,
+                7
+              ],
+              [
+                8,
+                8,
+                "p5",
+                "low",
+                1,
+                1
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 2,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 26348,
+            "source": 1284,
+            "source_count": 123526,
+            "target_count": 122872
+          },
+          "source": 2,
+          "source_coordinates": {
+            "b1": 1,
+            "b2": 10,
+            "p0": 0,
+            "p1": 12,
+            "p2": 2,
+            "p3": 11,
+            "p4": 3,
+            "p5": 9
+          },
+          "source_inventory": {
+            "D": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "R": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p4"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ],
+              [
+                "p4",
+                "p5"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [],
+              "p4": [],
+              "p5": [
+                "l:p5:0"
+              ]
+            },
+            "weights": [
+              11,
+              7,
+              12,
+              10,
+              9,
+              8,
+              6
+            ]
+          },
+          "source_v0": null,
+          "target_coordinates": {
+            "b1": 1,
+            "b2": 12,
+            "p0": 0,
+            "p1": 14,
+            "p2": 2,
+            "p3": 13,
+            "p4": 3,
+            "p5": 9
+          },
+          "target_inventory": {
+            "D": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "R": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p4"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ],
+              [
+                "p4",
+                "p5"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [
+                "l:p3:0",
+                "l:p3:1"
+              ],
+              "p4": [],
+              "p5": [
+                "l:p5:0"
+              ]
+            },
+            "weights": [
+              13,
+              9,
+              14,
+              12,
+              11,
+              10,
+              6
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 1,
+              "b2": 12,
+              "l:b1:0": 5,
+              "l:b1:1": 6,
+              "l:b2:0": 4,
+              "l:p0:0": 7,
+              "l:p3:0": 10,
+              "l:p3:1": 11,
+              "l:p5:0": 8,
+              "p0": 0,
+              "p1": 14,
+              "p2": 2,
+              "p3": 13,
+              "p4": 3,
+              "p5": 9
+            },
+            "pools": {
+              "b1": [
+                5,
+                6
+              ],
+              "b2": [
+                4
+              ],
+              "p0": [
+                7
+              ],
+              "p3": [
+                10,
+                11
+              ],
+              "p5": [
+                8
+              ]
+            }
+          }
+        }
+      ],
+      "sha256": "60febc0ea1a4b0f6ed1d76b4824eb9d9886e8609ab2f97dbfb1301bd9b6276ec"
+    },
+    "D-L5": {
+      "archive_member": "D-L5/trace.jsonl",
+      "selected": [
+        {
+          "N_source": 0,
+          "N_target": 1,
+          "cut": 5,
+          "frame": 67,
+          "lineage": {
+            "cut": 5,
+            "guard": {
+              "crossed": [
+                2,
+                3,
+                4,
+                10,
+                11,
+                12
+              ],
+              "mirrored": true,
+              "pass": false,
+              "reasons": [
+                "designated-max-receipt",
+                "crossed-suffix",
+                "old-resources-side",
+                "receiver",
+                "old-target-host-eligibility"
+              ],
+              "threshold": 2
+            },
+            "lane": "stretch",
+            "source": 9
+          },
+          "movement": {
+            "clean_delete_pairs": [],
+            "cut": 5,
+            "exceptional_new": [
+              [
+                2,
+                "b1",
+                "high",
+                3
+              ],
+              [
+                3,
+                "b1",
+                "high",
+                2
+              ],
+              [
+                0,
+                "b2",
+                "low",
+                4
+              ],
+              [
+                4,
+                "p0",
+                "low",
+                5
+              ],
+              [
+                1,
+                "p5",
+                "low",
+                6
+              ]
+            ],
+            "old_receipts": [
+              [
+                12,
+                7,
+                "p3",
+                "low",
+                10,
+                5
+              ],
+              [
+                13,
+                8,
+                "p3",
+                "low",
+                11,
+                6
+              ],
+              [
+                14,
+                9,
+                "p3",
+                "low",
+                12,
+                7
+              ],
+              [
+                15,
+                10,
+                "p3",
+                "low",
+                13,
+                8
+              ],
+              [
+                16,
+                11,
+                "p3",
+                "low",
+                14,
+                9
+              ]
+            ],
+            "periodic_tail_bound_met": false,
+            "source": 9,
+            "uniform_admissibility_bound_met": false
+          },
+          "offsets": {
+            "frame": 72332,
+            "source": 5432,
+            "source_count": 137715,
+            "target_count": 136920
+          },
+          "source": 9,
+          "source_coordinates": {
+            "b1": 5,
+            "b2": 1,
+            "p0": 4,
+            "p1": 3,
+            "p2": 6,
+            "p3": 2,
+            "p4": 12,
+            "p5": 0
+          },
+          "source_inventory": {
+            "D": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "R": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p4"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ],
+              [
+                "p4",
+                "p5"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [],
+              "p4": [],
+              "p5": [
+                "l:p5:0"
+              ]
+            },
+            "weights": [
+              2,
+              11,
+              1,
+              3,
+              4,
+              10,
+              12
+            ]
+          },
+          "source_v0": null,
+          "target_coordinates": {
+            "b1": 10,
+            "b2": 1,
+            "p0": 4,
+            "p1": 3,
+            "p2": 11,
+            "p3": 2,
+            "p4": 17,
+            "p5": 0
+          },
+          "target_inventory": {
+            "D": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "R": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "edges": [
+              [
+                "b1",
+                "p1"
+              ],
+              [
+                "b2",
+                "p4"
+              ],
+              [
+                "p0",
+                "p1"
+              ],
+              [
+                "p1",
+                "p2"
+              ],
+              [
+                "p2",
+                "p3"
+              ],
+              [
+                "p3",
+                "p4"
+              ],
+              [
+                "p4",
+                "p5"
+              ]
+            ],
+            "leaves": {
+              "b1": [
+                "l:b1:0",
+                "l:b1:1"
+              ],
+              "b2": [
+                "l:b2:0"
+              ],
+              "p0": [
+                "l:p0:0"
+              ],
+              "p1": [],
+              "p2": [],
+              "p3": [
+                "l:p3:0",
+                "l:p3:1",
+                "l:p3:2",
+                "l:p3:3",
+                "l:p3:4"
+              ],
+              "p4": [],
+              "p5": [
+                "l:p5:0"
+              ]
+            },
+            "weights": [
+              7,
+              16,
+              1,
+              8,
+              9,
+              15,
+              17
+            ]
+          },
+          "target_witness": {
+            "labels": {
+              "b1": 10,
+              "b2": 1,
+              "l:b1:0": 7,
+              "l:b1:1": 8,
+              "l:b2:0": 5,
+              "l:p0:0": 9,
+              "l:p3:0": 12,
+              "l:p3:1": 13,
+              "l:p3:2": 14,
+              "l:p3:3": 15,
+              "l:p3:4": 16,
+              "l:p5:0": 6,
+              "p0": 4,
+              "p1": 3,
+              "p2": 11,
+              "p3": 2,
+              "p4": 17,
+              "p5": 0
+            },
+            "pools": {
+              "b1": [
+                7,
+                8
+              ],
+              "b2": [
+                5
+              ],
+              "p0": [
+                9
+              ],
+              "p3": [
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "p5": [
+                6
+              ]
+            }
+          }
+        }
+      ],
+      "sha256": "ed67e2520936d73574723e424632fa7a51291c80b6624f44326973e107746343"
+    }
+  },
+  "source": "Retained v3 receipt reads only, no rescoring, candidates or counts",
+  "support_observation": {
+    "prewrite": {
+      "active_process_limit": 1,
+      "cpu": 0.25,
+      "memory_limit": 1073741824,
+      "peak_commit": 12972032,
+      "read": 1578450,
+      "wall": 163798.8999503,
+      "write": 0
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.203125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10526720,
+      "read": 860032,
+      "wall": 163798.8530417,
+      "write": 0
+    }
+  }
+}

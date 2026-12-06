@@ -1,0 +1,11 @@
+# D379 terminal closeout
+
+The separate acceptance of D378 was published and read back before D379 Development. D379 completed independent mathematical review, executed all seven D.1 items, released the single initial v3 envelope and sealed all eight original jobs. Two preparation fixes and their executed regressions were reviewed before release. No scientific invalidation or rerun occurred. Three separately allocated unused reserves closed. [D378 acceptance](D378_ACCEPTANCE.md) · [D.1 admission](ADMISSION.md) · [Recovery](RECOVERY.md) · [Account](ACCOUNT.md)
+
+The exact fixed-frame theorem gives ordinary positivity at L if and only if at L+2 for L≥8(m+1)(K+2), with named lifting from the matching finite representative. It permits cross-band receipts, mixed signs, and crossed spectra other than terminal suffixes, under its actual retained placement and one-receiver premises. The double-star sharpness example has a positive fiber only in one width parity class. The conditional theorem establishes neither periodic pool counts/parity nor independent geometry supply for arbitrary originals. [Proof](PROOFS.md) · [Independent mathematical scope](MATH_REVIEW.md)
+
+The one bounded comparison completed all registered cases, with 868 target counts and 29 newly evaluated source counts. The selected geometries were frozen before their target counts. Every numerical result remains **PROVISIONAL**. The case results, actual effective domains, precise contrasts and residual obligations are recorded in the synthesis and retained-only audit. [Synthesis](SYNTHESIS.md) · [Independent custody](AUDIT_REVIEW.md) · [Sealed archives](archive/ARCHIVE_INDEX.json) · [Manifest](MANIFEST.json)
+
+A4 remains open on the original D358 residual and coupled MT-03/04/11. The actual independent-compatible selection obligation, simultaneous support/quota dependence and alternative MT-07 and MT-12/13 routes remain. D379 is the second related task following full D375–D377 S04. No promotion, acceptance by the executor, additional comparison or D380 is authorized. [Single decision](DECISION.md) · [Terminal handoff](../../../handoffs/CODEX-20261205-d379-symmetric-compression-ordinary-bypass.md)
+
+**STOP for independent Director C01/S04 review of D379.**
