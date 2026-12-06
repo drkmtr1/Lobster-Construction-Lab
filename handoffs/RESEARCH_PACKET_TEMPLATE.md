@@ -5,7 +5,7 @@ This is a template, not authority. Fill every applicable field with actual value
 ## Reconciliation and authority FIRST
 - Verified current checkpoint and four-source gate; last accepted science, pending dispositions, required acceptance publication/readback; one STATE action; current writer; Owner authority and explicit deviations.
 - Single decision-record locator and current primary milestone closure objective identifier; closure-critical obligation or bounded Discovery uncertainty, hypothesized connection, and exact anticipated effects. Include MT obligations, accepted domains and complement, alternatives and S07 bridge, gap and exit. Link the theorem and dependency map in the single worksheet.
-- Link the worksheet's Cycle and bottleneck field. Identify the authorized stage and give its task-specific Discovery discriminator and information-based exit, concrete synthesis/proof obligation, exact resolution or bypass, or blocker and remedy as applicable. Keep the stage evidence and leverage rationale in the worksheet.
+- Link the worksheet's Cycle and bottleneck field. Identify the authorized stage and give its task-specific Discovery discriminator and information-based exit, concrete synthesis/proof obligation, exact resolution or bypass, or blocker and remedy as applicable. Link the [symbolic bypass assessment](../docs/RESEARCH_SELECTION.md#3-single-decision-record) for the relevant alternative and stage rationale. Keep that assessment in the single worksheet and give the task-specific premises and derivations in this packet.
 
 ## Source binding and single-record ownership
 

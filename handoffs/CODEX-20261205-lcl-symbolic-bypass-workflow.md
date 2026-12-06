@@ -1,0 +1,7 @@
+# Administrative handoff — symbolic bypass workflow integration
+
+The Owner-authorized procedure clarification started at verified checkpoint `9d846ff99553854be8b31744938dd57ffc468dd7`. It records the missing implication, supported obstacle classification and credible bypasses in the existing worksheet, then uses that same record for the applicable H01 stage and C01 dependency effects. Execution, context and the prose S06 template point to it. The operative baseline r11, released v43 instructions, issued packets, research dispositions and authority keep their exact prior identities. [Integration](../evidence/validation/LCL_SYMBOLIC_BYPASS_WORKFLOW/README.md) · [Exact changes](../evidence/validation/LCL_SYMBOLIC_BYPASS_WORKFLOW/WORKFLOW.diff) · [Protected traceability](../evidence/validation/LCL_SYMBOLIC_BYPASS_WORKFLOW/TRACEABILITY.md) · [Independent review](../evidence/validation/LCL_SYMBOLIC_BYPASS_WORKFLOW/REVIEW.md) · [Administrative validation](../evidence/validation/LCL_SYMBOLIC_BYPASS_WORKFLOW/VALIDATION.md)
+
+D377 retains its exact separate Director acceptance. D378 remains pending independent Director review. The primary A4 objective stays coupled MT-03/04/11 on the original D358 residual. No scientific execution, executor acceptance, successor selection or external Project settings modification occurred. This handoff closes the administrative work. [Authority](../STATE.md) · [D378 scientific handoff](CODEX-20261205-d378-nonuniform-finite-defect-transport.md)
+
+**STOP for independent Director C01/S04 review of D378.**

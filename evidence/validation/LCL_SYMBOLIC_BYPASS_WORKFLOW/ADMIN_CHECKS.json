@@ -1,0 +1,118 @@
+{
+  "suites": [
+    {
+      "module": "test_lcl_workflow.py",
+      "count": 13,
+      "exit_code": 0
+    },
+    {
+      "module": "test_governance_metadata.py",
+      "count": 15,
+      "exit_code": 0
+    },
+    {
+      "module": "test_recovery_accounting.py",
+      "count": 17,
+      "exit_code": 0
+    },
+    {
+      "module": "test_research_context.py",
+      "count": 19,
+      "exit_code": 0
+    },
+    {
+      "module": "test_knowledge.py",
+      "count": 8,
+      "exit_code": 0
+    }
+  ],
+  "navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 24.6875,
+      "memory_limit": 1073741824,
+      "peak_commit": 36134912,
+      "read": 19773969,
+      "wall": 161075.4847987,
+      "write": 2241541
+    },
+    "logical_input": 18589716,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 771071,
+        "sha256": "e9297974e3fde707c03eeb3c40c920b0ac9a0a1e55aa6a9a8c55b46f5339983e"
+      },
+      "research/INDEX.json": {
+        "bytes": 1470470,
+        "sha256": "836db68c402f08f3ded1d1b4f7d03581686b38ae81db19ce70f5b199790676e9"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 12251136,
+      "read": 1184253,
+      "wall": 161048.710653,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "document_checks": {
+    "archive_count": 8,
+    "reviewed_documents": 4,
+    "diff": {
+      "bytes": 17674,
+      "git_blob": "aed41f66d03d99640f10448177cd9e1cc2d6a783",
+      "sha256": "7443f4f13c24b5bb288c04f3f9c186b8c1a48818ea315e92409ba197ed2f896e"
+    },
+    "checked_worksheet_links": 3,
+    "protected": {
+      "STATE.md": "28a35a2a330229d9c75989e22c7e854ba77dc8f5",
+      "AGENTS.md": "d34469cbd2daf5108e92bef7df13487039e275a8",
+      "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "389725cbfd6a4bdfc5f88fee263d36e06eadd26b",
+      "chatgpt_project/PROJECT_INSTRUCTIONS.md": "22392fe359270e4aa2bdc0a35ee6e66888ac5ad0",
+      "research/MASTER_THEOREM_ROADMAP.md": "f8372f685e6ed2f52aba6827f8a4d609a8ad88ec",
+      "lcl/verify.py": "d008f35f0843e1a5c770db3e7f42ed7d987360d7"
+    },
+    "protected_ids": [
+      "C01",
+      "C02",
+      "E01",
+      "E02",
+      "E03",
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07"
+    ],
+    "v43_unicode": 7916
+  },
+  "fixed_admin_check": {
+    "issue": "An initial link validator used sets, so it missed the new occurrence of a destination already present in the execution document.",
+    "resolution": "Count link occurrences and resolve the newly added references. The candidate files did not change."
+  },
+  "packet_check": {
+    "checkpoint": "9d846ff99553854be8b31744938dd57ffc468dd7",
+    "mode": "administrative draft",
+    "observed": "Draft rendering succeeded and packet-check rejected the draft as unissued."
+  }
+}
