@@ -8683,7 +8683,7 @@ Independently reviewed symbolic Development supplies every actual finite lobster
 
 ## D385 exact frontier-state composition and one-hole continuation
 
-**Status:** independently reviewed symbolic Development pending Director C01/S04, with one fully executed PROVISIONAL Discovery.
+**Status:** Director-accepted at the separately published exact symbolic scope, with one fully executed PROVISIONAL Discovery. [Separate acceptance](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/D385_ACCEPTANCE.md)
 
 D385 derives exact topological frontier composition and named two-palette reconstruction, with independent guarded hole creation, propagation and discharge. Eight originals sealed and all 16 directional witnesses passed independent retained-only audit. Four directions first succeeded in H2 after both U lanes exhausted. A4 remains open on original D358 R₀. [Proofs](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/PROOFS.md) · [Exact selector domains](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SELECTOR.md) · [Synthesis](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SYNTHESIS.md) · [Independent audit](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/AUDIT_REVIEW.md)
 
@@ -8693,7 +8693,7 @@ D385 derives exact topological frontier composition and named two-palette recons
   "id": "K-D385-EXACT-FRONTIER-ONE-HOLE",
   "title": "Exact directed frontier composition and guarded one-hole continuation",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D385"
   ],
@@ -8706,7 +8706,7 @@ D385 derives exact topological frontier composition and named two-palette recons
   "mechanism": "Partition both exact resources at actual spine windows, compose normalized suffix obligations, and reconstruct literal physical receipts and hole ownership.",
   "input": "Given named original lobster, actual witnessing direction and exact incoming/outgoing palettes.",
   "topology": "Actual spine with named core branches and pendants; independent selectors require their respective guards.",
-  "domain": "Reviewed symbolic theorem pending Director acceptance; one audited bounded Discovery with numerical results PROVISIONAL.",
+  "domain": "Director-accepted at exact symbolic scope; one audited bounded Discovery with numerical results PROVISIONAL.",
   "ports": "Actual directed frontier, physical hosts and true boundary edge.",
   "resources": "Separate exact label and difference palettes and one-hole inheritance, with fixed higher slack symbolic only.",
   "output": "Exact composability, named reconstruction, independent guarded launch, propagation and discharge.",
