@@ -8406,7 +8406,7 @@ D376 proves shared-host cut-minor and quota truncation identities, the exact fix
 
 ## D377 modular factorization and adaptive receipt selection
 
-D377 proves the exact paired/self residue polynomial, characteristic-two quota reduction and uniform-stride divisibility obstruction with forced exterior receipts. The one independently audited comparison sealed ten cases, counted 138 panel frames and retained widened W positives. All numerical results remain PROVISIONAL. A4 remains open throughout the original fixed D358 residual. [Proofs](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/CLOSEOUT.md)
+D377 proves the exact paired/self residue polynomial, characteristic-two quota reduction and uniform-stride divisibility obstruction with forced exterior receipts. The one independently audited comparison sealed ten cases, counted 138 panel frames and retained widened W positives. All numerical results remain PROVISIONAL. A4 remains open throughout the original fixed D358 residual. D377 is separately Director-accepted at its exact symbolic scope. [Acceptance](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/D377_ACCEPTANCE.md). [Proofs](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8414,7 +8414,7 @@ D377 proves the exact paired/self residue polynomial, characteristic-two quota r
   "id": "K-D377-MODULAR-QUOTA-SELECTION",
   "title": "Modular quota factorization and adaptive receipt selection",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D377"
   ],
@@ -8445,6 +8445,7 @@ D377 proves the exact paired/self residue polynomial, characteristic-two quota r
   "disposition": [
     "research/FINDINGS.md::## D377 modular factorization and adaptive receipt selection",
     "evidence/validation/D377_MODULAR_QUOTA_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/D377_ACCEPTANCE.md",
     "evidence/validation/D377_MODULAR_QUOTA_SELECTION/CLOSEOUT.md"
   ],
   "navigation": [
