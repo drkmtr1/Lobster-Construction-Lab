@@ -2141,3 +2141,7 @@ A4.2/A4.3 still need independent admissible geometry and literal quota/spectrum 
 ## D387 independent structural exception selection
 
 A4.2/A4.3 still need independent joint geometry and actual quota/spectrum supply throughout fixed D358 R₀, or a complete justified ordinary bypass. Select a compatible template against actual support and renewable suffix needs across asymmetric quotas, absent directs and arbitrary window topology. General fixed small slack, root and window-width sufficiency are open. Keep prior exact domains and MT-07/MT-12/13. [Decision](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/DECISION.md) · [Remaining selection tests](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/SYNTHESIS.md)
+
+## D388 independently compatible whole-suffix selection
+
+A4.2/A4.3 still need actual independent geometry and exact quota/spectrum compatibility throughout original D358 R₀. The inverse nested profile map and compact-core spectrum supply precise operands, but arbitrary predecessor selection, pinned-root eligibility and joint renewal remain open. Preserve the exact D309/D335, D357 and D360 scopes and MT-07/MT-12/13 alternatives. [Decision](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/DECISION.md) · [Selector complement](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SELECTOR.md)

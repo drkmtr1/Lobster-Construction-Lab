@@ -8830,3 +8830,54 @@ D387 proves arbitrary-slack high-forest compression and an exact central deletio
   "supersedes": []
 }
 ```
+
+## D388 independent suffix profiles and dual-palette pullback
+
+**Status:** independently reviewed symbolic Development pending Director C01/S04. Scientific execution zero. D387 numerical evidence remains PROVISIONAL.
+
+The forced-extremal theorem proves exact rooted-path sensitivity in the A template. An independent fixed-root nested supplier has a bijective gap-threshold inverse; compact core profiles admit flexible high gaps and a literal named prepend/inverse. Unbranched predecessor pullback has an exact reflection test and independently selectable chain and cycle scopes. A4 remains open on original D358 R₀. [Proof](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/PROOFS.md) · [Profile constructions](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SUFFIX_PROFILES.md) · [Selector](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SELECTOR.md) · [Review](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D388-INDEPENDENT-SUFFIX-PROFILES",
+  "title": "Independent suffix profiles and exact dual-palette pullback",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D388"
+  ],
+  "aliases": [
+    "forced extremal rooted path",
+    "inverse nested cut thresholds",
+    "compact-core paired gaps",
+    "unbranched cut-chain pullback"
+  ],
+  "mechanism": "Independently generate named suffix palettes from nested cut or compact host data, then pull back exact labels and differences to actual physical windows.",
+  "input": "A given rooted suffix and actual predecessor window with independent palette and labeling premises.",
+  "topology": "Named rooted paths, eligible D290 caterpillar endpoints, compact-core lobster suffixes, and scoped unbranched predecessors.",
+  "domain": "Independent symbolic review pending Director C01/S04. D388 scientific execution zero.",
+  "ports": "Actual rooted suffix, signed boundary pivot, true actual host incidences, owner names and root eligibility.",
+  "resources": "Separate exact occupied labels and difference sets, missing-hole profiles, threshold multisets and literal exceptional receipts.",
+  "output": "Forced-path exclusion, independent profile inverse, exact reflection selector and structural capacity conditions.",
+  "exclusion": "Universal compatible selection, arbitrary pinned-root feasibility, whole R₀ coverage, or coefficient parity.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/PROOFS.md",
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SUFFIX_PROFILES.md",
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SELECTOR.md",
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/NESTED_PULLBACK_EXTENSION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D388 independent suffix profiles and dual-palette pullback",
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/MATH_REVIEW.md",
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/DECISION.md",
+    "evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

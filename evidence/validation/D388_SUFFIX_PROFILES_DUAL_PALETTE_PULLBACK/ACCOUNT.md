@@ -1,0 +1,5 @@
+# D388 support account and zero science
+
+D388 is symbolic Development followed by separate mathematical review. New computational cases, scientific candidates, solver calls, scientific nodes/states, scientific CPU/GPU jobs and time, historical archive traversal, original checker replay, invalidations and reruns are all zero. No scientific release or H03/H04 allocation was opened. D387 stays PROVISIONAL with twelve sealed jobs and all three unused reserves closed. [Issued scope](ISSUED_INPUT.txt) · [Historical custody](D387_CUSTODY.json)
+
+Documentary support covers direct live intake, separate acceptance, source bindings, proof review, administrative navigation checks and terminal custody and publication. The acceptance and terminal navigation use the deployed roadmap consistency check and both generated views. Native observations and logical input volumes are kept by job where exposed. Git orchestration-parent and GitHub readback measurements differ from individual child or transport totals; unobserved totals and reasoning time are not reconstructed. [Acceptance readback](D387_READBACK.json) · [Support receipt](SUPPORT.json)

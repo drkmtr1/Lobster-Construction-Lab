@@ -1,0 +1,152 @@
+{
+  "scope": "Documentary support and mathematical review only. All scientific allocations and use zero.",
+  "intake_source_binding": {
+    "sources": 76,
+    "parent": {
+      "cpu": 0.015625,
+      "wall": 0.09323539998149499,
+      "read": 305474,
+      "write": 11525
+    }
+  },
+  "acceptance_edits": {
+    "before": {
+      "read": 875506,
+      "write": 0,
+      "cpu": 0.1875,
+      "wall": 199172.2809431,
+      "peak_commit": 9314304,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 1881952,
+      "write": 1007136,
+      "cpu": 0.21875,
+      "wall": 199172.3137381,
+      "peak_commit": 14925824,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "acceptance_navigation_and_git": "D387_READBACK.json",
+  "author_file_identity_observation": {
+    "files": {
+      "PROOFS.md": {
+        "bytes": 9462,
+        "sha256": "29b7ce1e5d221ae5539f6f81424aa878e4e54520b9d90f48ab7b5b5c0a9a87e5",
+        "blob": "8b18e77d212d8b90526e3c6b5a86317527176982"
+      },
+      "SUFFIX_PROFILES.md": {
+        "bytes": 8634,
+        "sha256": "1e99b87067d9dc964847b9c2dacd206ad811ede36dc056184f77f9eaa7103ba1",
+        "blob": "23b9e1939f84f648fc1a52e029a9906c93ca58d6"
+      },
+      "SELECTOR.md": {
+        "bytes": 9174,
+        "sha256": "8381bf2ba1dc80a66aaba3a3cd2d190f83f85f63232a82e14083441efd572754",
+        "blob": "5f9b07fb51cd3b80b0b0937c517275dfcfd00119"
+      },
+      "NESTED_PULLBACK_EXTENSION.md": {
+        "bytes": 3083,
+        "sha256": "7805d8f3686d539f829d70bf939dc5532f7f74d02ab0a73336d169ef9d044e1b",
+        "blob": "7916e4f9fbc7e2ced3ff3fe0e090be71a1c6343f"
+      },
+      "SYNTHESIS.md": {
+        "bytes": 6798,
+        "sha256": "070557edf5625c3d82c75819972a1e8ebf93e0f615c6b9fdb7cad291c28fe025",
+        "blob": "f54f5713423f37c475afd95e053144bda097f065"
+      },
+      "ISSUED_INPUT.txt": {
+        "bytes": 6254,
+        "sha256": "58f4ef66e37fd49feb2dedce09735b9f9788b5f2ca221e4b3d4bee248218ac12",
+        "blob": "01c560d1e4fd5f467bd155f631987fc03940ecce"
+      }
+    },
+    "before": {
+      "read": 880196,
+      "write": 0,
+      "cpu": 0.046875,
+      "wall": 199770.4223033,
+      "peak_commit": 9662464,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 923601,
+      "write": 0,
+      "cpu": 0.046875,
+      "wall": 199770.4415546,
+      "peak_commit": 9662464,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "independent_math_source_read": {
+    "logical_bytes": 33291,
+    "cpu_delta_seconds": 0.109375,
+    "elapsed_wall_seconds": 0.2163954,
+    "peak_paged_commit_counter": 31596544,
+    "peak_working_set": 86659072,
+    "artifact_writes": 0,
+    "scope": "Short read-only PowerShell review. Affected review afterward verified the final changes in editor receipts without a new reader."
+  },
+  "terminal_ledger_job": {
+    "before": {
+      "read": 867862,
+      "write": 0,
+      "cpu": 0.078125,
+      "wall": 199860.8578086,
+      "peak_commit": 9551872,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 3020930,
+      "write": 2159911,
+      "cpu": 0.09375,
+      "wall": 199860.8841347,
+      "peak_commit": 15183872,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "status": "terminal navigation and affected ledgers synchronized"
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 32.84375,
+      "memory_limit": 1073741824,
+      "peak_commit": 48726016,
+      "read": 40861874,
+      "wall": 199898.484079,
+      "write": 2294425
+    },
+    "logical_input": 38276111,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 804146,
+        "sha256": "40fb43ab276eaca77a2f34a9706aa4019f58c15de09c9a7583d541b567ae347a"
+      },
+      "research/INDEX.json": {
+        "bytes": 1490279,
+        "sha256": "c3e2ebf989f4956af9dae3c017e624bbbc169b763c1419486a984738887af6f8"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10117120,
+      "read": 1213268,
+      "wall": 199865.3838325,
+      "write": 0
+    },
+    "status": "validated",
+    "checks": [
+      "research-index --check with roadmap checkpoint",
+      "research-catalog --check"
+    ]
+  },
+  "limitations": "Git parent measurements differ from child and network transport totals. Unexposed reasoning and transport counters were not reconstructed. Native meter intervals are measured per job."
+}
