@@ -8577,3 +8577,52 @@ Independently reviewed symbolic Development establishes the exact full-spectrum 
   "supersedes": []
 }
 ```
+
+## D383 coordinated spectral-defect cancellation
+
+D383 independently reviewed the exact additive spectrum at every actual ancestor-closed cut, sibling subtree spectrum equivalence, minimum bottleneck DAG width, support/precedence bounds, and a renewable paired reservoir construction on given equal-size child pools. Specified normalized ordinary words need arbitrarily large batches. A single six-original independently audited comparison remains PROVISIONAL. No historical Discovery is promoted. [Proofs](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/PROOFS.md) · [Mechanisms](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/SYNTHESIS.md) · [Terminal scope](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D383-COORDINATED-SPECTRAL-CANCELLATION",
+  "title": "Coordinated spectral-defect cancellation and literal activation cuts",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D383"
+  ],
+  "aliases": [
+    "additive promotion defects",
+    "ancestor-closed zero cuts",
+    "paired quota promotion",
+    "bottleneck batch width",
+    "subtree spectral conservation"
+  ],
+  "mechanism": "Rooted literal collapsed snapshots, signed spectral defects, zero-cut paths and scoped independently supplied coordinated reservoirs.",
+  "input": "Actual named lobster, core root and fixed normalized labels; the independent pair construction uses given descendant counts and exact reservoir guards.",
+  "topology": "Arbitrary actual rooted core for snapshot identities; exact paired domain on matched-size rooted arms; bounded comparison on six actual matched originals.",
+  "domain": "Independently reviewed symbolic Development and separately audited PROVISIONAL Discovery pending Director C01 and full S04.",
+  "ports": "Actual nearest active ancestor, actual core-parent edges, descendant names and physical quota receipts.",
+  "resources": "Full [0,m] labels, [1,m] differences and their signed difference-coordinate multiplicities.",
+  "output": "Exact route and fixed-word width criteria, independent guarded paired supplier, and bounded comparison of retained candidate schedules.",
+  "exclusion": "A bounded width is not intrinsic to ordinary gracefulness. No universal independent geometry or A4 resolution.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/PROOFS.md",
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/CONTROLS.md",
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D383 coordinated spectral-defect cancellation",
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/MATH_REVIEW.md",
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/DECISION.md",
+    "evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

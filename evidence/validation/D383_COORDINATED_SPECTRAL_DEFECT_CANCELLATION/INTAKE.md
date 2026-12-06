@@ -1,0 +1,5 @@
+# D383 verified intake
+
+Main, origin/main and direct GitHub intake agreed at `9b32dba52a4468567bf1b8e61256bf5e7dde7205` with one clean canonical checkout and no competing writer found. The separate D382 acceptance was published and independently read back before D383 Development at `fc7085e7a7030eda38b2f400a9458d2ea7560094`. All 18 D382 manifest identities and sizes match live; D381 historical science remains PROVISIONAL. Operative baseline r11, Director v43, AGENTS r9, selection r11 including symbolic bypass clarification, execution r9, context r8 and packet template r11 apply. Both read-only upstream pins, protected baseline object and peel, and the original-target checker were verified. [Acceptance](D382_ACCEPTANCE.md) · [Live readback](D382_READBACK.json) · [Source identities](INTAKE_SOURCES.json)
+
+[Issued packet](ISSUED_INPUT.txt) authorizes D383 alone. Symbolic Development and executed independent D.1 admission precede any science. One integrator owns all Git and shared repository writes. D383 is the third related task following full D378–D380 S04; A4 and original R₀ remain fixed.

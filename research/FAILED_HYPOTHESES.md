@@ -2124,3 +2124,7 @@ D344's fixed adjacent-pairing construction requires one contiguous signed-unit r
 ## D382 independent quota architecture limitations
 
 The ordered prefix-pivot rule fails at every root if any zero-direct host has core degree at least three, and on every nonpath core with uniform positive actual quotas. Separately, for Δ(C)≥6 and quotas qᵤ=c+1−deg_C(u), c≥Δ−1, the root position and prefix residues exclude one consecutive block per physical parent at all roots. These are proved restricted failures; split or nonunit blocks and ordinary existence remain open outside supplied domains. C399 needs a split at p1 for that exact retained map. [Exact limits](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SELECTOR.md#3-terminal-promotion-and-distinct-obstructions) · [Retained scope](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SYNTHESIS.md)
+
+## D383 fixed-word activation width and search limits
+
+A signed-doubling construction has unbounded minimum batch width on its specified fixed graceful words. C399 and F6081 each require width five at both normalized roots of their retained words. Neither obstruction rules out another labeling or global relabeling between stages. The bounded I, S and B3 menus retain their exact per-root exhaustion, caps and unvisited scopes; finite nonfindings remain PROVISIONAL. [Proofs](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/PROOFS.md) · [Results](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/RESULTS.json)

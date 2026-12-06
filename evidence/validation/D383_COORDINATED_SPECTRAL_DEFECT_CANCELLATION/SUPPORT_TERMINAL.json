@@ -1,0 +1,108 @@
+{
+  "task": "D383",
+  "scope": "Terminal support, no scientific traversal",
+  "initial_campaign_return": {
+    "chunk_id": "b3ce73",
+    "wall_time_seconds": 0.0000295,
+    "exit_code": 0,
+    "original_token_count": 0,
+    "output": ""
+  },
+  "archive": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "logical_raw_bytes": 54652,
+    "start": {
+      "read": 1014719,
+      "write": 0,
+      "cpu": 0.25,
+      "wall": 173292.4597702,
+      "peak_commit": 10117120,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1119976,
+      "write": 20756,
+      "cpu": 0.34375,
+      "wall": 173292.6269895,
+      "peak_commit": 10506240,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "ledger_integration": {
+    "logical_input": 2026479,
+    "start": {
+      "read": 866435,
+      "write": 0,
+      "cpu": 0.15625,
+      "wall": 173358.6345976,
+      "peak_commit": 9465856,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 2892914,
+      "write": 2033359,
+      "cpu": 0.203125,
+      "wall": 173358.7515727,
+      "peak_commit": 17104896,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "authority": "STOP for independent Director C01 and full D381–D383 S04 review."
+  },
+  "navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 98.203125,
+      "memory_limit": 1073741824,
+      "peak_commit": 49631232,
+      "read": 40067007,
+      "wall": 173488.5013143,
+      "write": 2261627
+    },
+    "logical_input": 37487504,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 780716,
+        "sha256": "d0561143ab2fdc612d97d94e42bad0c0a4cb4536e660e4928e34e63e4cd9f052"
+      },
+      "research/INDEX.json": {
+        "bytes": 1480911,
+        "sha256": "396faa3cc14ca1a2115f7f6e028fbfbc9c351d7d4eb3c2e7f9358c4d6c3a632f"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.1875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10399744,
+      "read": 1207167,
+      "wall": 173365.7794265,
+      "write": 0
+    },
+    "status": "validated",
+    "checks": {
+      "research-index --check": "PASS",
+      "research-catalog --check": "PASS"
+    }
+  },
+  "audit": "audit/AUDIT.json",
+  "retained_render": "RESULTS.json::support_before_output",
+  "prepublication_live_refs": [
+    "fc7085e7a7030eda38b2f400a9458d2ea7560094",
+    "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "telemetry_limit": "Publication independently read back after its containing commit. Git orchestration-parent observed separately; child and transport totals unavailable."
+}

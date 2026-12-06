@@ -2335,3 +2335,7 @@ Director ACCEPTED D380 at exact symbolic scope. Full D378–D380 S04 retained A4
 ## Separate D381 acceptance and D382 symbolic terminal selection
 
 Director ACCEPTED D381 at the separately published symbolic scope; D381 Discovery stays PROVISIONAL. C02 KEEP r11/v43. D382, second since full D378–D380 S04, reached its reviewed symbolic exit with a scoped independent renewable ordinary construction and exact remaining selection duty. RETAIN A4 on original R₀. STOP for independent Director C01/S04. [D381 acceptance](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/D381_ACCEPTANCE.md) · [Single D382 worksheet](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/DECISION.md) · [Terminal closeout](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/CLOSEOUT.md)
+
+## Separate D382 acceptance and D383 terminal comparison
+
+Director ACCEPTED D382 at exact symbolic scope. C02 KEEP r11/v43; RETAIN A4 on original R₀. D383 reached its independently reviewed symbolic and admitted bounded Discovery boundary with all numerical results PROVISIONAL. D381–D383 reaches the full three-task reassessment boundary. STOP for independent Director C01 and full S04. [Separate acceptance](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/D382_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/DECISION.md) · [Terminal record](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/CLOSEOUT.md)

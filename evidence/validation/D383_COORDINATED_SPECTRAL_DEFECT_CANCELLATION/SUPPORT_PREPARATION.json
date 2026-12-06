@@ -1,0 +1,65 @@
+{
+  "task": "D383",
+  "scope": "Administrative preparation and requalification, before science",
+  "roster_freeze": {
+    "read": 1565902,
+    "write": 245912,
+    "cpu": 0.125,
+    "wall": 172320.9864,
+    "peak_commit": 17178624,
+    "memory_limit": 1073741824,
+    "active_process_limit": 1
+  },
+  "reviewed_roster": {
+    "bytes": 245912,
+    "sha256": "438fb7eaee5fa45a3d1d95aa82ec61b16e85bd1d4e4a54d46eda821af4ede912",
+    "originals": 6,
+    "root_plans": 42,
+    "cuts": 1376,
+    "snapshot_incidences": 20980,
+    "native_cpu_seconds": 0.03125,
+    "native_wall_seconds": 0.04041,
+    "peak_commit": 14671872
+  },
+  "control_runs": [
+    {
+      "mode": "controls",
+      "exit": 0,
+      "elapsed_seconds": 1.57546,
+      "observation": "completed standalone administrative path"
+    },
+    {
+      "mode": "stop-fixture",
+      "exit": 0,
+      "elapsed_seconds": 2.5274741,
+      "observation": "completed standalone administrative path"
+    },
+    {
+      "mode": "freeze",
+      "exit": 0,
+      "elapsed_seconds": 1.3586231,
+      "observation": "completed standalone administrative path"
+    },
+    {
+      "mode": "science",
+      "exit": 1,
+      "elapsed_seconds": 1.2931564,
+      "observation": "denied before candidate or initial output: no fresh independently reviewed release"
+    }
+  ],
+  "separate_acceptance": "D382_READBACK.json",
+  "fresh_release": {
+    "release": "4ab8498a9c68bc744e99a23ec049289faae93627aca770a8c5f6051d1d833c73",
+    "freeze": "f7db2ea32704ff46f70187368739494aae0f8a0a26f1f99874262a4eb9162d58",
+    "live_acceptance": "fc7085e7a7030eda38b2f400a9458d2ea7560094",
+    "gate_files": {
+      "SOURCE_FREEZE.json": "f7db2ea32704ff46f70187368739494aae0f8a0a26f1f99874262a4eb9162d58",
+      "CONTROL_RECEIPT.json": "9296eea2b22019fabae46a8894da995628546e90886b294b7a98642aa05af6c6",
+      "STOP_RECEIPT.json": "35d411cb0c033d3ac895c363564e9ee3ba8a124cb28a859e358bb12c475653bc",
+      "ADMISSION.md": "07bdf18e2de39c29dded01bdd264d5b36ef9a66489c6e44d91c8d3d6fc045980",
+      "MATH_REVIEW.md": "78600834a05634c792500ccc35d39a787fbdd5bfcb538790304699e62480730b",
+      "IMPLEMENTATION_REVIEW.md": "03659a0b4d7942b9bddc624ec65736a3d43ffd333e893075197862b6eea0991f"
+    }
+  },
+  "scope_telemetry": "Native samples exist for the exact worker controls, roster, navigation and stop child. Connector reads, editor work and reviewers without Native have no child aggregate telemetry."
+}

@@ -1,0 +1,7 @@
+# Independent D383 mathematical scope review
+
+Separate reviewer `/root/d375_math` independently derived and challenged the snapshot identity, all four lane characterizations, subtree equivalence, bottleneck recurrence and fixed-word limitations. The reviewer recalculated the two designated D381 compact witnesses under all four normalized roots with width five. Exact positive and negative defect coordinates, mandatory b4 activation and both physical precedences were checked. The reviewer verified the fixed-path and unbounded signed-doubling controls, the SCC upper and lower bounds, the named paired-promotion construction, sibling quotient and the partial-cut pruning completeness argument for an exhausted scope.
+
+The review identified two precision corrections before the source freeze. The given-original paired-spine domain now rules out off-spine core children at its final spine vertex, and b4 is compulsory in a full F6081 schedule, with flexible placement. Zero-direct buffer failure is explicitly all-root only for actual core degree at least three. The final clauses implement those findings without changing Discovery scope. Exact fixed controls from the unchanged checker, literal oracle and compact records provide administrative qualification only. [Reviewed proofs](PROOFS.md) · [Exact retained and support controls](CONTROLS.md)
+
+No new original was scientifically evaluated by the reviewer. The independent paired result is a scope-limited supplier; the registered broader uncertainty remains and calls for the bounded comparison.

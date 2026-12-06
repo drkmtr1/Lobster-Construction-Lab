@@ -1,0 +1,6142 @@
+{
+  "cases": {
+    "A": {
+      "booking": {
+        "case": "A",
+        "controller_io": {
+          "read": 120325,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 583680
+        },
+        "seal": "f4ea049b052508929258f8d1a5d6b2a8165136dedf5c06bdf27ef3f95de32359"
+      },
+      "counters": {
+        "ops": 165998307,
+        "roots": 8,
+        "tests": 2201754
+      },
+      "root_receipts": [
+        {
+          "cpu": 3.78125,
+          "lane": "I",
+          "root": "b1",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "4c3d21309e2792c29aded15343fd198c648aca44ac525a8d1d9d39386182f597",
+            "done": 327014,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 24105506,
+            "tests": 327014
+          },
+          "wall": 4.206491100019775,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 3.796875,
+          "lane": "I",
+          "root": "b2",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "867586877d947c000e61b6bd96ac25ce9a31a9932d6e72225812d2e61471c46d",
+            "done": 265540,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 16878541,
+            "tests": 265540
+          },
+          "wall": 3.9460305999964476,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 4.0,
+          "lane": "I",
+          "root": "p0",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "6209ee474d886070c29130d839b023a1217d9cc4bdc4f213165b5d9c83011411",
+            "done": 253677,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 20047932,
+            "tests": 253677
+          },
+          "wall": 4.109576599992579,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 7.0625,
+          "lane": "I",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "e2879e62abe266c74a98e8c8a403a141000cebebeffe086479c230517e7cfb69",
+            "done": 500000,
+            "last_candidate": [
+              7,
+              9,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                8
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          "used": {
+            "ops": 39632077,
+            "tests": 500000
+          },
+          "wall": 7.41793970001163,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 7.671875,
+          "lane": "I",
+          "root": "p2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "180085b6d90b5dc140e839ad6086dc818e49045017414fd8fa1e62c6fc9a1bbd",
+            "done": 500000,
+            "last_candidate": [
+              7,
+              11,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                9,
+                8
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          "used": {
+            "ops": 37893713,
+            "tests": 500000
+          },
+          "wall": 8.115715099993395,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 2.390625,
+          "lane": "I",
+          "root": "p3",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "2ebbb4182f151936b6fb3efb46d302421c2ac9f98e9cbfe24155a2bc7ee6b8a4",
+            "done": 229407,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 17711001,
+            "tests": 229407
+          },
+          "wall": 2.512685900001088,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 1.921875,
+          "lane": "S",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "3ef2190d0da618ebd01231d871d9fd8a7172627ecccacfa8a93cfb3614d46c1a",
+            "done": 122108,
+            "last_candidate": [
+              11,
+              4,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                4
+              ]
+            ]
+          },
+          "used": {
+            "ops": 9373127,
+            "tests": 122108
+          },
+          "wall": 1.9585026999993715,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 0.0625,
+          "lane": "B3",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "3fd048ef8379d13ae394cfc62a21e3fa1754d20c5df4fdce6ab7c9ad50d83da0",
+            "done": 4008,
+            "last_candidate": [
+              11,
+              6,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                6
+              ]
+            ]
+          },
+          "used": {
+            "ops": 356410,
+            "tests": 4008
+          },
+          "wall": 0.06540429999586195,
+          "why": null,
+          "within_time": true
+        }
+      ],
+      "scope": {
+        "B3": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        },
+        "I": {
+          "reason": null,
+          "roots": {
+            "b1": "EXHAUSTED",
+            "b2": "EXHAUSTED",
+            "p0": "EXHAUSTED",
+            "p1": "INCOMPLETE",
+            "p2": "INCOMPLETE",
+            "p3": "EXHAUSTED"
+          },
+          "status": "INCOMPLETE"
+        },
+        "O": {
+          "roots": {
+            "b1": "IMPLIED",
+            "b2": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED"
+          },
+          "source": "S",
+          "status": "IMPLIED"
+        },
+        "S": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "sealed": true,
+      "witnesses": [
+        {
+          "defects": {
+            "b2": [],
+            "p0": [
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                -1
+              ]
+            ],
+            "p1": [],
+            "p2": [
+              [
+                4,
+                -1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "p3": []
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 8,
+            "l:b1:0": 11,
+            "l:b2:0": 3,
+            "l:b2:1": 6,
+            "l:p0:0": 5,
+            "l:p1:0": 2,
+            "l:p3:0": 4,
+            "p0": 9,
+            "p1": 10,
+            "p2": 1,
+            "p3": 7
+          },
+          "lane": "S",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "minimum_width": 2,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "p0",
+                "p2"
+              ],
+              "parents": [
+                "p1"
+              ],
+              "vertices": [
+                "p0",
+                "p2"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ]
+        },
+        {
+          "defects": {
+            "b2": [
+              [
+                3,
+                -1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "p0": [
+              [
+                3,
+                -1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            "p1": [
+              [
+                4,
+                -1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "p2": [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                -1
+              ],
+              [
+                7,
+                -1
+              ]
+            ],
+            "p3": [
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                -1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 9,
+            "l:b1:0": 7,
+            "l:b2:0": 4,
+            "l:b2:1": 5,
+            "l:p0:0": 8,
+            "l:p1:0": 10,
+            "l:p3:0": 6,
+            "p0": 2,
+            "p1": 11,
+            "p2": 1,
+            "p3": 3
+          },
+          "lane": "B3",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "minimum_width": 3,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "p0",
+                "p1",
+                "p2"
+              ],
+              "parents": [
+                "b1",
+                "p1"
+              ],
+              "vertices": [
+                "p0",
+                "p1",
+                "p2"
+              ]
+            },
+            {
+              "nonzero": [
+                "b2",
+                "p3"
+              ],
+              "parents": [
+                "p2"
+              ],
+              "vertices": [
+                "b2",
+                "p3"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ]
+        }
+      ],
+      "worker": {
+        "active_process_limit": 1,
+        "cpu": 31.171875,
+        "memory_limit": 1073741824,
+        "peak_commit": 17489920,
+        "read": 12103522,
+        "wall": 32.79251579998527,
+        "write": 222528
+      }
+    },
+    "B": {
+      "booking": {
+        "case": "B",
+        "controller_io": {
+          "read": 140146,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 679936
+        },
+        "seal": "91abbb1787326de5a27c7005eec72712f0ce45d25e3f406c3280d9315ddf541e"
+      },
+      "counters": {
+        "ops": 195055630,
+        "roots": 8,
+        "tests": 2310975
+      },
+      "root_receipts": [
+        {
+          "cpu": 5.0,
+          "lane": "I",
+          "root": "b1",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "5d07dfd838b01a77c6b844167486b4d86ef05e3f9f9ed9b892a3e31d396f8368",
+            "done": 354468,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 28680727,
+            "tests": 354468
+          },
+          "wall": 5.298622899979819,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 4.0,
+          "lane": "I",
+          "root": "b2",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "cc03f003343ff0f2d7f77310de17820d43a14ba19167d5fa6fbaaca2a32415bc",
+            "done": 273215,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 22454680,
+            "tests": 273215
+          },
+          "wall": 4.155196799983969,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 5.015625,
+          "lane": "I",
+          "root": "p0",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "8d6ee2c81f62fe44c7451bbe1bcd3cc28eb1506bae327127232ffdb4c9ae891d",
+            "done": 288040,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 22884802,
+            "tests": 288040
+          },
+          "wall": 5.255468000017572,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 8.34375,
+          "lane": "I",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "01be23f8d587113bf86a73ab1597083370f67b86608bbc0231d560844ca618af",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              11,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                9
+              ],
+              [
+                0,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          },
+          "used": {
+            "ops": 42408543,
+            "tests": 500000
+          },
+          "wall": 8.9786437000148,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.421875,
+          "lane": "I",
+          "root": "p2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "da304647d657d579e641c08bb648fc0f2d967bc1731ce6b413d43843134b027e",
+            "done": 500000,
+            "last_candidate": [
+              10,
+              5,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                9,
+                8
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                11,
+                10
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          "used": {
+            "ops": 44132087,
+            "tests": 500000
+          },
+          "wall": 8.969761999993352,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 3.8125,
+          "lane": "I",
+          "root": "p3",
+          "status": "EXHAUSTED",
+          "trace": {
+            "digest": "8d31cf29c0f2e20ed6444243eafcdb1223367e9ed8c0685be90802ea054249ab",
+            "done": 254247,
+            "last_candidate": [
+              3,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": []
+          },
+          "used": {
+            "ops": 22306951,
+            "tests": 254247
+          },
+          "wall": 4.000983499980066,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 1.046875,
+          "lane": "S",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "51e7da27a1125db842e8a464c4ba21bc9aca44c4c10747711054412126cbfa93",
+            "done": 137085,
+            "last_candidate": [
+              11,
+              6,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                6
+              ]
+            ]
+          },
+          "used": {
+            "ops": 11796084,
+            "tests": 137085
+          },
+          "wall": 1.090447700000368,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 0.09375,
+          "lane": "B3",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "67f30df8f49717a2d7968b27a3332691347715591a1f4bbda2b79b067d84cd87",
+            "done": 3920,
+            "last_candidate": [
+              11,
+              3,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "used": {
+            "ops": 391756,
+            "tests": 3920
+          },
+          "wall": 0.08476789999986067,
+          "why": null,
+          "within_time": true
+        }
+      ],
+      "scope": {
+        "B3": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        },
+        "I": {
+          "reason": null,
+          "roots": {
+            "b1": "EXHAUSTED",
+            "b2": "EXHAUSTED",
+            "p0": "EXHAUSTED",
+            "p1": "INCOMPLETE",
+            "p2": "INCOMPLETE",
+            "p3": "EXHAUSTED"
+          },
+          "status": "INCOMPLETE"
+        },
+        "O": {
+          "roots": {
+            "b1": "IMPLIED",
+            "b2": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED"
+          },
+          "source": "S",
+          "status": "IMPLIED"
+        },
+        "S": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "sealed": true,
+      "witnesses": [
+        {
+          "defects": {
+            "b2": [
+              [
+                2,
+                -1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "p0": [
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                -1
+              ]
+            ],
+            "p1": [],
+            "p2": [
+              [
+                4,
+                -1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "p3": [
+              [
+                2,
+                1
+              ],
+              [
+                5,
+                -1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 8,
+            "l:b1:0": 11,
+            "l:b2:0": 3,
+            "l:p0:0": 5,
+            "l:p1:0": 2,
+            "l:p2:0": 7,
+            "l:p3:0": 6,
+            "p0": 9,
+            "p1": 10,
+            "p2": 1,
+            "p3": 4
+          },
+          "lane": "S",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "minimum_width": 2,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "p0",
+                "p2"
+              ],
+              "parents": [
+                "p1"
+              ],
+              "vertices": [
+                "p0",
+                "p2"
+              ]
+            },
+            {
+              "nonzero": [
+                "b2",
+                "p3"
+              ],
+              "parents": [
+                "p2"
+              ],
+              "vertices": [
+                "b2",
+                "p3"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ]
+        },
+        {
+          "defects": {
+            "b2": [],
+            "p0": [
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                -1
+              ]
+            ],
+            "p1": [
+              [
+                2,
+                -1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            "p2": [
+              [
+                2,
+                1
+              ],
+              [
+                8,
+                -1
+              ]
+            ],
+            "p3": []
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 7,
+            "l:b1:0": 9,
+            "l:b2:0": 4,
+            "l:p0:0": 2,
+            "l:p1:0": 6,
+            "l:p2:0": 8,
+            "l:p3:0": 3,
+            "p0": 10,
+            "p1": 11,
+            "p2": 1,
+            "p3": 5
+          },
+          "lane": "B3",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "minimum_width": 3,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "p0",
+                "p1",
+                "p2"
+              ],
+              "parents": [
+                "b1",
+                "p1"
+              ],
+              "vertices": [
+                "p0",
+                "p1",
+                "p2"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ]
+          ]
+        }
+      ],
+      "worker": {
+        "active_process_limit": 1,
+        "cpu": 36.21875,
+        "memory_limit": 1073741824,
+        "peak_commit": 17899520,
+        "read": 12103883,
+        "wall": 38.3059374000004,
+        "write": 235059
+      }
+    },
+    "C": {
+      "booking": {
+        "case": "C",
+        "controller_io": {
+          "read": 229199,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 1126400
+        },
+        "seal": "7502956611f7ae2d840c35a28d115bb784bde239103230255f8b0ac99569798d"
+      },
+      "counters": {
+        "ops": 301104450,
+        "roots": 8,
+        "tests": 3492239
+      },
+      "root_receipts": [
+        {
+          "cpu": 7.734375,
+          "lane": "I",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "be4fa67c46a7802073aad9985532621d3b3f54eccf56cc87dda5805ef0973c11",
+            "done": 500000,
+            "last_candidate": [
+              9,
+              6,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "used": {
+            "ops": 42967656,
+            "tests": 500000
+          },
+          "wall": 8.057215400011046,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.5625,
+          "lane": "I",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "91bc5aa54bd09844a742dcd0431f57b40d0327648643c4c3b6d4b557b2da8083",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              9,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                5,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 41405524,
+            "tests": 500000
+          },
+          "wall": 8.96585049998248,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.421875,
+          "lane": "I",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "ec2c4a80892f38148681dcb78d41dfe30cdb6e6763eda7ebbaca5647a8f1635f",
+            "done": 500000,
+            "last_candidate": [
+              6,
+              5,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                9,
+                8
+              ]
+            ]
+          },
+          "used": {
+            "ops": 39323605,
+            "tests": 500000
+          },
+          "wall": 8.870470699999714,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.046875,
+          "lane": "I",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "e8c2eb212f9e4fef5d8ea5a5db64cbd7d53617835d9f4c6380c3d6f579874efe",
+            "done": 500000,
+            "last_candidate": [
+              9,
+              4,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                11
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                5,
+                10
+              ]
+            ]
+          },
+          "used": {
+            "ops": 41703150,
+            "tests": 500000
+          },
+          "wall": 9.502366200002143,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.90625,
+          "lane": "I",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "8385fd87b17538b0249d2a6e73a74e048ce33d9555ce1256a4ebff570c76fb34",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              5,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                11,
+                11
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                9,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "used": {
+            "ops": 47992649,
+            "tests": 500000
+          },
+          "wall": 9.3935767999792,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.140625,
+          "lane": "I",
+          "root": "p2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "bbf4e749e438f8d31ffe2d525cd04640dad4b8c61c04cd32d677f841490e2b4c",
+            "done": 500000,
+            "last_candidate": [
+              9,
+              1,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                11
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                5,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 45186107,
+            "tests": 500000
+          },
+          "wall": 9.764094000012847,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 7.90625,
+          "lane": "S",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "a1927481e9aafa6bc127ed2bee38de2574abf66528f3ce9401b6036d184cd4f3",
+            "done": 486238,
+            "last_candidate": [
+              11,
+              7,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                8,
+                7
+              ]
+            ]
+          },
+          "used": {
+            "ops": 41931111,
+            "tests": 486238
+          },
+          "wall": 8.315926199982641,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 0.109375,
+          "lane": "B3",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "517805b54594b7872df48ecc7cb315d4daef4fda8f495d0470fd9cc017a1fb1b",
+            "done": 6001,
+            "last_candidate": [
+              11,
+              8,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                11
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          },
+          "used": {
+            "ops": 594648,
+            "tests": 6001
+          },
+          "wall": 0.11255459999665618,
+          "why": null,
+          "within_time": true
+        }
+      ],
+      "scope": {
+        "B3": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        },
+        "I": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "INCOMPLETE"
+          },
+          "status": "INCOMPLETE"
+        },
+        "O": {
+          "roots": {
+            "b1": "IMPLIED",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED"
+          },
+          "source": "S",
+          "status": "IMPLIED"
+        },
+        "S": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "sealed": true,
+      "witnesses": [
+        {
+          "defects": {
+            "b2": [
+              [
+                2,
+                1
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "b3": [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                -1
+              ]
+            ],
+            "p0": [
+              [
+                2,
+                -1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "p1": [],
+            "p2": [
+              [
+                3,
+                -1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                -1
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 2,
+            "b3": 9,
+            "l:b1:0": 11,
+            "l:b2:0": 4,
+            "l:b3:0": 6,
+            "l:p0:0": 8,
+            "l:p2:0": 5,
+            "l:p2:1": 7,
+            "p0": 3,
+            "p1": 10,
+            "p2": 1
+          },
+          "lane": "S",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "minimum_width": 4,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "b2",
+                "b3",
+                "p0",
+                "p2"
+              ],
+              "parents": [
+                "p1"
+              ],
+              "vertices": [
+                "b2",
+                "b3",
+                "p0",
+                "p2"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ]
+        },
+        {
+          "defects": {
+            "b2": [
+              [
+                8,
+                1
+              ],
+              [
+                9,
+                -1
+              ]
+            ],
+            "b3": [
+              [
+                3,
+                1
+              ],
+              [
+                7,
+                -1
+              ]
+            ],
+            "p0": [
+              [
+                2,
+                1
+              ],
+              [
+                8,
+                -1
+              ]
+            ],
+            "p1": [
+              [
+                2,
+                -1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            "p2": [
+              [
+                3,
+                -1
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 10,
+            "b3": 7,
+            "l:b1:0": 9,
+            "l:b2:0": 2,
+            "l:b3:0": 4,
+            "l:p0:0": 3,
+            "l:p2:0": 6,
+            "l:p2:1": 8,
+            "p0": 5,
+            "p1": 11,
+            "p2": 1
+          },
+          "lane": "B3",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "minimum_width": 3,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "b2",
+                "p0",
+                "p1"
+              ],
+              "parents": [
+                "b1",
+                "p1"
+              ],
+              "vertices": [
+                "b2",
+                "p0",
+                "p1"
+              ]
+            },
+            {
+              "nonzero": [
+                "b3",
+                "p2"
+              ],
+              "parents": [
+                "p1"
+              ],
+              "vertices": [
+                "b3",
+                "p2"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ]
+        }
+      ],
+      "worker": {
+        "active_process_limit": 1,
+        "cpu": 60.28125,
+        "memory_limit": 1073741824,
+        "peak_commit": 17797120,
+        "read": 12104396,
+        "wall": 63.44960200000787,
+        "write": 354813
+      }
+    },
+    "D": {
+      "booking": {
+        "case": "D",
+        "controller_io": {
+          "read": 230847,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 1130496
+        },
+        "seal": "4721e8c4079b775baea81b433f7d7687120d023c3bb3d5186c1af730e2a2c328"
+      },
+      "counters": {
+        "ops": 298193046,
+        "roots": 8,
+        "tests": 3493121
+      },
+      "root_receipts": [
+        {
+          "cpu": 7.015625,
+          "lane": "I",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "90b0af86debb6ff1faa9410ef39760743efb5b1b6b323ea9ae2e80c7a5a44f17",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              3,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          "used": {
+            "ops": 42337371,
+            "tests": 500000
+          },
+          "wall": 7.346930700005032,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.0625,
+          "lane": "I",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "a02f4da5eb579b831e09a27d19330a5538a741ed83277e6243577fb96715eb4d",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              5,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                3,
+                6
+              ]
+            ]
+          },
+          "used": {
+            "ops": 40792811,
+            "tests": 500000
+          },
+          "wall": 9.474262799980352,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.546875,
+          "lane": "I",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "af35bf3486a700332ef2e9915198167cbeb884b30025e45d4fa90e25dce27c01",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              8,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          "used": {
+            "ops": 38714532,
+            "tests": 500000
+          },
+          "wall": 9.054796100012027,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.96875,
+          "lane": "I",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "aa049b4d4a0a37992f4c680ef3a5d05a2ed085f6851ab848affc00a0d06e4616",
+            "done": 500000,
+            "last_candidate": [
+              6,
+              7,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                11
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          "used": {
+            "ops": 41107960,
+            "tests": 500000
+          },
+          "wall": 9.443228799995268,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.859375,
+          "lane": "I",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "b4ceeaff97019c4251ad7ad146e23704359f76d360d78ee8ba4e41d0e6bf9ef6",
+            "done": 500000,
+            "last_candidate": [
+              9,
+              2,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "used": {
+            "ops": 47545738,
+            "tests": 500000
+          },
+          "wall": 9.196020299976226,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.1875,
+          "lane": "I",
+          "root": "p2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "78c349f392e8f8809955bf084ff40116e08d419e85037a77399b279d50a96acc",
+            "done": 500000,
+            "last_candidate": [
+              8,
+              1,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                11
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          "used": {
+            "ops": 45724105,
+            "tests": 500000
+          },
+          "wall": 9.682730500004254,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.296875,
+          "lane": "S",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "a117d43be6ef1c5d73644bc829888146e6480b4bb14f2fabf3693f3e2ba410b7",
+            "done": 491035,
+            "last_candidate": [
+              11,
+              5,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                10
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                8,
+                5
+              ]
+            ]
+          },
+          "used": {
+            "ops": 41717371,
+            "tests": 491035
+          },
+          "wall": 8.724328899988905,
+          "why": null,
+          "within_time": true
+        },
+        {
+          "cpu": 0.046875,
+          "lane": "B3",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "10cf455b3cdc963f70a252bedf5f4dd4b2d5f8ec452fb8c3ef14ae5293a8e3b7",
+            "done": 2086,
+            "last_candidate": [
+              11,
+              8,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                10,
+                11
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          },
+          "used": {
+            "ops": 253158,
+            "tests": 2086
+          },
+          "wall": 0.042673799995100126,
+          "why": null,
+          "within_time": true
+        }
+      ],
+      "scope": {
+        "B3": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        },
+        "I": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "INCOMPLETE"
+          },
+          "status": "INCOMPLETE"
+        },
+        "O": {
+          "roots": {
+            "b1": "IMPLIED",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED"
+          },
+          "source": "S",
+          "status": "IMPLIED"
+        },
+        "S": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "sealed": true,
+      "witnesses": [
+        {
+          "defects": {
+            "b2": [
+              [
+                3,
+                -1
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            "b3": [],
+            "p0": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "p1": [],
+            "p2": [
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                -1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 1,
+            "b3": 2,
+            "l:b1:0": 11,
+            "l:b2:0": 7,
+            "l:b3:0": 6,
+            "l:p0:0": 4,
+            "l:p1:0": 3,
+            "l:p2:0": 5,
+            "p0": 9,
+            "p1": 10,
+            "p2": 8
+          },
+          "lane": "S",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "b3",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "minimum_width": 3,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "b2",
+                "p0",
+                "p2"
+              ],
+              "parents": [
+                "p1"
+              ],
+              "vertices": [
+                "b2",
+                "b3",
+                "p0",
+                "p2"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p1"
+            ],
+            [
+              "b1",
+              "b3",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ]
+        },
+        {
+          "defects": {
+            "b2": [
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "b3": [
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                -1
+              ]
+            ],
+            "p0": [
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                -1
+              ]
+            ],
+            "p1": [
+              [
+                4,
+                -1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "p2": [
+              [
+                3,
+                -1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 1,
+            "b3": 10,
+            "l:b1:0": 7,
+            "l:b2:0": 5,
+            "l:b3:0": 4,
+            "l:p0:0": 6,
+            "l:p1:0": 2,
+            "l:p2:0": 8,
+            "p0": 9,
+            "p1": 11,
+            "p2": 3
+          },
+          "lane": "B3",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "minimum_width": 3,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "b2",
+                "b3",
+                "p1"
+              ],
+              "parents": [
+                "b1",
+                "p1"
+              ],
+              "vertices": [
+                "b2",
+                "b3",
+                "p1"
+              ]
+            },
+            {
+              "nonzero": [
+                "p0",
+                "p2"
+              ],
+              "parents": [
+                "p1"
+              ],
+              "vertices": [
+                "p0",
+                "p2"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "p0",
+              "p1",
+              "p2"
+            ]
+          ]
+        }
+      ],
+      "worker": {
+        "active_process_limit": 1,
+        "cpu": 60.5,
+        "memory_limit": 1073741824,
+        "peak_commit": 17911808,
+        "read": 12104783,
+        "wall": 63.436223299999256,
+        "write": 355055
+      }
+    },
+    "E": {
+      "booking": {
+        "case": "E",
+        "controller_io": {
+          "read": 718345,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 3332096
+        },
+        "seal": "e8b7aead89d086399a78daf5aa631919e50d31e9f396c7ad666e500f4c8c4aed"
+      },
+      "counters": {
+        "ops": 1074989766,
+        "roots": 19,
+        "tests": 9020822
+      },
+      "root_receipts": [
+        {
+          "cpu": 8.671875,
+          "lane": "I",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "f2ee8a567f7007141c99989996979e3df906c4c0a506d323871ac68336b1ca7d",
+            "done": 500000,
+            "last_candidate": [
+              10,
+              2,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                16,
+                9
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                17,
+                5
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          "used": {
+            "ops": 63228106,
+            "tests": 500000
+          },
+          "wall": 9.143200000020443,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.859375,
+          "lane": "I",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "63fba94c73d3b8a09b86077b2f97367886db4c2513b3505ab89c251659e457c7",
+            "done": 500000,
+            "last_candidate": [
+              11,
+              7,
+              3
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                8
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                17,
+                10
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                15
+              ]
+            ]
+          },
+          "used": {
+            "ops": 60206143,
+            "tests": 500000
+          },
+          "wall": 10.480936200008728,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.671875,
+          "lane": "I",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "a0ab92297ccef011e9a48c9b4b7fa30803011a6a548e28bea98095743ffd9f51",
+            "done": 500000,
+            "last_candidate": [
+              11,
+              5,
+              3
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                3,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                4
+              ],
+              [
+                0,
+                15
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                5,
+                11
+              ]
+            ]
+          },
+          "used": {
+            "ops": 58695859,
+            "tests": 500000
+          },
+          "wall": 10.245627199998125,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.15625,
+          "lane": "I",
+          "root": "b4",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "4e380f98e5dfdf6a7d6d1f6e95dcaae2b97d3e76122cadd13b2fa3964d8cd236",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              9,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                13,
+                7
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                12
+              ]
+            ]
+          },
+          "used": {
+            "ops": 59347079,
+            "tests": 500000
+          },
+          "wall": 9.612517400004435,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.875,
+          "lane": "I",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "ec73f6bc4647715166df74626dad6d49fbfd7d99512c84fd557a607435752830",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              8,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                12
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                17,
+                6
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                5,
+                13
+              ]
+            ]
+          },
+          "used": {
+            "ops": 63283430,
+            "tests": 500000
+          },
+          "wall": 9.229082000005292,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.140625,
+          "lane": "I",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "a4019acd3a548c87babab333cd93c00f7dfab171e73cc367e170096aa79a8dbc",
+            "done": 500000,
+            "last_candidate": [
+              9,
+              10,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                0,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                17,
+                13
+              ],
+              [
+                4,
+                10
+              ]
+            ]
+          },
+          "used": {
+            "ops": 78711614,
+            "tests": 500000
+          },
+          "wall": 10.50005850000889,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.640625,
+          "lane": "S",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "e15a73208a529998e85c85afe79bfa2382ea05dba3d70d86d951024eb9b06b06",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              11,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                16,
+                5
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                17,
+                12
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                14
+              ]
+            ]
+          },
+          "used": {
+            "ops": 61035359,
+            "tests": 500000
+          },
+          "wall": 10.240000400022836,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 8.6875,
+          "lane": "S",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "eba0a591dd09b4c2efab5d854f2b174552a18605ec71addc85547bb935ede611",
+            "done": 500000,
+            "last_candidate": [
+              13,
+              10,
+              3
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                6
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                17,
+                11
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                15
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 56967637,
+            "tests": 500000
+          },
+          "wall": 9.175162700004876,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.890625,
+          "lane": "S",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "5b67a5afdd729ba8cf4bad287569b0925ded27f422cb4d54b36e718e6510d958",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              9,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                3,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                10
+              ]
+            ]
+          },
+          "used": {
+            "ops": 56643220,
+            "tests": 500000
+          },
+          "wall": 10.33486790000461,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.25,
+          "lane": "S",
+          "root": "b4",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "5b8ec43f480d7ccf5d27febf35080e4cba8d34791368d7aea3e24643d4d0d4a5",
+            "done": 500000,
+            "last_candidate": [
+              11,
+              15,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                13,
+                9
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                11
+              ]
+            ]
+          },
+          "used": {
+            "ops": 57271787,
+            "tests": 500000
+          },
+          "wall": 9.863397200009786,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.46875,
+          "lane": "S",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "5cca97deb55e6bb6a773705fd94440f6749763402f2423e325436a0b435bc9e6",
+            "done": 500000,
+            "last_candidate": [
+              13,
+              8,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                13
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                17,
+                10
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                12
+              ]
+            ]
+          },
+          "used": {
+            "ops": 58153614,
+            "tests": 500000
+          },
+          "wall": 9.902983400010271,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 11.03125,
+          "lane": "S",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "3b8391075b72346c444c13575d4d081ae9bf00353bc439ab80700eaabba7a825",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              3,
+              1
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                0,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                17,
+                14
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          "used": {
+            "ops": 68325780,
+            "tests": 500000
+          },
+          "wall": 11.727931100002024,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.921875,
+          "lane": "B3",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "85c98116576931d2b4b9202e5e455c578097f9722a2c566d6551fbe6a0c75881",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              12,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                17,
+                13
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                14
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                12
+              ]
+            ]
+          },
+          "used": {
+            "ops": 58749582,
+            "tests": 500000
+          },
+          "wall": 11.363120000023628,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.484375,
+          "lane": "B3",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "2bee203efac34f1e882645dd874c76a7525a9eb11f6c33cc578ddad7b87c321b",
+            "done": 500000,
+            "last_candidate": [
+              14,
+              9,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                17,
+                15
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                12
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                7,
+                10
+              ]
+            ]
+          },
+          "used": {
+            "ops": 55031226,
+            "tests": 500000
+          },
+          "wall": 11.035328300000401,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.640625,
+          "lane": "B3",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "f01a3f6677e911f10e27c69cbd0e215e5e2bc8a5f4cd6b896687c00c1e97f576",
+            "done": 500000,
+            "last_candidate": [
+              13,
+              12,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                3,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                15
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                13,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                10
+              ]
+            ]
+          },
+          "used": {
+            "ops": 53681356,
+            "tests": 500000
+          },
+          "wall": 11.275239299982786,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.53125,
+          "lane": "B3",
+          "root": "b4",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "f4c11c0bab7f9398be447a92a83d28e61d0f59a328a02cdb21cd2259c6ff4b60",
+            "done": 500000,
+            "last_candidate": [
+              16,
+              14,
+              3
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                15
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                8
+              ]
+            ]
+          },
+          "used": {
+            "ops": 52198929,
+            "tests": 500000
+          },
+          "wall": 10.119051600020612,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.84375,
+          "lane": "B3",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "a6370df1ede670e462d4867ec187fdee7efc6fd18d8c848d6262c94f6aa4635f",
+            "done": 500000,
+            "last_candidate": [
+              13,
+              8,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                16,
+                15
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                17,
+                13
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 54339435,
+            "tests": 500000
+          },
+          "wall": 10.555052700015949,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 9.96875,
+          "lane": "B3",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "a6cdc79b708a2d29cc5a8da115f5e1eebc9d2a79eceae5f8ce8a812043b340d6",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              6,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                0,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                2,
+                13
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                17,
+                9
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                6,
+                5
+              ]
+            ]
+          },
+          "used": {
+            "ops": 57762379,
+            "tests": 500000
+          },
+          "wall": 10.661340899998322,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 0.40625,
+          "lane": "O",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "537637a8b559e7cb8d91a082127a2ccdd0baa2763a4e73c0e316d2c4a2581d12",
+            "done": 20822,
+            "last_candidate": [
+              17,
+              9,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                15,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                3,
+                13
+              ],
+              [
+                17,
+                12
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                14
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                12,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 1357231,
+            "tests": 20822
+          },
+          "wall": 0.469634600012796,
+          "why": null,
+          "within_time": true
+        }
+      ],
+      "scope": {
+        "B3": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "b4": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "INCOMPLETE"
+        },
+        "I": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "b4": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "INCOMPLETE"
+        },
+        "O": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "b4": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        },
+        "S": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "b4": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "INCOMPLETE"
+        }
+      },
+      "sealed": true,
+      "witnesses": [
+        {
+          "defects": {
+            "b2": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                10,
+                -1
+              ],
+              [
+                11,
+                -1
+              ]
+            ],
+            "b3": [
+              [
+                5,
+                -1
+              ],
+              [
+                7,
+                1
+              ]
+            ],
+            "b4": [
+              [
+                2,
+                1
+              ],
+              [
+                8,
+                -1
+              ]
+            ],
+            "p0": [
+              [
+                7,
+                -1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "p1": [
+              [
+                3,
+                -1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                13,
+                -1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            "p2": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                -1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                6,
+                -1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                9,
+                -1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                -1
+              ],
+              [
+                13,
+                1
+              ],
+              [
+                14,
+                -1
+              ]
+            ],
+            "p3": [
+              [
+                1,
+                -1
+              ],
+              [
+                3,
+                -1
+              ],
+              [
+                4,
+                -1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                7,
+                -1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            "p4": [
+              [
+                3,
+                1
+              ],
+              [
+                6,
+                -1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 1,
+            "b3": 15,
+            "b4": 13,
+            "l:b1:0": 4,
+            "l:b1:1": 14,
+            "l:b2:0": 6,
+            "l:b2:1": 7,
+            "l:b3:0": 8,
+            "l:b4:0": 11,
+            "l:p0:0": 10,
+            "l:p2:0": 5,
+            "l:p4:0": 9,
+            "p0": 2,
+            "p1": 17,
+            "p2": 16,
+            "p3": 3,
+            "p4": 12
+          },
+          "lane": "O",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4"
+            ]
+          ],
+          "minimum_width": 8,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "b2",
+                "b3",
+                "b4",
+                "p0",
+                "p1",
+                "p2",
+                "p3",
+                "p4"
+              ],
+              "parents": [
+                "b1",
+                "p1",
+                "p2",
+                "p3"
+              ],
+              "vertices": [
+                "b2",
+                "b3",
+                "b4",
+                "p0",
+                "p1",
+                "p2",
+                "p3",
+                "p4"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4"
+            ]
+          ]
+        }
+      ],
+      "worker": {
+        "active_process_limit": 1,
+        "cpu": 176.78125,
+        "memory_limit": 1073741824,
+        "peak_commit": 18235392,
+        "read": 12155396,
+        "wall": 187.86405730000115,
+        "write": 982112
+      }
+    },
+    "F": {
+      "booking": {
+        "case": "F",
+        "controller_io": {
+          "read": 550377,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2564096
+        },
+        "seal": "1f579068ec91fb933c1df1579a595cb126df815c3afd83f75e74d0865d8f312c"
+      },
+      "counters": {
+        "ops": 985618239,
+        "roots": 13,
+        "tests": 6091930
+      },
+      "root_receipts": [
+        {
+          "cpu": 11.28125,
+          "lane": "I",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "b13cf34c74db338070a4aa95616e078638e951e1ea2c6932b80b96cf7ce2ce2c",
+            "done": 500000,
+            "last_candidate": [
+              11,
+              14,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                13
+              ],
+              [
+                17,
+                12
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          "used": {
+            "ops": 84942089,
+            "tests": 500000
+          },
+          "wall": 11.744125199998962,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.28125,
+          "lane": "I",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "705e33a873132042bfc208386d3edf63413a13241bc519fdbe672bd0a9418e18",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              10,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                0,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                4
+              ],
+              [
+                2,
+                14
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                17,
+                15
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                12
+              ],
+              [
+                6,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 80451784,
+            "tests": 500000
+          },
+          "wall": 10.73993910002173,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 11.40625,
+          "lane": "I",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "6e0469e008da95caf9677a93cd37fd8899f4010f16876719070d2acebd087ff2",
+            "done": 500000,
+            "last_candidate": [
+              10,
+              9,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                3,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 78904084,
+            "tests": 500000
+          },
+          "wall": 11.916987400007201,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 11.53125,
+          "lane": "I",
+          "root": "b4",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "dd41243c4e0cfdc2ebf029dea38ae06f43402f1a71b55f2efe225db5b34371ca",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              9,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                13,
+                12
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                14
+              ]
+            ]
+          },
+          "used": {
+            "ops": 75586173,
+            "tests": 500000
+          },
+          "wall": 12.016170499991858,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.65625,
+          "lane": "I",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "d13077992838d1a12d6bf5bc679f9be68e0ffc7089391a0f243853dbf554c934",
+            "done": 500000,
+            "last_candidate": [
+              13,
+              13,
+              3
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                0,
+                16
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                17,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                7,
+                9
+              ]
+            ]
+          },
+          "used": {
+            "ops": 73541159,
+            "tests": 500000
+          },
+          "wall": 11.28297610001755,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 12.609375,
+          "lane": "I",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "4eeac49ea623a5541a78b780fe6aadecec2f0486593a2b8492d3e5e5c37f7001",
+            "done": 500000,
+            "last_candidate": [
+              14,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                15,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                17,
+                8
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                14
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                8,
+                13
+              ]
+            ]
+          },
+          "used": {
+            "ops": 97630688,
+            "tests": 500000
+          },
+          "wall": 13.158967099996516,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 11.203125,
+          "lane": "S",
+          "root": "b1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "c9428dd77d2ffbfafc7d624e1d6b61db454f0af132e17a2b80922b2c81985fa9",
+            "done": 500000,
+            "last_candidate": [
+              11,
+              11,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                13
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                17,
+                4
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          },
+          "used": {
+            "ops": 84289783,
+            "tests": 500000
+          },
+          "wall": 11.572814099985408,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 11.140625,
+          "lane": "S",
+          "root": "b2",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "1a3146de55e2f57b9a09bdeaf02c7f4b7672659af9ed25deee809bd326fc9d5a",
+            "done": 500000,
+            "last_candidate": [
+              13,
+              14,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                0,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                13
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                17,
+                9
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                6,
+                15
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          },
+          "used": {
+            "ops": 79839894,
+            "tests": 500000
+          },
+          "wall": 11.637420899991412,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 11.5,
+          "lane": "S",
+          "root": "b3",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "9bff1f9d78d76395463b5bf3e989884bbdd21c6db526e0316d3fcbd6d22d0db9",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              5,
+              3
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                3,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                13,
+                4
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                12
+              ]
+            ]
+          },
+          "used": {
+            "ops": 78728573,
+            "tests": 500000
+          },
+          "wall": 11.938527500024065,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.53125,
+          "lane": "S",
+          "root": "b4",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "d51a6c73c72121cb5cf408f872dda89bfa8d082f8f348126f8ccfa895b730844",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              15,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                16,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                17,
+                2
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                13,
+                9
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                13
+              ]
+            ]
+          },
+          "used": {
+            "ops": 75597910,
+            "tests": 500000
+          },
+          "wall": 11.065554699976929,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 10.4375,
+          "lane": "S",
+          "root": "p0",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "beaeb1b72dc0587581700c7d5a9123a8cdd14e62eb391680ee8c3f81f24bfa03",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              7,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                0,
+                16
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                17,
+                14
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                6,
+                15
+              ]
+            ]
+          },
+          "used": {
+            "ops": 72466704,
+            "tests": 500000
+          },
+          "wall": 10.795205599977635,
+          "why": "root-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 12.375,
+          "lane": "S",
+          "root": "p1",
+          "status": "INCOMPLETE",
+          "trace": {
+            "digest": "6c3305aaa754eb265c39ff91d02354ab1d83d0860d262c9c1d13f8ab33369891",
+            "done": 500000,
+            "last_candidate": [
+              12,
+              4,
+              2
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                15,
+                17
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                17,
+                13
+              ],
+              [
+                4,
+                14
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                6,
+                12
+              ]
+            ]
+          },
+          "used": {
+            "ops": 92360959,
+            "tests": 500000
+          },
+          "wall": 13.010517499991693,
+          "why": "lane-tests",
+          "within_time": true
+        },
+        {
+          "cpu": 1.984375,
+          "lane": "B3",
+          "root": "b1",
+          "status": "POSITIVE",
+          "trace": {
+            "digest": "2de8ac1277898970209480e61fdd9eaa74bb7c637e0bc40e76e0fe97a2616b74",
+            "done": 91930,
+            "last_candidate": [
+              17,
+              13,
+              0
+            ],
+            "pending": null,
+            "prefix": [
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                1,
+                16
+              ],
+              [
+                13,
+                2
+              ],
+              [
+                16,
+                15
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                17,
+                10
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                14
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                9,
+                4
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                13
+              ]
+            ]
+          },
+          "used": {
+            "ops": 11278439,
+            "tests": 91930
+          },
+          "wall": 2.065104200009955,
+          "why": null,
+          "within_time": true
+        }
+      ],
+      "scope": {
+        "B3": {
+          "reason": null,
+          "roots": {
+            "b1": "POSITIVE",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "b4": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "POSITIVE"
+        },
+        "I": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "b4": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "INCOMPLETE"
+        },
+        "O": {
+          "roots": {
+            "b1": "IMPLIED",
+            "b2": "UNVISITED",
+            "b3": "UNVISITED",
+            "b4": "UNVISITED",
+            "p0": "UNVISITED",
+            "p1": "UNVISITED",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "source": "B3",
+          "status": "IMPLIED"
+        },
+        "S": {
+          "reason": "lane-tests",
+          "roots": {
+            "b1": "INCOMPLETE",
+            "b2": "INCOMPLETE",
+            "b3": "INCOMPLETE",
+            "b4": "INCOMPLETE",
+            "p0": "INCOMPLETE",
+            "p1": "INCOMPLETE",
+            "p2": "UNVISITED",
+            "p3": "UNVISITED",
+            "p4": "UNVISITED"
+          },
+          "status": "INCOMPLETE"
+        }
+      },
+      "sealed": true,
+      "witnesses": [
+        {
+          "defects": {
+            "b2": [
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                -1
+              ]
+            ],
+            "b3": [
+              [
+                4,
+                -1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "b4": [
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                -1
+              ]
+            ],
+            "p0": [
+              [
+                6,
+                1
+              ],
+              [
+                9,
+                -1
+              ]
+            ],
+            "p1": [
+              [
+                7,
+                1
+              ],
+              [
+                10,
+                -1
+              ]
+            ],
+            "p2": [
+              [
+                6,
+                -1
+              ],
+              [
+                7,
+                -1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            "p3": [
+              [
+                6,
+                1
+              ],
+              [
+                8,
+                -1
+              ]
+            ],
+            "p4": [
+              [
+                2,
+                -1
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          },
+          "labels": {
+            "b1": 0,
+            "b2": 16,
+            "b3": 3,
+            "b4": 5,
+            "l:b1:0": 7,
+            "l:b2:0": 14,
+            "l:b3:0": 11,
+            "l:b4:0": 9,
+            "l:p0:0": 8,
+            "l:p1:0": 4,
+            "l:p2:0": 12,
+            "l:p3:0": 6,
+            "l:p4:0": 13,
+            "p0": 2,
+            "p1": 17,
+            "p2": 1,
+            "p3": 15,
+            "p4": 10
+          },
+          "lane": "B3",
+          "minimum_schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4"
+            ]
+          ],
+          "minimum_width": 3,
+          "nontrivial_batches": [
+            {
+              "nonzero": [
+                "p0",
+                "p1",
+                "p2"
+              ],
+              "parents": [
+                "b1",
+                "p1"
+              ],
+              "vertices": [
+                "p0",
+                "p1",
+                "p2"
+              ]
+            },
+            {
+              "nonzero": [
+                "b3",
+                "b4",
+                "p3"
+              ],
+              "parents": [
+                "p2",
+                "p3"
+              ],
+              "vertices": [
+                "b3",
+                "b4",
+                "p3"
+              ]
+            },
+            {
+              "nonzero": [
+                "b2",
+                "p4"
+              ],
+              "parents": [
+                "p1",
+                "p3"
+              ],
+              "vertices": [
+                "b2",
+                "p4"
+              ]
+            }
+          ],
+          "root": "b1",
+          "schedule": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4"
+            ]
+          ],
+          "zero_cuts": [
+            [
+              "b1"
+            ],
+            [
+              "b1",
+              "p0",
+              "p1",
+              "p2"
+            ],
+            [
+              "b1",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3"
+            ],
+            [
+              "b1",
+              "b2",
+              "b3",
+              "b4",
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4"
+            ]
+          ]
+        }
+      ],
+      "worker": {
+        "active_process_limit": 1,
+        "cpu": 137.46875,
+        "memory_limit": 1073741824,
+        "peak_commit": 17866752,
+        "read": 12152598,
+        "wall": 143.55076799998642,
+        "write": 660086
+      }
+    }
+  },
+  "reserve": {
+    "R1": "CLOSED_UNUSED",
+    "R2": "CLOSED_UNUSED",
+    "R3": "CLOSED_UNUSED"
+  },
+  "scope": "Retained render only. All initial numerical outcomes PROVISIONAL.",
+  "searched_root_dispositions": {
+    "EXHAUSTED": 8,
+    "INCOMPLETE": 46,
+    "POSITIVE": 10
+  },
+  "support_before_output": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.171875,
+      "memory_limit": 1073741824,
+      "peak_commit": 13451264,
+      "read": 1160144,
+      "wall": 173290.9640677,
+      "write": 0
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.140625,
+      "memory_limit": 1073741824,
+      "peak_commit": 9801728,
+      "read": 860513,
+      "wall": 173290.9348935,
+      "write": 0
+    }
+  },
+  "trial_totals": {
+    "booked_watchdog_bytes": 9416704,
+    "conservative_worker_cpu": 508.421875,
+    "conservative_worker_read": 79064630,
+    "conservative_worker_wall": 535.3991037999804,
+    "conservative_worker_write": 9101109,
+    "controller_read": 1989239,
+    "controller_write": 0,
+    "ops": 3020959438,
+    "roots": 64,
+    "sealed_raw_bytes": 52500,
+    "tests": 26610841,
+    "worker_cpu": 502.421875,
+    "worker_read": 72724578,
+    "worker_wall": 529.3991037999804,
+    "worker_write": 2809653
+  }
+}
