@@ -8525,4 +8525,6 @@ Independent symbolic reviews pass the two-coordinate ordinary positivity reducti
 
 ## D381 quota-first arithmetic tracks and inverse geometry
 
+**Director ACCEPTED** at the [separately published symbolic scope](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/D381_ACCEPTANCE.md). All D381 numerical classifications remain PROVISIONAL.
+
 Separate mathematical review verifies the actual quota-flow criterion for prescribed rank pairings, exact signed hole-cell compression and effective fixed-schema Presburger inverse reconstruction. D360 gives bounded-track path-core supply on its existing accepted domain. Six admitted Discovery originals retained eight checked track witnesses and five matched unrestricted witnesses at jointly track-negative frames. All computational evidence is PROVISIONAL. [Primary proofs](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/PROOFS.md) · [Exact mechanisms](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/SYNTHESIS.md) · [Independent audit](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/AUDIT_REVIEW.md)
