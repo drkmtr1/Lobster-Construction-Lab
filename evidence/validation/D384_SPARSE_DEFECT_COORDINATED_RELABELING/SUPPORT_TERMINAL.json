@@ -1,0 +1,109 @@
+{
+  "task": "D384",
+  "scope": "Administrative and fixed compact arithmetic only",
+  "acceptance": "D383_READBACK.json",
+  "predecessor_release_gate": "D383_CUSTODY.json::release_gate_exact",
+  "ledger_integration": {
+    "logical_input": 2034001,
+    "start": {
+      "read": 866059,
+      "write": 0,
+      "cpu": 0.203125,
+      "wall": 190459.5642621,
+      "peak_commit": 9371648,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 2900060,
+      "write": 2040739,
+      "cpu": 0.21875,
+      "wall": 190459.6066828,
+      "peak_commit": 16977920,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "authority": "STOP for independent Director C01/S04 review of D384."
+  },
+  "navigation_and_validation": {
+    "bound_compact_rows": 6,
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 129.171875,
+      "memory_limit": 1073741824,
+      "peak_commit": 50298880,
+      "read": 40516771,
+      "wall": 190609.616133,
+      "write": 2268621
+    },
+    "logical_input": 37922719,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 785744,
+        "sha256": "ae961442d13d91bf5cd3203bb148b2336de3e703f5d48eff57480bf27133f5bc"
+      },
+      "research/INDEX.json": {
+        "bytes": 1482877,
+        "sha256": "fb9b6da5f3a3b33607e7c3c87257ddfb6ba1743ee22d9709f5fc8d5ec1fa47be"
+      }
+    },
+    "reviewed_proofs": {
+      "PROOFS.md": "1d123d33f2d93d9d0e76a180ef5f6c81b28b9550acfe0e6cd1e745e315fac75a",
+      "REPAIR.md": "43c63eb3220106879c433b33d3ce5ad8d4a1c194a5e8dabcd32d16437e5453ea",
+      "SEED.md": "6dc8159e16eddfdf0b178d0bf4d4cb007bb7f833970cea73397936797de33cdc",
+      "SYNTHESIS.md": "d0ccf334d1084b5374cf656710e052f6ce18a0f345f294568c4974d5c6a092db"
+    },
+    "science": 0,
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.234375,
+      "memory_limit": 1073741824,
+      "peak_commit": 10645504,
+      "read": 1221716,
+      "wall": 190479.4194616,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "protected_ref_readback": [
+    "34bef6e672239497f6c4ae6a072948b75f3d03f3",
+    "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "documentary_reviews": [
+    {
+      "reviewer": "/root/d375_ready",
+      "stage": "initial exact proof review",
+      "logical_bytes": 26087,
+      "native_read_bytes": 916464,
+      "console_write_bytes": 26465,
+      "cpu_s": 0.203125,
+      "sample_wall_s": 0.0525932,
+      "peak_commit": 9912320
+    },
+    {
+      "reviewer": "/root/d375_ready",
+      "stage": "final affected exact review",
+      "logical_bytes": 26204,
+      "native_read_bytes": 897353,
+      "native_writes_before_output": 0,
+      "cpu_s": 0.15625,
+      "sample_wall_s": 0.0661974,
+      "peak_commit": 9920512
+    },
+    {
+      "reviewer": "/root/d375_audit",
+      "stage": "initial staged custody",
+      "native_read_bytes": 179617,
+      "stdout_write_bytes": 165589,
+      "cpu_increment_at_sample_resolution": 0,
+      "sample_wall_s": 0.133754,
+      "tool_wall_s": 0.867,
+      "peak_commit": 10252288
+    }
+  ],
+  "observability": "Reads and process samples are attributed to their actual jobs; connector and transport totals and manual time are unavailable. Terminal publication is independently verified after the containing commit.",
+  "science": 0
+}

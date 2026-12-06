@@ -8628,3 +8628,53 @@ D383 independently reviewed the exact additive spectrum at every actual ancestor
   "supersedes": []
 }
 ```
+
+## D384 universal sparse-defect initialization and coordinated relabeling
+
+Independently reviewed symbolic Development supplies every actual finite lobster with original labels [0,m] and at most b missing differences, sharp for the prescribed seed, and provides exact core-aware one-section repairs, a two-section splice and global nested-reflection choices at their stated guards. D384 is pending independent Director C01/S04. No scientific execution or evidence promotion. [Seed](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SEED.md) · [Repair](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/REPAIR.md) · [Synthesis](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D384-SPARSE-DEFECT-RELABELING",
+  "title": "Original-alphabet sparse-defect initialization and coordinated relabeling",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D384"
+  ],
+  "aliases": [
+    "off-spine defect bound",
+    "exact unit continuation capacity",
+    "two-section relabel splice",
+    "nested reflection selection",
+    "core-edge repetition"
+  ],
+  "mechanism": "Assign actual descendant intervals independently, keep exact signed spectral-defect counts, and repair compatible original or option-graph domains.",
+  "input": "Given actual finite lobster, actual witnessing core spine and physical quotas; declared guard for specific repair.",
+  "topology": "Universal finite actual lobster initialization and exact scoped one-/two-section or reflection-selector repairs.",
+  "domain": "Independently reviewed symbolic Development pending Director C01/S04; no D384 science.",
+  "ports": "Actual physical spine/branch hosts and pendants, original named boundary edges and relative intervals.",
+  "resources": "Exact original alphabet [0,m], literal difference multiplicities and actual continuation/reservoir label sets.",
+  "output": "Sharp seed bound δ≤b and exact independent scoped corrections, including core-coordinate changes.",
+  "exclusion": "No universal correction, new parity result or strict coverage expansion. Exact limitations of the initial scheme and optional reflection menus.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SEED.md",
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/PROOFS.md",
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/REPAIR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D384 universal sparse-defect initialization and coordinated relabeling",
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/MATH_REVIEW.md",
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/DECISION.md",
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SYNTHESIS.md",
+    "evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/CUSTODY_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

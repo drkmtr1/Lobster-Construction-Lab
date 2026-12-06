@@ -2339,3 +2339,7 @@ Director ACCEPTED D381 at the separately published symbolic scope; D381 Discover
 ## Separate D382 acceptance and D383 terminal comparison
 
 Director ACCEPTED D382 at exact symbolic scope. C02 KEEP r11/v43; RETAIN A4 on original R₀. D383 reached its independently reviewed symbolic and admitted bounded Discovery boundary with all numerical results PROVISIONAL. D381–D383 reaches the full three-task reassessment boundary. STOP for independent Director C01 and full S04. [Separate acceptance](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/D382_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/DECISION.md) · [Terminal record](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/CLOSEOUT.md)
+
+## Separate D383 acceptance and D384 symbolic terminal selection
+
+Director ACCEPTED D383 at exact symbolic scope. Full D381–D383 S04 retained A4 on original R₀ and pivoted to original-alphabet spectral repair. C02 KEEP r11/v43. D384 is related investigation one in the new interval and reached reviewed symbolic exit, with a universal start, exact scoped corrections and no scientific execution. Await Director C01/S04. [Separate acceptance](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/D383_ACCEPTANCE.md) · [Single decision](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/DECISION.md) · [Terminal handoff](../handoffs/CODEX-20261206-d384-sparse-defect-coordinated-relabeling.md)

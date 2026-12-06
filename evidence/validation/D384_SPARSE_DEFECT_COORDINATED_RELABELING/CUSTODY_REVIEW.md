@@ -1,0 +1,7 @@
+# D384 separate intake and compact-evidence custody review
+
+Separate read-only reviewer `/root/d375_audit` independently checked the actual live D383 terminal and D383 separate acceptance parentage, all 51 previous manifested Git blobs and byte lengths totaling 788,889 bytes, all six prior release-gate file hashes, baseline object and peel, read-only upstream pointers and unchanged original-target checker. Neither D383's already sealed allocations nor its PROVISIONAL classifications are altered. [Earlier acceptance and scope](D383_ACCEPTANCE.md) · [Exact release identity](D383_CUSTODY.json)
+
+The reviewer independently matched the six selected compact RESULTS and AUDIT rows against their frozen physical graphs and actual named labels, recalculating 78 literal original differences and the selected defect and schedule records. Separate algebra verified the exact integer kernel descriptions for E and F, the cross-section groups, and C's actual old-to-new label and weight cycles. The compact record source anchors bind the complete named maps. The reviewer did not open a historical archive or repeat any candidate evaluation. [Compact records](RETAINED_BINDINGS.json) · [Synthesis](SYNTHESIS.md)
+
+The D384 handoff preserves the original D358 residual, the full D381–D383 S04 disposition, the first-related-task cadence, zero scientific authority and the independent Director STOP. The sole integrator owns shared writes and publication. Review evidence is separate from both mathematical challenge and Director scientific disposition.

@@ -2128,3 +2128,7 @@ The ordered prefix-pivot rule fails at every root if any zero-direct host has co
 ## D383 fixed-word activation width and search limits
 
 A signed-doubling construction has unbounded minimum batch width on its specified fixed graceful words. C399 and F6081 each require width five at both normalized roots of their retained words. Neither obstruction rules out another labeling or global relabeling between stages. The bounded I, S and B3 menus retain their exact per-root exhaustion, caps and unvisited scopes; finite nonfindings remain PROVISIONAL. [Proofs](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/PROOFS.md) · [Results](../evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/RESULTS.json)
+
+## D384 first seed obstruction and precise repair limits
+
+The first nonzero section of the fixed independent seed cannot cancel through later untouched sections, and continuation-only reflections still cannot repair a defective seed. Some actual core edges have repeated differences at the seed, which a fixed-core pendant-only repair cannot change. The exact unit-remainder one-branch thresholds and generated reflection/section menus exclude only their stated operands. They do not exclude other labelings or ordinary gracefulness. [First defect](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SEED.md) · [Exact guard and stated complement](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/REPAIR.md)

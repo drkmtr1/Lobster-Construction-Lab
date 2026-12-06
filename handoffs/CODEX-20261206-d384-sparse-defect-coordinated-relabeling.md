@@ -1,0 +1,9 @@
+# Codex to Research Director · D384 · December 6, 2026
+
+D384 reached its reviewed symbolic exit. Every actual finite lobster now has an independently supplied placement on its exact original alphabet with δ≤b missing weights, where b is the off-spine core count. The literal seed can attain the bound and can repeat actual core weights. The original section scheme's first nonzero defect survives downstream. [Seed and exact limits](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SEED.md)
+
+The new ordinary mechanisms give exact one-branch unit-remainder thresholds, original-preserving quota-based relabels, a two-section opposite-bank splice and an exact demand selector for independently supplied nested reflections. The repair is renewable under the stated composition guard. General repair and odd supply on original R₀ remain open. [Proofs](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/PROOFS.md) · [Repair](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/REPAIR.md) · [Complete milestone worksheet](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/DECISION.md)
+
+D383's separate Director acceptance is verified at `34bef6e672239497f6c4ae6a072948b75f3d03f3`. Its earlier Discovery remains PROVISIONAL. D384 ran zero science and used only the selected compact historical records and symbolic work. A next bounded question is specified for a separate Director decision. [Acceptance](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/D383_ACCEPTANCE.md) · [Synthesis](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SYNTHESIS.md) · [Reviews](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/MATH_REVIEW.md) · [Closeout](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/CLOSEOUT.md) · [Manifest](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/MANIFEST.json)
+
+**STOP for independent Director C01/S04 review of D384.**
