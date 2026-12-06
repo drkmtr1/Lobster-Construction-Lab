@@ -7982,7 +7982,7 @@ The source-bound D368 one-gap and capacity-DP rules exactly test scalar totals. 
 
 ## D369 gap parity and named balanced-fiber connectivity
 
-For all-even actual nonleaf degrees at s≡1,2 mod 4 every one-gap placement has wrong total parity. An adjacent-unit choice repairs parity on any supplied scaffold and gives exact total under proved hypotheses. A fixed named one-gap balanced fiber is connected by actual paired adjacent swaps and within-side permutations. The canonical subset can exclude every graceful pool even at a positive odd coefficient. These are reviewed symbolic results pending separate Director disposition. All D368 numerical observations retain their provisional scope. [Proofs](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md) [Independent supply and separations](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md) [Closeout](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/CLOSEOUT.md)
+For all-even actual nonleaf degrees at s≡1,2 mod 4 every one-gap placement has wrong total parity. An adjacent-unit choice repairs parity on any supplied scaffold and gives exact total under proved hypotheses. A fixed named one-gap balanced fiber is connected by actual paired adjacent swaps and within-side permutations. The canonical subset can exclude every graceful pool even at a positive odd coefficient. These are Director-accepted exact symbolic results. [Separate acceptance](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/D369_ACCEPTANCE.md). All D368 numerical observations retain their provisional scope. [Proofs](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md) [Independent supply and separations](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md) [Closeout](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -7990,7 +7990,7 @@ For all-even actual nonleaf degrees at s≡1,2 mod 4 every one-gap placement has
   "id": "K-D369-GAP-PARITY-FIBER-CONNECTIVITY",
   "title": "Gap parity, adjacent-unit selection and named balanced-fiber connectivity",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D369"
   ],
