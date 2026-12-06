@@ -2129,3 +2129,7 @@ A4.2/A4.3 require independent admissible geometry and physical quota receipts th
 ## D384 independent correction on the original residual
 
 A4.2/A4.3 still require independent compatible geometry and actual quotas with exact spectrum and appropriate oddness throughout original R₀, or a complete ordinary bypass. Universal original-label initialization is supplied. The unresolved theorem must select corrective coordinates and a compatible physical return across sparse asymmetric junctions, multiple branch shapes or a broader exact route. Preserve A1–A6, exact D309/D335, D357, D360, MT-07 and MT-12/13. [Decision](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/DECISION.md) · [Remaining discriminator](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SYNTHESIS.md#a-future-bounded-discriminator-only)
+
+## D385 independent positive frontier reachability
+
+A4.2/A4.3 still require independent admissibility and physical quota/spectrum supply throughout original D358 R₀. For the frontier bypass, prove a topology-derived choice of compatible boundary and section receipts and a closed return/discharge rule for both palettes, or justify an alternative exact architecture. Finite state count and an exact allocation consumer do not discharge positive reachability. Keep D309/D335, D357, D360 and MT-07/12/13. [Worksheet](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/DECISION.md) · [Unresolved implication](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SYNTHESIS.md#remaining-proof-duty-and-next-discriminator)

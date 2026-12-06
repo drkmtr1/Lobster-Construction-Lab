@@ -1,0 +1,5 @@
+# D385 verified intake
+
+Local clean main, origin/main and direct live GitHub agreed at `cabbbe23dfb54eda30983e5c30808209c0c76fd0`. The worktree was canonical and singular with no competitor found. D384's separate Director acceptance was independently read back live before symbolic Development at `4542febd6048dede76a29bd9cd1e1d1922683466`. All 18 historical artifact identities and lengths, six compact historical labels and review scope, annotated tag object/peel, unchanged checker and upstream read-only pins were reconciled. [Separate acceptance](D384_ACCEPTANCE.md) · [Readback](D384_READBACK.json) · [Custody](D384_CUSTODY.json) · [Intake sources](INTAKE_SOURCES.json)
+
+Operative baseline r11, Director v43, AGENTS r9, selection r11 with symbolic bypass clarification, execution r9, context r8, packet template r11 and local continuity apply. RETAIN A4 on original D358 R₀. D385 is related investigation two after full D381–D383 S04. One integrator retains all repository writes. One bounded science tranche is gated strictly by actual executed D.1. [Exact packet](ISSUED_INPUT.txt)

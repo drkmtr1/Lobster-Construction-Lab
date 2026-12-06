@@ -8680,3 +8680,53 @@ Independently reviewed symbolic Development supplies every actual finite lobster
   "supersedes": []
 }
 ```
+
+## D385 exact frontier-state composition and one-hole continuation
+
+**Status:** independently reviewed symbolic Development pending Director C01/S04, with one fully executed PROVISIONAL Discovery.
+
+D385 derives exact topological frontier composition and named two-palette reconstruction, with independent guarded hole creation, propagation and discharge. Eight originals sealed and all 16 directional witnesses passed independent retained-only audit. Four directions first succeeded in H2 after both U lanes exhausted. A4 remains open on original D358 R₀. [Proofs](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/PROOFS.md) · [Exact selector domains](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SELECTOR.md) · [Synthesis](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SYNTHESIS.md) · [Independent audit](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/AUDIT_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D385-EXACT-FRONTIER-ONE-HOLE",
+  "title": "Exact directed frontier composition and guarded one-hole continuation",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D385"
+  ],
+  "aliases": [
+    "U/H frontier",
+    "one-hole bridge",
+    "named frontier dynamic programming",
+    "paired palette ownership"
+  ],
+  "mechanism": "Partition both exact resources at actual spine windows, compose normalized suffix obligations, and reconstruct literal physical receipts and hole ownership.",
+  "input": "Given named original lobster, actual witnessing direction and exact incoming/outgoing palettes.",
+  "topology": "Actual spine with named core branches and pendants; independent selectors require their respective guards.",
+  "domain": "Reviewed symbolic theorem pending Director acceptance; one audited bounded Discovery with numerical results PROVISIONAL.",
+  "ports": "Actual directed frontier, physical hosts and true boundary edge.",
+  "resources": "Separate exact label and difference palettes and one-hole inheritance, with fixed higher slack symbolic only.",
+  "output": "Exact composability, named reconstruction, independent guarded launch, propagation and discharge.",
+  "exclusion": "No universal reachability, independent numerical exhaustion or new accepted coverage.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/PROOFS.md",
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D385 exact frontier-state composition and one-hole continuation",
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/MATH_REVIEW.md",
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/DECISION.md",
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SYNTHESIS.md",
+    "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

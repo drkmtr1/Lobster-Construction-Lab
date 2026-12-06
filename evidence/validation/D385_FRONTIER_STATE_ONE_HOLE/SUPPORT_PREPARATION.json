@@ -1,0 +1,118 @@
+{
+  "acceptance": {
+    "head": "4542febd6048dede76a29bd9cd1e1d1922683466",
+    "parent": "cabbbe23dfb54eda30983e5c30808209c0c76fd0",
+    "blobs": {
+      "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_ACCEPTANCE.md": "11d243c98148cbaf39b53e8e5d5afe2730160733",
+      "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_CUSTODY.json": "c479910a8a6fd2a36213d81ca39cc814b0fbce6c"
+    },
+    "git_parent": {
+      "cpu": 0.046875,
+      "wall": 5.0524039000156336,
+      "read": 185943,
+      "write": 0
+    },
+    "remote": [
+      {
+        "path": "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_ACCEPTANCE.md",
+        "blob": "11d243c98148cbaf39b53e8e5d5afe2730160733",
+        "bytes": 1604
+      },
+      {
+        "path": "evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_CUSTODY.json",
+        "blob": "c479910a8a6fd2a36213d81ca39cc814b0fbce6c",
+        "bytes": 3975
+      }
+    ],
+    "navigation": {
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 12,
+        "memory_limit": 1073741824,
+        "peak_commit": 36683776,
+        "read": 20018704,
+        "wall": 191623.3492358,
+        "write": 2268613
+      },
+      "logical_input": 18811659,
+      "outputs": {
+        "research/CAPABILITY_CATALOG.json": {
+          "bytes": 785718,
+          "sha256": "7e4fffc60291eb33f83738c016a2c4b4dd4ea1fe5c6a990d050331342e57f0df"
+        },
+        "research/INDEX.json": {
+          "bytes": 1482895,
+          "sha256": "5ac5f002e5cd53323cfedcb61ccbac526029e0282ed3bcd07942ae916b9b0524"
+        }
+      },
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.078125,
+        "memory_limit": 1073741824,
+        "peak_commit": 10342400,
+        "read": 1207045,
+        "wall": 191611.4021623,
+        "write": 0
+      },
+      "status": "validated"
+    },
+    "authority": "D385 symbolic Development; one bounded tranche gated"
+  },
+  "qualification_processes": [
+    {
+      "mode": "controls",
+      "chunk_id": "90b232",
+      "wall_time_seconds": 2.0601963,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "mode": "stop-fixture",
+      "chunk_id": "3992a3",
+      "wall_time_seconds": 2.6681875,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "mode": "freeze",
+      "chunk_id": "c9d499",
+      "wall_time_seconds": 1.8703948000000001,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "mode": "science",
+      "chunk_id": "2b78c7",
+      "wall_time_seconds": 1.4412956000000001,
+      "exit_code": 1,
+      "original_token_count": 169,
+      "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D385_FRONTIER_STATE_ONE_HOLE\\worker385.py\", line 480, in <module>\r\n    main(sys.argv[1:])\r\n    ~~~~^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D385_FRONTIER_STATE_ONE_HOLE\\worker385.py\", line 467, in main\r\n    gate(freeze,release)\r\n    ~~~~^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D385_FRONTIER_STATE_ONE_HOLE\\worker385.py\", line 101, in gate\r\n    raise ValueError(\"no fresh independently reviewed release\")\r\nValueError: no fresh independently reviewed release\r\n"
+    }
+  ],
+  "original_roster": {
+    "read": 1592538,
+    "write": 10510,
+    "cpu": 0.125,
+    "wall": 192379.927379,
+    "peak_commit": 15863808,
+    "memory_limit": 1073741824,
+    "active_process_limit": 1
+  },
+  "release": {
+    "freeze": "42344ac2dad2f2a86eb5b49ca3936fd89f86feff4087c831d67fa71c2f9477ee",
+    "release": "0ee2e5e083c3f476f394ab2cad0bd70029eec266a62d2537f88eb4c7c29efa53",
+    "live_acceptance": "4542febd6048dede76a29bd9cd1e1d1922683466",
+    "gate_files": {
+      "SOURCE_FREEZE.json": "42344ac2dad2f2a86eb5b49ca3936fd89f86feff4087c831d67fa71c2f9477ee",
+      "CONTROL_RECEIPT.json": "b23b723987bd78b0e58829ed8fbcd7b224c8ec0824143f638e5803f4f23f48fa",
+      "STOP_RECEIPT.json": "6105e9081d68a9c156e05530e75e9a9793968ab625c0e77743292f3bf4cde920",
+      "ADMISSION.md": "f73f2212d078661bb23967799f252b4c6e0aaab97dc4ad852c22eac78be8cbde",
+      "MATH_REVIEW.md": "a70be45a24b707db90bff3f9c6865a0572fa3f2f342393087bf1316efdcc5a97",
+      "IMPLEMENTATION_REVIEW.md": "3aa0e36f6aa86f245b07df86a2c3230e1f103efccdd57fe2f1d18cf17137c1d4"
+    }
+  },
+  "scope": "Support only. Command wall and Git orchestration parent samples differ from per-process scientific measurements. No independent Git child or HTTP transport totals."
+}

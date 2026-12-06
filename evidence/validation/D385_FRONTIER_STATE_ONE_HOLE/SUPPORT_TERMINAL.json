@@ -1,0 +1,123 @@
+{
+  "meaning": "Actual support measurements. Start/end native values are cumulative for their own process. The Git publication and remote readback are reported separately after this immutable manifest is staged.",
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 72.296875,
+      "memory_limit": 1073741824,
+      "peak_commit": 49676288,
+      "read": 40307403,
+      "wall": 193300.5104455,
+      "write": 2275005
+    },
+    "logical_input": 37727900,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 789997,
+        "sha256": "6d3e03ae9366c58a5364b215eddaba3688b691bfebfad909be97e13887117ccb"
+      },
+      "research/INDEX.json": {
+        "bytes": 1485008,
+        "sha256": "bb00df241ac95245bd41d1d6ea92e0ff0d806e13e0297c5ec78d5a120b807077"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.28125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10407936,
+      "read": 1207167,
+      "wall": 193227.960872,
+      "write": 0
+    },
+    "status": "validated",
+    "controls": [
+      "research-index --check",
+      "research-catalog --check"
+    ]
+  },
+  "ledger": {
+    "before": {
+      "read": 866578,
+      "write": 0,
+      "cpu": 0.1875,
+      "wall": 193221.0214811,
+      "peak_commit": 9474048,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 2916777,
+      "write": 2056647,
+      "cpu": 0.21875,
+      "wall": 193221.0877411,
+      "peak_commit": 15863808,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "status": "updated"
+  },
+  "retained_reduction": {
+    "logical_input": 111165,
+    "before": {
+      "read": 867926,
+      "write": 0,
+      "cpu": 0.203125,
+      "wall": 192961.6029658,
+      "peak_commit": 10117120,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 979091,
+      "write": 55898,
+      "cpu": 0.203125,
+      "wall": 192961.6083828,
+      "peak_commit": 10403840,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "archive": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "logical_raw_bytes": 123489,
+    "start": {
+      "read": 1014725,
+      "write": 0,
+      "cpu": 0.21875,
+      "wall": 192794.5796481,
+      "peak_commit": 10125312,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1211699,
+      "write": 32993,
+      "cpu": 0.328125,
+      "wall": 192794.8144828,
+      "peak_commit": 10588160,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "retained_independent_audit": {
+    "logical_read_delta": 489915,
+    "logical_write_delta": 111165,
+    "process_wall_seconds": 0.48087,
+    "native_cpu_delta_seconds": 0.015625,
+    "native_sample_wall_delta_seconds": 0.035397,
+    "peak_commit_bytes": 14041088,
+    "process_cap_bytes": 1073741824,
+    "scope": "Eight sealed raw receipts and original checker, no scientific replay"
+  },
+  "limits": "All terminal documentary paths serial, no science release or replay. Review reasoning and unexposed child and transport totals were left unmeasured."
+}

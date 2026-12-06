@@ -1,0 +1,2342 @@
+{
+  "basis": {
+    "path": "audit/AUDIT.json",
+    "sha256": "a6b1beb8ba00ea35ce4b1ffc5382428156fdf84a731a3bd1a52dfa1fc057fa9f"
+  },
+  "cases": {
+    "A": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 24,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "reverse/H2": {
+          "finish_counts": {
+            "embeddings": 934,
+            "local_dead": 4,
+            "local_feasible": 7,
+            "memo_hits": 1,
+            "states": 6
+          },
+          "holes": [
+            {
+              "frontier": 1,
+              "label": 7,
+              "label_owner": "l:p3:0",
+              "weight": 7,
+              "weight_owner": [
+                "l:p3:0",
+                "p3"
+              ]
+            }
+          ],
+          "nonrenewable_H_examples": [
+            {
+              "arrival_ordinal": 55,
+              "hole_owners": {
+                "label": 5,
+                "label_owner": "b1",
+                "weight": 2,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:1"
+                ]
+              },
+              "suffix_ordinal": 58,
+              "transition": {
+                "c": 5,
+                "epsilon": -1,
+                "i": 2,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  2
+                ],
+                "outgoing_D": [
+                  1
+                ],
+                "outgoing_L": [
+                  0,
+                  2
+                ],
+                "quota": {
+                  "b1": 2,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 4,
+                  "l:b1:0": 1,
+                  "l:b1:1": 2,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:1"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 61,
+              "hole_owners": {
+                "label": 5,
+                "label_owner": "b1",
+                "weight": 2,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 62,
+              "transition": {
+                "c": 1,
+                "epsilon": 1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  2
+                ],
+                "outgoing_D": [
+                  1
+                ],
+                "outgoing_L": [
+                  0,
+                  2
+                ],
+                "quota": {
+                  "b1": 2,
+                  "p1": 0,
+                  "p2": 0
+                },
+                "settled": {
+                  "b1": 2,
+                  "l:b1:0": 4,
+                  "l:b1:1": 5,
+                  "p1": 6,
+                  "p2": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p2",
+                    "p1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:1"
+                  ]
+                ]
+              }
+            }
+          ],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            2,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 36,
+            "local_dead": 2,
+            "local_feasible": 2,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "reverse/U2": {
+          "finish_counts": {
+            "embeddings": 50,
+            "local_dead": 3,
+            "local_feasible": 3,
+            "memo_hits": 1,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        }
+      },
+      "baseline_positives": [
+        {
+          "direction": "forward",
+          "kind": "composition",
+          "label_sha256": "a449c2913198eb6cff30b2aaabd1b270006f4c19f2b152fb1f4a3b6988609c3e",
+          "original_edges": 8
+        },
+        {
+          "direction": "forward",
+          "kind": "reflection",
+          "label_sha256": "a449c2913198eb6cff30b2aaabd1b270006f4c19f2b152fb1f4a3b6988609c3e",
+          "original_edges": 8
+        }
+      ],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "A",
+        "controller_io": {
+          "read": 19501,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 4096
+        },
+        "seal": "880eb4e5d6f991e9b2c2318a2bebc80ef4b05788cc788392a2b01b78d8aea3ba"
+      },
+      "charges": {
+        "attempts": 4,
+        "events": 2258,
+        "ops": 189558
+      },
+      "controller_io": {
+        "read": 19501,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        },
+        "reverse": {
+          "H2": "POSITIVE",
+          "U1": "EXHAUSTED",
+          "U2": "EXHAUSTED"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.578125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16506880,
+        "read": 11787273,
+        "wall": 0.5864224999968428,
+        "write": 18906
+      },
+      "original": "75819f6a7babd8a95aed6575a5cdd91c78633e933f35ba5c9eef1ad949a0454c",
+      "raw_bytes": 16349,
+      "seed_summary": {
+        "forward": {
+          "delta": 0,
+          "repeated_core": []
+        },
+        "reverse": {
+          "delta": 1,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.578125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16506880,
+        "read": 12851442,
+        "wall": 1.5864224999968428,
+        "write": 1067482
+      }
+    },
+    "B": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 22,
+            "local_dead": 1,
+            "local_feasible": 1,
+            "memo_hits": 0,
+            "states": 2
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "forward/U2": {
+          "finish_counts": {
+            "embeddings": 24,
+            "local_dead": 0,
+            "local_feasible": 3,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            2,
+            1
+          ]
+        },
+        "reverse/H2": {
+          "finish_counts": {
+            "embeddings": 999,
+            "local_dead": 8,
+            "local_feasible": 11,
+            "memo_hits": 3,
+            "states": 8
+          },
+          "holes": [
+            {
+              "frontier": 1,
+              "label": 7,
+              "label_owner": "l:p3:0",
+              "weight": 7,
+              "weight_owner": [
+                "l:p3:0",
+                "p3"
+              ]
+            }
+          ],
+          "nonrenewable_H_examples": [
+            {
+              "arrival_ordinal": 58,
+              "hole_owners": {
+                "label": 4,
+                "label_owner": "l:b1:0",
+                "weight": 2,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 61,
+              "transition": {
+                "c": 4,
+                "epsilon": -1,
+                "i": 2,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  2
+                ],
+                "outgoing_D": [
+                  1,
+                  3
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 5,
+                  "l:b1:0": 3,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 62,
+              "hole_owners": {
+                "label": 5,
+                "label_owner": "b1",
+                "weight": 3,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 65,
+              "transition": {
+                "c": 5,
+                "epsilon": -1,
+                "i": 2,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  3
+                ],
+                "outgoing_D": [
+                  1,
+                  2
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 4,
+                  "l:b1:0": 1,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 66,
+              "hole_owners": {
+                "label": 3,
+                "label_owner": "l:b1:0",
+                "weight": 3,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 69,
+              "transition": {
+                "c": 4,
+                "epsilon": -1,
+                "i": 2,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "j": 3,
+                "out": [
+                  2,
+                  3
+                ],
+                "outgoing_D": [
+                  1,
+                  2
+                ],
+                "outgoing_L": [
+                  0,
+                  1,
+                  3
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 5,
+                  "l:b1:0": 2,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 72,
+              "hole_owners": {
+                "label": 4,
+                "label_owner": "l:b1:0",
+                "weight": 2,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 73,
+              "transition": {
+                "c": 2,
+                "epsilon": 1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  2
+                ],
+                "outgoing_D": [
+                  1,
+                  3
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0,
+                  "p2": 0
+                },
+                "settled": {
+                  "b1": 1,
+                  "l:b1:0": 3,
+                  "p1": 6,
+                  "p2": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p2",
+                    "p1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 74,
+              "hole_owners": {
+                "label": 5,
+                "label_owner": "b1",
+                "weight": 3,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 75,
+              "transition": {
+                "c": 1,
+                "epsilon": 1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  3
+                ],
+                "outgoing_D": [
+                  1,
+                  2
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0,
+                  "p2": 0
+                },
+                "settled": {
+                  "b1": 2,
+                  "l:b1:0": 5,
+                  "p1": 6,
+                  "p2": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p2",
+                    "p1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 76,
+              "hole_owners": {
+                "label": 3,
+                "label_owner": "l:b1:0",
+                "weight": 3,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 77,
+              "transition": {
+                "c": 2,
+                "epsilon": 1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "j": 3,
+                "out": [
+                  2,
+                  3
+                ],
+                "outgoing_D": [
+                  1,
+                  2
+                ],
+                "outgoing_L": [
+                  0,
+                  1,
+                  3
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0,
+                  "p2": 0
+                },
+                "settled": {
+                  "b1": 1,
+                  "l:b1:0": 4,
+                  "p1": 6,
+                  "p2": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p2",
+                    "p1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            }
+          ],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            2,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 36,
+            "local_dead": 2,
+            "local_feasible": 2,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "reverse/U2": {
+          "finish_counts": {
+            "embeddings": 50,
+            "local_dead": 3,
+            "local_feasible": 3,
+            "memo_hits": 1,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        }
+      },
+      "baseline_positives": [],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "B",
+        "controller_io": {
+          "read": 22384,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2048
+        },
+        "seal": "434fd4b1e9b491b0ba84167c1f93248d9b9a3d2704cfa7bfadf6656c750e4934"
+      },
+      "charges": {
+        "attempts": 5,
+        "events": 2045,
+        "ops": 198286
+      },
+      "controller_io": {
+        "read": 22384,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "EXHAUSTED",
+          "U2": "POSITIVE"
+        },
+        "reverse": {
+          "H2": "POSITIVE",
+          "U1": "EXHAUSTED",
+          "U2": "EXHAUSTED"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.5625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16527360,
+        "read": 11790400,
+        "wall": 0.5566267000103835,
+        "write": 22356
+      },
+      "original": "57c53da5a2eb89bd453c46593b93bf7c0e48d16d3b8e06427c5e0950abac8129",
+      "raw_bytes": 19100,
+      "seed_summary": {
+        "forward": {
+          "delta": 1,
+          "repeated_core": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        "reverse": {
+          "delta": 1,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.5625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16527360,
+        "read": 12857324,
+        "wall": 1.5566267000103835,
+        "write": 1070932
+      }
+    },
+    "C": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 30,
+            "local_dead": 1,
+            "local_feasible": 1,
+            "memo_hits": 0,
+            "states": 2
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "forward/U2": {
+          "finish_counts": {
+            "embeddings": 32,
+            "local_dead": 0,
+            "local_feasible": 3,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            2,
+            1
+          ]
+        },
+        "reverse/H2": {
+          "finish_counts": {
+            "embeddings": 2214,
+            "local_dead": 6,
+            "local_feasible": 9,
+            "memo_hits": 2,
+            "states": 7
+          },
+          "holes": [
+            {
+              "frontier": 1,
+              "label": 9,
+              "label_owner": "l:p3:0",
+              "weight": 9,
+              "weight_owner": [
+                "l:p3:0",
+                "p3"
+              ]
+            }
+          ],
+          "nonrenewable_H_examples": [
+            {
+              "arrival_ordinal": 58,
+              "hole_owners": {
+                "label": 7,
+                "label_owner": "b1",
+                "weight": 3,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:2"
+                ]
+              },
+              "suffix_ordinal": 61,
+              "transition": {
+                "c": 7,
+                "epsilon": -1,
+                "i": 2,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  3
+                ],
+                "outgoing_D": [
+                  1,
+                  2
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3
+                ],
+                "quota": {
+                  "b1": 3,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 6,
+                  "l:b1:0": 1,
+                  "l:b1:1": 2,
+                  "l:b1:2": 3,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:1"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:2"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 62,
+              "hole_owners": {
+                "label": 4,
+                "label_owner": "l:b1:1",
+                "weight": 1,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:2"
+                ]
+              },
+              "suffix_ordinal": 65,
+              "transition": {
+                "c": 5,
+                "epsilon": -1,
+                "i": 2,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "j": 3,
+                "out": [
+                  2,
+                  1
+                ],
+                "outgoing_D": [
+                  2,
+                  3
+                ],
+                "outgoing_L": [
+                  0,
+                  1,
+                  3
+                ],
+                "quota": {
+                  "b1": 3,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 7,
+                  "l:b1:0": 1,
+                  "l:b1:1": 3,
+                  "l:b1:2": 6,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:1"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:2"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 68,
+              "hole_owners": {
+                "label": 7,
+                "label_owner": "b1",
+                "weight": 3,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 69,
+              "transition": {
+                "c": 1,
+                "epsilon": 1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                "j": 3,
+                "out": [
+                  1,
+                  3
+                ],
+                "outgoing_D": [
+                  1,
+                  2
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3
+                ],
+                "quota": {
+                  "b1": 3,
+                  "p1": 0,
+                  "p2": 0
+                },
+                "settled": {
+                  "b1": 2,
+                  "l:b1:0": 5,
+                  "l:b1:1": 6,
+                  "l:b1:2": 7,
+                  "p1": 8,
+                  "p2": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p2",
+                    "p1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:1"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:2"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 70,
+              "hole_owners": {
+                "label": 4,
+                "label_owner": "l:b1:1",
+                "weight": 1,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 71,
+              "transition": {
+                "c": 3,
+                "epsilon": 1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                "j": 3,
+                "out": [
+                  2,
+                  1
+                ],
+                "outgoing_D": [
+                  2,
+                  3
+                ],
+                "outgoing_L": [
+                  0,
+                  1,
+                  3
+                ],
+                "quota": {
+                  "b1": 3,
+                  "p1": 0,
+                  "p2": 0
+                },
+                "settled": {
+                  "b1": 1,
+                  "l:b1:0": 2,
+                  "l:b1:1": 5,
+                  "l:b1:2": 7,
+                  "p1": 8,
+                  "p2": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p2",
+                    "p1"
+                  ],
+                  [
+                    "p1",
+                    "p0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:1"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:2"
+                  ]
+                ]
+              }
+            }
+          ],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            2,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 48,
+            "local_dead": 2,
+            "local_feasible": 2,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "reverse/U2": {
+          "finish_counts": {
+            "embeddings": 66,
+            "local_dead": 3,
+            "local_feasible": 3,
+            "memo_hits": 1,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        }
+      },
+      "baseline_positives": [],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "C",
+        "controller_io": {
+          "read": 22346,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 4096
+        },
+        "seal": "d7b872d46a7cc7b3c99914e0a906953035baaebc59e004554f3aa71affa1f836"
+      },
+      "charges": {
+        "attempts": 5,
+        "events": 5647,
+        "ops": 481970
+      },
+      "controller_io": {
+        "read": 22346,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "EXHAUSTED",
+          "U2": "POSITIVE"
+        },
+        "reverse": {
+          "H2": "POSITIVE",
+          "U1": "EXHAUSTED",
+          "U2": "EXHAUSTED"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16474112,
+        "read": 11790501,
+        "wall": 0.6765293999924324,
+        "write": 22385
+      },
+      "original": "05755fecb837796f4a2bb2ea61c755425240883aaf79030850b72b8aefbc6675",
+      "raw_bytes": 18803,
+      "seed_summary": {
+        "forward": {
+          "delta": 1,
+          "repeated_core": []
+        },
+        "reverse": {
+          "delta": 1,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16474112,
+        "read": 12857130,
+        "wall": 1.6765293999924324,
+        "write": 1070961
+      }
+    },
+    "D": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 32,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 44,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "baseline_positives": [
+        {
+          "direction": "forward",
+          "kind": "composition",
+          "label_sha256": "61b1e3d89eceba70756f71f8db71bda58bee155954fb639300624d51b98a9bf0",
+          "original_edges": 10
+        },
+        {
+          "direction": "reverse",
+          "kind": "composition",
+          "label_sha256": "3b8f67515e4fd1ceae1777ba16376f7f07c27ac7a26308830a8233a73108e455",
+          "original_edges": 10
+        }
+      ],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "D",
+        "controller_io": {
+          "read": 13326,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2048
+        },
+        "seal": "0da0c9b6e46636d37a1c862ada057f0d0324cfcf888b09fd5792df62ae106cb0"
+      },
+      "charges": {
+        "attempts": 2,
+        "events": 584,
+        "ops": 47200
+      },
+      "controller_io": {
+        "read": 13326,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        },
+        "reverse": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.53125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16384000,
+        "read": 11783169,
+        "wall": 0.4891236999828834,
+        "write": 12271
+      },
+      "original": "454a0e2b63555e6100f675246660f40b0627091c9407b643dfd73acd5a22fa5d",
+      "raw_bytes": 11119,
+      "seed_summary": {
+        "forward": {
+          "delta": 1,
+          "repeated_core": []
+        },
+        "reverse": {
+          "delta": 1,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.53125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16384000,
+        "read": 12842111,
+        "wall": 1.4891236999828834,
+        "write": 1060847
+      }
+    },
+    "E": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 34,
+            "local_dead": 1,
+            "local_feasible": 1,
+            "memo_hits": 0,
+            "states": 2
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "forward/U2": {
+          "finish_counts": {
+            "embeddings": 44,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 54,
+            "local_dead": 2,
+            "local_feasible": 2,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "reverse/U2": {
+          "finish_counts": {
+            "embeddings": 60,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            2,
+            1
+          ]
+        }
+      },
+      "baseline_positives": [
+        {
+          "direction": "forward",
+          "kind": "composition",
+          "label_sha256": "cf83f44496fea475cca1a648fdd96e50be16bdb9999ebdb98167d3fcbb9c636f",
+          "original_edges": 11
+        },
+        {
+          "direction": "reverse",
+          "kind": "composition",
+          "label_sha256": "cc50cef4e9eea8b95f6a57a1e150c9209645c2c2f31e0657f9d0fa218f18dac8",
+          "original_edges": 11
+        }
+      ],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "E",
+        "controller_io": {
+          "read": 17509,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2048
+        },
+        "seal": "82b5f0f358fca1072ca322bf9e7340a1a9c696fe88d78eeee322047f3008a587"
+      },
+      "charges": {
+        "attempts": 4,
+        "events": 730,
+        "ops": 78343
+      },
+      "controller_io": {
+        "read": 17509,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "EXHAUSTED",
+          "U2": "POSITIVE"
+        },
+        "reverse": {
+          "H2": "IMPLIED",
+          "U1": "EXHAUSTED",
+          "U2": "POSITIVE"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.546875,
+        "memory_limit": 1073741824,
+        "peak_commit": 16646144,
+        "read": 11787120,
+        "wall": 0.5134482999856118,
+        "write": 17213
+      },
+      "original": "2813cb11cc966d3e6dc5f92a94f4dd6535b68f595114dcf0970b41caf97dfcba",
+      "raw_bytes": 14656,
+      "seed_summary": {
+        "forward": {
+          "delta": 2,
+          "repeated_core": [
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        "reverse": {
+          "delta": 2,
+          "repeated_core": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.546875,
+        "memory_limit": 1073741824,
+        "peak_commit": 16646144,
+        "read": 12849596,
+        "wall": 1.5134482999856118,
+        "write": 1065789
+      }
+    },
+    "F": {
+      "attempts": {
+        "forward/H2": {
+          "finish_counts": {
+            "embeddings": 436,
+            "local_dead": 2,
+            "local_feasible": 6,
+            "memo_hits": 0,
+            "states": 6
+          },
+          "holes": [
+            {
+              "frontier": 2,
+              "label": 4,
+              "label_owner": "l:b1:0",
+              "weight": 3,
+              "weight_owner": [
+                "b1",
+                "l:b1:0"
+              ]
+            },
+            {
+              "frontier": 4,
+              "label": 7,
+              "label_owner": "p3",
+              "weight": 1,
+              "weight_owner": [
+                "p3",
+                "p4"
+              ]
+            }
+          ],
+          "nonrenewable_H_examples": [
+            {
+              "arrival_ordinal": 23,
+              "hole_owners": {
+                "label": 3,
+                "label_owner": "l:b1:0",
+                "weight": 2,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 26,
+              "transition": {
+                "c": 8,
+                "epsilon": -1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "j": 2,
+                "out": [
+                  1,
+                  2
+                ],
+                "outgoing_D": [
+                  1,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 9,
+                  "l:b1:0": 7,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p2"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            },
+            {
+              "arrival_ordinal": 27,
+              "hole_owners": {
+                "label": 2,
+                "label_owner": "b1",
+                "weight": 7,
+                "weight_owner": [
+                  "b1",
+                  "l:b1:0"
+                ]
+              },
+              "suffix_ordinal": 30,
+              "transition": {
+                "c": 9,
+                "epsilon": -1,
+                "i": 1,
+                "in": [
+                  0,
+                  0
+                ],
+                "incoming_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "incoming_L": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "j": 2,
+                "out": [
+                  1,
+                  7
+                ],
+                "outgoing_D": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ],
+                "outgoing_L": [
+                  0,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "quota": {
+                  "b1": 1,
+                  "p1": 0
+                },
+                "settled": {
+                  "b1": 8,
+                  "l:b1:0": 1,
+                  "p1": 0
+                },
+                "settled_edges": [
+                  [
+                    "p1",
+                    "b1"
+                  ],
+                  [
+                    "p1",
+                    "p2"
+                  ],
+                  [
+                    "b1",
+                    "l:b1:0"
+                  ]
+                ]
+              }
+            }
+          ],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            2,
+            1
+          ]
+        },
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 38,
+            "local_dead": 1,
+            "local_feasible": 1,
+            "memo_hits": 0,
+            "states": 2
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "forward/U2": {
+          "finish_counts": {
+            "embeddings": 78,
+            "local_dead": 1,
+            "local_feasible": 1,
+            "memo_hits": 0,
+            "states": 2
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 54,
+            "local_dead": 2,
+            "local_feasible": 2,
+            "memo_hits": 0,
+            "states": 3
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "EXHAUSTED",
+          "windows": []
+        },
+        "reverse/U2": {
+          "finish_counts": {
+            "embeddings": 60,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            2,
+            1
+          ]
+        }
+      },
+      "baseline_positives": [],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "F",
+        "controller_io": {
+          "read": 20663,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2048
+        },
+        "seal": "2fb342a7c8b142983e07ace0f78e793d12f0f6e34f667ea4534ef3f11b22ec95"
+      },
+      "charges": {
+        "attempts": 5,
+        "events": 4180,
+        "ops": 212996
+      },
+      "controller_io": {
+        "read": 20663,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "POSITIVE",
+          "U1": "EXHAUSTED",
+          "U2": "EXHAUSTED"
+        },
+        "reverse": {
+          "H2": "IMPLIED",
+          "U1": "EXHAUSTED",
+          "U2": "POSITIVE"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 16531456,
+        "read": 11790177,
+        "wall": 0.3207348000141792,
+        "write": 20663
+      },
+      "original": "7c50b5cf69ba4ba5bae2568361e5a44a344d4d0cabbe3ade22dcbb9af7cf3c53",
+      "raw_bytes": 17381,
+      "seed_summary": {
+        "forward": {
+          "delta": 1,
+          "repeated_core": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        "reverse": {
+          "delta": 1,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 16531456,
+        "read": 12855384,
+        "wall": 1.3207348000141792,
+        "write": 1069239
+      }
+    },
+    "G": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 67,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 31,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "baseline_positives": [],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "G",
+        "controller_io": {
+          "read": 14722,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 8192
+        },
+        "seal": "e025c3e807f7f10d244d465b6474d66547f78365ab0ef89672d1b5c06605db07"
+      },
+      "charges": {
+        "attempts": 2,
+        "events": 31618,
+        "ops": 347083
+      },
+      "controller_io": {
+        "read": 14722,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        },
+        "reverse": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.8125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16408576,
+        "read": 11784830,
+        "wall": 0.8539600000076462,
+        "write": 14923
+      },
+      "original": "31808705d9c51f6fe2d4a203f235e672023dcc122a5a27a7cce964e12abf5969",
+      "raw_bytes": 11628,
+      "seed_summary": {
+        "forward": {
+          "delta": 2,
+          "repeated_core": []
+        },
+        "reverse": {
+          "delta": 2,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.8125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16408576,
+        "read": 12844283,
+        "wall": 1.8539600000076462,
+        "write": 1063499
+      }
+    },
+    "H": {
+      "attempts": {
+        "forward/U1": {
+          "finish_counts": {
+            "embeddings": 67,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "reverse/U1": {
+          "finish_counts": {
+            "embeddings": 24,
+            "local_dead": 0,
+            "local_feasible": 4,
+            "memo_hits": 0,
+            "states": 4
+          },
+          "holes": [],
+          "nonrenewable_H_examples": [],
+          "status": "POSITIVE",
+          "windows": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "baseline_positives": [],
+      "baseline_status": "COMPLETE",
+      "booking": {
+        "case": "H",
+        "controller_io": {
+          "read": 14401,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 6144
+        },
+        "seal": "f62d93cf31ef336a3d6df97549b18e4041ac97db06bb461507046b55945fe3bc"
+      },
+      "charges": {
+        "attempts": 2,
+        "events": 18151,
+        "ops": 216909
+      },
+      "controller_io": {
+        "read": 14401,
+        "write": 0
+      },
+      "lanes": {
+        "forward": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        },
+        "reverse": {
+          "H2": "IMPLIED",
+          "U1": "POSITIVE",
+          "U2": "IMPLIED"
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.734375,
+        "memory_limit": 1073741824,
+        "peak_commit": 16814080,
+        "read": 11785151,
+        "wall": 0.7003978000138886,
+        "write": 13979
+      },
+      "original": "52fb025668afe47a9ad918ee6a21493cc64cd977db6e0ea30118f953033e8c58",
+      "raw_bytes": 11613,
+      "seed_summary": {
+        "forward": {
+          "delta": 1,
+          "repeated_core": []
+        },
+        "reverse": {
+          "delta": 2,
+          "repeated_core": []
+        }
+      },
+      "worker_booked": {
+        "active_process_limit": 1,
+        "cpu": 1.734375,
+        "memory_limit": 1073741824,
+        "peak_commit": 16814080,
+        "read": 12844585,
+        "wall": 1.7003978000138886,
+        "write": 1062555
+      }
+    }
+  },
+  "scientific_disposition": "PROVISIONAL",
+  "totals": {
+    "baseline_positives": 6,
+    "booked": {
+      "cpu": 12.765625,
+      "peak_commit": 16814080,
+      "read": 102946707,
+      "wall": 12.697243200003868,
+      "write": 8531304
+    },
+    "charges": {
+      "attempts": 29,
+      "events": 65213,
+      "ops": 1772345
+    },
+    "lane_statuses": {
+      "EXHAUSTED": 13,
+      "IMPLIED": 19,
+      "POSITIVE": 16
+    },
+    "local_dead": 44,
+    "native": {
+      "cpu": 4.765625,
+      "peak_commit": 16814080,
+      "read": 94443473,
+      "wall": 4.697243200003868,
+      "write": 142696
+    },
+    "positive_lanes": {
+      "H2": 4,
+      "U1": 7,
+      "U2": 5
+    },
+    "retained_job_bytes": 120649
+  }
+}

@@ -2343,3 +2343,7 @@ Director ACCEPTED D382 at exact symbolic scope. C02 KEEP r11/v43; RETAIN A4 on o
 ## Separate D383 acceptance and D384 symbolic terminal selection
 
 Director ACCEPTED D383 at exact symbolic scope. Full D381–D383 S04 retained A4 on original R₀ and pivoted to original-alphabet spectral repair. C02 KEEP r11/v43. D384 is related investigation one in the new interval and reached reviewed symbolic exit, with a universal start, exact scoped corrections and no scientific execution. Await Director C01/S04. [Separate acceptance](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/D383_ACCEPTANCE.md) · [Single decision](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/DECISION.md) · [Terminal handoff](../handoffs/CODEX-20261206-d384-sparse-defect-coordinated-relabeling.md)
+
+## Separate D384 acceptance and D385 terminal comparison
+
+Director ACCEPTED D384 at exact symbolic scope, verified before D385. RETAIN A4 on original D358 R₀. C02 KEEP r11/v43. D385 is related task two since full D381–D383 S04. It completes independently reviewed frontier-state mathematics and the one bounded comparison on eight originals. All computation is PROVISIONAL. STOP for independent Director C01/S04. [Acceptance](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_ACCEPTANCE.md) · [Single decision](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d385-frontier-state-one-hole.md)
