@@ -2295,3 +2295,8 @@ D372 was separately accepted and read back live before D373 Development. D373 co
 ## D373 separate acceptance and D374 terminal symbolic Development
 
 D373 was separately accepted and read back live before D374 Development. D374 completed the authorized symbolic proofs and independent documentary review with no scientific execution or trace replay. A4 stays on the fixed D358 residual. D372–D374 require full independent Director S04 before further selection. [Separate acceptance](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/D373_ACCEPTANCE.md) [Single decision](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/DECISION.md) [Closeout](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md)
+
+
+## D374 separate acceptance and D375 terminal Discovery
+
+D374 was separately Director-accepted and its acceptance was independently verified live before D375 Development. A4 is retained on the original D358 R₀ and the full D372–D374 S04 is complete. D375 is first in the next related interval. It closed its one reviewed six-original comparison, with all outcomes PROVISIONAL, zero scientific reruns and three unused reserves closed. Await Director C01/S04. [Separate acceptance](../evidence/validation/D375_CROSS_BAND_CIRCULATION/D374_ACCEPTANCE.md) · [Single decision](../evidence/validation/D375_CROSS_BAND_CIRCULATION/DECISION.md) · [Closeout](../evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md)

@@ -15694,6 +15694,22 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261205-d375-cross-band-circulation.md": [
+      {
+        "end": 11,
+        "heading": "D375 terminal handoff — cross-band circulation",
+        "identifiers": [
+          "D375"
+        ],
+        "mentions": [
+          "C01",
+          "D358",
+          "D374",
+          "H03"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
       {
         "end": 7,
@@ -34592,7 +34608,7 @@
         "start": 2290
       },
       {
-        "end": 2297,
+        "end": 2299,
         "heading": "D373 separate acceptance and D374 terminal symbolic Development",
         "identifiers": [
           "D373",
@@ -34603,6 +34619,20 @@
           "D372"
         ],
         "start": 2295
+      },
+      {
+        "end": 2302,
+        "heading": "D374 separate acceptance and D375 terminal Discovery",
+        "identifiers": [
+          "D374",
+          "D375"
+        ],
+        "mentions": [
+          "C01",
+          "D358",
+          "D372"
+        ],
+        "start": 2300
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -38118,13 +38148,24 @@
         "start": 2083
       },
       {
-        "end": 2090,
+        "end": 2092,
         "heading": "D374 whole-band unit-star obstruction",
         "identifiers": [
           "D374"
         ],
         "mentions": [],
         "start": 2088
+      },
+      {
+        "end": 2095,
+        "heading": "D375 bounded cycles, quota projection and documentary recovery",
+        "identifiers": [
+          "D375"
+        ],
+        "mentions": [
+          "D374"
+        ],
+        "start": 2093
       }
     ],
     "research/FINDINGS.md": [
@@ -43857,7 +43898,7 @@
         "start": 8194
       },
       {
-        "end": 8298,
+        "end": 8300,
         "heading": "D374 arbitrary-quota monotone blocks and inverse selection",
         "identifiers": [
           "D374"
@@ -43868,6 +43909,19 @@
           "D375"
         ],
         "start": 8247
+      },
+      {
+        "end": 8349,
+        "heading": "D375 cross-band circulation and independent geometry",
+        "identifiers": [
+          "D375"
+        ],
+        "mentions": [
+          "C01",
+          "D372",
+          "D374"
+        ],
+        "start": 8301
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -45026,7 +45080,8 @@
           "D371",
           "D372",
           "D373",
-          "D374"
+          "D374",
+          "D375"
         ],
         "start": 1
       },
@@ -45875,7 +45930,7 @@
         "start": 392
       },
       {
-        "end": 399,
+        "end": 401,
         "heading": "D374 monotone blocks and inverse structural selection",
         "identifiers": [
           "D374"
@@ -45884,6 +45939,19 @@
           "D372"
         ],
         "start": 397
+      },
+      {
+        "end": 404,
+        "heading": "D375 cross-band circulation and independent geometry",
+        "identifiers": [
+          "D375"
+        ],
+        "mentions": [
+          "D309",
+          "D335",
+          "D374"
+        ],
+        "start": 402
       }
     ],
     "research/NEXT_TASK.md": [
@@ -57842,7 +57910,7 @@
         "start": 2080
       },
       {
-        "end": 2087,
+        "end": 2089,
         "heading": "D374 arbitrary given-original geometry and quota selection",
         "identifiers": [
           "D374"
@@ -57851,6 +57919,17 @@
           "D358"
         ],
         "start": 2085
+      },
+      {
+        "end": 2092,
+        "heading": "D375 joint geometry and physical receipt selection",
+        "identifiers": [
+          "D375"
+        ],
+        "mentions": [
+          "D358"
+        ],
+        "start": 2090
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -63305,6 +63384,11 @@
       "sha256_lf": "70385ee59dfaf9647379308dfe17f9cf33d5242e86535bb8b6d6eb1c9956ebb0",
       "utf8_lf_bytes": 2072
     },
+    "handoffs/CODEX-20261205-d375-cross-band-circulation.md": {
+      "entries": 1,
+      "sha256_lf": "ce0d14b1d56db34a0a367bfb95d7f3f0ddc73b0e49c3f063adf3f8b33b462531",
+      "utf8_lf_bytes": 2426
+    },
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
       "entries": 1,
       "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
@@ -64056,9 +64140,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 607,
-      "sha256_lf": "2beff9da6b627a9309df79b1777ff959f5f432fe27d3f9a0129b274780ad7430",
-      "utf8_lf_bytes": 463910
+      "entries": 608,
+      "sha256_lf": "34c670b913fee5bc0aac8946ea5c9b45ffa9f62192bdd1be93c2bcc9dbc32f39",
+      "utf8_lf_bytes": 464630
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -64066,14 +64150,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 313,
-      "sha256_lf": "9175dcb78079ef2af9932ef28bdc29a6d62b0f60db32baa5ae5d1dbff7043f7f",
-      "utf8_lf_bytes": 258989
+      "entries": 314,
+      "sha256_lf": "75b863efdb07a230b2694f20fa563a5b5c065d972f042c6d545b5826a2410fe7",
+      "utf8_lf_bytes": 259840
     },
     "research/FINDINGS.md": {
-      "entries": 445,
-      "sha256_lf": "f9b12a1fd432b27fccff5db7f4cbfb5304677f44184b4935be1a2f8cccb2710c",
-      "utf8_lf_bytes": 764401
+      "entries": 446,
+      "sha256_lf": "1db0d8b58f7123060c8a72898e7e2fc8d20290c06a9047f8cc2047287dfdc118",
+      "utf8_lf_bytes": 767261
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -64141,9 +64225,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 64,
-      "sha256_lf": "cf5085f91860f22499f61b7b65d30249a981ba9e23e5ee674fc39d304c1a769a",
-      "utf8_lf_bytes": 102322
+      "entries": 65,
+      "sha256_lf": "f32f32fed31795d3a15e3c75d17212eaac1b40fbcd2220c145e3391edf0bdce6",
+      "utf8_lf_bytes": 103408
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -64681,9 +64765,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 305,
-      "sha256_lf": "cac24cc7a7de7a82aef459c3269d5c240c3f731771d37469b850738913e6ca7c",
-      "utf8_lf_bytes": 289382
+      "entries": 306,
+      "sha256_lf": "694a048afb2cb936aa4573521ec513418da6b3e4187fd6445164f256502ac311",
+      "utf8_lf_bytes": 290100
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,

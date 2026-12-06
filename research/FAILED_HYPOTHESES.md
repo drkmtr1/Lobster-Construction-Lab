@@ -2088,3 +2088,8 @@ Earlier-threshold widths change the required reflected anchor separation twice a
 ## D374 whole-band unit-star obstruction
 
 For actual unit subdivided stars with at least three arms, no nested frame assembled from the declared full same-side monotone, one-anchor and four-host reflected bands succeeds. The exact same inverse endpoint-debit stretch admits a unique odd full-core cross-band allocation. The obstruction concerns these full-band interfaces and does not exclude other band allocations or frames. [Inverse proof and bypass](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md)
+
+
+## D375 bounded cycles, quota projection and documentary recovery
+
+The D374 endpoint-debit unit-star stretches have fixed frames whose unique allocated slot permutation has arbitrarily long cycles. This excludes a universal length ceiling on those frames. Other placements and ordinary existence remain open to other methods. Provisional matched records also separate own-band projection and available SCC size from quota feasibility and from parity. The first retained audit stopped on the set/view subtraction defect and passed after independently reviewed repair, without changing science. [Exact proof](../evidence/validation/D375_CROSS_BAND_CIRCULATION/PROOFS.md) · [Provisional contrasts](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md) · [Preserved recovery](../evidence/validation/D375_CROSS_BAND_CIRCULATION/RECOVERY.md)

@@ -8296,3 +8296,54 @@ D374 independently reviewed exact same-side monotone block formulas and unit ful
   "supersedes": []
 }
 ```
+
+
+## D375 cross-band circulation and independent geometry
+
+D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-graded quota coefficients and balanced band circulation on supplied nested geometry. Six bounded original jobs sealed and all numerical outcomes remain PROVISIONAL. Shared host loads distinguish matched frames with the same geometry and own-band projection. Independent selection remains open throughout original R₀. Await independent Director disposition. [Proofs](../evidence/validation/D375_CROSS_BAND_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md) · [Closeout](../evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D375-CROSS-BAND-CIRCULATION",
+  "title": "Cross-band circulation and crossing-graded quota coefficients",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D375"
+  ],
+  "aliases": [
+    "signed doubling on fixed star frames",
+    "crossing-graded quota polynomial",
+    "own-band projection",
+    "actual used-band circulation"
+  ],
+  "mechanism": "Count exact physical quota words by crossing grade and derive circulation from offset-matched label and difference slots.",
+  "input": "An actual named original, independent base ranks, bounded cut widths, and literal residual resources and quota debits.",
+  "topology": "Exact fixed-frame unit-star cycle theorem and general nested supplied-frame coefficient; given-original geometry remains open.",
+  "domain": "Independently reviewed symbolic Development and a bounded six-original provisional comparison pending Director C01/S04.",
+  "ports": "Actual core hosts, literal eligible triples and declared numerical band slots.",
+  "resources": "Exact named quotas, original labels, differences and crossing-layer grades.",
+  "output": "Graded integer count, characteristic-two coefficient, and band circulation with exact fixed-frame cycle arithmetic.",
+  "exclusion": "Own-band projection, SCC size, and slot-cycle length alone give no universal selector; no residual supplier or certified exhaustion.",
+  "dependencies": [
+    "K-D374-MONOTONE-BLOCK-SELECTION",
+    "K-D372-QUOTA-SUPPORTED-GEOMETRY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D375_CROSS_BAND_CIRCULATION/PROOFS.md",
+    "evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D375 cross-band circulation and independent geometry",
+    "evidence/validation/D375_CROSS_BAND_CIRCULATION/MATH_REVIEW.md",
+    "evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D375_CROSS_BAND_CIRCULATION/DECISION.md",
+    "evidence/validation/D375_CROSS_BAND_CIRCULATION/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

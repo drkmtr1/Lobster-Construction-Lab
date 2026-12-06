@@ -1,0 +1,5 @@
+# D375 recovery record
+
+The first independent retained-only documentary audit stopped before issuing a receipt. Subtracting a Python dict_values view with set's subtraction operator raised TypeError on the first selected frame. The initial process exited 1 after 0.5232901 s of observed invocation wall. The failed reader did not produce self-contained native counters. The failed bytes and observation are preserved. No scientific execution, output or seal changed. [Failed reader](failed_v1_audit375.py) · [Failure receipt](FAILED_V1.txt)
+
+The repair used set.difference to accept the view as an iterable. The corrected independent reader passed the same selected geometry, then completed every retained-only audit path across the six originals. A separate readiness reviewer challenged the actual one-line repair and successful receipt. The change affected the audit reader alone. Scientific sources, runtime bindings, original identities, counters and seals retained their admitted freeze. No scientific invalidation or rerun occurred. [Corrected reader](audit375.py) · [Executed regression and audit](AUDIT.json) · [Separate custody disposition](AUDIT_REVIEW.md)

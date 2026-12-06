@@ -2085,3 +2085,8 @@ Jointly supply the actual independent geometry and odd allocation across the fix
 ## D374 arbitrary given-original geometry and quota selection
 
 A4.2 and A4.3 still require independent actual compatible geometry and odd allocation throughout the fixed D358 R₀, or an exact ordinary bypass. The cumulative selector requires an actual eligible primary cut and supported ordered anchor quotas; beyond it, physical branch multiplicity and heterogeneous magnitudes still lack a general selection theorem. Cross-band cycles and nonnested geometry remain credible mechanisms. Preserve the issued STOP and full S04 cadence. [Decision](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/DECISION.md) [Inverse limitations](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md)
+
+
+## D375 joint geometry and physical receipt selection
+
+A4.2 still requires independently selected admissible ranks and cuts on the given original. A4.3 still requires structural and quota coverage through the fixed D358 residual. A crossing-layer route must jointly realize both inventories and actual host exponents, then control cancellation in the full coefficient. A sufficient ordinary route may bypass parity with an independently valid construction. Preserve nonnested placement, reconstruction and renewal alternatives. [Single closure map](../evidence/validation/D375_CROSS_BAND_CIRCULATION/DECISION.md) · [S07 gap and candidate falsifiers](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md)
