@@ -8980,3 +8980,52 @@ D390 proves structure-dependent readiness budgets, exact named leaf renewal and 
   "supersedes": []
 }
 ```
+
+## D391 joint Eulerian quota and adaptive kernels
+
+**Status:** independently reviewed symbolic Development pending Director C01/S04. All bounded comparison outcomes remain PROVISIONAL.
+
+D391 proves two-residue renewal, ordered physical phase edges and exact fixed-kernel quota trail consumption, and gives guarded independent doubled-matching supply and exact projected obstructions. The actual kernel, ordered arms and born quota state are coupled. [Proofs](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/PROOFS.md) · [Selectors](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/SELECTOR.md) · [Synthesis](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D391-JOINT-EULERIAN-QUOTA",
+  "title": "Two-residue renewal and physical quota phase trails",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D391"
+  ],
+  "aliases": [
+    "quota Eulerian phase graph",
+    "kernel and terminal arm order",
+    "projected parity",
+    "paired leaf renewal"
+  ],
+  "mechanism": "Track odd/even low thresholds and preserve actual ordered host pairing edges, then choose connected Eulerian support and reconstruct named arms and leaves.",
+  "input": "Independently supplied marked kernel, actual named terminal arms, both exact bank inventories and literal physical residual leaf demands.",
+  "topology": "Named terminal pair and paired-leaf growth on a supplied eligible kernel, plus exact adaptive comparison scopes.",
+  "domain": "Independent symbolic review pending Director acceptance. Bounded D391 Discovery remains PROVISIONAL.",
+  "ports": "Actual original host facing offsets, birth phases and distinct physical leaves.",
+  "resources": "Both parity-chain spectra, physical quota counts, phase connectivity and parity, actual parent edges.",
+  "output": "Exact supplied-state reconstruction and guarded independent selection or fixed-kernel exclusions.",
+  "exclusion": "Universal independent supply, residual membership, certified numerical exhaustion or automatic successor.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/PROOFS.md",
+    "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D391 joint Eulerian quota and adaptive kernels",
+    "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/MATH_REVIEW.md",
+    "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/DECISION.md",
+    "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

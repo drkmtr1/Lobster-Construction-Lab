@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/d375_audit",
+  "role": "Independent topology only before candidate generation",
+  "roster": {
+    "bytes": 15130,
+    "sha256": "ba63ba94db937feda4ecf627c1203248a160aaa456e3c92c29bb9ec9c1b913af"
+  },
+  "script_sha256": "868f65e07db8da2aefce9757f21a52b8d97e810a139ec72bcaa6ec7c58b55297",
+  "orders": [
+    11,
+    11,
+    11,
+    13,
+    13,
+    13,
+    11,
+    11
+  ],
+  "connected_logs": {
+    "single": 48,
+    "two_leaves": 123,
+    "terminal_arm": 20,
+    "total": 191
+  },
+  "checked_topology_only_subsets": 603,
+  "native_delta": {
+    "read": 6142,
+    "write": 15130,
+    "cpu": 0.03125,
+    "wall": 0.0320888,
+    "peak_commit": 10498048
+  },
+  "tool_wall": 0.765029,
+  "scientific_candidates": 0,
+  "checker_executions": 0
+}

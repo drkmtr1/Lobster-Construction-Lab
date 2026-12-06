@@ -2153,3 +2153,7 @@ For every actual original in the fixed D358 R₀ under strong induction, indepen
 ## A7 compatible smaller sources after D390
 
 For every actual T in the original fixed D358 R₀ and under gracefulness of all smaller lobsters, select an actual one/two-name deletion with a compatible graceful smaller source. D390 proves an independent actual terminal-arm selector conditional on a supplied marked kernel and exact reserve connectivity/parity. Its single- and two-name criteria consume exact physical resources. The unresolved duty is broader initial marked-source supply, another compatible deletion or an exact ordinary bypass. A4 remains OPEN as an alternate at its original scope. MT-15 remains separate. [Single A7 closure map](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/DECISION.md) · [Selection limits](../evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/SELECTOR.md)
+
+## A7 compatible smaller source after D391
+
+Preserve original fixed D358 R₀. Prove that every actual target has some physical one/two-name deletion and compatible graceful smaller source under strong induction. D391 resolves exact supplied-state and guarded fixed-kernel selection subproblems. General existence of a suitable marked source, actual ordered reserves and remaining heterogeneous quota support, or a different exact ordinary bypass, remains open. A4 remains OPEN as an alternate. MT-15 is separate. [Current closure worksheet](../evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/DECISION.md)

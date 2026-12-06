@@ -1,0 +1,1913 @@
+{
+  "status": "PROVISIONAL",
+  "manifest_science": {
+    "initial_sealed_jobs": 8,
+    "actual_lane_attempts": 13,
+    "P_positive": 3,
+    "P_exhausted": 5,
+    "G_admitted": 5,
+    "G_positive": 5,
+    "G_gate_denied_unvisited": 3,
+    "checked_source_target_pairs": 8,
+    "numerical_promotions": 0,
+    "historical_archive_traversals": 0,
+    "scientific_invalidations": 0,
+    "reruns": 0,
+    "reserves_closed_unused": 3
+  },
+  "counters": {
+    "states": 270772,
+    "events": 272259,
+    "ops": 113321296,
+    "attempts": 13
+  },
+  "native": {
+    "cpu": 10.5,
+    "wall": 10.738101000053575,
+    "read": 95094885,
+    "write": 181567,
+    "peak_commit": 16453632
+  },
+  "booked": {
+    "cpu": 18.5,
+    "wall": 18.738101000053575,
+    "read": 103630581,
+    "write": 8570175,
+    "peak_commit": 16453632
+  },
+  "controller": {
+    "read": 181492,
+    "write": 0
+  },
+  "totalEvents": 307,
+  "signature": 71,
+  "arrivals": 71,
+  "leafOutcome": {
+    "EXHAUSTED": 36,
+    "HOST_TYPE_PARITY": 34,
+    "POSITIVE": 1
+  },
+  "scope": "Recorded bounded P/G dispositions and retained witnesses. No certified exhaustion, target search or unvisited log result.",
+  "cases": {
+    "A": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "5236621ffbd74386f8c84f514eb96f9f5187d5985e5ed4c63353034e4dae0e86",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "0f06c0045be69da0fe48fd805b9ceab02feaddb0bf68a851970bf7f6d8f50a4e"
+      },
+      "lanes": {
+        "G": {
+          "measurement": null,
+          "reason": "P-POSITIVE",
+          "status": "UNVISITED",
+          "tally": null
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0,
+            "digest": "a999d8e93adb5b680d1a7330246f1010d035a6f283be4875b6a0d45c242b2bb3",
+            "events": 43,
+            "ops": 58488,
+            "pending": {
+              "kernel_scope": "fixed",
+              "seed": [
+                0,
+                [
+                  1,
+                  1
+                ],
+                false
+              ]
+            },
+            "state_stack": [
+              {
+                "a": 0,
+                "b": 0,
+                "born_bank": 1,
+                "born_center": "b:p1:0",
+                "cut": 2,
+                "host": "p1",
+                "ordered": [
+                  "l:b:p1:0:0",
+                  "b:p1:0"
+                ],
+                "type": "arm"
+              },
+              {
+                "a": 0,
+                "b": 1,
+                "born_bank": 0,
+                "born_center": "b:p1:1",
+                "cut": 3,
+                "host": "p1",
+                "ordered": [
+                  "b:p1:1",
+                  "l:b:p1:1:0"
+                ],
+                "type": "arm"
+              }
+            ],
+            "states": 5,
+            "wall": 0.009324600017862394,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "statistics": {},
+            "witness": "644865d8ca023916f09da9d54bf94bc18a20ad1527c33da11f015cacd9c415cb"
+          }
+        }
+      },
+      "g_gate": {
+        "case": "A",
+        "eligible": false,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "231a49a375567f02b8ba1923f61d2dcfd607390435426a1569176e58a1b033f1",
+        "p_status": "POSITIVE",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "0f06c0045be69da0fe48fd805b9ceab02feaddb0bf68a851970bf7f6d8f50a4e"
+      },
+      "counters": {
+        "attempts": 1,
+        "events": 43,
+        "ops": 58488,
+        "states": 5
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 0,
+          "cpu": 0,
+          "events": 0,
+          "ops": 0,
+          "states": 0,
+          "wall": 0
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0,
+          "events": 43,
+          "ops": 58488,
+          "states": 5,
+          "wall": 0.009324600017862394
+        }
+      },
+      "controller_io": {
+        "read": 7635,
+        "write": 0
+      },
+      "seal": "3b32f6a14e59cd04d4e98a639cf17bdcba1d4f5ab8d2e2980f0e95a65e001579",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 1.625,
+          "memory_limit": 1073741824,
+          "peak_commit": 16453632,
+          "read": 12924917,
+          "wall": 1.595649000024423,
+          "write": 1053771
+        },
+        "case": "A",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 2807,
+            "sha256": "cf0fc216d5b841e8108f371e168956debeaa72e908dfdc115a5a7a7313676399"
+          },
+          "OUTCOME.json": {
+            "bytes": 1680,
+            "sha256": "c50d006e4753cc83a608c80e3badf1cc8bab2fbf344c2dead598fed70d2fcf81"
+          },
+          "PULSE.json": {
+            "bytes": 182,
+            "sha256": "ab79a8934c9c34d3c8dd2f24b791258c26820ff132a845f20335624d07dc3abb"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 0.625,
+          "memory_limit": 1073741824,
+          "peak_commit": 16453632,
+          "read": 11871672,
+          "wall": 0.595649000024423,
+          "write": 5195
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "POSITIVE"
+        }
+      ],
+      "G_log_visits": [],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "P",
+        "kind": "terminal-arm",
+        "removed": [
+          "b:p1:2",
+          "l:b:p1:2:0"
+        ],
+        "cuts": [
+          4,
+          4
+        ],
+        "source_identity": "1c2bc1f6f08e7af13e3e1922cbf4991ff462ce4120cf6e2a412d1d2e246aac45"
+      },
+      "born_signatures": 0,
+      "leaf_arrivals": 0
+    },
+    "B": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "ea601b0ae6e2e649941d14bef71afe0f3d8cd9013bf7c8959d68c2e626fb523c",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "5fc7c0a4b0245e581471ae6fdde7aaab08ff301a68557f4421f214d46a2d5658"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.234375,
+            "digest": "82e04cfe8c23f084cb342727904b8167318c8cf0fe3ad8603724bfa658992d4a",
+            "events": 9962,
+            "ops": 4130152,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "p1",
+                8
+              ],
+              [
+                "b:p1:1",
+                2
+              ],
+              [
+                "l:b:p1:1:0",
+                4
+              ],
+              [
+                "l:b:p1:1:1",
+                5
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "l:p0:0",
+                6
+              ],
+              [
+                "p2",
+                7
+              ],
+              [
+                "l:p2:0",
+                3
+              ]
+            ],
+            "states": 9943,
+            "wall": 0.2435193999845069,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 22,
+            "witness": "5d737762f25249be8bc4c723549969540db068a63462745a872579fc81f8b030"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "2f88fbe2fd48fd077247bfd2778bc86d64daee35b835c422dc88717da6521133",
+            "events": 318,
+            "ops": 443472,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p1:0:1",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    -2,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p1:1:1",
+                "l:b:p1:1:0",
+                [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 146,
+            "wall": 0.03408690000651404,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-trails": 20,
+              "distinct-born-state": 4,
+              "host-type-parity": 10,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 20,
+              "leaf-disconnected": 32
+            },
+            "witness": null
+          }
+        }
+      },
+      "g_gate": {
+        "case": "B",
+        "eligible": true,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "ec0b51cfb28d36158650675bca1628429a8a20447e276a20237d18128921e120",
+        "p_status": "EXHAUSTED",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "5fc7c0a4b0245e581471ae6fdde7aaab08ff301a68557f4421f214d46a2d5658"
+      },
+      "counters": {
+        "attempts": 2,
+        "events": 10280,
+        "ops": 4573624,
+        "states": 10089
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 1,
+          "cpu": 0.234375,
+          "events": 9962,
+          "ops": 4130152,
+          "states": 9943,
+          "wall": 0.2435193999845069
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0.03125,
+          "events": 318,
+          "ops": 443472,
+          "states": 146,
+          "wall": 0.03408690000651404
+        }
+      },
+      "controller_io": {
+        "read": 38767,
+        "write": 0
+      },
+      "seal": "fcbc59cc3a04f56e438ecb012bfedbc9722d0ed105cd90bc05aba261b0f6cdbf",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 1.84375,
+          "memory_limit": 1073741824,
+          "peak_commit": 15773696,
+          "read": 12986037,
+          "wall": 1.8690404999942984,
+          "write": 1085522
+        },
+        "case": "B",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 32489,
+            "sha256": "2f11b9310a721e7a21e854bcf2b60ba4f689ae8e74aca8edb8721849545048a9"
+          },
+          "OUTCOME.json": {
+            "bytes": 2185,
+            "sha256": "70affbb4978e71569abaf0bf67cda7ffbf31084c0e29706b397ea94912a8e697"
+          },
+          "PULSE.json": {
+            "bytes": 191,
+            "sha256": "f9849229978840f00961d72e4eab5a6696ee1508770716b96fbd6ec5442d624a"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 0.84375,
+          "memory_limit": 1073741824,
+          "peak_commit": 15773696,
+          "read": 11902596,
+          "wall": 0.8690404999942984,
+          "write": 36946
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        },
+        {
+          "event": "kernel_block",
+          "kind": "adaptive",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        }
+      ],
+      "G_log_visits": [
+        {
+          "event": "log_visit",
+          "index": 0,
+          "kind": "single",
+          "lane": "G",
+          "removed": [
+            "l:b:p1:0:0"
+          ]
+        }
+      ],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "G",
+        "kind": "single",
+        "removed": [
+          "l:b:p1:0:0"
+        ],
+        "cuts": [
+          9
+        ],
+        "source_identity": "ff0642e12178557101f900a17b9548b757fecd775edf3548b938ede19579aeee"
+      },
+      "born_signatures": 20,
+      "leaf_arrivals": 20
+    },
+    "C": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "f2c0154df5e74fcda1ed935b2cd3a84b51f6829c958847cc69dd5792e254fa8b",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "8880a8bbd55bdf474f23fe85968a509e9b49b755ed9ed62fd999f2b981a7a4a9"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "ea63e81ed76c0ac08f6e03ea265a8356dfefd0d0d01383651fa434a76f893b25",
+            "events": 853,
+            "ops": 414160,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "p1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "b:p1:1",
+                1
+              ],
+              [
+                "l:b:p1:1:0",
+                3
+              ],
+              [
+                "l:b:p1:1:1",
+                6
+              ],
+              [
+                "l:b:p1:1:2",
+                7
+              ],
+              [
+                "p0",
+                2
+              ],
+              [
+                "l:p0:0",
+                5
+              ],
+              [
+                "p2",
+                8
+              ],
+              [
+                "l:p2:0",
+                4
+              ]
+            ],
+            "states": 834,
+            "wall": 0.025808399979723617,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 23,
+            "witness": "676a1379e1fc005f5139a45cdec4a2742484824a5923d9a5ea627aee5133e6fe"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "563d157b0f9667377ff6fa61d5312c482df3dba1320071993811975f29ea4ce5",
+            "events": 434,
+            "ops": 570288,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [],
+            "states": 182,
+            "wall": 0.03251670001191087,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-trails": 20,
+              "distinct-born-state": 4,
+              "host-type-parity": 14,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 20,
+              "leaf-disconnected": 56
+            },
+            "witness": null
+          }
+        }
+      },
+      "g_gate": {
+        "case": "C",
+        "eligible": true,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "47160efc155e4b944cd3fe1c63b5deff710dfb1c800f55c64e72d3936851a219",
+        "p_status": "EXHAUSTED",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "8880a8bbd55bdf474f23fe85968a509e9b49b755ed9ed62fd999f2b981a7a4a9"
+      },
+      "counters": {
+        "attempts": 2,
+        "events": 1287,
+        "ops": 984448,
+        "states": 1016
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 1,
+          "cpu": 0.015625,
+          "events": 853,
+          "ops": 414160,
+          "states": 834,
+          "wall": 0.025808399979723617
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0.03125,
+          "events": 434,
+          "ops": 570288,
+          "states": 182,
+          "wall": 0.03251670001191087
+        }
+      },
+      "controller_io": {
+        "read": 37583,
+        "write": 0
+      },
+      "seal": "88f3cb98b6a79ca1bc5867e217ffc5644d1e741f024ca1d5ad85b585e22c6991",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 1.671875,
+          "memory_limit": 1073741824,
+          "peak_commit": 15769600,
+          "read": 12985082,
+          "wall": 1.6383646000176668,
+          "write": 1084044
+        },
+        "case": "C",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 31955,
+            "sha256": "d783960a073c1d6eab6a8dcca09dc891eb37199da7aa9de8138e441df333430c"
+          },
+          "OUTCOME.json": {
+            "bytes": 2067,
+            "sha256": "0bd55569029be10f94c02b24b71e53bb901e82f765489b5890bfb01a065eed01"
+          },
+          "PULSE.json": {
+            "bytes": 188,
+            "sha256": "abf4997648407d9df222074d5c7c883bae09dedbc0a37f1ef745a447efa4ae07"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 0.671875,
+          "memory_limit": 1073741824,
+          "peak_commit": 15769600,
+          "read": 11902296,
+          "wall": 0.6383646000176668,
+          "write": 35468
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        },
+        {
+          "event": "kernel_block",
+          "kind": "adaptive",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        }
+      ],
+      "G_log_visits": [
+        {
+          "event": "log_visit",
+          "index": 0,
+          "kind": "single",
+          "lane": "G",
+          "removed": [
+            "l:b:p1:0:0"
+          ]
+        }
+      ],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "G",
+        "kind": "single",
+        "removed": [
+          "l:b:p1:0:0"
+        ],
+        "cuts": [
+          10
+        ],
+        "source_identity": "032633f56d782b4c5715889e506bb2df2340ed847c63edce5a213363d015ed6c"
+      },
+      "born_signatures": 20,
+      "leaf_arrivals": 20
+    },
+    "D": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "8f05641879d05b7516adcd08ca292ecf7ff8f1697d55ffef84033ae2a3458738",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "2f795381b68c8611a7f3f3ff47c6c0c7b677c4d74bcd60be4a7cabbdc454b7d3"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 3.90625,
+            "digest": "8db23f7fae7d8af25eb46d14541c725a0c33672e521ffa2006406fe621e9e305",
+            "events": 177670,
+            "ops": 72558256,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "p1",
+                10
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "l:p0:0",
+                4
+              ],
+              [
+                "p2",
+                2
+              ],
+              [
+                "p3",
+                9
+              ],
+              [
+                "b:p3:0",
+                5
+              ],
+              [
+                "l:b:p3:0:0",
+                6
+              ],
+              [
+                "l:b:p3:0:1",
+                7
+              ],
+              [
+                "p4",
+                3
+              ],
+              [
+                "l:p4:0",
+                8
+              ]
+            ],
+            "states": 177658,
+            "wall": 4.135581799986539,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 22,
+            "witness": "b1e13e58399106e06f30ec13d5a38855f8c8ac69a8bca3bdd1a0c2c6ffc31743"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "954aee934a78efdc4a02ce8a194d7011894614bf48f04a8bca63294dfe2d752d",
+            "events": 556,
+            "ops": 634560,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p3:0:1",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p3:0:0",
+                "l:b:p1:0:1",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 204,
+            "wall": 0.041430799989029765,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-disconnected": 2,
+              "arm-endpoint-parity": 2,
+              "arm-trails": 12,
+              "host-type-parity": 6,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 12,
+              "leaf-disconnected": 80
+            },
+            "witness": null
+          }
+        }
+      },
+      "g_gate": {
+        "case": "D",
+        "eligible": true,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "4c69b3e32bf6f4132eb36c3b19acde621840f7c31d3980207f2ac141037141e6",
+        "p_status": "EXHAUSTED",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "2f795381b68c8611a7f3f3ff47c6c0c7b677c4d74bcd60be4a7cabbdc454b7d3"
+      },
+      "counters": {
+        "attempts": 2,
+        "events": 178226,
+        "ops": 73192816,
+        "states": 177862
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 1,
+          "cpu": 3.90625,
+          "events": 177670,
+          "ops": 72558256,
+          "states": 177658,
+          "wall": 4.135581799986539
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0.03125,
+          "events": 556,
+          "ops": 634560,
+          "states": 204,
+          "wall": 0.041430799989029765
+        }
+      },
+      "controller_io": {
+        "read": 32013,
+        "write": 0
+      },
+      "seal": "5481dbc5c6023420b40d823a0639b62065a8c0d9dcd442e5f67d3c050cd462a8",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 5.515625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15998976,
+          "read": 12963016,
+          "wall": 5.777822000003653,
+          "write": 1090962
+        },
+        "case": "D",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 20571,
+            "sha256": "65b13c764f3aad0ff6fb7a53f7937f0b1d2fab833153953be506aceff481edbb"
+          },
+          "OUTCOME.json": {
+            "bytes": 2237,
+            "sha256": "9607ed0f5121db999ca54f1a9b7c2245fcc8a3abd6ddb981e554ac73f2686552"
+          },
+          "PULSE.json": {
+            "bytes": 193,
+            "sha256": "12bbd15770f95b976acb392dc57994303bf7a7f3a462689fef1ebedd6169fda6"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 4.515625,
+          "memory_limit": 1073741824,
+          "peak_commit": 15998976,
+          "read": 11891439,
+          "wall": 4.777822000003653,
+          "write": 42386
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        },
+        {
+          "event": "kernel_block",
+          "kind": "adaptive",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        }
+      ],
+      "G_log_visits": [
+        {
+          "event": "log_visit",
+          "index": 0,
+          "kind": "single",
+          "lane": "G",
+          "removed": [
+            "l:b:p1:0:0"
+          ]
+        }
+      ],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "G",
+        "kind": "single",
+        "removed": [
+          "l:b:p1:0:0"
+        ],
+        "cuts": [
+          5
+        ],
+        "source_identity": "9ad91840be903a0148e81284a43ab7a3ab6873d1f2755bca5df27f9e3df4c4df"
+      },
+      "born_signatures": 12,
+      "leaf_arrivals": 12
+    },
+    "E": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "6a8303fd09b40cbb0a79dc96335abea9cd631dff8f3765773fad39f819f981fb",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "771e40096687200ea5a723b7ffc9bc9dda3e1c72aec0a2ba6b5c69ed87837321"
+      },
+      "lanes": {
+        "G": {
+          "measurement": null,
+          "reason": "P-POSITIVE",
+          "status": "UNVISITED",
+          "tally": null
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0,
+            "digest": "b1af10e6ce5485109da20b1b1ade1ad9e01119a65448318e4e7cf1b63025f20f",
+            "events": 45,
+            "ops": 59512,
+            "pending": {
+              "kernel_scope": "fixed",
+              "seed": [
+                0,
+                [
+                  1,
+                  1
+                ],
+                false
+              ]
+            },
+            "state_stack": [
+              {
+                "a": 0,
+                "b": 0,
+                "born_bank": 1,
+                "born_center": "b:p3:0",
+                "cut": 3,
+                "host": "p3",
+                "ordered": [
+                  "l:b:p3:0:0",
+                  "b:p3:0"
+                ],
+                "type": "arm"
+              },
+              {
+                "a": 0,
+                "b": 1,
+                "born_bank": 1,
+                "born_center": "b:p1:0",
+                "cut": 4,
+                "host": "p1",
+                "ordered": [
+                  "l:b:p1:0:0",
+                  "b:p1:0"
+                ],
+                "type": "arm"
+              }
+            ],
+            "states": 5,
+            "wall": 0.009244399989256635,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "statistics": {},
+            "witness": "c70982a265d6349556fa265799954033510d98ce1f50413f22dfacbc6500d52c"
+          }
+        }
+      },
+      "g_gate": {
+        "case": "E",
+        "eligible": false,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "7e5adbd49181e91060e4afb558a0de2e097e3b5dd289e0ec70f4a3cd5d652205",
+        "p_status": "POSITIVE",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "771e40096687200ea5a723b7ffc9bc9dda3e1c72aec0a2ba6b5c69ed87837321"
+      },
+      "counters": {
+        "attempts": 1,
+        "events": 45,
+        "ops": 59512,
+        "states": 5
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 0,
+          "cpu": 0,
+          "events": 0,
+          "ops": 0,
+          "states": 0,
+          "wall": 0
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0,
+          "events": 45,
+          "ops": 59512,
+          "states": 5,
+          "wall": 0.009244399989256635
+        }
+      },
+      "controller_io": {
+        "read": 7740,
+        "write": 0
+      },
+      "seal": "3109436978c619f5eda61199064b056e1af2400216e55e9993490c934cb2600f",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 1.578125,
+          "memory_limit": 1073741824,
+          "peak_commit": 15704064,
+          "read": 12926509,
+          "wall": 1.5520022000127938,
+          "write": 1053862
+        },
+        "case": "E",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 2896,
+            "sha256": "b709324222ebce7ba8577806dbeb37b119a7156785acc665739fb8b5be95e88f"
+          },
+          "OUTCOME.json": {
+            "bytes": 1680,
+            "sha256": "6784904966eabe692c1dcd432c11d1791303f10539ddae6b7bd2d46d97ce96f6"
+          },
+          "PULSE.json": {
+            "bytes": 182,
+            "sha256": "06010e2b8400711bc0b58ee079d512e64ae30875be53d5b9c51748927e9e9481"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 0.578125,
+          "memory_limit": 1073741824,
+          "peak_commit": 15704064,
+          "read": 11873175,
+          "wall": 0.5520022000127938,
+          "write": 5286
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "POSITIVE"
+        }
+      ],
+      "G_log_visits": [],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "P",
+        "kind": "terminal-arm",
+        "removed": [
+          "b:p1:1",
+          "l:b:p1:1:0"
+        ],
+        "cuts": [
+          5,
+          5
+        ],
+        "source_identity": "94691ef8edbfb6e8745f9a7d3fca55235e486acfb5935572a4d956df908f9703"
+      },
+      "born_signatures": 0,
+      "leaf_arrivals": 0
+    },
+    "F": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "57e88e2a8baa6cf077e17251563e5bdd1468907c0b325682c5b1f398a926c3e9",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "ca130f02306f787216d907fe99d09f6969ada4bbfe9197ffece1131887d708c3"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 1.40625,
+            "digest": "14046f0055e84c64c18f5507fca530a6ba009a96e57fc44c4c9995d694cb1256",
+            "events": 73667,
+            "ops": 30130920,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p1:0:2",
+                4
+              ],
+              [
+                "p1",
+                10
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "l:p0:0",
+                9
+              ],
+              [
+                "p2",
+                3
+              ],
+              [
+                "p3",
+                8
+              ],
+              [
+                "b:p3:0",
+                2
+              ],
+              [
+                "l:b:p3:0:0",
+                5
+              ],
+              [
+                "p4",
+                6
+              ],
+              [
+                "l:p4:0",
+                7
+              ]
+            ],
+            "states": 73647,
+            "wall": 1.4397477000020444,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 23,
+            "witness": "c1de78c242a6c1078e48e30fbbc8036486e4c4fc5a86544d7554cab93cd61c9f"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "ef56cbcd07f3477c225c71514b534f8a9b5a64b6504c6af245f7fa79dbf4b6e9",
+            "events": 608,
+            "ops": 696528,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p3:0:0",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p1:0:2",
+                "l:b:p1:0:1",
+                [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 222,
+            "wall": 0.03943040000740439,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-disconnected": 2,
+              "arm-endpoint-parity": 2,
+              "arm-trails": 12,
+              "host-type-parity": 4,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 12,
+              "leaf-disconnected": 92
+            },
+            "witness": null
+          }
+        }
+      },
+      "g_gate": {
+        "case": "F",
+        "eligible": true,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "f57c0fb2caa1077e28df9322919f5b8014c01d6e0b42b2bd182899fd02354b59",
+        "p_status": "EXHAUSTED",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "ca130f02306f787216d907fe99d09f6969ada4bbfe9197ffece1131887d708c3"
+      },
+      "counters": {
+        "attempts": 2,
+        "events": 74275,
+        "ops": 30827448,
+        "states": 73869
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 1,
+          "cpu": 1.40625,
+          "events": 73667,
+          "ops": 30130920,
+          "states": 73647,
+          "wall": 1.4397477000020444
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0.03125,
+          "events": 608,
+          "ops": 696528,
+          "states": 222,
+          "wall": 0.03943040000740439
+        }
+      },
+      "controller_io": {
+        "read": 28381,
+        "write": 0
+      },
+      "seal": "fdd51c16e05c9061bcd77df07acd57ebbd82b8ac65015e31ddb8c18fa5cdcebe",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 2.921875,
+          "memory_limit": 1073741824,
+          "peak_commit": 15785984,
+          "read": 12963475,
+          "wall": 2.981195799977286,
+          "write": 1079970
+        },
+        "case": "F",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 20455,
+            "sha256": "fd87512547ca79302cba5e459f5a95be2e436c81a01224fe03e54d5e53befdd7"
+          },
+          "OUTCOME.json": {
+            "bytes": 2230,
+            "sha256": "bae036dc697e7ffae7954b7bdf12af9595cc701f522188615edc0229300b54dc"
+          },
+          "PULSE.json": {
+            "bytes": 192,
+            "sha256": "9de0fb3e297480252ee0cb6a8f48f5fc0e1ec37e6214e8e5396fc72c4dc3cfb6"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 1.921875,
+          "memory_limit": 1073741824,
+          "peak_commit": 15785984,
+          "read": 11892022,
+          "wall": 1.9811957999772858,
+          "write": 31394
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        },
+        {
+          "event": "kernel_block",
+          "kind": "adaptive",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        }
+      ],
+      "G_log_visits": [
+        {
+          "event": "log_visit",
+          "index": 0,
+          "kind": "single",
+          "lane": "G",
+          "removed": [
+            "l:b:p1:0:0"
+          ]
+        }
+      ],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "G",
+        "kind": "single",
+        "removed": [
+          "l:b:p1:0:0"
+        ],
+        "cuts": [
+          11
+        ],
+        "source_identity": "0a99db18912309420c89bdca971698ee6e754ec73f30caceac4ce742d6269739"
+      },
+      "born_signatures": 12,
+      "leaf_arrivals": 12
+    },
+    "G": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "3aab35771b23be424ba8d8ca4eca8b4756070f02579b35c41bb1b601be092aec",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "584ec971e4df59247cfe82f35f31700f76a93538755de16a291e12ae7c0d646a"
+      },
+      "lanes": {
+        "G": {
+          "measurement": null,
+          "reason": "P-POSITIVE",
+          "status": "UNVISITED",
+          "tally": null
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "4592f6308b27bf85d270a7545a8aaa96572fa7d1c5d32b9da5e892abde4bd584",
+            "events": 114,
+            "ops": 183472,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                0,
+                [
+                  0
+                ],
+                false
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p1:0:1",
+                "l:p1:0",
+                [
+                  [
+                    -2,
+                    0
+                  ],
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              [
+                "l:b:p1:1:1",
+                "l:p1:1",
+                [
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 44,
+            "wall": 0.019738600007258356,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "statistics": {
+              "arm-trails": 5,
+              "distinct-born-state": 2,
+              "leaf-arrivals": 5,
+              "leaf-disconnected": 12
+            },
+            "witness": "a22ea456326eff8afa053da882fa19dae1c26fc69f4e504bd8554aed811d16b2"
+          }
+        }
+      },
+      "g_gate": {
+        "case": "G",
+        "eligible": false,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "8a208bb5a839d6ccaed111272b58476ae3a924182eabeaff30bd902e7e40285a",
+        "p_status": "POSITIVE",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "584ec971e4df59247cfe82f35f31700f76a93538755de16a291e12ae7c0d646a"
+      },
+      "counters": {
+        "attempts": 1,
+        "events": 114,
+        "ops": 183472,
+        "states": 44
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 0,
+          "cpu": 0,
+          "events": 0,
+          "ops": 0,
+          "states": 0,
+          "wall": 0
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0.015625,
+          "events": 114,
+          "ops": 183472,
+          "states": 44,
+          "wall": 0.019738600007258356
+        }
+      },
+      "controller_io": {
+        "read": 17302,
+        "write": 0
+      },
+      "seal": "382de99f7697f12450b26f02ff35acc15493bec68a774a4e78ad873eb78e422b",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 1.671875,
+          "memory_limit": 1073741824,
+          "peak_commit": 16015360,
+          "read": 12946398,
+          "wall": 1.6275500000047032,
+          "write": 1063453
+        },
+        "case": "G",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 12517,
+            "sha256": "143ed3fc0d514716f2c8ca9d3c9ead24054bb6ce6b6bb6c6163367900a66c0fe"
+          },
+          "OUTCOME.json": {
+            "bytes": 1647,
+            "sha256": "94e02ea85291c0924de5a93bb0279ab30a2a895f5f383bc54d3c947ebc755946"
+          },
+          "PULSE.json": {
+            "bytes": 185,
+            "sha256": "735ff7d2d4d1c874fafde3edc786a87e9bdef94a4191a6ba087a07370c9fb911"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 0.671875,
+          "memory_limit": 1073741824,
+          "peak_commit": 16015360,
+          "read": 11883473,
+          "wall": 0.6275500000047032,
+          "write": 14877
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        },
+        {
+          "event": "kernel_block",
+          "kind": "adaptive",
+          "lane": "P",
+          "status": "POSITIVE"
+        }
+      ],
+      "G_log_visits": [],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "P",
+        "kind": "two-leaves",
+        "removed": [
+          "l:b:p1:0:1",
+          "l:p1:0"
+        ],
+        "cuts": [
+          5,
+          5
+        ],
+        "source_identity": "ad607bd6253cbc7642601322b0ef5139053c776c04feac6cb14bae14017a627b"
+      },
+      "born_signatures": 5,
+      "leaf_arrivals": 5
+    },
+    "H": {
+      "bindings": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "5155f9a0f0ae1d20d592b193ebb4e218da963e9d3254b7606e5040b8abac3443",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "53996bb443fa45f03ed4bd9286ae2600202d95fc8d8d47abb9b9b167dbaaf733"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.125,
+            "digest": "799a13dfa83a141b0af6bb4f11895fabd420f1e23fae13b4d7e6008876321ef0",
+            "events": 7853,
+            "ops": 3270144,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "p1",
+                8
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "p2",
+                2
+              ],
+              [
+                "p3",
+                7
+              ],
+              [
+                "b:p3:0",
+                3
+              ],
+              [
+                "l:b:p3:0:0",
+                4
+              ],
+              [
+                "l:b:p3:0:1",
+                6
+              ],
+              [
+                "p4",
+                5
+              ]
+            ],
+            "states": 7832,
+            "wall": 0.1690993000229355,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 20,
+            "witness": "564a2105b4916d95511257cbdb2ea5d48fae2cbd691700794ad8138e48d9c930"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0,
+            "digest": "28ab2c3242cf95ad6d31b77f3ab13361c0422e4f553090e501a7351796a65c0c",
+            "events": 136,
+            "ops": 171344,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p3:0:1",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p3:0:0",
+                "l:b:p1:0:1",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 50,
+            "wall": 0.015029800008051097,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-endpoint-parity": 2,
+              "arm-trails": 2,
+              "kernel-outside-parity-or-size": 2,
+              "leaf-arrivals": 2,
+              "leaf-disconnected": 24
+            },
+            "witness": null
+          }
+        }
+      },
+      "g_gate": {
+        "case": "H",
+        "eligible": true,
+        "event": "g_gate",
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "p_receipt": "9fafce7f1d73b4dfb7fa292ed551ec14cc3b1c27e566e331aab2bd65e8a67330",
+        "p_status": "EXHAUSTED",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "53996bb443fa45f03ed4bd9286ae2600202d95fc8d8d47abb9b9b167dbaaf733"
+      },
+      "counters": {
+        "attempts": 2,
+        "events": 7989,
+        "ops": 3441488,
+        "states": 7882
+      },
+      "lane_counters": {
+        "G": {
+          "attempts": 1,
+          "cpu": 0.125,
+          "events": 7853,
+          "ops": 3270144,
+          "states": 7832,
+          "wall": 0.1690993000229355
+        },
+        "P": {
+          "attempts": 1,
+          "cpu": 0,
+          "events": 136,
+          "ops": 171344,
+          "states": 50,
+          "wall": 0.015029800008051097
+        }
+      },
+      "controller_io": {
+        "read": 12071,
+        "write": 0
+      },
+      "seal": "2b02d39a8ce4b33e7742aae85c3830e5cef5c9749fd3f77cc176596a54c70e6b",
+      "worker_seal": {
+        "booked": {
+          "active_process_limit": 1,
+          "cpu": 1.671875,
+          "memory_limit": 1073741824,
+          "peak_commit": 15781888,
+          "read": 12935147,
+          "wall": 1.6964769000187516,
+          "write": 1058591
+        },
+        "case": "H",
+        "files": {
+          "EVENTS.jsonl": {
+            "bytes": 6034,
+            "sha256": "6fe939c7429ce482f67fdc2b2d4da2aa298e1f4d30f8680814b65136cea3e205"
+          },
+          "OUTCOME.json": {
+            "bytes": 2136,
+            "sha256": "e189130e67d1b8a21d0a1017880f8af1c139fae5c2d18e61fae638e41caea45f"
+          },
+          "PULSE.json": {
+            "bytes": 189,
+            "sha256": "7d67ab56893f2896fecac3706187b87447945cee5a24807c31602917a126e074"
+          }
+        },
+        "native": {
+          "active_process_limit": 1,
+          "cpu": 0.671875,
+          "memory_limit": 1073741824,
+          "peak_commit": 15781888,
+          "read": 11878212,
+          "wall": 0.6964769000187516,
+          "write": 10015
+        }
+      },
+      "recorded_kernel_blocks": [
+        {
+          "event": "kernel_block",
+          "kind": "fixed",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        },
+        {
+          "event": "kernel_block",
+          "kind": "adaptive",
+          "lane": "P",
+          "status": "EXHAUSTED"
+        }
+      ],
+      "G_log_visits": [
+        {
+          "event": "log_visit",
+          "index": 0,
+          "kind": "single",
+          "lane": "G",
+          "removed": [
+            "l:b:p1:0:0"
+          ]
+        }
+      ],
+      "G_log_complete": [],
+      "held_named_witness": {
+        "lane": "G",
+        "kind": "single",
+        "removed": [
+          "l:b:p1:0:0"
+        ],
+        "cuts": [
+          9
+        ],
+        "source_identity": "8ccb7edc7a6763a6d34b7596c5def08cb6352f0284d47b4f255c6b4bfd7ba1df"
+      },
+      "born_signatures": 2,
+      "leaf_arrivals": 2
+    }
+  },
+  "independent_audit": {
+    "artifact": "audit/AUDIT.json",
+    "sha256": "9553ea7bfac62fa5d912dcb45a6999fa51c9221a46cac93647be486dfe65cb8e",
+    "bytes": 141774,
+    "source_sha256": "4419702f29953d8b26575a87f7731cd84b26e4232d43a3f9c97a2ab092df4599",
+    "source_differences": 75,
+    "target_differences": 86,
+    "unvisited_G_logs": 186,
+    "audit_replay": false
+  },
+  "retention": {
+    "sealed_worker_raw_bytes": 152294,
+    "controller_journal_bytes": 2828,
+    "archive_input_bytes": 155122
+  }
+}

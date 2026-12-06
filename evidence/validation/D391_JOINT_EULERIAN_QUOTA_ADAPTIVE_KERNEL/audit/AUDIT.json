@@ -1,0 +1,5226 @@
+{
+  "authority": {
+    "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+    "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2"
+  },
+  "case_reports": {
+    "A": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": "P-POSITIVE",
+        "unvisited_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "visited": []
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "POSITIVE"
+          ]
+        ],
+        "counts": {},
+        "distinct_seeds_at_leaf_stage": 0,
+        "distinct_signature_examples": [],
+        "first_mechanism_raw_offsets": {},
+        "multi_signature_seeds": 0,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 1,
+        "events": 43,
+        "ops": 58488,
+        "states": 5
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "5236621ffbd74386f8c84f514eb96f9f5187d5985e5ed4c63353034e4dae0e86",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "0f06c0045be69da0fe48fd805b9ceab02feaddb0bf68a851970bf7f6d8f50a4e"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 1.625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16453632,
+        "read": 12924917,
+        "wall": 1.595649000024423,
+        "write": 1053771
+      },
+      "controller": {
+        "case": "A",
+        "controller_io": {
+          "read": 7635,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 0
+        },
+        "seal": "3b32f6a14e59cd04d4e98a639cf17bdcba1d4f5ab8d2e2980f0e95a65e001579"
+      },
+      "event_types": {
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 1,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "ce05a212f7f43037c756c56ddbbc60d5d44b1b3ae3e44454563c2c15db7a86d9",
+        "raw_offset": 2430,
+        "receipt": {
+          "case": "A",
+          "eligible": false,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "231a49a375567f02b8ba1923f61d2dcfd607390435426a1569176e58a1b033f1",
+          "p_status": "POSITIVE",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "0f06c0045be69da0fe48fd805b9ceab02feaddb0bf68a851970bf7f6d8f50a4e"
+        }
+      },
+      "lane_status": {
+        "G": "UNVISITED",
+        "P": "POSITIVE"
+      },
+      "lanes": {
+        "G": {
+          "measurement": null,
+          "reason": "P-POSITIVE",
+          "status": "UNVISITED",
+          "tally": null
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "a999d8e93adb5b680d1a7330246f1010d035a6f283be4875b6a0d45c242b2bb3",
+            "events": 43,
+            "ops": 58488,
+            "pending": {
+              "kernel_scope": "fixed",
+              "seed": [
+                0,
+                [
+                  1,
+                  1
+                ],
+                false
+              ]
+            },
+            "state_stack": [
+              {
+                "a": 0,
+                "b": 0,
+                "born_bank": 1,
+                "born_center": "b:p1:0",
+                "cut": 2,
+                "host": "p1",
+                "ordered": [
+                  "l:b:p1:0:0",
+                  "b:p1:0"
+                ],
+                "type": "arm"
+              },
+              {
+                "a": 0,
+                "b": 1,
+                "born_bank": 0,
+                "born_center": "b:p1:1",
+                "cut": 3,
+                "host": "p1",
+                "ordered": [
+                  "b:p1:1",
+                  "l:b:p1:1:0"
+                ],
+                "type": "arm"
+              }
+            ],
+            "states": 5,
+            "wall": 0.009324600017862394,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "statistics": {},
+            "witness": "644865d8ca023916f09da9d54bf94bc18a20ad1527c33da11f015cacd9c415cb"
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16453632,
+        "read": 11871672,
+        "wall": 0.595649000024423,
+        "write": 5195
+      },
+      "ordinal_event_rows": 6,
+      "positives": {
+        "P": {
+          "cuts": [
+            4,
+            4
+          ],
+          "digest": "644865d8ca023916f09da9d54bf94bc18a20ad1527c33da11f015cacd9c415cb",
+          "history_summary": {
+            "arms": 3,
+            "direct_counts": {
+              "p0": 1,
+              "p2": 1
+            },
+            "fixed": true,
+            "kernel_order": 5,
+            "last_step": {
+              "a": 0,
+              "b": 1,
+              "born_bank": 1,
+              "born_center": "b:p1:2",
+              "cut": 4,
+              "host": "p1",
+              "ordered": [
+                "l:b:p1:2:0",
+                "b:p1:2"
+              ],
+              "type": "arm"
+            },
+            "leaf_pairs": 0,
+            "mask": 0,
+            "reverse": false
+          },
+          "kind": "terminal-arm",
+          "ordered_gap_names": [
+            "l:b:p1:2:0",
+            "b:p1:2"
+          ],
+          "raw_offset": 392,
+          "registration_index": 7,
+          "removed": [
+            "b:p1:2",
+            "l:b:p1:2:0"
+          ],
+          "source_differences": 8,
+          "target_differences": 10
+        }
+      },
+      "raw_bytes": 5312,
+      "seal": {
+        "bytes": 643,
+        "sha256": "3b32f6a14e59cd04d4e98a639cf17bdcba1d4f5ab8d2e2980f0e95a65e001579"
+      }
+    },
+    "B": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": null,
+        "unvisited_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "visited": [
+          {
+            "index": 0,
+            "kind": "single",
+            "raw_offset": 31020,
+            "removed": [
+              "l:b:p1:0:0"
+            ]
+          }
+        ]
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "EXHAUSTED"
+          ],
+          [
+            "adaptive",
+            "EXHAUSTED"
+          ]
+        ],
+        "counts": {
+          "EXHAUSTED": 10,
+          "HOST_TYPE_PARITY": 10,
+          "arrivals": 20,
+          "born_signatures": 20
+        },
+        "distinct_seeds_at_leaf_stage": 16,
+        "distinct_signature_examples": [
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 1,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 1336
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "raw_offset": 392,
+            "seed_id": "6066192a50d3510b8dc60d12ac4f4cda41973cce60b693b5b03281f1f62a8e5e",
+            "signature_id": "7f7a6e5d08d4b8902f50c40bc08802bd3772ce3152f7a09c42cc5ccae137699c"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 2,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 3470
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "raw_offset": 2526,
+            "seed_id": "6066192a50d3510b8dc60d12ac4f4cda41973cce60b693b5b03281f1f62a8e5e",
+            "signature_id": "d36e6429c15d919b56541f964bb29b88cb5697b81510f8de029df162ded252dc"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 3,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 6265
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "raw_offset": 5322,
+            "seed_id": "39ddfe38b836d47bfbd97b939cffd1569e144c4e0071ca3124eb07072849065b",
+            "signature_id": "7f7a6e5d08d4b8902f50c40bc08802bd3772ce3152f7a09c42cc5ccae137699c"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 4,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 7536
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "raw_offset": 6593,
+            "seed_id": "39ddfe38b836d47bfbd97b939cffd1569e144c4e0071ca3124eb07072849065b",
+            "signature_id": "d36e6429c15d919b56541f964bb29b88cb5697b81510f8de029df162ded252dc"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 5,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 8878
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p0": 3,
+              "p2": 2
+            },
+            "raw_offset": 7936,
+            "seed_id": "e3e3dedfb3eb98e61f2065b8af61418ac13041f374c615c65728b5e4402ea648",
+            "signature_id": "f6685d53ea3c2c03f4980b9239cb0714e190c72a9405a010202fffe0694fcbf2"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 6,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 10941
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p0": 3,
+              "p2": 2
+            },
+            "raw_offset": 9999,
+            "seed_id": "e3e3dedfb3eb98e61f2065b8af61418ac13041f374c615c65728b5e4402ea648",
+            "signature_id": "bb2cbec12c51f460a6c224e8534a1de8af01640e481cc10a31b3b6bacb667440"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 7,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 13734
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p0": 2,
+              "p2": 3
+            },
+            "raw_offset": 12793,
+            "seed_id": "c0774879164ae52b9c1379f0fa1662ee63ab83964b1407ffff9f4d9692aaf289",
+            "signature_id": "c834183ef2a82906ab986c835705d0df367ae0791b27f46b1fa0aff3916770d8"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 8,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 15010
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p0": 2,
+              "p2": 3
+            },
+            "raw_offset": 14069,
+            "seed_id": "c0774879164ae52b9c1379f0fa1662ee63ab83964b1407ffff9f4d9692aaf289",
+            "signature_id": "1aaf62818877773c9f15ccf0949b21d782e11636d3e3a70a6f967c207a43093b"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 9,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 16199
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p0": 3
+            },
+            "raw_offset": 15345,
+            "seed_id": "e940ef9bf5435bd245b4699850da9cf9eb3abe798dc94b1a4ad43fed6f9689b3",
+            "signature_id": "42465ac8c6a6c04a9ee7af8b627853d896a5495e1196c730d98d199a0bd757a1"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 10,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 18183
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p0": 1
+            },
+            "raw_offset": 17330,
+            "seed_id": "0c217584b9b881f790f3fc989a1e2fbfa81c936efa79a5d1313c44f925846f7c",
+            "signature_id": "27d4ebc80d763c3cb9342d0db3b454d8954564e67548ef4693a6d0bab6816319"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 11,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 19365
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p2": 1
+            },
+            "raw_offset": 18511,
+            "seed_id": "436a999d44bd8c66c566b7c3ae9206bbe8acb8a6f6bc77cea6587dd78d6a6a98",
+            "signature_id": "2c4cae527324bc7f0bf74e07efdb07173d194d00df98bf1c9dd6961f47b0f7ab"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 12,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 20546
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p2": 3
+            },
+            "raw_offset": 19693,
+            "seed_id": "6ecfc82c0467ee6e15a2ea76b63493607c0e6f5b6ffbd9ffff37e784f623ea21",
+            "signature_id": "a70650c23f064895f2b6600cf91b9e7a02f4f811a1fa7f680bd43a046cf3f23f"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 13,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 21721
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 2,
+              "p0": 3
+            },
+            "raw_offset": 20867,
+            "seed_id": "b699ef60045db357624ed8b8557686e8e35314c0e5463b2b78540e34d9682831",
+            "signature_id": "1de39bc869bac825c95e13ed217015b904c07daf0822ec672ad40ba53ec07cf0"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 14,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 22895
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 2,
+              "p0": 1
+            },
+            "raw_offset": 22042,
+            "seed_id": "5b82cc80de6f02b0e15c2a55f8824e60a72658e3c81a2d92fe5552156a2ab57d",
+            "signature_id": "760f29f5e18763f203346783c62e10a1572b3a03bc22fd2c3bc4aa81ca926d5e"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 15,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 24077
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 2,
+              "p2": 1
+            },
+            "raw_offset": 23223,
+            "seed_id": "8ab49760f47221561f80b0f61ff0bc99e57a02fd147393b9f8ae0b9ee5b2c578",
+            "signature_id": "b75a9e5eade00d92d9b658f5af1caae32ad61756b9f7bd07c09815271073edfd"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 16,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 25258
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 2,
+              "p2": 3
+            },
+            "raw_offset": 24405,
+            "seed_id": "7ca0e5e71fae6ffed83c1b7a24a5ae44d87f55e44e9059efbc4c7e6dcbc23dc9",
+            "signature_id": "3a3d621b883923d393feaa3520219cd817d6f3693a0d10f4b48d9bb4b0b7317d"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 17,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 26340
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1,
+              "p0": 3,
+              "p2": 0
+            },
+            "raw_offset": 25579,
+            "seed_id": "34f96e337a22eff637bc37c1e8a3b47e6d8e59fce63d95badef5101e1b02792e",
+            "signature_id": "55d9ae8d328a886d31cfde6684c84aff958bd8fa92b8ab6102d21c5a57577a25"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 18,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 27420
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1,
+              "p0": 0,
+              "p2": 3
+            },
+            "raw_offset": 26660,
+            "seed_id": "6e079853bf68f0a43bfa7d09782881a5817651734740931707f24e02b7ca8f2b",
+            "signature_id": "733609ff4f23e2de2d34c0c81ce541ebfd107bf82ec9de57106bfcefa5264ac7"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 19,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 28507
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1
+            },
+            "raw_offset": 27740,
+            "seed_id": "c66cdef0c62949c6140d9cace00140c052ad98324cab8be610788355ea125837",
+            "signature_id": "af85bf6b0c30df71ee0476361390583e92609176d18b8c4d4cfaa2a542ed87db"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 20,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 29586
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1
+            },
+            "raw_offset": 28820,
+            "seed_id": "c6c854e06e49714f8ccf3f573c5ae73168b8327d9f3ffe523a975c35d650f85a",
+            "signature_id": "af85bf6b0c30df71ee0476361390583e92609176d18b8c4d4cfaa2a542ed87db"
+          }
+        ],
+        "first_mechanism_raw_offsets": {
+          "adaptive/distinct-born-state": 11200,
+          "adaptive/host-type-parity": 9137,
+          "adaptive/leaf-disconnected": 16449,
+          "fixed/distinct-born-state": 3729,
+          "fixed/leaf-disconnected": 1595
+        },
+        "multi_signature_seeds": 4,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 2,
+        "events": 10280,
+        "ops": 4573624,
+        "states": 10089
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "ea601b0ae6e2e649941d14bef71afe0f3d8cd9013bf7c8959d68c2e626fb523c",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "5fc7c0a4b0245e581471ae6fdde7aaab08ff301a68557f4421f214d46a2d5658"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 1.84375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15773696,
+        "read": 12986037,
+        "wall": 1.8690404999942984,
+        "write": 1085522
+      },
+      "controller": {
+        "case": "B",
+        "controller_io": {
+          "read": 38767,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2048
+        },
+        "seal": "fcbc59cc3a04f56e438ecb012bfedbc9722d0ed105cd90bc05aba261b0f6cdbf"
+      },
+      "event_types": {
+        "attempt_finish": 2,
+        "attempt_start": 2,
+        "born_signature": 20,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 2,
+        "leaf_arrival": 20,
+        "leaf_outcome": 20,
+        "log_visit": 1,
+        "mechanism": 5,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "861024e35d79a7b244640cf29e8d2a751e2d1bdb8c6d99af112a7cf9ce1a9c7f",
+        "raw_offset": 30606,
+        "receipt": {
+          "case": "B",
+          "eligible": true,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "ec0b51cfb28d36158650675bca1628429a8a20447e276a20237d18128921e120",
+          "p_status": "EXHAUSTED",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "5fc7c0a4b0245e581471ae6fdde7aaab08ff301a68557f4421f214d46a2d5658"
+        }
+      },
+      "lane_status": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.234375,
+            "digest": "82e04cfe8c23f084cb342727904b8167318c8cf0fe3ad8603724bfa658992d4a",
+            "events": 9962,
+            "ops": 4130152,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "p1",
+                8
+              ],
+              [
+                "b:p1:1",
+                2
+              ],
+              [
+                "l:b:p1:1:0",
+                4
+              ],
+              [
+                "l:b:p1:1:1",
+                5
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "l:p0:0",
+                6
+              ],
+              [
+                "p2",
+                7
+              ],
+              [
+                "l:p2:0",
+                3
+              ]
+            ],
+            "states": 9943,
+            "wall": 0.2435193999845069,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 22,
+            "witness": "5d737762f25249be8bc4c723549969540db068a63462745a872579fc81f8b030"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "2f88fbe2fd48fd077247bfd2778bc86d64daee35b835c422dc88717da6521133",
+            "events": 318,
+            "ops": 443472,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p1:0:1",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    -2,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p1:1:1",
+                "l:b:p1:1:0",
+                [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 146,
+            "wall": 0.03408690000651404,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-trails": 20,
+              "distinct-born-state": 4,
+              "host-type-parity": 10,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 20,
+              "leaf-disconnected": 32
+            },
+            "witness": null
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.84375,
+        "memory_limit": 1073741824,
+        "peak_commit": 15773696,
+        "read": 11902596,
+        "wall": 0.8690404999942984,
+        "write": 36946
+      },
+      "ordinal_event_rows": 75,
+      "positives": {
+        "G": {
+          "cuts": [
+            9
+          ],
+          "digest": "5d737762f25249be8bc4c723549969540db068a63462745a872579fc81f8b030",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 31104,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 9,
+          "target_differences": 10
+        }
+      },
+      "raw_bytes": 35516,
+      "seal": {
+        "bytes": 651,
+        "sha256": "fcbc59cc3a04f56e438ecb012bfedbc9722d0ed105cd90bc05aba261b0f6cdbf"
+      }
+    },
+    "C": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": null,
+        "unvisited_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "visited": [
+          {
+            "index": 0,
+            "kind": "single",
+            "raw_offset": 30486,
+            "removed": [
+              "l:b:p1:0:0"
+            ]
+          }
+        ]
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "EXHAUSTED"
+          ],
+          [
+            "adaptive",
+            "EXHAUSTED"
+          ]
+        ],
+        "counts": {
+          "EXHAUSTED": 6,
+          "HOST_TYPE_PARITY": 14,
+          "arrivals": 20,
+          "born_signatures": 20
+        },
+        "distinct_seeds_at_leaf_stage": 16,
+        "distinct_signature_examples": [
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 1,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 1314
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 0
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:1": 0
+            },
+            "raw_offset": 392,
+            "seed_id": "6066192a50d3510b8dc60d12ac4f4cda41973cce60b693b5b03281f1f62a8e5e",
+            "signature_id": "65c6121233a8a6e5268f132f6b69ccf521ffcce28e76573042aa349aa1fde234"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 2,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 3402
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:1": 1
+            },
+            "raw_offset": 2480,
+            "seed_id": "6066192a50d3510b8dc60d12ac4f4cda41973cce60b693b5b03281f1f62a8e5e",
+            "signature_id": "53187faf07c107aa72f8387b16ed31c9bebfdf0bb71a48a44bb841d0d2b2ef7a"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 3,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 6131
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 0
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:1": 0
+            },
+            "raw_offset": 5210,
+            "seed_id": "39ddfe38b836d47bfbd97b939cffd1569e144c4e0071ca3124eb07072849065b",
+            "signature_id": "65c6121233a8a6e5268f132f6b69ccf521ffcce28e76573042aa349aa1fde234"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 4,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 7380
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:1": 1
+            },
+            "raw_offset": 6459,
+            "seed_id": "39ddfe38b836d47bfbd97b939cffd1569e144c4e0071ca3124eb07072849065b",
+            "signature_id": "53187faf07c107aa72f8387b16ed31c9bebfdf0bb71a48a44bb841d0d2b2ef7a"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 5,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 8700
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 1,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:1": 0,
+              "p0": 3,
+              "p2": 2
+            },
+            "raw_offset": 7780,
+            "seed_id": "e3e3dedfb3eb98e61f2065b8af61418ac13041f374c615c65728b5e4402ea648",
+            "signature_id": "b5caa7b73cd52fb2ee7436200413cc8e324c4f14987bdea862c6c91b34eed783"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 6,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 10719
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:1": 1,
+              "p0": 3,
+              "p2": 2
+            },
+            "raw_offset": 9799,
+            "seed_id": "e3e3dedfb3eb98e61f2065b8af61418ac13041f374c615c65728b5e4402ea648",
+            "signature_id": "efabdef7dfd1f99d4952f9c4c1c1cf80e463b2d5bd611932b60fce76620d3608"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 7,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 13446
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 1,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:1": 0,
+              "p0": 2,
+              "p2": 3
+            },
+            "raw_offset": 12527,
+            "seed_id": "c0774879164ae52b9c1379f0fa1662ee63ab83964b1407ffff9f4d9692aaf289",
+            "signature_id": "304e85c1777e2b13af354e5dd01b0f564b368edec3a9bb7a39dea1b8af3bb8aa"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 8,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 14700
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:1": 1,
+              "p0": 2,
+              "p2": 3
+            },
+            "raw_offset": 13781,
+            "seed_id": "c0774879164ae52b9c1379f0fa1662ee63ab83964b1407ffff9f4d9692aaf289",
+            "signature_id": "349b9353a70cb1e8d0cb34c6ca419a5fdd42202d3221c79506d6737e31913322"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 9,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 15889
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p0": 3
+            },
+            "raw_offset": 15035,
+            "seed_id": "e940ef9bf5435bd245b4699850da9cf9eb3abe798dc94b1a4ad43fed6f9689b3",
+            "signature_id": "42465ac8c6a6c04a9ee7af8b627853d896a5495e1196c730d98d199a0bd757a1"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 10,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 17068
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p0": 1
+            },
+            "raw_offset": 16215,
+            "seed_id": "0c217584b9b881f790f3fc989a1e2fbfa81c936efa79a5d1313c44f925846f7c",
+            "signature_id": "27d4ebc80d763c3cb9342d0db3b454d8954564e67548ef4693a6d0bab6816319"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 11,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 18250
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p2": 1
+            },
+            "raw_offset": 17396,
+            "seed_id": "436a999d44bd8c66c566b7c3ae9206bbe8acb8a6f6bc77cea6587dd78d6a6a98",
+            "signature_id": "2c4cae527324bc7f0bf74e07efdb07173d194d00df98bf1c9dd6961f47b0f7ab"
+          },
+          {
+            "arm_order": [
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1"
+                ],
+                "arrival": 12,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 19431
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 0,
+              "p2": 3
+            },
+            "raw_offset": 18578,
+            "seed_id": "6ecfc82c0467ee6e15a2ea76b63493607c0e6f5b6ffbd9ffff37e784f623ea21",
+            "signature_id": "a70650c23f064895f2b6600cf91b9e7a02f4f811a1fa7f680bd43a046cf3f23f"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 13,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 20591
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:1": 2,
+              "p0": 3
+            },
+            "raw_offset": 19759,
+            "seed_id": "b699ef60045db357624ed8b8557686e8e35314c0e5463b2b78540e34d9682831",
+            "signature_id": "fbf4ae8840d5a285ae47326783a02479f557a8af88e708adbe2a63f99e38108c"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 14,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 21750
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:1": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:1": 2,
+              "p0": 1
+            },
+            "raw_offset": 20919,
+            "seed_id": "5b82cc80de6f02b0e15c2a55f8824e60a72658e3c81a2d92fe5552156a2ab57d",
+            "signature_id": "4ee213a74c1891d6555057d157ed9028e92c7329f6a789e4a7efc83fe75ebb2b"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 15,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 22910
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:1": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:1": 2,
+              "p2": 1
+            },
+            "raw_offset": 22078,
+            "seed_id": "8ab49760f47221561f80b0f61ff0bc99e57a02fd147393b9f8ae0b9ee5b2c578",
+            "signature_id": "476fc5dfd8fdf76ec53410f024b6b0061c683e044b7e1690e33b0bab83b74608"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 16,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 24069
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:1": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:1": 2,
+              "p2": 3
+            },
+            "raw_offset": 23238,
+            "seed_id": "7ca0e5e71fae6ffed83c1b7a24a5ae44d87f55e44e9059efbc4c7e6dcbc23dc9",
+            "signature_id": "9a61711a48c3a9cbb6e4da38581096513418d7184cb7c9903e300cfd3f5e4362"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 17,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 25158
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1,
+              "p0": 3,
+              "p2": 0
+            },
+            "raw_offset": 24397,
+            "seed_id": "34f96e337a22eff637bc37c1e8a3b47e6d8e59fce63d95badef5101e1b02792e",
+            "signature_id": "55d9ae8d328a886d31cfde6684c84aff958bd8fa92b8ab6102d21c5a57577a25"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 18,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 26992
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0,
+              "p0": 0,
+              "p2": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1",
+              "l:p0:0": "p0",
+              "l:p2:0": "p2"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1,
+              "p0": 0,
+              "p2": 3
+            },
+            "raw_offset": 26232,
+            "seed_id": "6e079853bf68f0a43bfa7d09782881a5817651734740931707f24e02b7ca8f2b",
+            "signature_id": "733609ff4f23e2de2d34c0c81ce541ebfd107bf82ec9de57106bfcefa5264ac7"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 19,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 28072
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1
+            },
+            "raw_offset": 27305,
+            "seed_id": "c66cdef0c62949c6140d9cace00140c052ad98324cab8be610788355ea125837",
+            "signature_id": "af85bf6b0c30df71ee0476361390583e92609176d18b8c4d4cfaa2a542ed87db"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 20,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 29158
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:1:0": "b:p1:1",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:b:p1:1:2": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p1:1": 1
+            },
+            "raw_offset": 28392,
+            "seed_id": "c6c854e06e49714f8ccf3f573c5ae73168b8327d9f3ffe523a975c35d650f85a",
+            "signature_id": "af85bf6b0c30df71ee0476361390583e92609176d18b8c4d4cfaa2a542ed87db"
+          }
+        ],
+        "first_mechanism_raw_offsets": {
+          "adaptive/distinct-born-state": 10978,
+          "adaptive/host-type-parity": 8959,
+          "adaptive/leaf-disconnected": 25401,
+          "fixed/distinct-born-state": 3661,
+          "fixed/leaf-disconnected": 1573
+        },
+        "multi_signature_seeds": 4,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 2,
+        "events": 1287,
+        "ops": 984448,
+        "states": 1016
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "f2c0154df5e74fcda1ed935b2cd3a84b51f6829c958847cc69dd5792e254fa8b",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "8880a8bbd55bdf474f23fe85968a509e9b49b755ed9ed62fd999f2b981a7a4a9"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 1.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15769600,
+        "read": 12985082,
+        "wall": 1.6383646000176668,
+        "write": 1084044
+      },
+      "controller": {
+        "case": "C",
+        "controller_io": {
+          "read": 37583,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 0
+        },
+        "seal": "88f3cb98b6a79ca1bc5867e217ffc5644d1e741f024ca1d5ad85b585e22c6991"
+      },
+      "event_types": {
+        "attempt_finish": 2,
+        "attempt_start": 2,
+        "born_signature": 20,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 2,
+        "leaf_arrival": 20,
+        "leaf_outcome": 20,
+        "log_visit": 1,
+        "mechanism": 5,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "0c81f1e81f9a1d74da537f2302d5cc847fcea26400078c6751bfb8acbd962d98",
+        "raw_offset": 30072,
+        "receipt": {
+          "case": "C",
+          "eligible": true,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "47160efc155e4b944cd3fe1c63b5deff710dfb1c800f55c64e72d3936851a219",
+          "p_status": "EXHAUSTED",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "8880a8bbd55bdf474f23fe85968a509e9b49b755ed9ed62fd999f2b981a7a4a9"
+        }
+      },
+      "lane_status": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "ea63e81ed76c0ac08f6e03ea265a8356dfefd0d0d01383651fa434a76f893b25",
+            "events": 853,
+            "ops": 414160,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "p1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "b:p1:1",
+                1
+              ],
+              [
+                "l:b:p1:1:0",
+                3
+              ],
+              [
+                "l:b:p1:1:1",
+                6
+              ],
+              [
+                "l:b:p1:1:2",
+                7
+              ],
+              [
+                "p0",
+                2
+              ],
+              [
+                "l:p0:0",
+                5
+              ],
+              [
+                "p2",
+                8
+              ],
+              [
+                "l:p2:0",
+                4
+              ]
+            ],
+            "states": 834,
+            "wall": 0.025808399979723617,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 23,
+            "witness": "676a1379e1fc005f5139a45cdec4a2742484824a5923d9a5ea627aee5133e6fe"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "563d157b0f9667377ff6fa61d5312c482df3dba1320071993811975f29ea4ce5",
+            "events": 434,
+            "ops": 570288,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [],
+            "states": 182,
+            "wall": 0.03251670001191087,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-trails": 20,
+              "distinct-born-state": 4,
+              "host-type-parity": 14,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 20,
+              "leaf-disconnected": 56
+            },
+            "witness": null
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15769600,
+        "read": 11902296,
+        "wall": 0.6383646000176668,
+        "write": 35468
+      },
+      "ordinal_event_rows": 75,
+      "positives": {
+        "G": {
+          "cuts": [
+            10
+          ],
+          "digest": "676a1379e1fc005f5139a45cdec4a2742484824a5923d9a5ea627aee5133e6fe",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 30570,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 9,
+          "target_differences": 10
+        }
+      },
+      "raw_bytes": 34863,
+      "seal": {
+        "bytes": 653,
+        "sha256": "88f3cb98b6a79ca1bc5867e217ffc5644d1e741f024ca1d5ad85b585e22c6991"
+      }
+    },
+    "D": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": null,
+        "unvisited_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "visited": [
+          {
+            "index": 0,
+            "kind": "single",
+            "raw_offset": 19014,
+            "removed": [
+              "l:b:p1:0:0"
+            ]
+          }
+        ]
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "EXHAUSTED"
+          ],
+          [
+            "adaptive",
+            "EXHAUSTED"
+          ]
+        ],
+        "counts": {
+          "EXHAUSTED": 6,
+          "HOST_TYPE_PARITY": 6,
+          "arrivals": 12,
+          "born_signatures": 12
+        },
+        "distinct_seeds_at_leaf_stage": 12,
+        "distinct_signature_examples": [
+          {
+            "arm_order": [
+              "b:p3:0",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0",
+                  "b:p1:0"
+                ],
+                "arrival": 1,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 1375
+              }
+            ],
+            "b": 2,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p3:0": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:1": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 1
+            },
+            "raw_offset": 392,
+            "seed_id": "952cd84f830d040640cf1457890209240e9ae76c29fbbf6e938a1b242a1fc654",
+            "signature_id": "d2417c4774e67ad2b006af29a20d14e6c8131a8ccbef5d42d8bcdb4d06f5021d"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p3:0"
+                ],
+                "arrival": 2,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 3519
+              }
+            ],
+            "b": 2,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p3:0": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:1": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p3:0": 0
+            },
+            "raw_offset": 2537,
+            "seed_id": "0a723b65d7da81623c69de25f1ba2d947ac9a778847eae7718f2fb6944213905",
+            "signature_id": "bb296a2e7b9e00d56cf6077ff96063f8dd97285b6be0855f4e7b0ba557a411a7"
+          },
+          {
+            "arm_order": [
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0"
+                ],
+                "arrival": 3,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 5113
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 1,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 0,
+              "p0": 4
+            },
+            "raw_offset": 4221,
+            "seed_id": "df5d2aabdd037219e3c4fd8063198a9c494c0145e133d564bdeb7f306426a021",
+            "signature_id": "49f0b859b6ba7644f5e2babc1abd8c5eca8b646c6f99b20481b28bd849334d88"
+          },
+          {
+            "arm_order": [
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0"
+                ],
+                "arrival": 4,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 7066
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 1,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "b:p3:0": 0,
+              "p0": 1
+            },
+            "raw_offset": 6175,
+            "seed_id": "983ab0dba96158c38c47986a27b5bc80e46dc3958719e57715ba41c97e08816b",
+            "signature_id": "c8ad23df11c9aa41a5aea88778f368d12d5d78f93fe5fdc67c8f0b82f33de651"
+          },
+          {
+            "arm_order": [
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0"
+                ],
+                "arrival": 5,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 9125
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 0,
+              "p4": 1
+            },
+            "raw_offset": 8233,
+            "seed_id": "977cb76ceb75d0beb84b32e52046e24033fdb1a984e37b9ebb0de7181897ad0e",
+            "signature_id": "5c2533e28ca53e04bb06eb606a27a1669b7e862615901e761bbfdb74b64e440f"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 6,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 10660
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 3,
+              "p0": 1
+            },
+            "raw_offset": 9769,
+            "seed_id": "6ccaa83e5b2533e60bcbe13f2728ab1f96c7bec3f6f4d950c01ec2814da86502",
+            "signature_id": "67f9d34224f793aedc88f747840fe244fb74423cebadf837d3fb9b527ca32928"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 7,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 11878
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p3:0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 2,
+              "p4": 1
+            },
+            "raw_offset": 10986,
+            "seed_id": "7e2a7e0f06d55e511267f779394af103892b5c0584fa130ee89cc5e151b3e4d3",
+            "signature_id": "4d22bae1f33fa5c697cfa2e84386a2df469e5ca73efa5ccd9e782d943f9a9e86"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 8,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 13088
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p3:0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 3,
+              "p4": 4
+            },
+            "raw_offset": 12197,
+            "seed_id": "7963a62baeacbfc9877fecfeb842806350c2ccb72640db3d195ec4054d34ca24",
+            "signature_id": "6614b0f6ada3e90c7a6196b7cf5e653abfbae1f3572054865591c4981c86d156"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 9,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 14213
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p0:0": "p0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 1,
+              "p0": 4,
+              "p4": 0
+            },
+            "raw_offset": 13414,
+            "seed_id": "41340da9fe3bd2417cd8625f346c2af0be88802a3c54d5bdfb18b5c684759574",
+            "signature_id": "9bc4faff0bdc5fbd2ade50e45c1ebf8a1472630cf4743b2d60124de0dba0871e"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 10,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 15322
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0",
+              "l:p0:0": "p0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p3:0": 3,
+              "p0": 0,
+              "p4": 4
+            },
+            "raw_offset": 14524,
+            "seed_id": "dcef22e08e8040e3a879ed07f4e30758a57a91da1ccfeb8794cff2b23bffae3b",
+            "signature_id": "a310194f8cbcda4239642c155c053ce4f1086202f0a22143b9aab9a042809e24"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 11,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 16440
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 1
+            },
+            "raw_offset": 15635,
+            "seed_id": "ce134b68d955dddb34fbe0566840b813fad1510e92b8f596616659dff8784332",
+            "signature_id": "9dcfe6ad8c0cd081ad1bb88751e9b116cd1d24026230797d823886579e2d8442"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 12,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 17557
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p3:0": 3
+            },
+            "raw_offset": 16753,
+            "seed_id": "d199874764d1cce2b4051f9a7336ca2211edd4a4d76e83585fdff876270c5aee",
+            "signature_id": "16615113d8968206556d5a3b041507eff288aee42565e92065a407f1d3a07052"
+          }
+        ],
+        "first_mechanism_raw_offsets": {
+          "adaptive/arm-disconnected": 9451,
+          "adaptive/arm-endpoint-parity": 3926,
+          "adaptive/host-type-parity": 5363,
+          "adaptive/leaf-disconnected": 7316,
+          "fixed/host-type-parity": 1634
+        },
+        "multi_signature_seeds": 0,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 2,
+        "events": 178226,
+        "ops": 73192816,
+        "states": 177862
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "8f05641879d05b7516adcd08ca292ecf7ff8f1697d55ffef84033ae2a3458738",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "2f795381b68c8611a7f3f3ff47c6c0c7b677c4d74bcd60be4a7cabbdc454b7d3"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 5.515625,
+        "memory_limit": 1073741824,
+        "peak_commit": 15998976,
+        "read": 12963016,
+        "wall": 5.777822000003653,
+        "write": 1090962
+      },
+      "controller": {
+        "case": "D",
+        "controller_io": {
+          "read": 32013,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 26624
+        },
+        "seal": "5481dbc5c6023420b40d823a0639b62065a8c0d9dcd442e5f67d3c050cd462a8"
+      },
+      "event_types": {
+        "attempt_finish": 2,
+        "attempt_start": 2,
+        "born_signature": 12,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 2,
+        "leaf_arrival": 12,
+        "leaf_outcome": 12,
+        "log_visit": 1,
+        "mechanism": 5,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "da396db3eb459ed194067a77a6017651c5156b3f9d0f92b5c38294ccbb9a9ea9",
+        "raw_offset": 18600,
+        "receipt": {
+          "case": "D",
+          "eligible": true,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "4c69b3e32bf6f4132eb36c3b19acde621840f7c31d3980207f2ac141037141e6",
+          "p_status": "EXHAUSTED",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "2f795381b68c8611a7f3f3ff47c6c0c7b677c4d74bcd60be4a7cabbdc454b7d3"
+        }
+      },
+      "lane_status": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 3.90625,
+            "digest": "8db23f7fae7d8af25eb46d14541c725a0c33672e521ffa2006406fe621e9e305",
+            "events": 177670,
+            "ops": 72558256,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "p1",
+                10
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "l:p0:0",
+                4
+              ],
+              [
+                "p2",
+                2
+              ],
+              [
+                "p3",
+                9
+              ],
+              [
+                "b:p3:0",
+                5
+              ],
+              [
+                "l:b:p3:0:0",
+                6
+              ],
+              [
+                "l:b:p3:0:1",
+                7
+              ],
+              [
+                "p4",
+                3
+              ],
+              [
+                "l:p4:0",
+                8
+              ]
+            ],
+            "states": 177658,
+            "wall": 4.135581799986539,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 22,
+            "witness": "b1e13e58399106e06f30ec13d5a38855f8c8ac69a8bca3bdd1a0c2c6ffc31743"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "954aee934a78efdc4a02ce8a194d7011894614bf48f04a8bca63294dfe2d752d",
+            "events": 556,
+            "ops": 634560,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p3:0:1",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p3:0:0",
+                "l:b:p1:0:1",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 204,
+            "wall": 0.041430799989029765,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-disconnected": 2,
+              "arm-endpoint-parity": 2,
+              "arm-trails": 12,
+              "host-type-parity": 6,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 12,
+              "leaf-disconnected": 80
+            },
+            "witness": null
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 4.515625,
+        "memory_limit": 1073741824,
+        "peak_commit": 15998976,
+        "read": 11891439,
+        "wall": 4.777822000003653,
+        "write": 42386
+      },
+      "ordinal_event_rows": 51,
+      "positives": {
+        "G": {
+          "cuts": [
+            5
+          ],
+          "digest": "b1e13e58399106e06f30ec13d5a38855f8c8ac69a8bca3bdd1a0c2c6ffc31743",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 19098,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 11,
+          "target_differences": 12
+        }
+      },
+      "raw_bytes": 23652,
+      "seal": {
+        "bytes": 651,
+        "sha256": "5481dbc5c6023420b40d823a0639b62065a8c0d9dcd442e5f67d3c050cd462a8"
+      }
+    },
+    "E": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": "P-POSITIVE",
+        "unvisited_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "visited": []
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "POSITIVE"
+          ]
+        ],
+        "counts": {},
+        "distinct_seeds_at_leaf_stage": 0,
+        "distinct_signature_examples": [],
+        "first_mechanism_raw_offsets": {},
+        "multi_signature_seeds": 0,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 1,
+        "events": 45,
+        "ops": 59512,
+        "states": 5
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "6a8303fd09b40cbb0a79dc96335abea9cd631dff8f3765773fad39f819f981fb",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "771e40096687200ea5a723b7ffc9bc9dda3e1c72aec0a2ba6b5c69ed87837321"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 1.578125,
+        "memory_limit": 1073741824,
+        "peak_commit": 15704064,
+        "read": 12926509,
+        "wall": 1.5520022000127938,
+        "write": 1053862
+      },
+      "controller": {
+        "case": "E",
+        "controller_io": {
+          "read": 7740,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 0
+        },
+        "seal": "3109436978c619f5eda61199064b056e1af2400216e55e9993490c934cb2600f"
+      },
+      "event_types": {
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 1,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "ae7055a9414e5ada82651e57dba0038a9ee01a9edca4beb2cf7a468e86808616",
+        "raw_offset": 2519,
+        "receipt": {
+          "case": "E",
+          "eligible": false,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "7e5adbd49181e91060e4afb558a0de2e097e3b5dd289e0ec70f4a3cd5d652205",
+          "p_status": "POSITIVE",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "771e40096687200ea5a723b7ffc9bc9dda3e1c72aec0a2ba6b5c69ed87837321"
+        }
+      },
+      "lane_status": {
+        "G": "UNVISITED",
+        "P": "POSITIVE"
+      },
+      "lanes": {
+        "G": {
+          "measurement": null,
+          "reason": "P-POSITIVE",
+          "status": "UNVISITED",
+          "tally": null
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "b1af10e6ce5485109da20b1b1ade1ad9e01119a65448318e4e7cf1b63025f20f",
+            "events": 45,
+            "ops": 59512,
+            "pending": {
+              "kernel_scope": "fixed",
+              "seed": [
+                0,
+                [
+                  1,
+                  1
+                ],
+                false
+              ]
+            },
+            "state_stack": [
+              {
+                "a": 0,
+                "b": 0,
+                "born_bank": 1,
+                "born_center": "b:p3:0",
+                "cut": 3,
+                "host": "p3",
+                "ordered": [
+                  "l:b:p3:0:0",
+                  "b:p3:0"
+                ],
+                "type": "arm"
+              },
+              {
+                "a": 0,
+                "b": 1,
+                "born_bank": 1,
+                "born_center": "b:p1:0",
+                "cut": 4,
+                "host": "p1",
+                "ordered": [
+                  "l:b:p1:0:0",
+                  "b:p1:0"
+                ],
+                "type": "arm"
+              }
+            ],
+            "states": 5,
+            "wall": 0.009244399989256635,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "statistics": {},
+            "witness": "c70982a265d6349556fa265799954033510d98ce1f50413f22dfacbc6500d52c"
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.578125,
+        "memory_limit": 1073741824,
+        "peak_commit": 15704064,
+        "read": 11873175,
+        "wall": 0.5520022000127938,
+        "write": 5286
+      },
+      "ordinal_event_rows": 6,
+      "positives": {
+        "P": {
+          "cuts": [
+            5,
+            5
+          ],
+          "digest": "c70982a265d6349556fa265799954033510d98ce1f50413f22dfacbc6500d52c",
+          "history_summary": {
+            "arms": 3,
+            "direct_counts": {
+              "p0": 1,
+              "p4": 1
+            },
+            "fixed": true,
+            "kernel_order": 7,
+            "last_step": {
+              "a": 0,
+              "b": 2,
+              "born_bank": 0,
+              "born_center": "b:p1:1",
+              "cut": 5,
+              "host": "p1",
+              "ordered": [
+                "b:p1:1",
+                "l:b:p1:1:0"
+              ],
+              "type": "arm"
+            },
+            "leaf_pairs": 0,
+            "mask": 0,
+            "reverse": false
+          },
+          "kind": "terminal-arm",
+          "ordered_gap_names": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "raw_offset": 392,
+          "registration_index": 6,
+          "removed": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "source_differences": 10,
+          "target_differences": 12
+        }
+      },
+      "raw_bytes": 5409,
+      "seal": {
+        "bytes": 651,
+        "sha256": "3109436978c619f5eda61199064b056e1af2400216e55e9993490c934cb2600f"
+      }
+    },
+    "F": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": null,
+        "unvisited_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "visited": [
+          {
+            "index": 0,
+            "kind": "single",
+            "raw_offset": 18898,
+            "removed": [
+              "l:b:p1:0:0"
+            ]
+          }
+        ]
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "EXHAUSTED"
+          ],
+          [
+            "adaptive",
+            "EXHAUSTED"
+          ]
+        ],
+        "counts": {
+          "EXHAUSTED": 8,
+          "HOST_TYPE_PARITY": 4,
+          "arrivals": 12,
+          "born_signatures": 12
+        },
+        "distinct_seeds_at_leaf_stage": 12,
+        "distinct_signature_examples": [
+          {
+            "arm_order": [
+              "b:p3:0",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0",
+                  "b:p1:0"
+                ],
+                "arrival": 1,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 1353
+              }
+            ],
+            "b": 2,
+            "banks": {
+              "b:p1:0": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0"
+            },
+            "offsets": {
+              "b:p1:0": 0
+            },
+            "raw_offset": 392,
+            "seed_id": "952cd84f830d040640cf1457890209240e9ae76c29fbbf6e938a1b242a1fc654",
+            "signature_id": "9bb50f30cf47296faf354d8b01fad8b8fbada7dd5a961dc321f9328b1d518657"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p3:0"
+                ],
+                "arrival": 2,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 3518
+              }
+            ],
+            "b": 2,
+            "banks": {
+              "b:p1:0": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0"
+            },
+            "offsets": {
+              "b:p1:0": 1
+            },
+            "raw_offset": 2558,
+            "seed_id": "0a723b65d7da81623c69de25f1ba2d947ac9a778847eae7718f2fb6944213905",
+            "signature_id": "607bed6c14cc9061622a094a403bda8e4bff2c9e52ceedafa622aaf3f2fba964"
+          },
+          {
+            "arm_order": [
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0"
+                ],
+                "arrival": 3,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 5083
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "p0": 4
+            },
+            "raw_offset": 4213,
+            "seed_id": "df5d2aabdd037219e3c4fd8063198a9c494c0145e133d564bdeb7f306426a021",
+            "signature_id": "040aa2b09ecea68076fae6fd68e4024dac57d3c210262ca112df86e87e9d3017"
+          },
+          {
+            "arm_order": [
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0"
+                ],
+                "arrival": 4,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 6992
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 2,
+              "p0": 1
+            },
+            "raw_offset": 6123,
+            "seed_id": "983ab0dba96158c38c47986a27b5bc80e46dc3958719e57715ba41c97e08816b",
+            "signature_id": "14759040826c03c30cc1fd91141205f344044ab1d6049bdb9bdefb17d8f4c919"
+          },
+          {
+            "arm_order": [
+              "b:p3:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p3:0"
+                ],
+                "arrival": 5,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 8188
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "p4": 1
+            },
+            "raw_offset": 7318,
+            "seed_id": "977cb76ceb75d0beb84b32e52046e24033fdb1a984e37b9ebb0de7181897ad0e",
+            "signature_id": "e4dd29abad637402d1f7d2e58b79f674c048979064d5dcc3412d35e443e2a279"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 6,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 10546
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:p0:0": "p0"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 3,
+              "p0": 1
+            },
+            "raw_offset": 9655,
+            "seed_id": "6ccaa83e5b2533e60bcbe13f2728ab1f96c7bec3f6f4d950c01ec2814da86502",
+            "signature_id": "67f9d34224f793aedc88f747840fe244fb74423cebadf837d3fb9b527ca32928"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 7,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 11757
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p3:0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 2,
+              "p4": 1
+            },
+            "raw_offset": 10865,
+            "seed_id": "7e2a7e0f06d55e511267f779394af103892b5c0584fa130ee89cc5e151b3e4d3",
+            "signature_id": "4d22bae1f33fa5c697cfa2e84386a2df469e5ca73efa5ccd9e782d943f9a9e86"
+          },
+          {
+            "arm_order": [
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0"
+                ],
+                "arrival": 8,
+                "outcome": "HOST_TYPE_PARITY",
+                "raw_offset": 12974
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p3:0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p3:0": 3,
+              "p4": 4
+            },
+            "raw_offset": 12083,
+            "seed_id": "7963a62baeacbfc9877fecfeb842806350c2ccb72640db3d195ec4054d34ca24",
+            "signature_id": "6614b0f6ada3e90c7a6196b7cf5e653abfbae1f3572054865591c4981c86d156"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 9,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 14099
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:p0:0": "p0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 1,
+              "p0": 4,
+              "p4": 0
+            },
+            "raw_offset": 13300,
+            "seed_id": "41340da9fe3bd2417cd8625f346c2af0be88802a3c54d5bdfb18b5c684759574",
+            "signature_id": "9bc4faff0bdc5fbd2ade50e45c1ebf8a1472630cf4743b2d60124de0dba0871e"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 10,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 15208
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0,
+              "p0": 0,
+              "p4": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:p0:0": "p0",
+              "l:p4:0": "p4"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p3:0": 3,
+              "p0": 0,
+              "p4": 4
+            },
+            "raw_offset": 14410,
+            "seed_id": "dcef22e08e8040e3a879ed07f4e30758a57a91da1ccfeb8794cff2b23bffae3b",
+            "signature_id": "a310194f8cbcda4239642c155c053ce4f1086202f0a22143b9aab9a042809e24"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 11,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 16326
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 1
+            },
+            "raw_offset": 15521,
+            "seed_id": "ce134b68d955dddb34fbe0566840b813fad1510e92b8f596616659dff8784332",
+            "signature_id": "9dcfe6ad8c0cd081ad1bb88751e9b116cd1d24026230797d823886579e2d8442"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 12,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 17443
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:0:2": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p3:0": 3
+            },
+            "raw_offset": 16639,
+            "seed_id": "d199874764d1cce2b4051f9a7336ca2211edd4a4d76e83585fdff876270c5aee",
+            "signature_id": "16615113d8968206556d5a3b041507eff288aee42565e92065a407f1d3a07052"
+          }
+        ],
+        "first_mechanism_raw_offsets": {
+          "adaptive/arm-disconnected": 9337,
+          "adaptive/arm-endpoint-parity": 3918,
+          "adaptive/host-type-parity": 5333,
+          "adaptive/leaf-disconnected": 8438,
+          "fixed/leaf-disconnected": 1612
+        },
+        "multi_signature_seeds": 0,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 2,
+        "events": 74275,
+        "ops": 30827448,
+        "states": 73869
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "57e88e2a8baa6cf077e17251563e5bdd1468907c0b325682c5b1f398a926c3e9",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "ca130f02306f787216d907fe99d09f6969ada4bbfe9197ffece1131887d708c3"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 2.921875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15785984,
+        "read": 12963475,
+        "wall": 2.981195799977286,
+        "write": 1079970
+      },
+      "controller": {
+        "case": "F",
+        "controller_io": {
+          "read": 28381,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 10240
+        },
+        "seal": "fdd51c16e05c9061bcd77df07acd57ebbd82b8ac65015e31ddb8c18fa5cdcebe"
+      },
+      "event_types": {
+        "attempt_finish": 2,
+        "attempt_start": 2,
+        "born_signature": 12,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 2,
+        "leaf_arrival": 12,
+        "leaf_outcome": 12,
+        "log_visit": 1,
+        "mechanism": 5,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "e10c3aa7c37c0eff486cac79c145f7f5bddc5a4948f1ea7437bc07343d5ebb8d",
+        "raw_offset": 18484,
+        "receipt": {
+          "case": "F",
+          "eligible": true,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "f57c0fb2caa1077e28df9322919f5b8014c01d6e0b42b2bd182899fd02354b59",
+          "p_status": "EXHAUSTED",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "ca130f02306f787216d907fe99d09f6969ada4bbfe9197ffece1131887d708c3"
+        }
+      },
+      "lane_status": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 1.40625,
+            "digest": "14046f0055e84c64c18f5507fca530a6ba009a96e57fc44c4c9995d694cb1256",
+            "events": 73667,
+            "ops": 30130920,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p1:0:2",
+                4
+              ],
+              [
+                "p1",
+                10
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "l:p0:0",
+                9
+              ],
+              [
+                "p2",
+                3
+              ],
+              [
+                "p3",
+                8
+              ],
+              [
+                "b:p3:0",
+                2
+              ],
+              [
+                "l:b:p3:0:0",
+                5
+              ],
+              [
+                "p4",
+                6
+              ],
+              [
+                "l:p4:0",
+                7
+              ]
+            ],
+            "states": 73647,
+            "wall": 1.4397477000020444,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 23,
+            "witness": "c1de78c242a6c1078e48e30fbbc8036486e4c4fc5a86544d7554cab93cd61c9f"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.03125,
+            "digest": "ef56cbcd07f3477c225c71514b534f8a9b5a64b6504c6af245f7fa79dbf4b6e9",
+            "events": 608,
+            "ops": 696528,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [
+                  1,
+                  1
+                ],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p3:0:0",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p1:0:2",
+                "l:b:p1:0:1",
+                [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 222,
+            "wall": 0.03943040000740439,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-disconnected": 2,
+              "arm-endpoint-parity": 2,
+              "arm-trails": 12,
+              "host-type-parity": 4,
+              "kernel-outside-parity-or-size": 8,
+              "leaf-arrivals": 12,
+              "leaf-disconnected": 92
+            },
+            "witness": null
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 1.921875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15785984,
+        "read": 11892022,
+        "wall": 1.9811957999772858,
+        "write": 31394
+      },
+      "ordinal_event_rows": 51,
+      "positives": {
+        "G": {
+          "cuts": [
+            11
+          ],
+          "digest": "c1de78c242a6c1078e48e30fbbc8036486e4c4fc5a86544d7554cab93cd61c9f",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 18982,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 11,
+          "target_differences": 12
+        }
+      },
+      "raw_bytes": 23529,
+      "seal": {
+        "bytes": 652,
+        "sha256": "fdd51c16e05c9061bcd77df07acd57ebbd82b8ac65015e31ddb8c18fa5cdcebe"
+      }
+    },
+    "G": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": "P-POSITIVE",
+        "unvisited_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "visited": []
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "EXHAUSTED"
+          ],
+          [
+            "adaptive",
+            "POSITIVE"
+          ]
+        ],
+        "counts": {
+          "EXHAUSTED": 4,
+          "POSITIVE": 1,
+          "arrivals": 5,
+          "born_signatures": 5
+        },
+        "distinct_seeds_at_leaf_stage": 3,
+        "distinct_signature_examples": [
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 1,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 1329
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "raw_offset": 392,
+            "seed_id": "f8e65fec62fadd77bfdae699090ddc7bf3035b66066bfd4395622bf76f96a6a2",
+            "signature_id": "3f5246906c86059951b22ff274e4b436d7464f8732a484671b54938166dbac1f"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 2,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 3449
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "raw_offset": 2512,
+            "seed_id": "f8e65fec62fadd77bfdae699090ddc7bf3035b66066bfd4395622bf76f96a6a2",
+            "signature_id": "c0e481b5e739aad032e17a7ca68d76176b6b7be7129e7ccfe6f13e080580fc4a"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 3,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 6223
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "raw_offset": 5287,
+            "seed_id": "8da81c47267e25f89e5e0e7c4a41d0a81b6eb383d9c59b96d1451d78402383aa",
+            "signature_id": "3f5246906c86059951b22ff274e4b436d7464f8732a484671b54938166dbac1f"
+          },
+          {
+            "arm_order": [
+              "b:p1:1",
+              "b:p1:0"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:1",
+                  "b:p1:0"
+                ],
+                "arrival": 4,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 7487
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 1,
+              "b:p1:1": 0
+            },
+            "kind": "fixed",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1"
+            },
+            "offsets": {
+              "b:p1:0": 0,
+              "b:p1:1": 1
+            },
+            "raw_offset": 6551,
+            "seed_id": "8da81c47267e25f89e5e0e7c4a41d0a81b6eb383d9c59b96d1451d78402383aa",
+            "signature_id": "c0e481b5e739aad032e17a7ca68d76176b6b7be7129e7ccfe6f13e080580fc4a"
+          },
+          {
+            "arm_order": [
+              "b:p1:0",
+              "b:p1:1"
+            ],
+            "arrivals": [
+              {
+                "arm_order": [
+                  "b:p1:0",
+                  "b:p1:1"
+                ],
+                "arrival": 5,
+                "outcome": "POSITIVE",
+                "raw_offset": 8808
+              }
+            ],
+            "b": 1,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p1:1": 1,
+              "p1": 1
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p1:1:1": "b:p1:1",
+              "l:p1:0": "p1",
+              "l:p1:1": "p1"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p1:1": 0,
+              "p1": 2
+            },
+            "raw_offset": 7887,
+            "seed_id": "fef0f06f2d8c590e1e5b5caf996669175e3998aa21f90e18f4c7d56a4bfdedf3",
+            "signature_id": "72f596c555a15d9a85bbc1156be23d3dde3c8e532ecdab0b7fc3df5bdae0c099"
+          }
+        ],
+        "first_mechanism_raw_offsets": {
+          "adaptive/leaf-disconnected": 9067,
+          "fixed/distinct-born-state": 3708,
+          "fixed/leaf-disconnected": 1588
+        },
+        "multi_signature_seeds": 2,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 1,
+        "events": 114,
+        "ops": 183472,
+        "states": 44
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "3aab35771b23be424ba8d8ca4eca8b4756070f02579b35c41bb1b601be092aec",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "584ec971e4df59247cfe82f35f31700f76a93538755de16a291e12ae7c0d646a"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 1.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 16015360,
+        "read": 12946398,
+        "wall": 1.6275500000047032,
+        "write": 1063453
+      },
+      "controller": {
+        "case": "G",
+        "controller_io": {
+          "read": 17302,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 0
+        },
+        "seal": "382de99f7697f12450b26f02ff35acc15493bec68a774a4e78ad873eb78e422b"
+      },
+      "event_types": {
+        "attempt_finish": 1,
+        "attempt_start": 1,
+        "born_signature": 5,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 2,
+        "leaf_arrival": 5,
+        "leaf_outcome": 5,
+        "mechanism": 3,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "ea9dbbf15d061b8eaaac9f6b8b020c7e7c9bf1460741eeff545f3cc561372b2d",
+        "raw_offset": 12140,
+        "receipt": {
+          "case": "G",
+          "eligible": false,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "8a208bb5a839d6ccaed111272b58476ae3a924182eabeaff30bd902e7e40285a",
+          "p_status": "POSITIVE",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "584ec971e4df59247cfe82f35f31700f76a93538755de16a291e12ae7c0d646a"
+        }
+      },
+      "lane_status": {
+        "G": "UNVISITED",
+        "P": "POSITIVE"
+      },
+      "lanes": {
+        "G": {
+          "measurement": null,
+          "reason": "P-POSITIVE",
+          "status": "UNVISITED",
+          "tally": null
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "4592f6308b27bf85d270a7545a8aaa96572fa7d1c5d32b9da5e892abde4bd584",
+            "events": 114,
+            "ops": 183472,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                0,
+                [
+                  0
+                ],
+                false
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p1:0:1",
+                "l:p1:0",
+                [
+                  [
+                    -2,
+                    0
+                  ],
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              ],
+              [
+                "l:b:p1:1:1",
+                "l:p1:1",
+                [
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 44,
+            "wall": 0.019738600007258356,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "statistics": {
+              "arm-trails": 5,
+              "distinct-born-state": 2,
+              "leaf-arrivals": 5,
+              "leaf-disconnected": 12
+            },
+            "witness": "a22ea456326eff8afa053da882fa19dae1c26fc69f4e504bd8554aed811d16b2"
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 16015360,
+        "read": 11883473,
+        "wall": 0.6275500000047032,
+        "write": 14877
+      },
+      "ordinal_event_rows": 25,
+      "positives": {
+        "P": {
+          "cuts": [
+            5,
+            5
+          ],
+          "digest": "a22ea456326eff8afa053da882fa19dae1c26fc69f4e504bd8554aed811d16b2",
+          "history_summary": {
+            "arms": 2,
+            "direct_counts": {
+              "p1": 0
+            },
+            "fixed": false,
+            "kernel_order": 3,
+            "last_step": {
+              "a": 1,
+              "b": 1,
+              "cut": 5,
+              "next_phase": [
+                -2,
+                0
+              ],
+              "ordered": [
+                "l:b:p1:0:1",
+                "l:p1:0"
+              ],
+              "phase": [
+                -1,
+                0
+              ],
+              "roles": [
+                "l:b:p1:0:1",
+                "l:p1:0"
+              ],
+              "type": "leaves"
+            },
+            "leaf_pairs": 2,
+            "mask": 0,
+            "reverse": false
+          },
+          "kind": "two-leaves",
+          "ordered_gap_names": [
+            "l:b:p1:0:1",
+            "l:p1:0"
+          ],
+          "raw_offset": 9943,
+          "registration_index": 17,
+          "removed": [
+            "l:b:p1:0:1",
+            "l:p1:0"
+          ],
+          "source_differences": 8,
+          "target_differences": 10
+        }
+      },
+      "raw_bytes": 15002,
+      "seal": {
+        "bytes": 653,
+        "sha256": "382de99f7697f12450b26f02ff35acc15493bec68a774a4e78ad873eb78e422b"
+      }
+    },
+    "H": {
+      "G_log_account": {
+        "completed": [],
+        "incomplete_log": null,
+        "reason": null,
+        "unvisited_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "visited": [
+          {
+            "index": 0,
+            "kind": "single",
+            "raw_offset": 4608,
+            "removed": [
+              "l:b:p1:0:0"
+            ]
+          }
+        ]
+      },
+      "P_structure": {
+        "blocks": [
+          [
+            "fixed",
+            "EXHAUSTED"
+          ],
+          [
+            "adaptive",
+            "EXHAUSTED"
+          ]
+        ],
+        "counts": {
+          "EXHAUSTED": 2,
+          "arrivals": 2,
+          "born_signatures": 2
+        },
+        "distinct_seeds_at_leaf_stage": 2,
+        "distinct_signature_examples": [
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 1,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 1472
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 3,
+              "b:p3:0": 1
+            },
+            "raw_offset": 742,
+            "seed_id": "84968191b7fadc57d6f3960c7b3ecc5dd0db5e03834d9783978a5d00413b4118",
+            "signature_id": "9dcfe6ad8c0cd081ad1bb88751e9b116cd1d24026230797d823886579e2d8442"
+          },
+          {
+            "arm_order": [],
+            "arrivals": [
+              {
+                "arm_order": [],
+                "arrival": 2,
+                "outcome": "EXHAUSTED",
+                "raw_offset": 3205
+              }
+            ],
+            "b": 0,
+            "banks": {
+              "b:p1:0": 0,
+              "b:p3:0": 0
+            },
+            "kind": "adaptive",
+            "leaf_hosts": {
+              "l:b:p1:0:0": "b:p1:0",
+              "l:b:p1:0:1": "b:p1:0",
+              "l:b:p3:0:0": "b:p3:0",
+              "l:b:p3:0:1": "b:p3:0"
+            },
+            "offsets": {
+              "b:p1:0": 1,
+              "b:p3:0": 3
+            },
+            "raw_offset": 2476,
+            "seed_id": "b2889b1068467a8a4849b191a9bcb90f19203178faa30a34c949f0d4c50907d2",
+            "signature_id": "16615113d8968206556d5a3b041507eff288aee42565e92065a407f1d3a07052"
+          }
+        ],
+        "first_mechanism_raw_offsets": {
+          "adaptive/leaf-disconnected": 1714,
+          "fixed/arm-endpoint-parity": 392
+        },
+        "multi_signature_seeds": 0,
+        "pending_arrival": null
+      },
+      "audit_counters": {
+        "attempts": 2,
+        "events": 7989,
+        "ops": 3441488,
+        "states": 7882
+      },
+      "binding": {
+        "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+        "logs": "5155f9a0f0ae1d20d592b193ebb4e218da963e9d3254b7606e5040b8abac3443",
+        "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+        "target": "53996bb443fa45f03ed4bd9286ae2600202d95fc8d8d47abb9b9b167dbaaf733"
+      },
+      "booked": {
+        "active_process_limit": 1,
+        "cpu": 1.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15781888,
+        "read": 12935147,
+        "wall": 1.6964769000187516,
+        "write": 1058591
+      },
+      "controller": {
+        "case": "H",
+        "controller_io": {
+          "read": 12071,
+          "write": 0
+        },
+        "event": "sealed",
+        "poll": {
+          "booked_bytes": 2048
+        },
+        "seal": "2b02d39a8ce4b33e7742aae85c3830e5cef5c9749fd3f77cc176596a54c70e6b"
+      },
+      "event_types": {
+        "attempt_finish": 2,
+        "attempt_start": 2,
+        "born_signature": 2,
+        "frozen_original": 1,
+        "g_gate": 1,
+        "kernel_block": 2,
+        "leaf_arrival": 2,
+        "leaf_outcome": 2,
+        "log_visit": 1,
+        "mechanism": 2,
+        "witness": 1
+      },
+      "g_gate": {
+        "committed_row_sha256": "d13016d62b63a95b23f0f3acf1327a832ded229228dcade5424a8a5e061cfb66",
+        "raw_offset": 4194,
+        "receipt": {
+          "case": "H",
+          "eligible": true,
+          "event": "g_gate",
+          "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+          "p_receipt": "9fafce7f1d73b4dfb7fa292ed551ec14cc3b1c27e566e331aab2bd65e8a67330",
+          "p_status": "EXHAUSTED",
+          "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2",
+          "target": "53996bb443fa45f03ed4bd9286ae2600202d95fc8d8d47abb9b9b167dbaaf733"
+        }
+      },
+      "lane_status": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.125,
+            "digest": "799a13dfa83a141b0af6bb4f11895fabd420f1e23fae13b4d7e6008876321ef0",
+            "events": 7853,
+            "ops": 3270144,
+            "pending": {
+              "anchor": [
+                "b:p1:0",
+                "l:b:p1:0:1"
+              ],
+              "log": 0,
+              "removed": [
+                "l:b:p1:0:0"
+              ]
+            },
+            "state_stack": [
+              [
+                "p1",
+                8
+              ],
+              [
+                "p0",
+                1
+              ],
+              [
+                "p2",
+                2
+              ],
+              [
+                "p3",
+                7
+              ],
+              [
+                "b:p3:0",
+                3
+              ],
+              [
+                "l:b:p3:0:0",
+                4
+              ],
+              [
+                "l:b:p3:0:1",
+                6
+              ],
+              [
+                "p4",
+                5
+              ]
+            ],
+            "states": 7832,
+            "wall": 0.1690993000229355,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "POSITIVE",
+          "tally": {
+            "completed_logs": 0,
+            "positive_log": 0,
+            "unvisited_logs": 20,
+            "witness": "564a2105b4916d95511257cbdb2ea5d48fae2cbd691700794ad8138e48d9c930"
+          }
+        },
+        "P": {
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "28ab2c3242cf95ad6d31b77f3ab13361c0422e4f553090e501a7351796a65c0c",
+            "events": 136,
+            "ops": 171344,
+            "pending": {
+              "kernel_scope": "adaptive",
+              "seed": [
+                3,
+                [],
+                true
+              ]
+            },
+            "state_stack": [
+              [
+                "l:b:p3:0:1",
+                "l:b:p1:0:0",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l:b:p3:0:0",
+                "l:b:p1:0:1",
+                [
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "states": 50,
+            "wall": 0.015029800008051097,
+            "within_time": true
+          },
+          "reason": null,
+          "status": "EXHAUSTED",
+          "tally": {
+            "statistics": {
+              "arm-endpoint-parity": 2,
+              "arm-trails": 2,
+              "kernel-outside-parity-or-size": 2,
+              "leaf-arrivals": 2,
+              "leaf-disconnected": 24
+            },
+            "witness": null
+          }
+        }
+      },
+      "native": {
+        "active_process_limit": 1,
+        "cpu": 0.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 15781888,
+        "read": 11878212,
+        "wall": 0.6964769000187516,
+        "write": 10015
+      },
+      "ordinal_event_rows": 18,
+      "positives": {
+        "G": {
+          "cuts": [
+            9
+          ],
+          "digest": "564a2105b4916d95511257cbdb2ea5d48fae2cbd691700794ad8138e48d9c930",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 4692,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 9,
+          "target_differences": 10
+        }
+      },
+      "raw_bytes": 9011,
+      "seal": {
+        "bytes": 652,
+        "sha256": "2b02d39a8ce4b33e7742aae85c3830e5cef5c9749fd3f77cc176596a54c70e6b"
+      }
+    }
+  },
+  "case_summaries": {
+    "A": {
+      "G_rejected": [],
+      "G_unvisited": 20,
+      "G_visited": [],
+      "P_arrivals": {},
+      "P_mechanisms": {},
+      "positive": {
+        "P": {
+          "cuts": [
+            4,
+            4
+          ],
+          "digest": "644865d8ca023916f09da9d54bf94bc18a20ad1527c33da11f015cacd9c415cb",
+          "history_summary": {
+            "arms": 3,
+            "direct_counts": {
+              "p0": 1,
+              "p2": 1
+            },
+            "fixed": true,
+            "kernel_order": 5,
+            "last_step": {
+              "a": 0,
+              "b": 1,
+              "born_bank": 1,
+              "born_center": "b:p1:2",
+              "cut": 4,
+              "host": "p1",
+              "ordered": [
+                "l:b:p1:2:0",
+                "b:p1:2"
+              ],
+              "type": "arm"
+            },
+            "leaf_pairs": 0,
+            "mask": 0,
+            "reverse": false
+          },
+          "kind": "terminal-arm",
+          "ordered_gap_names": [
+            "l:b:p1:2:0",
+            "b:p1:2"
+          ],
+          "raw_offset": 392,
+          "registration_index": 7,
+          "removed": [
+            "b:p1:2",
+            "l:b:p1:2:0"
+          ],
+          "source_differences": 8,
+          "target_differences": 10
+        }
+      },
+      "statuses": {
+        "G": "UNVISITED",
+        "P": "POSITIVE"
+      }
+    },
+    "B": {
+      "G_rejected": [],
+      "G_unvisited": 22,
+      "G_visited": [
+        0
+      ],
+      "P_arrivals": {
+        "EXHAUSTED": 10,
+        "HOST_TYPE_PARITY": 10,
+        "arrivals": 20,
+        "born_signatures": 20
+      },
+      "P_mechanisms": {
+        "adaptive/distinct-born-state": 11200,
+        "adaptive/host-type-parity": 9137,
+        "adaptive/leaf-disconnected": 16449,
+        "fixed/distinct-born-state": 3729,
+        "fixed/leaf-disconnected": 1595
+      },
+      "positive": {
+        "G": {
+          "cuts": [
+            9
+          ],
+          "digest": "5d737762f25249be8bc4c723549969540db068a63462745a872579fc81f8b030",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 31104,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 9,
+          "target_differences": 10
+        }
+      },
+      "statuses": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      }
+    },
+    "C": {
+      "G_rejected": [],
+      "G_unvisited": 23,
+      "G_visited": [
+        0
+      ],
+      "P_arrivals": {
+        "EXHAUSTED": 6,
+        "HOST_TYPE_PARITY": 14,
+        "arrivals": 20,
+        "born_signatures": 20
+      },
+      "P_mechanisms": {
+        "adaptive/distinct-born-state": 10978,
+        "adaptive/host-type-parity": 8959,
+        "adaptive/leaf-disconnected": 25401,
+        "fixed/distinct-born-state": 3661,
+        "fixed/leaf-disconnected": 1573
+      },
+      "positive": {
+        "G": {
+          "cuts": [
+            10
+          ],
+          "digest": "676a1379e1fc005f5139a45cdec4a2742484824a5923d9a5ea627aee5133e6fe",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 30570,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 9,
+          "target_differences": 10
+        }
+      },
+      "statuses": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      }
+    },
+    "D": {
+      "G_rejected": [],
+      "G_unvisited": 22,
+      "G_visited": [
+        0
+      ],
+      "P_arrivals": {
+        "EXHAUSTED": 6,
+        "HOST_TYPE_PARITY": 6,
+        "arrivals": 12,
+        "born_signatures": 12
+      },
+      "P_mechanisms": {
+        "adaptive/arm-disconnected": 9451,
+        "adaptive/arm-endpoint-parity": 3926,
+        "adaptive/host-type-parity": 5363,
+        "adaptive/leaf-disconnected": 7316,
+        "fixed/host-type-parity": 1634
+      },
+      "positive": {
+        "G": {
+          "cuts": [
+            5
+          ],
+          "digest": "b1e13e58399106e06f30ec13d5a38855f8c8ac69a8bca3bdd1a0c2c6ffc31743",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 19098,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 11,
+          "target_differences": 12
+        }
+      },
+      "statuses": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      }
+    },
+    "E": {
+      "G_rejected": [],
+      "G_unvisited": 20,
+      "G_visited": [],
+      "P_arrivals": {},
+      "P_mechanisms": {},
+      "positive": {
+        "P": {
+          "cuts": [
+            5,
+            5
+          ],
+          "digest": "c70982a265d6349556fa265799954033510d98ce1f50413f22dfacbc6500d52c",
+          "history_summary": {
+            "arms": 3,
+            "direct_counts": {
+              "p0": 1,
+              "p4": 1
+            },
+            "fixed": true,
+            "kernel_order": 7,
+            "last_step": {
+              "a": 0,
+              "b": 2,
+              "born_bank": 0,
+              "born_center": "b:p1:1",
+              "cut": 5,
+              "host": "p1",
+              "ordered": [
+                "b:p1:1",
+                "l:b:p1:1:0"
+              ],
+              "type": "arm"
+            },
+            "leaf_pairs": 0,
+            "mask": 0,
+            "reverse": false
+          },
+          "kind": "terminal-arm",
+          "ordered_gap_names": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "raw_offset": 392,
+          "registration_index": 6,
+          "removed": [
+            "b:p1:1",
+            "l:b:p1:1:0"
+          ],
+          "source_differences": 10,
+          "target_differences": 12
+        }
+      },
+      "statuses": {
+        "G": "UNVISITED",
+        "P": "POSITIVE"
+      }
+    },
+    "F": {
+      "G_rejected": [],
+      "G_unvisited": 23,
+      "G_visited": [
+        0
+      ],
+      "P_arrivals": {
+        "EXHAUSTED": 8,
+        "HOST_TYPE_PARITY": 4,
+        "arrivals": 12,
+        "born_signatures": 12
+      },
+      "P_mechanisms": {
+        "adaptive/arm-disconnected": 9337,
+        "adaptive/arm-endpoint-parity": 3918,
+        "adaptive/host-type-parity": 5333,
+        "adaptive/leaf-disconnected": 8438,
+        "fixed/leaf-disconnected": 1612
+      },
+      "positive": {
+        "G": {
+          "cuts": [
+            11
+          ],
+          "digest": "c1de78c242a6c1078e48e30fbbc8036486e4c4fc5a86544d7554cab93cd61c9f",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 18982,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 11,
+          "target_differences": 12
+        }
+      },
+      "statuses": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      }
+    },
+    "G": {
+      "G_rejected": [],
+      "G_unvisited": 36,
+      "G_visited": [],
+      "P_arrivals": {
+        "EXHAUSTED": 4,
+        "POSITIVE": 1,
+        "arrivals": 5,
+        "born_signatures": 5
+      },
+      "P_mechanisms": {
+        "adaptive/leaf-disconnected": 9067,
+        "fixed/distinct-born-state": 3708,
+        "fixed/leaf-disconnected": 1588
+      },
+      "positive": {
+        "P": {
+          "cuts": [
+            5,
+            5
+          ],
+          "digest": "a22ea456326eff8afa053da882fa19dae1c26fc69f4e504bd8554aed811d16b2",
+          "history_summary": {
+            "arms": 2,
+            "direct_counts": {
+              "p1": 0
+            },
+            "fixed": false,
+            "kernel_order": 3,
+            "last_step": {
+              "a": 1,
+              "b": 1,
+              "cut": 5,
+              "next_phase": [
+                -2,
+                0
+              ],
+              "ordered": [
+                "l:b:p1:0:1",
+                "l:p1:0"
+              ],
+              "phase": [
+                -1,
+                0
+              ],
+              "roles": [
+                "l:b:p1:0:1",
+                "l:p1:0"
+              ],
+              "type": "leaves"
+            },
+            "leaf_pairs": 2,
+            "mask": 0,
+            "reverse": false
+          },
+          "kind": "two-leaves",
+          "ordered_gap_names": [
+            "l:b:p1:0:1",
+            "l:p1:0"
+          ],
+          "raw_offset": 9943,
+          "registration_index": 17,
+          "removed": [
+            "l:b:p1:0:1",
+            "l:p1:0"
+          ],
+          "source_differences": 8,
+          "target_differences": 10
+        }
+      },
+      "statuses": {
+        "G": "UNVISITED",
+        "P": "POSITIVE"
+      }
+    },
+    "H": {
+      "G_rejected": [],
+      "G_unvisited": 20,
+      "G_visited": [
+        0
+      ],
+      "P_arrivals": {
+        "EXHAUSTED": 2,
+        "arrivals": 2,
+        "born_signatures": 2
+      },
+      "P_mechanisms": {
+        "adaptive/leaf-disconnected": 1714,
+        "fixed/arm-endpoint-parity": 392
+      },
+      "positive": {
+        "G": {
+          "cuts": [
+            9
+          ],
+          "digest": "564a2105b4916d95511257cbdb2ea5d48fae2cbd691700794ad8138e48d9c930",
+          "history_summary": null,
+          "kind": "single",
+          "ordered_gap_names": [
+            "l:b:p1:0:0"
+          ],
+          "raw_offset": 4692,
+          "registration_index": 0,
+          "removed": [
+            "l:b:p1:0:0"
+          ],
+          "source_differences": 9,
+          "target_differences": 10
+        }
+      },
+      "statuses": {
+        "G": "POSITIVE",
+        "P": "EXHAUSTED"
+      }
+    }
+  },
+  "checks": {
+    "event_rows": 307,
+    "positive_pairs": 8,
+    "retained_raw_bytes": 152294,
+    "source_differences": 75,
+    "target_differences": 86
+  },
+  "counts": {
+    "attempts": 13,
+    "events": 272259,
+    "ops": 113321296,
+    "states": 270772
+  },
+  "dispositions": {
+    "G/POSITIVE": 5,
+    "G/UNVISITED": 3,
+    "P/EXHAUSTED": 5,
+    "P/POSITIVE": 3
+  },
+  "journal_sha256": "3314e9c545b957ed8d0c692dd6ae1c2cf4da3a2476a0004c2036e98e8ce1e56a",
+  "logical_inputs": 281026,
+  "native_before": {
+    "active_process_limit": 1,
+    "cpu": 0.15625,
+    "memory_limit": 1073741824,
+    "peak_commit": 13197312,
+    "read": 1138980,
+    "wall": 212808.4926721,
+    "write": 0
+  },
+  "native_before_output": {
+    "active_process_limit": 1,
+    "cpu": 0.25,
+    "memory_limit": 1073741824,
+    "peak_commit": 14344192,
+    "read": 1420006,
+    "wall": 212808.587618,
+    "write": 0
+  },
+  "review_scope": "Topology, finite saved receipts, actual named positive maps and meter. No replay, candidate search or independent negative exhaustion.",
+  "roster_identity": {
+    "bytes": 15130,
+    "sha256": "ba63ba94db937feda4ecf627c1203248a160aaa456e3c92c29bb9ec9c1b913af"
+  },
+  "source_sha256": "4419702f29953d8b26575a87f7731cd84b26e4232d43a3f9c97a2ab092df4599",
+  "status": "PASS_RETAINED_SCOPE",
+  "unchanged_checker_git_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "unsealed": null,
+  "unvisited_cases": []
+}

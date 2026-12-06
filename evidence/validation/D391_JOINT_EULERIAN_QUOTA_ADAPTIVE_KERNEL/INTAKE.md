@@ -1,0 +1,7 @@
+# D391 exact E02 intake
+
+The sole clean canonical checkout, tracking branch and live main matched `f1ef02cbff16e46ab03bc761aa944e55f1c5d864`. The E02 four live sources, operative r11/v43, AGENTS r9, selection/execution r11/r9, context r8, packet template r11, operations, continuity, knowledge checkpoint, D358 closure worksheet and actual D390 terminal proofs and compact evidence were read and reconciled. The guessed D292 path was resolved to its real primary source. Protected baseline tag object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70` and unchanged target checker `d008f35f0843e1a5c770db3e7f42ed7d987360d7` matched. [Sources](INTAKE_SOURCES.json)
+
+The Director's separate D390 acceptance matches 14 actual Git identities and 74,622 bytes. It was published and live-verified at `b706295ed922538e87a7023cea7296034d45c4a6` with both navigation checks before D391 Development. D389 acceptance at `c53230ef566070843957ef85027900c0c0d0182d` and all closed historical allowances and PROVISIONAL evidence remain unchanged. [Separate acceptance](D390_ACCEPTANCE.md) · [Verified readback](D390_READBACK.json)
+
+A7 remains primary on original D358 R₀, with A4 OPEN alternate. D391 alone is authorized for reviewed symbolic Development and one bounded admitted P/G comparison. This admission does not infer mathematical acceptance or grant a successor. [Issued scope](ISSUED_INPUT.txt) · [Single decision](DECISION.md)

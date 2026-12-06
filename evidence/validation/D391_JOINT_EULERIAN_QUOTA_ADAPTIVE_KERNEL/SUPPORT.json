@@ -1,0 +1,219 @@
+{
+  "task": "D391",
+  "scope": "Measured documentary support, separate from closed initial scientific campaign",
+  "intake": {
+    "live_sources": 66,
+    "accepted_readback": {
+      "head": "b706295ed922538e87a7023cea7296034d45c4a6",
+      "parent": "f1ef02cbff16e46ab03bc761aa944e55f1c5d864",
+      "live_ref": "refs/heads/main",
+      "scope": {
+        ".gitattributes": "b8d106fe93e71b844c1b74a0918b1622e7168a7b",
+        "STATE.md": "51d49f9e4fc82f9373f6cd78a91c64b8faa3905d",
+        "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/D390_ACCEPTANCE.md": "131eba8bbc3add6206b91a37cbdb316a228f71ac",
+        "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/D390_CUSTODY.json": "b1801aef07cbb7b313c902b2f9acbb399e141418",
+        "evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/DECISION.md": "7825a8e4684fd67bfd7d07f34c3140fc583b81da",
+        "research/CAPABILITY_CATALOG.json": "8528cacd1859e7b7bb621fc6091693cb3d7c1299",
+        "research/FINDINGS.md": "18c4ce6de96f382f0b08c4f2e480dc26bf76aa25",
+        "research/INDEX.json": "965013f147a768bf43564e4f581f146092957615",
+        "research/MASTER_THEOREM_ROADMAP.md": "301ed9985f40f66e51de409ec1b3536267af48b0"
+      },
+      "prior_D390_tree": "6dd55ef7c1cbb39f1c87eb8801e45e7e8b678294",
+      "prior_D389_tree": "96352785d9c187055fd81c99e4bf91b1647a068e",
+      "D389_acceptance": "c53230ef566070843957ef85027900c0c0d0182d",
+      "protected_tree": "74b21bbba7eadb84bacd3ef7a240d81ff4055c6c",
+      "reader": "Live GitHub ref, raw source and Git object tree",
+      "status": "D390_ACCEPTANCE_LIVE_VERIFIED_BEFORE_D391_DEVELOPMENT"
+    },
+    "navigation": {
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 87.875,
+        "memory_limit": 1073741824,
+        "peak_commit": 49729536,
+        "read": 41138336,
+        "wall": 211425.5085725,
+        "write": 2307482
+      },
+      "logical_input": 38528120,
+      "outputs": {
+        "research/CAPABILITY_CATALOG.json": {
+          "bytes": 813085,
+          "sha256": "45c660ab26d838501fa41e4c53e6c72908a9889e0688073f9617143a516eb633"
+        },
+        "research/INDEX.json": {
+          "bytes": 1494397,
+          "sha256": "a8c2419915a4cb020d9d0f85e9ad4d35a8059d49c58af6b5b11ba6aac882973c"
+        }
+      },
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.109375,
+        "memory_limit": 1073741824,
+        "peak_commit": 10379264,
+        "read": 1237721,
+        "wall": 211334.5439008,
+        "write": 0
+      },
+      "status": "validated"
+    },
+    "git_orchestration_parent_only": {
+      "cpu": 0.375,
+      "wall": 9.593573299993295,
+      "read": 2615939,
+      "write": 799
+    },
+    "limitation": "Connector remote service and full child/transport measurements are not exposed."
+  },
+  "original_freeze": {
+    "native_read": 6142,
+    "native_write": 15130,
+    "cpu": 0.03125,
+    "sampled_wall": 0.0320888,
+    "peak_commit": 10498048,
+    "tool_wall": 0.765029,
+    "topology_only": true
+  },
+  "proof_review": {
+    "logical_final_review_bytes": 36521,
+    "science": false
+  },
+  "implementation": {
+    "hash_intervals": [
+      {
+        "wall": 0.80194,
+        "cpu": 0.546875,
+        "paged_peak": 46559232
+      },
+      {
+        "wall": 0.59113,
+        "cpu": 0.53125,
+        "paged_peak": 45871104
+      },
+      {
+        "wall": 0.47362,
+        "cpu": 0.46875,
+        "paged_peak": 46047232
+      }
+    ],
+    "release_bound_final_bytes": 10069298,
+    "source_members": 20,
+    "runtime_members": 131
+  },
+  "executed_qualification": {
+    "fixed_final_shell_wall_seconds": {
+      "controls": 1.9463313,
+      "stop-fixture": 2.8467248,
+      "freeze": 1.8333705999999999
+    },
+    "earlier_affected_shell_wall_seconds": {
+      "controls": 1.980941,
+      "stop-fixture": 3.0196078,
+      "freeze": 1.8751115999999999,
+      "science": 1.4468334
+    },
+    "native_and_controls": "CONTROL_RECEIPT.json and STOP_RECEIPT.json, with exact predecessor sets in recovery folders"
+  },
+  "fresh_release": {
+    "logical_read": 74046,
+    "logical_write": 753,
+    "elapsed": 0.04880989997764118,
+    "storage_available": 1479629324288,
+    "freeze": "1f7dbd757181f82e99e1fef66d2f7948bc575af60d48aa2a59f94f6ce272e297",
+    "release": "62e226d26fdda41a3bf9dd3b5cb4c2504f9aa7b911302c00a58679474c731de2"
+  },
+  "sealed_metadata": {
+    "start": {
+      "read": 869407,
+      "write": 0,
+      "cpu": 0.1875,
+      "wall": 212687.723216,
+      "peak_commit": 9494528,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1023027,
+      "write": 0,
+      "cpu": 0.203125,
+      "wall": 212687.7588878,
+      "peak_commit": 10575872,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "logical": 153620
+  },
+  "retained_audit": {
+    "read": 281026,
+    "write": 141774,
+    "cpu": 0.09375,
+    "sampled_wall": 0.0999236,
+    "peak_commit": 14831616,
+    "tool_wall": 0.868177,
+    "replay": false
+  },
+  "archive": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "logical_raw_bytes": 155122,
+    "start": {
+      "read": 1014857,
+      "write": 0,
+      "cpu": 0.09375,
+      "wall": 212835.6336728,
+      "peak_commit": 10162176,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1272972,
+      "write": 40074,
+      "cpu": 0.109375,
+      "wall": 212835.7134471,
+      "peak_commit": 10526720,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 26.34375,
+      "memory_limit": 1073741824,
+      "peak_commit": 48001024,
+      "read": 41222218,
+      "wall": 212923.330893,
+      "write": 2313566
+    },
+    "logical_input": 38636455,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 817269,
+        "sha256": "95aaf839854d611653279cfc8bc1fa497f5fcb825080ce505845331bc3d48240"
+      },
+      "research/INDEX.json": {
+        "bytes": 1496297,
+        "sha256": "00f12497beefc842a63f6e2bad00cd9dd7613051f587215a96d9ed08f3346d52"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.09375,
+      "memory_limit": 1073741824,
+      "peak_commit": 10375168,
+      "read": 1213268,
+      "wall": 212896.8491944,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "scope_boundary": "All support metered separately. Actual scientific timings and charges are in sealed outputs. Tool, editor, worker, controller and process scopes differ. No unmeasured retrospection or aggregate cumulative support deadline."
+}
