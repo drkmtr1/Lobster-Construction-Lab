@@ -1,0 +1,5 @@
+# Separate Director acceptance of D370
+
+The Research Director accepts D370 at exact symbolic scope at its reviewed terminal checkpoint `8a26eeeaed5fef85a1f85a0456fe23aea8b8e184`. This includes interval-plus-singleton scalar progression, the actual exceptional-host coefficient partition, exact odd/even inventory relaxation and debit-cell law, odd-distance parity repair, literal Hall and quota screens, and the stated supplied-frame moment and host-capacity obstructions. [Primary proofs](../D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md) [Reviewed synthesis](../D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md)
+
+The completed Discovery and reviewed custody are accepted at actual scope. All six computational outcomes remain **PROVISIONAL**. Preserve D366/D368 provisional history, the D370 fixture failure and correction, six sealed initial jobs, zero reruns and three closed unused reserves. A4 remains open on the original D358 residual. D371 is the sole symbolic synthesis after verified live readback of this separate acceptance. [Closeout](../D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md) [Custody](D370_CUSTODY.json)

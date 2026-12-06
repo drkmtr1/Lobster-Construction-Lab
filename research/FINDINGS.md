@@ -8034,7 +8034,7 @@ For all-even actual nonleaf degrees at s≡1,2 mod 4 every one-gap placement has
 
 ## D370 exceptional-label spectral nonvanishing
 
-D370 gives exact scalar progression unions with a singleton gap, named exceptional-host coefficient conditioning, exact parity load and debit, and an odd-distance parity law for all-even nonleaf cores in the obstructed orders. In the six-original fixed comparison, 41 frames are odd, 30 positive-even and 64 zero at PROVISIONAL scope. All four E originals have odd positives in both singleton lanes. Necessary screen success is not sufficient. Separate Director disposition is pending. [Primary mathematics](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md) [Synthesis](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md) [Closeout](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md)
+D370 gives exact scalar progression unions with a singleton gap, named exceptional-host coefficient conditioning, exact parity load and debit, and an odd-distance parity law for all-even nonleaf cores in the obstructed orders. In the six-original fixed comparison, 41 frames are odd, 30 positive-even and 64 zero at PROVISIONAL scope. All four E originals have odd positives in both singleton lanes. Necessary screen success is not sufficient. D370 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_ACCEPTANCE.md). [Primary mathematics](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md) [Synthesis](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md) [Closeout](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8042,7 +8042,7 @@ D370 gives exact scalar progression unions with a singleton gap, named exception
   "id": "K-D370-EXCEPTIONAL-LABEL-NONVANISHING",
   "title": "Exceptional-label scalar and spectral conditioning",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D370"
   ],
