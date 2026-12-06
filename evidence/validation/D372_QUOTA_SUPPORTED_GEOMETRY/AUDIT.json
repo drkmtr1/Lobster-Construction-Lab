@@ -1,0 +1,338 @@
+{
+  "aggregate": {
+    "counted": 50,
+    "cpu": 8.140625,
+    "geometry": 58128,
+    "ops": 35250175,
+    "options": 40534,
+    "prefixes": 9609,
+    "raw": 39320499,
+    "read": 124835994,
+    "transfer": 515760,
+    "wall": 7.986462000000756,
+    "write": 51899845
+  },
+  "cases": {
+    "C1-A": {
+      "audit_native_so_far": {
+        "active_process_limit": 1,
+        "cpu": 0.15625,
+        "memory_limit": 1073741824,
+        "peak_commit": 14168064,
+        "read": 5137381,
+        "wall": 146697.6087189,
+        "write": 0
+      },
+      "bytes_reviewed": 3966181,
+      "charged": {
+        "counted": 4,
+        "cpu": 1.140625,
+        "geometry": 5520,
+        "ops": 2925248,
+        "options": 3297,
+        "prefixes": 814,
+        "raw": 3966181,
+        "read": 18192916,
+        "transfer": 38640,
+        "wall": 1.1188258999900427,
+        "write": 6062737
+      },
+      "checked_results": 4,
+      "exact_named_edge_differences": 56,
+      "outcomes": {
+        "odd": 3,
+        "positive-even": 1
+      },
+      "pairs": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "panel_targets": 4,
+      "raw_artifacts": {
+        "PANEL.json": "a403fe7e486f31625d7b74a2925c259f6b00bfa7984dec7c264697e7621b7c7e",
+        "SEAL.json": "1f1998db653e67452f1f4ba6fe43a24ed14e07c2cb881cf64914c1ca5bd0415b",
+        "START.json": "03276ce49036b0192fa33fb233f29e991e751337de9397196313ed181edbe9f7",
+        "SUMMARY.json": "f73fbb8dc307f3a235e29b2a490f80b7f7aecbcd92a05bc2f235c144b86b13df",
+        "TRACE.jsonl": "38be9ca16fc584388d13b7a0bc3fadb1a1d4fb10bf7fafd2f9f1e7df0c88f31a"
+      },
+      "retained_selected_scc_or_reduction_checks": 4,
+      "sampled_hall": 0,
+      "status": "PROVISIONAL",
+      "trace_frames": 5520
+    },
+    "C1-B": {
+      "audit_native_so_far": {
+        "active_process_limit": 1,
+        "cpu": 0.21875,
+        "memory_limit": 1073741824,
+        "peak_commit": 14168064,
+        "read": 9483495,
+        "wall": 146697.6828212,
+        "write": 0
+      },
+      "bytes_reviewed": 4346114,
+      "charged": {
+        "counted": 9,
+        "cpu": 1.1875,
+        "geometry": 5520,
+        "ops": 3174490,
+        "options": 10406,
+        "prefixes": 2436,
+        "raw": 4346114,
+        "read": 18615298,
+        "transfer": 38640,
+        "wall": 1.173608700017212,
+        "write": 6442672
+      },
+      "checked_results": 9,
+      "exact_named_edge_differences": 126,
+      "outcomes": {
+        "odd": 6,
+        "positive-even": 3
+      },
+      "pairs": {
+        "A": 0,
+        "B": 0,
+        "C": 2
+      },
+      "panel_targets": 9,
+      "raw_artifacts": {
+        "PANEL.json": "221a7da7a1b17f8a8813ab946d57b1b9c6393537311947037189f212affe765a",
+        "SEAL.json": "1f13c79774cc8a11bbac0590a7392017459c511901fd594d633322dfa99a631b",
+        "START.json": "91cdd69c99726e34a11a636416a652eb9219d8d0173ce1b778ada104c53fb2c2",
+        "SUMMARY.json": "4360f302ed448ae7c98e9d723d406113857d2d87e11e4a57f36222b73db1cc1d",
+        "TRACE.jsonl": "a5aa9617f276192345d066d898d0cd0b41916f4312fd2a23e46c77650eb9b290"
+      },
+      "retained_selected_scc_or_reduction_checks": 9,
+      "sampled_hall": 0,
+      "status": "PROVISIONAL",
+      "trace_frames": 5520
+    },
+    "C2-A": {
+      "audit_native_so_far": {
+        "active_process_limit": 1,
+        "cpu": 0.296875,
+        "memory_limit": 1073741824,
+        "peak_commit": 14168064,
+        "read": 15461170,
+        "wall": 146697.7773543,
+        "write": 0
+      },
+      "bytes_reviewed": 5977675,
+      "charged": {
+        "counted": 11,
+        "cpu": 1.328125,
+        "geometry": 8100,
+        "ops": 4642484,
+        "options": 10599,
+        "prefixes": 2269,
+        "raw": 5977675,
+        "read": 20239857,
+        "transfer": 64800,
+        "wall": 1.288724199985154,
+        "write": 8074233
+      },
+      "checked_results": 11,
+      "exact_named_edge_differences": 135,
+      "outcomes": {
+        "odd": 7,
+        "positive-even": 2,
+        "zero": 2
+      },
+      "pairs": {
+        "A": 1,
+        "B": 0,
+        "C": 2
+      },
+      "panel_targets": 11,
+      "raw_artifacts": {
+        "PANEL.json": "ed4d7333daf2228beba6646205ff86289413834ec3c331808e0b3a86bbc66e38",
+        "SEAL.json": "2d27b86efccf6ac455bdd372356421e13c2d8fc0ee33b9b32eb8a5b95909edd5",
+        "START.json": "b4b03e278dc4be227191fb8218c5fecd1e46b40723f3e12af10224b5d9406440",
+        "SUMMARY.json": "357a5513ea545b80b93aae771146551840737d6d1e4e1f173985eb67e6fa5c0b",
+        "TRACE.jsonl": "b329af37463cc4954a7e1a03131979c929c1fbbded061f4dde1fa9ed02df7041"
+      },
+      "retained_selected_scc_or_reduction_checks": 11,
+      "sampled_hall": 0,
+      "status": "PROVISIONAL",
+      "trace_frames": 8100
+    },
+    "C2-B": {
+      "audit_native_so_far": {
+        "active_process_limit": 1,
+        "cpu": 0.375,
+        "memory_limit": 1073741824,
+        "peak_commit": 14172160,
+        "read": 21544448,
+        "wall": 146697.8736826,
+        "write": 0
+      },
+      "bytes_reviewed": 6083278,
+      "charged": {
+        "counted": 10,
+        "cpu": 1.296875,
+        "geometry": 8100,
+        "ops": 4708870,
+        "options": 8285,
+        "prefixes": 2051,
+        "raw": 6083278,
+        "read": 20354232,
+        "transfer": 64800,
+        "wall": 1.2675364000024274,
+        "write": 8179835
+      },
+      "checked_results": 10,
+      "exact_named_edge_differences": 120,
+      "outcomes": {
+        "odd": 3,
+        "positive-even": 5,
+        "zero": 2
+      },
+      "pairs": {
+        "A": 0,
+        "B": 0,
+        "C": 2
+      },
+      "panel_targets": 10,
+      "raw_artifacts": {
+        "PANEL.json": "70f3d649cab521d6caae66f5fb46ce870cebd72e6de52108d93455e835f7e678",
+        "SEAL.json": "2d0ac34f547196da92b21d63d5425a19216fa60b800baf589756fc165b3d7725",
+        "START.json": "31b48101e722770cb1d3f2bf6c4acb8411f2c8a0a158b8bfc62db8972869a7a7",
+        "SUMMARY.json": "d3dea10c8d0d0cd123599d60155dbff210caaa3ebd75daa78d2368e264c153f7",
+        "TRACE.jsonl": "d31046902b27719a492b43a26797e27863aea18aaf1e78ee65e66e8a8eea7ab3"
+      },
+      "retained_selected_scc_or_reduction_checks": 10,
+      "sampled_hall": 1,
+      "status": "PROVISIONAL",
+      "trace_frames": 8100
+    },
+    "C3-A": {
+      "audit_native_so_far": {
+        "active_process_limit": 1,
+        "cpu": 0.53125,
+        "memory_limit": 1073741824,
+        "peak_commit": 14172160,
+        "read": 31722487,
+        "wall": 146698.033719,
+        "write": 0
+      },
+      "bytes_reviewed": 10178039,
+      "charged": {
+        "counted": 4,
+        "cpu": 1.625,
+        "geometry": 15444,
+        "ops": 10569929,
+        "options": 4346,
+        "prefixes": 940,
+        "raw": 10178039,
+        "read": 24399670,
+        "transfer": 154440,
+        "wall": 1.6133902000146918,
+        "write": 12274597
+      },
+      "checked_results": 4,
+      "exact_named_edge_differences": 51,
+      "outcomes": {
+        "odd": 3,
+        "zero": 1
+      },
+      "pairs": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "panel_targets": 4,
+      "raw_artifacts": {
+        "PANEL.json": "f32f1083c81c279f215ae373dc0ebf9faae92a8a1454618c101713c3f7d6a01e",
+        "SEAL.json": "9aa22c97389e8a158db5a705fa6681eb0c75176953fb67d1530d9ee6422d9c14",
+        "START.json": "b12515cd2ace219cbadb781156c488c5b088c048fbdec7889604822b95ae69f6",
+        "SUMMARY.json": "6f93d74b942381fb03e6197ae79a627755b05ac15d1527d16a9e3534063f696f",
+        "TRACE.jsonl": "c1d1f9838dc93025be5496eead7f7a96f1b313190515b3e48f44c856f80cc095"
+      },
+      "retained_selected_scc_or_reduction_checks": 4,
+      "sampled_hall": 0,
+      "status": "PROVISIONAL",
+      "trace_frames": 15444
+    },
+    "C3-B": {
+      "audit_native_so_far": {
+        "active_process_limit": 1,
+        "cpu": 0.671875,
+        "memory_limit": 1073741824,
+        "peak_commit": 14172160,
+        "read": 40491699,
+        "wall": 146698.1766294,
+        "write": 0
+      },
+      "bytes_reviewed": 8769212,
+      "charged": {
+        "counted": 12,
+        "cpu": 1.5625,
+        "geometry": 15444,
+        "ops": 9229154,
+        "options": 3601,
+        "prefixes": 1099,
+        "raw": 8769212,
+        "read": 23034021,
+        "transfer": 154440,
+        "wall": 1.5243765999912284,
+        "write": 10865771
+      },
+      "checked_results": 12,
+      "exact_named_edge_differences": 136,
+      "outcomes": {
+        "odd": 4,
+        "positive-even": 4,
+        "zero": 4
+      },
+      "pairs": {
+        "A": 1,
+        "B": 0,
+        "C": 2
+      },
+      "panel_targets": 12,
+      "raw_artifacts": {
+        "PANEL.json": "e60351fa2e275169183935b7d6601a24e7ba4963cd4c5e89627bd3f4835f352f",
+        "SEAL.json": "a891b1bec34dcbb2a3b7109a2e739fd8eb1556fcb00092bd95f81155affa999b",
+        "START.json": "b6db28909698c3cbada4f6d963c60498ee92fe0e375507d188face192bcd9a8d",
+        "SUMMARY.json": "0c031e8496c8dd9cac5c4caf3760f173b460a0609daca68baa1f7ed64c86d713",
+        "TRACE.jsonl": "f716ac06dd6ec10e520bfe223d5f80240bd21b5803dd200405f28df642cf4421"
+      },
+      "retained_selected_scc_or_reduction_checks": 12,
+      "sampled_hall": 1,
+      "status": "PROVISIONAL",
+      "trace_frames": 15444
+    }
+  },
+  "freeze_sha256": "4700fe3b81dbe77a1d80b4bfb0cdcdc52693f4ac92a2a2791fc1e3153854cd26",
+  "ledger_sha256": "dae18645ca1cd269f9252405edb5e1bb8995393340c88c5516a9c718b34e68c6",
+  "observed_support": {
+    "logical_case_and_control_bytes_read": 39372549,
+    "native_prewrite": {
+      "active_process_limit": 1,
+      "cpu": 0.671875,
+      "memory_limit": 1073741824,
+      "peak_commit": 14172160,
+      "read": 40491699,
+      "wall": 146698.1766857,
+      "write": 0
+    },
+    "native_start": {
+      "active_process_limit": 1,
+      "cpu": 0.09375,
+      "memory_limit": 1073741824,
+      "peak_commit": 13119488,
+      "read": 1092231,
+      "wall": 146697.5261369,
+      "write": 0
+    },
+    "stdout_and_audit_output_after_sample": true
+  },
+  "release_sha256": "e2fbdaa1c03cedf5204d71719838f35ba60ffafd8920e6e7315ede6acdc1b840",
+  "roster_sha256": "d952764f109759d8423ca7c231121567db671254044ad10ece8fea70e919990d",
+  "scope": "Streamed sealed recorded identities and charges; independently checked only retained selected and one Hall sample per case, without generating gap vectors, pair menus or counts.",
+  "source_sha256": "a9dd659c712a571ebb89cca44fae30e7eea2d46403b8211bfcbe28dc33f7da64",
+  "status": "PASS_RETAINED_ONLY",
+  "unvisited": []
+}

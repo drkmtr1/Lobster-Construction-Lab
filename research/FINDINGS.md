@@ -8136,3 +8136,56 @@ D371 independently reviewed exact joint moments, conditional extrema, binary row
   "supersedes": []
 }
 ```
+
+
+## D372 independent geometry and quota-supported reduction
+
+D372 completed one bounded Discovery panel and separate reviews. Candidate symbolic results are count-preserving literal quota saturation and projected alternating SCC support, actual adjacent-gap transfers, and shared-host residual factorization. The 50 selected full counts and ten matched pairs remain PROVISIONAL. A4 stays open at the original fixed D358 residual. D372 awaits Director C01/S04. [Proofs](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PROOFS.md) [Synthesis](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md) [Closeout](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D372-QUOTA-SUPPORTED-GEOMETRY",
+  "title": "Independent geometry and quota-supported spectral reduction",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D372"
+  ],
+  "aliases": [
+    "quota saturation",
+    "SCC matching support",
+    "adjacent unit gap transfer",
+    "shared switch vectors",
+    "independent gap frames"
+  ],
+  "mechanism": "Preserve actual allocations through literal debits, host saturation and projected matching support, then compare independent adjacent geometry before exact counts.",
+  "input": "Original-bound geometric frame, actual indexed residual labels and difference inventory, and named host quotas.",
+  "topology": "Six diagnostic actual lobster originals in Discovery; symbolic reduction applies to finite supplied physical triple inputs.",
+  "domain": "Independently reviewed physical triple and matching-support lemmas and provisional registered panels.",
+  "ports": "Actual host coordinates, literal pendant incidences, independent core ranks and gap vectors.",
+  "resources": "Original labels, differences, physical host quotas, and shared cycle receipt polynomials.",
+  "output": "Exact conditional reductions, support classifications and original-bound retained witnesses.",
+  "exclusion": "No complete independent geometry rule, certification, A4 closure or ordinary-domain expansion.",
+  "dependencies": [
+    "K-D371-JOINT-MOMENT-BINARY-SPECTRA",
+    "K-D370-EXCEPTIONAL-LABEL-NONVANISHING"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PROOFS.md",
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D372 independent geometry and quota-supported reduction",
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/DECISION.md",
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/AUDIT_REVIEW.md",
+    "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/REGISTRATION.md"
+  ],
+  "supersedes": []
+}
+```

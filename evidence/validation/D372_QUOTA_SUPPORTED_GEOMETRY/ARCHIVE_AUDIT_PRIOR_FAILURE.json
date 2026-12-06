@@ -1,0 +1,11 @@
+{
+  "cause": "The audit treated two local prereview aliases as unique evidence objects. The archive stores the exact source freeze under source and the publish-copy receipt byte-identically under executed and source.",
+  "predecessor_auditor_sha256": "c72400a27f70c17328369c0882f9a90034d76fe92ebbcc25e4828cea9deb878e",
+  "execution": {
+    "chunk_id": "8b561b",
+    "wall_time_seconds": 0.4928364,
+    "exit_code": 1,
+    "original_token_count": 171,
+    "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d372-independent-audit\\check_archives372.py\", line 140, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d372-independent-audit\\check_archives372.py\", line 111, in main\r\n    need(set(v1_index)==prior_expected|source_members,\"prereview V1 member custody\")\r\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d372-independent-audit\\check_archives372.py\", line 21, in need\r\n    raise ValueError(error)\r\nValueError: prereview V1 member custody\r\n"
+  }
+}

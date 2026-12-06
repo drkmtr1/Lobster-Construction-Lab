@@ -2070,3 +2070,8 @@ A4.2/A4.3 on the original D358 residual still need independent core/gap geometry
 ## D371 independent geometry and full quota compatibility
 
 For A4 on the original fixed D358 residual, independently choose an admissible actual core and jointly compatible odd allocation. A binary route must first produce literal forced receipts and balanced components with an odd count at the shared quota vector. A nonbinary coefficient or an exact independent ordinary bypass remains available. The existing antitone and moving-port supply covers only its proved domains. [Single decision](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/DECISION.md) [Exact supply and remaining selection](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md)
+
+
+## D372 independent simultaneous selection
+
+A4.2 still needs an independent rule translating actual topology and quotas into compatible geometric labels, exact eligible support and an odd target load. A4.3 must cover arbitrary actual quota, branch and spine structure throughout the original residual. A repeat-direction argument additionally needs literal cycle options, a proved target layer and parity compatibility across every shared component. Nonbinary, reconstruction, renewal and exact ordinary alternatives remain available. [Closure worksheet](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/DECISION.md) [Synthesis](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md)

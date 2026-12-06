@@ -2280,3 +2280,8 @@ D369 was separately accepted and read live before D370 Development. D370 complet
 ## D370 separate acceptance and D371 terminal symbolic review
 
 D370 was separately accepted and read back live before D371 Development. D371 finished the authorized nine-frame synthesis and separate reviews without new scientific execution. A4 on the fixed D358 residual remains open. D369–D371 trigger full S04. No successor selection has taken place. [Separate acceptance](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/D370_ACCEPTANCE.md) [Decision and actual effects](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/DECISION.md) [Closeout](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md)
+
+
+## D371 separate acceptance and D372 terminal Discovery
+
+D371 was separately Director-accepted and verified live before Development. The new D372 completed its reviewed initial comparison under r11/v43. All six initial originals sealed, three unused separately allocated reserves closed and zero reruns. A4 stays on its original fixed residual. D372 is first after the completed full D369–D371 reassessment. Await independent C01/S04. [Acceptance](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_ACCEPTANCE.md) [Single decision](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/DECISION.md) [Closeout](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md)

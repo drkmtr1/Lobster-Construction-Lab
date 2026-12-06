@@ -2073,3 +2073,8 @@ The odd-distance law excludes every even-distance singleton transfer on the exac
 ## D371 fixed-frame moment and factorization limits
 
 Interior second moment does not imply compatibility. The prescribed E1 G2:013 weight-9 branch fails the joint congruence on literal residual data. The E4 G2:027 forced branch fails its first moment even though the unconditioned scalar screen succeeds. Shared physical hosts prevent independent quota coefficient extraction across difference components without proved disjointness or forced local loads. Retained canonical-subset parity mismatches and exceptional-host cancellations remain PROVISIONAL counts. No universal obstruction to ordinary or odd labeling follows. [Derivations](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md) [Nine-frame synthesis](../evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md)
+
+
+## D372 provisional support and parity contrasts
+
+In the admitted retained panels, support and quota-capacity screens could pass with a recorded zero. C3-B's binary zero switch records positive-even count, while C2-A's repeated nonzero receipt directions record odd count at the shared quota target. The declared B panel had no qualifying adjacent pair in the recorded menu. This does not exclude zero-switch frames or establish a general obstruction. [Exact scope and alternatives](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md) [Audit limitations](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/AUDIT_REVIEW.md)

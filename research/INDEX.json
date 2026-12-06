@@ -15642,6 +15642,24 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261205-d372-quota-supported-geometry.md": [
+      {
+        "end": 11,
+        "heading": "D372 terminal handoff — independent geometry and spectral reduction",
+        "identifiers": [
+          "D372"
+        ],
+        "mentions": [
+          "C01",
+          "C2",
+          "C3",
+          "D358",
+          "D369",
+          "D371"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
       {
         "end": 7,
@@ -34498,7 +34516,7 @@
         "start": 2275
       },
       {
-        "end": 2282,
+        "end": 2284,
         "heading": "D370 separate acceptance and D371 terminal symbolic review",
         "identifiers": [
           "D370",
@@ -34509,6 +34527,20 @@
           "D369"
         ],
         "start": 2280
+      },
+      {
+        "end": 2287,
+        "heading": "D371 separate acceptance and D372 terminal Discovery",
+        "identifiers": [
+          "D371",
+          "D372"
+        ],
+        "mentions": [
+          "C01",
+          "D369",
+          "R11"
+        ],
+        "start": 2285
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -37992,13 +38024,25 @@
         "start": 2068
       },
       {
-        "end": 2075,
+        "end": 2077,
         "heading": "D371 fixed-frame moment and factorization limits",
         "identifiers": [
           "D371"
         ],
         "mentions": [],
         "start": 2073
+      },
+      {
+        "end": 2080,
+        "heading": "D372 provisional support and parity contrasts",
+        "identifiers": [
+          "D372"
+        ],
+        "mentions": [
+          "C2",
+          "C3"
+        ],
+        "start": 2078
       }
     ],
     "research/FINDINGS.md": [
@@ -43690,7 +43734,7 @@
         "start": 8035
       },
       {
-        "end": 8138,
+        "end": 8140,
         "heading": "D371 joint-moment pinning and binary spectral factorization",
         "identifiers": [
           "D371"
@@ -43701,6 +43745,20 @@
           "D372"
         ],
         "start": 8088
+      },
+      {
+        "end": 8191,
+        "heading": "D372 independent geometry and quota-supported reduction",
+        "identifiers": [
+          "D372"
+        ],
+        "mentions": [
+          "C01",
+          "D358",
+          "D370",
+          "D371"
+        ],
+        "start": 8141
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -44856,7 +44914,8 @@
           "D368",
           "D369",
           "D370",
-          "D371"
+          "D371",
+          "D372"
         ],
         "start": 1
       },
@@ -45046,7 +45105,8 @@
           "D368",
           "D369",
           "D370",
-          "D371"
+          "D371",
+          "D372"
         ],
         "start": 117
       },
@@ -45670,13 +45730,24 @@
         "start": 377
       },
       {
-        "end": 384,
+        "end": 386,
         "heading": "D371 joint moments and binary spectral factorization",
         "identifiers": [
           "D371"
         ],
         "mentions": [],
         "start": 382
+      },
+      {
+        "end": 389,
+        "heading": "D372 independent geometry and quota-supported reduction",
+        "identifiers": [
+          "D372"
+        ],
+        "mentions": [
+          "D358"
+        ],
+        "start": 387
       }
     ],
     "research/NEXT_TASK.md": [
@@ -57604,7 +57675,7 @@
         "start": 2065
       },
       {
-        "end": 2072,
+        "end": 2074,
         "heading": "D371 independent geometry and full quota compatibility",
         "identifiers": [
           "D371"
@@ -57613,6 +57684,15 @@
           "D358"
         ],
         "start": 2070
+      },
+      {
+        "end": 2077,
+        "heading": "D372 independent simultaneous selection",
+        "identifiers": [
+          "D372"
+        ],
+        "mentions": [],
+        "start": 2075
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -63052,6 +63132,11 @@
       "sha256_lf": "d75a3b48163a54c3c4cf71dcecc98519781921ecae401b8e778f3022047193de",
       "utf8_lf_bytes": 2224
     },
+    "handoffs/CODEX-20261205-d372-quota-supported-geometry.md": {
+      "entries": 1,
+      "sha256_lf": "7096ce236fab8b579f49816a071dc149e354384afa5e937eba9cd7235ecdf873",
+      "utf8_lf_bytes": 2394
+    },
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
       "entries": 1,
       "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
@@ -63803,9 +63888,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 604,
-      "sha256_lf": "38b7a38b4ce15df0a2b262aac06eb973b3fe23e1a5da0a7ccc45944783c49cd0",
-      "utf8_lf_bytes": 461966
+      "entries": 605,
+      "sha256_lf": "6b00d1317bd11e3d2a216de11566ada3c2e96823c0ebba71bdc551efdfedf773",
+      "utf8_lf_bytes": 462652
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -63813,14 +63898,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 310,
-      "sha256_lf": "c93d7be5e25ac3dc7b2a66f80d39c97ec845574e345f41933d48084ce148009d",
-      "utf8_lf_bytes": 257172
+      "entries": 311,
+      "sha256_lf": "53b538f80ad5bbc8cd2b255ca6318147607bf50b294184c27a61bd4096a1b2f7",
+      "utf8_lf_bytes": 257814
     },
     "research/FINDINGS.md": {
-      "entries": 442,
-      "sha256_lf": "aff02ab586766bc258fc23459c5caa919766d7500ab253384ef1b8c81d970327",
-      "utf8_lf_bytes": 755044
+      "entries": 443,
+      "sha256_lf": "1f6b159ed191dc6a1e79fee65c749e8f4b94c0c9044c9c2333f3b581e2cbcba1",
+      "utf8_lf_bytes": 757948
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -63888,9 +63973,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 61,
-      "sha256_lf": "cda2bf0372723094e6a901cfd9bc62d6351e3b48e6a1494917850489229ffeb3",
-      "utf8_lf_bytes": 98896
+      "entries": 62,
+      "sha256_lf": "4a7a8d432649d308a8aeb6046cc03f35aec4fe0035bf19563a8b05db0ca61163",
+      "utf8_lf_bytes": 99946
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -64428,9 +64513,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 302,
-      "sha256_lf": "edea66fe4c2e62440394d1590a5f73c3a4a16e1afb64b31b2fab92646c364a58",
-      "utf8_lf_bytes": 287200
+      "entries": 303,
+      "sha256_lf": "6f161d419ec78c8f20d2ab0bbd7e03b7cde2ef8549264f396e34e8cfd08a0793",
+      "utf8_lf_bytes": 287902
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,

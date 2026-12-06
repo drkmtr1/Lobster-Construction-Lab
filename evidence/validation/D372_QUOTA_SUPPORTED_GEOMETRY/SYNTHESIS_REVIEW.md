@@ -1,0 +1,5 @@
+# Separate terminal mathematical-synthesis review
+
+Reviewer `/root/d372_math` independently read the final [synthesis](SYNTHESIS.md) with SHA-256 `dd6bfe7d753197be38a247c3b3c796c1fc3a78ab9e6c934d29d69085c37c6815`. **PASS** at actual scope. Reconciled the retained C2-A offsets 2,582,337 and 2,584,087, and C3-B offsets 4,052,742 and 4,070,048 with literal actual hosts, changed weights, forced receipts, SCCs and cycle load vectors. Checked C contrasts and the repeated-direction examples, with no traversal or coefficient replay. The arithmetic explanation and retained counts have their separate evidentiary scopes.
+
+At reviewer request the final text corrected the transfer direction wording and Markdown control escapes, and distinguishes nonzero repeated switches from coalesced zero-switch layers. The reviewer reread the exact corrected text and found no remaining material issue. The synthesis neither closes A4 nor selects a successor. [Primary proofs](PROOFS.md) [Closure map effects](DECISION.md)

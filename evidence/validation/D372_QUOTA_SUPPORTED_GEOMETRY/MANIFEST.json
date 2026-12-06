@@ -1,0 +1,383 @@
+{
+  "task": "D372",
+  "policy": "LCL r11 / Director v43",
+  "intake_main": "84de5460f2850a8957ba773775dc0ccc6ef0e892",
+  "separate_d371_acceptance": "fed49b34c5ebb639e2ce0ec5ddfc921d5be60ca2",
+  "acceptance_readback": {
+    "head": "fed49b34c5ebb639e2ce0ec5ddfc921d5be60ca2",
+    "parent": "84de5460f2850a8957ba773775dc0ccc6ef0e892",
+    "blobs": {
+      "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_ACCEPTANCE.md": "1f80864fdc01b3ed72a347476266cc8f9feaced9",
+      "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_CUSTODY.json": "962fd6060127046857198b0f271581dbba5c2114",
+      "STATE.md": "5f36c00b1969a4cd1887b625710bf1c64a53c9e6"
+    }
+  },
+  "protected_tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+  "protected_peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+  "checker_blob": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+  "upstream_pins": [
+    "858a8c1fcfda87ba40bb1adee498a6131504a803",
+    "e48b94eec4091b4fe189e325cab2eda464409943"
+  ],
+  "issued_chat_item": "01a24981-748b-7961-8c19-ab0289bd384c",
+  "scope": {
+    "envelope": "I",
+    "sealed_originals": 6,
+    "recorded_generated_frames": 58128,
+    "recorded_counted_frames": 50,
+    "odd": 26,
+    "positive_even": 15,
+    "zero": 9,
+    "positive_certificates": 41,
+    "literal_differences": 624,
+    "pairs": {
+      "A": 2,
+      "B": 0,
+      "C": 8
+    },
+    "uncounted_frames": 58078,
+    "incomplete": 0,
+    "invalidated": 0,
+    "reruns": 0,
+    "closed_unused_reserves": 3,
+    "discovery": "PROVISIONAL",
+    "objective": "A4 OPEN on original fixed D358 residual",
+    "ordinal_after_full_s04": 1
+  },
+  "scientific_charge": {
+    "counted": 50,
+    "cpu": 8.140625,
+    "geometry": 58128,
+    "ops": 35250175,
+    "options": 40534,
+    "prefixes": 9609,
+    "raw": 39320499,
+    "read": 124835994,
+    "transfer": 515760,
+    "wall": 7.986462000000756,
+    "write": 51899845
+  },
+  "reviews": {
+    "math_and_synthesis": "/root/d372_math",
+    "implementation": "/root/d372_readiness",
+    "audit_and_archive": "/root/d372_audit"
+  },
+  "predecessor_d371_manifest": {
+    "path": "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/MANIFEST.json",
+    "bytes": 10798,
+    "sha256": "e945bf9839e9e28d07403c53f70339e4eee9fc9ce8e30bae4845122eadef2e0d",
+    "git_blob": "755b14516dbf218a645dcd70c134149286dd1021"
+  },
+  "source_bindings": {
+    "evidence/validation/D310_CORE_EDGE_SPLIT/D309_ACCEPTANCE.md": "642650ea2aa3bded42aeeb888ffecfaf9e3b97ff",
+    "evidence/validation/D335_CERTIFICATION_RECOVERY/D335_CERTIFICATION.md": "62aded01ce2767cb5142267ca8174d183b90a129",
+    "evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/PROOFS.md": "0d290264740dc84c649c1016a8cbe9e770479c79",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md": "306c044dd345a64787b10fb3a6b6f89e531e6f8a",
+    "evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/PROOFS.md": "63c80da9ab61c2b51d120b3cf6f5e4e7a39e4fc4",
+    "evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/PROOFS.md": "7f1a4a1443049e12d0ec1a87fd79ddc6a5050d9e",
+    "evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/CLOSEOUT.md": "9c56b998b326fec11cd82dc79ddfb6659575ff6b",
+    "evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/FROZEN_ROSTER.json": "05f514f838f8a5ec8558a0c6326d992f1ea63fe2",
+    "evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/FROZEN_ROSTER.json": "51d9e45e57a6e31c02bebbb487a43ecd55f41919",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md": "cea37116ec558cbfe61aea9eba79e7fe72fe495d",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md": "400c220d034953df886cc7e6b650bc76f9d8f5a0",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/ACCOUNT.md": "7c245271c11b6500c3eaed9ee07d9172989adc2f",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/FROZEN_ROSTER.json": "261592d82707e0ae4f5dc8923a626e1ed1478309",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md": "e28ae57b424e9a1f4ef6a14dd1cd01c9b9307b9e",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md": "cb83657a9ac1a05d081029893a8a6e066c995a36",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/CLOSEOUT.md": "45002f2641464b63c4d63b109927b949633761a9",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/PROOFS.md": "69db337c01551333036b5e92ba1534057eccdb4c",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SUPPLY.md": "74121e8c41c4c4fa1f92e5314a3b90ec227efc90",
+    "evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/SYNTHESIS.md": "bffc5f193a4b50df6273de9ec9ceda6ef7435415"
+  },
+  "check_receipt": {
+    "executed_fixed_controls": 34,
+    "indexed_archives": 7,
+    "indexed_members": 42,
+    "archived_indexed_logical_bytes": 39365762,
+    "relative_link_occurrences_excluding_self": 142,
+    "MT_rows_unchanged": 15,
+    "state_actions": 1,
+    "freeze_and_review_digests": "matched",
+    "catalog_and_index": "regenerated and checked"
+  },
+  "artifacts": [
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ACCOUNT.md",
+      "bytes": 3823,
+      "sha256": "576909b8813d8c2caa4d5e569ad61cb369dffd657688471c75b265e0a723dfa7",
+      "git_blob": "1c232175ae08c5c61a08a9108f2984b25c830e9e"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ADMISSION.md",
+      "bytes": 4067,
+      "sha256": "fabd13fcd70902500536183e34f701ca07200478da91b16463488d6d63756525",
+      "git_blob": "0c10d849b84ff16983f13ea19b53653d5a711e50"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/archive372.py",
+      "bytes": 2399,
+      "sha256": "c2a96313eeb02e014660a743427ee99c5ab8766c9774dca09866fac50c3346b4",
+      "git_blob": "950ef7f607ec9c4e26af37d854e3d5476f095d4d"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ARCHIVE_AUDIT.json",
+      "bytes": 5102,
+      "sha256": "cadd0dd09c1b81b02a71d575f535d5dc0dd46ce6f5165b947ce200c732df4d59",
+      "git_blob": "c523d128ccda97f136421084c36c452401274485"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ARCHIVE_AUDIT_PRIOR_FAILURE.json",
+      "bytes": 1206,
+      "sha256": "7603a7a39567d27316c3ace1719a710bb32666bd2a35ad79840efe8ac3906ed9",
+      "git_blob": "fe2115e95687b29bb7ca92d1bd7677ba51fecc8f"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ARCHIVE_INDEX.json",
+      "bytes": 9272,
+      "sha256": "d2733c42b34989dbd4c94446ef401ddc3d240ee6f78ab133ca6ec126ae38facf",
+      "git_blob": "ad3173c8214e18532dcdf13498ea97923f488602"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/AUDIT.json",
+      "bytes": 10477,
+      "sha256": "a462533035c2639f45149ca4b20d2264597daf4194a784bfbb4c042a0747e4f6",
+      "git_blob": "a964f52bc1de5727aaeb55f755d18398e03804e2"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/audit372.py",
+      "bytes": 26919,
+      "sha256": "a9dd659c712a571ebb89cca44fae30e7eea2d46403b8211bfcbe28dc33f7da64",
+      "git_blob": "2a3bc030e195d6fe6152ee02aec94d313b8b7511"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/AUDIT_REVIEW.md",
+      "bytes": 1981,
+      "sha256": "a08c19ee51cc2d4d3cc4778f8232b8bc6d76990846c4055ee2ffa21d4aeb8f56",
+      "git_blob": "8e6f74840a26710f7dcf7363df1a1f8386e3471b"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/check_archives372.prior.py",
+      "bytes": 7360,
+      "sha256": "c72400a27f70c17328369c0882f9a90034d76fe92ebbcc25e4828cea9deb878e",
+      "git_blob": "a15e1d0dc39ad32a0fc69b437e31337314094ca0"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/check_archives372.py",
+      "bytes": 7713,
+      "sha256": "fbb23ada88c4f54073b3edb34d87bda244ae30fdb03e25abd4f32ae5eb1bee8e",
+      "git_blob": "f3b1971f3672ef7d954c6778b5f463ed78e0f4c2"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md",
+      "bytes": 2119,
+      "sha256": "0a741db6f258cde8a6ba3a52d0df85da067e1bbfbb585dc5630eb859da5e5a7a",
+      "git_blob": "00d0d8521dcd0148402d0233799a1a5d63cd34cd"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CONTROL_RECEIPT.json",
+      "bytes": 28277,
+      "sha256": "cee2bfff51a3a9a39fefb2ba46f47a43519ad8fb889d2dd66657f2a978ff5a74",
+      "git_blob": "5a524799d1aaa56062d58bde563cec7db29c962c"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CONTROLLER.jsonl",
+      "bytes": 4433,
+      "sha256": "dae18645ca1cd269f9252405edb5e1bb8995393340c88c5516a9c718b34e68c6",
+      "git_blob": "02675804d57e3f96fa079f48c29b1b019bf4c747"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/controller372.py",
+      "bytes": 5445,
+      "sha256": "4fef552235c090b2b7391b3f62c71ca556179c3548b22de6aa39586684f1940c",
+      "git_blob": "decb13c355484f8ba37d2dc421e8e517f97b04ca"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/controls372.py",
+      "bytes": 8706,
+      "sha256": "8ecb71ec003bb03171bfa3e68e19f4eaa4149c1c0b94af8109474316b013a11f",
+      "git_blob": "6fece7996b422263685c0f4c329d80ff20f9cba5"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_ACCEPTANCE.md",
+      "bytes": 1495,
+      "sha256": "a23282dc2bf957b5f81f86a6bc210bf5a3da496c81ef776f1780cd9107c83ba0",
+      "git_blob": "1f80864fdc01b3ed72a347476266cc8f9feaced9"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/D371_CUSTODY.json",
+      "bytes": 880,
+      "sha256": "49be8004a6129fe5411fde672530b0884ce152675ddfdd952c0ec6e426abd6ea",
+      "git_blob": "962fd6060127046857198b0f271581dbba5c2114"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/DECISION.md",
+      "bytes": 5207,
+      "sha256": "4e89586d69318e3620fc2bbca703efc73adcc1818116859e0e3d73f4a2b3f479",
+      "git_blob": "18cf7e139a1d4d007284918dccce823ab7e98af1"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/FIXED_V2.zip",
+      "bytes": 17346,
+      "sha256": "20bf3fc58d78b4688cfddf829a3be77ddf62d2f9f8c5b2dc6ccc44ecbf3c8920",
+      "git_blob": "a2065e7734f78fc827039fc02d3c91f8a3326115"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/FROZEN_ROSTER.json",
+      "bytes": 19901,
+      "sha256": "d952764f109759d8423ca7c231121567db671254044ad10ece8fea70e919990d",
+      "git_blob": "30762501c945dd2c5c608de2bb2cef7d2988cdfa"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/geometry372.py",
+      "bytes": 9655,
+      "sha256": "14d592f2ae2277f4a400f7ab071156a3a35db55f9af9306e37a18b618b64f774",
+      "git_blob": "2f59aac6afc77c59d0d4510b1fcac772603383cb"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/IMPLEMENTATION_REVIEW.md",
+      "bytes": 1834,
+      "sha256": "6ecb4ce60eef82c4878446ba44de25ed57a8aa2989858621cf1799c1a248dc2c",
+      "git_blob": "0916e69a8ea450668e8777f190d2853921dfd7f6"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INITIAL_C1-A.zip",
+      "bytes": 376488,
+      "sha256": "19b65c3b84a39120e9b94d988da3228d57194c3469f72e6f7642d525598d87f1",
+      "git_blob": "663ea3b033cf9acb1d4605171fabfb680e471771"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INITIAL_C1-B.zip",
+      "bytes": 414090,
+      "sha256": "ff9e2d004b45e89897cd96b7ba9ec7527360d317299b993ba4a8becf81b45a2d",
+      "git_blob": "40304b45a8f86d4d5bc36d43326a379cdcf22166"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INITIAL_C2-A.zip",
+      "bytes": 538532,
+      "sha256": "4083e57c05ae9ecc53e47e0dbc6c7d0430160966005966ba4b974d69faa91962",
+      "git_blob": "1feca7bbd850ee02632a650af052b0be687256ab"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INITIAL_C2-B.zip",
+      "bytes": 546242,
+      "sha256": "0961dab0cdfce2fe686f6684f5d6b5e7ac4bdd280b9bdc1f65f68b428023ec8f",
+      "git_blob": "26d93a70c5e51315585fc908b28ac28ee054c4f3"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INITIAL_C3-A.zip",
+      "bytes": 918899,
+      "sha256": "43aadb50a9fecfdb9ae27099d3fded69c6c04d218b223b2595dd987624f0f430",
+      "git_blob": "9cc380284e5e2760f412e6a86f6a8bae69d2072f"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INITIAL_C3-B.zip",
+      "bytes": 761901,
+      "sha256": "081bbc8d9895252c3d122eefc90ce26ed6b7ac8fa3002ccc722fc97252b97a68",
+      "git_blob": "b34b14cc383e29188ee2f960e351cb9a7d77c8a7"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/INTAKE.md",
+      "bytes": 5004,
+      "sha256": "b547095fb2598c2f7c2a7bed28cf83a0ce5e6d4c37933f4bca5b308a8a5e5321",
+      "git_blob": "2815c6c2b5633d89356584db942c8303134eb23f"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ISSUED_INPUT.txt",
+      "bytes": 12566,
+      "sha256": "06775d94f46ae26466d2efb922dfea7aadfedc3bd2d34732d95dd9f4696b594d",
+      "git_blob": "cf82e6d973d40197ffa4e10dcc4410d2746eff02"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/ISSUED_PACKET.md",
+      "bytes": 12325,
+      "sha256": "bdb6ebcce60890f1f7160ae0201aed36dd75ac6f6f5df32331f99c8650201131",
+      "git_blob": "8362699b4d63f5b74762f98697562d7d91116e69"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/MATH_REVIEW.md",
+      "bytes": 1400,
+      "sha256": "c407d34e034fd86c2d07a102a68f46aece1ca31b8e3d56ebae123ac04055ad7c",
+      "git_blob": "5a6ec44e5f18d02e7a31b70d573c2286f88e62f6"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PREREVIEW_V1.zip",
+      "bytes": 44200,
+      "sha256": "4f46a009fa992368391695e91060632270c84d87f97a5521e38ee71dae20c9c8",
+      "git_blob": "05262b8687c5c6312afdff5843ee18a7992daa61"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PREREVIEW_V1_AFFECTED_SOURCES.zip",
+      "bytes": 8854,
+      "sha256": "9acdfa2a7f07d81ba4bff87720d91a32f9ba9477b40fc11ba5c34dd57ed62e38",
+      "git_blob": "7cab56dba7057f89ca529b735216c8c43d4280d0"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PROOFS.md",
+      "bytes": 8719,
+      "sha256": "f316a9870c22658655122ffee350d2944024c04c27ee8661c3fe949130f0fce2",
+      "git_blob": "7f619e68bba408393bc661283a6c94c2f7c0c212"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/RECOVERY.md",
+      "bytes": 2025,
+      "sha256": "1f0a04ba719ec469bce82dd0304ab78a3aaa5d6805b98e39d04daab9d30573cf",
+      "git_blob": "b776e384515b4fe95a6a7e7b8ff9ad7d041123d1"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/reduction372.py",
+      "bytes": 9548,
+      "sha256": "12a5ece754c128a9b30611d752c7cd6f8e60b840089937a922e8b59c555e23e1",
+      "git_blob": "a339d4fb4322c48a1e2ca1133515c1307ba7f828"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/REGISTRATION.md",
+      "bytes": 2405,
+      "sha256": "414768863c15e6b3eb2579815c25c9babaa65ca6562503de2482196f89f2e68c",
+      "git_blob": "eb7050c3c68672237a93c1f19c1205b050c3a818"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/RELEASE.json",
+      "bytes": 990,
+      "sha256": "e2fbdaa1c03cedf5204d71719838f35ba60ffafd8920e6e7315ede6acdc1b840",
+      "git_blob": "29b9eefb41ef40ce03f1ce05905e393cde4710f6"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/roster372.py",
+      "bytes": 2573,
+      "sha256": "99f2e25eeebae72d66a05e7b90ea272e956d21f1651709d16f82df1acece56f0",
+      "git_blob": "afc001da0d9af41c5f7f364fab96e71939b09c26"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SOURCE_FREEZE.json",
+      "bytes": 26726,
+      "sha256": "4700fe3b81dbe77a1d80b4bfb0cdcdc52693f4ac92a2a2791fc1e3153854cd26",
+      "git_blob": "bf1ef25a9e1d6016d97cf6a97b3f88bf6b33ec33"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md",
+      "bytes": 6773,
+      "sha256": "dd6bfe7d753197be38a247c3b3c796c1fc3a78ab9e6c934d29d69085c37c6815",
+      "git_blob": "521bfc7b4af32b5d2cee81bf71f22a0db7adebda"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS_REVIEW.md",
+      "bytes": 1008,
+      "sha256": "d81715f9e190d65a8a75a1c8b369282d71721e2c0569e48b963493d58e17f375",
+      "git_blob": "377031dabe7c6fa1fb96ec83f3b58b6dde91b249"
+    },
+    {
+      "path": "evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/worker372.py",
+      "bytes": 12606,
+      "sha256": "01a7d34e849c0845a996f8d1167b051c4056af22862d0ba709fca3097cb6b13d",
+      "git_blob": "3fb74b078705c72ae4f964b0cbab5f5f272f0264"
+    },
+    {
+      "path": "handoffs/CODEX-20261205-d372-quota-supported-geometry.md",
+      "bytes": 2394,
+      "sha256": "7096ce236fab8b579f49816a071dc149e354384afa5e937eba9cd7235ecdf873",
+      "git_blob": "179f39a97753c34b0eae010e175c71b916b0e86f"
+    }
+  ],
+  "artifact_count": 46,
+  "artifact_bytes": 3901885
+}
