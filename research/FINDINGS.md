@@ -8140,7 +8140,7 @@ D371 independently reviewed exact joint moments, conditional extrema, binary row
 
 ## D372 independent geometry and quota-supported reduction
 
-D372 completed one bounded Discovery panel and separate reviews. Candidate symbolic results are count-preserving literal quota saturation and projected alternating SCC support, actual adjacent-gap transfers, and shared-host residual factorization. The 50 selected full counts and ten matched pairs remain PROVISIONAL. A4 stays open at the original fixed D358 residual. D372 awaits Director C01/S04. [Proofs](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PROOFS.md) [Synthesis](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md) [Closeout](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md)
+D372 completed one bounded Discovery panel and separate reviews. Candidate symbolic results are count-preserving literal quota saturation and projected alternating SCC support, actual adjacent-gap transfers, and shared-host residual factorization. The 50 selected full counts and ten matched pairs remain PROVISIONAL. A4 stays open at the original fixed D358 residual. D372 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D373_REFLECTED_CUT_EXPANSION/D372_ACCEPTANCE.md). [Proofs](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/PROOFS.md) [Synthesis](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/SYNTHESIS.md) [Closeout](../evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8148,7 +8148,7 @@ D372 completed one bounded Discovery panel and separate reviews. Candidate symbo
   "id": "K-D372-QUOTA-SUPPORTED-GEOMETRY",
   "title": "Independent geometry and quota-supported spectral reduction",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D372"
   ],
