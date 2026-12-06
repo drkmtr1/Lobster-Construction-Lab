@@ -7978,3 +7978,55 @@ The source-bound D368 one-gap and capacity-DP rules exactly test scalar totals. 
   "supersedes": []
 }
 ```
+
+
+## D369 gap parity and named balanced-fiber connectivity
+
+For all-even actual nonleaf degrees at s≡1,2 mod 4 every one-gap placement has wrong total parity. An adjacent-unit choice repairs parity on any supplied scaffold and gives exact total under proved hypotheses. A fixed named one-gap balanced fiber is connected by actual paired adjacent swaps and within-side permutations. The canonical subset can exclude every graceful pool even at a positive odd coefficient. These are reviewed symbolic results pending separate Director disposition. All D368 numerical observations retain their provisional scope. [Proofs](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md) [Independent supply and separations](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md) [Closeout](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D369-GAP-PARITY-FIBER-CONNECTIVITY",
+  "title": "Gap parity, adjacent-unit selection and named balanced-fiber connectivity",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D369"
+  ],
+  "aliases": [
+    "one-gap parity obstruction",
+    "adjacent-unit two-gap selector",
+    "balanced-fiber connectivity",
+    "lower-subset smoothing",
+    "canonical spectral obstruction"
+  ],
+  "mechanism": "Use actual even original degrees to track gap parity and shifted conditional progressions, then connect exact-total label pools through actual paired adjacent swaps.",
+  "input": "Literal actual core, host quotas and gap scaffold or an independently chosen core on a stated supply domain.",
+  "topology": "Actual finite lobsters, with exact scoped independent suppliers and symbolic caterpillar control families.",
+  "domain": "Independent symbolic review completed; separate Director disposition pending.",
+  "ports": "Actual lower/upper pendant owners, exceptional host, named slots and actual core incidences.",
+  "resources": "Original label alphabet, total weight, quota color and actual full spectrum.",
+  "output": "Exact structural obstruction, parity and total selectors, quantitative balanced-fiber paths, scoped named spectrum and fixed-frame separations.",
+  "exclusion": "Balance and canonical subset connectivity do not imply spectral feasibility or oddness. A4 remains open on fixed R0.",
+  "dependencies": [
+    "K-D368-DISTRIBUTED-GAPS-CORRECTION-PACKETS",
+    "K-D367-BALANCE-RESERVOIRS-CARRIER-TRANSPORT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D369 gap parity and named balanced-fiber connectivity",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/MATH_REVIEW.md",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SYNTHESIS.md",
+    "evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/DECISION.md"
+  ],
+  "supersedes": []
+}
+```

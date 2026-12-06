@@ -1,0 +1,3 @@
+# Retained-reader v1 schema stop
+
+The one contained support invocation exited 1 before writing any receipt. On the first selected fixed frame it read the candidate-state key `labels` from an entry-selection event. The sealed D368 entry schema expressly retains that map as `witness`. Preserve the original reader and exact exception `KeyError: 'labels'` at old line 52. The minimally corrected reader binds the proper event field and checks it against the listed scaffold ranks and literal original total. The follow-up is a retained-only support read. No candidate work ran. [Original source](retained369.schema-before.py)

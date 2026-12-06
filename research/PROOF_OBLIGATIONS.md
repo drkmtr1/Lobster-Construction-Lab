@@ -2055,3 +2055,8 @@ A4.2/A4.3 remain open on R₀ at the original D358 anchor. Independent balance o
 ## D368 compatible sparse-gap balance and renewable packets
 
 Retain A4.2/A4.3 on the original fixed D358 residual. An ordinary bypass needs independent joint scaffold and actual quota/label gap selection AND selection of an exact-total descending physical packet with named compatible successor AND well-founded termination. Parity correction and a scalar DP are supplied-frame tools. A carrier invariant must preserve more than a weight histogram, including actual incidence owners and future move capacity. Universal coverage, closure and the alternate MT-07 and MT-12/13 interfaces remain open at their previous scope. [Exact gap and falsifiers](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md) [Decision](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/DECISION.md)
+
+
+## D369 independent gap and spectral co-selection
+
+A4.2/A4.3 remain open on the original D358 residual. A general proof must jointly select an independent core scaffold and finite gap geometry with valid actual core differences and a full actual quota-colored spectral allocation. Direct A4 additionally requires oddness. Parity repair, exact balance and the fixed-fiber connectivity theorem leave these joint selection obligations unsupplied. Alternate independently supplied reconstruction and renewable paths preserve their prior scopes. [Exact selection and falsifiers](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md) [Single decision](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/DECISION.md)

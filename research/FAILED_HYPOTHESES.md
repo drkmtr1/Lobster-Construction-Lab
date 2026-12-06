@@ -2058,3 +2058,8 @@ Actual disjoint pendant swaps preserve total and commute on the stated balanced 
 ## D368 provisional limitations of scalar and additive renewal screens
 
 Retained U3 C57 is balanced, with P=3 and no strict move in the exact issued finite menu. Other same-original states at P=3 had strict follow-up. Two selected U3 successors had equal spectra with differing actual correction classes. For coupled moves, signed common edges can invalidate both separate total and separate ramp predictions, including an exact balanced endpoint missed by additive prediction. The symbolic overlap correction and the provisional movement comparisons have separate evidence scopes. No arbitrary-start or other-move exclusion is asserted. [Exact mechanism and bounded contrasts](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/SYNTHESIS.md)
+
+
+## D369 one-gap residue and canonical spectral obstructions
+
+All core permutations and actual one-gap choices fail total parity on the proved unbounded all-even nonleaf cores with s≡1,2 mod 4. Explicit admissible frames also have connected nonempty balance fibers with zero spectral allocations. In another symbolic family the canonical subset fails at odd-positive frames, and smoothing can increase P from zero. These are exact limits of the indicated architectures and do not exclude ordinary gracefulness. [Parity proof](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md#1-one-gap-parity-on-all-actual-cores) [Fixed-frame controls](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md#3-exact-balanced-fiber-and-spectral-separations)

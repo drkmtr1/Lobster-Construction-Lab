@@ -2265,3 +2265,8 @@ D366 was separately Director-accepted and read back before D367 Development. D36
 ## D367 separate acceptance and D368 completed Discovery
 
 D367 was separately Director-accepted and read live before D368 Development. D368 closed its original initial seven-case comparison under revision 11/v43. All computations are PROVISIONAL, zero qualifying reruns and three closed unused reserves. The exact symbolic synthesis is submitted for separate Director disposition. A4 retains its D358 domain. The D366–D368 related-task boundary triggers full S04. [Acceptance](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/D367_ACCEPTANCE.md) [Single decision](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/DECISION.md) [Terminal closeout](../evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/CLOSEOUT.md)
+
+
+## D368 separate acceptance and D369 symbolic synthesis exit
+
+The Director's full D366–D368 S04 retained A4 on the exact D358 residual. D368 was separately Director-accepted and read back before D369. D369 closed its issued symbolic synthesis and is the first related work after that gate. Zero scientific execution, rerun or promotion. The sole next action is independent Director C01/S04 review of D369. [Separate acceptance](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/D368_ACCEPTANCE.md) [Single decision](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/DECISION.md) [Closeout](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/CLOSEOUT.md)

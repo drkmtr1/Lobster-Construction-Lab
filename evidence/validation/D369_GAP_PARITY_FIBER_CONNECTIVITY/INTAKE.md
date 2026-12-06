@@ -1,0 +1,9 @@
+# D369 verified live intake
+
+The Owner-forwarded D369 packet is the sole symbolic investigation. At intake, clean canonical local main and direct GitHub main matched `cbe1540a45b530fa1c8e760c001c1cb165ed243d`. E02 governing sources were retrieved at the live identities in the custody record. Operative baseline r11, Director mirror v43, AGENTS r9, selection r11, execution r9, context r8 and packet template r11 apply, with the unchanged checker, protected tag/peel and both live upstream pins. The canonical checkout had one worktree and the targeted query found no competing matching process. [Source and protected identities](D368_CUSTODY.json)
+
+Verified all 52 D368 manifested artifact lengths, physical SHA-256 and Git-object encoding, totaling 7,772,296 bytes, and all 28 indexed science members by path/length/CRC/SHA, totaling 19,988,562 logical bytes. D368's manifest live blob `363f5ecf291ed1e6dda9cbe3d2e839baf846d362` matched the canonical checkout. This was integrity readback only. [Prior terminal manifest](../D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/MANIFEST.json)
+
+Separate D368 Director acceptance was published at `171307d84043276a3ff35b1562e0e07caa5d6de4` and verified before D369 Development. It is one ahead and zero behind the D368 terminal commit. Live STATE `f8e7b7350bcaa43401d09d15d3260e55124cf9c3`, acceptance `4cccd49dc63173d7d51a6b544fd3fece0b76af07` and custody `357c58e1a451146bf8dd3ec746fd74823c24fb96` matched. The Director completed the full D366–D368 reassessment and retains A4 on its original D358 residual. All seven D368 and eight D366 computational outcomes and historical allowances retain their exact levels. [Separate acceptance](D368_ACCEPTANCE.md)
+
+The raw issued chat item is archived byte-for-byte at its retrieved text boundary and paired with a readable Markdown rendering. D369 permits no new scientific candidate evaluation or menu replay. [Issued input](ISSUED_INPUT.txt) [Readable packet](ISSUED_PACKET.md)
