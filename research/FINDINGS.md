@@ -8246,7 +8246,7 @@ D373 gives exact four-host binomial and general reflected fixed-word parity, a s
 
 ## D374 arbitrary-quota monotone blocks and inverse selection
 
-D374 independently reviewed exact same-side monotone block formulas and unit full-core supply on an explicit family with unbounded heterogeneous physical junctions. Exact given-original affine and cumulative selection is supported at its stated input scope. Unit subdivided stars refute the specified nested whole-band architecture, with an exact same-frame odd cross-band bypass. A4 remains open. D374 awaits Director C01 and full S04. [Proofs](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/PROOFS.md) [Inverse selection](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md) [Closeout](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md)
+D374 independently reviewed exact same-side monotone block formulas and unit full-core supply on an explicit family with unbounded heterogeneous physical junctions. Exact given-original affine and cumulative selection is supported at its stated input scope. Unit subdivided stars refute the specified nested whole-band architecture, with an exact same-frame odd cross-band bypass. A4 remains open. D374 is separately Director-accepted at exact symbolic scope. [Acceptance](../evidence/validation/D375_CROSS_BAND_CIRCULATION/D374_ACCEPTANCE.md). [Proofs](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/PROOFS.md) [Inverse selection](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/INVERSE.md) [Closeout](../evidence/validation/D374_MONOTONE_BLOCK_SELECTION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -8254,7 +8254,7 @@ D374 independently reviewed exact same-side monotone block formulas and unit ful
   "id": "K-D374-MONOTONE-BLOCK-SELECTION",
   "title": "Arbitrary-quota monotone blocks and inverse structural selection",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D374"
   ],
