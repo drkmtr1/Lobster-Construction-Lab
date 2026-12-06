@@ -2090,3 +2090,8 @@ A4.2 and A4.3 still require independent actual compatible geometry and odd alloc
 ## D375 joint geometry and physical receipt selection
 
 A4.2 still requires independently selected admissible ranks and cuts on the given original. A4.3 still requires structural and quota coverage through the fixed D358 residual. A crossing-layer route must jointly realize both inventories and actual host exponents, then control cancellation in the full coefficient. A sufficient ordinary route may bypass parity with an independently valid construction. Preserve nonnested placement, reconstruction and renewal alternatives. [Single closure map](../evidence/validation/D375_CROSS_BAND_CIRCULATION/DECISION.md) · [S07 gap and candidate falsifiers](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md)
+
+
+## D376 jointly selectable cuts and actual host receipts
+
+A4.2 needs independently selectable admissible target geometry. A4.3 needs a simultaneous actual quota and full spectral selector across the fixed D358 residual. The uniform-frame prefix route has exact but restricted path quotas. To generalize cross-band pairing, feed the physical non-anchor hosts using actual non-guaranteed auxiliary receipts or another complete allocation mechanism, then prove full parity or ordinary reconstruction. Preserve alternate reconstruction and renewal routes. [Decision](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/DECISION.md) · [Scope and next discriminator](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md)

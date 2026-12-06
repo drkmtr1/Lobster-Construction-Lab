@@ -2300,3 +2300,8 @@ D373 was separately accepted and read back live before D374 Development. D374 co
 ## D374 separate acceptance and D375 terminal Discovery
 
 D374 was separately Director-accepted and its acceptance was independently verified live before D375 Development. A4 is retained on the original D358 R₀ and the full D372–D374 S04 is complete. D375 is first in the next related interval. It closed its one reviewed six-original comparison, with all outcomes PROVISIONAL, zero scientific reruns and three unused reserves closed. Await Director C01/S04. [Separate acceptance](../evidence/validation/D375_CROSS_BAND_CIRCULATION/D374_ACCEPTANCE.md) · [Single decision](../evidence/validation/D375_CROSS_BAND_CIRCULATION/DECISION.md) · [Closeout](../evidence/validation/D375_CROSS_BAND_CIRCULATION/CLOSEOUT.md)
+
+
+## D375 separate acceptance and D376 terminal symbolic Development
+
+D375 was separately accepted and verified live before D376 Development. Its six-case Discovery remains PROVISIONAL. D376 completed authorized symbolic synthesis and independent reviews with zero scientific execution. A4 stays on the original fixed R₀. D376 is second after the full D372–D374 S04 and a separately selected D377 would reach the next three-task boundary. Await Director C01/S04. [Separate acceptance](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/D375_ACCEPTANCE.md) · [Single decision](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CLOSEOUT.md)

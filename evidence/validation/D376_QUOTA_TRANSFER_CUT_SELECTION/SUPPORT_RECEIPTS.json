@@ -1,0 +1,213 @@
+{
+  "acceptance_ledger": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 16875520,
+      "read": 1713995,
+      "wall": 154332.5763917,
+      "write": 862624
+    },
+    "logical_input": 862093,
+    "scope": "acceptance ledger edits",
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 9891840,
+      "read": 851902,
+      "wall": 154332.5657857,
+      "write": 0
+    }
+  },
+  "acceptance_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 11.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 36216832,
+      "read": 19582171,
+      "wall": 154347.1988979,
+      "write": 2220503
+    },
+    "logical_input": 18397918,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 756581,
+        "sha256": "88c3e828ce67f846ec35041e0262f7b94909485d11a3acb1107e3feae7dc2382"
+      },
+      "research/INDEX.json": {
+        "bytes": 1463922,
+        "sha256": "bd444750ef9948e41ad209b8dcbb44506f96be1615f3b83c3f9381dea6d00b6e"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.109375,
+      "memory_limit": 1073741824,
+      "peak_commit": 11935744,
+      "read": 1184253,
+      "wall": 154336.1938584,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "acceptance_git_parent": {
+    "end": {
+      "cpu": 0.09375,
+      "read": 901822,
+      "wall": 154362.9083947,
+      "write": 303
+    },
+    "scope": "Git orchestration parent; excludes transport and Git children",
+    "start": {
+      "cpu": 0.03125,
+      "read": 595221,
+      "wall": 154357.8119439,
+      "write": 0
+    }
+  },
+  "primary_compact": {
+    "logical_bytes": 287973,
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10555392,
+      "read": 860136,
+      "wall": 154421.3622092,
+      "write": 0
+    },
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10711040,
+      "read": 1148109,
+      "wall": 154421.3676442,
+      "write": 0
+    }
+  },
+  "review_receipts": {
+    "custody_initial_failed_display": {
+      "exit": 1,
+      "tool_wall": 0.2254367,
+      "native_terminal": "not produced",
+      "scope": "same limited documentary bytes, no archive"
+    },
+    "custody_successful_initial": {
+      "logical_bytes": 86566,
+      "native_read_delta": 86566,
+      "native_console_write_delta": 11275,
+      "cpu_delta": 0,
+      "wall_delta": 0.0004717,
+      "peak_commit": 10432512
+    },
+    "math_draft": {
+      "logical_bytes": 25736,
+      "native_read_delta": 25736,
+      "native_write_delta": 0,
+      "cpu_delta": 0,
+      "wall_delta": 0.0173101,
+      "peak_commit": 10448896
+    },
+    "math_sections_1_to_3": {
+      "logical_bytes": 17619,
+      "native_read_delta": 17619,
+      "native_write_delta": 0,
+      "cpu_delta": 0,
+      "wall_delta": 0.0065584,
+      "peak_commit": 10252288
+    },
+    "separate_section_4_draft": {
+      "logical_bytes": 15267,
+      "native_process_total_read_including_imports": 881584,
+      "native_preoutput_write": 0,
+      "cpu_process_sample": 0.109375,
+      "wall_process_sample": 0.0246963,
+      "peak_commit": 10301440
+    },
+    "separate_section_4_final": {
+      "logical_bytes": 17683,
+      "native_process_total_read_including_imports": 880671,
+      "native_preoutput_write": 0,
+      "cpu_process_sample": 0.078125,
+      "wall_process_sample": 0.0328063,
+      "peak_commit": 10715136
+    },
+    "integrated_custody": {
+      "logical_bytes": 71300,
+      "native_read_delta": 71300,
+      "native_console_write_delta": 63436,
+      "cpu_delta": 0,
+      "wall_delta": 0.0388057,
+      "peak_commit": 10465280
+    },
+    "custody_correction_readback": {
+      "logical_bytes": 8345,
+      "native_read_delta": 8345,
+      "native_console_write_delta": 8801,
+      "cpu_delta": 0.015625,
+      "wall_delta": 0.0108128,
+      "peak_commit": 10575872
+    }
+  },
+  "limitations": [
+    "Git parent excludes spawned Git and transport subprocesses",
+    "No native telemetry imputed for standalone shell identity/orchestration or connector calls",
+    "Review receipts account for process-start samples and deltas at their actual observation boundary",
+    "No scientific execution. No raw archive member access."
+  ],
+  "manifest_validation_recovery": {
+    "initial_manifest_configuration_stop": {
+      "exit": 1,
+      "tool_wall_seconds": 0.6060853,
+      "diagnostic": "KeyError: 'd' before Native setup. The documentary wrapper expected d while the configuration supplied dir.",
+      "effect": "No documentary inputs were opened and no file was written. Bind the already authorized path to d and repeat the same manifest validation."
+    },
+    "initial_corrected_manifest_window": {
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 0.109375,
+        "memory_limit": 1073741824,
+        "peak_commit": 13307904,
+        "read": 3391232,
+        "wall": 155283.0882564,
+        "write": 0
+      },
+      "logical": 2372023,
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.078125,
+        "memory_limit": 1073741824,
+        "peak_commit": 11010048,
+        "read": 1019209,
+        "wall": 155283.0337662,
+        "write": 0
+      }
+    }
+  },
+  "terminal_ledger": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.109375,
+      "memory_limit": 1073741824,
+      "peak_commit": 16883712,
+      "read": 2839716,
+      "wall": 155149.9678126,
+      "write": 1987347
+    },
+    "logical_input": 1980602,
+    "scope": "terminal D376 ledger edits",
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.09375,
+      "memory_limit": 1073741824,
+      "peak_commit": 9830400,
+      "read": 859114,
+      "wall": 155149.9411666,
+      "write": 0
+    }
+  }
+}

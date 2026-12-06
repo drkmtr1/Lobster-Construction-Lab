@@ -2093,3 +2093,8 @@ For actual unit subdivided stars with at least three arms, no nested frame assem
 ## D375 bounded cycles, quota projection and documentary recovery
 
 The D374 endpoint-debit unit-star stretches have fixed frames whose unique allocated slot permutation has arbitrarily long cycles. This excludes a universal length ceiling on those frames. Other placements and ordinary existence remain open to other methods. Provisional matched records also separate own-band projection and available SCC size from quota feasibility and from parity. The first retained audit stopped on the set/view subtraction defect and passed after independently reviewed repair, without changing science. [Exact proof](../evidence/validation/D375_CROSS_BAND_CIRCULATION/PROOFS.md) · [Provisional contrasts](../evidence/validation/D375_CROSS_BAND_CIRCULATION/SYNTHESIS.md) · [Preserved recovery](../evidence/validation/D375_CROSS_BAND_CIRCULATION/RECOVERY.md)
+
+
+## D376 guaranteed-anchor pairing and fixed-receipt scope
+
+On the independently swept B=C+v₀, any nonempty menu of full reflected same-anchor paired cuts with guaranteed-anchor-only auxiliary receipts strands an actual positive-quota core leaf. The obstruction includes both orientations together. It does not refute more general auxiliary suppliers or circulation. The B1/B2 fixed-frame contrast also separates a specified compensating pair from a separate one-cycle realization of the same physical quota relocation. [Exact obstruction](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md) · [Receipt synthesis](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SYNTHESIS.md)

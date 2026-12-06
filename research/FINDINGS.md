@@ -8348,3 +8348,56 @@ D375 proves unbounded cycles on the fixed D374 unit-star frames, exact crossing-
   "supersedes": []
 }
 ```
+
+
+## D376 quota-transfer circuits and cut-minor selection
+
+D376 proves shared-host cut-minor and quota truncation identities, the exact fixed B1/B2 polynomial contrast and a guaranteed-anchor-only paired-cut obstruction. Independent uniform-frame quota paths select compatible given originals under exact prefix guards. A single adjacent unit transfer gives full oddness under its stated hypotheses. A4 remains open and all D375 numerical data remain PROVISIONAL. Await independent Director disposition. [Proofs](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SYNTHESIS.md) · [Supply](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md) · [Closeout](../evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D376-QUOTA-TRANSFER-CUT-SELECTION",
+  "title": "Quota-aware cut minors and physical quota-transfer selection",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D376"
+  ],
+  "aliases": [
+    "balanced cut minors",
+    "quota-truncated minor expansion",
+    "compensating host receipts",
+    "guaranteed-anchor obstruction",
+    "uniform-frame quota prefix paths"
+  ],
+  "mechanism": "Factor literal colored words by balanced cut sets, and select restricted target quotas through physical equal-distance receipt paths.",
+  "input": "A given named original with its actual core and independently swept endpoint-debit base; exact residual quotas and resources.",
+  "topology": "General supplied-frame cut identity, an actual guaranteed-anchor menu obstruction, and a restricted independently recognized uniform-rank receipt domain.",
+  "domain": "Independently reviewed symbolic Development pending Director C01/S04; no new Discovery.",
+  "ports": "Actual physical host identities, cut-anchor sides, and a literal donor-to-recipient rank path.",
+  "resources": "Original labels, differences, named quotas, exact cut grades and shared host variables.",
+  "output": "Exact graded minors, fixed-frame quota contrast, restricted ordinary supplier and guarded full oddness.",
+  "exclusion": "Guaranteed-anchor-only reflected band pairs strand a positive-quota core leaf; no universal selector, A4 closure or promotion.",
+  "dependencies": [
+    "K-D375-CROSS-BAND-CIRCULATION",
+    "K-D374-MONOTONE-BLOCK-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/PROOFS.md",
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SYNTHESIS.md",
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D376 quota-transfer circuits and cut-minor selection",
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/DECISION.md",
+    "evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/CUSTODY_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

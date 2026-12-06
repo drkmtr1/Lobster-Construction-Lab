@@ -1,0 +1,14 @@
+# Independent D376 mathematical review
+
+**PASS at the stated symbolic scopes.** The existing separate mathematical reviewer `/root/d375_math` independently challenged the cut-product extraction, coefficient domains and adaptive grouping, independently hand-factored the B1/B2 matrix, and rederived both retained circuit comparisons. The reviewer found the missing nonempty auxiliary guard and derived the stranded-core-leaf obstruction, including mixed orientations through the innermost cut. The final proof resolves both findings. The reviewer re-read the corrected §§1–3 and separately approved the exact revised follow-on discriminator paragraph by direct text review. [Primary proof](PROOFS.md) · [Synthesis](SYNTHESIS.md) · [Findings and dispositions](REVIEW_FINDINGS.md)
+
+The supplementary uniform-frame construction in §4 came from `/root/d375_math` and was independently challenged by `/root/d375_ready`, who did not author it. That reviewer found an ambiguity permitting extra selected arcs in the full-oddness case, distinguished original quotas from the post-debit quota vector, and checked sibling naming. The reviewer approved the exact final bytes after these fixes. The ordinary quotient path rule, empty/isolated paths, literal receiving-host assignment and scoped antitone full oddness passed. [Final uniform path theorem](SUPPLY.md)
+
+| Reviewed object | Exact SHA-256 | Independent role |
+|---|---|---|
+| PROOFS.md | `f83677d7a83f6cfee789de013fba1f54cae8dfe378353738097025d5c9d593a2` | `/root/d375_math` |
+| SYNTHESIS.md | `d600fa65fff30c5fe2063989c2db948c27e9fdc8832f64245388bd33ab25747c` | `/root/d375_math` |
+| SUPPLY.md §§1–3 substantive math read, 17,619 B | `3d85823709a8967269bb7f030bbb60de9ccecc1ab4c12e79f1fe46e71a9e5d46` | `/root/d375_math` |
+| SUPPLY.md final full-file identity and §4 PASS, 17,683 B | `67af4e426412667d35e80129ce2909ccc1b7eb4145680afcd53e28d4f256ba6f` | `/root/d375_ready` |
+
+The sole textual change between the last §§1–3 math read and final bytes was the reviewed prospective Discovery paragraph. The corrected §1–3 re-read used 17,619 logical/native read bytes, zero writes and CPU delta at clock resolution, 0.0065584 wall s and 10,252,288 B peak under one process and 1 GiB commit. The §4 final review read 17,683 document bytes, 880,671 B process-total reads including imports through the preoutput sample, 0 writes at that sample, 0.078125 CPU s, 0.0328063 wall s and 10,715,136 B peak commit under the same cap. The initial §4 challenge read the 15,267-B draft with 0.109375 CPU s measured, approximately 0.0246963 wall s to sample, 881,584 B total native reads and 10,301,440 B peak. The native workers read documentary files alone. No scientific counting, rank searches, archive traversal, or self-acceptance occurred. The Director alone disposes of the new symbolic claims.
