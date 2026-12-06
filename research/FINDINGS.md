@@ -8519,4 +8519,6 @@ Independently reviewed symbolic Development gives period-two positivity at L≥8
 
 ## D380 opposite-side two-receiver positivity and reflected transfer
 
+**Director ACCEPTED** at the [separately published symbolic scope](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/D380_ACCEPTANCE.md). Earlier numerical classifications remain PROVISIONAL.
+
 Independent symbolic reviews pass the two-coordinate ordinary positivity reduction with H=8(m+1)(K+2) on a supplied cut frame, exact one-host reflected transfer and conservative disjoint multi-host pair packing. The given-original B template admits transferred interior quotas in the stated exact domain plus independent p4 endpoint growth. The two designated D frames have symbolic source exclusions and constructive target branches. D380 ran zero science. All predecessor Discovery counts stay PROVISIONAL. Director C01 and full D378–D380 S04 are pending. [Proof](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/PROOFS.md) · [Supplier](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/SUPPLY.md) · [Compact synthesis](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/SYNTHESIS.md)
