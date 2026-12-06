@@ -1,0 +1,198 @@
+{
+  "task": "D389",
+  "status": "Measured support observations before terminal publication",
+  "initial_acceptance": {
+    "head": "b1701cf519891b03d0ffc06c0ff23fc6d6128223",
+    "navigation": {
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 77.75,
+        "memory_limit": 1073741824,
+        "peak_commit": 48893952,
+        "read": 40865363,
+        "wall": 202229.5370739,
+        "write": 2294613
+      },
+      "logical_input": 38279600,
+      "outputs": {
+        "research/CAPABILITY_CATALOG.json": {
+          "bytes": 804136,
+          "sha256": "ce956077acfa87fac7bcdeb9e184e29a3e9672c8c52942573ff0651f8b14c0be"
+        },
+        "research/INDEX.json": {
+          "bytes": 1490477,
+          "sha256": "127f0b89c044f7cca4e5dcd40581e1132f3e05218aaca0031c1c21afe3000f1d"
+        }
+      },
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.21875,
+        "memory_limit": 1073741824,
+        "peak_commit": 10121216,
+        "read": 1213268,
+        "wall": 202151.1107174,
+        "write": 0
+      },
+      "status": "validated"
+    },
+    "git_orchestration_parent_only": {
+      "cpu": 0.34375,
+      "wall": 9.281541299977107,
+      "read": 325296,
+      "write": 0
+    },
+    "limitation": "Git child processes and network transfer totals were not available. Direct live object checks bind identity and size; they are not science replay."
+  },
+  "preparation": {
+    "final_control_tool_wall_s": 1.6753272,
+    "actual_stop_tool_wall_s": 2.7805653,
+    "denial_tool_wall_s": 0.8248284,
+    "source_freeze_tool_wall_s": 1.7667709,
+    "result": "Executed fixed controls, stale-release denial, requalification and separate current readiness review. Native controls and stop receipts and original freeze are retained.",
+    "release_gate_logical_bytes": {
+      "read": 84329,
+      "write": 745
+    },
+    "release_gate_sample_wall_s": 0.044850200007203966,
+    "storage_bytes_available": 1448235126784
+  },
+  "independent_implementation": {
+    "previous_review": {
+      "bytes": 10052817,
+      "wall_s": 0.7894,
+      "cpu_s": 0.53125,
+      "ps_peak_paged_bytes": 45047808
+    },
+    "final_review": {
+      "bytes": 10055712,
+      "wall_s": 0.4968,
+      "cpu_s": 0.453125,
+      "ps_peak_paged_bytes": 44941312
+    }
+  },
+  "independent_original": {
+    "read_bytes": 26078,
+    "write_bytes": 0,
+    "cpu_s": 0.015625,
+    "sampled_wall_s": 0.0095753,
+    "peak_commit_bytes": 10444800,
+    "tool_wall_s": 0.718686
+  },
+  "independent_retained_audit": {
+    "read_delta_bytes": 10589865,
+    "output_logical_bytes": 453599,
+    "cpu_s": 4.03125,
+    "sampled_wall_s": 4.0371739,
+    "peak_commit_bytes": 14766080,
+    "tool_wall_s": 4.7399463,
+    "replay": false
+  },
+  "archive": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "logical_raw_bytes": 10476943,
+    "start": {
+      "read": 1014857,
+      "write": 0,
+      "cpu": 0.15625,
+      "wall": 203334.479041,
+      "peak_commit": 10137600,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 13484598,
+      "write": 655713,
+      "cpu": 0.359375,
+      "wall": 203334.7390448,
+      "peak_commit": 24739840,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "limits": "Measurements retain the original sampled intervals. Tool, runtime, orchestration parent, worker, controller and logical byte ranges differ. No aggregate support deadline, inferred retrospective telemetry or higher computational certification. Publication readback and metrics are reported after the immutable manifest in the chat.",
+  "scope": "No source or candidate replay outside the admitted science. Reviewed editorial reasoning and unexposed host/service I/O are not reconstructed.",
+  "terminal_scope_reviews_before_synthesis_refinement": {
+    "manifest_bytes_read": 1646747,
+    "manifest_stdout_bytes": 27938,
+    "manifest_cpu_s": 0.046875,
+    "manifest_sample_wall_s": 0.0571459,
+    "manifest_peak_commit_bytes": 13819904,
+    "compact_read_bytes": 494350,
+    "compact_write_bytes": 0,
+    "compact_cpu_s": 0.015625,
+    "compact_sample_wall_s": 0.011484,
+    "compact_peak_commit_bytes": 12247040,
+    "mathematical_refinement_process_jobs": 0
+  },
+  "terminal_navigation_before_synthesis_refinement": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 122.578125,
+      "memory_limit": 1073741824,
+      "peak_commit": 48926720,
+      "read": 40981541,
+      "wall": 203621.5713416,
+      "write": 2301231
+    },
+    "logical_input": 38395778,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 808766,
+        "sha256": "ee8cf3e9d9ac0bae600a8154c4b9e1c510db8dd7cdc77746cb94bcd87527f67e"
+      },
+      "research/INDEX.json": {
+        "bytes": 1492465,
+        "sha256": "66fc817efb3e62828c56e7012d1b27df10a0098dfb5f49c846ad3922cbc1f27b"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.171875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10420224,
+      "read": 1213268,
+      "wall": 203497.9527602,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 121.765625,
+      "memory_limit": 1073741824,
+      "peak_commit": 49717248,
+      "read": 40986529,
+      "wall": 203930.6229339,
+      "write": 2301231
+    },
+    "logical_input": 38400766,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 808766,
+        "sha256": "57dd38a3f720f3a893bf94856f0370be2d3f559b23635c11ea9690311cab9bef"
+      },
+      "research/INDEX.json": {
+        "bytes": 1492465,
+        "sha256": "66fc817efb3e62828c56e7012d1b27df10a0098dfb5f49c846ad3922cbc1f27b"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.21875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10412032,
+      "read": 1213268,
+      "wall": 203807.9730256,
+      "write": 0
+    },
+    "status": "validated"
+  }
+}

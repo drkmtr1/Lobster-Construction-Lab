@@ -1,0 +1,893 @@
+{
+  "booked": {
+    "cpu": 227.703125,
+    "peak_commit": 16257024,
+    "read": 98325774,
+    "wall": 232.8911017999926,
+    "write": 17668644
+  },
+  "cases": {
+    "A": {
+      "counts": {
+        "source_certificates": 87,
+        "source_differences": 522,
+        "target_certificates": 87,
+        "target_differences": 609
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 0.078125,
+            "digest": "fd6e31e0dba567f007c555bb1d5e004258211e4171d1310eea72f9ad388d377b",
+            "events": 1873,
+            "ops": 1732736,
+            "pending": null,
+            "state_stack": [],
+            "states": 1002,
+            "wall": 0.08134319999953732,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        },
+        "K0": {
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "ecf81d6330064c2d8f233156a7afdd78dc5a73b2bc8c021403b4be2ee0dd73fd",
+            "events": 23,
+            "ops": 25920,
+            "pending": null,
+            "state_stack": [],
+            "states": 8,
+            "wall": 0.007658800022909418,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        }
+      },
+      "ordered_counts": {
+        "attempts": 2,
+        "events": 1896,
+        "ops": 1758656,
+        "states": 1010
+      },
+      "raw_bytes": 55160,
+      "seal": {
+        "bytes": 649,
+        "sha256": "b48439d4dcd3f879495c1f46c60fa8ebbe8fca5a291ef16893c8f01426486f84"
+      },
+      "selected_comparison_receipts": {
+        "G_pendant_without_prefix": {
+          "core_first": {
+            "F": [
+              [
+                "b1",
+                "l:b1:0"
+              ]
+            ],
+            "c": 3,
+            "core_edges": 0,
+            "ell": 1,
+            "host": "l:b1:0",
+            "label_sha256": "9259754a97f44c482dc33477e5ee12d82783874e9ae7fd81c95f5592e5aa03c5",
+            "raw_offset": 19472
+          },
+          "ell_first": {
+            "F": [
+              [
+                "b1",
+                "l:b1:0"
+              ]
+            ],
+            "c": 3,
+            "core_edges": 0,
+            "ell": 1,
+            "host": "l:b1:0",
+            "label_sha256": "9259754a97f44c482dc33477e5ee12d82783874e9ae7fd81c95f5592e5aa03c5",
+            "raw_offset": 19472
+          }
+        },
+        "G_seen_without_pendant": {
+          "core_first": {
+            "F": [
+              [
+                "p1",
+                "p2"
+              ]
+            ],
+            "c": 3,
+            "core_edges": 1,
+            "ell": 1,
+            "host": "b1",
+            "label_sha256": "3053270e2dc11412bf98076c13492a0fb246805b5378b4a01ba79b7a2e3a3aee",
+            "raw_offset": 30471
+          },
+          "ell_first": {
+            "F": [
+              [
+                "p1",
+                "p2"
+              ]
+            ],
+            "c": 3,
+            "core_edges": 1,
+            "ell": 1,
+            "host": "b1",
+            "label_sha256": "3053270e2dc11412bf98076c13492a0fb246805b5378b4a01ba79b7a2e3a3aee",
+            "raw_offset": 30471
+          }
+        }
+      },
+      "support_contrasts": {
+        "eligible_hosts": 7,
+        "observed_support": {
+          "G_any": [
+            "b1",
+            "l:b1:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_pendant": [
+            "l:b1:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p1"
+          ],
+          "G_prefix": [],
+          "K0": []
+        },
+        "prefix_vs_K0_observed_ell_differences": {},
+        "scope_differences": {
+          "G_pendant_without_prefix": [
+            "l:b1:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p1"
+          ],
+          "G_prefix_without_K0_seen": [],
+          "G_seen_without_pendant": [
+            "b1",
+            "p0",
+            "p2"
+          ],
+          "K0_seen_without_G_prefix": [],
+          "not_seen_on_either_lane": []
+        }
+      }
+    },
+    "B": {
+      "counts": {
+        "source_certificates": 762,
+        "source_differences": 6858,
+        "target_certificates": 762,
+        "target_differences": 7620
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 1.296875,
+            "digest": "8d641a4ad60f6a4bea2201fdb0a9b886bfab2b4d427f9232c28f4910f99fd403",
+            "events": 138172,
+            "ops": 43414712,
+            "pending": null,
+            "state_stack": [],
+            "states": 119079,
+            "wall": 1.350309700006619,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        },
+        "K0": {
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "c49c88b7304095030e70d4c68e96aa24afbe76652dd1cac2a9863daa4b94b769",
+            "events": 71,
+            "ops": 92160,
+            "pending": null,
+            "state_stack": [],
+            "states": 32,
+            "wall": 0.003556699986802414,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        }
+      },
+      "ordered_counts": {
+        "attempts": 2,
+        "events": 138243,
+        "ops": 43506872,
+        "states": 119111
+      },
+      "raw_bytes": 541021,
+      "seal": {
+        "bytes": 653,
+        "sha256": "b28afc4e0f47072814767a10e5311b0286a041290bbee925f9be6088df8f899f"
+      },
+      "selected_comparison_receipts": {
+        "G_pendant_without_prefix": {
+          "core_first": {
+            "F": [
+              [
+                "l:p0:0",
+                "p0"
+              ]
+            ],
+            "c": 5,
+            "core_edges": 0,
+            "ell": 1,
+            "host": "b1",
+            "label_sha256": "606d5c85b4da6724301b9820139e7ece020eae83b9a7b2875b052d297c9075f5",
+            "raw_offset": 317542
+          },
+          "ell_first": {
+            "F": [
+              [
+                "l:p0:0",
+                "p0"
+              ]
+            ],
+            "c": 5,
+            "core_edges": 0,
+            "ell": 1,
+            "host": "b1",
+            "label_sha256": "606d5c85b4da6724301b9820139e7ece020eae83b9a7b2875b052d297c9075f5",
+            "raw_offset": 317542
+          }
+        }
+      },
+      "support_contrasts": {
+        "eligible_hosts": 10,
+        "observed_support": {
+          "G_any": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b1:1",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_pendant": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b1:1",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_prefix": [],
+          "K0": []
+        },
+        "prefix_vs_K0_observed_ell_differences": {},
+        "scope_differences": {
+          "G_pendant_without_prefix": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b1:1",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_prefix_without_K0_seen": [],
+          "G_seen_without_pendant": [],
+          "K0_seen_without_G_prefix": [],
+          "not_seen_on_either_lane": []
+        }
+      }
+    },
+    "C": {
+      "counts": {
+        "source_certificates": 1466,
+        "source_differences": 14660,
+        "target_certificates": 1466,
+        "target_differences": 16126
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 11.25,
+            "digest": "e9ea9c9c497d9e52efb22a39601fd9a6adea0a44e8ca8062a3a24b18cd8167c8",
+            "events": 581372,
+            "ops": 138466808,
+            "pending": null,
+            "state_stack": [],
+            "states": 550703,
+            "wall": 11.518312500003958,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        },
+        "K0": {
+          "measurement": {
+            "cpu": 0.0,
+            "digest": "5b1bc7e866c3a1efd1d9489b548b4ab315cf3c70e9e526e004590eb3162a39dc",
+            "events": 35,
+            "ops": 47360,
+            "pending": null,
+            "state_stack": [],
+            "states": 16,
+            "wall": 0.008572099992306903,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        }
+      },
+      "ordered_counts": {
+        "attempts": 2,
+        "events": 581407,
+        "ops": 138514168,
+        "states": 550719
+      },
+      "raw_bytes": 1052368,
+      "seal": {
+        "bytes": 651,
+        "sha256": "a33fac19dca4d5b92241e76924c7680d408dde454432a451888663c6bd98e1c0"
+      },
+      "selected_comparison_receipts": {
+        "G_prefix_without_K0_seen": {
+          "core_first": {
+            "F": [],
+            "c": 5,
+            "core_edges": 0,
+            "ell": 0,
+            "host": "b1",
+            "label_sha256": "4c75ad68e719c5d4c79a0ed4042fe1d009486ac1cc6e605b44a9c97eec80b52d",
+            "raw_offset": 229677
+          },
+          "ell_first": {
+            "F": [],
+            "c": 5,
+            "core_edges": 0,
+            "ell": 0,
+            "host": "b1",
+            "label_sha256": "4c75ad68e719c5d4c79a0ed4042fe1d009486ac1cc6e605b44a9c97eec80b52d",
+            "raw_offset": 229677
+          }
+        }
+      },
+      "support_contrasts": {
+        "eligible_hosts": 11,
+        "observed_support": {
+          "G_any": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "G_pendant": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "G_prefix": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "K0": []
+        },
+        "prefix_vs_K0_observed_ell_differences": {},
+        "scope_differences": {
+          "G_pendant_without_prefix": [],
+          "G_prefix_without_K0_seen": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "G_seen_without_pendant": [],
+          "K0_seen_without_G_prefix": [],
+          "not_seen_on_either_lane": []
+        }
+      }
+    },
+    "D": {
+      "counts": {
+        "source_certificates": 3140,
+        "source_differences": 34540,
+        "target_certificates": 3140,
+        "target_differences": 37680
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 64.46875,
+            "digest": "af34affd1bd528843aeb1c077014878384905b1808a67d9e0f9ccbd494c9b875",
+            "events": 3355446,
+            "ops": 674756232,
+            "pending": null,
+            "state_stack": [],
+            "states": 3240481,
+            "wall": 65.91442459999234,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        },
+        "K0": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "7b6a5b28ca3e9cd86fbfb0a0bd7035abb0edc4b25e7b4205e4c810d56d90de7b",
+            "events": 63,
+            "ops": 88832,
+            "pending": null,
+            "state_stack": [],
+            "states": 32,
+            "wall": 0.013305300002684817,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        }
+      },
+      "ordered_counts": {
+        "attempts": 2,
+        "events": 3355509,
+        "ops": 674845064,
+        "states": 3240513
+      },
+      "raw_bytes": 2410376,
+      "seal": {
+        "bytes": 655,
+        "sha256": "6d76177ecf2f05bff1f9a6f025e41fc7a4740cc99f4a8cd9c57ef59409cc0cff"
+      },
+      "selected_comparison_receipts": {
+        "G_prefix_without_K0_seen": {
+          "core_first": {
+            "F": [],
+            "c": 5,
+            "core_edges": 0,
+            "ell": 0,
+            "host": "b1",
+            "label_sha256": "a908af8b1cd68cf4aaa17bdf743071b9ea528eb7e88c91d141b8b669b0748baf",
+            "raw_offset": 525537
+          },
+          "ell_first": {
+            "F": [],
+            "c": 5,
+            "core_edges": 0,
+            "ell": 0,
+            "host": "b1",
+            "label_sha256": "a908af8b1cd68cf4aaa17bdf743071b9ea528eb7e88c91d141b8b669b0748baf",
+            "raw_offset": 525537
+          }
+        }
+      },
+      "support_contrasts": {
+        "eligible_hosts": 12,
+        "observed_support": {
+          "G_any": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "G_pendant": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "G_prefix": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "K0": []
+        },
+        "prefix_vs_K0_observed_ell_differences": {},
+        "scope_differences": {
+          "G_pendant_without_prefix": [],
+          "G_prefix_without_K0_seen": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:p0:0",
+            "l:p4:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "G_seen_without_pendant": [],
+          "K0_seen_without_G_prefix": [],
+          "not_seen_on_either_lane": []
+        }
+      }
+    },
+    "E": {
+      "counts": {
+        "source_certificates": 5264,
+        "source_differences": 57904,
+        "target_certificates": 5264,
+        "target_differences": 63168
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 85.203125,
+            "digest": "76208e6bdee6739f6c96452dcc2c570195cfb240a7cc2646b51e908d7490e32f",
+            "events": 4339304,
+            "ops": 958817192,
+            "pending": null,
+            "state_stack": [],
+            "states": 3999111,
+            "wall": 87.2612713999988,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        },
+        "K0": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "2f491491b6a89208cb51c01670268acda149f2d5e0154d47b4895b6b068decd3",
+            "events": 117,
+            "ops": 164352,
+            "pending": null,
+            "state_stack": [],
+            "states": 64,
+            "wall": 0.015457899979082868,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        }
+      },
+      "ordered_counts": {
+        "attempts": 2,
+        "events": 4339421,
+        "ops": 958981544,
+        "states": 3999175
+      },
+      "raw_bytes": 4147328,
+      "seal": {
+        "bytes": 655,
+        "sha256": "50ba4e4b2e09d844e2747626d9a791f1b638f7823dfd8671b17091fc7b47dbc2"
+      },
+      "selected_comparison_receipts": {
+        "G_pendant_without_prefix": {
+          "core_first": {
+            "F": [
+              [
+                "b3",
+                "l:b3:0"
+              ]
+            ],
+            "c": 6,
+            "core_edges": 0,
+            "ell": 1,
+            "host": "b1",
+            "label_sha256": "e4bc777152602871f86362c96daf7b6c06f9918b78eeccc84cbf908c06cb1d20",
+            "raw_offset": 1563624
+          },
+          "ell_first": {
+            "F": [
+              [
+                "b3",
+                "l:b3:0"
+              ]
+            ],
+            "c": 6,
+            "core_edges": 0,
+            "ell": 1,
+            "host": "b1",
+            "label_sha256": "e4bc777152602871f86362c96daf7b6c06f9918b78eeccc84cbf908c06cb1d20",
+            "raw_offset": 1563624
+          }
+        }
+      },
+      "support_contrasts": {
+        "eligible_hosts": 12,
+        "observed_support": {
+          "G_any": [
+            "b1",
+            "b2",
+            "b3",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:b3:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_pendant": [
+            "b1",
+            "b2",
+            "b3",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:b3:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_prefix": [],
+          "K0": []
+        },
+        "prefix_vs_K0_observed_ell_differences": {},
+        "scope_differences": {
+          "G_pendant_without_prefix": [
+            "b1",
+            "b2",
+            "b3",
+            "l:b1:0",
+            "l:b2:0",
+            "l:b2:1",
+            "l:b3:0",
+            "l:p0:0",
+            "l:p2:0",
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "G_prefix_without_K0_seen": [],
+          "G_seen_without_pendant": [],
+          "K0_seen_without_G_prefix": [],
+          "not_seen_on_either_lane": []
+        }
+      }
+    },
+    "F": {
+      "counts": {
+        "source_certificates": 3028,
+        "source_differences": 33308,
+        "target_certificates": 3028,
+        "target_differences": 36336
+      },
+      "lanes": {
+        "G": {
+          "measurement": {
+            "cpu": 56.71875,
+            "digest": "03b9ae34bcb95ca7b9a991c03914089ca92882123df718eecfeb8857adb199db",
+            "events": 3040464,
+            "ops": 611653544,
+            "pending": null,
+            "state_stack": [],
+            "states": 2948223,
+            "wall": 58.19406100001652,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        },
+        "K0": {
+          "measurement": {
+            "cpu": 0.015625,
+            "digest": "5b1bc7e866c3a1efd1d9489b548b4ab315cf3c70e9e526e004590eb3162a39dc",
+            "events": 35,
+            "ops": 49536,
+            "pending": null,
+            "state_stack": [],
+            "states": 16,
+            "wall": 0.00981249997857958,
+            "within_time": true
+          },
+          "status": "COMPLETE"
+        }
+      },
+      "ordered_counts": {
+        "attempts": 2,
+        "events": 3040499,
+        "ops": 611703080,
+        "states": 2948239
+      },
+      "raw_bytes": 2268543,
+      "seal": {
+        "bytes": 655,
+        "sha256": "e70b32e1f7983778edd1b8339f81892f4339a9bf80cc2ad87948cea8c9760102"
+      },
+      "selected_comparison_receipts": {
+        "G_prefix_without_K0_seen": {
+          "core_first": {
+            "F": [],
+            "c": 6,
+            "core_edges": 0,
+            "ell": 0,
+            "host": "b1",
+            "label_sha256": "ed2a7105eb46d1596bff07df369a6edc5a9a6f269ca6111b4a227ac898d3e44b",
+            "raw_offset": 458667
+          },
+          "ell_first": {
+            "F": [],
+            "c": 6,
+            "core_edges": 0,
+            "ell": 0,
+            "host": "b1",
+            "label_sha256": "ed2a7105eb46d1596bff07df369a6edc5a9a6f269ca6111b4a227ac898d3e44b",
+            "raw_offset": 458667
+          }
+        }
+      },
+      "support_contrasts": {
+        "eligible_hosts": 12,
+        "observed_support": {
+          "G_any": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p5:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "G_pendant": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p5:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "G_prefix": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p5:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "K0": []
+        },
+        "prefix_vs_K0_observed_ell_differences": {},
+        "scope_differences": {
+          "G_pendant_without_prefix": [],
+          "G_prefix_without_K0_seen": [
+            "b1",
+            "b2",
+            "l:b1:0",
+            "l:b2:0",
+            "l:p0:0",
+            "l:p5:0",
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "G_seen_without_pendant": [],
+          "K0_seen_without_G_prefix": [],
+          "not_seen_on_either_lane": []
+        }
+      }
+    }
+  },
+  "counts": {
+    "attempts": 12,
+    "events": 11456975,
+    "ops": 2429309384,
+    "states": 10858767
+  },
+  "gate": {
+    "freeze": "2f6c3687155dddb688f0cf9e962c86ac184df57dc1d2f837caba009c74cb6877",
+    "release": "3ecb55e50f7f56b07b388f1e6ac6127ed7dc7e81cfbd06d1ca4d993b7a01aec0"
+  },
+  "independent_checks": {
+    "event_rows": 13777,
+    "raw_bytes": 10474796,
+    "source_certificates": 13747,
+    "source_differences": 147792,
+    "target_certificates": 13747,
+    "target_differences": 161539
+  },
+  "limitations": "Recorded lane dispositions and observed retained support. No independently reexecuted enumeration, certified exhaustion, numerical promotion, or universal inductive claim.",
+  "manifest_science": {
+    "checked_source_target_pairs": 13747,
+    "completed_declared_lanes": 12,
+    "historical_archive_traversals": 0,
+    "incomplete_lanes": 0,
+    "initial_sealed_jobs": 6,
+    "promotions": 0,
+    "registered_targets": 64,
+    "reruns": 0,
+    "reserves_closed_unused": 3,
+    "scientific_invalidations": 0,
+    "supported_G_any": 64,
+    "supported_G_pendant": 61,
+    "supported_G_prefix": 35,
+    "supported_K0": 0,
+    "unvisited_lanes": 0
+  },
+  "native_controller": {
+    "read": 10729416,
+    "write": 0
+  },
+  "native_worker": {
+    "cpu": 221.703125,
+    "peak_commit": 16257024,
+    "read": 81563440,
+    "wall": 226.8911017999926,
+    "write": 11377188
+  },
+  "state": "PROVISIONAL"
+}

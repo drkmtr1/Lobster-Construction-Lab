@@ -2145,3 +2145,7 @@ A4.2/A4.3 still need independent joint geometry and actual quota/spectrum supply
 ## D388 independently compatible whole-suffix selection
 
 A4.2/A4.3 still need actual independent geometry and exact quota/spectrum compatibility throughout original D358 R₀. The inverse nested profile map and compact-core spectrum supply precise operands, but arbitrary predecessor selection, pinned-root eligibility and joint renewal remain open. Preserve the exact D309/D335, D357 and D360 scopes and MT-07/MT-12/13 alternatives. [Decision](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/DECISION.md) · [Selector complement](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SELECTOR.md)
+
+## A7 adaptive one/two-name compatibility after D389
+
+For every actual original in the fixed D358 R₀ under strong induction, independently select some connected one/two-name deletion and some graceful smaller source compatible with exact D355 reconstruction. Smaller-tree existence alone does not resolve compatibility. D389 gives exact one-leaf clean-cut and pruned-kernel criteria at their proven scope. The later two-name route and direct ordinary alternatives remain available. A4 remains OPEN as its original alternate oddness objective. MT-15 is separate. [A7 decision](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/DECISION.md) · [Selectors](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SELECTOR.md) · [Remaining proof duties](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SYNTHESIS.md)

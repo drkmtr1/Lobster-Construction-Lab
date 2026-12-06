@@ -2359,3 +2359,7 @@ Director ACCEPTED D386 at exact symbolic scope after full D384–D386 S04. RETAI
 ## Separate D387 acceptance and D388 terminal symbolic selection
 
 Director ACCEPTED D387 at exact symbolic scope before D388. Historical Discovery remains PROVISIONAL. RETAIN A4 on original D358 R₀. C02 KEEP r11/v43. D388 is related investigation two after full D384–D386 S04. It reached independently reviewed symbolic exit with zero scientific allocation or execution. STOP for independent Director C01/S04. [D387 acceptance](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/D387_ACCEPTANCE.md) · [Single decision](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d388-suffix-profiles-dual-palette-pullback.md)
+
+## Early full S04 A7 supersession and D389 bounded terminal
+
+Director ACCEPTED D388 at exact symbolic scope and completed early full S04 after the D387–D388 portfolio. SUPERSEDE A4 with A7, preserving A4 OPEN as alternate on original D358 R₀. C02 KEEP r11/v43. The one-leaf D389 packet ends at independently reviewed Development and the one admitted bounded comparison. All Discovery outcomes remain PROVISIONAL. STOP for independent Director C01 and full strategic S04 review. [Separate acceptance](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/D388_ACCEPTANCE.md) · [Single decision](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d389-global-clean-cut-adaptive-induction.md)

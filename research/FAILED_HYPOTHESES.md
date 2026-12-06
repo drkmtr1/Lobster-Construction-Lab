@@ -2148,3 +2148,7 @@ An all-central transition in a qualifying window compresses to an exact two-port
 ## D388 prescribed suffix and capacity obstructions
 
 The A-template projected path J(q,1,{3},{2}) is impossible at its prescribed root for q>6 by a forced prefix and insufficient occupied span. At q=6 it is independently supplied. Endpoint local transport has no automatic compatible tail. A unit predecessor permits j≤k−1; the compact-core family can exceed that bound or fail the star reflection test even when it fits. These are exact scoped restrictions, with no general ordinary exclusion. [Forced-path proof](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/PROOFS.md#2-exact-magnitude-sensitive-local-template) · [Structural limits](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SELECTOR.md#3-structural-exclusions-and-remaining-duty)
+
+## D389 one-leaf selection restrictions
+
+One-bank prefix restoration forces every removed leaf to have the same actual facing-zero parent. A passing two-bank quota moment does not suffice to supply every prefix difference. Global clean-cut readiness permits nonpendant low edges and allocations outside the independent K0 sweep. D355's arbitrary-source obstruction remains exact on its stated target. Keep symbolic limitations distinct from the finite PROVISIONAL search outcomes. [Proofs](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/SYNTHESIS.md)
