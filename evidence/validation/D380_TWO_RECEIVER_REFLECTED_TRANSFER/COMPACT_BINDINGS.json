@@ -1,0 +1,715 @@
+{
+  "fixed_ref": "b982820776edcdce9280b256f474d3927deb7478",
+  "source": {
+    "path": "evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/SELECTED_SYNTHESIS.json",
+    "bytes": 47926,
+    "sha256": "a34ac97580f6671f29843f8bc260ba855845e3261c5782f5fb66ca90f67a8c48",
+    "git_blob": "3221d4ad6992758da1d66b532fc1388c192898c6"
+  },
+  "scope": "Direct compact prior receipt reading only. Member references and offsets are identities from the compact file. No archive was opened.",
+  "selected": [
+    {
+      "case": "D-L2",
+      "frame": 18,
+      "source": 2,
+      "cut": 10,
+      "member": "D-L2/trace.jsonl",
+      "member_sha256": "60febc0ea1a4b0f6ed1d76b4824eb9d9886e8609ab2f97dbfb1301bd9b6276ec",
+      "offsets": {
+        "frame": 26348,
+        "source": 1284,
+        "source_count": 123526,
+        "target_count": 122872
+      },
+      "source_coordinates": {
+        "b1": 1,
+        "b2": 10,
+        "p0": 0,
+        "p1": 12,
+        "p2": 2,
+        "p3": 11,
+        "p4": 3,
+        "p5": 9
+      },
+      "target_coordinates": {
+        "b1": 1,
+        "b2": 12,
+        "p0": 0,
+        "p1": 14,
+        "p2": 2,
+        "p3": 13,
+        "p4": 3,
+        "p5": 9
+      },
+      "source_R": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_D": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target_R": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "target_D": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "source_fixed_pendant": null,
+      "target_pools": {
+        "b1": [
+          5,
+          6
+        ],
+        "b2": [
+          4
+        ],
+        "p0": [
+          7
+        ],
+        "p3": [
+          10,
+          11
+        ],
+        "p5": [
+          8
+        ]
+      },
+      "discovery_counts": {
+        "source": 0,
+        "target": 4,
+        "classification": "PROVISIONAL"
+      },
+      "guard": {
+        "crossed": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "mirrored": false,
+        "pass": false,
+        "reasons": [
+          "designated-max-receipt",
+          "old-resources-side",
+          "receiver",
+          "old-target-host-eligibility"
+        ],
+        "threshold": 7
+      }
+    },
+    {
+      "case": "D-L5",
+      "frame": 67,
+      "source": 9,
+      "cut": 5,
+      "member": "D-L5/trace.jsonl",
+      "member_sha256": "ed67e2520936d73574723e424632fa7a51291c80b6624f44326973e107746343",
+      "offsets": {
+        "frame": 72332,
+        "source": 5432,
+        "source_count": 137715,
+        "target_count": 136920
+      },
+      "source_coordinates": {
+        "b1": 5,
+        "b2": 1,
+        "p0": 4,
+        "p1": 3,
+        "p2": 6,
+        "p3": 2,
+        "p4": 12,
+        "p5": 0
+      },
+      "target_coordinates": {
+        "b1": 10,
+        "b2": 1,
+        "p0": 4,
+        "p1": 3,
+        "p2": 11,
+        "p3": 2,
+        "p4": 17,
+        "p5": 0
+      },
+      "source_R": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_D": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "target_R": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "target_D": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source_fixed_pendant": null,
+      "target_pools": {
+        "b1": [
+          7,
+          8
+        ],
+        "b2": [
+          5
+        ],
+        "p0": [
+          9
+        ],
+        "p3": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "p5": [
+          6
+        ]
+      },
+      "discovery_counts": {
+        "source": 0,
+        "target": 1,
+        "classification": "PROVISIONAL"
+      },
+      "guard": {
+        "crossed": [
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "mirrored": true,
+        "pass": false,
+        "reasons": [
+          "designated-max-receipt",
+          "crossed-suffix",
+          "old-resources-side",
+          "receiver",
+          "old-target-host-eligibility"
+        ],
+        "threshold": 2
+      }
+    },
+    {
+      "case": "B-L2",
+      "frame": 121,
+      "source": 16,
+      "cut": 2,
+      "member": "B-L2/trace.jsonl",
+      "member_sha256": "ae934be0034a76edd161df725dfc890a40473845a6ad57b27fe986bd3f8a6658",
+      "offsets": {
+        "frame": 127950,
+        "source": 10063,
+        "source_count": 181788,
+        "target_count": 181073
+      },
+      "source_coordinates": {
+        "b1": 7,
+        "b2": 2,
+        "b3": 13,
+        "l:p4:0": 0,
+        "p0": 5,
+        "p1": 3,
+        "p2": 12,
+        "p3": 1,
+        "p4": 14
+      },
+      "target_coordinates": {
+        "b1": 9,
+        "b2": 4,
+        "b3": 15,
+        "l:p4:0": 0,
+        "p0": 7,
+        "p1": 5,
+        "p2": 14,
+        "p3": 1,
+        "p4": 16
+      },
+      "source_R": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_D": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "target_R": [
+        2,
+        3,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "target_D": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12
+      ],
+      "source_fixed_pendant": "l:p4:0",
+      "target_pools": {
+        "b1": [
+          6,
+          8
+        ],
+        "b2": [
+          11,
+          12
+        ],
+        "b3": [
+          10
+        ],
+        "p0": [
+          13
+        ],
+        "p2": [
+          2,
+          3
+        ]
+      },
+      "discovery_counts": {
+        "source": 1,
+        "target": 1,
+        "classification": "PROVISIONAL"
+      },
+      "guard": {
+        "crossed": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "mirrored": false,
+        "pass": true,
+        "reasons": [],
+        "threshold": 11
+      }
+    },
+    {
+      "case": "B-L2",
+      "frame": 17,
+      "source": 2,
+      "cut": 4,
+      "member": "B-L2/trace.jsonl",
+      "member_sha256": "ae934be0034a76edd161df725dfc890a40473845a6ad57b27fe986bd3f8a6658",
+      "offsets": {
+        "frame": 26835,
+        "source": 1345,
+        "source_count": 144434,
+        "target_count": 144936
+      },
+      "source_coordinates": {
+        "b1": 1,
+        "b2": 13,
+        "b3": 3,
+        "p0": 0,
+        "p1": 14,
+        "p2": 2,
+        "p3": 12,
+        "p4": 11
+      },
+      "target_coordinates": {
+        "b1": 1,
+        "b2": 15,
+        "b3": 3,
+        "p0": 0,
+        "p1": 16,
+        "p2": 2,
+        "p3": 14,
+        "p4": 13
+      },
+      "source_R": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_D": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "target_R": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "target_D": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_fixed_pendant": null,
+      "target_pools": {
+        "b1": [
+          7,
+          11
+        ],
+        "b2": [
+          6,
+          12
+        ],
+        "b3": [
+          5
+        ],
+        "p0": [
+          4
+        ],
+        "p2": [
+          9,
+          10
+        ],
+        "p4": [
+          8
+        ]
+      },
+      "discovery_counts": {
+        "source": 2,
+        "target": 30,
+        "classification": "PROVISIONAL"
+      },
+      "guard": {
+        "crossed": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "mirrored": true,
+        "pass": false,
+        "reasons": [
+          "designated-max-receipt",
+          "old-resources-side",
+          "receiver",
+          "old-target-host-eligibility"
+        ],
+        "threshold": 9
+      }
+    },
+    {
+      "case": "B-L2",
+      "frame": 18,
+      "source": 2,
+      "cut": 12,
+      "member": "B-L2/trace.jsonl",
+      "member_sha256": "ae934be0034a76edd161df725dfc890a40473845a6ad57b27fe986bd3f8a6658",
+      "offsets": {
+        "frame": 29761,
+        "source": 1345,
+        "source_count": 144434,
+        "target_count": 148043
+      },
+      "source_coordinates": {
+        "b1": 1,
+        "b2": 13,
+        "b3": 3,
+        "p0": 0,
+        "p1": 14,
+        "p2": 2,
+        "p3": 12,
+        "p4": 11
+      },
+      "target_coordinates": {
+        "b1": 1,
+        "b2": 15,
+        "b3": 3,
+        "p0": 0,
+        "p1": 16,
+        "p2": 2,
+        "p3": 14,
+        "p4": 11
+      },
+      "source_R": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_D": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "target_R": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13
+      ],
+      "target_D": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_fixed_pendant": null,
+      "target_pools": {
+        "b1": [
+          5,
+          7
+        ],
+        "b2": [
+          8,
+          13
+        ],
+        "b3": [
+          4
+        ],
+        "p0": [
+          9
+        ],
+        "p2": [
+          10,
+          12
+        ],
+        "p4": [
+          6
+        ]
+      },
+      "discovery_counts": {
+        "source": 2,
+        "target": 7,
+        "classification": "PROVISIONAL"
+      },
+      "guard": {
+        "crossed": [
+          1,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "mirrored": true,
+        "pass": false,
+        "reasons": [
+          "designated-max-receipt",
+          "crossed-suffix",
+          "old-resources-side",
+          "receiver",
+          "old-target-host-eligibility"
+        ],
+        "threshold": 1
+      }
+    },
+    {
+      "case": "C-L5",
+      "frame": 7,
+      "source": 1,
+      "cut": 3,
+      "member": "C-L5/trace.jsonl",
+      "member_sha256": "07ef253c5838453f6ce409befb4e7ccad1d830acbcfe31d17bb96f7e57f0d8f9",
+      "offsets": {
+        "frame": 14774,
+        "source": 623,
+        "source_count": 98699,
+        "target_count": 97935
+      },
+      "source_coordinates": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 3,
+        "p0": 0,
+        "p1": 11,
+        "p2": 4
+      },
+      "target_coordinates": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 8,
+        "p0": 0,
+        "p1": 16,
+        "p2": 9
+      },
+      "source_R": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_D": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "target_R": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "target_D": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_fixed_pendant": null,
+      "target_pools": {
+        "b1": [
+          10
+        ],
+        "b2": [
+          3,
+          4,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "b3": [
+          11
+        ],
+        "p0": [
+          6
+        ],
+        "p2": [
+          5
+        ]
+      },
+      "discovery_counts": {
+        "source": 0,
+        "target": 4,
+        "classification": "PROVISIONAL"
+      },
+      "guard": {
+        "crossed": [
+          9,
+          10,
+          11
+        ],
+        "mirrored": true,
+        "pass": false,
+        "reasons": [
+          "designated-max-receipt",
+          "old-resources-side",
+          "receiver",
+          "old-target-host-eligibility"
+        ],
+        "threshold": 9
+      }
+    }
+  ]
+}

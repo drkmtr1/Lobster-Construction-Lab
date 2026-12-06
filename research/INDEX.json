@@ -15779,6 +15779,29 @@
         "start": 1
       }
     ],
+    "handoffs/CODEX-20261205-d380-two-receiver-reflected-transfer.md": [
+      {
+        "end": 9,
+        "heading": "D380 terminal handoff — two-receiver compression and reflected quota transfer",
+        "identifiers": [
+          "D380"
+        ],
+        "mentions": [
+          "C01",
+          "D309",
+          "D335",
+          "D358",
+          "D375",
+          "D377",
+          "D378",
+          "D379",
+          "D381",
+          "L2",
+          "L5"
+        ],
+        "start": 1
+      }
+    ],
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": [
       {
         "end": 7,
@@ -34772,7 +34795,7 @@
         "start": 2319
       },
       {
-        "end": 2325,
+        "end": 2326,
         "heading": "Separate D378 acceptance and D379 terminal closeout",
         "identifiers": [
           "D378",
@@ -34785,6 +34808,20 @@
           "D377"
         ],
         "start": 2323
+      },
+      {
+        "end": 2329,
+        "heading": "Separate D379 acceptance and D380 terminal symbolic result",
+        "identifiers": [
+          "D379",
+          "D380"
+        ],
+        "mentions": [
+          "C01",
+          "C02",
+          "D378"
+        ],
+        "start": 2327
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -38347,7 +38384,7 @@
         "start": 2108
       },
       {
-        "end": 2114,
+        "end": 2115,
         "heading": "D379 limits of source positivity and band separation",
         "identifiers": [
           "D379"
@@ -38356,6 +38393,18 @@
           "D378"
         ],
         "start": 2112
+      },
+      {
+        "end": 2118,
+        "heading": "D380 fixed-frame B parity and zero-upper-growth exclusions",
+        "identifiers": [
+          "D380"
+        ],
+        "mentions": [
+          "P2",
+          "P3"
+        ],
+        "start": 2116
       }
     ],
     "research/FINDINGS.md": [
@@ -44158,7 +44207,7 @@
         "start": 8460
       },
       {
-        "end": 8518,
+        "end": 8519,
         "heading": "D379 symmetric compression and ordinary positivity",
         "identifiers": [
           "D379"
@@ -44168,6 +44217,19 @@
           "D380"
         ],
         "start": 8514
+      },
+      {
+        "end": 8522,
+        "heading": "D380 opposite-side two-receiver positivity and reflected transfer",
+        "identifiers": [
+          "D380"
+        ],
+        "mentions": [
+          "C01",
+          "D378",
+          "P4"
+        ],
+        "start": 8520
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -46241,7 +46303,7 @@
         "start": 417
       },
       {
-        "end": 423,
+        "end": 424,
         "heading": "D379 symmetric pumping and ordinary positivity bypass",
         "identifiers": [
           "D379"
@@ -46250,9 +46312,26 @@
           "C01",
           "D309",
           "D335",
-          "D378"
+          "D378",
+          "D380"
         ],
         "start": 421
+      },
+      {
+        "end": 427,
+        "heading": "D380 opposite-side two-receiver positivity and original-preserving transfer",
+        "identifiers": [
+          "D380"
+        ],
+        "mentions": [
+          "C01",
+          "D309",
+          "D335",
+          "D358",
+          "L2",
+          "L5"
+        ],
+        "start": 425
       }
     ],
     "research/NEXT_TASK.md": [
@@ -58262,7 +58341,7 @@
         "start": 2105
       },
       {
-        "end": 2111,
+        "end": 2112,
         "heading": "D379 joint geometry and transported-palette supply",
         "identifiers": [
           "D379"
@@ -58271,6 +58350,19 @@
           "D358"
         ],
         "start": 2109
+      },
+      {
+        "end": 2115,
+        "heading": "D380 joint geometry and arbitrary physical quota selection",
+        "identifiers": [
+          "D380"
+        ],
+        "mentions": [
+          "D309",
+          "D335",
+          "D358"
+        ],
+        "start": 2113
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -63750,6 +63842,11 @@
       "sha256_lf": "2274112e5bfc012b55f693ab9134ea712349536b197e98cb564d9f1f19630d01",
       "utf8_lf_bytes": 1906
     },
+    "handoffs/CODEX-20261205-d380-two-receiver-reflected-transfer.md": {
+      "entries": 1,
+      "sha256_lf": "a4b5b61f1975b727ee457ae5f15bd3e10c49de62b08204b8b52a2a6212e2e231",
+      "utf8_lf_bytes": 2084
+    },
     "handoffs/CODEX-20261205-lcl-revision10-v42.md": {
       "entries": 1,
       "sha256_lf": "18f13da41c5d502a0ae2a29177e53fbdcbfd2025c60cecefa09e621537278af9",
@@ -64506,9 +64603,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 613,
-      "sha256_lf": "d0ca2891b18f003a2aa9b37fc8fcc002b1e613408f93728e38533edbea163a28",
-      "utf8_lf_bytes": 468451
+      "entries": 614,
+      "sha256_lf": "fcfb13b295eb88850266cf2a53dfe8b067b90c5b3765b03d11040d4bdf0e9a6a",
+      "utf8_lf_bytes": 469256
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -64516,14 +64613,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 318,
-      "sha256_lf": "ffea2bdfc21ad7138f47894e2cc6b57ec8141da20deb4b9187078cff3e4d696f",
-      "utf8_lf_bytes": 262736
+      "entries": 319,
+      "sha256_lf": "fde02423d81a008c4cf1e0e393faf11ab45517ec3dc8c82f8f5d72ed4e97bbb3",
+      "utf8_lf_bytes": 263462
     },
     "research/FINDINGS.md": {
-      "entries": 450,
-      "sha256_lf": "fec38cdd161525a3be02e3dff2c25b8427446208df9c82fbdd055e6f9daaff4a",
-      "utf8_lf_bytes": 778707
+      "entries": 451,
+      "sha256_lf": "7e067225601678d930fa1281f960891999c34527c51fa3164748b15a0d758f72",
+      "utf8_lf_bytes": 779599
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -64591,9 +64688,9 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
-      "entries": 69,
-      "sha256_lf": "ae766b5f82f9c51da852d56a055d457d8f5f1e71d33e834c08dfffb14dcdea40",
-      "utf8_lf_bytes": 107936
+      "entries": 70,
+      "sha256_lf": "8a3be30b8a3115c1a9060c61c064d75d4fb8552a175bdd6bc22742caa3179172",
+      "utf8_lf_bytes": 109143
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -65131,9 +65228,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 310,
-      "sha256_lf": "6df6ac353191e730cafc95a81f8230126ef3450a2a08d5aaf32eda17fbdb1aff",
-      "utf8_lf_bytes": 293190
+      "entries": 311,
+      "sha256_lf": "5e30aaed1e601b8885c74a8f4c98036d9b1ca88cf776a75a709aad4e18803841",
+      "utf8_lf_bytes": 294009
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,

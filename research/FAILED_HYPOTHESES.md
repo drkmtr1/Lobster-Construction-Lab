@@ -2112,3 +2112,7 @@ An empty crossed suffix cannot authorize shifting the designated zero receipt. T
 ## D379 limits of source positivity and band separation
 
 The exact two-host fixed-frame example excludes eventual period one for positivity. In the registered provisional comparison, actual old complete-frame positivity, a terminal suffix, and the use of nonreceiver colors on new rows are each unnecessary in their identified matched positive instances. Failure of a D378 guard is local to the frame and does not exclude alternate placements. This gives no parity or topology-wide exclusion. [Proof](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/PROOFS.md) · [Retained mechanisms](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/SYNTHESIS.md)
+
+## D380 fixed-frame B parity and zero-upper-growth exclusions
+
+At the exact stretched B frame, both opposite-receiver amounts odd violate the residual length-sum parity. With zero p2 growth and p3 growth L≥10 a separate literal forcing contradiction excludes the full fiber. Below the independent transfer threshold, failure of the reflected capacity alone excludes only the fixed-old transfer. The two D source-zero/target-positive proofs exclude universal source positivity at their exact paired frames, with no conclusion on all other geometries. [Exact scopes](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/SUPPLY.md) · [D cases](../evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/SYNTHESIS.md)
