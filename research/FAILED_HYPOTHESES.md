@@ -2063,3 +2063,8 @@ Retained U3 C57 is balanced, with P=3 and no strict move in the exact issued fin
 ## D369 one-gap residue and canonical spectral obstructions
 
 All core permutations and actual one-gap choices fail total parity on the proved unbounded all-even nonleaf cores with s≡1,2 mod 4. Explicit admissible frames also have connected nonempty balance fibers with zero spectral allocations. In another symbolic family the canonical subset fails at odd-positive frames, and smoothing can increase P from zero. These are exact limits of the indicated architectures and do not exclude ordinary gracefulness. [Parity proof](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/PROOFS.md#1-one-gap-parity-on-all-actual-cores) [Fixed-frame controls](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md#3-exact-balanced-fiber-and-spectral-separations)
+
+
+## D370 singleton parity and screened spectral failures
+
+The odd-distance law excludes every even-distance singleton transfer on the exact all-even nonleaf parity-obstructed domain. Retained screened E1 and E4 examples illustrate different failures after necessary conditions pass, including an interior residual moment with impossible actual quota ownership and a forced residual beyond the moment bound. Other sampled frames show odd conditioned contributions canceling and a single positive conditioned host with even count. All recorded outcomes remain PROVISIONAL. [Exact mechanisms and limitations](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md)

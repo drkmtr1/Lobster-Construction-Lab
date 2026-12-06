@@ -2270,3 +2270,8 @@ D367 was separately Director-accepted and read live before D368 Development. D36
 ## D368 separate acceptance and D369 symbolic synthesis exit
 
 The Director's full D366–D368 S04 retained A4 on the exact D358 residual. D368 was separately Director-accepted and read back before D369. D369 closed its issued symbolic synthesis and is the first related work after that gate. Zero scientific execution, rerun or promotion. The sole next action is independent Director C01/S04 review of D369. [Separate acceptance](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/D368_ACCEPTANCE.md) [Single decision](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/DECISION.md) [Closeout](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/CLOSEOUT.md)
+
+
+## D369 separate acceptance and D370 completed comparison
+
+D369 was separately accepted and read live before D370 Development. D370 completed the six-original initial comparison under r11/v43, with all numeric outcomes PROVISIONAL, zero reruns and three reserve envelopes closed unused. A4 stays anchored to original R₀. D369–D370 make two related tasks following full D366–D368 S04. Await independent Director C01/S04. [Acceptance](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/D369_ACCEPTANCE.md) [Single decision](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/DECISION.md) [Closeout](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md)

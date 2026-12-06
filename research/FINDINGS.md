@@ -8030,3 +8030,56 @@ For all-even actual nonleaf degrees at s≡1,2 mod 4 every one-gap placement has
   "supersedes": []
 }
 ```
+
+
+## D370 exceptional-label spectral nonvanishing
+
+D370 gives exact scalar progression unions with a singleton gap, named exceptional-host coefficient conditioning, exact parity load and debit, and an odd-distance parity law for all-even nonleaf cores in the obstructed orders. In the six-original fixed comparison, 41 frames are odd, 30 positive-even and 64 zero at PROVISIONAL scope. All four E originals have odd positives in both singleton lanes. Necessary screen success is not sufficient. Separate Director disposition is pending. [Primary mathematics](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md) [Synthesis](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md) [Closeout](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D370-EXCEPTIONAL-LABEL-NONVANISHING",
+  "title": "Exceptional-label scalar and spectral conditioning",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D370"
+  ],
+  "aliases": [
+    "exceptional label",
+    "conditioned parity debit",
+    "odd cut distance",
+    "named host-pool coefficient",
+    "singleton gap"
+  ],
+  "mechanism": "Move a single reserve label between actual cuts and condition its assigned host in exact scalar progressions and physical host-pool counts.",
+  "input": "Actual named original with independently obtained core scaffold and real quotas.",
+  "topology": "Named actual core/gap frames with exact supplied-frame hypotheses.",
+  "domain": "Independently reviewed arithmetic and bounded six-original PROVISIONAL comparison.",
+  "ports": "Actual exceptional label, named physical host and residual colored slots.",
+  "resources": "Original labels, required differences, actual quotas and coefficient parity.",
+  "output": "Exact scalar union and parity debit, counted provisional fixed panels and exact scoped obstructions.",
+  "exclusion": "Global screens may pass with zero actual allocation, and positive counts may be even. No independent universal selection or A4 closure follows.",
+  "dependencies": [
+    "K-D369-GAP-PARITY-FIBER-CONNECTIVITY",
+    "K-D368-DISTRIBUTED-GAPS-CORRECTION-PACKETS"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/PROOFS.md",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D370 exceptional-label spectral nonvanishing",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/MATH_REVIEW.md",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/OUTCOME.md",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/DECISION.md",
+    "evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/AUDIT_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

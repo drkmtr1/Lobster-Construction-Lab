@@ -1,0 +1,9 @@
+# D370 terminal handoff — exceptional-label spectral nonvanishing
+
+D370 completed its one admitted six-original comparison. Separate D369 acceptance was verified live at the terminal parent `bbfbb04ab6331b0b01c9b9117c5c47639b50cdec`. Predecessor provisional dispositions and all historical contracts stay exact. [Intake](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/INTAKE.md) [Separate acceptance](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/D369_ACCEPTANCE.md) [Closeout](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/CLOSEOUT.md)
+
+Across 135 fixed panel frames, 41 counts were odd, 30 positive-even and 64 zero. Both adjacent and nonadjacent singleton geometries had odd positives on all four one-gap-obstructed diagnostic originals, with retained zeros after the necessary screens. These results remain PROVISIONAL. [Outcome](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/OUTCOME.md) [Separate audit](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/AUDIT_REVIEW.md)
+
+Independent proof review verified exact conditioned scalar progression, actual host-pool conditioning and parity capacity, and the exact odd-distance and debit-cell laws. Conditional selectors do not supply universal compatible geometry. A4 stays on the original D358 residual. D369–D370 are two related tasks since full D366–D368 S04. Six initial seals, zero reruns and three unused closed reserves. [Synthesis](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md) [Decision](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/DECISION.md) [Account](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/ACCOUNT.md) [Manifest](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/MANIFEST.json)
+
+**STOP for independent Director C01/S04 review of D370.**

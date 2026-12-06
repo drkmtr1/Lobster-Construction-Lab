@@ -1,0 +1,210 @@
+{
+  "audit_observation": {
+    "active_process_limit": 1,
+    "cpu_s": 0.296875,
+    "memory_limit": 1073741824,
+    "native_read_delta": 6566238,
+    "peak_commit": 36454400,
+    "retained_bytes_read": 6559287,
+    "wall_s": 0.3454467999981716
+  },
+  "cases": {
+    "E1": {
+      "geometry_frames": 245,
+      "hall_deficiencies": 61,
+      "host_options": 403,
+      "prefixes": 190,
+      "preseal_native": {
+        "active_process_limit": 1,
+        "cpu": 0.125,
+        "memory_limit": 1073741824,
+        "peak_commit": 16744448,
+        "read": 11347180,
+        "wall": 141569.8699807,
+        "write": 446064
+      },
+      "provenance_entries": 245,
+      "raw_identity": {
+        "SEAL.json": "6b7eea0e215b4ed8a95197c887d4aa985e4eacafaeb02587d0a04e6567783fa8",
+        "START.json": "18a6d6f631af91fb0b2f41c958f7af74ee2fbac01377891a201124ff2d2161c5",
+        "SUMMARY.json": "b0c4f41445160230ceb60677179d5e948c4bb86fa04b499d5afce591969198c2",
+        "TRACE.jsonl": "9278bda1d83e3e17d4c80567f516fdaab1111ebcc611b78b1e89a7a752ae0007"
+      },
+      "spectral_frames": 22,
+      "spectral_outcomes": {
+        "ODD": 10,
+        "POSITIVE_EVEN": 2,
+        "ZERO": 10
+      },
+      "witness_receipts": 26
+    },
+    "E2": {
+      "geometry_frames": 320,
+      "hall_deficiencies": 103,
+      "host_options": 374,
+      "prefixes": 168,
+      "preseal_native": {
+        "active_process_limit": 1,
+        "cpu": 0.125,
+        "memory_limit": 1073741824,
+        "peak_commit": 15691776,
+        "read": 11326207,
+        "wall": 141570.0968807,
+        "write": 516211
+      },
+      "provenance_entries": 320,
+      "raw_identity": {
+        "SEAL.json": "787251d68a9f879e8e6577f6b6f88f2997d72dbc5afacac761be88d853f5c151",
+        "START.json": "cae8b5e6a17eaba67c7e29fdefef713a0fa9deb1985e9edf0310a5b813277013",
+        "SUMMARY.json": "34c17b023b6714ab121be9f13ca8cdca8a16aafcea00820e47f95ce69438e4a8",
+        "TRACE.jsonl": "cec8d9fcccfe002ba45364a8506a9f53e694c9239088cd23e836ad865fc65db3"
+      },
+      "spectral_frames": 23,
+      "spectral_outcomes": {
+        "ODD": 5,
+        "POSITIVE_EVEN": 1,
+        "ZERO": 17
+      },
+      "witness_receipts": 13
+    },
+    "E3": {
+      "geometry_frames": 605,
+      "hall_deficiencies": 111,
+      "host_options": 2186,
+      "prefixes": 771,
+      "preseal_native": {
+        "active_process_limit": 1,
+        "cpu": 0.15625,
+        "memory_limit": 1073741824,
+        "peak_commit": 19550208,
+        "read": 11326335,
+        "wall": 141570.3488967,
+        "write": 1264657
+      },
+      "provenance_entries": 605,
+      "raw_identity": {
+        "SEAL.json": "4308865cf7e71538b8f734c73d9f93b6e1d8b301f35ec25ded302e21ebf1e721",
+        "START.json": "28f2b5d01c77423bbc2d852461ffa8c4be1fc373ded34c2821c3df9b7be57a81",
+        "SUMMARY.json": "3bdc2d08406b66ff733e5a78640f33db167bf0e9b1034013ef1b6342c55b7016",
+        "TRACE.jsonl": "47829b1aaa9231866bb14a1ab3a1143a3d18c41bb54978f27e353836b4cd01ae"
+      },
+      "spectral_frames": 24,
+      "spectral_outcomes": {
+        "ODD": 7,
+        "POSITIVE_EVEN": 4,
+        "ZERO": 13
+      },
+      "witness_receipts": 24
+    },
+    "E4": {
+      "geometry_frames": 720,
+      "hall_deficiencies": 74,
+      "host_options": 17795,
+      "prefixes": 5370,
+      "preseal_native": {
+        "active_process_limit": 1,
+        "cpu": 0.234375,
+        "memory_limit": 1073741824,
+        "peak_commit": 22024192,
+        "read": 11326341,
+        "wall": 141570.633036,
+        "write": 1970700
+      },
+      "provenance_entries": 720,
+      "raw_identity": {
+        "SEAL.json": "f033a4544d1929fcab9fa65100dde5c02735f6a4f18b818c89338fbfb2ad7ac1",
+        "START.json": "2f46b800a51deb0a30e7639e6a5bb21cf287bb439ead2594fcf57a5b7f98bf21",
+        "SUMMARY.json": "425f4074935f09af52865e133503c8db29e633689e3197fb2d9102c9ec16dfbe",
+        "TRACE.jsonl": "270b043d938db30009088ce837e04a3e9a85490e3271f7d2d373fca20dcd1f99"
+      },
+      "spectral_frames": 24,
+      "spectral_outcomes": {
+        "ODD": 5,
+        "POSITIVE_EVEN": 8,
+        "ZERO": 11
+      },
+      "witness_receipts": 43
+    },
+    "M1": {
+      "geometry_frames": 245,
+      "hall_deficiencies": 55,
+      "host_options": 1122,
+      "prefixes": 481,
+      "preseal_native": {
+        "active_process_limit": 1,
+        "cpu": 0.140625,
+        "memory_limit": 1073741824,
+        "peak_commit": 16531456,
+        "read": 11326088,
+        "wall": 141570.8456508,
+        "write": 532726
+      },
+      "provenance_entries": 245,
+      "raw_identity": {
+        "SEAL.json": "8b5351a434ba653369fb58d330b69a6417e9c7138f827a74418aa50cc5bb576b",
+        "START.json": "a96a21f0a621f625e9b9d3f3ccc70b151b90b261016f7f2a29891a70205ae28b",
+        "SUMMARY.json": "d01cc99fbdcbf091c6d0dbce28fef333d2b976b3964a81abd571052cfc542aaf",
+        "TRACE.jsonl": "1f0f044237ec81e272c075c08e50841167c295c1abb91beeabb14a35f1e4b8e8"
+      },
+      "spectral_frames": 22,
+      "spectral_outcomes": {
+        "ODD": 9,
+        "POSITIVE_EVEN": 8,
+        "ZERO": 5
+      },
+      "witness_receipts": 39
+    },
+    "M2": {
+      "geometry_frames": 605,
+      "hall_deficiencies": 104,
+      "host_options": 11399,
+      "prefixes": 3928,
+      "preseal_native": {
+        "active_process_limit": 1,
+        "cpu": 0.21875,
+        "memory_limit": 1073741824,
+        "peak_commit": 20111360,
+        "read": 11325848,
+        "wall": 141571.1405475,
+        "write": 1500336
+      },
+      "provenance_entries": 605,
+      "raw_identity": {
+        "SEAL.json": "00b48194fa93b0e45a4f00310f3da9cb8b598f893758a781ace0d88a1747ff16",
+        "START.json": "fd99e53464f82a686dc8404a954544f510e239dd3ddcb974c82c43705099007b",
+        "SUMMARY.json": "ea4f1f6f6481a2665028804ea861ae548ecb6cd46fa0c038ea3686ae72c1c315",
+        "TRACE.jsonl": "235c8ae6b8617adc630667e2de0e5ca41e18c51be9ebf70ea6add035f3f611e9"
+      },
+      "spectral_frames": 20,
+      "spectral_outcomes": {
+        "ODD": 5,
+        "POSITIVE_EVEN": 7,
+        "ZERO": 8
+      },
+      "witness_receipts": 29
+    }
+  },
+  "charged_initial": {
+    "cpu": 2.5,
+    "geometry": 2740,
+    "options": 33279,
+    "prefixes": 10908,
+    "raw": 6233648,
+    "read": 74269455,
+    "screen": 416174,
+    "spectral": 135,
+    "wall": 1.9554793999996036,
+    "write": 12522150
+  },
+  "controller_sha256": "251bb8e04cc4d1dc5c60b59302d844246546aece201ab73d740b9739ee4399a7",
+  "native_worker_preseal_totals": {
+    "cpu": 1.0,
+    "read": 67977999,
+    "wall": 0.45547939999960363,
+    "write": 6230694
+  },
+  "release_sha256": "394d239ba3f6c7c4d70695100ef9224a52caa93228637a8238f86d2d18d905c2",
+  "scope": "independent retained-only audit; no generation of gap frames or replay of spectral DFS",
+  "source_freeze_sha256": "24c1f6e3aefb1d0fd25c16d0e8424b5dfbeb4c50440cd80b5fa42decaf4b4853",
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+# D370 qualification recovery
+
+The v1 fixed control specified no exceptional label for the prescribed holey reserve {1,3,4,5}. Before scientific release, the scalar routine correctly rejected that frame as outside its consecutive-reserve domain. Preserve the exact failure and source. V2 reproduces that same denial, then supplies actual singleton z=1, giving consecutive reserve [3,5] and the intended uncolored-support/physical-quota obstruction. The same actual h, quotas and support sets remain unchanged. V2 also exercises the integrated small double-star geometry/panel path, with exact lane frame counts 6, 8 and 4. No roster candidate was used in qualification. [Original failure](prior/CONTROLS_V1_FAILED.json) [Original control](prior/controls370.holey-as-consecutive.py) [Corrected executed controls](CONTROL_RECEIPT.json)
+
+Independent implementation review checks the affected interface. The corrected path was requalified at a fresh support identity and its execution environment frozen before admission. No science was invalidated by this support defect.

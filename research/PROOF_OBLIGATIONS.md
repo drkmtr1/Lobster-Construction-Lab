@@ -2060,3 +2060,8 @@ Retain A4.2/A4.3 on the original fixed D358 residual. An ordinary bypass needs i
 ## D369 independent gap and spectral co-selection
 
 A4.2/A4.3 remain open on the original D358 residual. A general proof must jointly select an independent core scaffold and finite gap geometry with valid actual core differences and a full actual quota-colored spectral allocation. Direct A4 additionally requires oddness. Parity repair, exact balance and the fixed-fiber connectivity theorem leave these joint selection obligations unsupplied. Alternate independently supplied reconstruction and renewable paths preserve their prior scopes. [Exact selection and falsifiers](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/SUPPLY.md) [Single decision](../evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/DECISION.md)
+
+
+## D370 independent exceptional-label compatibility
+
+A4.2/A4.3 on the original D358 residual still need independent core/gap geometry with distinct actual core differences and odd full physical allocations. A fixed-frame sufficient selection would force an actual compatible exceptional host and independently supply an odd residual, or control parity across actual branches. Finite successes, correct scalar parity, support matching, host capacity and square moments do not supply these jointly across arbitrary structures. Preserve all alternate route duties. [Single decision](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/DECISION.md) [Synthesis and precise gap](../evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/SYNTHESIS.md)
