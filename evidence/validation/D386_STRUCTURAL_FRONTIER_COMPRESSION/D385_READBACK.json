@@ -1,0 +1,79 @@
+{
+  "head": "d2651f5573ed7b583be4eb1f153ea2b332bd689f",
+  "parent": "74700fc2378b0ef49e17591ba1fd5d9e12d98130",
+  "published": {
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/D385_ACCEPTANCE.md": {
+      "bytes": 1663,
+      "blob": "31f3674e3272dd90874ba00ad8a55f0bef4cfe6c"
+    },
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/D385_CUSTODY.json": {
+      "bytes": 16599,
+      "blob": "c4385e6cedf8173ca7481b4fdcf3123b13425a00"
+    }
+  },
+  "git_parent": {
+    "cpu": 0.3125,
+    "wall": 7.609021999989636,
+    "read": 326371,
+    "write": 0
+  },
+  "source_tree": "37270428ba9e7935c8b688992cc3b414b592db79",
+  "live_ref": "refs/heads/main",
+  "live_state": "f74c0b98ac11f1d1b4bac75b857e3099716e320c",
+  "d385_evidence_tree": "dbd635e1d72f57f450ed50c2055d45d169d2444a",
+  "prior_d384_acceptance": "4542febd6048dede76a29bd9cd1e1d1922683466",
+  "acceptance_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 40.4375,
+      "memory_limit": 1073741824,
+      "peak_commit": 36425728,
+      "read": 20071163,
+      "wall": 194665.7060557,
+      "write": 2274995
+    },
+    "logical_input": 18864118,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 789986,
+        "sha256": "606c1ac500fb60ddf02ce80b91a16690287ba16c482b27d5c46c7ba0cbbbca12"
+      },
+      "research/INDEX.json": {
+        "bytes": 1485009,
+        "sha256": "7de465f961a5e017c9f99318333a65a4deb710dd5df4996771651fdf3c542214"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10084352,
+      "read": 1207045,
+      "wall": 194625.14395,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "acceptance_record_edits": {
+    "before": {
+      "read": 860404,
+      "write": 0,
+      "cpu": 0.171875,
+      "wall": 194620.5117205,
+      "peak_commit": 9424896,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 1755749,
+      "write": 895830,
+      "cpu": 0.1875,
+      "wall": 194620.5396266,
+      "peak_commit": 15847424,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "status": "acceptance records updated"
+  },
+  "status": "DIRECT_LIVE_READBACK_VERIFIED_BEFORE_DEVELOPMENT"
+}

@@ -2347,3 +2347,7 @@ Director ACCEPTED D383 at exact symbolic scope. Full D381–D383 S04 retained A4
 ## Separate D384 acceptance and D385 terminal comparison
 
 Director ACCEPTED D384 at exact symbolic scope, verified before D385. RETAIN A4 on original D358 R₀. C02 KEEP r11/v43. D385 is related task two since full D381–D383 S04. It completes independently reviewed frontier-state mathematics and the one bounded comparison on eight originals. All computation is PROVISIONAL. STOP for independent Director C01/S04. [Acceptance](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_ACCEPTANCE.md) · [Single decision](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d385-frontier-state-one-hole.md)
+
+## Separate D385 acceptance and D386 symbolic terminal selection
+
+Director ACCEPTED D385 at exact symbolic scope before D386; all D385 numerical outcomes stay PROVISIONAL. RETAIN A4 coupled MT-03/04/11 on original R₀. C02 KEEP r11/v43. D386 completed reviewed symbolic synthesis and zero science. D386 reaches related-task three after full D381–D383 S04. STOP for independent Director C01 and full D384–D386 S04. [D385 separate acceptance](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/D385_ACCEPTANCE.md) · [Single decision](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d386-structural-frontier-compression.md)

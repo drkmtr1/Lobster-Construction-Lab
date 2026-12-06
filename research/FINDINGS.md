@@ -8730,3 +8730,52 @@ D385 derives exact topological frontier composition and named two-palette recons
   "supersedes": []
 }
 ```
+
+## D386 structural frontier compression and independent hole selection
+
+**Status:** independently reviewed symbolic Development pending Director C01 and full D384–D386 S04. Scientific execution zero.
+
+Exact long unit transitions compress to two-port alpha certificates at q≥max(1,k−1), with sharpness below this guard. The exact paired-palette high forest uses bounded offset sums with at most one exceptional low edge. Independent symbolic launch/return/replacement and a matched heterogeneous two-bank selector supply scoped routes. The arbitrary independent-selection duty on original D358 R₀ remains open. [Exact proofs](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/PROOFS.md) · [Selector](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SELECTOR.md) · [Review](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D386-STRUCTURAL-FRONTIER-COMPRESSION",
+  "title": "Structural frontier compression and independent hole selection",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D386"
+  ],
+  "aliases": [
+    "boundary-port alpha compression",
+    "long unit frontier threshold",
+    "one-hole replacement",
+    "matched multi-branch banks"
+  ],
+  "mechanism": "Compress long-window high differences to exact endpoint offset sums, then use actual two-port conditions or an exceptional low-weight edge.",
+  "input": "An actual named directed frontier window, true outgoing boundary leaf, paired palettes and compatible physical suppliers.",
+  "topology": "Arbitrary actual windows in the exact compression regime; scoped structural launch, discharge, replacement, and matched paired branches.",
+  "domain": "Independent symbolic review; pending Director C01 and full S04. Scientific execution zero.",
+  "ports": "Incoming root zero, actual continuing root and its physical parent, shared low/high numerical cut endpoints.",
+  "resources": "Two literal inventories, exact offset sums, inherited or newly owned holes, and one possible low exceptional edge.",
+  "output": "Sharp long U equivalence, exact bounded-band U/H consumer, independent guarded supply and structural obstructions.",
+  "exclusion": "No universal continuation, general one-hole adequacy, accepted ordinary-domain expansion, parity claim or numerical promotion.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/PROOFS.md",
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D386 structural frontier compression and independent hole selection",
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/MATH_REVIEW.md",
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/DECISION.md",
+    "evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

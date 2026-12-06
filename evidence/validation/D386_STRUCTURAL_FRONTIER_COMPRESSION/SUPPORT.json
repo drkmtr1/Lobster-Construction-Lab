@@ -1,0 +1,105 @@
+{
+  "scope": "Symbolic Development and metered documentary support only. No research case generation, scientific job, historical archive traversal, original checker execution or replay.",
+  "source_binding": {
+    "sources": 56,
+    "git_tree_text_bytes": 6100,
+    "orchestration_parent": {
+      "cpu": 0.03125,
+      "wall": 0.17290430000866763,
+      "read": 302918,
+      "write": 8497
+    },
+    "initial_child_denial": "WinError 1816 under single-process Native administrative job; no write or execution of science; measured Git orchestration used instead."
+  },
+  "ledger_job": {
+    "before": {
+      "read": 866309,
+      "write": 0,
+      "cpu": 0.140625,
+      "wall": 195266.846681,
+      "peak_commit": 9510912,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "after": {
+      "read": 2914453,
+      "write": 2054658,
+      "cpu": 0.15625,
+      "wall": 195266.9770535,
+      "peak_commit": 15163392,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "status": "terminal ledger edits recorded"
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 88.5,
+      "memory_limit": 1073741824,
+      "peak_commit": 49090560,
+      "read": 40424695,
+      "wall": 195374.994181,
+      "write": 2281348
+    },
+    "logical_input": 37845192,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 794211,
+        "sha256": "0cacb11e7abad3c38b4feeca4a39271b3e4b485fcbad15a9dd88916d5d35d8c8"
+      },
+      "research/INDEX.json": {
+        "bytes": 1487137,
+        "sha256": "58e68ecb585e478b196addaea62bec2eaab38782b78af7f0f17d431025e5be7b"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10436608,
+      "read": 1207167,
+      "wall": 195271.4945022,
+      "write": 0
+    },
+    "status": "validated",
+    "checks": [
+      "research-index --check",
+      "research-catalog --check"
+    ]
+  },
+  "independent_math_review_reads": [
+    {
+      "before": {
+        "read": 866459,
+        "write": 0,
+        "cpu": 0.203125
+      },
+      "after": {
+        "read": 898796,
+        "write": 0,
+        "cpu": 0.203125
+      },
+      "sample_wall_seconds": 0.0516893,
+      "peak_commit": 9924608,
+      "cap": 1073741824
+    },
+    {
+      "before": {
+        "read": 866443,
+        "write": 0,
+        "cpu": 0.296875
+      },
+      "after": {
+        "read": 883165,
+        "write": 0,
+        "cpu": 0.296875
+      },
+      "sample_wall_seconds": 0.0346978,
+      "peak_commit": 9732096,
+      "cap": 1073741824
+    }
+  ],
+  "conditional_custody": "Separate terminal custody checks the immutable manifested bytes before publication. The live Git ref and remote artifact identities are checked again after publication.",
+  "measurement_limit": "Git orchestration-parent I/O is distinct from child and network totals. These and uninstrumented proof/review reasoning time are not reconstructed. Acceptance navigation and publication in D385_READBACK.json."
+}

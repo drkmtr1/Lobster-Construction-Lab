@@ -2133,3 +2133,7 @@ A4.2/A4.3 still require independent compatible geometry and actual quotas with e
 ## D385 independent positive frontier reachability
 
 A4.2/A4.3 still require independent admissibility and physical quota/spectrum supply throughout original D358 R₀. For the frontier bypass, prove a topology-derived choice of compatible boundary and section receipts and a closed return/discharge rule for both palettes, or justify an alternative exact architecture. Finite state count and an exact allocation consumer do not discharge positive reachability. Keep D309/D335, D357, D360 and MT-07/12/13. [Worksheet](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/DECISION.md) · [Unresolved implication](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/SYNTHESIS.md#remaining-proof-duty-and-next-discriminator)
+
+## D386 independent compatibility of frontier ports and holes
+
+A4.2/A4.3 still need independent admissible geometry and literal quota/spectrum supply throughout fixed D358 R₀. The exact compressed consumer does not supply the two alpha ports or exceptional-edge compatibility in arbitrary topology. Prove a complete renewable or terminal selection rule across unmatched banks, empty sections and heterogeneous branching, or a justified complete ordinary bypass. D309/D335, D357, D360, MT-07 and MT-12/13 remain intact. [Decision](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/DECISION.md) · [Remaining selection duty](../evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/SELECTOR.md#3-composition-and-the-missing-renewal-theorem)

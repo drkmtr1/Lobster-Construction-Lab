@@ -1,0 +1,61 @@
+# D386 exact frontier compression
+
+Use D385's actual named directed suffix and normalized incoming root zero. Write U(p) for the occupied label interval [0,p] and differences [1,p]. Write H(p,h,g) for the occupied labels [0,p+1]∖{h} and differences [1,p+1]∖{g}, with 1≤h≤p and 1≤g≤p+1. Intervals with lower endpoint above the upper endpoint are empty. A settled window graph W includes the next root w as a boundary leaf and no internal edges of its suffix. The settled vertices other than w are the actual names outside that suffix.
+
+## 1. Direct-leaf launch, exact return and hole replacement
+
+### Direct-leaf launch
+
+At a root with d≥1 true directs, no branches, and next subtree with q≥1 internal edges, m=q+d+1. Give the continuing root q+2 and assign the d actual directs the labels {q+1} ∪ [q+3,m]. Here q+2≤m and the upper interval has d−1 labels. The root's connecting edge has difference q+2. Together its settled edges consume [q+1,m], exactly. Relative reflection x↦q+2−x gives the occupied outgoing labels [0,q+1]∖{1} and target weights [1,q], which is H(q,1,q+1). The physical label hole q+1 is held by the direct given that label, and its edge to the root owns difference q+1. The rule supplies the local transition. It supplies a completed original only with a compatible suffix.
+
+### Exact two-section discharge
+
+Let p=t+q+3 with t,q≥1 and take incoming H(p,1,p+1). The settled edges are u–v, v–b, v–w and the t real b-pendant edges. A U(q) suffix consumes [1,q], so settled edges must be [q+1,p]. Available positions are {0} ∪ [2,p+1].
+
+1. Difference p has only the available pair {0,p}. Since u=0 has only its actual settled edge to v, v=p.
+2. Difference p−1 has available pairs {0,p−1} and {2,p+1}. The former cannot be u–v. No incident edge of v has the latter pair. Thus b owns 2 or p+1 and its actual pendant owns the other. The choice b=p+1 would use difference 1 on v–b, so b=2 and one actual pendant gets p+1. The edge v–b has difference p−2.
+3. The remaining labels are [3,p−1]. Each of [3,q+2] would make a b-pendant difference ≤q, so all belong to the outgoing interval. The interval must start at 3 and have q+1 labels. The other t−1 actual pendants receive [q+4,p−1], giving [q+2,p−3]. This set can be empty at t=1.
+4. Edge v–w must use the remaining difference q+1. Thus w=p−(q+1)=t+2. It must be either 3 or q+3, so t=1 or t=q+1.
+
+In either case use the forced positions and assign the specified leaves to the actual names. The two inventories partition as in the proof, and w is the stated endpoint. This proves both directions, including q=1, t=1 and t=q+1 and all excluded quotas between or beyond them. The initial label 1 and difference p+1 remain unavailable. This local return supplies no U(q) suffix beyond its target.
+
+### Hole replacement
+
+Let current u have a branch b with t real leaves, no directs, and be followed by an empty v and then w with q internal suffix edges. Let t≥q≥1, p=t+q+3. In H(p,q+1,q+2), put u=0, b=p+1, v=t+3, w=t+2 and assign [1,t+1]∖{q+1} to the branch leaves. There are t such labels even at t=q, when the omitted q+1 is the upper endpoint of this pendant-label interval. The outgoing occupied labels are [t+2,p]∖{t+3}. In particular the unavailable q+1 lies below t+2 and is never used.
+
+The pendant weights are [q+3,p]∖{p+1−(q+1)}=[q+3,p]∖{t+3}. The edges u–v, u–b and v–w use t+3, p+1 and 1 respectively. Since q+3≤t+3≤p, the settled weights are precisely {1} ∪ [q+3,p+1]. The outgoing weights are [2,q+1]. Translate by −(t+2) to get H(q,1,1). The earlier unavailable label q+1 and difference q+2 are outside the new hulls. Vertex v owns the new physical label hole t+3 and v–w owns difference 1.
+
+For an independent compound supplier, precede this window with D385's one-branch t₀=1 launch at a no-direct host, using continuation size p and choosing its branch-pendant label x=p+2−(q+1)=t+4. This lies in [2,p+1] and yields h=q+1,g=q+2. A terminal rooted star at w supplies H(q,1,1) by assigning its q actual leaves the labels 2,…,q+1. This is a named construction for every t≥q≥1, with no search or supplied complete word. For a different final subtree its independent H(q,1,1) supplier remains a separate premise. In the retained F forward geometry the replacement parameters are t=2,q=1,p=6, with normalized positions b=7,v=5,w=4. [Synthesis](SYNTHESIS.md)
+
+## 2. Exact unit compression and the sharp boundary
+
+Let W be the actual nonterminal window with k≥1 edges and k+1 vertices including w. The suffix has q≥1 edges and p=k+q. In U(p)→U(q), every edge of W has difference in [q+1,p]. Each such edge has smaller coordinate ≤k−1 and larger coordinate ≥q+1. The bands [0,k−1] and [q+1,p] are disjoint already at q≥k−1. This strengthens q≥k to q≥max(1,k−1).
+
+Write the outgoing interval [a,a+q], where 1≤a≤k. If w=a+q, the W coordinates are [0,a−1] and [a+q,p]. These lie in the low and high bands. Subtract q from every high coordinate. They become [0,a−1] and [a,k], w becomes a, and each W difference decreases by q, giving [1,k]. If w=a, the W coordinates are [0,a] and [a+q+1,p]. The case a=k is impossible since all W labels would be ≤k and the required maximum p exceeds k. Thus both ranges are within their respective bands, and subtracting q gives [0,a] and [a+1,k], with w=a. The incoming root stays zero. In both cases the result is an alpha labeling, which here means every edge crosses a single numerical separation of the two color classes. The boundary w is respectively the first high or last low label.
+
+Conversely start from such an alpha labeling of the actual W with incoming root zero. If the low labels end at α, shift every high coordinate by q. When w is first high, the outgoing interval [α+1,α+q+1] starts after the final low and ends at w. When w is last low, use [α,α+q]. In the second case α≥1 because w differs from the root. Each interval includes exactly one W vertex, w, and avoids zero. The complementary positions together with w account for the W labels. All W differences increase by q and fill [q+1,p]. This construction works for every q≥1, regardless of the disjoint band hypothesis used for necessity.
+
+**Sharpness at q=k−2.** For every k≥3 put q=k−2. Let the actual window be u–w and u–b with k−2 real branch pendants at b. Use u=0, b=p=2k−2, branch leaves 1,…,k−2, and w=k−1 in the outgoing interval [k−1,2k−3]. Edges at b use [k,p] and u–w uses k−1, so the unit transition exists. A compact alpha with u=0 would have lows [0,k−2] on u and the branch leaves, and highs {k−1,k} on {w,b}. Since w is high it must take the first high k−1. Thus b=k and its leaf k−2 gives difference 2, with all branch weights at least 2. Neither u–w nor u–b gives difference 1 (k≥3). The required compact alpha does not exist. Here the high-weight bands share k−1. The counterexample is a literal one-section window and a nontrivial suffix can be an actual star at w. The conclusion concerns the local architecture. [Structural consequences](SELECTOR.md)
+
+## 3. Exact compressed paired-palette conditions
+
+Use j,j′∈{0,1}, p=k+q, M=p+j, A=q+j′+1 and B=M−A. Let L,D be the incoming palettes. Denote an incoming unavailable label or difference by h or g when j=1. A proposed outgoing H has h′,g′ in their valid ranges. Its difference hull is [1,A−1], deleting g′ when j′=1. First require D′⊆D, equivalently an incoming g in that hull must be the outgoing hole g′. Define the following actual settled inventories.
+
+- The high weights are [A,M] with the incoming g deleted if it is in this range. The required offset-sum set is all of [0,B] with M−g deleted in that case.
+- The only possible settled weight below A is g′ when j′=1 and g′∈D. If it exists, call its weight e and choose exactly one *actual settled edge* of W to carry e. When g=g′ the hole is inherited and there is no edge carrying e at this arrival. The spectrum difference has exactly k weights.
+
+The physical outgoing hull is [a,a+A−1], where 1≤a≤B+1. Its actual root coordinate c is a or a+A−1 according to the chosen sign. For j′=1 the physical hole is ξ=a+h′ for the positive sign and ξ=a+A−1−h′ for reflection. Let Z be the occupied outgoing hull, omitting ξ only in the H case. Require Z⊆L. In particular an unavailable incoming endpoint cannot be used, and an incoming missing label h inside the hull requires ξ=h. Set the literal W label inventory T=(L∖Z)∪{c}. This consists of the k available settled-name positions and exactly the actual boundary position c.
+
+Assume M≥A and M<2A. The low band [0,B] and high band [A,M] are disjoint. Every pair with absolute difference ≥A uses a low x and a high M−y with 0≤x,y≤B. The required difference is M−(x+y). Delete the exceptional settled edge from W if it exists. Each remaining nontrivial component of this forest has its own two possible bipartition orientations. The precise finite local constraints are:
+
+1. Choose those orientations and bijectively assign the actual oriented low and high vertices coordinates in their respective parts of T. For a high vertex use y=M−coordinate. All remaining actual vertices are isolated in this forest and receive the unused positions of T, which may be low, high or in the middle. A position outside both bands cannot serve a high-weight incidence. There are at most two isolated vertices, each an endpoint of the one deleted edge. Require u=0 and w=c in all cases, including when either is isolated.
+2. For all forest edges require the offset sums x+y to be distinct and to equal the specified set [0,B] with the exactly specified possible deletion. This is joint compatibility across components. Each component's bipartition may be oriented independently of the others before imposing this joint constraint.
+3. The deleted edge, if any, must have literal weight e in these very coordinates. Its endpoints are its real named endpoints, even when one or both are isolated in the forest. The outside-hull vertices and any real exterior owner of ξ share one label allocation, T.
+
+These conditions are necessary by reading the actual transition and partitioning its edges by weight. Conversely the assigned W positions use T exactly, all high weights are paid by the forest, and the exceptional edge pays the sole low weight when present. Thus D∖D′ is used once. Applying the affine embedding to an independently supplied outgoing suffix yields D385's exact named lift. At a viable arrival an outgoing missing label and difference have actual owners. A new ξ in L is used by a settled vertex because it belongs to T and is not c. Inherited ξ=h retains its earlier vertex owner under the actual physical affine frame. The analogous difference ownership is the exceptional edge when new and the earlier edge when inherited. Numeric coincidence of a label hole and a weight hole never identifies the resources or their owners. A hole outside the later hull has no outgoing owner field but remains unavailable globally.
+
+Here B=k+j−j′−1 and a≤B+1. High coordinates are recorded as bounded upper-end offsets and low coordinates as bounded lower-end offsets even when q is arbitrarily large. The middle of the gap can contain at most the assigned isolated positions. Its location, the literal hole indices, and the exact exceptional edge relation still matter. This compression is an equivalence of local feasibility, with no joint quota or universal continuation assumed.
+
+**Empty high resource.** If M<A, the only slack/size case is k=1,j=0,j′=1. The outgoing hull would be all of [0,M], with zero required at an endpoint. It is inadmissible. If M≥A but the required high set is empty, k=1 and the single edge pays e. Under the given ranges this is H→H, p=q+1, g=M=q+2, a=1 and h≥2. The outgoing physical hole is h, the current root has its only edge to the lower pivot c=1, and g′=1. The endpoint M cannot pay e≤q+1. Hence the outgoing state is H(q,h−1,1), with the indispensable guard h≥2. The incoming label hole is inherited and the new weight hole is owned by the single connecting edge. For M≥2A the two bands need not separate. The literal D385 window consumer remains exact there; the disjoint-band necessity argument is not used. Terminal steps continue to require the entire incoming palettes on the actual remaining subtree.
+
+[Independent selectors and obstructions](SELECTOR.md) · [Retained mechanism comparison](SYNTHESIS.md)
