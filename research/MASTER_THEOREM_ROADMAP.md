@@ -3,11 +3,11 @@
 ## Current navigation
 
 - **Latest completed:** D388. [Closeout](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/CLOSEOUT.md)
-- **Latest Director acceptance:** D387 at `9db1e866edcf4f9d5903a0892024cd374bd50b40`. [Acceptance](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/D387_ACCEPTANCE.md)
-- **Primary objective:** RETAIN A4 coupled MT-03/04/11 on original D358 R₀. [Original closure map](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [D388 decision](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/DECISION.md)
+- **Latest Director acceptance:** D388 at `00dbe2af60ec285b92b1c2cd49a8f138b076f434`. [Acceptance](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/D388_ACCEPTANCE.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-D387’s symbolic scope is separately Director-accepted. Its 12-job Discovery result stays PROVISIONAL. D388 completed separately reviewed symbolic Development with zero science and awaits Director C01/S04. It is related investigation two after full D384–D386 S04. [Historical navigation at intake](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/cd7cf0c7743f03a67f772e80109603145884c91e/research/MASTER_THEOREM_ROADMAP.md) · [Navigation correction](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/NAVIGATION_CORRECTION.md)
+D387’s symbolic scope is separately Director-accepted. Its 12-job Discovery result stays PROVISIONAL. D388 is separately Director-accepted at exact symbolic scope and ran zero science. Early full S04 completed after the D387–D388 cadence. A7 is primary and A4 remains open as an alternate. D389 alone is authorized within its finite scope. [Historical navigation at intake](https://github.com/drkmtr1/Lobster-Construction-Lab/blob/cd7cf0c7743f03a67f772e80109603145884c91e/research/MASTER_THEOREM_ROADMAP.md) · [Navigation correction](../evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/NAVIGATION_CORRECTION.md)
 
 Use the [selection worksheet](../docs/RESEARCH_SELECTION.md) for the single Director decision record. Primary proofs, accepted dispositions and topic ledgers own exact mathematics. [AGENTS](../AGENTS.md) · [Director baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Execution protocol](../docs/RESEARCH_EXECUTION.md).
 
@@ -468,3 +468,7 @@ D387 symbolically compresses arbitrary-slack high forests, derives exact all-cen
 ## D388 independent suffix profiles and dual-palette pullback
 
 D387 is separately [Director-accepted](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/D387_ACCEPTANCE.md) at exact symbolic scope and its Discovery remains PROVISIONAL. D388 supplies exact rooted-path forcing, inverse nested profile selection, compact-core paired gaps, and literal compatibility through independently supplied unbranched predecessors. These offer scoped ordinary leverage at MT-03/04/11, with independent full selection still unresolved at A4.2/A4.3 on original D358 R₀. Preserve A1–A6, D309/D335, D357, D360 and MT-07/MT-12/13. [Proofs](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/PROOFS.md) · [Suffix supply](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SUFFIX_PROFILES.md) · [Exact comparison](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/SYNTHESIS.md) · [Decision](../evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/DECISION.md)
+
+## A7 Director selection and preserved A4
+
+The [single A7 worksheet](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/DECISION.md) records the primary induction objective on the unchanged D358 residual. [D388 separate acceptance](../evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/D388_ACCEPTANCE.md) preserves its exact symbolic scope. The earlier A4 closure map remains intact as an alternate.
