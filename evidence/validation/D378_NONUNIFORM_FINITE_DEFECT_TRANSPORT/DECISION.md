@@ -1,0 +1,27 @@
+# D378 single closure and complete-milestone worksheet
+
+**Director selection after full D375–D377 S04.** RETAIN A4, coupled MT-03/04/11, on the original fixed D358 residual R₀=U∖A₀. This is the first related investigation of the next interval. H01 is symbolic synthesis and generalization of the three designated compact D377 operands. No new science is issued. The central question concerns independent geometry and receipt selection from the given original, with conditional magnitude reduction as a means. [Original D358 closure map](../D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md) · [Exact issued input](ISSUED_INPUT.txt) · [Separate D377 acceptance](D377_ACCEPTANCE.md)
+
+| MT | Complete resolution, authority and prospective leverage |
+|---|---|
+| 01 | Keep exact named original topology and constituent incidences at their accepted scopes. Reconstruct the same core when deleting and restoring actual pendants. |
+| 02 | Keep the original-checker and independent-review scopes. The symbolic proof does not recertify a prior scientific traversal. |
+| 03 | Independently select admissible numerical geometry across the anchored residual, coupled to 04 and 11. An old supplied frame is less than this complete obligation. |
+| 04 | Independently supply actual quota receipts and both exact inventories with full oddness or ordinary bypass. Shared old/new variables and the finite representation identify compatible fixed-frame operands. |
+| 05 | Preserve exact earlier registered positive-odd and reversal domains. No new authority changes their boundaries. |
+| 06 | Complete the remaining registered four-section quota domain with exact structural coverage. Complete applicable A4 plus earlier accepted supply can subsume that scope. |
+| 07 | Alternate exact compatible reduced-source supply, restoration of actual original incidences and termination. The same-core inverse selector shows how to restore named pendant deletions under explicit guards. |
+| 08 | Cover arbitrary physical branch multiplicities and heterogeneous host loads. Finite defects assume fixed nonreceiver capacity; they only partially address this duty. |
+| 09 | Cover arbitrary direct, zero and empty structures; exact zero-defect conventions preserve correctness without guaranteeing compatible geometry. |
+| 10 | Cover all finite actual spine lengths and endpoints. Neither the framed magnitude threshold nor small first-moment slack decides geometry at unbounded core order. |
+| 11 | Supply compatible starting frames from the given actual original. Certain endpoint and interior templates accomplish this independently inside verified domains. |
+| 12 | A renewable alternative needs independently supplied compatible state and maintained actual continuation conditions. One cut can fail on repeat even with exact all-L supply from its seed. |
+| 13 | A renewable route needs well-founded finite progress over the full scope; retain D356's exact arbitrary-state horizon obstruction. |
+| 14 | Universal original existence or a rigorous counterexample is the conclusion, not an enabling input. |
+| 15 | Independent final review of the universal argument remains a separate duty after compatible residual and accepted domain assembly. |
+
+**Dependencies and alternate methods.** A1 named representation, A2 D309/D335 magnitude coverage, A3 D357 exact quota coefficient and named reconstruction, A5 actual assembly and A6 independent audit retain their scopes. A4.1 gains exact band transport and a finite-defect binomial coefficient. A4.2 independent geometry and A4.3 arbitrary structural/quota coverage remain coupled. The conditional translator uses both literal inventories and exact physical receiver guard. It can be combined with recognized independent source frames. Nonuniform residue/strip methods, joint moments and spectral minors, MT-07 reconstruction and MT-12/13 renewable alternatives remain credible. [D309](../D309_COMMON_CENTER_EXCHANGE/PROOFS.md) · [D335](../D335_CERTIFICATION_RECOVERY/PROOFS.md) · [D377 modular option](../D377_MODULAR_QUOTA_SELECTION/PROOFS.md)
+
+**Actual effects and exact remaining duties.** The spectral-cut and finite-defect arguments yield eventually integer-valued polynomial pool counts and an explicit parity period on a fixed qualifying frame. The two retained B records and the C record now have independent symbolic explanations on their exact operands. The B topology has a given-original, two independently variable receiver supplier with unit full count under its quota/incidence template. The C small-slack mechanism bounds actual subset candidates for arbitrary retained holes when signs and quota classes are fixed. No proved universal source geometry, parity across arbitrary other quotas, or enlargement of the accepted union follows. Preserve the original residual. At the next permissible Director gate use the proposed matched source and moment discriminator or a better exact route, without treating this as successor authority. [Scope and discriminator](SUPPLY.md) · [Closeout](CLOSEOUT.md)
+
+**S07.** Bridge: independently selectable nonuniform geometry and physical quota supply across arbitrary original structures, with reusable finite framed magnitude reduction. Gap: independent odd supply through all of R₀ or a complete ordinary bypass. Exit: reviewed symbolic synthesis and exact independent-selection domain/limitation assessment. No new computation, promotion or successor.

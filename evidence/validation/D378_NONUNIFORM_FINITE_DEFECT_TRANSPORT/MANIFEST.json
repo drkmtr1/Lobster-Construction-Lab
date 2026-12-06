@@ -1,0 +1,238 @@
+{
+  "task": "D378",
+  "operative_policy": "LCL r11 / Director v43",
+  "anchor": "86f1dff5ffd14fe6a0ad0332eec3c40adac9afc1",
+  "separate_d377_acceptance": {
+    "head": "989aeabfb58c6885bc9f8d34964d5ee8a9869da0",
+    "parent": "86f1dff5ffd14fe6a0ad0332eec3c40adac9afc1",
+    "blobs": {
+      "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/D377_ACCEPTANCE.md": "23a93ce92318af67b29e2b2b1df0c9975e6feebf",
+      "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/D377_CUSTODY.json": "bb54493056fc4fb077ef06e9ffc9adae957a7399",
+      "STATE.md": "4d1d7fc77b9d3f7d2f6c7b7688aada3799e1f045"
+    }
+  },
+  "protected": {
+    "tag": "fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d",
+    "peel": "36ea1603602491bf3c1c5b81ed4c23aaa2210e70",
+    "checker": "d008f35f0843e1a5c770db3e7f42ed7d987360d7",
+    "upstream": [
+      "858a8c1fcfda87ba40bb1adee498a6131504a803",
+      "e48b94eec4091b4fe189e325cab2eda464409943"
+    ]
+  },
+  "predecessor_manifest": {
+    "path": "evidence/validation/D377_MODULAR_QUOTA_SELECTION/MANIFEST.json",
+    "artifacts": 63,
+    "bytes": 10889580,
+    "git_blob": "e00a16e0c79bb542ae25a02ab6beb1284a0e8446",
+    "sha256": "bd42c9f0c139613ef2da20cde021831b324c477a380550f0436c7b5ebb8465f2"
+  },
+  "primary_compact": {
+    "path": "evidence/validation/D377_MODULAR_QUOTA_SELECTION/SELECTED_SYNTHESIS.json",
+    "source_bytes": 130383,
+    "source_sha256": "073c46d4fa7fba9ac87a4843a2cd8f5a0e96c7e7d7748e51117cb44af60aeb7f",
+    "git_blob": "b895f65e8d9ce1075e7cebb0db25f72eea45b7be",
+    "records": [
+      {
+        "case": "B-Q7",
+        "key": [
+          2,
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            4,
+            0,
+            0
+          ]
+        ],
+        "offset": 2847066,
+        "frame_sha256": "e1c5fe981fe61463e9b7c59207d1dd383793cd3fb8b38fe14a99765f4542a1f0"
+      },
+      {
+        "case": "B-Q8a",
+        "key": [
+          2,
+          [
+            0,
+            1,
+            0,
+            1,
+            1,
+            4,
+            0,
+            0
+          ]
+        ],
+        "offset": 7428516,
+        "frame_sha256": "341cfe9fd5cb10b850390fec91fcf01d473b35e92dfb3ef5174785a4cad7b9d8"
+      },
+      {
+        "case": "C-Q10b",
+        "key": [
+          0,
+          [
+            0,
+            0,
+            1,
+            8,
+            0
+          ]
+        ],
+        "offset": 31603,
+        "frame_sha256": "ca8340437a8c5b6db8f079ea72da038751af9ed0408174a60e2de4a1ff17853d"
+      }
+    ],
+    "native_window": {
+      "logical_bytes": 130383,
+      "start": {
+        "active_process_limit": 1,
+        "cpu": 0.0625,
+        "memory_limit": 1073741824,
+        "peak_commit": 10342400,
+        "read": 870856,
+        "wall": 158549.0102195,
+        "write": 0
+      },
+      "end": {
+        "active_process_limit": 1,
+        "cpu": 0.0625,
+        "memory_limit": 1073741824,
+        "peak_commit": 11722752,
+        "read": 1001239,
+        "wall": 158549.0128334,
+        "write": 0
+      }
+    }
+  },
+  "scope": "Symbolic Development only; three designated prior compact records; all predecessor numeric evidence PROVISIONAL",
+  "science": {
+    "workers": 0,
+    "releases": 0,
+    "reruns": 0,
+    "new_candidate_evaluations": 0,
+    "raw_archive_traversals": 0
+  },
+  "reviewed_sha256": {
+    "ISSUED_INPUT.txt": "c8b0ba12c55d93fa2b400c130c9cb2aa11c0c5dd1c019fde47a302201f2a2ffd",
+    "PROOFS.md": "a6221281f07768a0408d1bd1b5680bde147a4887439e09d98917e4186c6af430",
+    "SYNTHESIS.md": "af8306e6faac8ef0a6c469ee8bb0f1395032f75147bc7e0c0687c712df82b4cd",
+    "SUPPLY.md": "aa7973176c0dc6f96e2c43378a4a059f08b5edea8339891eddc8202ef7f7b096",
+    "PRIMARY_SOURCES.json": "78d1cb6ceb64f127bdf232c970297d9412bf24dbdd370818661737bcf25a073b",
+    "INTAKE.md": "663d953c91da0e4ae9552e32827fa15a9891497910e2731c14995e8d6bc2b2b6",
+    "DECISION.md": "6502f468dd0bb04a40add6bd0cd54c0121aeff060bba7af76f3f90061136ea1e",
+    "MATH_REVIEW.md": "dcc9524a6e5df6c0858d1e9f63bee4d421284108370132122ca1b65421acaa85",
+    "ACCOUNT.md": "6f3be81a8ef2a10b99a6be4b51d9e6ca13ae595848219eb3f2acdd0ffc89b77d",
+    "CLOSEOUT.md": "37fdf15ba374de15cf8dcfcd9c883650c45c12a514735b775427868acf062379",
+    "handoffs/CODEX-20261205-d378-nonuniform-finite-defect-transport.md": "9bc1525e92f963325c7e41a7d340e9705f3dac73bb70d9fb7dc79425ac6bd3dd"
+  },
+  "remaining": "A4 open on the exact original D358 residual; first related investigation after full D375–D377 S04; STOP for independent Director C01/S04; no successor",
+  "artifact_count": 17,
+  "total_bytes": 82814,
+  "artifacts": [
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/ACCOUNT.md",
+      "bytes": 2242,
+      "sha256": "6f3be81a8ef2a10b99a6be4b51d9e6ca13ae595848219eb3f2acdd0ffc89b77d",
+      "git_blob": "29584aa1fad5771f6d9ee13d0f0b473dab1b0eed"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/CLOSEOUT.md",
+      "bytes": 2133,
+      "sha256": "37fdf15ba374de15cf8dcfcd9c883650c45c12a514735b775427868acf062379",
+      "git_blob": "869009153bb0e150f2e163b8aa4b1e852dfc7a21"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/CUSTODY_REVIEW.md",
+      "bytes": 2391,
+      "sha256": "340491377a8875d174580cd44c96750f561feb089fcf0c381ea7c9a7d450a8c0",
+      "git_blob": "ed85b7cb15ff8648d71fd1f41b6e7ee9f19741b4"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/D377_ACCEPTANCE.md",
+      "bytes": 1932,
+      "sha256": "541e5041b6f155380b2c0b3363212fa7477bad00ab362b33a892a83021e372ff",
+      "git_blob": "23a93ce92318af67b29e2b2b1df0c9975e6feebf"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/D377_CUSTODY.json",
+      "bytes": 3760,
+      "sha256": "cf2a7b170f1c41940db26ef014c414051c0d73a7971c652b08a108f5bbadc672",
+      "git_blob": "bb54493056fc4fb077ef06e9ffc9adae957a7399"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/DECISION.md",
+      "bytes": 5440,
+      "sha256": "6502f468dd0bb04a40add6bd0cd54c0121aeff060bba7af76f3f90061136ea1e",
+      "git_blob": "fdd662d17e446f1c43e07aee2c5de2a15eecedc9"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/DOCUMENT_CHECK.json",
+      "bytes": 852,
+      "sha256": "19d0e4ba218e0b434c1df69258fee1079f69f5beb664f81dfbff1eb1cde49a1f",
+      "git_blob": "61b935744613fc148499b630c5d017c2162d1833"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/INTAKE.md",
+      "bytes": 1913,
+      "sha256": "663d953c91da0e4ae9552e32827fa15a9891497910e2731c14995e8d6bc2b2b6",
+      "git_blob": "3d6eb0b8c286dd9ce5e5700a74f34736497cb124"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/ISSUED_INPUT.txt",
+      "bytes": 14501,
+      "sha256": "c8b0ba12c55d93fa2b400c130c9cb2aa11c0c5dd1c019fde47a302201f2a2ffd",
+      "git_blob": "087058aa58d033dba887fe6680e556efc99c12a8"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/MATH_REVIEW.md",
+      "bytes": 2773,
+      "sha256": "dcc9524a6e5df6c0858d1e9f63bee4d421284108370132122ca1b65421acaa85",
+      "git_blob": "0cc6681bb83afd299dd7e217e50e149fc999a797"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/NAVIGATION_CHECK.json",
+      "bytes": 766,
+      "sha256": "7bde69257f807e002abdc066c45b2e400bfdc42e92e85d2b5aa6cea9dc41f18e",
+      "git_blob": "fa652d5ee508fb783e3178f9615d1aaa684528c2"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PRIMARY_SOURCES.json",
+      "bytes": 4032,
+      "sha256": "78d1cb6ceb64f127bdf232c970297d9412bf24dbdd370818661737bcf25a073b",
+      "git_blob": "3f794a8aa96b8e65bd8b1c053d45d07d989ac528"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PROOFS.md",
+      "bytes": 13582,
+      "sha256": "a6221281f07768a0408d1bd1b5680bde147a4887439e09d98917e4186c6af430",
+      "git_blob": "5be75944176075a33806b5f21a092f51d1a687b6"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md",
+      "bytes": 12560,
+      "sha256": "aa7973176c0dc6f96e2c43378a4a059f08b5edea8339891eddc8202ef7f7b096",
+      "git_blob": "f9dbff407acbfa9792a7d7ae1847b4f5c992a871"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPORT_RECEIPTS.json",
+      "bytes": 4116,
+      "sha256": "4cca1ff30f92858b2d4003553549c271f093dcb02e76989d4b28dacdd0f7a702",
+      "git_blob": "9e2e8fcd7859171074fca8600380ee185721ed0d"
+    },
+    {
+      "path": "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SYNTHESIS.md",
+      "bytes": 7485,
+      "sha256": "af8306e6faac8ef0a6c469ee8bb0f1395032f75147bc7e0c0687c712df82b4cd",
+      "git_blob": "618dafdddef5887b26aad6020b241960275013bc"
+    },
+    {
+      "path": "handoffs/CODEX-20261205-d378-nonuniform-finite-defect-transport.md",
+      "bytes": 2336,
+      "sha256": "9bc1525e92f963325c7e41a7d340e9705f3dac73bb70d9fb7dc79425ac6bd3dd",
+      "git_blob": "d07f8f0bb7669d301adf65ab5925773a132f4b9c"
+    }
+  ]
+}

@@ -2103,3 +2103,8 @@ On the independently swept B=C+v₀, any nonempty menu of full reflected same-an
 ## D377 uniform oddness and isolated-entry limitations
 
 Full stride-(a+1) uniform geometry has even coefficient whenever an actual quota fails divisibility by the power-of-two part of a. This does not exclude positive-even ordinary allocation or nonuniform independent geometry. Widened receipt screens and projected feasibility remain necessary at their stated scopes. Preserve both isolated sibling-import support failures and actual corrected standalone paths. Neither caused scientific invalidation or rerun. [Exact proof](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/PROOFS.md) · [Comparison](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md) · [Recovery](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/RECOVERY.md)
+
+
+## D378 spectral-cut boundary and repeated insertion
+
+An empty crossed suffix cannot authorize shifting the designated zero receipt. The proof uses an actual nonempty interior cut/suffix. The B growth theorem applies directly at every width from its fixed seed, while its positive offset at b3 makes the same strict-distance guard fail on the first inserted label after nonzero growth. A different valid endpoint cut gives a sequential two-host supplier at the verified scope. Small first-moment slack alone does not establish literal distance feasibility or oddness. [Exact guard and count](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PROOFS.md) · [Limits](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md)

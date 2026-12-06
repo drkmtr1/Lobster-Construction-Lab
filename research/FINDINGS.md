@@ -8455,3 +8455,56 @@ D377 proves the exact paired/self residue polynomial, characteristic-two quota r
   "supersedes": []
 }
 ```
+
+
+## D378 nonuniform spectral-cut transport and finite defects
+
+D378 proves guarded interior and mirrored exact spectral-cut transport, a shared-quota finite binomial expansion with eventual parity period, and a sharper ordinary positivity representative. Fully independent given-original supply applies to the stated two-variable B template. Exact C moment/spectral elimination and arbitrary-hole slack localization identify a further selection interface. These are separately reviewed symbolic claims pending Director C01/S04. Earlier computations remain PROVISIONAL. [Proofs](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PROOFS.md) · [Synthesis](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SYNTHESIS.md) · [Supply](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md) · [Closeout](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D378-NONUNIFORM-FINITE-DEFECT-TRANSPORT",
+  "title": "Nonuniform spectral-cut transport and finite-defect magnitude reduction",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D378"
+  ],
+  "aliases": [
+    "interior spectral-cut expansion",
+    "finite-defect parity period",
+    "bounded balanced load",
+    "sparse moment slack",
+    "independent two-host growth"
+  ],
+  "mechanism": "Split exact resource bands with shared physical quotas, count bounded displaced slots by normalized colored cycles, and use sparse moment slack on fixed-sign supplies.",
+  "input": "A given actual original and independently normalized named endpoint-debit frame, actual crossed spectral suffix, and guarded receiver and quotas.",
+  "topology": "General framed interior/mirror expansion, independently recognized two-variable B template, and exact moment localization on retained holes.",
+  "domain": "Separately reviewed symbolic Development pending Director C01/S04; no new computation.",
+  "ports": "Actual named receiver, crossed core incidences, designated zero receipt, fixed physical host coordinates and sparse moment signs.",
+  "resources": "Full label/difference inventories, actual quota exponents, finite non-U receipts and polynomial placement counts.",
+  "output": "Count-preserving special growth, binomial finite reduction and parity period, with a sharper ordinary bound.",
+  "exclusion": "General given-original geometry and full odd supply across R₀ remain open; predecessor numerical classifications stay PROVISIONAL.",
+  "dependencies": [
+    "K-D377-MODULAR-QUOTA-SELECTION",
+    "K-D376-QUOTA-TRANSFER-CUT-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PROOFS.md",
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SYNTHESIS.md",
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D378 nonuniform spectral-cut transport and finite defects",
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/MATH_REVIEW.md",
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/DECISION.md",
+    "evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/CUSTODY_REVIEW.md"
+  ],
+  "supersedes": []
+}
+```

@@ -1,0 +1,146 @@
+{
+  "acceptance_edit": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 17317888,
+      "read": 1766369,
+      "wall": 158444.9289487,
+      "write": 870346
+    },
+    "logical_input": 890124,
+    "scope": "manifest-only rehash and scoped acceptance edits; no archive raw reads",
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10440704,
+      "read": 876245,
+      "wall": 158444.9182623,
+      "write": 0
+    }
+  },
+  "acceptance_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 11.6875,
+      "memory_limit": 1073741824,
+      "peak_commit": 36904960,
+      "read": 19714119,
+      "wall": 158461.1061694,
+      "write": 2233987
+    },
+    "logical_input": 18517591,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 766206,
+        "sha256": "f346cadbade293d813088251ecad516d2d35e30ff36b1122a7b086fbfb0c4375"
+      },
+      "research/INDEX.json": {
+        "bytes": 1467781,
+        "sha256": "61c602887ab95adce0e2fe990b44746053b61b3bad274c0fe2a572a97f6e260c"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 12324864,
+      "read": 1196528,
+      "wall": 158449.3291752,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "acceptance_git_parent": {
+    "end": {
+      "cpu": 0.140625,
+      "read": 914134,
+      "wall": 158493.6669093,
+      "write": 315
+    },
+    "scope": "Git orchestration parent; excludes transport and Git children",
+    "start": {
+      "cpu": 0.03125,
+      "read": 607496,
+      "wall": 158488.4815486,
+      "write": 0
+    }
+  },
+  "compact_three_only": {
+    "source": "evidence/validation/D377_MODULAR_QUOTA_SELECTION/SELECTED_SYNTHESIS.json",
+    "bytes": 130383,
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10342400,
+      "read": 870856,
+      "wall": 158549.0102195,
+      "write": 0
+    },
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 11722752,
+      "read": 1001239,
+      "wall": 158549.0128334,
+      "write": 0
+    }
+  },
+  "main_inde_math": {
+    "logical_native_bytes": 31905,
+    "writes": 0,
+    "cpu_delta": 0,
+    "wall": 0.0163264,
+    "peak_commit": 10362880
+  },
+  "sharper_inde_math": {
+    "logical_bytes": 13582,
+    "process_reads_including_runtime": 888579,
+    "console_writes": 13635,
+    "cpu": 0.171875,
+    "wall": 0.0986179,
+    "peak_commit": 10403840
+  },
+  "inde_custody": {
+    "logical_native_bytes": 68997,
+    "console_writes": 65252,
+    "cpu_delta": 0,
+    "wall": 0.1493799,
+    "peak_commit": 10428416,
+    "tool_wall": 0.9961374
+  },
+  "terminal_ledgers": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.203125,
+      "memory_limit": 1073741824,
+      "peak_commit": 17076224,
+      "read": 2866191,
+      "wall": 159093.6971069,
+      "write": 2002170
+    },
+    "logical_input": 1994993,
+    "scope": "scoped D378 terminal ledger edits",
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.171875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10063872,
+      "read": 871198,
+      "wall": 159093.6293854,
+      "write": 0
+    }
+  },
+  "terminal_documentary_correction": {
+    "exit": 1,
+    "invocation_wall_seconds": 0.7707209,
+    "observed_failure": "The link matcher treated the literal coefficient operator [X^(r+1)](1+X) in PROOFS.md as an internal document link.",
+    "repair": "Exclude that exact known formula token in this document from the link scan and rerun the same validations. No reviewed proof or evidence bytes changed.",
+    "terminal_native_sample_from_failed_run": "Unavailable because the validator stopped before its sample."
+  },
+  "scope": "Serial documentary processes only. Git parent values do not cover child/hook/network process totals. No archive member traversal, research candidate or coefficient recount."
+}

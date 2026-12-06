@@ -2100,3 +2100,8 @@ A4.2 needs independently selectable admissible target geometry. A4.3 needs a sim
 ## D377 independently compatible nonuniform geometry
 
 A4.2 needs independent admissible geometry on each actual original in the fixed residual. A4.3 needs arbitrary topology and actual quota coverage. Adaptive cuts must retain actual feasibility and provide a joint host-receipt realization with full oddness, or a complete ordinary bypass. The modular formula supplies exact recognition within its guards. Neither finite W/O/G evidence nor a nonuniform parity change establishes universal selection. [Closure worksheet](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/DECISION.md) · [Specific proof duties and falsifiers](../evidence/validation/D377_MODULAR_QUOTA_SELECTION/SYNTHESIS.md)
+
+
+## D378 independent qualifying geometry and shifted quotas
+
+A4.2 still needs an independent compatible source/target geometry selector and A4.3 needs arbitrary topology and host-quota coverage on the original fixed R₀. At a supplied qualifying cut, ordinary positivity reduces to actual old shifted-quota compatibility after the finite threshold. Parity still depends on the full coefficient, not on one balanced load. Away from the cut, exact sparse moment signs and compatible spectral minors remain necessary for the proposed route. Preserve reconstruction and renewal alternatives. [Decision](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/DECISION.md) · [Selection and precise unresolved comparison](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md)
