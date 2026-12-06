@@ -8631,6 +8631,8 @@ D383 independently reviewed the exact additive spectrum at every actual ancestor
 
 ## D384 universal sparse-defect initialization and coordinated relabeling
 
+**Director ACCEPTED** at the [exact symbolic scope](../evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/D384_ACCEPTANCE.md).
+
 Independently reviewed symbolic Development supplies every actual finite lobster with original labels [0,m] and at most b missing differences, sharp for the prescribed seed, and provides exact core-aware one-section repairs, a two-section splice and global nested-reflection choices at their stated guards. D384 is pending independent Director C01/S04. No scientific execution or evidence promotion. [Seed](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SEED.md) · [Repair](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/REPAIR.md) · [Synthesis](../evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/SYNTHESIS.md)
 
 ```lcl-capability
@@ -8639,7 +8641,7 @@ Independently reviewed symbolic Development supplies every actual finite lobster
   "id": "K-D384-SPARSE-DEFECT-RELABELING",
   "title": "Original-alphabet sparse-defect initialization and coordinated relabeling",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D384"
   ],
@@ -8653,7 +8655,7 @@ Independently reviewed symbolic Development supplies every actual finite lobster
   "mechanism": "Assign actual descendant intervals independently, keep exact signed spectral-defect counts, and repair compatible original or option-graph domains.",
   "input": "Given actual finite lobster, actual witnessing core spine and physical quotas; declared guard for specific repair.",
   "topology": "Universal finite actual lobster initialization and exact scoped one-/two-section or reflection-selector repairs.",
-  "domain": "Independently reviewed symbolic Development pending Director C01/S04; no D384 science.",
+  "domain": "Director-accepted at exact symbolic scope; no D384 science.",
   "ports": "Actual physical spine/branch hosts and pendants, original named boundary edges and relative intervals.",
   "resources": "Exact original alphabet [0,m], literal difference multiplicities and actual continuation/reservoir label sets.",
   "output": "Sharp seed bound δ≤b and exact independent scoped corrections, including core-coordinate changes.",
