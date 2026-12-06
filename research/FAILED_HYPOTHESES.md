@@ -2120,3 +2120,7 @@ At the exact stretched B frame, both opposite-receiver amounts odd violate the r
 ## D381 contiguous-run and fixed-menu limitations
 
 D344's fixed adjacent-pairing construction requires one contiguous signed-unit run per pair despite its two arithmetic tracks. D375's long signed-doubling cycles have short arithmetic descriptions. Five retained fixed-frame unrestricted positives lie beyond C2 and P at their evaluated geometries. These latter instances remain PROVISIONAL and do not exclude any ordinary original or any different geometry. [Proofs and controls](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/PROOFS.md) · [Matched selected contrasts](../evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/SYNTHESIS.md)
+
+## D382 independent quota architecture limitations
+
+The ordered prefix-pivot rule fails at every root if any zero-direct host has core degree at least three, and on every nonpath core with uniform positive actual quotas. Separately, for Δ(C)≥6 and quotas qᵤ=c+1−deg_C(u), c≥Δ−1, the root position and prefix residues exclude one consecutive block per physical parent at all roots. These are proved restricted failures; split or nonunit blocks and ordinary existence remain open outside supplied domains. C399 needs a split at p1 for that exact retained map. [Exact limits](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SELECTOR.md#3-terminal-promotion-and-distinct-obstructions) · [Retained scope](../evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/SYNTHESIS.md)

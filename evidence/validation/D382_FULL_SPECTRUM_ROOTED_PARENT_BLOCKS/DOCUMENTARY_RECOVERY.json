@@ -1,0 +1,17 @@
+{
+  "scope": "Terminal administrative support only",
+  "authoritative_reader": "lcl/research_context.py::read_text",
+  "initial_source": "def cap(path): return checked(path).decode('utf-8')\nctx.read_text=kn.read_text=cap\n",
+  "initial_actual_result": {
+    "exit_code": 1,
+    "tool_elapsed_s": 3.6790626,
+    "index_check": "research index stale or inconsistent; regenerate from sources",
+    "catalog_check": "not reached",
+    "native_end_sample": "unavailable after assertion"
+  },
+  "affected_source_after_correction": "def universal(text):\n return text.replace('\\r\\n','\\n').replace('\\r','\\n')\nassert universal(\"one\\r\\ntwo\\rthree\\n\")==\"one\\ntwo\\nthree\\n\"\ndef navigation_text(path): return universal(cap(path))\nctx.read_text=kn.read_text=navigation_text\n",
+  "preserved_hashing": "checked(path) still returns unchanged raw bytes for historical identities and SHA hashes. Only navigation readers receive normalized text.",
+  "enforcement": "Same standalone existing Python, serial Native job, 1 GiB cap, 64 MiB documentary read ceiling",
+  "executed_result_reference": "SUPPORT_VALIDATION.json",
+  "science_charge": 0
+}

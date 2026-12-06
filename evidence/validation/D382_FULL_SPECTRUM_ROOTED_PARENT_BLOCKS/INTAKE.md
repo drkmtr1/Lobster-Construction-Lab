@@ -1,0 +1,11 @@
+# D382 source-bound intake
+
+The Owner-authorized Director packet is [ISSUED_INPUT.txt](ISSUED_INPUT.txt). The exact intake checkpoint `8351b0cf742f35f89e6893030ee1e3ce9d0d2eb2` matched clean local main, origin/main and the direct live GitHub read. The upstream remote was the designated LCL repository. The canonical checkout had one worktree and no competing repository or research writer was found. No later authority displaced the packet. One integrator owns all writes.
+
+The E02 live sources included STATE, AGENTS r9, operative baseline r11, Director v43, selection r11 with the symbolic bypass clarification, execution r9, context r8, packet template r11, Operations, continuity, knowledge procedures, roadmap, affected ledgers, the original D358 closure map and D381 primary proof, release, audit, manifest, compact evidence and handoff. [Anchored source identities](SOURCE_BINDINGS.json)
+
+Independently matched the D381 manifest against the Git tree for all 49 blob identities and sizes, totaling 4,376,625 bytes, and matched its seven release bindings. The Director's direct review checked 11 compact named witnesses and the retained-only independent audit checked all 13. Scientific and documentary scopes are separate. All six D381 jobs are complete, the pre-release correction and unused closed reserves remain historical, and all D381 Discovery results are PROVISIONAL. No raw archive was opened. [Preserved custody](D381_CUSTODY.json)
+
+Verified annotated baseline object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea1603602491bf3c1c5b81ed4c23aaa2210e70`, original-target checker blob `d008f35f0843e1a5c770db3e7f42ed7d987360d7`, MDL main `858a8c1fcfda87ba40bb1adee498a6131504a803`, and Bounded Search main `e48b94eec4091b4fe189e325cab2eda464409943`. Main was advanced only by the separate D381 Director acceptance at `d6d117aae64c5823460a328e465d305f3e06a079` before D382 Development. A second connector read verified the acceptance files, parent and live STATE. [Acceptance](D381_ACCEPTANCE.md) · [Readback](D381_READBACK.json)
+
+D382 is symbolic Development and retained synthesis only. Science, solvers, enumeration, new evaluations, reruns and archive replay have zero authority. A4 remains on the fixed D358 residual, with D382 the second related task since full D378–D380 S04. [Single closure worksheet](DECISION.md)
