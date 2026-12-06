@@ -8459,6 +8459,8 @@ D377 proves the exact paired/self residue polynomial, characteristic-two quota r
 
 ## D378 nonuniform spectral-cut transport and finite defects
 
+**Director ACCEPTED** at the exact symbolic scope stated in the [separate D378 disposition](../evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/D378_ACCEPTANCE.md). Historical PROVISIONAL evidence retains its classification.
+
 D378 proves guarded interior and mirrored exact spectral-cut transport, a shared-quota finite binomial expansion with eventual parity period, and a sharper ordinary positivity representative. Fully independent given-original supply applies to the stated two-variable B template. Exact C moment/spectral elimination and arbitrary-hole slack localization identify a further selection interface. These are separately reviewed symbolic claims pending Director C01/S04. Earlier computations remain PROVISIONAL. [Proofs](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/PROOFS.md) · [Synthesis](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SYNTHESIS.md) · [Supply](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/SUPPLY.md) · [Closeout](../evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/CLOSEOUT.md)
 
 ```lcl-capability
