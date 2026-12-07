@@ -230,4 +230,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Develop D409 symbolically and admit the sole conditional comparison if its prerequisites pass.** [Authority](evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D409_ISSUED_PACKET.txt) · [Worksheet](evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md)
+**Execute the admitted D409 matched comparison after verified live release, then audit and review the synthesis.** [Authority](evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D409_ISSUED_PACKET.txt) · [Worksheet](evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md)

@@ -1,0 +1,5 @@
+# D409 independent mathematical-scope review — PASS
+
+`d409_math` independently challenged all 20,373 bytes of [PROOFS.md](PROOFS.md), SHA-256 `2d22acd8985815df9bb76eafe871051bab3da4bf98392d759c888f76e7a9fbe4`. The review verified physical ownership and exact nested compression, sorted transport and defect bounds, the P6 fixed-slot separation, both common-host extremes and all mixed-host interior cases including second-farthest potential payments. It checked the rooted α graft's genuine retained zero-port, activation indices, inverse-doubling cycle rule with its exact fixed-layout necessity, unequal quota example, renewable port and actual witnessing path. The proof excludes the issued D343 family at the specified architecture while leaving its independent ordinary supplier and the broader A7 search intact.
+
+The reviewer used a native one-process 1 GiB Job for the exact final read, measuring 20,373 native read bytes, zero writes, no observed CPU tick, 0.0004084 s in-process wall and 9,900,032 B peak. Initial independent mathematical challenges and direct proof review were separate. No candidate search.
