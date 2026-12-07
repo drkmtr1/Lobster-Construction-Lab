@@ -10032,3 +10032,53 @@ Reviewed symbolic Development supplies exact phase-gap and capacity recovery, in
   "supersedes": []
 }
 ```
+
+## D412 genuine-base reconstruction and interior coefficients
+
+Reviewed symbolic Development supplies actual anchored matched bases, arbitrary simultaneous rank gaps, exact exterior-tail factorization and a scoped independent central interior construction. The comparison completed 46 fixed-order jobs, yielding 23 positive orders across seven exact roles, 251 positive geometries, 281 host-pool terms, and checked old-weight inversion, even-positive and independently defective-supply mechanisms. Discovery remains PROVISIONAL and exact symbolic scope awaits Director review. [Proofs](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md) · [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D412-GENUINE-BASE-INTERIOR-GAPS",
+  "investigations": [
+    "D412"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Anchored genuine bases, exact exterior factor and interior quota coefficients",
+  "aliases": [
+    "ordered genuine-base extension",
+    "exterior-tail factor",
+    "interior gap nonvanishing",
+    "positive even host-pool coefficient"
+  ],
+  "mechanism": "Independently select an actual perfect-matched base order and count ordered host-pool reconstruction through exact gap inventories, tail peeling and joint difference consumption.",
+  "input": "Actual nonleaf-saturating matching, actual unmatched leaf hosts, and independently supplied complete order of the retained named base.",
+  "topology": "Genuine matched caterpillar contree, actual terminal matched pair or general physical pendant quotas.",
+  "domain": "Exact fixed-order count factor on any actual admitted base. Independent central interior supply on path contrees with the stated terminal-pair quota scope.",
+  "ports": "Actual adjacent base extrema, oriented genuine zero/mate anchor, and actual restored leaf hosts.",
+  "resources": "Gap vector, literal retained payments, residual rank and weight inventories, physical host quotas.",
+  "output": "Exact scoped compatible host-pool coefficient and verified named representatives on a positive geometry.",
+  "exclusion": "Universal joint coefficient positivity on fixed D358 R₀ remains open. Finite Discovery is PROVISIONAL.",
+  "dependencies": [
+    "K-D411-ORIGINAL-SIZED-GAP-SELECTION",
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md",
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D412 genuine-base reconstruction and interior coefficients",
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/MATH_REVIEW.md",
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md",
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/ADMISSION.md"
+  ],
+  "supersedes": []
+}
+```

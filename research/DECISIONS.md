@@ -2531,3 +2531,7 @@ Keep A7 through MT-07 and necessary MT-03/04, A4 OPEN and MT-15 separate. The si
 ## D411 acceptance and D412 conditional authority
 
 The Director accepts D411 exactly, records the corrected 12,069,634,452 transitions and retains A7 on fixed original R₀. D412 alone is issued with genuine-base ordered restoration and one gated comparison. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md) · [Accounting](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCOUNTING_ADDENDUM.md) · [Worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md)
+
+## D412 terminal comparison and STOP
+
+The separate Director acceptance and D411 summary correction precede the exact D412 release. Use 46 distinct named order representatives from independent strong and defective source recipes. Record inline exact host-pool counts, cap and no-replay scope, even-positive geometries, and the restricted F15 nonfinding. I and unused R1–R3 close. Preserve fixed original R₀, A4 OPEN, MT-15 separate and the existing authority boundary. [Worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)

@@ -2268,3 +2268,7 @@ For the actual P5 compact small-bank schedule, weight one forces an empty requir
 ## D411 Director disposition of restrictions
 
 Preserve compact prescribed-weight and joint geometry obstructions, finite outside-C contrasts, the complete restricted nonfinding and six INCOMPLETE jobs. All Discovery remains PROVISIONAL. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md)
+
+## D412 exterior and finite fixed-order restrictions
+
+Both exterior gaps are impossible in an exact ordered extension. Peeling its one allowable tail shows nonadjacent base extremes obstruct every extension of that exact order. The registered F15 matching role completed eight zero orders, confined to its independent strong and defective schedule menu. Preserve the matched D411 target-derived nonstrong compression and its separate provenance. Even characteristic-two coefficients do not imply a zero host-pool count. [Proofs](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md) · [Results](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/RESULTS.json)

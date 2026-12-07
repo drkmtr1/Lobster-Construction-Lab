@@ -1,0 +1,9 @@
+# D412 Director terminal handoff
+
+December 7, 2026, Pacific/Honolulu.
+
+**STOP for independent Director C01/S04.** Separate D411 acceptance and the independently verified summary-only transition correction were published at `a898b303a10d84a716c05fd2a44db3f8bbae0ea8`, before the admitted D412 release `f956e502f3a09e02f3abbb7f683c3c5aff0ef129`. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md) · [Accounting addendum](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCOUNTING_ADDENDUM.md) · [Manifest](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/MANIFEST.json)
+
+D412 independently supplies anchored genuine bases and a scoped interior path-contree construction. Exact tail peeling reduces the ordered host-pool series to interior coefficients. In one finite comparison all 46 jobs completed. The audit retained 52 named certificates, 23 positive orders, 251 positive geometries and 281 host-pool terms, including even-positive geometry receipts and independently sourced defective positives. F15 remains a restricted nonfinding, CPS880 UNVISITED and F14 a separate h=0 control. All Discovery stays PROVISIONAL. I and R1–R3 are closed. [Proofs](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md) · [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Audit](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/AUDIT.md)
+
+A7 requires independent positive joint extension or ordinary bypass for every original in fixed D358 R₀. A4 is OPEN, MT-15 separate, policy unchanged and all private CPS literals remain local. [Decision](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md) · [Custody](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CUSTODY_I.json) · [Navigation](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/TERMINAL_NAVIGATION.json)

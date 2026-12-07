@@ -2265,3 +2265,7 @@ For each actual permitted matching the independently constructed smaller-bank ge
 ## D412 independently compatible genuine-base order
 
 Select an independent actual source order whose simultaneous ordered restoration supplies a positive physical host-pool coefficient, or establish an exact ordinary bypass on fixed original R₀. D411 partial geometry leaves that supply open. [Worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md)
+
+## D412 interior nonvanishing on the original fixed residual
+
+Matched actual base and zero/mate supply no longer require target labels. The scoped central gap coefficient supplies its specified actual path-contree pair quota patterns. A7 still needs an independently selectable positive interior coefficient allowing legitimate exterior factors, or an exact ordinary bypass, across arbitrary cores and distributed actual hosts throughout original D358 R₀. [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md)
