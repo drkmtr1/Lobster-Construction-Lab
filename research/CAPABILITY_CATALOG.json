@@ -12969,6 +12969,58 @@
       "title": "Independent sparse-defect rank reconstruction",
       "topology": "One actual leaf, two actual leaves, or terminal arm. D384 supplies named lobster starts."
     },
+    "K-D398-SHARED-CUT-SELECTION": {
+      "aliases": [
+        "cut packing",
+        "adaptive bank obstruction",
+        "shared cut relay"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D397-SPARSE-DEFECT-RECONSTRUCTION"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D398 shared-cut structural selection",
+        "evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md",
+        "evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:9327",
+        "evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md",
+        "evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md"
+      ],
+      "domain": "Independently reviewed arbitrary finite-k conservation and scoped relays and exclusions. Await Director C01/S04. Bounded Discovery remains PROVISIONAL.",
+      "exclusion": "General compatible selection through arbitrary spine and quotas, numerical exhaustion, accepted ordinary coverage expansion, and R₀ membership remain open.",
+      "id": "K-D398-SHARED-CUT-SELECTION",
+      "input": "Actual named retained tree, directed witnessing spine, independent labels or actual quotas in a reviewed relay domain.",
+      "investigations": [
+        "D398"
+      ],
+      "kind": "formulation",
+      "mechanism": "Pack disjoint equal-weight separation supports and construct local high receipts around a contiguous child reservoir.",
+      "navigation": [
+        "evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md",
+        "evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md",
+        "evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md"
+      ],
+      "origin": "research/FINDINGS.md:9331",
+      "output": "Exact bank-preserving cut obstructions and independently selectable buffered/modular relay families, with exact conditional named cut compatibility.",
+      "ports": "Physical attachment endpoints, actual branch centers and pendant banks, inherited child block.",
+      "primary": [
+        "evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md"
+      ],
+      "resources": "Complete ranks, weight prefixes, signed cut increments and joint high-weight inventory.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Disjoint separation shells and independent shared-cut relays",
+      "topology": "Contiguous nested lobster section blocks with endpoint child roots; named actual connected deletions."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -16107,9 +16159,29 @@
       "sha256_lf": "25836f2f38b2051e438e5165d3c635aae20ecc5ef936e951af1673caee462509",
       "utf8_lf_bytes": 6355
     },
+    "evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md": {
+      "sha256_lf": "f8b20f477d46979d8d50e5e2e53e46b42c6b5c486994fbde0decae89eac74ac0",
+      "utf8_lf_bytes": 1901
+    },
     "evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md": {
       "sha256_lf": "36c3ec6564e3980e6cc063ff9386103486575681d317e6eb27abb305f21dccc3",
       "utf8_lf_bytes": 2358
+    },
+    "evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md": {
+      "sha256_lf": "e07cd9a6a674334e1ad0ed414e8a6f69ab30f090fd9d396469d4f30bceb250dd",
+      "utf8_lf_bytes": 4477
+    },
+    "evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md": {
+      "sha256_lf": "ee7a4c8640be79e5a4d88a6019e7289e5f1927e34f6078c5b4903d7265fcb620",
+      "utf8_lf_bytes": 7207
+    },
+    "evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md": {
+      "sha256_lf": "ee02a70c8371b0ad20e292842dec388dc2c1fa28c4ed6ef42e525972871ff53a",
+      "utf8_lf_bytes": 11255
+    },
+    "evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md": {
+      "sha256_lf": "e3a6414e9b103b8a63c4cdf18aa5e8fb69adca29f009813427ff2fd014ed39f8",
+      "utf8_lf_bytes": 5731
     },
     "evidence/validation/LCL_V5_INTEGRATION/D395_ACCEPTANCE.md": {
       "sha256_lf": "d11b04af3bff61ba79e3b739eea76f014cfb6820f4c23a03cb6165172b949fa6",
@@ -16884,16 +16956,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "e2d7e69edf5646bdc63f7ef064cd21815a49a59acdb7cf0fe472656954b9db1b",
-      "utf8_lf_bytes": 483028
+      "sha256_lf": "3c0f3f2d11d89551d4afafe5e1f73106436e86588cc00c72431040aac3d5d975",
+      "utf8_lf_bytes": 483420
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "a68b42b3d6371e392c4fa2b9c06e8cb6ed2da877ee031299645662c4f7a12ac6",
-      "utf8_lf_bytes": 275184
+      "sha256_lf": "14b853e594069c57c04e56760512f2ffd242dd828ea0da1f1abe5ceda9128592",
+      "utf8_lf_bytes": 275717
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "cc9da6ea8234ba60f4d2a8cde462a56a51df3c60deacdda9b57fa92b6c57c491",
-      "utf8_lf_bytes": 829275
+      "sha256_lf": "ea744173cc6d85d3cec2ca5d176932807dcd9ce06c2f745619060913431cf6ba",
+      "utf8_lf_bytes": 831718
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -16964,8 +17036,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "078481178499194e8e4b65545a29c74216e7c5d7776871bfcb893b98ce4a5c65",
-      "utf8_lf_bytes": 306174
+      "sha256_lf": "d87b4ae4aaa41d1418b052f491d2400cfb533e56aba37b3dd372765fcf12ee64",
+      "utf8_lf_bytes": 306695
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

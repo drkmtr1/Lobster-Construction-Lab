@@ -2415,3 +2415,7 @@ D397 completes the independently reviewed symbolic and admitted bounded discrimi
 ## D397 Director acceptance and D398 authority
 
 Accept exact D397 symbolic scope and retain PROVISIONAL evidence at its original limits. RETAIN A7 on fixed D358 R₀. D398 is the sole newly forwarded conditional packet. [Disposition](../evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md)
+
+## D398 terminal disposition
+
+D398 completed reviewed symbolic Development and the sole bounded comparison. Pending independent Director C01/S04, A7 remains primary and OPEN on fixed original D358 R₀. Discovery remains PROVISIONAL. [Single worksheet](../evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md)

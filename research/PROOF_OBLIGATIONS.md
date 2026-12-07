@@ -2181,3 +2181,7 @@ Select, independently for each original in the fixed D358 R₀, some actual dele
 ## A7 compatible sparse-defect start and restoration after D397
 
 Independently realize exact original-preserving selection throughout fixed D358 R₀ or supply an ordinary bypass. An available D384 seed and admissible profile alone leave physical edge crossing and host compatibility open. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)
+
+## A7 compatible shared-cut geometry after D398
+
+Select an independently available compatible original-bound source and actual deletion/reconstruction throughout fixed D358 R₀, or an exact ordinary bypass. Holding D384 banks can impose unbounded cut demand. The buffered and modular relays leave actual heterogeneous quotas and arbitrary spine structure unresolved. [Review](../evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md) · [Synthesis](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)

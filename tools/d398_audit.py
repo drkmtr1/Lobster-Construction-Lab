@@ -81,6 +81,14 @@ def check_deletion(original, log):
     return graph_identity(q)
 
 
+def deletion_kind(log):
+    k = len(log["removed"])
+    arms = sum(set(log["removed"]).issuperset(edge) for edge in log["restored_edges"])
+    actual = {(1, 0): "single", (2, 0): "two-leaf", (2, 1): "terminal-arm"}[k, arms]
+    need(log.get("kind", actual) == actual, "Recorded deletion kind disagrees with its named incidence")
+    return actual
+
+
 def decompose(q, path):
     adj = adjacency(q)
     spine = set(path)
@@ -366,6 +374,7 @@ def check_final_summary(row, q, parts, labels):
     suffix = set()
     last = None
     witnesses = []
+    independent_support = set()
     for part, record in zip(parts, reversed(row["sections"]), strict=True):
         expected_edges = {tuple(edge) for edge in part["local_edges"]}
         need(len(record["edges"]) == len(expected_edges) and
@@ -386,6 +395,11 @@ def check_final_summary(row, q, parts, labels):
         need(record["shell_pairs"] == shell_pairs, "Incorrect reported local repeated pairs")
         same, different = local_separation(labels, part, last)
         need(bool(shell_pairs) == bool(same), "Independent bound disagrees on a section")
+        if same:
+            support = set(same[0]["separation_cuts"])
+            need(support and support.isdisjoint(independent_support),
+                 "Reported section lower bound has intersecting separation supports")
+            independent_support.update(support)
         suffix.update(v for edge in expected_edges for v in edge)
         suffix.add(part["root"])
         values = {labels[v] for v in suffix}
@@ -403,6 +417,7 @@ def audit_sources(job, jobdir, source_receipt, old_recipe, source_seal):
     metrics = Counter()
     finals = []
     final_geometry = {}
+    directions = []
     sealed = None
     reached_terminal = False
     try:
@@ -412,7 +427,11 @@ def audit_sources(job, jobdir, source_receipt, old_recipe, source_seal):
             for reverse in (False, True):
                 path = q["spine"][::-1] if reverse else q["spine"]
                 for arm in ("D", "S"):
+                    before = trace.counts["source"]
                     parts, beam = exact_frontier(trace, q, log, path, reverse, arm, metrics)
+                    directions.append({"log": log["ordinal"], "reverse": reverse, "arm": arm,
+                                       "levels": len(parts), "source_proposals": trace.counts["source"] - before,
+                                       "retained_final_maps": len(beam)})
                     for lane, kept in enumerate(beam):
                         ctx = {"source": len(finals), "log": log["ordinal"], "reverse": reverse, "arm": arm,
                                "lane": lane}
@@ -452,7 +471,7 @@ def audit_sources(job, jobdir, source_receipt, old_recipe, source_seal):
         need(source_receipt["status"] != "COMPLETE", "Native source completion has no full raw trace")
     need(trace.bytes == source_receipt["usage"]["raw"], "Source raw native length differs")
     return ({"status": source_receipt["status"], "trace": trace.report(), "metrics": dict(metrics),
-             "seal": reached_terminal}, sealed, finals, final_geometry)
+             "completed_directional_beams": directions, "seal": reached_terminal}, sealed, finals, final_geometry)
 
 
 def profile_limits(original_order, q, labels, k):
@@ -541,6 +560,7 @@ def audit_lifts(job, jobdir, lift_receipt, catalog, finals, geometry, historical
     examples = {}
     selected_adverse = {}
     shared_uses = Counter()
+    sole_shared_uses = Counter()
     new_logs = set()
     gains = Counter()
     prior = {} if historical is None else historical["by_log"]
@@ -594,11 +614,13 @@ def audit_lifts(job, jobdir, lift_receipt, catalog, finals, geometry, historical
                         need(slot["B"] <= k, "Positive contradicts local disjoint-separation certificate")
                         motion = separation_motion(geometry[index], literal["cuts"], slot["labels"])
                         audit_positive += 1
-                        name = f"{arm}:B{slot['B']}:delta{slot['delta']}:{log['kind']}"
+                        name = f"{arm}:B{slot['B']}:delta{slot['delta']}:{deletion_kind(log)}"
                         hits[name] += 1
                         arm_cases[arm].add(match_context(slot, literal))
                         if motion["shared"]:
                             shared_uses[arm] += 1
+                        if motion["shared_sole_for_each"]:
+                            sole_shared_uses[arm] += 1
                         new = hist is not None and hist.get("checked_hits", 0) == 0
                         if new:
                             new_logs.add(slot["log"])
@@ -637,6 +659,30 @@ def audit_lifts(job, jobdir, lift_receipt, catalog, finals, geometry, historical
     good_d = {v for v in arm_cases["D"] if v[:3] in matched}
     good_s = {v for v in arm_cases["S"] if v[:3] in matched}
     need(good_d == good_s, "Matched identical source contexts have differing successful cut assignments")
+    matched_comparison = {
+        "D_final_unique_contexts": len(available["D"]), "S_final_unique_contexts": len(available["S"]),
+        "D_only_final_contexts": len(available["D"] - available["S"]),
+        "S_only_final_contexts": len(available["S"] - available["D"]),
+        "matched_final_contexts": len(available["D"] & available["S"]),
+        "matched_completed_contexts": len(matched), "matched_positive_tuples": len(both),
+        "D_only_positive_tuples": len(arm_cases["D"] - arm_cases["S"]),
+        "S_only_positive_tuples": len(arm_cases["S"] - arm_cases["D"]),
+        "union_positive_tuples_including_baseline": len(set.union(*arm_cases.values())),
+    }
+    matches_by_direction = []
+    for log in logs:
+        for reverse in (False, True):
+            prefix = log, reverse
+            d_final = {v for v in available["D"] if v[:2] == prefix}
+            s_final = {v for v in available["S"] if v[:2] == prefix}
+            d_hits = {v for v in arm_cases["D"] if v[:2] == prefix}
+            s_hits = {v for v in arm_cases["S"] if v[:2] == prefix}
+            matches_by_direction.append({
+                "log": log, "reverse": reverse, "D_only_final_contexts": len(d_final-s_final),
+                "S_only_final_contexts": len(s_final-d_final), "matched_final_contexts": len(d_final&s_final),
+                "D_only_positive_tuples": len(d_hits-s_hits), "S_only_positive_tuples": len(s_hits-d_hits),
+                "matched_positive_tuples": len(d_hits&s_hits),
+            })
     return {
         "status": lift_receipt["status"], "terminal": terminal, "trace": trace.report(),
         "outcome_counts": dict(counts), "checked_named_positives": audit_positive,
@@ -644,16 +690,8 @@ def audit_lifts(job, jobdir, lift_receipt, catalog, finals, geometry, historical
         "source_progress": progress, "positive_details": dict(hits), "examples": examples,
         "first_adverse_examples": selected_adverse, "newly_successful_prior_adverse_logs": sorted(new_logs),
         "new_context_witness_occurrences_by_arm": dict(gains), "verified_shared_cut_uses": dict(shared_uses),
-        "matched_comparison": {
-            "D_final_unique_contexts": len(available["D"]), "S_final_unique_contexts": len(available["S"]),
-            "D_only_final_contexts": len(available["D"] - available["S"]),
-            "S_only_final_contexts": len(available["S"] - available["D"]),
-            "matched_final_contexts": len(available["D"] & available["S"]),
-            "matched_completed_contexts": len(matched), "matched_positive_tuples": len(both),
-            "D_only_positive_tuples": len(arm_cases["D"] - arm_cases["S"]),
-            "S_only_positive_tuples": len(arm_cases["S"] - arm_cases["D"]),
-            "union_positive_tuples_including_baseline": len(set.union(*arm_cases.values())),
-        },
+        "verified_shared_sole_cut_uses": dict(sole_shared_uses),
+        "matched_comparison": matched_comparison, "matches_by_log_and_direction": matches_by_direction,
     }
 
 

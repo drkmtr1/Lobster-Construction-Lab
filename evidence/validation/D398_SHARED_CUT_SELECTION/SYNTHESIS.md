@@ -1,0 +1,28 @@
+# D398 synthesis
+
+All six originals completed. The two beams generated 656 final source slots including 16 N4 fixed-bank slots. Every final source was defective. The independent retained audit verified 137 named positive occurrences, 136 distinct source-and-insertion tuples, every final source lineage, 9,770 source score samples/retained choices and 2,283 selected adverse lifts. The comparison and its scoped nonfindings remain **PROVISIONAL**. [Exact audit](AUDIT.json)
+
+| Original | D positives | S positives | Matched completed D/S source contexts | Same-log D397 comparison |
+|---|---:|---:|---:|---|
+| 00012 | 134 | 0 | 0 | 58 prior positives across the same logs |
+| 00014 | 1 | 0 | 50 | One terminal-arm repair at prior adverse log 2 |
+| 00020 | 0 | 0 | 11 | Prior menu also reported no repair |
+| 00022 | 1 | 1 | 56 | One exact previously retained tuple, reproduced in both arms |
+| N4 | 0 | 0 | 0 | New control; eligible two-hole D384 baseline also reported no positive |
+| N5 | 0 | 0 | 0 | New control; D384 is symbolically excluded |
+
+The 117 matched source contexts use identical literal maps, same log and direction, with the same complete cut menus. One matched positive tuple is counted twice as an occurrence. All remaining comparisons involve different source maps. Equal slot counts do not make D and S interchangeable. D397 historical counts compare different menus on the same deletion logs and were not replayed.
+
+## What the layouts changed
+
+- **A new terminal-arm repair on 00014.** D source slot 42 (log 2, reversed) places the child root at the far endpoint at actual s:5. The old weight 10 is repeated on s:5–s:6 and b:5:0–l:5:0:0, with rank intervals (2,12] and (3,13]. Their separation support is {3,13}. Actual cuts [3,11] split the inherited receipts into 12 and 11. The holes [3,12] assigned to actual s:0 and s:1 restore edge weights 9 and 5. Another retained edge moves 7→8. The original has its exact [1,19] spectrum. This branch uses a shell cut and a different cut affecting the distributed inventory. It does not witness two different local sections needing and sharing the same cut. [Audit's named witness](AUDIT.json)
+- **Lowering B can worsen usable weight capacity.** At 00012 all D positives used B=1 and δ=1, with eight singles and 126 two-leaf occurrences. Every S final word had B=0 and δ=3 or 4. All 12,800 S positions were rejected by numeric profile screens on that exposure. At 00020 all S final words also had B=0, and all 40,448 associated positions were profile-screened. On N4 and N5 every S final word reached B=0, with δ=7 and δ=10 respectively. Both controls had completed restricted nonfindings. B bounds a particular class of forced separations, while other repeated weights and packed low receipts can still prohibit repairs. The matched scopes do not establish either score's general superiority.
+- **Cross-section chain without a positive shared-local-pair witness.** On 00022 both scores retained the original D397 literal map for log 4. Cuts [10,22] restore the same actual names and weights 8 and 17. The inherited core chain (5,6,5) becomes (5,7,6). The audit found no positive in which one cut separated equal-weight local pairs at multiple sections. The repaired repeat is across sections, which B does not count.
+
+There is a structural reason B can vanish while the global spectrum remains difficult. In a B-W-L section with s centers, put W at its near endpoint s+1. If the child has p≥s proper descendants, local pivots spend [1,s], the child connector spends s+1, and actual pendant weights start at least at p+2. Assign earlier consecutive pendant blocks to descending pivot ranks; their weight intervals are disjoint since each new label increases by one while the pivot drops at a block boundary. Trailing directs spend higher weights. Thus the locals are distinct and the section contributes zero to B. The child may still spend some of those same low weights. In N4/N5 the longest core path ends in private centers with at least two actual surviving pendants and every internal hub has at most two branches, so this local zero-B choice is available at every branching section. This explains why the observed score reduction can leave substantial numerical conflicts.
+
+## Structural selection to pursue
+
+A low B, enough independent shift capacity and mutually compatible physical cut demands are separate requirements. A joint selector would check the old-weight capacity/prefix envelope while deciding whether actual equal pairs admit signed separation on common cuts. A pure deepest-only relay through multiple branches is impossible inside the registered consecutive-order grammar. The reviewed buffered and modular constructions exhibit independently selectable shared cuts beyond that restriction. Buffered relay pays with actual direct quotas; modular relay uses a larger number of equal-quota centers and allows nonconsecutive assignment. Neither explains the 00014 shell-and-arm positive by itself. [Exact constructions](PROOFS.md)
+
+For a buffer-free W-L-B relay with heterogeneous quotas, seek permutations of pendant positions satisfying per-center multiplicities. With expanded child width w, assigning relative pendant rank x to center slot π requires r=x+w+1−π, and the r must permute [1,q]. The exact necessary quota moment is Σt_j π_j=(w+1)q, obtained by summing r−x. The uniform modular construction satisfies the full permutation condition. Identifying usable actual quotas and branch assignments beyond its domain still requires a theorem. Any extension must address the deficit and restored-edge constraints as well as physical separation. Universal independent selection on original fixed D358 R₀ remains open.

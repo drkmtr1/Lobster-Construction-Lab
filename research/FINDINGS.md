@@ -9323,3 +9323,50 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "supersedes": []
 }
 ```
+
+## D398 shared-cut structural selection
+
+**Status:** Independently reviewed Development pending Director C01/S04. Exact cumulative conservation, adaptive bank separation obstruction and independently selectable scoped relays. The one six-original comparison remains PROVISIONAL. [Proofs](../evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D398-SHARED-CUT-SELECTION",
+  "title": "Disjoint separation shells and independent shared-cut relays",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D398"
+  ],
+  "aliases": [
+    "cut packing",
+    "adaptive bank obstruction",
+    "shared cut relay"
+  ],
+  "mechanism": "Pack disjoint equal-weight separation supports and construct local high receipts around a contiguous child reservoir.",
+  "input": "Actual named retained tree, directed witnessing spine, independent labels or actual quotas in a reviewed relay domain.",
+  "topology": "Contiguous nested lobster section blocks with endpoint child roots; named actual connected deletions.",
+  "domain": "Independently reviewed arbitrary finite-k conservation and scoped relays and exclusions. Await Director C01/S04. Bounded Discovery remains PROVISIONAL.",
+  "ports": "Physical attachment endpoints, actual branch centers and pendant banks, inherited child block.",
+  "resources": "Complete ranks, weight prefixes, signed cut increments and joint high-weight inventory.",
+  "output": "Exact bank-preserving cut obstructions and independently selectable buffered/modular relay families, with exact conditional named cut compatibility.",
+  "exclusion": "General compatible selection through arbitrary spine and quotas, numerical exhaustion, accepted ordinary coverage expansion, and R₀ membership remain open.",
+  "dependencies": [
+    "K-D397-SPARSE-DEFECT-RECONSTRUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D398 shared-cut structural selection",
+    "evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md",
+    "evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

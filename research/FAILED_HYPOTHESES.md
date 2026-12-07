@@ -2184,3 +2184,7 @@ Anchored V5 free positives did not demonstrate necessary re-pairing. Restricted 
 ## D397 sparse-defect profile limits
 
 The doubled-tail and multiplicity arguments can exclude every one/two-cut insertion at a specified D384 start. The 00014 and 00020 registered streams reported no witness even with many arithmetic-pass candidates. This leaves other actual deletions, seeds and ordinary labelings open. [Scope](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)
+
+## D398 fixed banks and separation-only scoring
+
+The actual hub family excludes every bounded-cut bank-preserving attempt on its stated adaptive deletion scope. Zero same-status section count in the changed grammar can coexist with high defect and all profile-screened placements in the reported bounded comparison. No claim about general ordinary existence follows. [Exact scope](../evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md) · [Provisional comparison](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)

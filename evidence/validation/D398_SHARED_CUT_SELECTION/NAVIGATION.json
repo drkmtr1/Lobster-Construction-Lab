@@ -1,0 +1,69 @@
+{
+  "end": {
+    "active_process_limit": 1,
+    "cpu": 28.625,
+    "memory_limit": 1073741824,
+    "peak_commit": 49991680,
+    "read": 41987017,
+    "wall": 237404.5156162,
+    "write": 2357462
+  },
+  "logical_input": 39401254,
+  "outputs": {
+    "research/CAPABILITY_CATALOG.json": {
+      "bytes": 846021,
+      "sha256": "74c25d70a1f70b226e3fd83201e6a21bd42065a955ae8f2a560632de134e8e09"
+    },
+    "research/INDEX.json": {
+      "bytes": 1511441,
+      "sha256": "1bd6f995f2cf87dad391f49cdbb0929087e8afe475f62345f8897884978ee378"
+    }
+  },
+  "start": {
+    "active_process_limit": 1,
+    "cpu": 0.078125,
+    "memory_limit": 1073741824,
+    "peak_commit": 10145792,
+    "read": 1213268,
+    "wall": 237375.7593601,
+    "write": 0
+  },
+  "status": "validated",
+  "checks": [
+    "research-index --check",
+    "research-catalog --check"
+  ],
+  "support_only": true,
+  "admission_metrics": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 30.21875,
+      "memory_limit": 1073741824,
+      "peak_commit": 49618944,
+      "read": 41894641,
+      "wall": 237027.0819381,
+      "write": 2352052
+    },
+    "logical_input": 39308878,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 842363,
+        "sha256": "c0d6b8d6bc641f2a3be2e71655e89237de766b972ddfc07d6ae07dd8d072a371"
+      },
+      "research/INDEX.json": {
+        "bytes": 1509689,
+        "sha256": "1635a3f842e1183ecadfeabd64158781d1241306fa5936b5ce5a409d90c0ba6f"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10125312,
+      "read": 1213268,
+      "wall": 236996.6820367,
+      "write": 0
+    },
+    "status": "validated"
+  }
+}

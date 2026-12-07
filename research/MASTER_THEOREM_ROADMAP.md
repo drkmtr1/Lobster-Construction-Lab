@@ -2,7 +2,7 @@
 
 ## Current navigation
 
-- **Latest completed:** D397. [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md)
+- **Latest completed:** D398. [Closeout](../evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D397 at `22022926d623bd6fa20d7a5fbdc51a9d981310a3`. [Acceptance](../evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
@@ -508,3 +508,7 @@ D396 completed independently reviewed exact guarded cycle and fixed-word quota c
 ## D397 sparse-defect reconstruction
 
 D397 combines independent D384 sources and exact D355 named rank insertion through cumulative conservation, scoped arithmetic screens and a single-branch supplier. The comparison on nine exact named originals stays PROVISIONAL. The universal compatible selection duty remains open on fixed original D358 R₀. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Decision](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md)
+
+## D398 shared-cut structural selection
+
+D398 supplies exact cumulative conservation, adaptive fixed-bank cut lower bounds, and scoped buffered/modular shared-cut constructions. Its single bounded two-beam comparison remains PROVISIONAL. Compatible independent selection throughout original D358 R₀ remains open. [Proofs](../evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md) · [Decision](../evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md)

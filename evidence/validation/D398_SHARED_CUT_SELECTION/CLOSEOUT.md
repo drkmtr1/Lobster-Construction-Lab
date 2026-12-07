@@ -1,0 +1,9 @@
+# D398 terminal closeout
+
+**STOP for independent Director C01/S04 review of D398.** The separate D397 acceptance was published and verified at `8fc63581744ba2cc89c94900d77461736ce2c24e` before research. D398's independent mathematics, original freeze and executed readiness were published and read back at `2453b063530200df058b2be713a86aa9be962473` before scientific execution. [D397 acceptance](D397_ACCEPTANCE.md) · [Admission](ADMISSION.md) · [Exact I release](I_RELEASE.json)
+
+The reviewed results include arbitrary finite-k named conservation, a disjoint physical separation lower bound, an adaptive exclusion for fixed D384 banks, exact trailing-layout restrictions for purely internal child cuts, and two independently selectable broader local relays. Neither relay supplies universal compatible selection for the fixed residual. [Proofs](PROOFS.md) · [Independent challenge](MATH_REVIEW.md)
+
+The six registered jobs completed with 656 final sources, 335,104 lifts, 137 independently verified named positive occurrences and 136 distinct tuples. Selected adverse controls and all source lineages and counters were audited. The terminal-arm repair on 00014 is new within the prior same-log comparison. S attained low separation counts without solving the two constructed controls. The full comparative evidence remains PROVISIONAL. R1–R3 closed unused. [Synthesis](SYNTHESIS.md) · [Audit](AUDIT.json) · [Account](ACCOUNT.md)
+
+RETAIN A7 on the original fixed D358 R₀ through MT-07 and necessary MT-03/04 pending Director C01/S04. A4 remains OPEN and MT-15 remains separate. C02 KEEP r11 with active Director v44 and repository mirror v43's nonconflicting advisory difference. There is no numerical promotion or expansion of accepted ordinary coverage. [Single decision](DECISION.md) · [Manifest](MANIFEST.json) · [Handoff](../../../handoffs/CODEX-20261206-d398-shared-cut-selection.md)
