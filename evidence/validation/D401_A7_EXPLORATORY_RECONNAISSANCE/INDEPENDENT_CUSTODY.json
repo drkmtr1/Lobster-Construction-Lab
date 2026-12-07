@@ -1,0 +1,149 @@
+{
+  "archive_members": 197,
+  "archive_sha256": "840f8ef4020144f3b012ec1ffc6a177ebb8acc580357a8900712f0819a7c5b9e",
+  "archive_uncompressed_bytes": 28319405,
+  "audit_counts": {
+    "adverse_compressions": 72,
+    "adverse_cuts": 82,
+    "complete_target_menus": 424,
+    "graceful_compressions": 1245,
+    "graceful_edited_starts": 53,
+    "maps": 192,
+    "repair_positives": 282,
+    "start_positives": 221,
+    "target_positives": 3687
+  },
+  "audit_sha256": "bc91b2913084f2a9dfedff1e479cc7fbca10ef4757f68289164251653f0178be",
+  "candidate_work_units": 3411402,
+  "gpu_conservative_charge_ns": 7367933500,
+  "gpu_observed": {
+    "candidates": 1191281,
+    "device_span_ns": 3755963300,
+    "graph_upload_wall_ns": 1130246400,
+    "host_submit_to_receive_ns": 4777480600,
+    "kernel_ns": 173868520
+  },
+  "gpu_tickets": 27852,
+  "map_slot_histogram": {
+    "A": {
+      "0": 10,
+      "1": 5,
+      "2": 10,
+      "3": 2,
+      "4": 3,
+      "6": 2,
+      "8": 8
+    },
+    "B": {
+      "0": 16,
+      "1": 1,
+      "4": 13
+    },
+    "C": {
+      "0": 13,
+      "1": 2,
+      "2": 9
+    }
+  },
+  "sampled_adverse": {
+    "C:literal_nonzero_defect": 204,
+    "adverse:arm": 16,
+    "adverse:separate": 20,
+    "adverse:siblings": 16,
+    "adverse:single": 20,
+    "arm:host_reject": 106,
+    "arm:inner_weight_reject": 106,
+    "arm:retained_collision": 24,
+    "separate:host_reject": 106,
+    "separate:retained_collision": 24,
+    "siblings:host_reject": 106,
+    "siblings:retained_collision": 24,
+    "single:host_reject": 106,
+    "single:retained_collision": 24
+  },
+  "status": "PASS",
+  "support": {
+    "cpu_seconds": 0.609375,
+    "io": {
+      "other_bytes": 218086,
+      "other_ops": 7337,
+      "read_bytes": 67435536,
+      "read_ops": 1032,
+      "write_bytes": 0,
+      "write_ops": 0
+    },
+    "wall_seconds": 0.6132947000151034
+  },
+  "tallies": {
+    "A": {
+      "base_candidates_from_receipts": 571969,
+      "dfs_trials": 316679,
+      "edited_raw_attempts": 0,
+      "move_attempts": 111168,
+      "positive_slots_unselected": 0,
+      "records_dfs_end": 38,
+      "records_job": 40,
+      "records_map": 119,
+      "records_repair_end": 87,
+      "records_repair_event": 191,
+      "records_reverse": 2087,
+      "records_score_batch": 572,
+      "records_start": 240,
+      "redundant_maps": 1172,
+      "reverse_removals": 2087,
+      "scored_moves": 102350,
+      "seeded_proposals": 143882,
+      "work": 574056
+    },
+    "B": {
+      "base_candidates_from_receipts": 584110,
+      "cut_assignments": 1416454,
+      "cut_host_reject": 940681,
+      "cut_inner_weight_reject": 464056,
+      "cut_positive": 3687,
+      "cut_retained_collision": 8030,
+      "dfs_trials": 338418,
+      "edited_raw_attempts": 0,
+      "move_attempts": 85082,
+      "positive_slots_unselected": 0,
+      "records_atlas": 424,
+      "records_cut_row": 21352,
+      "records_dfs_end": 18,
+      "records_job": 30,
+      "records_map": 53,
+      "records_repair_end": 53,
+      "records_repair_event": 77,
+      "records_score_batch": 633,
+      "records_start": 180,
+      "redundant_maps": 28,
+      "scored_moves": 83259,
+      "seeded_proposals": 160430,
+      "shared_cut_cells": 120262,
+      "work": 2000564
+    },
+    "C": {
+      "base_candidates_from_receipts": 245832,
+      "dfs_trials": 132823,
+      "edited_raw_attempts": 590458,
+      "edited_starts": 288,
+      "fixed_edits": 204,
+      "move_attempts": 636858,
+      "records_dfs_end": 15,
+      "records_edit": 204,
+      "records_edit_start": 357,
+      "records_job": 24,
+      "records_map": 20,
+      "records_repair_end": 393,
+      "records_repair_event": 293,
+      "records_score_batch": 268,
+      "records_start": 144,
+      "records_transport_maps": 24,
+      "redundant_maps": 46,
+      "scored_moves": 634943,
+      "seeded_proposals": 66417,
+      "work": 836782
+    }
+  },
+  "transport_graceful_additional_instance_checks": 42,
+  "worker_pids": 32
+}

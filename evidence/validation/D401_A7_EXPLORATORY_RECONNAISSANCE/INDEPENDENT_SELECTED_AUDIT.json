@@ -1,0 +1,332 @@
+{
+  "A": {
+    "factorability": {
+      "arm:False": 11,
+      "arm:True": 60,
+      "separate:False": 80,
+      "separate:True": 388,
+      "siblings:False": 15,
+      "siblings:True": 355
+    },
+    "nonfactorable_arm": [
+      {
+        "2": -1,
+        "3": 1
+      }
+    ],
+    "nonfactorable_leaf_pairs_opposite_first_defects": {
+      "separate": 53,
+      "siblings": 15
+    },
+    "nonfactorable_separate": [
+      {
+        "2": 1,
+        "3": -1
+      },
+      {
+        "2": -1,
+        "3": 1
+      }
+    ],
+    "nonfactorable_siblings": [
+      {
+        "1": -1,
+        "4": 1
+      },
+      {
+        "1": 1,
+        "4": -1
+      }
+    ]
+  },
+  "B": {
+    "one_host_map_gate": [
+      {
+        "first_cuts": null,
+        "host_ranks": [
+          71
+        ],
+        "map": 0,
+        "retained_positives": 0
+      },
+      {
+        "first_cuts": null,
+        "host_ranks": [
+          69
+        ],
+        "map": 1,
+        "retained_positives": 0
+      },
+      {
+        "first_cuts": [
+          58
+        ],
+        "host_ranks": [
+          75
+        ],
+        "map": 2,
+        "retained_positives": 1
+      },
+      {
+        "first_cuts": null,
+        "host_ranks": [
+          73
+        ],
+        "map": 3,
+        "retained_positives": 0
+      }
+    ],
+    "pendant_band": [
+      {
+        "first_cuts": [
+          28,
+          28
+        ],
+        "host_ranks": [
+          0,
+          0
+        ],
+        "map": 0,
+        "other_sibling_positives": 4,
+        "retained_positives": 462
+      },
+      {
+        "first_cuts": [
+          14,
+          14
+        ],
+        "host_ranks": [
+          13,
+          13
+        ],
+        "map": 1,
+        "other_sibling_positives": 12,
+        "retained_positives": 462
+      },
+      {
+        "first_cuts": [
+          28,
+          28
+        ],
+        "host_ranks": [
+          0,
+          0
+        ],
+        "map": 2,
+        "other_sibling_positives": 12,
+        "retained_positives": 462
+      },
+      {
+        "first_cuts": [
+          14,
+          14
+        ],
+        "host_ranks": [
+          13,
+          13
+        ],
+        "map": 3,
+        "other_sibling_positives": 2,
+        "retained_positives": 462
+      }
+    ],
+    "separate_host_pins": [
+      {
+        "first_cuts": [
+          15,
+          26
+        ],
+        "host_ranks": [
+          27,
+          1
+        ],
+        "map": 0,
+        "retained_positives": 1
+      },
+      {
+        "first_cuts": null,
+        "host_ranks": [
+          34,
+          1
+        ],
+        "map": 1,
+        "retained_positives": 0
+      },
+      {
+        "first_cuts": null,
+        "host_ranks": [
+          27,
+          10
+        ],
+        "map": 2,
+        "retained_positives": 0
+      },
+      {
+        "first_cuts": [
+          23,
+          25
+        ],
+        "host_ranks": [
+          34,
+          10
+        ],
+        "map": 3,
+        "retained_positives": 1
+      }
+    ],
+    "terminal_arm_large": [
+      {
+        "first_cuts": [
+          0,
+          126
+        ],
+        "host_ranks": [
+          0
+        ],
+        "map": 0,
+        "retained_positives": 4
+      },
+      {
+        "first_cuts": [
+          64,
+          64
+        ],
+        "host_ranks": [
+          63
+        ],
+        "map": 1,
+        "retained_positives": 1
+      },
+      {
+        "first_cuts": [
+          0,
+          126
+        ],
+        "host_ranks": [
+          0
+        ],
+        "map": 2,
+        "retained_positives": 4
+      },
+      {
+        "first_cuts": [
+          62,
+          62
+        ],
+        "host_ranks": [
+          62
+        ],
+        "map": 3,
+        "retained_positives": 1
+      }
+    ]
+  },
+  "C": {
+    "independent_combined": {
+      "base_and_edited_defects": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "scopes": {
+        "independent": {
+          "positive_events": 31,
+          "raw_attempts": 6686,
+          "seeds": 2
+        },
+        "inherited": {
+          "raw_attempts": 8192,
+          "seeds": 4
+        }
+      },
+      "trace": [
+        1,
+        0
+      ]
+    },
+    "inherited_branch": {
+      "base_and_edited_defects": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "scopes": {
+        "independent": {
+          "raw_attempts": 4382,
+          "seeds": 2
+        },
+        "inherited": {
+          "positive_events": 1,
+          "raw_attempts": 8192,
+          "seeds": 2
+        }
+      },
+      "trace": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    "inherited_combined": {
+      "base_and_edited_defects": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "scopes": {
+        "independent": {
+          "raw_attempts": 4382,
+          "seeds": 2
+        },
+        "inherited": {
+          "positive_events": 2,
+          "raw_attempts": 8192,
+          "seeds": 2
+        }
+      },
+      "trace": [
+        4,
+        3,
+        1,
+        0
+      ]
+    }
+  },
+  "sha256": "9e1fce685cc8618105db5055f3b49eaa640177d0b59dfd1e098b9b4b297374fe",
+  "support": {
+    "cpu_seconds": 0.09375,
+    "io": {
+      "other_bytes": 17664,
+      "other_ops": 637,
+      "read_bytes": 7697924,
+      "read_ops": 98,
+      "write_bytes": 0,
+      "write_ops": 0
+    },
+    "wall_seconds": 0.09958800001186319
+  }
+}

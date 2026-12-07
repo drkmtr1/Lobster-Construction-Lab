@@ -2439,3 +2439,7 @@ D400 closed before scientific admission or execution. I and all three invalidati
 ## Owner-directed V5 policy correction
 
 The Owner authorized a narrow Track B correction after D400 STOP. Revision 13 replaces mandatory performance studies with automatic supported and safe compute selection, necessary correctness and safety qualification, actual utilization during research and explicit reporting of technical restrictions. All unrelated safeguards, issued contracts and permanent role-specific ownership remain in force. [Track B correction](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/RELEASE.json) · [Independent P04](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/P04_REVIEW.md)
+
+## D401 exploratory A7 reconnaissance
+
+Reuse installed V5 initialization, ordinary candidate search and repair with one resident Radeon queue. Bind exact retained numerical cut cells once per physical source map and size. Preserve per-target physical assignments and full exact named audit. Scope is the one reviewed and executed allocation I. A7 remains primary, A4 remains open, and D400 remains closed. [Single decision](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/DECISION.md) · [Readiness and limits](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/READINESS.md) · [Terminal scope](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md)

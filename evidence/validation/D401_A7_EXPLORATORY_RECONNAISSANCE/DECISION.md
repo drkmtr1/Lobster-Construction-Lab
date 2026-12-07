@@ -27,4 +27,4 @@ S07 bridge is an independently selectable compatible source/deletion or original
 
 ## Actual effects
 
-Pending this packet's retained-only audit and terminal synthesis. A7 and A4 remain open. All computational evidence stays PROVISIONAL. C02 KEEP r14 and role separation. Director C01/S04 determines the next disposition; D400 remains closed.
+Initial I completed all three bounded comparisons. Verified mechanisms and scope are linked in the [synthesis](SYNTHESIS.md) and [lead catalog](LEAD_CATALOG.md). Compatible independent source selection remains the coupled MT-03/04/07 gap. Same-order repair suggests an alternate ordinary bypass mechanism on exact named examples. A7 and A4 remain open. All computational evidence stays PROVISIONAL. C02 KEEP r14 and role separation. Director C01/S04 determines the next disposition; D400 remains closed.

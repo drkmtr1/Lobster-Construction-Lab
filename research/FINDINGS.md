@@ -9420,3 +9420,54 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "supersedes": []
 }
 ```
+
+## D401 A7 reconnaissance, provisional
+
+D401 completed one finite three-perspective campaign under baseline r14 with all historical dispositions preserved. Its principal leads are a host-owned contiguous pendant bank with both an upper and an interior placement, simultaneous reverse deletions with adverse first steps, and opposite inherited/independent repair successes on same-order edited graphs. A7 remains open on fixed D358 R₀. [Lead catalog](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/LEAD_CATALOG.md) · [Closeout](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D401-A7-RECONNAISSANCE-LEADS",
+  "title": "Pendant rank bands, reverse defects and relocation repair",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D401"
+  ],
+  "aliases": [
+    "pendant rank band",
+    "attachment atlas",
+    "target-derived reverse compression",
+    "commuting relocation",
+    "nonfactorable reverse reductions"
+  ],
+  "mechanism": "Compare literal rank-gap contraction, exact cut and physical host readiness, and signed weight changes under commuting same-order edits.",
+  "input": "Frozen named originals, independent graceful B sources, actual one/two-name removals and attachment menus, and named physical relocation squares.",
+  "topology": "406 named graph roles in three coordinated Discovery branches, through order 128.",
+  "domain": "Finite CPU/Radeon reconnaissance with exact independent CPU verification of retained positives. All results PROVISIONAL.",
+  "ports": "Actual named retained parents, moved roots, former donors and receivers, ordered hole assignments and independently generated source maps.",
+  "resources": "Literal source/target ranks, retained difference inventories, cut palettes, signed defect vectors and charged V5 moves.",
+  "output": "Provisional mechanisms and matched literal examples for independent source selection, actual-host restoration and ordinary repair.",
+  "exclusion": "No universal closure, arbitrary-source robustness, residual membership, certified exhaustion or new research authority.",
+  "dependencies": [
+    "K-D399-A7-COMPATIBILITY-LEADS",
+    "K-D398-SHARED-CUT-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/LEAD_CATALOG.md",
+    "evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/SELECTED_RECEIPTS.json"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D401 A7 reconnaissance, provisional",
+    "evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/DECISION.md",
+    "evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/SYNTHESIS.md",
+    "evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/ACCOUNTING.md"
+  ],
+  "supersedes": []
+}
+```

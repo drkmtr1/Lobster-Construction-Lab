@@ -1,0 +1,9 @@
+# D401 terminal closeout
+
+**STOP for independent Director C01/S04.** The one admitted A7 reconnaissance campaign finished all 94 frozen role jobs across its three branches. The native execution drained cleanly. Initial I is closed, and R1/R2/R3 closed unused. All outcomes are PROVISIONAL. Neither D401 nor this publication promotes a theorem, enlarges accepted ordinary coverage or determines residual membership. D400 remains closed and D398’s further-analysis deferral remains binding.
+
+A provides inspected reverse geometries, including actual two-name positive compressions with adverse graceful-factorization intermediates. B separates source scarcity from full cut exposure and physical host support, with an exact internal pendant-band observation and a matched two-host contrast. C supplies actual inherited and independent repair contrasts after commuting relocations, with no fixed-map preservation or favorable joint cancellation observed in the registered edits. [Synthesis](SYNTHESIS.md) · [Searchable leads](LEAD_CATALOG.md) · [Literal selected receipts](SELECTED_RECEIPTS.json)
+
+The independent auditor checked 5,680 positive occurrences and named adverse contrasts, and verified the complete 197-member raw archive and lineage. All 406 named graph roles and their structural menus remain frozen. The [scientific and support account](ACCOUNTING.md), [independent audit](AUDIT.md), [frozen source and topology](FROZEN_ROSTER.json), [executed admission](ADMISSION.md), [raw archive](RAW_I.zip) and [raw identities](RAW_INDEX.json) establish the exact released scope.
+
+A7 remains OPEN on fixed D358 R₀ through MT-07 and necessary MT-03/04. A4 stays OPEN as an alternate, established magnitude domains remain exact, and MT-15 remains separate. [Decision and remaining proof duties](DECISION.md) · [Terminal handoff](../../../handoffs/CODEX-20261206-d401-a7-reconnaissance.md)

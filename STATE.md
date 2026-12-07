@@ -8,7 +8,9 @@
 
 ## Checkpoints and authority
 
-- **Latest completed:** D399. [Closeout](evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md)
+- **Latest completed:** D401. [Closeout](evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md)
+
+- **Current provisional closeout:** D401, three bounded completed reconnaissance branches under I. [Lead catalog](evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/LEAD_CATALOG.md) · [Audit](evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/AUDIT.md).
 
 - **Latest Director acceptance:** D399 at `c3e0b0e936eaecc1f4d088ed8edff970a7f86177`. [Acceptance](evidence/validation/D400_EVO2_A7_COMPATIBILITY/D399_ACCEPTANCE.md).
 
@@ -202,4 +204,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**D401 I is the sole authorized Discovery campaign.** Execute only the live-bound admitted A/B/C comparison, then STOP for Director C01/S04. D400 remains closed. [D401 authority](evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/AUTHORITY.md) · [Executed admission](evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/ADMISSION.md)
+**STOP for independent Director C01/S04 on D401.** All Discovery remains PROVISIONAL. D400 remains closed. [D401 closeout](evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md) · [Terminal handoff](handoffs/CODEX-20261206-d401-a7-reconnaissance.md).
