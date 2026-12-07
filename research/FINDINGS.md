@@ -9881,7 +9881,7 @@ The Director accepts the independently reviewed symbolic results and exact finit
 
 ## D409 defect-tolerant matched compression and independent grafts
 
-Independent review supports the exact arbitrary-quotient compression palette, two-hole defect restrictions, the fixed-slot P6 separation, the two matching classes of the D343 obstruction and the rooted inverse-doubling quota cycles. The finite G/D comparison produced 22 G and 27 D checked certificates across eight named originals with 15 INCOMPLETE jobs, one completed restricted D nonfinding and one mathematically inapplicable D slot. All Discovery stays PROVISIONAL and the symbolic results await Director disposition. [Proofs](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/PROOFS.md) · [Synthesis](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md) · [Audit](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/AUDIT.md)
+The Director accepts the independently reviewed symbolic results and exact finite custody. [Separate acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md). The reviewed work supplies the exact arbitrary-quotient compression palette, two-hole defect restrictions, the fixed-slot P6 separation, the two matching classes of the D343 obstruction and the rooted inverse-doubling quota cycles. The finite G/D comparison produced 22 G and 27 D checked certificates across eight named originals with 15 INCOMPLETE jobs, one completed restricted D nonfinding and one mathematically inapplicable D slot. All Discovery stays PROVISIONAL at this finite scope. [Proofs](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/PROOFS.md) · [Synthesis](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md) · [Audit](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/AUDIT.md)
 
 ```lcl-capability
 {
@@ -9891,7 +9891,7 @@ Independent review supports the exact arbitrary-quotient compression palette, tw
     "D409"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Defect-tolerant named auxiliary quotient compression and independent grafts",
   "aliases": [
     "auxiliary compression palette",
@@ -9919,7 +9919,8 @@ Independent review supports the exact arbitrary-quotient compression palette, tw
   ],
   "disposition": [
     "research/FINDINGS.md::## D409 defect-tolerant matched compression and independent grafts",
-    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/MATH_REVIEW.md"
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/MATH_REVIEW.md",
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md",

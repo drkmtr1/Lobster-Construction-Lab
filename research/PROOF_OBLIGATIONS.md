@@ -2245,3 +2245,7 @@ D408 accepts scoped independent exterior supply and exact joint connector transp
 ## D409 compatible independent auxiliary geometry
 
 The inverse-doubling graft theorem supplies renewable unequal actual auxiliary quotas on an explicit named backbone and phase interface. For arbitrary fixed R₀ the open duty is to choose an independent compatible physical matching, phase-slot allocation and connector crossings, or prove an exact ordinary bypass outside the strictly smaller auxiliary quotient architecture. Neither the fixed-slot P6 separation nor the bounded comparison supplies this universal choice. [Remaining duty](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md#remaining-duty-and-exit)
+
+## D410 independently select parity-bank resources
+
+D409 accepts an independent rooted graft at exact port and quota premises. D410 tests how independently supplied fixed-bank seeds can admit a jointly compatible free bank after actual temporary compression. The universal compatible choice or an exact ordinary bypass remains open on fixed R₀. [Selection worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md)

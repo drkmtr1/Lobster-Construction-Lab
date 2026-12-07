@@ -2511,3 +2511,7 @@ The Director accepts D408 at exact symbolic and finite custody scope. S04 RETAIN
 ## D409 terminal comparison and STOP
 
 One admitted matched G/D comparison, exact retained audit and independently reviewed synthesis are complete. I and all three unused reserves closed. Keep A7 open on original fixed R₀, A4 open and MT-15 separate. All Discovery remains PROVISIONAL and the symbolic work awaits Director C01/S04. [Closure worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md) · [Closeout](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md)
+
+## D409 acceptance and D410 conditional authority
+
+The Director accepts D409 at exact symbolic and finite custody scope, retains A7 and keeps r14/v45. Complementary auxiliary compression stays available at its exact consumer and constructive scopes. D410 alone is issued with symbolic Development followed by one conditional comparison. [Separate acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md)

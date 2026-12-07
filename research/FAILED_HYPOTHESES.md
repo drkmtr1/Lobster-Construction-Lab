@@ -2248,3 +2248,7 @@ D408 accepted at exact symbolic and audited custody scope. Preserve both complet
 ## D409 exact architecture obstruction and finite negative scope
 
 Allowing arbitrary defective auxiliary ranks leaves both matching classes of the stated D343 infinite-family obstruction in force. The exterior-span argument handles the common-host class and the mixed-host interior-center argument forces the graceful extremes. Independently, h≤1 precludes a compatible defective quotient. The remaining finite D nonfinding is confined to its issued matching and exact registered phase-slot frames. All 15 capped jobs preserve their observed positives and unvisited scope. [Proofs](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/PROOFS.md) · [Exact outcomes](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/RESULTS.json)
+
+## D409 Director disposition of exact auxiliary restrictions
+
+Preserve the D343 obstruction under complementary auxiliary compression, the fixed-slot P6 separation, the h≤1 restriction, and all reviewed finite nonfinding, inapplicable and INCOMPLETE scopes. D409 arithmetic Discovery stays PROVISIONAL. [Separate acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md)
