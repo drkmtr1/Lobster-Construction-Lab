@@ -2435,3 +2435,7 @@ Accept the completed D399 Discovery and independently audited custody, with all 
 ## D400 Owner-directed interruption
 
 D400 closed before scientific admission or execution. I and all three invalidation reserves closed unused. Preserve the mathematics, retained-source freeze and completed support evidence at their exact scope. The Owner authorizes only the narrow prospective compute-policy correction. A7 remains open on original fixed D358 R₀. [Interrupted closeout](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/CLOSEOUT.md) · [Owner directive](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/OWNER_DIRECTIVE.md)
+
+## Owner-directed V5 policy correction
+
+The Owner authorized a narrow Track B correction after D400 STOP. Revision 13 replaces mandatory performance studies with automatic supported and safe compute selection, necessary correctness and safety qualification, actual utilization during research and explicit reporting of technical restrictions. All unrelated safeguards, issued contracts and permanent role-specific ownership remain in force. [Track B correction](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/RELEASE.json) · [Independent P04](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/P04_REVIEW.md)

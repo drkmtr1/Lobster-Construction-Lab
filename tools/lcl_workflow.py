@@ -55,6 +55,7 @@ RECOVERY_BASELINE = "# LCL — Director policy baseline, revision 9"
 CLOSURE_BASELINE = "# LCL — Director policy baseline, revision 10"
 CYCLE_BASELINE = "# LCL — Director policy baseline, revision 11"
 COMPUTE_BASELINE = "# LCL — Director policy baseline, revision 12"
+AUTOMATIC_COMPUTE_BASELINE = "# LCL — Director policy baseline, revision 13"
 CYCLE_RELEASE_STATUS = "**Status: OWNER-AUTHORIZED TRACK B AMENDMENT, P04 PASSED.**"
 SCHEMA_2_SOURCES = SOURCES + (
     "docs/CONTEXT_PROTOCOL.md", "docs/OPERATIONS.md", "docs/KNOWLEDGE_PROTOCOL.md",
@@ -92,7 +93,7 @@ def digest(data):
 def source_paths(root, commit, schema=1):
     paths = SCHEMA_2_SOURCES if schema == 2 else SOURCES
     heading = blob(root, commit, BASELINE).decode("utf-8").splitlines()[:1]
-    if heading == [COMPUTE_BASELINE]:
+    if heading in ([COMPUTE_BASELINE], [AUTOMATIC_COMPUTE_BASELINE]):
         return tuple(p for p in paths if p != "chatgpt_project/PROJECT_INSTRUCTIONS.md")
     return paths
 
@@ -156,14 +157,14 @@ def committed_template(root, commit):
     if schema == 2:
         lines = blob(root, commit, BASELINE).decode("utf-8").splitlines()
         header = lines[0] if lines else ""
-        if header not in {RECOVERY_BASELINE, CLOSURE_BASELINE, CYCLE_BASELINE, COMPUTE_BASELINE}:
-            raise InvalidRecord("schema 2 requires a released revision 9, 10, 11 or 12 baseline at its checkpoint")
-        if header in {CYCLE_BASELINE, COMPUTE_BASELINE} and (
+        if header not in {RECOVERY_BASELINE, CLOSURE_BASELINE, CYCLE_BASELINE, COMPUTE_BASELINE, AUTOMATIC_COMPUTE_BASELINE}:
+            raise InvalidRecord("schema 2 requires a released revision 9, 10, 11, 12 or 13 baseline at its checkpoint")
+        if header in {CYCLE_BASELINE, COMPUTE_BASELINE, AUTOMATIC_COMPUTE_BASELINE} and (
             len(lines) < 3 or not lines[2].startswith(CYCLE_RELEASE_STATUS)
         ):
-            revision = 11 if header == CYCLE_BASELINE else 12
+            revision = header.rsplit(" ", 1)[-1]
             raise InvalidRecord(f"revision {revision} requires a released baseline at its checkpoint")
-        if ("closure_connection" in packet) != (header in {CLOSURE_BASELINE, CYCLE_BASELINE, COMPUTE_BASELINE}):
+        if ("closure_connection" in packet) != (header in {CLOSURE_BASELINE, CYCLE_BASELINE, COMPUTE_BASELINE, AUTOMATIC_COMPUTE_BASELINE}):
             raise InvalidRecord("packet template does not match the baseline revision at its checkpoint")
     return packet
 

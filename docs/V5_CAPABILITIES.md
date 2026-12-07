@@ -4,7 +4,7 @@ This is LCL’s capability reference for the installed V5 Powerhouse 5.0.0 relea
 
 Installed-source references below name the actual file and callable in the application directory. Their bytes are bound by the [installed source inventory](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/V5_SOURCE_INVENTORY.json). See [native engineering qualification](../evidence/validation/LCL_V5_INTEGRATION/QUALIFICATION.md), [Director engineering acceptance](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/V5_ACCEPTANCE.md), and [D396’s issued-path admission](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/ADMISSION.md) for the executed scope. All of D396’s numerical discoveries remain PROVISIONAL.
 
-The [canonical H02/D.3 duty](LCL_DIRECTOR_POLICY_BASELINE.md#d3--qualified-task-specific-execution-environments) applies when V5 is selected. An instrument's mathematical eligibility and qualified measured throughput are separate. Use [the execution procedure](V5_INTEGRATION.md#prepare-and-bind-a-campaign) to choose a qualified CPU/GPU mix and account for exceptions.
+The [canonical H02/D.3 duty](LCL_DIRECTOR_POLICY_BASELINE.md#d3--qualified-task-specific-execution-environments) applies whenever V5 is used. The [execution procedure](V5_INTEGRATION.md#prepare-and-bind-a-campaign) requires Codex to select the maximum supported and safe workers and appropriate memory automatically, configure Radeon on supported operations, apply necessary qualification and report unavailable capabilities. Confirm the actual adapter can support the selected settings. Functionality and qualification remain separate.
 
 ## Named inputs and structural comparisons
 
