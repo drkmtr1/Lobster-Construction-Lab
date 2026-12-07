@@ -1,0 +1,108 @@
+{
+  "controller": {
+    "first": {
+      "cpu_100ns": 781250,
+      "read_bytes": 353929,
+      "write_bytes": 230192
+    },
+    "second": {
+      "cpu_100ns": 3281250,
+      "read_bytes": 588774,
+      "write_bytes": 674794
+    }
+  },
+  "cumulative": {
+    "cpu_ms": 2064,
+    "read_bytes": 19587715,
+    "wall_ms": 3673,
+    "write_bytes": 28715758
+  },
+  "limits": {
+    "cpu_ms": 45000,
+    "read_bytes": 268435456,
+    "wall_ms": 75000,
+    "write_bytes": 134217728
+  },
+  "native": {
+    "first": {
+      "exit_code": 1,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 1562500,
+        "peak_process_commit": 16891904,
+        "peak_tree_commit": 33759232,
+        "read_bytes": 5885527,
+        "total_processes": 3,
+        "user_100ns": 1250000,
+        "write_bytes": 754263
+      },
+      "stop": null,
+      "wall_ms": 560
+    },
+    "pause": {
+      "exit_code": 0,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 625000,
+        "peak_process_commit": 21368832,
+        "peak_tree_commit": 22638592,
+        "read_bytes": 2625483,
+        "total_processes": 2,
+        "user_100ns": 1093750,
+        "write_bytes": 74
+      },
+      "stop": null,
+      "wall_ms": 187
+    },
+    "second": {
+      "exit_code": 0,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 7656250,
+        "peak_process_commit": 18214912,
+        "peak_tree_commit": 36253696,
+        "read_bytes": 10134002,
+        "total_processes": 3,
+        "user_100ns": 4375000,
+        "write_bytes": 27056435
+      },
+      "stop": null,
+      "wall_ms": 2926
+    }
+  },
+  "paused_leases": 4,
+  "raw": {
+    "config.json": {
+      "bytes": 555,
+      "sha256": "abb7d7b70755b6f8e576ba8a7f4729de28509a4aca35a88fe6af8d561feffd45"
+    },
+    "first-receipt.json": {
+      "bytes": 229131,
+      "sha256": "e0f23c16cdc02cf7ac583ae41a53ce735df73fe05b5bd3f2e079d112750cf7ed"
+    },
+    "named.json": {
+      "bytes": 18366,
+      "sha256": "76eba46c3093ac24f23b872f8e6470344c3db8ada4ca3b84944acfff2212003b"
+    },
+    "prepared.json": {
+      "bytes": 31397,
+      "sha256": "6679d48c10f74c749444dfd1244c502c8baff178391a81f17ed7c7146a1c866a"
+    },
+    "second-receipt.json": {
+      "bytes": 674257,
+      "sha256": "41dcd068324059a565cc5082748de99ebff75264fbabfca2316eaeebacb92650"
+    }
+  },
+  "resumed_leases": 254,
+  "scope": "Disposable engineering only",
+  "source": {
+    "overlay_sha256": "130642483091bd60d4684521eb4be4fdf94b290f8c85e64b352db99ba679fdf0",
+    "script_sha256": "c751ba7b6d79a32629869709c2315f02994f206bffb48c60b3c8857c80530586"
+  },
+  "stages": {
+    "direct": 1152,
+    "repair": 802,
+    "starts": 96
+  },
+  "status": "PASS"
+}

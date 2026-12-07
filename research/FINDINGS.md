@@ -9371,3 +9371,51 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "supersedes": []
 }
 ```
+
+## D399 multi-angle provisional A7 evidence
+
+**Status:** PROVISIONAL bounded Discovery, pending independent Director review. The same 48 originals support three investigations of smaller-source reconstruction, independent initialization and ordinary repair, and joint numerical/physical allocation. Verified literal positives and adverse contrasts expose separate duties of source availability, cut coverage, neutral receipt transport and conditioned quota compatibility. [Lead catalog](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/LEAD_CATALOG.md) · [Closeout and evidence](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D399-A7-COMPATIBILITY-LEADS",
+  "title": "Adaptive source, repair and quota-allocation leads for A7",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D399"
+  ],
+  "aliases": [
+    "compatible source selection",
+    "terminal arm first-payment",
+    "neutral spectral repair",
+    "matched fixed/free"
+  ],
+  "mechanism": "Compare independently supplied source-and-cut geometry, retained repair trajectories and exact matching operands across the same named topology roster.",
+  "input": "Frozen actual original and one/two-name logs; independent smaller-tree sources, original starts or literal allocation contexts as applicable.",
+  "topology": "48 named generated lobsters through order 96, in topology-only development and holdout cohorts.",
+  "domain": "Three finite V5 serial CPU investigations and retained-only verification. All numerical evidence is PROVISIONAL.",
+  "ports": "Actual deletion hosts, ordered holes, marked physical hosts and literal joint contexts.",
+  "resources": "Complete named ranks and actual edge differences, physical quotas and actual stage exposure.",
+  "output": "Retained verified positives, exact literal adverse contrasts, and a mechanistic lead catalog.",
+  "exclusion": "No universal supply, certified exhaustion, ordinary coverage extension, residual membership or successor authority.",
+  "dependencies": [
+    "K-D396-GUARDED-RECEIPT-CYCLES",
+    "K-D398-SHARED-CUT-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/LEAD_CATALOG.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D399 multi-angle provisional A7 evidence",
+    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/ACCOUNT.md",
+    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/DECISION.md"
+  ],
+  "supersedes": []
+}
+```

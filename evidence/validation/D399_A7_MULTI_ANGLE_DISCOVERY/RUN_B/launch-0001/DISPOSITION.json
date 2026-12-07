@@ -1,0 +1,92 @@
+{
+  "account_charge": {
+    "cpu_ms": 52766,
+    "read_bytes": 236486852,
+    "wall_ms": 147290,
+    "write_bytes": 1330067340
+  },
+  "after": {
+    "charges": {
+      "committed": 15624
+    },
+    "created": 1796623434.063472,
+    "id": "9a86ef42d3414aa0be438fc098903ae0",
+    "reason": "all registered streams complete",
+    "retained_record_bytes": 2896059,
+    "started": null,
+    "status": "complete",
+    "wall_used": 147.0963391000114
+  },
+  "before": {
+    "charges": {},
+    "created": 1796623434.063472,
+    "id": "9a86ef42d3414aa0be438fc098903ae0",
+    "reason": null,
+    "retained_record_bytes": 0,
+    "started": null,
+    "status": "ready",
+    "wall_used": 0.0
+  },
+  "controller_charge": {
+    "cpu_100ns": 79062500,
+    "read_bytes": 6806964,
+    "write_bytes": 1722
+  },
+  "evidence": "PROVISIONAL pending LCL scope and review",
+  "native": {
+    "exit_code": 0,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 196250000,
+      "peak_process_commit": 41336832,
+      "peak_tree_commit": 60891136,
+      "read_bytes": 229679888,
+      "total_processes": 3,
+      "user_100ns": 252343750,
+      "write_bytes": 1330065618
+    },
+    "stop": null,
+    "wall_ms": 147290
+  },
+  "status": "COMPLETE",
+  "v5": {
+    "id": "9a86ef42d3414aa0be438fc098903ae0",
+    "metrics": {
+      "committed_chunks": 15624,
+      "coordinator_cpu_seconds": 34.203125,
+      "cpu_score_batches": 192,
+      "device_qualification": {
+        "reason": "GPU disabled by frozen manifest",
+        "status": "disabled"
+      },
+      "effective_workers": 1,
+      "fallback_reasons": {},
+      "gpu_batches": 0,
+      "gpu_candidates": 0,
+      "gpu_kernel_ns": null,
+      "gpu_profiled_batches": 0,
+      "gpu_queue_ns": null,
+      "gpu_shared_buffer_peak": 0,
+      "gpu_utilization_percent": null,
+      "host_pid": 9304,
+      "logical_evidence_bytes": 2896059,
+      "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+      "package_energy_joules": null,
+      "peak_active": 1,
+      "peak_backlog": 1,
+      "peak_resident_bytes": 81018880,
+      "reason": "all registered streams complete",
+      "sampled_storage_peak": 29209104,
+      "status": "complete",
+      "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+      "wall_seconds": 147.0963391000114,
+      "worker_cpu_scope": "returned chunks only",
+      "worker_cpu_seconds": 1.921875,
+      "workspace_bytes": 22339768,
+      "writer_bytes": 1268464726
+    },
+    "reason": "all registered streams complete",
+    "status": "complete"
+  },
+  "workspace_growth": 13217792
+}

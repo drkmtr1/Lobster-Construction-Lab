@@ -1,0 +1,92 @@
+{
+  "account_charge": {
+    "cpu_ms": 959204,
+    "read_bytes": 5382013513,
+    "wall_ms": 997633,
+    "write_bytes": 6086823013
+  },
+  "after": {
+    "charges": {
+      "committed": 11589
+    },
+    "created": 1796622382.5990987,
+    "id": "3d52c8565d866c388fde9abeff1b0312",
+    "reason": "all registered streams complete",
+    "retained_record_bytes": 224670193,
+    "started": null,
+    "status": "complete",
+    "wall_used": 996.6261953000212
+  },
+  "before": {
+    "charges": {},
+    "created": 1796622382.5990987,
+    "id": "3d52c8565d866c388fde9abeff1b0312",
+    "reason": null,
+    "retained_record_bytes": 0,
+    "started": null,
+    "status": "ready",
+    "wall_used": 0.0
+  },
+  "controller_charge": {
+    "cpu_100ns": 389531250,
+    "read_bytes": 256463072,
+    "write_bytes": 1727
+  },
+  "evidence": "PROVISIONAL pending LCL scope and review",
+  "native": {
+    "exit_code": 0,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 370156250,
+      "peak_process_commit": 166178816,
+      "peak_tree_commit": 196087808,
+      "read_bytes": 5125550441,
+      "total_processes": 3,
+      "user_100ns": 8832343750,
+      "write_bytes": 6086821286
+    },
+    "stop": null,
+    "wall_ms": 997633
+  },
+  "status": "COMPLETE",
+  "v5": {
+    "id": "3d52c8565d866c388fde9abeff1b0312",
+    "metrics": {
+      "committed_chunks": 11589,
+      "coordinator_cpu_seconds": 108.0,
+      "cpu_score_batches": 0,
+      "device_qualification": {
+        "reason": "GPU disabled by frozen manifest",
+        "status": "disabled"
+      },
+      "effective_workers": 1,
+      "fallback_reasons": {},
+      "gpu_batches": 0,
+      "gpu_candidates": 0,
+      "gpu_kernel_ns": null,
+      "gpu_profiled_batches": 0,
+      "gpu_queue_ns": null,
+      "gpu_shared_buffer_peak": 0,
+      "gpu_utilization_percent": null,
+      "host_pid": 1580,
+      "logical_evidence_bytes": 224670193,
+      "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+      "package_energy_joules": null,
+      "peak_active": 1,
+      "peak_backlog": 1,
+      "peak_resident_bytes": 211943424,
+      "reason": "all registered streams complete",
+      "sampled_storage_peak": 279800600,
+      "status": "complete",
+      "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+      "wall_seconds": 996.6261953000212,
+      "worker_cpu_scope": "returned chunks only",
+      "worker_cpu_seconds": 790.265625,
+      "workspace_bytes": 269473144,
+      "writer_bytes": 5085482877
+    },
+    "reason": "all registered streams complete",
+    "status": "complete"
+  },
+  "workspace_growth": 264986624
+}

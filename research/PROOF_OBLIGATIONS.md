@@ -2185,3 +2185,7 @@ Independently realize exact original-preserving selection throughout fixed D358 
 ## A7 compatible shared-cut geometry after D398
 
 Select an independently available compatible original-bound source and actual deletion/reconstruction throughout fixed D358 R₀, or an exact ordinary bypass. Holding D384 banks can impose unbounded cut demand. The buffered and modular relays leave actual heterogeneous quotas and arbitrary spine structure unresolved. [Review](../evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md) · [Synthesis](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)
+
+## A7 compatible deletion, source and physical allocation after D399
+
+Prove independent supply and full simultaneous compatibility for some actual connected one/two-name deletion throughout fixed original D358 R₀, or establish an exact ordinary bypass. A finite source can expose a first-payment obstruction on a fixed terminal-arm witness. Neutral repair moves can change actual receipt owners and a given fixed/free contrast depends on exact common context and physical quota balance. These observations supply candidates for the missing theorem but do not resolve MT-03/04/07. [Single worksheet](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/DECISION.md) · [Leads](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/LEAD_CATALOG.md)

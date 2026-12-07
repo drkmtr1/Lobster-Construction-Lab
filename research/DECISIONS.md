@@ -2423,3 +2423,7 @@ D398 completed reviewed symbolic Development and the sole bounded comparison. Pe
 ## D398 Director acceptance and D399 authority
 
 Accept exact D398 symbolic scope, defer further D398 analysis, and retain all computational outcomes as PROVISIONAL. RETAIN A7 on fixed D358 R₀. D399 alone has sequential conditional authority. [Disposition](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/D398_ACCEPTANCE.md)
+
+## D399 terminal disposition
+
+The single Owner-authorized D399 campaign used I for three sequential investigations, with each predecessor drained and independently audited before the next registration. All Discovery stays PROVISIONAL. A7 remains OPEN on fixed D358 R₀ through MT-07 and necessary MT-03/04. A4 remains OPEN as an alternate and MT-15 separate. Authority closed at STOP for independent Director C01/S04. [Single worksheet](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/DECISION.md) · [Closeout](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md)

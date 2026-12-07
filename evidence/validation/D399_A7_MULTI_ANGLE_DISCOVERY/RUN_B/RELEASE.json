@@ -1,0 +1,62 @@
+{
+  "baseline_storage_bytes": 337862656,
+  "bindings": {
+    "admission": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/B_ADMISSION.md",
+      "sha256": "f7f73128573493082e110ff91ba977c23902d75ff2cf9f5f335a466d232d1b25"
+    },
+    "authority": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/B_PACKET.json",
+      "sha256": "29d17ff3943b0f9ce4847f271598ed5cf7ea9f90a0179d2dbe3fe855dc205b2a"
+    },
+    "io_headroom": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/IO_HEADROOM.md",
+      "sha256": "b0eb9ef84b4f5cbf446e7c4db0b6a2f39d84ad62c74658e66aca7518ae7a6e39"
+    },
+    "mathematics": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/B_MATH.md",
+      "sha256": "038b715cc10f5de44fc89211d62d5f2fae006e5029fb2bff3fd8f9f1dda88d06"
+    },
+    "readiness": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/B_READINESS.md",
+      "sha256": "fb5d363a041fb1485e47526d3779e5c1c769cd1b0825466c994c2b4e32ce479f"
+    }
+  },
+  "campaign_mode": "Discovery",
+  "checkpoint": "fd8b279ae52613365ec9c2be57bd2b20d9fab85f",
+  "disposition": "RELEASED",
+  "execution_path": "d399-guarded-lease",
+  "investigation": "B",
+  "limits": {
+    "cpu_ceiling_ms": 14400000,
+    "cpu_ms": 13800000,
+    "log_bytes": 33554432,
+    "log_stop_bytes": 16777216,
+    "memory_bytes": 1073741824,
+    "processes": 4,
+    "read_bytes": 51539607552,
+    "read_headroom_bytes": 4294967296,
+    "read_stop_bytes": 47244640256,
+    "retained_bytes": 2147483648,
+    "storage_bytes": 4294967296,
+    "wall_ceiling_ms": 21600000,
+    "wall_ms": 21000000,
+    "write_bytes": 68719476736,
+    "write_headroom_bytes": 4294967296,
+    "write_stop_bytes": 64424509440
+  },
+  "max_launches": 3,
+  "packet_sha256": "29d17ff3943b0f9ce4847f271598ed5cf7ea9f90a0179d2dbe3fe855dc205b2a",
+  "plan_sha256": "8bb9114727a6b53ef6ed8fcf63d03dcc731c9a55482173ced8f27026531b02bd",
+  "previous_archive": {
+    "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/A_ARCHIVE.json",
+    "sha256": "52edba356a8b059fa6597f289c5337deb95ccbf3e5771f6919e7b131809e435c"
+  },
+  "previous_audit": {
+    "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/AUDIT_A.json",
+    "sha256": "1e2bdeae1daf5b792005a97bb7bf94dddff6bd02662740207d406767d71914ef"
+  },
+  "recovery": "orderly-checkpoints-only",
+  "schema": 1,
+  "state_blob": "1ab5546b44cc63e8f364c2251e6040da5de620c0"
+}

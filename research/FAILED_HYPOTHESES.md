@@ -2188,3 +2188,7 @@ The doubled-tail and multiplicity arguments can exclude every one/two-cut insert
 ## D398 fixed banks and separation-only scoring
 
 The actual hub family excludes every bounded-cut bank-preserving attempt on its stated adaptive deletion scope. Zero same-status section count in the changed grammar can coexist with high defect and all profile-screened placements in the reported bounded comparison. No claim about general ordinary existence follows. [Exact scope](../evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md) · [Provisional comparison](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)
+
+## D399 limits of finite source, repair and allocation exposure
+
+Retained cut collisions, near misses, exact isolated receipt obstructions and solver-reported finite nonfindings apply to their literal operands. In A the 2,048 lift collisions on the 12-vertex star cover only the first cut position among four of eight logs. In B a closed bounded beam can leave a defect when a separately supplied two-name source reconstructs the same original. In C unequal or incomplete fixed/free exposure cannot prove that re-pairing is required. [Lead catalog and literal scope](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/LEAD_CATALOG.md)

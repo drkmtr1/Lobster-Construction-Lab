@@ -1,0 +1,54 @@
+{
+  "baseline_storage_bytes": 72876032,
+  "bindings": {
+    "admission": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/A_ADMISSION.md",
+      "sha256": "90006cd9cb28d7ac0cc9157665fadac86f3c07592589b9d63f4cd01de1bca431"
+    },
+    "authority": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/A_PACKET.json",
+      "sha256": "eb6f5097fa0dc5c30ddf02eb55e0cf1b7b790edc239de7de44ebddf0d85364d2"
+    },
+    "io_headroom": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/IO_HEADROOM.md",
+      "sha256": "b0eb9ef84b4f5cbf446e7c4db0b6a2f39d84ad62c74658e66aca7518ae7a6e39"
+    },
+    "mathematics": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/A_MATH.md",
+      "sha256": "268a6044a276d2f723727c4138e3d0834a063c8ba1850aca8295e1bc555fce62"
+    },
+    "readiness": {
+      "path": "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/A_READINESS.md",
+      "sha256": "5f089450248a0aecee3842e13cb3eed7f12bb8131184b1839f56ff7dad8d691e"
+    }
+  },
+  "campaign_mode": "Discovery",
+  "checkpoint": "fd8b279ae52613365ec9c2be57bd2b20d9fab85f",
+  "disposition": "RELEASED",
+  "execution_path": "d399-guarded-lease",
+  "investigation": "A",
+  "limits": {
+    "cpu_ceiling_ms": 14400000,
+    "cpu_ms": 13800000,
+    "log_bytes": 33554432,
+    "log_stop_bytes": 16777216,
+    "memory_bytes": 1073741824,
+    "processes": 4,
+    "read_bytes": 51539607552,
+    "read_headroom_bytes": 4294967296,
+    "read_stop_bytes": 47244640256,
+    "retained_bytes": 2147483648,
+    "storage_bytes": 4294967296,
+    "wall_ceiling_ms": 21600000,
+    "wall_ms": 21000000,
+    "write_bytes": 68719476736,
+    "write_headroom_bytes": 4294967296,
+    "write_stop_bytes": 64424509440
+  },
+  "max_launches": 3,
+  "packet_sha256": "eb6f5097fa0dc5c30ddf02eb55e0cf1b7b790edc239de7de44ebddf0d85364d2",
+  "plan_sha256": "38c752f7fa45a83d69d044f657b149cfd8814bc326f48c1af25f1ed90dff9226",
+  "recovery": "orderly-checkpoints-only",
+  "schema": 1,
+  "state_blob": "1ab5546b44cc63e8f364c2251e6040da5de620c0"
+}
