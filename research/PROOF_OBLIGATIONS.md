@@ -2221,3 +2221,7 @@ D405 establishes a joint batch consumer, leaving its independent supply open. Se
 ## D406 universal independent geometry remains open
 
 Supply actual reduced source and compatible numerical geometry and allocation together throughout fixed original D358 R₀ or an exact ordinary bypass. Fixed geometry can reduce to marked-group selection and phase quotas. The proof still needs independent selectable geometry, actual hosts and retained spectrum, or a justified alternate ordinary route. [Exact narrowed obligation](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md#alternate-physical-reduction-and-what-is-still-missing)
+
+## D407 independent source classes
+
+D406 accepts independent sweep-slot supply and exact conditional compatibility. The next bounded comparison separates sweep geometry from strong matching geometry while preserving the same actual reconstruction. General independent compatibility or an ordinary bypass remains open. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md)

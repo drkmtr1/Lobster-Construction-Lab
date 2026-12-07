@@ -2487,3 +2487,7 @@ The Director accepts D405, retains A7 on the original fixed residual and priorit
 ## D406 terminal comparison and STOP
 
 The single admitted comparison and independent retained audit are complete at their stated scopes. Preserve reviewed mathematical results pending Director disposition, evidence classifications and two genuine cap stops. I and unused R1–R3 are closed. [Selection worksheet](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/DECISION.md) · [Closeout](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/CLOSEOUT.md)
+
+## D406 acceptance and D407 conditional authority
+
+The Director accepts D406 at exact symbolic and finite custody scope, retains A7 and forwards D407 alone. C02 KEEP. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md)

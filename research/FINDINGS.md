@@ -9728,7 +9728,7 @@ Director-accepted at its exact symbolic and finite custody scope. [Separate acce
 
 ## D406 independent source geometry and exact slot allocation
 
-Independently reviewed, pending Director C01/S04. Actual strong-contree sweep families are independent, with joint allocation governed by exact physical group and difference covers. A same-phase exchange can change only the restored payment, and five historical fixed-source blocks lift under alternate canonical sweeps. The finite outcomes remain PROVISIONAL. [Proofs](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md) · [Literature correction](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/LITERATURE.md)
+Director-accepted at exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md). Actual strong-contree sweep families are independent, with joint allocation governed by exact physical group and difference covers. A same-phase exchange can change only the restored payment, and five historical fixed-source blocks lift under alternate canonical sweeps. The finite outcomes remain PROVISIONAL. [Proofs](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md) · [Literature correction](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/LITERATURE.md)
 
 ```lcl-capability
 {
@@ -9738,7 +9738,7 @@ Independently reviewed, pending Director C01/S04. Actual strong-contree sweep fa
     "D406"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent contree slots and exact joint reconstruction",
   "aliases": [
     "same-phase slot exchange",
@@ -9766,7 +9766,8 @@ Independently reviewed, pending Director C01/S04. Actual strong-contree sweep fa
   ],
   "disposition": [
     "research/FINDINGS.md::## D406 independent source geometry and exact slot allocation",
-    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/MATH_REVIEW.md"
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/MATH_REVIEW.md",
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/CLOSEOUT.md",

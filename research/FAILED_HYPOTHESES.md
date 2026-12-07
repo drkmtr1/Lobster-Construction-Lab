@@ -2224,3 +2224,7 @@ The Director accepts the exact fixed-geometry and literal factorization restrict
 ## D406 exact Hall and diameter-endpoint limitations
 
 Group-slot Hall plus individual weight support does not imply joint selection. A seven-name lobster has no almost-perfect matching exposing any diameter endpoint, blocking the printed preprint premise. The conditional Δ+1 lift and the theorem statement keep their separate scopes. Complete new-menu nonfindings and valid capped scopes stay provisional. [Proofs](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/PROOFS.md) · [Literature correction](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/LITERATURE.md) · [Observed limits](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/RESULTS.json)
+
+## D406 Director disposition
+
+The Director accepts the exact Hall obstruction and preprint premise correction. Finite nonfindings stay provisional and both capped contexts stay incomplete. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md)
