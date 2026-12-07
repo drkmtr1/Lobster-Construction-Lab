@@ -133,7 +133,7 @@
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Use the complete [operative baseline and §H](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). See the [revision 10/v42 transition](evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/README.md) and the unchanged [revision 9 recovery transition](evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md). All earlier packets keep their exact authority, limits and evidence. The Owner controls external Project application.
 
-- **Primary milestone closure objective:** A7, adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/DECISION.md) · [Original residual and preserved A4](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).
+- **Primary milestone closure objective:** A7, adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](evidence/validation/D403_RETAINED_SIGNED_RESCUE/DECISION.md) · [Original residual and preserved A4](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).
 - **Authorized scope:** D403 retained-source comparison and synthesis only, conditional on executed admission before Discovery. [Issued packet](evidence/validation/D403_RETAINED_SIGNED_RESCUE/D403_ISSUED_PACKET.txt). D400 remains closed by Owner STOP.
 
 ## Exact mathematical state
