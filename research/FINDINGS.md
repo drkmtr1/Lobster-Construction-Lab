@@ -9526,3 +9526,53 @@ The Director accepts the ingestion, statistical reconciliation, implementation a
   "supersedes": []
 }
 ```
+
+## D402 signed rank reconstruction and canonical predecessors
+
+Independently reviewed symbolic Development, pending Director C01/S04. A single pendant deletion's cumulative weight discrepancy is its D281 inflation column. Pure ordered multi-leaf compression and signed block widths use exactly the surviving rows, with both palettes and actual original names restored. For the two-addition one-donor case the projected columns characterize all three literal graceful predecessor compressions. A common representative reduces to pure factorable restoration. Actual pinned source ranks and a guarded physical quota matching characterize the remaining smaller-source fiber. [Proofs](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/PROOFS.md) · [Independent challenge](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D402-SIGNED-RANK-RECONSTRUCTION",
+  "investigations": [
+    "D402"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Signed pendant blocks and canonical predecessors",
+  "aliases": [
+    "cumulative compression defects",
+    "donor and recipient columns",
+    "signed marked source fiber"
+  ],
+  "mechanism": "Strict rank-span shifts and surviving weight-block prefixes, with guarded colored matching before complete source assignment.",
+  "input": "Independently graceful Q with actual pendant markers, or independently supplied marked source coordinates and exact compatible quota support.",
+  "topology": "Retained actual parents, optional zero-width representatives and positive sibling groups. A one-donor two-addition log must preserve connected actual lobster topology.",
+  "domain": "Ordinary gracefulness at fixed vertex-block and surviving edge-block order. A separate exact two-leaf compression relaxation allows isolated inversions.",
+  "ports": "Actual retained physical sibling hosts and optional independently selectable auxiliary pendant.",
+  "resources": "Complete rank and difference inventories, disjoint actual pendant names and exact physical quotas.",
+  "output": "Exact conditional named reconstruction and three literal predecessor tests.",
+  "exclusion": "No universal independent marked source selection, new coverage, unrestricted compression order or arbitrary-source robustness.",
+  "dependencies": [
+    "K-D281-SIBLING-RANK-INFLATION",
+    "K-D282-WEIGHTED-BLOCK-RECONSTRUCTION",
+    "K-D284-JOINT-DORMANT-BANKS",
+    "K-D355-ADAPTIVE-RANK-GAP-INDUCTION",
+    "K-D394-MARKED-CORE-JOINT-FIBER"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D402 signed rank reconstruction and canonical predecessors",
+    "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/DECISION.md",
+    "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/CLOSEOUT.md"
+  ],
+  "supersedes": []
+}
+```

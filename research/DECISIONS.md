@@ -2455,3 +2455,7 @@ Record the finite Director disposition and publish the compact records by fast-f
 ## D401 separate acceptance and full S04
 
 The Director accepts the completed D401 provisional Discovery and audited custody at its exact scope. RETAIN A7 on fixed D358 R₀. C02 KEEP. D402 is symbolic synthesis and Development only. [Disposition](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/D401_ACCEPTANCE.md)
+
+## D402 symbolic synthesis and terminal decision boundary
+
+The Owner authorized one symbolic Development stage after D401's separate acceptance, with zero scientific allocation. The reviewed manuscript compares ordered signed blocks, pure adaptive insertion, downward augmentation, marked fibers and A4. Signed canonical predecessor reductions and representative eligibility narrow the joint supply duty, with universal compatibility still open. No new scientific disposition or successor follows. [Single worksheet](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/DECISION.md) · [Terminal closeout](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/CLOSEOUT.md)
