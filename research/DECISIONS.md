@@ -2395,3 +2395,7 @@ ACCEPT exact symbolic vacancy and repair scope. RETAIN A7 on fixed original D358
 ## V5 engineering integration terminal boundary
 
 The existing V5 installation is linked to LCL through a source-bound Windows adapter and independently reviewed disposable qualification. D395 is separately accepted at exact symbolic scope. A7 remains primary on fixed original D358 R₀ and A4 open as alternate. The exact A7 draft file was unavailable. No current science is released. STOP for Research Director V5 engineering acceptance. [Scope and controls](../evidence/validation/LCL_V5_INTEGRATION/QUALIFICATION.md) · [Handoff](../handoffs/CODEX-20261206-lcl-v5-integration.md)
+
+## V5 separate engineering disposition and D396 authority
+
+The Director accepts V5 within tested independent engineering scope. D395 exact symbolic acceptance and PROVISIONAL numbers stay intact. RETAIN A7, A4 OPEN, C02 KEEP r11/v43. The Owner forwarded only D396 and its conditional authority. [Engineering disposition](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/V5_ACCEPTANCE.md)
