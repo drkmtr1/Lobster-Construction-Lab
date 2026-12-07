@@ -107,7 +107,7 @@ class Job:
         self.close(self.handle)
 
 
-def execute(command, limits, stdout, stderr, *, cwd, env, stop=None, observe=None):
+def execute(command, limits, stdout, stderr, *, cwd, env, stop=None, observe=None, poll_seconds=0.025):
     """The child waits on stdin before importing V5 or dispatching any workers."""
     start = time.monotonic()
     reason = None
@@ -138,7 +138,7 @@ def execute(command, limits, stdout, stderr, *, cwd, env, stop=None, observe=Non
                     if reason:
                         job.check(job.kill(job.handle, 90))
                         break
-                    time.sleep(0.025)
+                    time.sleep(poll_seconds)
                 child.wait(timeout=15)
             except BaseException:
                 if child.poll() is None:

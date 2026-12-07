@@ -93,6 +93,13 @@ def main():
         result = run(Path(app), Path(root), cid, ns, Path(control), int(retained))
         emit(result)
         raise SystemExit(int(result["status"] == "paused"))
+    if action == "d399-run":
+        sys.path.append(str(Path(__file__).resolve().parent))
+        from v5_d399 import run
+        root, cid, ns, control, retained, baseline, kind = args
+        result = run(Path(app), Path(root), cid, ns, Path(control), int(retained), int(baseline), kind)
+        emit(result)
+        raise SystemExit(int(result["status"] == "paused"))
     if action not in ("verify", "predecessor"):
         # The embedded interpreter's _pth does not include this script's directory.
         sys.path.append(str(Path(__file__).resolve().parent))

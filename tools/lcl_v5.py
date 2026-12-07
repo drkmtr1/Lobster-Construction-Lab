@@ -21,7 +21,8 @@ from v5_release import inventory, sha
 REPO = Path(__file__).resolve().parents[1]
 APP = Path.home() / "Projects" / "Lobster-Evidence-Collector-V5"
 PRODUCTION = Path.home() / "Projects" / "Lobster-Evidence-Data-v5"
-ADAPTER = ("lcl_v5.py", "v5_native.py", "v5_bridge.py", "v5_release.py", "v5_evidence.py", "v5_d396.py")
+ADAPTER = ("lcl_v5.py", "v5_native.py", "v5_bridge.py", "v5_release.py", "v5_evidence.py", "v5_d396.py",
+           "v5_d399.py", "d397_run.py", "d397_worker.py")
 STAGES = {"sources", "source_only", "starts", "repair", "direct", "lifts", "screens", "fixed", "free", "count"}
 SUPPORT = dict(memory_bytes=1 << 30, processes=4, cpu_ms=45_000, wall_ms=90_000,
                read_stop_bytes=256 << 20, write_stop_bytes=128 << 20, log_stop_bytes=16 << 20)
@@ -93,7 +94,8 @@ def invoke(app, action, args, folder, *, limits=SUPPORT, stop=None, observe=None
     env.pop("LEC5_QA_WATCH", None)
     env.update(TEMP=str(folder), TMP=str(folder))
     result = execute(command, limits, folder / "stdout.txt", folder / "stderr.txt",
-                     cwd=app, env=env, stop=stop, observe=observe)
+                     cwd=app, env=env, stop=stop, observe=observe,
+                     poll_seconds=0.005 if action == "d399-run" else 0.025)
     write_new(folder / "native.json", dict(result, limits=limits))
     if result["stop"] or result["exit_code"] not in (0, 1):
         return result, None
@@ -226,6 +228,26 @@ def require_release(out, plan, release, packet):
             raise ValueError("D396 release exceeds an issued guard")
         if r.get("execution_path") != "d396-guarded-lease":
             raise ValueError("D396 requires the independently qualified one-lease path")
+    if definition.get("task_id") == "D399":
+        from v5_d399 import BUDGETS
+        kind = definition["investigation"]
+        issued = definition["limits"]
+        guard = issued["guard"]
+        for key in ("cpu_ceiling_ms", "wall_ceiling_ms", "read_bytes", "write_bytes",
+                    "memory_bytes", "storage_bytes", "retained_bytes", "log_bytes", "processes"):
+            if type(r["limits"].get(key)) is not int or not 0 < r["limits"][key] <= issued[key]:
+                raise ValueError(f"D399 release exceeds or omits {key}")
+        if (any(r["limits"][k] > v for k,v in guard.items()) or
+                r["max_launches"] > 3 or r.get("execution_path") != "d399-guarded-lease" or
+                r.get("investigation") != kind or kind not in BUDGETS or
+                {k:v for k,v in effective["budget"].items() if v} != BUDGETS[kind] or
+                type(r.get("baseline_storage_bytes")) is not int or r["baseline_storage_bytes"] < 0):
+            raise ValueError("D399 envelope differs from its scoped release")
+        if kind != "A":
+            for ref in (r.get("previous_audit"), r.get("previous_archive")):
+                source = input_path(REPO / ref["path"])
+                if not source.is_relative_to(REPO) or sha(source.read_bytes()) != ref["sha256"]:
+                    raise ValueError("Preceding investigation custody changed")
     return r
 
 
@@ -257,6 +279,10 @@ def register(app, out, plan, release, packet):
         if (out / "REGISTERED.json").exists():
             raise ValueError("Registration already exists")
         ns = "qa" if r is None else "production"
+        if r is not None and r.get("execution_path") == "d399-guarded-lease":
+            from v5_d399 import footprint
+            if footprint(root) != r["baseline_storage_bytes"]:
+                raise ValueError("D399 pre-registration workspace footprint changed")
         result = require_result(invoke(app, "register", [root, out / "FROZEN.json", ns, plan["campaign"]],
                                        out / "registration"))
         if result["campaign"] != plan["campaign"]:
@@ -306,19 +332,27 @@ def check_database(root, plan, out):
         return dict(facts, charges=charges, retained_record_bytes=retained)
 
 
-def actual_charge(native):
+def actual_charge(native, controller=None):
     a = native["measured"]
-    return {"cpu_ms": (a["user_100ns"] + a["kernel_100ns"] + 9999) // 10_000,
-            "wall_ms": native["wall_ms"], "read_bytes": a["read_bytes"], "write_bytes": a["write_bytes"]}
+    controller = controller or {"cpu_100ns":0, "read_bytes":0, "write_bytes":0}
+    return {"cpu_ms": (a["user_100ns"] + a["kernel_100ns"] + controller["cpu_100ns"] + 9999) // 10_000,
+            "wall_ms": native["wall_ms"], "read_bytes": a["read_bytes"] + controller["read_bytes"],
+            "write_bytes": a["write_bytes"] + controller["write_bytes"]}
 
 
 def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
     r = require_release(out, plan, release, packet)
+    d399 = r is not None and r.get("execution_path") == "d399-guarded-lease"
     registration = read_json(out / "REGISTERED.json")
     if registration["release_sha256"] != (sha(release.read_bytes()) if r else None):
         raise ValueError("Registered release identity changed")
     root = workspace(plan, out)
     with sole_dispatch(out):
+        metering = None
+        if d399:
+            from d397_run import Controller
+            metering = Controller()
+            begin = metering.sample()
         before = check_database(root, plan, out)
         if resume:
             if (before["status"] != "paused" or before["reason"] != "operator pause"
@@ -340,7 +374,7 @@ def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
             if (old["stop"] or old["measured"]["active_processes"] or disposition["status"] != "PAUSED"
                     or disposition["native"] != old_public):
                 raise ValueError("An earlier launch needs recovery disposition")
-            for k, amount in actual_charge(old).items():
+            for k, amount in (disposition["account_charge"] if d399 else actual_charge(old)).items():
                 spent[k] += amount
         if disposition is not None and disposition["after"] != before:
             raise ValueError("The stored checkpoint changed since the last drained launch")
@@ -351,7 +385,7 @@ def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
             if limits[guard] <= 0:
                 raise ValueError(f"The shared {key} allowance is exhausted")
         idx = f"launch-{len(prior)+1:04d}"
-        guarded = r is not None and r.get("execution_path") == "d396-guarded-lease"
+        guarded = d399 or r is not None and r.get("execution_path") == "d396-guarded-lease"
         if guarded:
             prior_logs = sum((out / ledger.stem / name).stat().st_size
                              for ledger in prior for name in ("stdout.txt", "stderr.txt"))
@@ -362,20 +396,36 @@ def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
         if guarded:
             from v5_d396 import Lease
             gate = Lease(out / idx)
+            latest = {}
+
+            def observe(sample):
+                latest.update(sample)
+
             def allow():
                 reason = stop() if stop is not None else None
+                if d399 and not reason:
+                    ch = actual_charge({"measured":latest, "wall_ms":0},
+                                       {k:v-begin[k] for k,v in metering.sample().items()})
+                    if (ch["cpu_ms"] >= limits["cpu_ms"] or ch["read_bytes"] >= limits["read_stop_bytes"]
+                            or ch["write_bytes"] >= limits["write_stop_bytes"]):
+                        reason = "D399 combined controller and native guard"
                 return reason or gate.grant()
             args = [root, plan["campaign"], "production", out / idx, total["retained_bytes"]]
-            native, value = invoke(app, "d396-run", args, out / idx, limits=limits, stop=allow)
+            if d399:
+                args.extend((r["baseline_storage_bytes"], r["investigation"]))
+            native, value = invoke(app, "d399-run" if d399 else "d396-run", args, out / idx,
+                                   limits=limits, stop=allow, observe=observe if d399 else None)
         else:
             args = ["--root", root] + ([] if r else ["--qa"]) + ["resume", plan["campaign"]]
             native, value = invoke(app, "cli", args, out / idx, limits=limits, stop=stop)
         after = check_database(root, plan, out)
         status = ("INCOMPLETE" if native["stop"] or value is None or after["status"] in ("running", "limited")
                   else after["status"].upper())
-        actual = actual_charge(native)
-        if (any(spent[k] + used > total[k] for k, used in actual.items())
-                or actual["cpu_ms"] > limits["cpu_ms"] or actual["wall_ms"] > limits["wall_ms"]
+        controller = {k:v-begin[k] for k,v in metering.sample().items()} if d399 else None
+        actual = actual_charge(native, controller)
+        ceilings = {**total, "cpu_ms":total["cpu_ceiling_ms"], "wall_ms":total["wall_ceiling_ms"]} if d399 else total
+        if (any(spent[k] + used > ceilings[k] for k, used in actual.items())
+                or not d399 and (actual["cpu_ms"] > limits["cpu_ms"] or actual["wall_ms"] > limits["wall_ms"])
                 or r and after["retained_record_bytes"] > total["retained_bytes"]):
             status = "EXCEEDED_LIMIT_HOLD"
         if guarded and prior_logs + sum((out / idx / name).stat().st_size
@@ -383,6 +433,12 @@ def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
             status = "EXCEEDED_LIMIT_HOLD"
         record = {"status": status, "v5": value, "before": before, "after": after, "native": native,
                   "evidence": "engineering fixture" if r is None else "PROVISIONAL pending LCL scope and review"}
+        if d399:
+            from v5_d399 import footprint
+            growth = max(0,footprint(root)-r["baseline_storage_bytes"])
+            record.update(account_charge=actual, controller_charge=controller, workspace_growth=growth)
+            if growth > total["storage_bytes"]:
+                record["status"] = "EXCEEDED_LIMIT_HOLD"
         write_new(out / idx / "DISPOSITION.json", record)
         return record
 

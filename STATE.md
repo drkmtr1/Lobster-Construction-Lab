@@ -125,7 +125,7 @@
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Use the complete [operative baseline and §H](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). See the [revision 10/v42 transition](evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/README.md) and the unchanged [revision 9 recovery transition](evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md). All earlier packets keep their exact authority, limits and evidence. The Owner controls external Project application.
 
-- **Primary milestone closure objective:** A7, adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md) · [Original residual and preserved A4](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).
+- **Primary milestone closure objective:** A7, adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/DECISION.md) · [Original residual and preserved A4](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).
 - **Authorized scope:** D399 only, one shared finite Discovery campaign with sequential conditional A, B and C investigations and separate qualifying replacements.
 
 ## Exact mathematical state
@@ -200,4 +200,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Freeze the shared D399 roster and qualify A before its initial release.**
+**Verify the live D399 admission checkpoint, then release A and proceed through custody-gated B and C.**

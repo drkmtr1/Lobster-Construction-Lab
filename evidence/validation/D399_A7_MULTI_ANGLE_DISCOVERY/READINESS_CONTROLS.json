@@ -1,0 +1,898 @@
+{
+  "cpu_s": 4.484375,
+  "disposition": "PASS",
+  "fixture_root": "runs\\d399-disposable-86b126f671",
+  "installation": {
+    "effective_coordinator_sha256": "4fbbe0a2adbd99020b749f4aef023c1a4eab83f42faa39f1798ba8df57978fc8",
+    "files": {
+      "ENGINEERING-ACCEPTANCE.md": "768231410cebc0df024ba9cb17d345ef4d453a34c64d6a8f6ff735dd17bbd49a",
+      "Empty-Production-Workspace/v5.sqlite3": "e9440e9418eef975ae07309be3f17ba0a6dc3104fb4dff71a2c76fe3c5998580",
+      "INDEPENDENT-REVIEW.md": "fdaa29a32f5aad1d78f5f8f72b6d61a7485f0aba27908f8e1c1495fdf87c6a89",
+      "Launch-Dashboard.cmd": "5962bb9847d1a6c23c1f53a055ff85736eb8406f94dec37196051e9de34ed581",
+      "Qualification/Browser/Dashboard-Collision.png": "d4ca66377bca435f58e21cd65a9c9f816fe38960a529d2e0fec49167886e14d8",
+      "Qualification/Browser/Dashboard-Findings.png": "05f23a8ac170a60e24b9ac15f0532f9f289d1bfdee055deb2442a2c43eaa4ad9",
+      "Qualification/Disposable-controls/dashboard.json": "d178204789eeb1ba273d913ca353cd2b68ef50fdd5cedf037421191f9f812c40",
+      "Qualification/Disposable-controls/full.zip": "84e8bdbac716cd7f71969bca54951fd78d22989893ef37acd43845ed05a81c8f",
+      "Qualification/Disposable-controls/incremental.zip": "ddca45d424b2bc4f81be8d9e907eb0cb7d6afb3f302d07dbe19adf104088fcc9",
+      "Qualification/Disposable-controls/selected.zip": "66c89fcbaf18981c0a7baed6ed6b1a8bcc5a5e51429dd94692a2a90db842d21e",
+      "Qualification/Receipts/browser.json": "92bcb6909aa48e524b42871d7fc687b06966d0a93c3d806563976b8177d8c34f",
+      "Qualification/Receipts/empty-production.json": "c27be7d313ad7560f0d04823036d9c3440f380692717aef67ae87698f5b3fbb7",
+      "Qualification/Receipts/engineering.json": "1bc0b47c09bf10744bf99a901b733eb6a443d7627248987716dd3b7bff12345e",
+      "Qualification/Receipts/independent-verification.json": "47b43afdb00f8cbd80a9f2f94cf3f05d917412101ff95013c166b736c3d24a65",
+      "Qualification/Receipts/mathematical-replay.json": "7c7f934a066ff99dc119d6e8b800e1410a291fc3fd80809fb23abb8873c74554",
+      "Qualify-This-PC.cmd": "a594ca8cdb6b0c1cc35a58086420dbf4925050158bd360c6fcbb2541dd83f6e1",
+      "README.md": "0b3329de9e51775e22e159deea31253bd9082d020deab3ead4e87605da9b378d",
+      "Replay-Release-QA.cmd": "49512942e3ac45a5a5a6061ffe85b102aa181e705e1212ea57c45c82c3fa1c9b",
+      "SCIENTIFIC-USEFULNESS.md": "60643bd92c2375ab8593e2b27f060b3dd3df892acfeca2a3845c1c35b30ccaf6",
+      "Verify-Archive.cmd": "541d2b010aee4a03fb385f472d5e6ffaf268a21cfc0b2fb9a552cbf5fac66b9b",
+      "campaign.py": "6f3b74dfa306b9942472939d43f34703f029200f971417cc6547c451d93d270c",
+      "collector.py": "99c7f5ebf750ac84dcf9eb4a800ea8060beb049b81cc7cebe4a47e9eb23f14a9",
+      "common.py": "6cc532f7e633459085bf89f4a9e5fec98bdc64d1b957ef53b07b9a7b654e2824",
+      "comparison.py": "34a2896ec0f623408aac6bdbea13720a32f5dd4b73a3651d94f2bea81907088a",
+      "contexts_v5.py": "70957e5baa11406e891f40af703385833b62e574a631f0c26ab34753a8e78327",
+      "coordinator.py": "00da3122155ac845a322fb40b19f94eaea2ce6546c9a81bdb4c753521308fe9f",
+      "dashboard.html": "2b6c7047028faa800530a163e84ddc5411224701b8aec078c0faa1b8c660ae3b",
+      "dashboard.py": "8353709541902a75fcce94fbba6ab82f8b4f0a5a031b80dcc06240a35468c3cd",
+      "docs/CAMPAIGNS.md": "6a92af4d78be5be7f4360844083836b92652faf697f3e9f2287f770b6a63f088",
+      "docs/EVIDENCE.md": "3d4b53a94040c6f857df38fb253d78adb8c34f0fb0144cba48d78d0523d69c2b",
+      "engine.py": "b89e66a8c42613bc13b335a93a1dec8e677c48d52a07162ad6f9eb40f110d2ec",
+      "engine_graph.py": "08ffb2a8fd5c4c888105c3b4a63cfd684460b94be7b9733e97160308a2fb5a92",
+      "engine_search.py": "91fa4c7dbbe08155bd36e86bd07e26ba432d8248d84707f213614e716a1af012",
+      "evidence.py": "189c78c54a0f00597e2be7193e72dc2f267f13ab492b49e5c5b8357969da5f8f",
+      "graph.js": "225a789a51643873a7c2f6158c8be91189b44bf3ccfd025755cd6c833a5435f0",
+      "lobster.cmd": "70a4a460c7f3ca4d6e19bdb1844f6735b3abb5862f288bdc500ba454e50ab463",
+      "minimize.py": "ada74d06ff81de6898a13cf273fe226294230886b4c7d356659fdb5194efaaab",
+      "opencl_service.py": "bd366f00845817b6b7ec6b252e46f09eb07d8d141171c0a3596edff29642bc36",
+      "operator_api.py": "b715c54fb60e2bf33b62ec9d9f85ef0e0dd1bb2ee6192ccdef698ee24060dd0c",
+      "qualify.py": "0ec6274d768f8c5f34dd33745baeb7a278316b13412648dd84e72e8203b83f1a",
+      "review_links.py": "2821ede379a8fbfc4acd9435ed8700140fa148b13b91cae271654d501039eb9c",
+      "source_search.py": "54060d69c269dfc7c6aa8ebab8fd21465d796f772471e3949d78ccb3c0694801",
+      "structures.py": "aa1fa43532fd472050ff7c2448c82999185da87979979ac38ba77e536e55ab67",
+      "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/audit_qa.py": "ddbc613f2fd316880157272e443a6c7cc17487f9e064c766124793994569f3d3",
+      "tests/compute_fixture.py": "661f1a43a8ff7285ac30e8d28d38685d00277dd694815c031c3ef404a955a405",
+      "tests/test_comparison.py": "532304450de0df55d9b1be605b911d44dc5138ae70e4de88b06c954d45be356a",
+      "tests/test_contexts.py": "bb8260e3a6093d3d816b9762131252fd507cba82e97b612e7451f755889f5e11",
+      "tests/test_coordinator.py": "8ccfdaea19e33fd3a67c293037055a871d1b563c855710863f0a4da56ffa788f",
+      "tests/test_engine.py": "eb4c6710c901a2bc29f58e6eab66800683fe4d8c510fc247b1d8cf8efc44d615",
+      "tests/test_minimize.py": "ff23499ff7382219899e390758c2398543ebfa90a6246c31d515e775a51cbfab",
+      "tests/test_operator.py": "dc8459077ff2c7217b29b497b8bb4f7cd8a50a448ef33207a911d6d03eadab18",
+      "tests/test_review_links.py": "73670a25a5a3eef969737627ae99df3695267edcea656c112ff55f340e95fa31",
+      "tests/test_scoring_boundary.py": "21e5d165959f32f81959ee3094f089dd477b3f2cefaa80f7d0b4713aad6f5b63",
+      "tests/test_source_search.py": "9488ac79aaecfcccba34ee558f83915386ce8d6d34d4aa93e4ad1151017ef793",
+      "tests/test_verify.py": "2a5c01a23ddcaa48313d6f03dd75f91d6b0a629f7e1c4070dcefd9c35d040b70",
+      "tests/test_workspace.py": "d97aadb0ea3f15ef2aa1fc1fc3c6a40609424211b79de2f5d4f213648fd6e447",
+      "ui.css": "31529fd6d686c42994039de0ee9c360270b1f4510c104fbfd338de746d73eb71",
+      "ui.js": "a89b31657a90bcfdff40870c19866678a7af58978cdf141874b19921cd6704c7",
+      "verify.py": "075e88c80c4b793a42ab8844f55cdf98c32bfe0ef0e8f5e8de235938aa65c8ea",
+      "verify_science.py": "9a7f4d5ea9487352aa53e7ae62222a28b5c0cf3ff269bd4c3e1d37c3dca2e021",
+      "windows-runtime/LICENSE.txt": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419",
+      "windows-runtime/_asyncio.pyd": "c77de90cad749087a0c5dc5e19d78d24f6ef44e7e5ac19b8420cfc0cea62395d",
+      "windows-runtime/_bz2.pyd": "65f610646d10d5babea080e060d244b546ec52c54012e5e937dc72dcc2e2e7bc",
+      "windows-runtime/_ctypes.pyd": "0e56107a891100535f2da79d85a5ae65ff1227b4765bd108f8593ac1a1110d81",
+      "windows-runtime/_decimal.pyd": "aeacfead2befcc0768063a037bb64bd32109ae09cb144e5f571b04dd7965db9d",
+      "windows-runtime/_elementtree.pyd": "5009a9a53c03ef8387443b5cf6ce08e5c3a79727466a0b931c5bbca915bf89ca",
+      "windows-runtime/_hashlib.pyd": "03d233dbace599168eaffec823de6ed7beec8c2a4ebfe9b8a3d8e042a59af3ba",
+      "windows-runtime/_lzma.pyd": "e3deecc1f59a3b811c608861decd84de1e8df8bafd5e2b39188861318c5a38cf",
+      "windows-runtime/_msi.pyd": "b49332bae154ebdd8c3d5e7ddfdde336d9c47f91ba028dc67bafb2420b3dbb5c",
+      "windows-runtime/_multiprocessing.pyd": "2c636df7059cb0dd7e978dd735c7c5c8ddb09cf94754cf9e232296b96c5c545a",
+      "windows-runtime/_overlapped.pyd": "662126ff80c3a1b4cedf74074029c12ae4743e6d3b37376e39ac70aacb7d4d3c",
+      "windows-runtime/_queue.pyd": "48e76e0ad63f6932b4a77b5819f41c1e7595636ca8d9e824f0943a14b8bb5035",
+      "windows-runtime/_socket.pyd": "3efa4636cf9e350856f6927d67a4c2564bf9bd2758a00bbf17d3aece5b60016d",
+      "windows-runtime/_sqlite3.pyd": "64b51df2805c58b023a875e8ae3be7ac7f61ef664f32ca6c90f6315da47ef0bc",
+      "windows-runtime/_ssl.pyd": "0bc527d2dbc50009f43b2ed5d5982c4f63f4b647647ffa9eda612dcda80f6040",
+      "windows-runtime/_uuid.pyd": "acce4f281d7ffb2dec0997527faf25b1df62ad7bd3032c568ddcf65c90edc867",
+      "windows-runtime/_wmi.pyd": "a980f1e7a29842bd946863fc2693fbeb555a9dc0f9e1630dfed9a2fcdef3ece2",
+      "windows-runtime/_zoneinfo.pyd": "76f1439cda82ab6976df6ba505c4079444703f6d44d8b0259ce59c0ff4279fb4",
+      "windows-runtime/libcrypto-3.dll": "ccfffddcd3defb8d899026298af9af43bc186130f8483d77e97c93233d5f27d7",
+      "windows-runtime/libffi-8.dll": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+      "windows-runtime/libssl-3.dll": "007142039f04d04e0ed607bda53de095e5bc6a8a10d26ecedde94ea7d2d7eefe",
+      "windows-runtime/pyexpat.pyd": "d615e193d1affcdbfe504e90d3621cbdcff94bf72b79d899126534507fd6d27a",
+      "windows-runtime/python.cat": "5d85439736ae088d9680b391e2bca55ca7e9cc5b41a12ebe8e2f554506c7e72e",
+      "windows-runtime/python.exe": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+      "windows-runtime/python3.dll": "fb975a606e7fbf74f64260e3f60c3490b4f74a183c0926fd6ed1ac4c52ac7b1c",
+      "windows-runtime/python312._pth": "e13f935b36f3bee77503c5986cefc2353ffb6c7a9eaa3da1e0c625d19f2b5252",
+      "windows-runtime/python312.dll": "9a0e3435aaa680d868150f87ab3e388ad2eebc22f87e036155c7b4eda8cd2120",
+      "windows-runtime/python312.zip": "fb131c0ef7e35cc5250a74c8cd18744bf4115fb8163710711f3758d7df3d1f88",
+      "windows-runtime/pythonw.exe": "d72294fb338bc2fc8896d25a7395a4db466425427e1559e77185d5135a830681",
+      "windows-runtime/select.pyd": "d4d7181b11db0bd22a6cd5cda6f8583d1f5c77615fd0a6ca33350619d6e0438a",
+      "windows-runtime/sqlite3.dll": "8daa45684bf6688fca28d956b2e8942f2fa98f656675ce68e6d61dd869848a7a",
+      "windows-runtime/unicodedata.pyd": "208ee1cd3cbad0828433ca7246b05be2b1ff5569983d27d296c0b38888585488",
+      "windows-runtime/vcruntime140.dll": "052ad6a20d375957e82aa6a3c441ea548d89be0981516ca7eb306e063d5027f4",
+      "windows-runtime/vcruntime140_1.dll": "6a99bc0128e0c7d6cbbf615fcc26909565e17d4ca3451b97f8987f9c6acbc6c8",
+      "windows-runtime/winsound.pyd": "100e8d676777603c7258daf9b2f23ef001f09f1596d8708de359326fff72bddd",
+      "work.py": "6f3cb41b1e15bbff282f5118ac1a342884aa763bf56a0640e1b935f25300ab92"
+    },
+    "manifest_sha256": "a2ec21367bbb0d1486296f7689df6a33c3ac57b6c714bb02b069a5f273e1c0d0",
+    "observed_package_cache": {
+      "__pycache__/campaign.cpython-312.pyc": "db710c178a0ef3107e7ccf19ec18b593ece44a3afd2f65892f3d4405f90f0c0c",
+      "__pycache__/common.cpython-312.pyc": "4bfe163bbcb53a450cce685f2739af060e15a2b6ead42a8371d55defdca5169b",
+      "__pycache__/contexts_v5.cpython-312.pyc": "72702003176b54d7cccdb339ba0d43822657780e571e00b4361b95f19c557136",
+      "__pycache__/coordinator.cpython-312.pyc": "5509cab13fe90fec6121f5840fda8db3baa5c40947a8650172ba3d601be3e58f",
+      "__pycache__/dashboard.cpython-312.pyc": "af56249f4242088b553def159f8c5030c59a64a0d3e89bd364f6465db5d1536a",
+      "__pycache__/engine.cpython-312.pyc": "1d01ca54e40d2b01f10e998042c79b0191941fd07eb4e5308e2d98e2505a7c6a",
+      "__pycache__/engine_graph.cpython-312.pyc": "7f6ed84ad910e08dda7eaa3e1ecaabb0e9f09d60d676ce9348fa8629216ac567",
+      "__pycache__/engine_search.cpython-312.pyc": "bc67f7d601faaed367c7aca1244122168fc7ac07d34740b58c26880734dafba7",
+      "__pycache__/evidence.cpython-312.pyc": "953a297f3bff2d910059874c985a7482868b9911196f0fbed8f378f85f0ceece",
+      "__pycache__/opencl_service.cpython-312.pyc": "a87d389dc48a346a9b2ac5115260f0122e99585a5f339d74db61e8d057562575",
+      "__pycache__/operator_api.cpython-312.pyc": "c36e3417f2247fd3aa8da27ec1de19dd5bc441d7d1bc7cfcd3cbf8dee422bec2",
+      "__pycache__/source_search.cpython-312.pyc": "2d36a41d22ef89338fcfccd78118a4e36015b3c80c6f2c16fa88f647bb2d97b1",
+      "__pycache__/verify.cpython-312.pyc": "479b8da9c6f9c5ed530f8a15402592ad028d467286bf097cfb0e70a4dc8439e1",
+      "__pycache__/work.cpython-312.pyc": "73586398f324c1788535936d6e86eba1856bb776c96faaa034fa1372cf4886b7",
+      "tests/__pycache__/__init__.cpython-312.pyc": "b493fd889ebc86f1adc5e8d9e895796ddada8725471ced09cd58625747747376",
+      "tests/__pycache__/audit_qa.cpython-312.pyc": "ac80168d32bb884e7745e4fd76c824fb416f60d63c6b26aa758fa41f9a761707"
+    }
+  },
+  "phases": {
+    "A": {
+      "checks": {
+        "lift_geometries": [
+          [
+            "collision",
+            "coincident",
+            12
+          ],
+          [
+            "collision",
+            "coincident-arm",
+            24
+          ],
+          [
+            "collision",
+            "distinct",
+            60
+          ],
+          [
+            "collision",
+            "distinct-arm",
+            120
+          ],
+          [
+            "collision",
+            "single",
+            100
+          ],
+          [
+            "lift",
+            "single",
+            4
+          ]
+        ],
+        "matched": null,
+        "records": [
+          [
+            "lifts",
+            "collision",
+            316
+          ],
+          [
+            "lifts",
+            "lift",
+            4
+          ],
+          [
+            "sources",
+            "source",
+            20
+          ],
+          [
+            "sources",
+            "start",
+            36
+          ],
+          [
+            null,
+            "incomplete",
+            3
+          ],
+          [
+            null,
+            "unvisited",
+            16
+          ]
+        ],
+        "repair_maximum_visits": 0,
+        "used": {
+          "lifts": 321,
+          "sources": 192
+        }
+      },
+      "database_growth_bytes": 8019968,
+      "exclusive_native_group": true,
+      "lease_count": 65,
+      "max_sample_delta": {
+        "kernel_100ns": 937500,
+        "read_bytes": 4764800,
+        "user_100ns": 7031250,
+        "write_bytes": 5506400
+      },
+      "native": {
+        "exit_code": 0,
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 9062500,
+          "peak_process_commit": 28643328,
+          "peak_tree_commit": 50876416,
+          "read_bytes": 38966035,
+          "total_processes": 3,
+          "user_100ns": 266250000,
+          "write_bytes": 71501532
+        },
+        "stop": null,
+        "wall_ms": 27936
+      },
+      "raw_control_sha256": "db6654205263904e0bcea67a919ff2a0a21db75fb7a98bdfd5032c74758a0334",
+      "result": {
+        "id": "d399-fixture-A-0d99b9323e",
+        "metrics": {
+          "committed_chunks": 65,
+          "coordinator_cpu_seconds": 1.234375,
+          "cpu_score_batches": 0,
+          "device_qualification": {
+            "reason": "GPU disabled by frozen manifest",
+            "status": "disabled"
+          },
+          "effective_workers": 1,
+          "fallback_reasons": {},
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_kernel_ns": null,
+          "gpu_profiled_batches": 0,
+          "gpu_queue_ns": null,
+          "gpu_shared_buffer_peak": 0,
+          "gpu_utilization_percent": null,
+          "host_pid": 32036,
+          "logical_evidence_bytes": 7391488,
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "peak_active": 1,
+          "peak_backlog": 1,
+          "peak_resident_bytes": 68648960,
+          "reason": "all registered streams complete",
+          "sampled_storage_peak": 19999648,
+          "status": "complete",
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 27.77456700001494,
+          "worker_cpu_scope": "returned chunks only",
+          "worker_cpu_seconds": 25.953125,
+          "workspace_bytes": 10966432,
+          "writer_bytes": 56686003
+        },
+        "reason": "all registered streams complete",
+        "status": "complete"
+      }
+    },
+    "B": {
+      "checks": {
+        "lift_geometries": [],
+        "matched": null,
+        "records": [
+          [
+            "repair",
+            "near_miss",
+            1
+          ],
+          [
+            "starts",
+            "start",
+            96
+          ],
+          [
+            "starts",
+            "witness",
+            6
+          ],
+          [
+            null,
+            "incomplete",
+            7
+          ],
+          [
+            null,
+            "unvisited",
+            21
+          ]
+        ],
+        "repair_maximum_visits": 512,
+        "used": {
+          "direct": 1152,
+          "repair": 802,
+          "starts": 96
+        }
+      },
+      "database_growth_bytes": 643072,
+      "exclusive_native_group": true,
+      "lease_count": 258,
+      "max_sample_delta": {
+        "kernel_100ns": 625000,
+        "read_bytes": 3010390,
+        "user_100ns": 937500,
+        "write_bytes": 666889
+      },
+      "native": {
+        "exit_code": 0,
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 7343750,
+          "peak_process_commit": 18530304,
+          "peak_tree_commit": 36925440,
+          "read_bytes": 10200971,
+          "total_processes": 3,
+          "user_100ns": 6093750,
+          "write_bytes": 27699616
+        },
+        "stop": null,
+        "wall_ms": 2981
+      },
+      "raw_control_sha256": "c5ed697cab01084d10d905f6f4983c6ee8389ee374d9b652fc4ddaf98f36008d",
+      "result": {
+        "id": "d399-fixture-B-654aa51a86",
+        "metrics": {
+          "committed_chunks": 258,
+          "coordinator_cpu_seconds": 0.890625,
+          "cpu_score_batches": 12,
+          "device_qualification": {
+            "reason": "GPU disabled by frozen manifest",
+            "status": "disabled"
+          },
+          "effective_workers": 1,
+          "fallback_reasons": {},
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_kernel_ns": null,
+          "gpu_profiled_batches": 0,
+          "gpu_queue_ns": null,
+          "gpu_shared_buffer_peak": 0,
+          "gpu_utilization_percent": null,
+          "host_pid": 12196,
+          "logical_evidence_bytes": 267201,
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "peak_active": 1,
+          "peak_backlog": 1,
+          "peak_resident_bytes": 55566336,
+          "reason": "all registered streams complete",
+          "sampled_storage_peak": 15968480,
+          "status": "complete",
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 2.8281283999967854,
+          "worker_cpu_scope": "returned chunks only",
+          "worker_cpu_seconds": 0.046875,
+          "workspace_bytes": 6917864,
+          "writer_bytes": 26165848
+        },
+        "reason": "all registered streams complete",
+        "status": "complete"
+      }
+    },
+    "C": {
+      "checks": {
+        "lift_geometries": [
+          [
+            "lift",
+            "coincident",
+            4
+          ],
+          [
+            "lift",
+            "single",
+            6
+          ]
+        ],
+        "matched": {
+          "exact_matches": 6,
+          "fixed_anchored": 6,
+          "free_anchored": 6,
+          "matched_outcomes": {
+            "incomplete/incomplete": 1,
+            "lift/lift": 5
+          }
+        },
+        "records": [
+          [
+            "fixed",
+            "incomplete",
+            1
+          ],
+          [
+            "fixed",
+            "lift",
+            5
+          ],
+          [
+            "fixed",
+            "source",
+            5
+          ],
+          [
+            "free",
+            "exhausted",
+            112
+          ],
+          [
+            "free",
+            "incomplete",
+            1
+          ],
+          [
+            "free",
+            "lift",
+            5
+          ],
+          [
+            "free",
+            "screen",
+            88
+          ],
+          [
+            "free",
+            "source",
+            5
+          ],
+          [
+            "screens",
+            "capacity",
+            8
+          ],
+          [
+            "screens",
+            "screen",
+            48
+          ],
+          [
+            "source_only",
+            "exhausted",
+            3
+          ],
+          [
+            "source_only",
+            "incomplete",
+            2
+          ],
+          [
+            "source_only",
+            "screen",
+            1
+          ],
+          [
+            "source_only",
+            "source",
+            1
+          ],
+          [
+            "sources",
+            "source",
+            96
+          ],
+          [
+            "sources",
+            "start",
+            48
+          ],
+          [
+            null,
+            "incomplete",
+            10
+          ],
+          [
+            null,
+            "unvisited",
+            10
+          ]
+        ],
+        "repair_maximum_visits": 0,
+        "used": {
+          "fixed": 1024,
+          "free": 1024,
+          "screens": 128,
+          "source_only": 192,
+          "sources": 192
+        }
+      },
+      "database_growth_bytes": 6062080,
+      "exclusive_native_group": true,
+      "lease_count": 320,
+      "max_sample_delta": {
+        "kernel_100ns": 625000,
+        "read_bytes": 7816652,
+        "user_100ns": 1562500,
+        "write_bytes": 7841876
+      },
+      "native": {
+        "exit_code": 0,
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 20937500,
+          "peak_process_commit": 38027264,
+          "peak_tree_commit": 64282624,
+          "read_bytes": 678058631,
+          "total_processes": 3,
+          "user_100ns": 68906250,
+          "write_bytes": 692668354
+        },
+        "stop": null,
+        "wall_ms": 11098
+      },
+      "raw_control_sha256": "4e12d19780f6c9d11106f42d0c8b6d3687eee7dafd1d5748853b819c291b736c",
+      "result": {
+        "id": "d399-fixture-C-f21c7ddd78",
+        "metrics": {
+          "committed_chunks": 320,
+          "coordinator_cpu_seconds": 5.578125,
+          "cpu_score_batches": 0,
+          "device_qualification": {
+            "reason": "GPU disabled by frozen manifest",
+            "status": "disabled"
+          },
+          "effective_workers": 1,
+          "fallback_reasons": {},
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_kernel_ns": null,
+          "gpu_profiled_batches": 0,
+          "gpu_queue_ns": null,
+          "gpu_shared_buffer_peak": 0,
+          "gpu_utilization_percent": null,
+          "host_pid": 6716,
+          "logical_evidence_bytes": 3065032,
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "peak_active": 1,
+          "peak_backlog": 1,
+          "peak_resident_bytes": 79527936,
+          "reason": "all registered streams complete",
+          "sampled_storage_peak": 24309576,
+          "status": "complete",
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 10.94046799998614,
+          "worker_cpu_scope": "returned chunks only",
+          "worker_cpu_seconds": 1.671875,
+          "workspace_bytes": 8620584,
+          "writer_bytes": 553878390
+        },
+        "reason": "all registered streams complete",
+        "status": "complete"
+      }
+    },
+    "interrupt": {
+      "checks": {
+        "committed_prefix": 24,
+        "pending": 0
+      },
+      "database_growth_bytes": 1346648,
+      "exclusive_native_group": true,
+      "lease_count": 3,
+      "max_sample_delta": {
+        "kernel_100ns": 625000,
+        "read_bytes": 3095385,
+        "user_100ns": 1093750,
+        "write_bytes": 857153
+      },
+      "native": {
+        "exit_code": 90,
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 1093750,
+          "peak_process_commit": 17805312,
+          "peak_tree_commit": 36343808,
+          "read_bytes": 5953719,
+          "total_processes": 3,
+          "user_100ns": 2343750,
+          "write_bytes": 1601457
+        },
+        "stop": "D399 disposable measured pre-dispatch interruption",
+        "wall_ms": 400
+      },
+      "raw_control_sha256": "d5d46a6baa5fc8021ae2d2d7387c5dd2ed9bb82b0c9e1a92751f998745065ecd",
+      "result": null
+    },
+    "retention": {
+      "checks": {
+        "blocked_before_first_lease": true
+      },
+      "database_growth_bytes": 110592,
+      "exclusive_native_group": true,
+      "lease_count": 0,
+      "max_sample_delta": {
+        "kernel_100ns": 468750,
+        "read_bytes": 2635649,
+        "user_100ns": 781250,
+        "write_bytes": 58773
+      },
+      "native": {
+        "exit_code": 0,
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 468750,
+          "peak_process_commit": 15011840,
+          "peak_tree_commit": 16285696,
+          "read_bytes": 2635649,
+          "total_processes": 2,
+          "user_100ns": 781250,
+          "write_bytes": 58773
+        },
+        "stop": null,
+        "wall_ms": 164
+      },
+      "raw_control_sha256": "6c3c1704a817e62b29617dd344230bb00c55bfbb3c2f31b226b90fc103a25501",
+      "result": {
+        "id": "d399-fixture-A-84f0b6a9b7",
+        "metrics": {
+          "committed_chunks": 0,
+          "coordinator_cpu_seconds": 0.015625,
+          "cpu_score_batches": 0,
+          "device_qualification": {
+            "reason": "GPU disabled by frozen manifest",
+            "status": "disabled"
+          },
+          "effective_workers": 1,
+          "fallback_reasons": {},
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_kernel_ns": null,
+          "gpu_profiled_batches": 0,
+          "gpu_queue_ns": null,
+          "gpu_shared_buffer_peak": 0,
+          "gpu_utilization_percent": null,
+          "host_pid": 16196,
+          "logical_evidence_bytes": 0,
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "peak_active": 0,
+          "peak_backlog": 0,
+          "peak_resident_bytes": 24887296,
+          "reason": "D399 pre-dispatch retained or storage headroom",
+          "sampled_storage_peak": 123008,
+          "status": "limited",
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 0.01662360000773333,
+          "worker_cpu_scope": "returned chunks only",
+          "worker_cpu_seconds": 0,
+          "workspace_bytes": 123008,
+          "writer_bytes": 0
+        },
+        "reason": "D399 pre-dispatch retained or storage headroom",
+        "status": "limited"
+      }
+    },
+    "wal": {
+      "after_reader_drained": 0,
+      "blocked_wal_bytes": 20212752,
+      "oversized_startup_denied": true,
+      "oversized_wire_denied": true
+    }
+  },
+  "raw_custody": [
+    {
+      "bytes": 659279,
+      "path": "runs/d399-disposable-86b126f671/CONTROLS.json",
+      "sha256": "714c32783f44c14ad289a5483b65d8d3cfcc1e91ab01a9f63b583444496882b6"
+    },
+    {
+      "bytes": 545,
+      "path": "runs/d399-disposable-86b126f671/A/config.json",
+      "sha256": "fb671cf914a3b8a99c868a2b95ba94c26462fc1452ef3f0e2d655620ea271c0c"
+    },
+    {
+      "bytes": 15749,
+      "path": "runs/d399-disposable-86b126f671/A/named.json",
+      "sha256": "c87bc1b92af66d0566a1dfcfe0dc17a55b683e4d0652225db7a43d7d75fb0341"
+    },
+    {
+      "bytes": 27968,
+      "path": "runs/d399-disposable-86b126f671/A/prepared.json",
+      "sha256": "d390004b7cdc0aaa4471358758d5b26d49ec1a0fad3583bb7d32b9b111f3d6be"
+    },
+    {
+      "bytes": 15034780,
+      "path": "runs/d399-disposable-86b126f671/A/RAW_CONTROL.json",
+      "sha256": "db6654205263904e0bcea67a919ff2a0a21db75fb7a98bdfd5032c74758a0334"
+    },
+    {
+      "bytes": 530,
+      "path": "runs/d399-disposable-86b126f671/A/active/native.json",
+      "sha256": "e1d6656dfc5a0abdd64ac8136bda12a9ba652c7981ea6bd65f782c0a9d8b2e31"
+    },
+    {
+      "bytes": 1177,
+      "path": "runs/d399-disposable-86b126f671/A/active/stdout.txt",
+      "sha256": "b214613b1a2187e232dc909d52c40ea4caf134e1e5912e2e351126ed09525954"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-86b126f671/A/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 555,
+      "path": "runs/d399-disposable-86b126f671/B/config.json",
+      "sha256": "abb7d7b70755b6f8e576ba8a7f4729de28509a4aca35a88fe6af8d561feffd45"
+    },
+    {
+      "bytes": 18366,
+      "path": "runs/d399-disposable-86b126f671/B/named.json",
+      "sha256": "76eba46c3093ac24f23b872f8e6470344c3db8ada4ca3b84944acfff2212003b"
+    },
+    {
+      "bytes": 31397,
+      "path": "runs/d399-disposable-86b126f671/B/prepared.json",
+      "sha256": "6679d48c10f74c749444dfd1244c502c8baff178391a81f17ed7c7146a1c866a"
+    },
+    {
+      "bytes": 674249,
+      "path": "runs/d399-disposable-86b126f671/B/RAW_CONTROL.json",
+      "sha256": "c5ed697cab01084d10d905f6f4983c6ee8389ee374d9b652fc4ddaf98f36008d"
+    },
+    {
+      "bytes": 527,
+      "path": "runs/d399-disposable-86b126f671/B/active/native.json",
+      "sha256": "9276d39b0b6ab8ebe732ab4d0ee43bf4ed1ce6feb502bc22aea61d65feb0d581"
+    },
+    {
+      "bytes": 1177,
+      "path": "runs/d399-disposable-86b126f671/B/active/stdout.txt",
+      "sha256": "2313d1e99a1fb2d3bd667f20ee779d870bd454e1b6756288dc225811e540f03b"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-86b126f671/B/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 549,
+      "path": "runs/d399-disposable-86b126f671/C/config.json",
+      "sha256": "379efe0ad8ad869ccb7b23f4c4c7f8b6c3fceb6851991b131f57ca1e6a104928"
+    },
+    {
+      "bytes": 13791,
+      "path": "runs/d399-disposable-86b126f671/C/named.json",
+      "sha256": "04efd5fb43b3eb22863944fba14164e8284d6eace29c79bdac225061c10991d7"
+    },
+    {
+      "bytes": 25289,
+      "path": "runs/d399-disposable-86b126f671/C/prepared.json",
+      "sha256": "315f764bc174f81040803efe30bee9854eb21f13a624aed045d5ee8f8a1e7788"
+    },
+    {
+      "bytes": 6749019,
+      "path": "runs/d399-disposable-86b126f671/C/RAW_CONTROL.json",
+      "sha256": "4e12d19780f6c9d11106f42d0c8b6d3687eee7dafd1d5748853b819c291b736c"
+    },
+    {
+      "bytes": 534,
+      "path": "runs/d399-disposable-86b126f671/C/active/native.json",
+      "sha256": "e7f6c569a1d6511394387cffcefd5c965483f354b527b789ee31f933c48e6526"
+    },
+    {
+      "bytes": 1176,
+      "path": "runs/d399-disposable-86b126f671/C/active/stdout.txt",
+      "sha256": "f51c6adad4fde638d828d0c53032d867784cb1c2d446053d92f305532be411a1"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-86b126f671/C/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 545,
+      "path": "runs/d399-disposable-86b126f671/interrupt/config.json",
+      "sha256": "fb671cf914a3b8a99c868a2b95ba94c26462fc1452ef3f0e2d655620ea271c0c"
+    },
+    {
+      "bytes": 15749,
+      "path": "runs/d399-disposable-86b126f671/interrupt/named.json",
+      "sha256": "c87bc1b92af66d0566a1dfcfe0dc17a55b683e4d0652225db7a43d7d75fb0341"
+    },
+    {
+      "bytes": 27968,
+      "path": "runs/d399-disposable-86b126f671/interrupt/prepared.json",
+      "sha256": "d390004b7cdc0aaa4471358758d5b26d49ec1a0fad3583bb7d32b9b111f3d6be"
+    },
+    {
+      "bytes": 1278873,
+      "path": "runs/d399-disposable-86b126f671/interrupt/RAW_CONTROL.json",
+      "sha256": "d5d46a6baa5fc8021ae2d2d7387c5dd2ed9bb82b0c9e1a92751f998745065ecd"
+    },
+    {
+      "bytes": 573,
+      "path": "runs/d399-disposable-86b126f671/interrupt/active/native.json",
+      "sha256": "542ed7ad27f85f5b9ea7e302f7c2c30ad92a83aab10623f2c9f265e1492484ff"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-86b126f671/interrupt/active/stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-86b126f671/interrupt/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 545,
+      "path": "runs/d399-disposable-86b126f671/retention/config.json",
+      "sha256": "fb671cf914a3b8a99c868a2b95ba94c26462fc1452ef3f0e2d655620ea271c0c"
+    },
+    {
+      "bytes": 15749,
+      "path": "runs/d399-disposable-86b126f671/retention/named.json",
+      "sha256": "c87bc1b92af66d0566a1dfcfe0dc17a55b683e4d0652225db7a43d7d75fb0341"
+    },
+    {
+      "bytes": 27968,
+      "path": "runs/d399-disposable-86b126f671/retention/prepared.json",
+      "sha256": "d390004b7cdc0aaa4471358758d5b26d49ec1a0fad3583bb7d32b9b111f3d6be"
+    },
+    {
+      "bytes": 18253,
+      "path": "runs/d399-disposable-86b126f671/retention/RAW_CONTROL.json",
+      "sha256": "6c3c1704a817e62b29617dd344230bb00c55bfbb3c2f31b226b90fc103a25501"
+    },
+    {
+      "bytes": 520,
+      "path": "runs/d399-disposable-86b126f671/retention/active/native.json",
+      "sha256": "182449303733b16feaa0d3d9d14769fc90fabf671a479418ebd9873e93e301d7"
+    },
+    {
+      "bytes": 1181,
+      "path": "runs/d399-disposable-86b126f671/retention/active/stdout.txt",
+      "sha256": "e661443f1c1b851dae5ae8d9a5ec9a2f7e349995a2deb72e3f8b7c417345dd32"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-86b126f671/retention/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 479547,
+      "path": "runs/d399-disposable-f1dc193676/B/RAW_CONTROL.json",
+      "sha256": "188b0675797f8d2fe56c1dbd860d7d86d09c2dee900ca4cdac00ad34b8bdc673"
+    },
+    {
+      "bytes": 526,
+      "path": "runs/d399-disposable-f1dc193676/B/active/native.json",
+      "sha256": "465a0c5e825059ab6655b78638b1df2f2542d2b5028ab179fc2ed0dbe936703e"
+    },
+    {
+      "bytes": 1175,
+      "path": "runs/d399-disposable-f1dc193676/B/active/stdout.txt",
+      "sha256": "752449b196ddd4bc17a5c695429ae0daa53864428ba8b41fc841a6ba0ee2981b"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-f1dc193676/B/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 5157418,
+      "path": "runs/d399-disposable-f33e919604/C/RAW_CONTROL.json",
+      "sha256": "aee8810e05053687e70ffeab3ffefc1b6f245aa3cead5cd953028d5775fdb7ab"
+    },
+    {
+      "bytes": 562,
+      "path": "runs/d399-disposable-f33e919604/C/active/native.json",
+      "sha256": "e0da549b73220d0b695010fb555a19dcb4ee292fb4b6ae6590dd3fb5119c4a35"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-f33e919604/C/active/stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "runs/d399-disposable-f33e919604/C/active/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scope": "Fresh unrelated QA fixtures only",
+  "tools": {
+    "d399_controls.py": "cd5418c21c273184fe57f657b88f22ed2a43777b0ce435e29b7c6d8419f883f2",
+    "lcl_v5.py": "58dda37ee36ced25f11c9b4143bb03f0a0e8b1977bd3e9ef596480b6bab2af1d",
+    "v5_bridge.py": "3bb239cccfdbeb115d42cb0b3a0db5fe2efb7bdc8c5ae9782e9937bb7613ae07",
+    "v5_d396.py": "051c1663c2e46ec6d903c2910ade7174bb6367397c3202f73bb1793fe9cef65f",
+    "v5_d399.py": "130642483091bd60d4684521eb4be4fdf94b290f8c85e64b352db99ba679fdf0",
+    "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+    "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319"
+  },
+  "wall_s": 45.71901600001729
+}
