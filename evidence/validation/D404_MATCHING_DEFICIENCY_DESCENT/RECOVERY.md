@@ -1,0 +1,6 @@
+# D404 pre-release fixture corrections
+
+Both failed attempts were unrelated disposable qualification. Neither prepared a new source candidate for research or spent science or a reserve.
+
+- The first controller fixture expected its registered shortest-spine path chain to take the wider symbolic near-end internal log. It instead took the required terminal-arm priority and found a pure lift, correctly. Preserve the full native output at `runs/d404-controls-5e73/` and original fixture source in that directory. The affected assertion now checks the priority and the symbolic near-end contrast has its own unrelated fixed operand.
+- The first separate near-end fixture instantiated the ordinary shortest quotient spine sweep, which is allowed as a registered base but is not the full-path orientation required by the symbolic example. It failed the specific constructive positive assertion. The fixed operand now uses the explicit alternate full-contree-path sweep from the proof; the theory and registered worker policy stay distinct. Preserve the earlier bytes at `runs/d404-controls-final-c2a8/`, including the superseded fixture source. The affected proof scope was separately reviewed and the normal, adverse and interruption regressions were re-executed. [Actual controls](CONTROLS.json) · [Review](MATH_REVIEW.md)
