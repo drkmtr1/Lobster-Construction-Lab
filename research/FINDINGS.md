@@ -9471,3 +9471,57 @@ D401 completed one finite three-perspective campaign under baseline r14 with all
   "supersedes": []
 }
 ```
+
+## A7-CPS retained mathematical evidence
+
+The Owner authorized research use of the retained mathematics at its verified scope. The original `ENGINEERING_FIXTURE_ONLY` metadata remains as provenance. The indexed corpus has 11,795 checked finite witness occurrences, with exact reconstruction derivations, observed defects and scoped adverse controls. Source supply, prior chain output, joint target search and target-derived GPU reverses retain different genealogy. [Verification and counts](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/VERIFICATION.md) · [Searchable lead catalog](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md) · [Local index](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-A7-CPS-RETAINED-EVIDENCE",
+  "investigations": [
+    "A7-CPS"
+  ],
+  "kind": "formulation",
+  "status": "pending",
+  "title": "A7-CPS retained rank-insertion and spectral defect evidence",
+  "aliases": [
+    "A7-CPS",
+    "nonextremal host",
+    "separated-hole lifts",
+    "multi-host reconstruction",
+    "renewable chain",
+    "one missing one repeat",
+    "refinement controls"
+  ],
+  "mechanism": "Search exact retained rank-gap steps and signed spectrum defects with named graphs, physical hosts and source-lineage roles.",
+  "input": "Pinned A7-CPS archive, detached summary and separate Director audit on named originals and actual induced smaller graphs.",
+  "topology": "128 distinct named originals, with indexed profile, spine, branch multiplicity and pendant quotas.",
+  "domain": "Retained verification of 11,795 positive occurrences, 18,014 chain steps and exact diagnostic and GPU records. Finite original-bound evidence.",
+  "ports": "Actual deleted names, retained host and rank, ordered hole and cut slots, original edge weights and induced graph maps.",
+  "resources": "Old and embedded ranks, sorted crossing indicators, both difference inventories, exact repeated-edge ownership and distinct source provenance.",
+  "output": "Local SQLite lookup, explicit-lift and distinct-interface counts, exact near-solution dossiers and named candidate proof leads.",
+  "exclusion": "No current scientific allocation, independent exhaustion, universal supply, ordinary coverage expansion or residual membership.",
+  "dependencies": [
+    "K-D401-A7-RECONNAISSANCE-LEADS",
+    "K-D399-A7-COMPATIBILITY-LEADS",
+    "K-D398-SHARED-CUT-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md",
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/SELECTED_EXAMPLES.json"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## A7-CPS retained mathematical evidence",
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/VERIFICATION.md"
+  ],
+  "navigation": [
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md",
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/UNRESOLVED.md",
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/CUSTODY.json"
+  ],
+  "supersedes": []
+}
+```

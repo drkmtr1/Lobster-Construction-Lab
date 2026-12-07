@@ -198,6 +198,8 @@ Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea
 
 ## Retrieval and historical custody
 
+A7-CPS retained verification is available for mathematical lookup at its finite scope. [Lead catalog](evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md) · [Index and recovery](evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md).
+
 Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [single selection worksheet](docs/RESEARCH_SELECTION.md) for navigation. [Findings](research/FINDINGS.md), [failures](research/FAILED_HYPOTHESES.md), [obligations](research/PROOF_OBLIGATIONS.md), [decisions](research/DECISIONS.md) and primary proofs own exact premises and dispositions. `python -m lcl context` displays live state; `python -m lcl capabilities` and `claim` navigate by mathematical interface.
 
 The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITION/pre-integration/STATE.md) preserves the D323 pending-review boundary at `8736107680c3a78a15d6c2cc6bc2390b214a9834`. The [initial prior STATE](evidence/validation/LCL_WORKFLOW_TRANSITION/prior/STATE.md) preserves the earlier D303–D322 chronology and the then-current D323 hold at `9a923eb6f583cef04b02e6bfc484d1ec5ce6b545`; the later express reconciliation supersedes that hold. [Original link origins and archive locations](evidence/validation/LCL_WORKFLOW_TRANSITION/ARCHIVE_LOCATORS.md) · [Earlier archives](evidence/validation/LCL_GOVERNANCE_REV4/ARCHIVE_LOCATORS.md) · [Context protocol](docs/CONTEXT_PROTOCOL.md). Historical records are evidence, not current authority.

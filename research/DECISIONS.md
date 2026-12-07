@@ -2443,3 +2443,7 @@ The Owner authorized a narrow Track B correction after D400 STOP. Revision 13 re
 ## D401 exploratory A7 reconnaissance
 
 Reuse installed V5 initialization, ordinary candidate search and repair with one resident Radeon queue. Bind exact retained numerical cut cells once per physical source map and size. Preserve per-target physical assignments and full exact named audit. Scope is the one reviewed and executed allocation I. A7 remains primary, A4 remains open, and D400 remains closed. [Single decision](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/DECISION.md) · [Readiness and limits](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/READINESS.md) · [Terminal scope](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md)
+
+## A7-CPS evidence integration and custody
+
+Use the Owner-supplied, content-addressed A7-CPS archive for retained verification and searchable mathematical lookup. Keeping the original classification as provenance permits evaluation on the actual exact artifacts without promoting the origin's scopes. Index explicit final-lift occurrences, distinct interface identities and chain steps separately. The raw archive, detached summary, Director audit and derived SQLite index remain local. No science or successor was issued. [Custody](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/CUSTODY.json) · [Separate review](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/REVIEW.md)
