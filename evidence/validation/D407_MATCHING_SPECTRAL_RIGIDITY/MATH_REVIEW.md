@@ -1,0 +1,5 @@
+# Independent D407 mathematical scope — PASS
+
+`d407_math` independently reviewed exact [PROOFS.md](PROOFS.md), SHA-256 `202f566abab7ef9c626a25a00bea961a038b98bb2d8173c1d6fc6231c8731a11`, 14,626 bytes. The reviewer verified the complete-inventory squared and first moments, strong-family converse, alternating components and ownership parity, the sharp bound Δ≥6 and equality receipts, literal P6 calculations, the exact changed-owner selector and shared-edge correction. All three rank-zero arm divisibility cases and explicit constructive palettes were separately checked, including both even-edge placements in the last-pivot exclusion. The P6 extension and D406 selectable arm composition retain their stated incidence conditions. These constructions broaden independent source supply in exact domains; they leave general reconstruction and ordinary coverage unresolved.
+
+The exact review read 14,626 native bytes with zero writes, no measured CPU tick, .000277 in-process wall s and 12,500,992 B peak commit. The prior analytic read-through read the same byte count separately. No scientific operands were evaluated by the reviewer.

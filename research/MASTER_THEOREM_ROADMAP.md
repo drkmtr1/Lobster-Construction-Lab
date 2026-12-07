@@ -4,7 +4,7 @@
 
 - **Latest completed:** D406. [Closeout](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/CLOSEOUT.md)
 - **Latest Director acceptance:** D406 at `5aced8f478a7658d013f9f98faad0b0a772a1ff1`. [Acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
 The Director accepts D406 at its exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md). D406 provides independently graceful contree slot families and exact reconstruction filters. Five prior blocks lift under alternate canonical reference geometry. A matched slot exchange and a fresh alternate-log contrast refine structural supply without closing universal numerical selection. [D406 synthesis](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md) · [D406 closeout](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/CLOSEOUT.md)

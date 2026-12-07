@@ -1,0 +1,7 @@
+# D407 recovery and support boundaries
+
+Before release the independent readiness pass challenged scoped cap handling and phase binding. Reconstruction now compares the actual target-roster identity to the immutable source barrier, and the source receipts bind the exact strict source-only roster. Each physical hole-name block is precharged before its shared retained-palette calculation. A positive tape code commits only after the checked literal target passes, and prior source time counts towards the per-role reconstruction timeout. The DFS terminal record keeps the exact current frontier. [Qualification controls](CONTROLS.json) · [Independent readiness](READINESS.md)
+
+Earlier disposable reviewer code attempted the bound call using a predecessor signature and stopped before candidate evaluation. The isolated reviewer transcript and successful regression were retained separately under `runs/d407-readiness-6f21/`. The independent cross-mode fixture exercised a retained-source terminal rename following an exact literal negative menu on that disposable graph. No actual research result was used for repair or qualification.
+
+Any ordinary exhausted allowance preserves its precise bank/tape prefix and leaves remaining operands unvisited. It does not invalidate the phase or entitle a replacement. Unexpected code failure requires preserved actual bytes and in-scope regression and renewed reviews and admission before an affected qualifying replacement, limited to R1–R3. No automatic lease reset or successor.
