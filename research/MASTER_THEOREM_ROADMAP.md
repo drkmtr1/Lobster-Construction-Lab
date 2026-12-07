@@ -2,7 +2,7 @@
 
 ## Current navigation
 
-- **Latest completed:** D396. [Closeout](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/CLOSEOUT.md)
+- **Latest completed:** D397. [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D396 at `e3f62e60385eaab9979d73c7f34061fe556a88d8`. [Acceptance](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/D396_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
@@ -504,3 +504,7 @@ D395 completed independently reviewed source-bound gap geometry, exact factoriza
 ## D396 guarded receipt cycles and named cut contrasts
 
 D396 completed independently reviewed exact guarded cycle and fixed-word quota criteria. [Separate Director acceptance](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/D396_ACCEPTANCE.md). The 24 V5 streams supply provisional matched cut and two-hole factorization contrasts. The universal independent source, marks and actual compatible deletion remain open for A7 on D358 R₀. [Selector](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/SELECTOR.md) · [Decision](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md) · [Terminal](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/CLOSEOUT.md)
+
+## D397 sparse-defect reconstruction
+
+D397 combines independent D384 sources and exact D355 named rank insertion through cumulative conservation, scoped arithmetic screens and a single-branch supplier. The comparison on nine exact named originals stays PROVISIONAL. The universal compatible selection duty remains open on fixed original D358 R₀. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Decision](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md)

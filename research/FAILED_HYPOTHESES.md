@@ -2180,3 +2180,7 @@ Distinct core differences and valid degree parity leave actual allocation requir
 ## D396 exact matched-scope limits
 
 Anchored V5 free positives did not demonstrate necessary re-pairing. Restricted reported fixed or free exhaustion and unequal exposure imply no universal negative. In the actual checked coincident two-leaf witnesses, the smaller final receipt can gain one, leaving both isolated first payments wrong despite no 20. This is fixed-assignment first-order failure only. [Exact retained selection](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/SYNTHESIS.md)
+
+## D397 sparse-defect profile limits
+
+The doubled-tail and multiplicity arguments can exclude every one/two-cut insertion at a specified D384 start. The 00014 and 00020 registered streams reported no witness even with many arithmetic-pass candidates. This leaves other actual deletions, seeds and ordinary labelings open. [Scope](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)

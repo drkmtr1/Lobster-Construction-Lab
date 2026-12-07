@@ -1,0 +1,9 @@
+# D397 handoff
+
+**STOP for independent Director C01/S04 review of D397.**
+
+The separate D396 acceptance and V5 capabilities reference were published and verified before the D397 freeze. The admitted, independently reviewed D397 mathematics and bounded comparison completed. The first launch failed before candidate work. The separately reviewed correction used only R1 for the affected original, with the eight untouched jobs on initial I. R2 and R3 closed unused. [Exact affected gate](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/RECOVERY_ADMISSION.md)
+
+The fixed-operand prefix-conservation criterion handles arbitrary defective starting permutations at one or two actual holes. It yields precise profile and physical cut exclusions, a branch-host direct-leaf construction on the stated D384 domain and concrete multiplicity/interval obstructions. The provisional comparison found 64 defective-source repairs across three retrospective diagnostics, including one-hole repair of defect two on 00012 and a neighboring retained-core receipt chain on 00022. Independently checked named positives, source defects and scoped adverse samples are in the audit. [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md) · [Decision](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md) · [Evidence and limits](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)
+
+A7 remains OPEN on original fixed D358 R₀ through MT-07 and necessary MT-03/04. Independently supplying compatible actual starts, deletions and cuts throughout the domain, or an exact ordinary bypass on its remainder, remains the closure duty. Preserve A4 OPEN, MT-15 separate, prior evidence and cadence. D397 reaches only its own terminal boundary. C02 was KEEP r11/v43; no protected change. [State](../STATE.md) · [Navigation protocol](../docs/KNOWLEDGE_PROTOCOL.md)

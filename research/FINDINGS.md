@@ -9275,3 +9275,50 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "supersedes": []
 }
 ```
+
+## D397 exact sparse-defect rank reconstruction
+
+**Status:** Independently reviewed Development pending Director C01/S04. Exact threshold conservation, physical one-gap intersection, single-branch supply and fixed-start interval obstructions. The one audited frozen comparison stays PROVISIONAL. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D397-SPARSE-DEFECT-RECONSTRUCTION",
+  "title": "Independent sparse-defect rank reconstruction",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D397"
+  ],
+  "aliases": [
+    "defective smaller source",
+    "prefix conservation",
+    "D384 rank insertion"
+  ],
+  "mechanism": "Conserve cumulative weight counts under one/two actual rank gaps and exact restored incidences.",
+  "input": "Actual induced Q under D355, independent named label bijection even when defective, physical cuts and removed name assignment.",
+  "topology": "One actual leaf, two actual leaves, or terminal arm. D384 supplies named lobster starts.",
+  "domain": "Independently reviewed conditional criteria and an exact scoped one-branch supplier await Director C01/S04. Bounded Discovery remains PROVISIONAL.",
+  "ports": "Actual attachment hosts and physical hole assignments.",
+  "resources": "Complete name/label alphabet, old edge multiplicities, cumulative shift and actual restored receipts.",
+  "output": "Exact conditional ordinary reconstruction and independently supplied guarded single-branch domain.",
+  "exclusion": "Universal compatible selection, broader ordinary coverage, and residual membership remain open.",
+  "dependencies": [
+    "K-D396-GUARDED-RECEIPT-CYCLES"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D397 exact sparse-defect rank reconstruction",
+    "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md",
+    "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

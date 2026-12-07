@@ -2407,3 +2407,7 @@ D396 used only initial I and closed all three unused reserves. Review exact symb
 ## D396 Director acceptance and D397 sequential scope
 
 The Director accepts the exact D396 symbolic scope and retains A7 on original D358 R₀. D396 Discovery stays PROVISIONAL. D397 documentation precedes freeze and Discovery requires executed admission. [Disposition](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/D396_ACCEPTANCE.md)
+
+## D397 terminal disposition
+
+D397 completes the independently reviewed symbolic and admitted bounded discriminator. RETAIN A7 pending independent Director C01/S04. A4 stays OPEN and all Discovery stays PROVISIONAL. [Single worksheet](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md)

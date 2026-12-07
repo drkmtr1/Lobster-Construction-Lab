@@ -227,3 +227,7 @@ The executed aggregate-I/O fixture retained native reads outside individual job 
 ## D355 retained qualification summary and issue wording
 
 An administrative reviewer helper inadvertently resolved as a PowerShell remove alias, making one scratch qualification summary absent. The sealed archive/physical tracked copy independently matched and restored exactly before issue. A separate unused issue marker was archived after independent review corrected the scope of terminal-check prose. Both support fixes preserved all qualified executable inputs and actual native receipts. No science release or qualifying rerun was involved. [Recovery](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/RECOVERY.md) · [Affected qualification](../evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/IMPLEMENTATION_REVIEW.md)
+
+## D397 relative CLI path under changed native child working directory
+
+Initial qualification used absolute fixture paths and missed the actual relative CLI invocation. The first scientific native launch could not open its roster before any candidate. Resolve the controlled subtree before deriving child paths, qualify the actual relative input path and bind split recovery to preserved failed bytes. [Recovery](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/RECOVERY_ADMISSION.md) · [Independent regression](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/RECOVERY_READINESS.md)

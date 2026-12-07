@@ -2177,3 +2177,7 @@ Independently select some actual compatible one/two-name deletion and graceful s
 ## A7 guarded compatible source selection after D396
 
 Select, independently for each original in the fixed D358 R₀, some actual deletion and graceful smaller source with complete compatible guarded geometry, or an exact ordinary bypass. Guarded local cycles and host Hall criteria are exact consumers with independent input and renewal duties unresolved. [Worksheet](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md)
+
+## A7 compatible sparse-defect start and restoration after D397
+
+Independently realize exact original-preserving selection throughout fixed D358 R₀ or supply an ordinary bypass. An available D384 seed and admissible profile alone leave physical edge crossing and host compatibility open. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)

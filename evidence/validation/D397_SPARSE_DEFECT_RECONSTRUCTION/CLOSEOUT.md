@@ -1,0 +1,10 @@
+# D397 terminal closeout
+
+**STOP for independent Director C01/S04.** Independently reviewed symbolic Development and the one admitted comparison are complete. Nine frozen original jobs sealed, using eight successful initial occurrences and one exact R1 replacement after the first initial launch failed before candidate work. R2 and R3 closed unused. [Decision](DECISION.md) · [Science and support account](ACCOUNT.md) · [Recovery](RECOVERY_ADMISSION.md)
+
+- [Separate D396 Director acceptance](D396_ACCEPTANCE.md) was published at `508470f28b9186b7103cee1c13ac5ed43e6f9703`. [Canonical V5 capability reference](../../../docs/V5_CAPABILITIES.md) was published and verified before original freeze at `c3f991f1d9c2e5f518999cb57383b666efd8fc67`.
+- [Proofs](PROOFS.md) and [independent mathematics](MATH_REVIEW.md) establish cumulative conservation, exact fixed-operand screens, an independent single-branch insertion family and fixed-start obstructions.
+- [Registration](REGISTRATION.md), [admission](ADMISSION.md) and the [independent affected recovery review](RECOVERY_READINESS.md) bind actual inputs and the corrected native release. [Retained independent audit](AUDIT.json) verifies 228 named positive occurrences and the literal source and scope custody. All Discovery stays PROVISIONAL.
+- [Synthesis](SYNTHESIS.md) distinguishes one/two-hole spectral transport, new-edge payment, adverse fixed-cut geometry, incomplete and unvisited scope. The frozen comparison records zero incomplete or unvisited candidate slots after recovery. An independent complete adverse traversal was outside the audit scope.
+
+A7 remains OPEN on original fixed D358 R₀ through MT-07 and necessary MT-03/04. The work supplies interfaces and a scoped independent construction relevant to MT-11. Universal compatible choice remains open. A4 stays OPEN and MT-15 stays separate. No residual membership, ordinary coverage expansion, numerical promotion or successor authority follows. [Manifest](MANIFEST.json) · [Terminal handoff](../../../handoffs/CODEX-20261206-d397-sparse-defect-reconstruction.md)

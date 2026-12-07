@@ -458,8 +458,11 @@ def audit_job(job, slots, directory, native):
     }
 
 
-def audit_attempt(raw_dir, release_path, frozen, checker_sha, expected_jobs):
+def audit_attempt(raw_dir, release_path, frozen, checker_sha, expected_jobs, mode, failed_sources=None):
     release, release_sha = read_document(release_path, 512 << 10)
+    need(release["mode"] == mode, "Retained release has the wrong allocation mode")
+    if failed_sources is not None:
+        need(release["failed_initial_files"] == failed_sources, "Recovery release does not bind the failed launch")
     need(release["files"]["FROZEN.json"] == FROZEN_SHA, "Release differs from retained original freeze")
     need(release["files"]["lcl.verify"] == checker_sha, "Original checker differs from release")
     launch, launch_sha = read_document(raw_dir / "launch.json", 64 << 10)
@@ -468,6 +471,10 @@ def audit_attempt(raw_dir, release_path, frozen, checker_sha, expected_jobs):
          "Launch differs from retained release")
     need(expected_jobs == launch["job_order"], "Launch differs from exact authorized job slice")
     jobs = {job["job"]: job for job in frozen["jobs"]}
+    expected_cost = sum(PER_JOB + PER_START * jobs[j]["independent_start_slots"]
+                        + PER_CANDIDATE * jobs[j]["cut_assignment_slots"] for j in expected_jobs)
+    need(launch["max_operations"] == expected_cost and launch.get("mode", "D397 initial") == mode,
+         "Launch capacity or mode is inconsistent")
     visited = allocation["jobs"]
     need(expected_jobs == [r["job"] for r in visited] + allocation["unvisited"], "Native job order, prefix or suffix differs")
     reports = [audit_job(jobs[item["job"]], frozen["start_slots"], raw_dir / item["job"], item["native"])
@@ -507,7 +514,7 @@ def main():
     need(frozen_sha == FROZEN_SHA, "Independent original freeze drift")
     checker_sha = sha256((ROOT / "lcl" / "verify.py").read_bytes()).hexdigest()
     order = [job["job"] for job in frozen["jobs"]]
-    first, identities, occurrences = audit_attempt(raw_dir, release_path, frozen, checker_sha, order)
+    first, identities, occurrences = audit_attempt(raw_dir, release_path, frozen, checker_sha, order, "D397 initial")
     attempts = {"I": identities}
     invalidated = []
     if len(args) == 7:
@@ -523,8 +530,12 @@ def main():
         failed.update(status="INVALIDATED_BEFORE_START", startup_stderr_sha256=sha256(stderr).hexdigest(),
                       conservative_unrecorded_job_charge=PER_JOB)
         invalidated.append(failed)
-        remaining, i_identity, i_occurrences = audit_attempt(i_dir, i_release, frozen, checker_sha, order[1:])
-        replacement, r1_identity, r1_occurrences = audit_attempt(r1_dir, r1_release, frozen, checker_sha, order[:1])
+        sources = {name: sha256((raw_dir / name).read_bytes()).hexdigest() for name in
+                   ("allocation.json", "launch.json", "00008-single/native.json", "00008-single/stderr.txt")}
+        remaining, i_identity, i_occurrences = audit_attempt(i_dir, i_release, frozen, checker_sha, order[1:],
+                                                              "D397 I continuation", sources)
+        replacement, r1_identity, r1_occurrences = audit_attempt(r1_dir, r1_release, frozen, checker_sha, order[:1],
+                                                                "D397 R1", sources)
         reports = replacement + remaining
         attempts.update({"I_continuation": i_identity, "R1": r1_identity})
         by_allocation = {
