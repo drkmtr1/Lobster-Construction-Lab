@@ -9179,7 +9179,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
 
 ## D395 source-derived vacancy transport and physical quota repair
 
-**Status:** Independently reviewed Development pending Director C01/S04. All computational outcomes remain PROVISIONAL. D395 derives exact named two-gap factorization, marked vacancy geometry, parity and collision screens, partial physical matching deficits and alternating quota repair. Conditional internal-gap reflection paths can repair without literal host readiness. [Proofs](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/PROOFS.md) · [Selector](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SELECTOR.md) · [Synthesis](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SYNTHESIS.md)
+**Status:** Director-accepted at exact symbolic scope. All computational outcomes remain PROVISIONAL. [Separate acceptance](../evidence/validation/LCL_V5_INTEGRATION/D395_ACCEPTANCE.md). D395 derives exact named two-gap factorization, marked vacancy geometry, parity and collision screens, partial physical matching deficits and alternating quota repair. Conditional internal-gap reflection paths can repair without literal host readiness. [Proofs](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/PROOFS.md) · [Selector](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SELECTOR.md) · [Synthesis](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -9187,7 +9187,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "id": "K-D395-VACANCY-TRANSPORT-ALLOCATION-REPAIR",
   "title": "Source-derived vacancy transport and physical quota repair",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D395"
   ],
@@ -9200,7 +9200,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "mechanism": "Transport actual marked gaps and construct a partial physical matching, then solve exact ordinary repair by signed quota-balanced alternating components.",
   "input": "Actual original and an independently graceful one-leaf deletion with every original core label marked.",
   "topology": "Original core order fixed, physical actual pendant quotas and original edges retained.",
-  "domain": "Independently reviewed symbolic results pending Director C01/S04. The six-original bounded comparison remains PROVISIONAL.",
+  "domain": "Director-accepted exact symbolic results. The six-original bounded comparison remains PROVISIONAL.",
   "ports": "Original core marks, vacancy indices, actual deletion host and exposed label and weight resources.",
   "resources": "Complete label and difference alphabets, parallel colors, shared actual host quotas.",
   "output": "Exact orthogonal geometry and original-sized repair criteria, with an independently supplied internal-gap reflection-path domain.",
@@ -9216,6 +9216,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "disposition": [
     "research/FINDINGS.md::## D395 source-derived vacancy transport and physical quota repair",
     "evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/MATH_REVIEW.md",
+    "evidence/validation/LCL_V5_INTEGRATION/D395_ACCEPTANCE.md",
     "evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/CLOSEOUT.md"
   ],
   "navigation": [

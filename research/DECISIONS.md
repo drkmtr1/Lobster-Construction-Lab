@@ -2387,3 +2387,7 @@ Director ACCEPTED D393 at exact symbolic scope and completed full D393 S04. RETA
 ## Separate D394 acceptance and D395 terminal review boundary
 
 Director ACCEPTED D394 at exact symbolic scope and completed full D394 S04, RETAIN A7 on fixed original D358 R₀ through MT-07 and necessary MT-03/04. Preserve A4 OPEN and C02 KEEP r11/v43. D395 reached its reviewed Development and bounded comparison exit with every numerical outcome PROVISIONAL. STOP for independent Director C01/S04. [D394 acceptance](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/D394_ACCEPTANCE.md) · [Single D395 worksheet](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/DECISION.md) · [Terminal](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/CLOSEOUT.md)
+
+## Separate D395 Director disposition
+
+ACCEPT exact symbolic vacancy and repair scope. RETAIN A7 on fixed original D358 R₀ through MT-07 and necessary MT-03/04. A4 remains OPEN. Preserve provisional numerical custody and closed science. KEEP r11/v43. The next assignment is engineering integration and disposable qualification only. [Exact acceptance and S04](../evidence/validation/LCL_V5_INTEGRATION/D395_ACCEPTANCE.md)
