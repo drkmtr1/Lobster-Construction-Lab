@@ -1,0 +1,294 @@
+{
+  "head": "b10d057b9e9ffec1120ab34f188f4ae404ffb2d6",
+  "git_payloads": 40,
+  "git_bytes": 4930606,
+  "custody_files": 93,
+  "custody_bytes": 2907053,
+  "corrected_total": {
+    "checks": 5,
+    "differences": 1154358794,
+    "frames": 220667,
+    "states": 2049424,
+    "transitions": 12069634452
+  },
+  "summary_total": 12009634452,
+  "discrepancy": 60000000,
+  "rows": [
+    {
+      "role": "F00",
+      "lane": "C",
+      "counts": {
+        "checks": 1,
+        "differences": 3947416,
+        "frames": 5,
+        "states": 16929,
+        "transitions": 40900352
+      },
+      "status": "FIRST_POSITIVE",
+      "receipt": "9179f2c0c32e14dc72efeb747f222296a1d29fe85db652e2d32ff1ce7ea17eb4",
+      "journal": "1520c1a601364d0aa15718bd9711ced9815879047391066c2f36eda74a86b80b"
+    },
+    {
+      "role": "F00",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 0,
+        "frames": 0,
+        "states": 0,
+        "transitions": 0
+      },
+      "status": "MATCHED_REUSED_C_POSITIVE",
+      "receipt": "3b16e4ec5f6f85969a2b1e136f2dd3ffc2b00128a35ae18a6217c61af524d553",
+      "journal": "1f1285a9f6491ae4ef2c4cec9e3149ab95fabdb60385c84a4561422cc16907d1"
+    },
+    {
+      "role": "F02",
+      "lane": "C",
+      "counts": {
+        "checks": 0,
+        "differences": 218554354,
+        "frames": 2,
+        "states": 302298,
+        "transitions": 1999997312
+      },
+      "status": "INCOMPLETE",
+      "receipt": "f5cd014a8c328875441e092e58b062b86162a14ae72c678b298f4307cf390c43",
+      "journal": "c46656d816990d2438c3f351e8417b2efcab8a1f76290e6daa4cc90c3d0a989a"
+    },
+    {
+      "role": "F02",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 137875299,
+        "frames": 110172,
+        "states": 346038,
+        "transitions": 1999998656
+      },
+      "status": "INCOMPLETE",
+      "receipt": "f42a7434bda44b1b33dab4b12bbcd4c9c07deecab58beddd01e41a577eb58a9f",
+      "journal": "9e61b415cafb933eba84337eb07e06bd8ed2a1d502eb745e3a171b7ca82d8938"
+    },
+    {
+      "role": "F04",
+      "lane": "C",
+      "counts": {
+        "checks": 0,
+        "differences": 218554354,
+        "frames": 2,
+        "states": 302298,
+        "transitions": 1999997312
+      },
+      "status": "INCOMPLETE",
+      "receipt": "eb08a3611c9d7a9a8fe19d8f2732a6b5c03fb54fbcec2bd6fe3a99d53afa2794",
+      "journal": "659eed315c417a8c7a60e9cfe2251144f1172a7ca52302bfb4419311018404c7"
+    },
+    {
+      "role": "F04",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 137875299,
+        "frames": 110172,
+        "states": 346038,
+        "transitions": 1999998656
+      },
+      "status": "INCOMPLETE",
+      "receipt": "b0d1d60137f5205c8a5c477fd5a7b6a5970ed4f823e426bf36f89580fe2bfb6c",
+      "journal": "41ea0f06a0553561458046a316a5dc448897b5173fc112047b7dd449e95e6d5c"
+    },
+    {
+      "role": "F12",
+      "lane": "C",
+      "counts": {
+        "checks": 0,
+        "differences": 411657,
+        "frames": 8,
+        "states": 2194,
+        "transitions": 4513552
+      },
+      "status": "COMPLETE",
+      "receipt": "d26136ea2bf3b3f5d71b435ca4b04b624ceba5e116228e76dfc3806b40e7b846",
+      "journal": "4665b14eeeabe2245a60a894351aa4051b05f5f2464db7083143fdc13c928124"
+    },
+    {
+      "role": "F12",
+      "lane": "G",
+      "counts": {
+        "checks": 1,
+        "differences": 63083,
+        "frames": 89,
+        "states": 449,
+        "transitions": 1152500
+      },
+      "status": "FIRST_POSITIVE",
+      "receipt": "08d1482a57445eb50219870369fb9c340f464a0a5475e039beb002017b36a61f",
+      "journal": "8181f88d539bdba859d6fa0e5d799a4820e068db51769bfe68ee773450b18e47"
+    },
+    {
+      "role": "F15",
+      "lane": "C",
+      "counts": {
+        "checks": 0,
+        "differences": 38392,
+        "frames": 8,
+        "states": 304,
+        "transitions": 490240
+      },
+      "status": "COMPLETE",
+      "receipt": "4945b5ae86498498508e5675ab8267faa6def728a55ab1436fc68f0c1a2a287b",
+      "journal": "32165fd7ef24c65c4ef6f199a6885e13045d13816f145a9e00962af51bd841af"
+    },
+    {
+      "role": "F15",
+      "lane": "G",
+      "counts": {
+        "checks": 1,
+        "differences": 8113,
+        "frames": 45,
+        "states": 125,
+        "transitions": 269920
+      },
+      "status": "FIRST_POSITIVE",
+      "receipt": "3c3df06120a36130b774f91d5ad20081cc5ab754d6b9c8811cd5b736bbf80592",
+      "journal": "25155321c4a8c4b2ac646b657c3c9213413547464d498e03cbef2e2d1689640d"
+    },
+    {
+      "role": "F18",
+      "lane": "C",
+      "counts": {
+        "checks": 1,
+        "differences": 1295960,
+        "frames": 4,
+        "states": 6328,
+        "transitions": 13692160
+      },
+      "status": "FIRST_POSITIVE",
+      "receipt": "1b7d178a9e7300b5804f88c89631eaee4fbc4124133c523d3664bede3fec8509",
+      "journal": "6b0db0e64dd4b4c1a80465f054aff05e65d51ac191e1aa7ea1ca1e26dca2d7b3"
+    },
+    {
+      "role": "F18",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 0,
+        "frames": 0,
+        "states": 0,
+        "transitions": 0
+      },
+      "status": "MATCHED_REUSED_C_POSITIVE",
+      "receipt": "11c70545a95fde61b1665fea57964cc95d35f92cd61261988c0d82bb2372e7bf",
+      "journal": "9496419ad39c9ee6c699370a96aae34c166a7e6a1ce71c6acc555ead5a6594ea"
+    },
+    {
+      "role": "CPS462",
+      "lane": "C",
+      "counts": {
+        "checks": 1,
+        "differences": 331177,
+        "frames": 16,
+        "states": 2226,
+        "transitions": 3841664
+      },
+      "status": "FIRST_POSITIVE",
+      "receipt": "ef7605ccd79b23e4cfc8d6d6e6fb6500ce2c79dd5e0821b09c0e4c86a9a0efd8",
+      "journal": "64667facf764cfd7e2ffd16d218d3dd046b8d2fde09185e170c48c11a095eabb"
+    },
+    {
+      "role": "CPS462",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 0,
+        "frames": 0,
+        "states": 0,
+        "transitions": 0
+      },
+      "status": "MATCHED_REUSED_C_POSITIVE",
+      "receipt": "8546194eca77a8171e9092b2a44a5ed474b61059812d9e30e99e9fd840befd93",
+      "journal": "e41bf8334927ccb69f8e7b8aaa6b1c19b0a2671752c8b754d43ad8e8c8ea2e78"
+    },
+    {
+      "role": "CPS880",
+      "lane": "C",
+      "counts": {
+        "checks": 0,
+        "differences": 218578838,
+        "frames": 56,
+        "states": 348970,
+        "transitions": 1999999240
+      },
+      "status": "INCOMPLETE",
+      "receipt": "f9d9aabc4392a0469880a427ba2cf6553a0d52ef83abf4a16069ed94a4814a55",
+      "journal": "befc3791839e1763979dd8154d639e15d02c4231e2f58247ff58c8e038d83fed"
+    },
+    {
+      "role": "CPS880",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 216429256,
+        "frames": 16,
+        "states": 372423,
+        "transitions": 1999993504
+      },
+      "status": "INCOMPLETE",
+      "receipt": "9b0666c0143144c8e63ff02a837e83580eae18678dc5133eb148455484c9eb4d",
+      "journal": "8b032a6c38b167e145da9e6f57260087d6681b32c878fdbe9e7d9300c274e02a"
+    },
+    {
+      "role": "CPS2507",
+      "lane": "C",
+      "counts": {
+        "checks": 0,
+        "differences": 309836,
+        "frames": 8,
+        "states": 2103,
+        "transitions": 3555224
+      },
+      "status": "COMPLETE",
+      "receipt": "dfc5349e57101c1089fb731d5a47d1def17c510198b32b583bd5f743cf675aa0",
+      "journal": "4568b642a6bd3363427ac67047682e4fa2589f0c2422c1e81e578392aa95e089"
+    },
+    {
+      "role": "CPS2507",
+      "lane": "G",
+      "counts": {
+        "checks": 0,
+        "differences": 85760,
+        "frames": 64,
+        "states": 701,
+        "transitions": 1234160
+      },
+      "status": "COMPLETE",
+      "receipt": "973f5725168abad32bea9a85ad4d137d65b33784dc1564c962fbc1308ab087e5",
+      "journal": "6703c4a3ec5bb08b595a9750f9a904ee4b346746c1133e38c7ce4c821b9f80af"
+    }
+  ],
+  "statuses": {
+    "FIRST_POSITIVE": 5,
+    "MATCHED_REUSED_C_POSITIVE": 3,
+    "INCOMPLETE": 6,
+    "COMPLETE": 4
+  },
+  "account_sha": "a08e451618138934ebe549f8eb782f217cdda75a678fad2de9d5675453ab3bf1",
+  "results_sha": "f8dd939b780d0199c85d10a3b98bf86a8d5df4732f88351e6d8b1e9ba4a04f90",
+  "native_sha": "db533dda99d318918b92d2a9c985848d6222c2ede0a10f40f8639aab51a8a0f9",
+  "governing": {
+    "AGENTS.md": "63447db94d26676c6cccb1f93be3252d64cb5fcc",
+    "STATE.md": "00738694efe21a92dc5cf52cdbca6b48fd977b5d",
+    "research/MASTER_THEOREM_ROADMAP.md": "2bd458fb30b828d0a7778f43632f76cba7576def",
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": "0c84fbfbf5bf888b525d14fd83c7199e370eed19",
+    "docs/RESEARCH_SELECTION.md": "fc7eff29cb419dea7b6935075bc7654fbda261cd",
+    "docs/RESEARCH_EXECUTION.md": "3b00461fd3e4763823ee48afca4631834f4335d5",
+    "docs/CONTEXT_PROTOCOL.md": "bcead3b89541e668b6d4f8080ab3c1db5d68d3df",
+    "docs/OPERATIONS.md": "baa7bcaa08a3d411561944f5ea7f9a16040fffb4",
+    "docs/V5_INTEGRATION.md": "7885213431e43cb717da443c8840584061c5a8bd",
+    "docs/V5_CAPABILITIES.md": "f3b23d9724af64b74fe600d5f12fc8b11f2c0c39",
+    "handoffs/RESEARCH_PACKET_TEMPLATE.md": "4e213d1e1d89c6d65c46328e889adda4065066f2"
+  },
+  "release": "d7350f815769e62b50281051f12f488aaf7bf434",
+  "d410_acceptance": "d0f31308e6d5c09b7ddef17735489144fcf417fd"
+}

@@ -2264,3 +2264,7 @@ Retain the exact separate-Hall obstruction, h=0 nonidentity inapplicability, all
 ## D411 compact prescribed phase and joint geometry limitations
 
 For the actual P5 compact small-bank schedule, weight one forces an empty required gap. For the anchored P6 geometry in the proof, independent distinct fixed weights and realizable phase admit no joint exact completion with those pins; another ordinary map exists. Preserve the complete canonical nonfindings and finite G contrasts, six cap-limited jobs, and the complete scoped C/G nonfinding, all PROVISIONAL. [Proofs](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/PROOFS.md) · [Outcomes](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/RESULTS.json)
+
+## D411 Director disposition of restrictions
+
+Preserve compact prescribed-weight and joint geometry obstructions, finite outside-C contrasts, the complete restricted nonfinding and six INCOMPLETE jobs. All Discovery remains PROVISIONAL. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md)

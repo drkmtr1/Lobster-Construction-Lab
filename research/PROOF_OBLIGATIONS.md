@@ -2261,3 +2261,7 @@ Select independently obtainable fixed-bank weights and actual phase-gap geometry
 ## D411 independent joint palette after anchored gap supply
 
 For each actual permitted matching the independently constructed smaller-bank geometry supplies distinct fixed weights, phase feasibility and a legal mixed maximum owner. What remains is general independent selection whose free slots and actual genuine and connector weights consume the entire residual spectrum together, or an ordinary bypass over fixed original R₀. Separate support and TU geometry do not establish the coupled theorem. [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md)
+
+## D412 independently compatible genuine-base order
+
+Select an independent actual source order whose simultaneous ordered restoration supplies a positive physical host-pool coefficient, or establish an exact ordinary bypass on fixed original R₀. D411 partial geometry leaves that supply open. [Worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md)

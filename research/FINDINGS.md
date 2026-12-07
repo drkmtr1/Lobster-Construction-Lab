@@ -9983,7 +9983,7 @@ Independently reviewed symbolic Development supplies the common-host cyclic bypa
 
 ## D411 original-sized component gaps and named reconstruction
 
-Reviewed symbolic Development supplies exact phase-gap and capacity recovery, integral interval geometry, an independently anchored smaller-bank fixed-weight construction, and exact ordered component and free-bank reconstruction. The bounded comparison retained five checked positives, including two G positives outside complete matched C scopes. Three G lanes inherited a C positive, six jobs are INCOMPLETE and one role completed a restricted C/G nonfinding. Discovery remains PROVISIONAL and exact symbolic scope awaits Director disposition. [Proofs](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
+Reviewed symbolic Development supplies exact phase-gap and capacity recovery, integral interval geometry, an independently anchored smaller-bank fixed-weight construction, and exact ordered component and free-bank reconstruction. The bounded comparison retained five checked positives, including two G positives outside complete matched C scopes. Three G lanes inherited a C positive, six jobs are INCOMPLETE and one role completed a restricted C/G nonfinding. Discovery remains PROVISIONAL. The Director accepts the exact symbolic and finite custody scope. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md) [Proofs](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -9993,7 +9993,7 @@ Reviewed symbolic Development supplies exact phase-gap and capacity recovery, in
     "D411"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Anchored original-sized bank geometry and exact component reconstruction",
   "aliases": [
     "phase-gap support",
@@ -10022,6 +10022,7 @@ Reviewed symbolic Development supplies exact phase-gap and capacity recovery, in
   "disposition": [
     "research/FINDINGS.md::## D411 original-sized component gaps and named reconstruction",
     "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md",
     "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md"
   ],
   "navigation": [

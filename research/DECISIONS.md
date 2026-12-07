@@ -2527,3 +2527,7 @@ Director accepts the exact symbolic and audited finite scope of D410 and retains
 ## D411 terminal comparison and STOP
 
 Keep A7 through MT-07 and necessary MT-03/04, A4 OPEN and MT-15 separate. The single admitted comparison selected topology-only D293 and doubled D290/D384 layouts, tested named geometry at original size and compared exact C with release of artificial connector distances. Three previously gated roles entered under the new size rule while their D410 results remain unvisited. Preserve all finite caps; close I and all unused R1–R3. No further investigation is selected. [Worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
+
+## D411 acceptance and D412 conditional authority
+
+The Director accepts D411 exactly, records the corrected 12,069,634,452 transitions and retains A7 on fixed original R₀. D412 alone is issued with genuine-base ordered restoration and one gated comparison. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md) · [Accounting](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCOUNTING_ADDENDUM.md) · [Worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md)
