@@ -2260,3 +2260,7 @@ Three registered structured menus completed without a positive while their match
 ## D410 Director disposition of restrictions
 
 Retain the exact separate-Hall obstruction, h=0 nonidentity inapplicability, all three unvisited order holds and matched structured-menu results at their finite scope. Discovery remains PROVISIONAL. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md)
+
+## D411 compact prescribed phase and joint geometry limitations
+
+For the actual P5 compact small-bank schedule, weight one forces an empty required gap. For the anchored P6 geometry in the proof, independent distinct fixed weights and realizable phase admit no joint exact completion with those pins; another ordinary map exists. Preserve the complete canonical nonfindings and finite G contrasts, six cap-limited jobs, and the complete scoped C/G nonfinding, all PROVISIONAL. [Proofs](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/PROOFS.md) · [Outcomes](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/RESULTS.json)

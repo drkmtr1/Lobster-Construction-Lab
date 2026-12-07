@@ -2257,3 +2257,7 @@ The specific common-host cyclic shift and noncomplementary-compatible graft supp
 ## D411 compatible original-sized gap geometry
 
 Select independently obtainable fixed-bank weights and actual phase-gap geometry, then establish coupled free-slot and difference completion on the exact fixed residual or an ordinary bypass. D410 remains exact at its accepted finite and symbolic scopes. [D411 worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md) · [D410 acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md)
+
+## D411 independent joint palette after anchored gap supply
+
+For each actual permitted matching the independently constructed smaller-bank geometry supplies distinct fixed weights, phase feasibility and a legal mixed maximum owner. What remains is general independent selection whose free slots and actual genuine and connector weights consume the entire residual spectrum together, or an ordinary bypass over fixed original R₀. Separate support and TU geometry do not establish the coupled theorem. [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md)

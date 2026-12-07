@@ -9980,3 +9980,54 @@ Independently reviewed symbolic Development supplies the common-host cyclic bypa
   "supersedes": []
 }
 ```
+
+## D411 original-sized component gaps and named reconstruction
+
+Reviewed symbolic Development supplies exact phase-gap and capacity recovery, integral interval geometry, an independently anchored smaller-bank fixed-weight construction, and exact ordered component and free-bank reconstruction. The bounded comparison retained five checked positives, including two G positives outside complete matched C scopes. Three G lanes inherited a C positive, six jobs are INCOMPLETE and one role completed a restricted C/G nonfinding. Discovery remains PROVISIONAL and exact symbolic scope awaits Director disposition. [Proofs](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D411-ORIGINAL-SIZED-GAP-SELECTION",
+  "investigations": [
+    "D411"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Anchored original-sized bank geometry and exact component reconstruction",
+  "aliases": [
+    "phase-gap support",
+    "fixed-bank interval integrality",
+    "component translations",
+    "actual maximum-edge owner"
+  ],
+  "mechanism": "Independently choose fixed bank weights and relative components, restore integral coordinate gaps, then allocate actual remaining slots and differences under an oriented original extremal edge.",
+  "input": "Actual nonleaf-saturating matching, physical bank, named order, independently prescribed fixed-edge weights and optional anchor bounds.",
+  "topology": "Matched caterpillar genuine backbone, actual same-phase fixed components, actual free connector forest and prescribed real extremal edge.",
+  "domain": "Universal independent anchored partial smaller-bank geometry on the stated matching class; exact C/G consumer and observed finite contrasts.",
+  "ports": "Oriented maximum owner, exterior split, all actual named matched endpoints.",
+  "resources": "Exact free coordinate slots, temporary raw positions by actual phase, fixed weights and remaining original spectrum.",
+  "output": "Named original graceful certificate on joint success; anchored phase-feasible fixed-bank initialization independently of a full target solution.",
+  "exclusion": "Universal coupled free-bank compatibility and ordinary coverage expansion remain unresolved. Discovery is PROVISIONAL.",
+  "dependencies": [
+    "K-D410-INDEPENDENT-PARITY-BANK-RELEASE",
+    "K-D409-DEFECT-TOLERANT-AUXILIARY-QUOTIENT",
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/PROOFS.md",
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D411 original-sized component gaps and named reconstruction",
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md",
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/ADMISSION.md"
+  ],
+  "supersedes": []
+}
+```

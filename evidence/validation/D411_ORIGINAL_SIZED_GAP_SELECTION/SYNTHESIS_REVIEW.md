@@ -1,0 +1,5 @@
+# Independent retained-only mathematical synthesis challenge
+
+Separate reviewer `d411_math` reported PASS on [SYNTHESIS](SYNTHESIS.md), SHA-256 `42e95725b9351d13dd84fabf692c171d88f0790d4c8724584aa11aa8a2903092`. Recovered all four public maps by literal raw compression and checked full physical owner palettes, the fixed schedule orders and weights and their unique maximum-edge anchors.
+
+F12 holds the same actual fixed endpoints at 0 and 18, shifts its components by 0, −1 and −2 and drops the occupied count 9→7. F15 shifts them by 0, −1 and −1, retains its mixed maximum edge and drops occupied count 8→7. The final actual maps are outside every registered canonical translation in either bank and the matching C scopes completed. The review agreed that the independent smaller-bank theorem supplies exact anchored geometry with a coupled spectrum obligation still open. It checked private scope only through the permitted summary counts. Public-only retained support took about 0.00378 s wall. There was no candidate replay or private access. [Separate custody audit](AUDIT.md)

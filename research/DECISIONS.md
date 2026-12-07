@@ -2523,3 +2523,7 @@ Publish the separate D409 acceptance and keep A7 through MT-07 and necessary MT-
 ## D410 acceptance and D411 conditional authority
 
 Director accepts the exact symbolic and audited finite scope of D410 and retains A7 on fixed original R₀. D411 alone is issued. Use independent original-sized gap selection and actual joint reconstruction, with one comparison subject to release gates. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md)
+
+## D411 terminal comparison and STOP
+
+Keep A7 through MT-07 and necessary MT-03/04, A4 OPEN and MT-15 separate. The single admitted comparison selected topology-only D293 and doubled D290/D384 layouts, tested named geometry at original size and compared exact C with release of artificial connector distances. Three previously gated roles entered under the new size rule while their D410 results remain unvisited. Preserve all finite caps; close I and all unused R1–R3. No further investigation is selected. [Worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)

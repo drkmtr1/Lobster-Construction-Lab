@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D410. [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
+- **Latest completed:** D411. [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D410 at `9fd0d627462214b9196234c43510c350913341a8`. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D411 completed reviewed Development and one bounded comparison. It supplies independently anchored partial gap geometry and two PROVISIONAL component-release contrasts. Joint free-slot and spectrum supply on fixed original R₀ remains open. [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
 
 The Director accepts D410 at exact symbolic and audited custody scope. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md). D410 completed reviewed symbolic Development and its sole bounded bank comparison. Three structured positives and three outside-structured positives occurred on six admitted matching roles. Discovery remains PROVISIONAL. Universal compatible supply remains open. [D410 synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md) · [D410 closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
 

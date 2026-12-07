@@ -1,0 +1,7 @@
+# D411 terminal closeout
+
+**STOP for independent Director C01/S04.** D410's separate acceptance was published at `d0f31308e6d5c09b7ddef17735489144fcf417fd`. D411 completed independently reviewed Development, one admitted matched comparison and a separate retained-only audit. All Discovery remains PROVISIONAL. I and unused R1–R3 are closed. [D410 acceptance](D410_ACCEPTANCE.md) · [Admission](ADMISSION.md) · [Audit](AUDIT.md)
+
+The exact independent theorem supplies phase-feasible smaller-bank coordinates, distinct independently prescribed fixed weights and an actual maximum-weight match anchor. The remaining numerical supply requires coupled free slots and actual differences. Initial I retained five distinct checks, including F12 and F15 G positives outside their completed matched C scopes. Three matched G jobs reused C positives and one role completed a restricted C/G nonfinding. Six jobs remain INCOMPLETE at the exact transition precharge cap. [Proofs](PROOFS.md) · [Synthesis](SYNTHESIS.md) · [Results](RESULTS.json) · [Account](ACCOUNT.md)
+
+A7 remains open through necessary MT-03/04 and MT-07 on fixed original D358 R₀. A4 stays OPEN, MT-15 stays separate, and C02 KEEP r14/v45, D398 deferral, D400 STOP and historical custody persist. Exact symbolic scope awaits separate Director disposition. No new accepted ordinary coverage or successor follows. [Decision](DECISION.md) · [Private custody index](CUSTODY_I.json) · [Handoff](../../../handoffs/CODEX-20261207-d411-original-sized-gaps.md)
