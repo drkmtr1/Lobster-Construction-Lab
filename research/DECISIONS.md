@@ -2391,3 +2391,7 @@ Director ACCEPTED D394 at exact symbolic scope and completed full D394 S04, RETA
 ## Separate D395 Director disposition
 
 ACCEPT exact symbolic vacancy and repair scope. RETAIN A7 on fixed original D358 R₀ through MT-07 and necessary MT-03/04. A4 remains OPEN. Preserve provisional numerical custody and closed science. KEEP r11/v43. The next assignment is engineering integration and disposable qualification only. [Exact acceptance and S04](../evidence/validation/LCL_V5_INTEGRATION/D395_ACCEPTANCE.md)
+
+## V5 engineering integration terminal boundary
+
+The existing V5 installation is linked to LCL through a source-bound Windows adapter and independently reviewed disposable qualification. D395 is separately accepted at exact symbolic scope. A7 remains primary on fixed original D358 R₀ and A4 open as alternate. The exact A7 draft file was unavailable. No current science is released. STOP for Research Director V5 engineering acceptance. [Scope and controls](../evidence/validation/LCL_V5_INTEGRATION/QUALIFICATION.md) · [Handoff](../handoffs/CODEX-20261206-lcl-v5-integration.md)

@@ -1,0 +1,45 @@
+{
+  "after": {
+    "charges": {
+      "committed": 3233,
+      "reserved": 1
+    },
+    "created": 1796612714.7940614,
+    "id": "6a8c5cd0481dc60535dd8b1f6327f1f3",
+    "reason": null,
+    "retained_record_bytes": 1586,
+    "started": 1796612716.685236,
+    "status": "running",
+    "wall_used": 1.1209186999767553
+  },
+  "before": {
+    "charges": {
+      "committed": 307
+    },
+    "created": 1796612714.7940614,
+    "id": "6a8c5cd0481dc60535dd8b1f6327f1f3",
+    "reason": "operator pause",
+    "retained_record_bytes": 1586,
+    "started": null,
+    "status": "paused",
+    "wall_used": 1.1209186999767553
+  },
+  "evidence": "engineering fixture",
+  "native": {
+    "exit_code": 90,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 24375000,
+      "peak_process_commit": 21929984,
+      "peak_tree_commit": 36167680,
+      "read_bytes": 14903022,
+      "total_processes": 3,
+      "user_100ns": 18750000,
+      "write_bytes": 134371827
+    },
+    "stop": "sampled native I/O stop threshold",
+    "wall_ms": 8439
+  },
+  "status": "INCOMPLETE",
+  "v5": null
+}

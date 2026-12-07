@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "record_id": "LCL-V5-EVOX2-ENGINEERING-001",
+  "component": "Installed Powerhouse 5.0.0, LCL supervised CLI and scoped V5/LCL replay",
+  "mode": "Development",
+  "scope": "Disposable Windows engineering only. Zero science and no Director engineering acceptance inferred.",
+  "environment": "GMKtec NucBox_EVO-X2 / Windows x64 / bundled CPython 3.12.10 / Radeon 8060S",
+  "identity": "IDENTITIES.json and receipts/QA_PLAN.json",
+  "executed_controls": "Official 35 unit checks, 10,000 scheduler units, bound adapter QA, three export scopes, native CPU/memory/drain, separate OpenCL/fallback checks",
+  "observed_limits": "See QUALIFICATION.md and native receipts for hard Job commit and process limits, actual CPU/wall and sampled I/O.",
+  "exclusions": "No actual A7 draft preview, production release, four-worker or production GPU qualification, certified scientific exhaustion or promotion.",
+  "invalidation_conditions": "Changed package, adapter, cache/import closure, platform, runtime, device, authority, scientific path or resource applicability.",
+  "reviewers": [
+    {
+      "role": "mathematical-scope",
+      "identity": "Separate evidence reviewer",
+      "evidence_ref": "math_review"
+    },
+    {
+      "role": "implementation-readiness",
+      "identity": "Separate implementation reviewer",
+      "evidence_ref": "implementation_review"
+    }
+  ],
+  "references": {
+    "source": {
+      "path": "evidence/validation/LCL_V5_INTEGRATION/IDENTITIES.json",
+      "sha256": "0ae32a3350431c914a1630679f8a6a0e8e81823b05b88a28eb7fd2441d7ddf80"
+    },
+    "execution": {
+      "path": "evidence/validation/LCL_V5_INTEGRATION/QUALIFICATION.md",
+      "sha256": "d9540ece981d91cefc97e9e11a904e492b228ebfd34c6a29c9483996a753f45e"
+    },
+    "math_review": {
+      "path": "evidence/validation/LCL_V5_INTEGRATION/REVIEWS.md",
+      "sha256": "a52b1092381c7432d48c316323d3c73d288349425281968c753c952edbe43d40"
+    },
+    "implementation_review": {
+      "path": "evidence/validation/LCL_V5_INTEGRATION/REVIEWS.md",
+      "sha256": "a52b1092381c7432d48c316323d3c73d288349425281968c753c952edbe43d40"
+    }
+  }
+}

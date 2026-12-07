@@ -1,0 +1,80 @@
+{
+  "archive_sha256": "a6d4c55a1e5ce258d4bec293e31bdc416071df7bfc282dd577ca97a46ed78bfe",
+  "caller_bound_receipts": [
+    {
+      "actual_removed": [
+        "v0"
+      ],
+      "collision": {
+        "edges": [
+          [
+            "v0",
+            "v1"
+          ],
+          [
+            "v1",
+            "v2"
+          ]
+        ],
+        "endpoint_labels": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "weight": 1
+      },
+      "cuts": [
+        1
+      ],
+      "id": "e1414b0f5dad6083804cc2d8303f6cc3a90151058813f833c3ea4a1fa4aa3832",
+      "kind": "collision",
+      "lcl_graph_digest": null,
+      "original": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed",
+      "source": "ed9d616652a0be00b6dd07860011e14505d74100e79ab0b0e104a2f1ccc9904f",
+      "source_lcl_digest": "94f3fd6c1b88602810459a933df2963de0a76a7f6d472c020b95ba27181b854a",
+      "source_origin": "independent-search"
+    },
+    {
+      "actual_removed": [
+        "v0"
+      ],
+      "cuts": [
+        2
+      ],
+      "id": "b5afb5ab1b44a81762ab6e8687afd517f1fddf381f15395e0d216cb62ff05eb4",
+      "kind": "lift",
+      "lcl_graph_digest": "15db6e4e5284a6d7502564624372979c1236e9bcb55d553097e1a5e5ad0e0956",
+      "original": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed",
+      "source": "ed9d616652a0be00b6dd07860011e14505d74100e79ab0b0e104a2f1ccc9904f",
+      "source_lcl_digest": "94f3fd6c1b88602810459a933df2963de0a76a7f6d472c020b95ba27181b854a",
+      "source_origin": "independent-search"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "all_v5_record_ids": [
+        "ed9d616652a0be00b6dd07860011e14505d74100e79ab0b0e104a2f1ccc9904f",
+        "e1414b0f5dad6083804cc2d8303f6cc3a90151058813f833c3ea4a1fa4aa3832",
+        "b5afb5ab1b44a81762ab6e8687afd517f1fddf381f15395e0d216cb62ff05eb4"
+      ],
+      "disposition": "candidate mechanism, contrast or obstruction for human synthesis",
+      "id": "0d1f4771bf3558eb09c271990bad04835664b11cbb2ffda4ab34807ced0ad44e",
+      "kind": "contrast",
+      "lcl_audited_target_subset": [
+        "b5afb5ab1b44a81762ab6e8687afd517f1fddf381f15395e0d216cb62ff05eb4",
+        "e1414b0f5dad6083804cc2d8303f6cc3a90151058813f833c3ea4a1fa4aa3832"
+      ],
+      "matched_context_check": "portable V5 verifier",
+      "original": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed"
+    }
+  ],
+  "guarded_lifts": 1,
+  "limitations": "This is retained arithmetic and custody. Completeness, independence of selection and scientific acceptance require their own evidence.",
+  "proof_duty": "Identify which matched physical choice changes compatibility, seek an independent supplier, and prove its exact extension domain.",
+  "scope": "qa"
+}

@@ -1,0 +1,726 @@
+{
+  "host": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "passed": true,
+  "scientific_capability": {
+    "host": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "preview_wrote_campaigns": 0,
+    "dashboard_findings": {
+      "mechanism": 13,
+      "contrast": 12,
+      "operand": 24,
+      "falsifier": 16,
+      "incomplete": 1
+    },
+    "scorecard": {
+      "targets": 1,
+      "mechanism_types": [
+        "named rank insertion"
+      ],
+      "mechanism_originals": 1,
+      "contrasts": 12,
+      "contrast_originals": 1,
+      "rules_falsified": [
+        "all_cuts_lift"
+      ],
+      "compatible_operands": 12,
+      "reviewed_theorems": 0,
+      "checked_originals": 1,
+      "evidence_kinds": {
+        "start": 27,
+        "source": 52,
+        "incomplete": 7,
+        "witness": 4,
+        "collision": 196,
+        "lift": 52,
+        "capacity": 4,
+        "screen": 10,
+        "exhausted": 16,
+        "count": 3
+      },
+      "finding_kinds": {
+        "contrast": 12,
+        "falsifier": 16,
+        "mechanism": 13,
+        "operand": 24,
+        "null": 12,
+        "incomplete": 1
+      }
+    },
+    "lead": {
+      "kind": "contrast",
+      "original_id": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed",
+      "record_ids": [
+        "ed9d616652a0be00b6dd07860011e14505d74100e79ab0b0e104a2f1ccc9904f",
+        "e1414b0f5dad6083804cc2d8303f6cc3a90151058813f833c3ea4a1fa4aa3832",
+        "b5afb5ab1b44a81762ab6e8687afd517f1fddf381f15395e0d216cb62ff05eb4"
+      ],
+      "claim": "Changing only the cut tuple from [1] to [2] turns a named collision into an exact lift.",
+      "milestone": "A7",
+      "status": "PROVISIONAL",
+      "scope": "One frozen named target and the exact recorded sources, assignments and cuts.",
+      "generalization": "Seek a predicate on the ordered crossings of actual old edges and the weights spent by the new incidences.",
+      "alternatives": [
+        "The same cut can succeed for another source labeling or for another physical assignment."
+      ],
+      "proof_duty": "A source and compatible choice still have to be supplied for every original in the stated residual, or an ordinary bypass supplied.",
+      "limitations": "A finite checked cell supplies no selector on the remaining ordinary domain.",
+      "established": "Finite receipt only",
+      "prospective": "Characterize which physical hosts and cut crossings allow an exact lift for an arbitrary lobster.",
+      "arm": "single",
+      "changed_variable": "cut tuple",
+      "controlled": [
+        "target",
+        "source labeling",
+        "physical map",
+        "assignment",
+        "marks"
+      ],
+      "confounders": [],
+      "id": "0d1f4771bf3558eb09c271990bad04835664b11cbb2ffda4ab34807ced0ad44e"
+    },
+    "illustrative_cut_1_2": true,
+    "verification": {
+      "full": {
+        "verified": true,
+        "format": "LEC5-archive",
+        "originals": 5,
+        "records": 371,
+        "findings": 78,
+        "record_counts": {
+          "capacity": 4,
+          "collision": 196,
+          "count": 3,
+          "exhausted": 16,
+          "incomplete": 7,
+          "lift": 52,
+          "screen": 10,
+          "source": 52,
+          "start": 27,
+          "witness": 4
+        },
+        "finding_counts": {
+          "contrast": 12,
+          "falsifier": 16,
+          "incomplete": 1,
+          "mechanism": 13,
+          "null": 12,
+          "operand": 24
+        },
+        "charge_rows": 50,
+        "campaign_rows": 1,
+        "members_checked": 18,
+        "repairing_receipts": [],
+        "proof_promotions": 0
+      },
+      "selected": {
+        "verified": true,
+        "format": "LEC5-archive",
+        "originals": 2,
+        "records": 3,
+        "findings": 1,
+        "record_counts": {
+          "collision": 1,
+          "lift": 1,
+          "source": 1
+        },
+        "finding_counts": {
+          "contrast": 1
+        },
+        "charge_rows": 50,
+        "campaign_rows": 1,
+        "members_checked": 18,
+        "repairing_receipts": [],
+        "proof_promotions": 0
+      },
+      "incremental": {
+        "verified": true,
+        "format": "LEC5-archive",
+        "originals": 3,
+        "records": 7,
+        "findings": 0,
+        "record_counts": {
+          "count": 3,
+          "incomplete": 1,
+          "lift": 1,
+          "source": 2
+        },
+        "finding_counts": {},
+        "charge_rows": 50,
+        "campaign_rows": 1,
+        "members_checked": 18,
+        "repairing_receipts": [],
+        "proof_promotions": 0
+      }
+    },
+    "legacy_access": {
+      "mock_generations": 4,
+      "armed_processes": 6,
+      "read_write_attempts": 0,
+      "positive_control_trapped": 1,
+      "scope": "Python audit events under four disposable mock legacy directories; native-driver file access outside this instrumentation."
+    },
+    "archive_sha256": {
+      "full": "dedf75076906987b83d82c7171e7375125c3622d82508400060395fc881d2781",
+      "selected": "dcaa34c0240e9c7c5612e4a5ac4bb16ae6579c88abec722ef70f5180f8a39ae5",
+      "incremental": "924cca7571c5f26a1e97f916e2235df6ffb5f39f5ef159e640f0e948a9a92bc1"
+    },
+    "same_sealed_snapshot_byte_identical": true,
+    "resume_added_charges": 0,
+    "production_namespace_rejected_qa": true,
+    "independent_science_gate": {
+      "passed": true,
+      "evaluation": "Disposable engineering controls only",
+      "campaign": "b68aa20efec0415ab7a9c1c0994a4a34",
+      "full_archive": {
+        "verified": true,
+        "format": "LEC5-archive",
+        "originals": 5,
+        "records": 371,
+        "findings": 78,
+        "record_counts": {
+          "capacity": 4,
+          "collision": 196,
+          "count": 3,
+          "exhausted": 16,
+          "incomplete": 7,
+          "lift": 52,
+          "screen": 10,
+          "source": 52,
+          "start": 27,
+          "witness": 4
+        },
+        "finding_counts": {
+          "contrast": 12,
+          "falsifier": 16,
+          "incomplete": 1,
+          "mechanism": 13,
+          "null": 12,
+          "operand": 24
+        },
+        "charge_rows": 50,
+        "campaign_rows": 1,
+        "members_checked": 18,
+        "repairing_receipts": [],
+        "proof_promotions": 0
+      },
+      "selected_finding": "0d1f4771bf3558eb09c271990bad04835664b11cbb2ffda4ab34807ced0ad44e",
+      "milestone": "A7",
+      "changed_choice": "cut tuple",
+      "source_id": "ed9d616652a0be00b6dd07860011e14505d74100e79ab0b0e104a2f1ccc9904f",
+      "original_id": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed",
+      "positive": {
+        "record": "b5afb5ab1b44a81762ab6e8687afd517f1fddf381f15395e0d216cb62ff05eb4",
+        "cuts": [
+          2
+        ],
+        "labels": {
+          "v0": 2,
+          "v1": 1,
+          "v2": 3,
+          "v3": 0
+        }
+      },
+      "adverse": {
+        "record": "e1414b0f5dad6083804cc2d8303f6cc3a90151058813f833c3ea4a1fa4aa3832",
+        "cuts": [
+          1
+        ],
+        "collision": {
+          "edges": [
+            [
+              "v0",
+              "v1"
+            ],
+            [
+              "v1",
+              "v2"
+            ]
+          ],
+          "endpoint_labels": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "weight": 1
+        }
+      },
+      "candidate_generalization": "Seek a predicate on the ordered crossings of actual old edges and the weights spent by the new incidences.",
+      "limitation": "A finite checked cell supplies no selector on the remaining ordinary domain.",
+      "next_proof_duty": "A source and compatible choice still have to be supplied for every original in the stated residual, or an ordinary bypass supplied.",
+      "dashboard_raw_counts_match": true,
+      "improper_promotion_rejected": true,
+      "production_yield": "unmeasured",
+      "universal_theorems": 0
+    },
+    "http_snapshot": true,
+    "browser_rendering": "separate check"
+  },
+  "boundaries": {
+    "orders": {
+      "tested": [
+        1,
+        31,
+        32,
+        33,
+        42,
+        43,
+        63,
+        64,
+        65,
+        128
+      ],
+      "strata": [
+        "stratified/1/forward",
+        "stratified/31/forward",
+        "stratified/32/forward",
+        "stratified/33/forward",
+        "stratified/42/forward",
+        "stratified/43/forward",
+        "stratified/63/forward",
+        "stratified/64/forward",
+        "stratified/65/forward",
+        "stratified/128/forward"
+      ],
+      "verification": {
+        "verified": true,
+        "format": "LEC5-archive",
+        "originals": 28,
+        "records": 202,
+        "findings": 11,
+        "record_counts": {
+          "collision": 1,
+          "count": 2,
+          "exhausted": 15,
+          "incomplete": 78,
+          "screen": 16,
+          "source": 1,
+          "start": 78,
+          "unvisited": 8,
+          "witness": 3
+        },
+        "finding_counts": {
+          "incomplete": 10,
+          "operand": 1
+        },
+        "charge_rows": 20,
+        "campaign_rows": 1,
+        "members_checked": 18,
+        "repairing_receipts": [],
+        "proof_promotions": 0
+      }
+    },
+    "registry": {
+      "tested": [
+        42,
+        42,
+        43,
+        43
+      ],
+      "strata": [
+        "registry/42/forward",
+        "registry/42/reverse",
+        "registry/43/forward",
+        "registry/43/reverse"
+      ],
+      "verification": {
+        "verified": true,
+        "format": "LEC5-archive",
+        "originals": 12,
+        "records": 85,
+        "findings": 4,
+        "record_counts": {
+          "exhausted": 5,
+          "incomplete": 35,
+          "near_miss": 1,
+          "screen": 8,
+          "start": 32,
+          "unvisited": 4
+        },
+        "finding_counts": {
+          "incomplete": 4
+        },
+        "charge_rows": 8,
+        "campaign_rows": 1,
+        "members_checked": 18,
+        "repairing_receipts": [],
+        "proof_promotions": 0
+      }
+    }
+  },
+  "unit_tests": {
+    "count": 35,
+    "log": "test_complete_ragged_stream_zero_sizes_and_diagonal_grid (tests.test_contexts.Addresses.test_complete_ragged_stream_zero_sizes_and_diagonal_grid) ... ok\ntest_full_domains_sources_marks_and_geometry (tests.test_contexts.Addresses.test_full_domains_sources_marks_and_geometry) ... ok\ntest_projection_omits_a_rank_on_an_actual_survivor (tests.test_contexts.Addresses.test_projection_omits_a_rank_on_an_actual_survivor) ... ok\ntest_a4_pool_counts_and_fixed_free_contrast (tests.test_engine.EngineTests.test_a4_pool_counts_and_fixed_free_contrast) ... ok\ntest_all_cpu_orders_and_d384_bound (tests.test_engine.EngineTests.test_all_cpu_orders_and_d384_bound) ... ok\ntest_cycle_receipts_incremental_full_and_neutral (tests.test_engine.EngineTests.test_cycle_receipts_incremental_full_and_neutral) ... ok\ntest_direct_exhaustive_definition_and_resume (tests.test_engine.EngineTests.test_direct_exhaustive_definition_and_resume) ... ok\ntest_independent_direct_constructors (tests.test_engine.EngineTests.test_independent_direct_constructors) ... ok\ntest_independent_marks_and_surviving_omitted_rank (tests.test_engine.EngineTests.test_independent_marks_and_surviving_omitted_rank) ... ok\ntest_one_leaf_collision_and_positive (tests.test_engine.EngineTests.test_one_leaf_collision_and_positive) ... ok\ntest_registry_literal_and_shape (tests.test_engine.EngineTests.test_registry_literal_and_shape) ... ok\ntest_two_names_geometry_and_terminal_arm (tests.test_engine.EngineTests.test_two_names_geometry_and_terminal_arm) ... ok\ntest_two_sources_no_wrong_host_or_cycle (tests.test_engine.EngineTests.test_two_sources_no_wrong_host_or_cycle) ... ok\ntest_scoped_chain_tamper_and_zero_yield (tests.test_minimize.ReductionControls.test_scoped_chain_tamper_and_zero_yield) ... ok\ntest_edit_controls_and_budget (tests.test_operator.OperatorTests.test_edit_controls_and_budget) ... ok\ntest_only_explicit_workspace (tests.test_operator.OperatorTests.test_only_explicit_workspace) ... ok\ntest_original_core_findings (tests.test_operator.OperatorTests.test_original_core_findings) ... ok\ntest_shape_split_and_fixed_rule (tests.test_operator.OperatorTests.test_shape_split_and_fixed_rule) ... ok\ntest_publication_and_tamper (tests.test_review_links.ReviewLinkTests.test_publication_and_tamper) ... ok\ntest_graph_and_alphabet (tests.test_scoring_boundary.ScoringBoundary.test_graph_and_alphabet) ... ok\ntest_optional_native_counter (tests.test_scoring_boundary.ScoringBoundary.test_optional_native_counter) ... ok\ntest_full_source_envelope_tiny (tests.test_source_search.SourceSearchTests.test_full_source_envelope_tiny) ... ok\ntest_repair_on_smaller_and_replayable_frontier (tests.test_source_search.SourceSearchTests.test_repair_on_smaller_and_replayable_frontier) ... ok\ntest_asymmetric_branch_quota_permutation_is_detected (tests.test_verify.VerifierControls.test_asymmetric_branch_quota_permutation_is_detected) ... ok\ntest_exact_count_and_partial_parity (tests.test_verify.VerifierControls.test_exact_count_and_partial_parity) ... ok\ntest_false_promotions_and_unmatched_controls (tests.test_verify.VerifierControls.test_false_promotions_and_unmatched_controls) ... ok\ntest_false_scope_claims_in_rehashed_envelopes (tests.test_verify.VerifierControls.test_false_scope_claims_in_rehashed_envelopes) ... ok\ntest_independent_fixed_vs_free_necessity_and_interruption (tests.test_verify.VerifierControls.test_independent_fixed_vs_free_necessity_and_interruption) ... ok\ntest_induced_source_missing_circular_or_target_derived (tests.test_verify.VerifierControls.test_induced_source_missing_circular_or_target_derived) ... ok\ntest_isolated_portable_cli_and_counts (tests.test_verify.VerifierControls.test_isolated_portable_cli_and_counts) ... ok\ntest_nonleaf_arm_and_distinct_or_coincident_holes (tests.test_verify.VerifierControls.test_nonleaf_arm_and_distinct_or_coincident_holes) ... ok\ntest_resealed_false_coverage (tests.test_verify.VerifierControls.test_resealed_false_coverage) ... ok\ntest_resealed_mutated_label_host_names_edges_and_checksum (tests.test_verify.VerifierControls.test_resealed_mutated_label_host_names_edges_and_checksum) ... ok\ntest_foreign_database_and_marker_mismatch (tests.test_workspace.WorkspaceBoundary.test_foreign_database_and_marker_mismatch) ... ok\ntest_lexical_guard_before_io_and_unrelated_directory (tests.test_workspace.WorkspaceBoundary.test_lexical_guard_before_io_and_unrelated_directory) ... ok\n\n----------------------------------------------------------------------\nRan 35 tests in 1.477s\n\nOK\n",
+    "passed": true
+  },
+  "scheduler": {
+    "host": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "native_windows": true,
+    "many_units": {
+      "units": 10000,
+      "distinct_outputs": 10000,
+      "metrics": {
+        "host_pid": 29132,
+        "worker_cpu_seconds": 0.03125,
+        "committed_chunks": 10000,
+        "peak_backlog": 1,
+        "peak_active": 2,
+        "peak_resident_bytes": 107515904,
+        "gpu_batches": 0,
+        "gpu_candidates": 0,
+        "gpu_profiled_batches": 0,
+        "logical_evidence_bytes": 998890,
+        "gpu_kernel_ns": null,
+        "gpu_queue_ns": null,
+        "cpu_score_batches": 0,
+        "fallback_reasons": {},
+        "gpu_shared_buffer_peak": 0,
+        "device_qualification": {
+          "status": "disabled",
+          "reason": "GPU disabled by frozen manifest"
+        },
+        "worker_cpu_scope": "returned chunks only",
+        "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+        "package_energy_joules": null,
+        "gpu_utilization_percent": null,
+        "effective_workers": 2,
+        "sampled_storage_peak": 14810880,
+        "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+        "wall_seconds": 19.993680299987318,
+        "coordinator_cpu_seconds": 7.953125,
+        "workspace_bytes": 14864128,
+        "writer_bytes": 765085274,
+        "reason": "all registered streams complete",
+        "status": "complete"
+      }
+    },
+    "determinism": {
+      "serial_parallel_sha256": "f0a8f0ecd6b86b9287f1811570c4a5d6ea9afb377bf4f3b914e1349770b40a77",
+      "workers": [
+        1,
+        3
+      ],
+      "records": 75
+    },
+    "worker": {
+      "status": "pass",
+      "cursor_before": [
+        1
+      ],
+      "cursor_final": [
+        4
+      ],
+      "records": 4,
+      "debited": 5,
+      "uncertain": 1,
+      "evidence_sha256": "e81972fb1ac46c7d34d4624386ef3a48ef549f6ab82646fc4c0b05aa4e09f294"
+    },
+    "coordinator": {
+      "status": "pass",
+      "cursor_before": [
+        1
+      ],
+      "cursor_final": [
+        4
+      ],
+      "records": 4,
+      "debited": 5,
+      "uncertain": 1,
+      "evidence_sha256": "e81972fb1ac46c7d34d4624386ef3a48ef549f6ab82646fc4c0b05aa4e09f294"
+    },
+    "pause": {
+      "status": "pass",
+      "cursor_before": [
+        1
+      ],
+      "cursor_final": [
+        4
+      ],
+      "records": 4,
+      "debited": 4,
+      "uncertain": 0,
+      "evidence_sha256": "e81972fb1ac46c7d34d4624386ef3a48ef549f6ab82646fc4c0b05aa4e09f294"
+    },
+    "disk": {
+      "status": "paused",
+      "reason": "low disk reserve",
+      "spent": 0
+    },
+    "aggregate_limit": {
+      "limit": 7,
+      "spent": 7,
+      "records": 7
+    },
+    "device_loss": {
+      "status": "pass",
+      "fallback": {
+        "backend": "CPU",
+        "fallback": "simulated device loss",
+        "kernel_ns": null,
+        "queue_ns": null
+      },
+      "defects": [
+        1,
+        0
+      ]
+    },
+    "calibration": {
+      "cpu": [
+        {
+          "workers": 1,
+          "jobs": 64,
+          "sha256_rounds_per_job": 1501,
+          "host_pid": 29132,
+          "worker_cpu_seconds": 0.0,
+          "committed_chunks": 64,
+          "peak_backlog": 1,
+          "peak_active": 1,
+          "peak_resident_bytes": 84688896,
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_profiled_batches": 0,
+          "logical_evidence_bytes": 6262,
+          "gpu_kernel_ns": null,
+          "gpu_queue_ns": null,
+          "cpu_score_batches": 0,
+          "fallback_reasons": {},
+          "gpu_shared_buffer_peak": 0,
+          "device_qualification": {
+            "status": "disabled",
+            "reason": "GPU disabled by frozen manifest"
+          },
+          "worker_cpu_scope": "returned chunks only",
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "gpu_utilization_percent": null,
+          "effective_workers": 1,
+          "sampled_storage_peak": 1993512,
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 0.2887676999962423,
+          "coordinator_cpu_seconds": 0.078125,
+          "workspace_bytes": 3373712,
+          "writer_bytes": 3282434,
+          "reason": "all registered streams complete",
+          "status": "complete"
+        },
+        {
+          "workers": 2,
+          "jobs": 64,
+          "sha256_rounds_per_job": 1501,
+          "host_pid": 29132,
+          "worker_cpu_seconds": 0.0,
+          "committed_chunks": 64,
+          "peak_backlog": 1,
+          "peak_active": 2,
+          "peak_resident_bytes": 109498368,
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_profiled_batches": 0,
+          "logical_evidence_bytes": 6262,
+          "gpu_kernel_ns": null,
+          "gpu_queue_ns": null,
+          "cpu_score_batches": 0,
+          "fallback_reasons": {},
+          "gpu_shared_buffer_peak": 0,
+          "device_qualification": {
+            "status": "disabled",
+            "reason": "GPU disabled by frozen manifest"
+          },
+          "worker_cpu_scope": "returned chunks only",
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "gpu_utilization_percent": null,
+          "effective_workers": 2,
+          "sampled_storage_peak": 2875192,
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 0.2404853999905754,
+          "coordinator_cpu_seconds": 0.0625,
+          "workspace_bytes": 3596192,
+          "writer_bytes": 3507324,
+          "reason": "all registered streams complete",
+          "status": "complete"
+        },
+        {
+          "workers": 4,
+          "jobs": 64,
+          "sha256_rounds_per_job": 1501,
+          "host_pid": 29132,
+          "worker_cpu_seconds": 0.0,
+          "committed_chunks": 64,
+          "peak_backlog": 3,
+          "peak_active": 4,
+          "peak_resident_bytes": 60260352,
+          "gpu_batches": 0,
+          "gpu_candidates": 0,
+          "gpu_profiled_batches": 0,
+          "logical_evidence_bytes": 6262,
+          "gpu_kernel_ns": null,
+          "gpu_queue_ns": null,
+          "cpu_score_batches": 0,
+          "fallback_reasons": {},
+          "gpu_shared_buffer_peak": 0,
+          "device_qualification": {
+            "status": "disabled",
+            "reason": "GPU disabled by frozen manifest"
+          },
+          "worker_cpu_scope": "returned chunks only",
+          "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+          "package_energy_joules": null,
+          "gpu_utilization_percent": null,
+          "effective_workers": 4,
+          "sampled_storage_peak": 106552,
+          "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+          "wall_seconds": 0.19692799999029376,
+          "coordinator_cpu_seconds": 0.046875,
+          "workspace_bytes": 2034712,
+          "writer_bytes": 1950664,
+          "reason": "all registered streams complete",
+          "status": "complete"
+        }
+      ],
+      "gpu": {
+        "status": "qualified",
+        "device": {
+          "name": "gfx1151",
+          "vendor": "Advanced Micro Devices, Inc.",
+          "driver": "3686.0 (PAL,LC)",
+          "version": "OpenCL 2.0 AMD-APP (3686.0)"
+        },
+        "orders": [
+          1,
+          64
+        ],
+        "orders_checked": 64,
+        "batches": [
+          1,
+          8,
+          32
+        ],
+        "order64_timings": [
+          {
+            "order": 64,
+            "batch": 1,
+            "backend": "OpenCL",
+            "device": {
+              "name": "gfx1151",
+              "vendor": "Advanced Micro Devices, Inc.",
+              "driver": "3686.0 (PAL,LC)",
+              "version": "OpenCL 2.0 AMD-APP (3686.0)"
+            },
+            "queue_ns": 88640,
+            "kernel_ns": 6280,
+            "shared_buffer_bytes": 191
+          },
+          {
+            "order": 64,
+            "batch": 8,
+            "backend": "OpenCL",
+            "device": {
+              "name": "gfx1151",
+              "vendor": "Advanced Micro Devices, Inc.",
+              "driver": "3686.0 (PAL,LC)",
+              "version": "OpenCL 2.0 AMD-APP (3686.0)"
+            },
+            "queue_ns": 51320,
+            "kernel_ns": 5960,
+            "shared_buffer_bytes": 646
+          },
+          {
+            "order": 64,
+            "batch": 32,
+            "backend": "OpenCL",
+            "device": {
+              "name": "gfx1151",
+              "vendor": "Advanced Micro Devices, Inc.",
+              "driver": "3686.0 (PAL,LC)",
+              "version": "OpenCL 2.0 AMD-APP (3686.0)"
+            },
+            "queue_ns": 60340,
+            "kernel_ns": 6080,
+            "shared_buffer_bytes": 2206
+          }
+        ],
+        "windows_native": true
+      },
+      "scope": "disposable deterministic work including process startup"
+    }
+  },
+  "paired_and_math_recovery": {
+    "paired": {
+      "status": "pass",
+      "pairs": 2,
+      "workers_requested": 1,
+      "effective": 1,
+      "order": [
+        "00000-A",
+        "00000-B",
+        "00001-B",
+        "00001-A"
+      ],
+      "raw": {
+        "ordinary_witness": {
+          "B gain": 0,
+          "B loss": 0,
+          "shared success": 2,
+          "shared miss": 0,
+          "interrupted": 0
+        },
+        "lift": {
+          "B gain": 0,
+          "B loss": 0,
+          "shared success": 0,
+          "shared miss": 0,
+          "interrupted": 2
+        },
+        "mechanism": {
+          "B gain": 0,
+          "B loss": 0,
+          "shared success": 0,
+          "shared miss": 0,
+          "interrupted": 2
+        },
+        "contrast": {
+          "B gain": 0,
+          "B loss": 0,
+          "shared success": 0,
+          "shared miss": 0,
+          "interrupted": 2
+        },
+        "falsifier": {
+          "B gain": 0,
+          "B loss": 0,
+          "shared success": 0,
+          "shared miss": 0,
+          "interrupted": 2
+        },
+        "operand": {
+          "B gain": 0,
+          "B loss": 0,
+          "shared success": 0,
+          "shared miss": 0,
+          "interrupted": 2
+        }
+      },
+      "flags_exercised": [
+        "different_work_limits",
+        "interrupted_or_unvisited",
+        "partial_export",
+        "shape_split_leakage"
+      ]
+    },
+    "math_crash": {
+      "status": "pass",
+      "identical_math_evidence_and_final_frontier": "a88395955cfbbccd9dc49d96668aca71b62dcf8d88cc8812f727e4605eeeb1c4",
+      "uncertain_units": 2,
+      "complete_archives_independently_verified": 2
+    }
+  },
+  "elapsed_seconds": 31.546999999991385
+}

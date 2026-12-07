@@ -1,0 +1,212 @@
+{
+  "device": {
+    "batches": [
+      1,
+      8,
+      32
+    ],
+    "device": {
+      "driver": "3686.0 (PAL,LC)",
+      "name": "gfx1151",
+      "vendor": "Advanced Micro Devices, Inc.",
+      "version": "OpenCL 2.0 AMD-APP (3686.0)"
+    },
+    "order64_timings": [
+      {
+        "backend": "OpenCL",
+        "batch": 1,
+        "device": {
+          "driver": "3686.0 (PAL,LC)",
+          "name": "gfx1151",
+          "vendor": "Advanced Micro Devices, Inc.",
+          "version": "OpenCL 2.0 AMD-APP (3686.0)"
+        },
+        "kernel_ns": 29720,
+        "order": 64,
+        "queue_ns": 312600,
+        "shared_buffer_bytes": 191
+      },
+      {
+        "backend": "OpenCL",
+        "batch": 8,
+        "device": {
+          "driver": "3686.0 (PAL,LC)",
+          "name": "gfx1151",
+          "vendor": "Advanced Micro Devices, Inc.",
+          "version": "OpenCL 2.0 AMD-APP (3686.0)"
+        },
+        "kernel_ns": 1160,
+        "order": 64,
+        "queue_ns": 1175680,
+        "shared_buffer_bytes": 646
+      },
+      {
+        "backend": "OpenCL",
+        "batch": 32,
+        "device": {
+          "driver": "3686.0 (PAL,LC)",
+          "name": "gfx1151",
+          "vendor": "Advanced Micro Devices, Inc.",
+          "version": "OpenCL 2.0 AMD-APP (3686.0)"
+        },
+        "kernel_ns": 30000,
+        "order": 64,
+        "queue_ns": 217700,
+        "shared_buffer_bytes": 2206
+      }
+    ],
+    "orders": [
+      1,
+      64
+    ],
+    "orders_checked": 64,
+    "status": "qualified",
+    "windows_native": true
+  },
+  "exported": {
+    "last_record": 23,
+    "path": "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\v5-device-96155e414909\\bounded-fixture.zip",
+    "sha256": "e78d57ec20b6d37b55377617c593d28f18ebc1a7aec1a22dc1516fe10ea24d95",
+    "verification": {
+      "campaign_rows": 1,
+      "charge_rows": 5,
+      "finding_counts": {
+        "incomplete": 1
+      },
+      "findings": 1,
+      "format": "LEC5-archive",
+      "members_checked": 18,
+      "originals": 1,
+      "proof_promotions": 0,
+      "record_counts": {
+        "incomplete": 1,
+        "start": 8,
+        "unvisited": 8,
+        "witness": 4
+      },
+      "records": 21,
+      "repairing_receipts": [],
+      "verified": true
+    }
+  },
+  "fixture": {
+    "id": "1441cd45291c460d973119d42dac93d0",
+    "metrics": {
+      "committed_chunks": 5,
+      "coordinator_cpu_seconds": 0.046875,
+      "cpu_score_batches": 0,
+      "device_qualification": {
+        "batches": [
+          1,
+          8,
+          32
+        ],
+        "device": {
+          "driver": "3686.0 (PAL,LC)",
+          "name": "gfx1151",
+          "vendor": "Advanced Micro Devices, Inc.",
+          "version": "OpenCL 2.0 AMD-APP (3686.0)"
+        },
+        "order64_timings": [
+          {
+            "backend": "OpenCL",
+            "batch": 1,
+            "device": {
+              "driver": "3686.0 (PAL,LC)",
+              "name": "gfx1151",
+              "vendor": "Advanced Micro Devices, Inc.",
+              "version": "OpenCL 2.0 AMD-APP (3686.0)"
+            },
+            "kernel_ns": 29520,
+            "order": 64,
+            "queue_ns": 898080,
+            "shared_buffer_bytes": 191
+          },
+          {
+            "backend": "OpenCL",
+            "batch": 8,
+            "device": {
+              "driver": "3686.0 (PAL,LC)",
+              "name": "gfx1151",
+              "vendor": "Advanced Micro Devices, Inc.",
+              "version": "OpenCL 2.0 AMD-APP (3686.0)"
+            },
+            "kernel_ns": 1200,
+            "order": 64,
+            "queue_ns": 1692760,
+            "shared_buffer_bytes": 646
+          },
+          {
+            "backend": "OpenCL",
+            "batch": 32,
+            "device": {
+              "driver": "3686.0 (PAL,LC)",
+              "name": "gfx1151",
+              "vendor": "Advanced Micro Devices, Inc.",
+              "version": "OpenCL 2.0 AMD-APP (3686.0)"
+            },
+            "kernel_ns": 29920,
+            "order": 64,
+            "queue_ns": 1068840,
+            "shared_buffer_bytes": 2206
+          }
+        ],
+        "orders": [
+          1,
+          64
+        ],
+        "orders_checked": 64,
+        "status": "qualified",
+        "windows_native": true
+      },
+      "effective_workers": 1,
+      "fallback_reasons": {},
+      "gpu_batches": 1,
+      "gpu_candidates": 2,
+      "gpu_kernel_ns": 6600,
+      "gpu_profiled_batches": 1,
+      "gpu_queue_ns": 1660720,
+      "gpu_shared_buffer_peak": 16,
+      "gpu_utilization_percent": null,
+      "host_pid": 15944,
+      "logical_evidence_bytes": 12544,
+      "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+      "package_energy_joules": null,
+      "peak_active": 1,
+      "peak_backlog": 1,
+      "peak_resident_bytes": 116547584,
+      "reason": "all registered streams complete",
+      "sampled_storage_peak": 114816,
+      "status": "complete",
+      "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+      "wall_seconds": 2.202404200012097,
+      "worker_cpu_scope": "returned chunks only",
+      "worker_cpu_seconds": 0.0,
+      "workspace_bytes": 394976,
+      "writer_bytes": 294517
+    },
+    "reason": "all registered streams complete",
+    "status": "complete"
+  },
+  "verified": {
+    "campaign_rows": 1,
+    "charge_rows": 5,
+    "finding_counts": {
+      "incomplete": 1
+    },
+    "findings": 1,
+    "format": "LEC5-archive",
+    "members_checked": 18,
+    "originals": 1,
+    "proof_promotions": 0,
+    "record_counts": {
+      "incomplete": 1,
+      "start": 8,
+      "unvisited": 8,
+      "witness": 4
+    },
+    "records": 21,
+    "repairing_receipts": [],
+    "verified": true
+  }
+}

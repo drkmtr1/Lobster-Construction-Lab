@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\v5_bridge.py", line 125, in <module>
+    main()
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\v5_bridge.py", line 100, in main
+    runpy.run_path(str(script), run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Will\Projects\Lobster-Evidence-Collector-V5\collector.py", line 81, in <module>
+    try: sys.exit(main())
+                  ^^^^^^
+  File "C:\Users\Will\Projects\Lobster-Evidence-Collector-V5\collector.py", line 40, in main
+    import qualify;result=qualify.run_all()
+                          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster-Evidence-Collector-V5\qualify.py", line 136, in run_all
+    result["paired_and_math_recovery"]={"paired":paired(td/"paired"),"math_crash":crash(td/"math-crash")}
+                                                 ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster-Evidence-Collector-V5\tests\test_comparison.py", line 42, in paired
+    assert all(result['overall']['arms'][a]['activity']['dispatch_seconds']>0 for a in 'AB')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

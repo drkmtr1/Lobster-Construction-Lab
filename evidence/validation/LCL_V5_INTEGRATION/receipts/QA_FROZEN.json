@@ -1,0 +1,160 @@
+{
+  "jobs": [
+    {
+      "id": "00000-single",
+      "limit": 408,
+      "payload": {
+        "arm": "single",
+        "cohort": "development",
+        "core_placements": [],
+        "ordinal": 0,
+        "original": {
+          "graph": {
+            "edges": [
+              [
+                "v0",
+                "v1"
+              ],
+              [
+                "v1",
+                "v2"
+              ],
+              [
+                "v2",
+                "v3"
+              ]
+            ],
+            "names": [
+              "v0",
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "spine": [
+              "v0",
+              "v1",
+              "v2",
+              "v3"
+            ]
+          },
+          "id": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed",
+          "shape_id": "a21fb7df205edbbf0d2eb8e8753700ee1fc3dbbeb75dce7ee674e295811e4428"
+        },
+        "stratum": "LCL-named/4"
+      }
+    }
+  ],
+  "manifest": {
+    "adverse": "A repeated named weight blocks that exact lift. A nonfinding leaves the claim open.",
+    "allocation_contexts": 4,
+    "batch": 8,
+    "beam": 6,
+    "bridge": "Characterize which physical hosts and cut crossings allow an exact lift for an arbitrary lobster.",
+    "budget": {
+      "count": 16,
+      "direct": 8,
+      "fixed": 22,
+      "free": 22,
+      "lifts": 240,
+      "repair": 12,
+      "screens": 24,
+      "source_only": 20,
+      "sources": 32,
+      "starts": 12
+    },
+    "chunk_units": 1,
+    "comparison": "Keep original, operand, physical assignment and marks fixed while changing one cut. Compare both positive and adverse receipts.",
+    "comparison_variable": "one fixed-source cut",
+    "conclusion": "Every admissible one-leaf cut lifts this source gracefully.",
+    "data_namespace": "qa",
+    "depth": 3,
+    "disk_reserve_mb": 24576,
+    "exit": "Stop at the frozen stage allocations or aggregate ceiling. Return observations for symbolic review.",
+    "families": [
+      "path"
+    ],
+    "format": "LEC5-campaign",
+    "frozen_bank": [],
+    "gap": "A source and compatible choice still have to be supplied for every original in the stated residual, or an ordinary bypass supplied.",
+    "generation": {
+      "attempted": {
+        "LCL-named/4": 1
+      },
+      "duplicates": {},
+      "filled": {
+        "LCL-named/4": 1
+      },
+      "source": "caller-retained named originals",
+      "unfilled": 0,
+      "vacant_strata": []
+    },
+    "gpu": false,
+    "holdout_percent": 25,
+    "hypothesis": "A graceful smaller source with a fixed physical leaf attachment is supplied.",
+    "max_originals": 1,
+    "max_units": 408,
+    "memory_mb": 768,
+    "milestone": "A7",
+    "mode": "Challenge a hypothesis",
+    "moves": [
+      "swap",
+      "neutral",
+      "cycle",
+      "coordinated"
+    ],
+    "orders": [
+      4
+    ],
+    "prediction": "A change of cut can change exact compatibility on the same physical target.",
+    "prediction_registration": "f4827d8fbb6e3650ec34309d20d2fabe40ded83e417aeab2e9932d83cf895759",
+    "premises": "A named source bijection and its full edge differences are checked on its own induced tree. The D394 embedding is tested on actual restored incidences.",
+    "profile": "Quiet",
+    "question": "Can the attachment rank and the physical edge crossings predict which cuts lift a separately labeled smaller tree?",
+    "registered_pairs": [],
+    "retention": "Retain all generated starts, source identities, sealed lifts, exact collisions, improvements and search frontiers. Reconstruct unretained proposals from the frozen stream and cursor.",
+    "roster": [
+      {
+        "cohort": "development",
+        "id": "8a5c43c845b13345cd4d6b7955120a25772ff5c2745e6bf9aa4e9e45649969ed",
+        "order": 4,
+        "ordinal": 0,
+        "shape_id": "a21fb7df205edbbf0d2eb8e8753700ee1fc3dbbeb75dce7ee674e295811e4428",
+        "stratum": "LCL-named/4"
+      }
+    ],
+    "rule": "all_cuts_lift",
+    "sampling": "Round-robin strata, including literal orientations and structurally adverse registry profiles; equal finite per-original allocations.",
+    "seed": 187,
+    "snapshot_policy": "Frozen V5 inputs only. No inter-arm or holdout learning. Work limits are per arm and original.",
+    "software": {
+      "campaign.py": "6f3b74dfa306b9942472939d43f34703f029200f971417cc6547c451d93d270c",
+      "collector.py": "99c7f5ebf750ac84dcf9eb4a800ea8060beb049b81cc7cebe4a47e9eb23f14a9",
+      "common.py": "6cc532f7e633459085bf89f4a9e5fec98bdc64d1b957ef53b07b9a7b654e2824",
+      "comparison.py": "34a2896ec0f623408aac6bdbea13720a32f5dd4b73a3651d94f2bea81907088a",
+      "contexts_v5.py": "70957e5baa11406e891f40af703385833b62e574a631f0c26ab34753a8e78327",
+      "coordinator.py": "00da3122155ac845a322fb40b19f94eaea2ce6546c9a81bdb4c753521308fe9f",
+      "dashboard.html": "2b6c7047028faa800530a163e84ddc5411224701b8aec078c0faa1b8c660ae3b",
+      "dashboard.py": "8353709541902a75fcce94fbba6ab82f8b4f0a5a031b80dcc06240a35468c3cd",
+      "engine.py": "b89e66a8c42613bc13b335a93a1dec8e677c48d52a07162ad6f9eb40f110d2ec",
+      "engine_graph.py": "08ffb2a8fd5c4c888105c3b4a63cfd684460b94be7b9733e97160308a2fb5a92",
+      "engine_search.py": "91fa4c7dbbe08155bd36e86bd07e26ba432d8248d84707f213614e716a1af012",
+      "evidence.py": "189c78c54a0f00597e2be7193e72dc2f267f13ab492b49e5c5b8357969da5f8f",
+      "graph.js": "225a789a51643873a7c2f6158c8be91189b44bf3ccfd025755cd6c833a5435f0",
+      "minimize.py": "ada74d06ff81de6898a13cf273fe226294230886b4c7d356659fdb5194efaaab",
+      "opencl_service.py": "bd366f00845817b6b7ec6b252e46f09eb07d8d141171c0a3596edff29642bc36",
+      "operator_api.py": "b715c54fb60e2bf33b62ec9d9f85ef0e0dd1bb2ee6192ccdef698ee24060dd0c",
+      "qualify.py": "0ec6274d768f8c5f34dd33745baeb7a278316b13412648dd84e72e8203b83f1a",
+      "review_links.py": "2821ede379a8fbfc4acd9435ed8700140fa148b13b91cae271654d501039eb9c",
+      "source_search.py": "54060d69c269dfc7c6aa8ebab8fd21465d796f772471e3949d78ccb3c0694801",
+      "structures.py": "aa1fa43532fd472050ff7c2448c82999185da87979979ac38ba77e536e55ab67",
+      "ui.css": "31529fd6d686c42994039de0ee9c360270b1f4510c104fbfd338de746d73eb71",
+      "ui.js": "a89b31657a90bcfdff40870c19866678a7af58978cdf141874b19921cd6704c7",
+      "verify.py": "075e88c80c4b793a42ab8844f55cdf98c32bfe0ef0e8f5e8de235938aa65c8ea",
+      "verify_science.py": "9a7f4d5ea9487352aa53e7ae62222a28b5c0cf3ff269bd4c3e1d37c3dca2e021",
+      "work.py": "6f3cb41b1e15bbff282f5118ac1a342884aa763bf56a0640e1b935f25300ab92"
+    },
+    "storage_mb": 64,
+    "wall_seconds": 40,
+    "workers": 1
+  }
+}

@@ -27,6 +27,10 @@ Run these standard-library helpers from a verified checkout with its Python. The
 
 **Measurement.** At the next substantive handoffs, use existing account/closeout fields to report source-text size, observed preparation/review/publication effort, number of Owner interventions and version-drift/duplicate-entry incidents where those observations exist. Record unmeasured values as unknown. Compare the next three completed bounded investigations at the ordinary S04 reassessment; do not schedule extra science, impose overhead quotas or rank mathematical value by counts. The transition's [measured baseline](../evidence/validation/LCL_WORKFLOW_TRANSITION/VALIDATION.md) measures text volume and executed controls only; it makes no time-saving claim.
 
+## V5 evidence collector
+
+Use the [V5 integration guide](V5_INTEGRATION.md) for packet-to-config preparation, frozen named rosters, native Windows supervision and source-linked evidence retrieval. It supplements the existing LCL workflow. Qualification is scoped to the exercised paths. Every scientific release still requires the issued packet, exact original freeze, applicable admission and separate review. Preview, qualification and an installed dashboard carry no science authority.
+
 ## Commands
 
 Run from the project root, using its environment's Python. For these existing commands, `python` means `.\.venv\Scripts\python.exe` on Windows or `.venv/bin/python` on Linux.
