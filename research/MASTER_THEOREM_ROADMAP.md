@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D409. [Closeout](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md)
+- **Latest completed:** D410. [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
 - **Latest Director acceptance:** D409 at `c8c373628fb380bb66bc0e27c965473c38712285`. [Acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D410 completed reviewed symbolic Development and its sole bounded bank comparison. Three structured positives and three outside-structured positives occurred on six admitted matching roles. Discovery remains PROVISIONAL. Universal compatible supply remains open. [D410 synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md) · [D410 closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
 
 The Director accepts D409 at exact symbolic and audited custody scope. [Separate acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md). D409 independently reviewed defective auxiliary compression, the persistent star obstruction and independently constructible rooted quota grafts. One bounded comparison produced 49 independently checked positives across eight originals, with 15 jobs INCOMPLETE. All Discovery remains PROVISIONAL. [D409 synthesis](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md) · [D409 closeout](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md)
 

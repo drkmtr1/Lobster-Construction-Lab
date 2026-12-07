@@ -13646,6 +13646,62 @@
       "title": "Defect-tolerant named auxiliary quotient compression and independent grafts",
       "topology": "Genuine matching groups, actual same-phase connectors, physical unmatched-leaf hosts and rooted two-host grafts."
     },
+    "K-D410-INDEPENDENT-PARITY-BANK-RELEASE": {
+      "aliases": [
+        "parity bank permutation",
+        "cyclic bank bypass",
+        "temporary phase word",
+        "retained parity connector allocation"
+      ],
+      "compatibility": [],
+      "dependencies": [
+        "K-D409-DEFECT-TOLERANT-AUXILIARY-QUOTIENT",
+        "K-D407-MATCHING-SPECTRAL-RIGIDITY"
+      ],
+      "disposition": [
+        "research/FINDINGS.md::## D410 independent parity-bank release",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/MATH_REVIEW.md",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md"
+      ],
+      "disposition_locators": [
+        "research/FINDINGS.md:9933",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/MATH_REVIEW.md",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md"
+      ],
+      "domain": "Exact named conditional bank allocation; special independent cyclic common-host and eligible noncomplementary graft constructions.",
+      "exclusion": "Separate Hall conditions and the sampled fixed banks do not supply universal compatible choice. All finite Discovery remains provisional.",
+      "id": "K-D410-INDEPENDENT-PARITY-BANK-RELEASE",
+      "input": "Actual nonleaf-saturating matching, temporary mates, a fixed rank bank or independently supplied graft seed and eligible physical port.",
+      "investigations": [
+        "D410"
+      ],
+      "kind": "conditional-consumer",
+      "mechanism": "Fix physical phases and one rank bank, then consume both the exact surviving free slots and actual remaining edge differences after temporary compression.",
+      "navigation": [
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/ADMISSION.md"
+      ],
+      "navigation_locators": [
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/ADMISSION.md"
+      ],
+      "origin": "research/FINDINGS.md:9937",
+      "output": "Named graceful original on checked success; independent renewal on the proved graft interface.",
+      "ports": "Genuine surviving zero port, actual temporary mate phase, fixed bank and endpoint roles.",
+      "primary": [
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md"
+      ],
+      "primary_locators": [
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md",
+        "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md"
+      ],
+      "resources": "Exact surviving rank slots, temporarily omitted positions, actual edge owners, and difference spectrum.",
+      "status": "pending",
+      "supersedes": [],
+      "title": "Independent parity-bank release, cyclic supply and compatible exterior grafts",
+      "topology": "Genuine matching groups, unmatched pendant names, physical same-phase connectors, and independently supplied common-host or rooted graft cases."
+    },
     "K-H010-PACKED": {
       "aliases": [
         "reflected terminal intervals",
@@ -17068,9 +17124,33 @@
       "sha256_lf": "88af1cbbba32719dc834bfe16196af2a6e7c9ead928532e05d51a5db44d8ba0e",
       "utf8_lf_bytes": 9241
     },
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/ADMISSION.md": {
+      "sha256_lf": "14d9def0c2a4c79ad86f14a1ccf31709f1557cb9c91acbc3fe6e24f781904a53",
+      "utf8_lf_bytes": 6139
+    },
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md": {
+      "sha256_lf": "6b4b31675b7f5453bcb0a400c7ddf94273357d548e6693572fe3f130a3775e61",
+      "utf8_lf_bytes": 1671
+    },
     "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md": {
       "sha256_lf": "97515ab3f7d5c27243f28ac7e8b3e5300a982373eed4ca202162134d53d25bd0",
       "utf8_lf_bytes": 2394
+    },
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md": {
+      "sha256_lf": "0c5f0d2d7f1e29898f14ea75dd214f7b1e125b764e28d86bb9cebb57fcfc083b",
+      "utf8_lf_bytes": 5707
+    },
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/MATH_REVIEW.md": {
+      "sha256_lf": "7a67c2d0b840d7d7d4c1fd7747429d324ed9d923aa2ad6727ee1646b9b397b1b",
+      "utf8_lf_bytes": 1441
+    },
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md": {
+      "sha256_lf": "7035b52aa6f235268e52341152f516d9e422c569b05873c35f83511764eb07ff",
+      "utf8_lf_bytes": 15094
+    },
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md": {
+      "sha256_lf": "d41587bd642dd98c2197dd861510a813cfa3015fba28abb37e241ed74f9f887b",
+      "utf8_lf_bytes": 6248
     },
     "evidence/validation/LCL_V5_INTEGRATION/D395_ACCEPTANCE.md": {
       "sha256_lf": "d11b04af3bff61ba79e3b739eea76f014cfb6820f4c23a03cb6165172b949fa6",
@@ -17845,16 +17925,16 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "sha256_lf": "255b0353fda6ab7207c15786cb6bea426534bb2d1693224cb1698ae9dfcfd1ea",
-      "utf8_lf_bytes": 495273
+      "sha256_lf": "80b836283e31fd3f724a834e06edd6895a9a28c010bd23486d21d7cb4ce3e34d",
+      "utf8_lf_bytes": 496092
     },
     "research/FAILED_HYPOTHESES.md": {
-      "sha256_lf": "81178942bc7d3b4c0fc5af714df1b9737c31ef068147bdfae5bd71a9e3323959",
-      "utf8_lf_bytes": 284917
+      "sha256_lf": "92f99cda6477e2e59c7d2b68327ef21f86006b779317f5549123eeac6d696bea",
+      "utf8_lf_bytes": 285638
     },
     "research/FINDINGS.md": {
-      "sha256_lf": "f724e129f6ff4baefdd223b97920c48a7297dfdd80add267e5a63275c298cc09",
-      "utf8_lf_bytes": 867233
+      "sha256_lf": "2ca81ff1c29e9a67a9aa29cd7ec764df37fc4c6f49f9e856043f4217ef7b8dd8",
+      "utf8_lf_bytes": 870334
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "sha256_lf": "ab8e03fb1f29d080bc450790c3bdea379a96fa1da53a448411975d5d76f6983a",
@@ -17925,8 +18005,8 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "sha256_lf": "b1ce8525f4fe378208955526d467f272059bc6154748a0b1810feadefda02bc5",
-      "utf8_lf_bytes": 316179
+      "sha256_lf": "6a39a1506e84fadec728fa09c884d47718313aab8d8794d90e9512f6d60d651f",
+      "utf8_lf_bytes": 316806
     },
     "research/R241_PAIRED_BRANCHED_SPINE.md": {
       "sha256_lf": "5a73a215baca0feaa378e80fa1c30b1d27602258f7a4175873287da9cdb086ed",

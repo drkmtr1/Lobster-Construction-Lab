@@ -2252,3 +2252,7 @@ Allowing arbitrary defective auxiliary ranks leaves both matching classes of the
 ## D409 Director disposition of exact auxiliary restrictions
 
 Preserve the D343 obstruction under complementary auxiliary compression, the fixed-slot P6 separation, the h≤1 restriction, and all reviewed finite nonfinding, inapplicable and INCOMPLETE scopes. D409 arithmetic Discovery stays PROVISIONAL. [Separate acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md)
+
+## D410 effective structured-menu and joint-allocation restrictions
+
+Three registered structured menus completed without a positive while their matched free lane found a nonidentity positive outside the full effective structured family. Retain the exact roster, temporary-owner projection and fixed-bank scopes. Separate owner-payment and slot Hall supports do not imply joint compatibility even in a small free connector path. No unrestricted graph failure, certification or fixed-residual membership follows. [Proofs](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md#6-exact-one-bank-allocation-and-its-limit) · [Results](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/RESULTS.json)

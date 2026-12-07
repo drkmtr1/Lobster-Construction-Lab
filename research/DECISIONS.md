@@ -2515,3 +2515,7 @@ One admitted matched G/D comparison, exact retained audit and independently revi
 ## D409 acceptance and D410 conditional authority
 
 The Director accepts D409 at exact symbolic and finite custody scope, retains A7 and keeps r14/v45. Complementary auxiliary compression stays available at its exact consumer and constructive scopes. D410 alone is issued with symbolic Development followed by one conditional comparison. [Separate acceptance](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/D409_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md)
+
+## D410 terminal comparison and STOP
+
+Publish the separate D409 acceptance and keep A7 through MT-07 and necessary MT-03/04. D410 used independently generated D384/D290 seed banks and a finite exact matched S/F comparison; F reused a checked S positive or used a complete same-context S no-good before the last physical assignment. Three roles were gated by literal auxiliary order and one by perfect-matching rigidity. I and all unused reserves closed. Preserve r14/v45, A4 OPEN, MT-15 separate and all prior scopes. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md) · [Admission](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/ADMISSION.md) · [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)

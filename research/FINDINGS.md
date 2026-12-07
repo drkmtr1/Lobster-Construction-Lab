@@ -9929,3 +9929,53 @@ The Director accepts the independently reviewed symbolic results and exact finit
   "supersedes": []
 }
 ```
+
+## D410 independent parity-bank release
+
+Independently reviewed symbolic Development supplies the common-host cyclic bypass, exact phase-word characterization, general matching moments, compatibility of the exterior graft with a noncomplementary eligible seed and exact one-bank resource allocation. The finite comparison produced six nonidentity occurrences, including three checked positives outside completed matched structured menus, and six identity controls. All Discovery is PROVISIONAL. Symbolic scope awaits separate Director disposition. [Proofs](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md) · [Synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md) · [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D410-INDEPENDENT-PARITY-BANK-RELEASE",
+  "investigations": [
+    "D410"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Independent parity-bank release, cyclic supply and compatible exterior grafts",
+  "aliases": [
+    "parity bank permutation",
+    "cyclic bank bypass",
+    "temporary phase word",
+    "retained parity connector allocation"
+  ],
+  "mechanism": "Fix physical phases and one rank bank, then consume both the exact surviving free slots and actual remaining edge differences after temporary compression.",
+  "input": "Actual nonleaf-saturating matching, temporary mates, a fixed rank bank or independently supplied graft seed and eligible physical port.",
+  "topology": "Genuine matching groups, unmatched pendant names, physical same-phase connectors, and independently supplied common-host or rooted graft cases.",
+  "domain": "Exact named conditional bank allocation; special independent cyclic common-host and eligible noncomplementary graft constructions.",
+  "ports": "Genuine surviving zero port, actual temporary mate phase, fixed bank and endpoint roles.",
+  "resources": "Exact surviving rank slots, temporarily omitted positions, actual edge owners, and difference spectrum.",
+  "output": "Named graceful original on checked success; independent renewal on the proved graft interface.",
+  "exclusion": "Separate Hall conditions and the sampled fixed banks do not supply universal compatible choice. All finite Discovery remains provisional.",
+  "dependencies": [
+    "K-D409-DEFECT-TOLERANT-AUXILIARY-QUOTIENT",
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md",
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D410 independent parity-bank release",
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/MATH_REVIEW.md",
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md",
+    "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/ADMISSION.md"
+  ],
+  "supersedes": []
+}
+```

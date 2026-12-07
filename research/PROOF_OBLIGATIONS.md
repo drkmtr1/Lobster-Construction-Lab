@@ -2249,3 +2249,7 @@ The inverse-doubling graft theorem supplies renewable unequal actual auxiliary q
 ## D410 independently select parity-bank resources
 
 D409 accepts an independent rooted graft at exact port and quota premises. D410 tests how independently supplied fixed-bank seeds can admit a jointly compatible free bank after actual temporary compression. The universal compatible choice or an exact ordinary bypass remains open on fixed R₀. [Selection worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md)
+
+## D410 independently select parity-bank geometry
+
+The specific common-host cyclic shift and noncomplementary-compatible graft supply actual named families under their base and port premises. For arbitrary fixed R₀, the independent choice of matching, phase slots and temporary placements must guarantee a compatible coupled forest allocation, or an exact ordinary bypass must cover the original. The phase-word and extremal-owner tests consume supplied geometry. The finite S/F separation gives no universal selection or coverage claim. [Synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md)
