@@ -1,0 +1,31 @@
+# D412 executed Discovery admission
+
+## 1. Named originals, sources and independent scope
+
+Use exactly the eight frozen D411 named original and matching roles and 46 reviewed source-order representatives. S has 26 strong sources, R reuses these analytically and adds 20 independently derived defective D384 orders. The exact D407 release templates were checked for applicability and supplied no eligible source. The forced-terminal F12 and F15 roles duplicate the retained F12 or the F14 perfect control under the frozen longest lexical actual witness. CPS880 h=15 stays unvisited. The independent path-contree interior construction is symbolic, without adding a new source lane. [Decision](DECISION.md) · [Roster review](ROSTER_REVIEW.md)
+
+## 2. Source/config/runtime and custody
+
+The exact committed public projection binds raw freeze SHA. The installed isolated CPython 3.13 Windows path, imported source/runtime bytes, unchanged original-target checker, exact admitted live main and unique output form the release binding. Workers obtain both native Job assignments before starting. Distinct order identities are launched once even when S and R both refer to them. Complement standardization transports actual names and source category. No V5 engine directly implements this arbitrary-h coefficient and exterior-factor calculation. No V5, GPU work, new dependency or unrelated installation is used.
+
+## 3. Traversal and charges
+
+Each order has the exact original owner inventory. Nonadjacent grown-base extrema give a proved scoped zero before enumeration. Process each eligible tail length and its reduced actual host quotas, and enumerate the remaining interior hole sets without duplicate geometry. Exact fixed old spectra, first and second moments, and actual host support screens reject only arithmetic necessities. The residual engine assigns each slot one actual host, consumes the one resulting unused weight and the host's quota, and counts each complete pool assignment once. Record all frame coefficients and reasons, exact source and tail ordinal, exact pending charged and uncharged state, representative named certificates by mechanism and parity, and bounded adverse arithmetic. The per-order total and parity are unknown at any cap; completed frame counts stay scoped. [Proofs](PROOFS.md) · [Exact engine](../../../tools/d412_gap.py)
+
+The conservative headroom calculation shows 80,495 registered frames total, at most 8,008 per order. With one branch for each admissible unused host choice, the elementary permutation-prefix bound on allocation states is ≤13,918,037 aggregate and ≤2,135,588 per order. Even ignoring early rejections, charges with source setup and witness reserve are below 1.905 billion transitions and 4.44 million differences aggregate, below 278 million transitions and 480,000 differences per order. These fit the issued mathematical ceilings. Native limits remain independently enforced.
+
+## 4. Executed affected controls
+
+Fixed literal fixture enumeration compared direct named gap placements and pool-factor counts against the exact tail engine. Controls include anchored saturation and elementary edge, both exterior impossibility, exact tail peeling, old collision and nonadjacent extrema, strong and defective cases, explicit strict inversion, odd and even-positive coefficients, zeros, complement, and unchanged target and wrong host rejection. Executed zero-state precharge and exact pending cursor, stale roster and duplicate source rejection, nested absolute paths, aggregate and per-job sampled I/O stops, hard commitment denial, and 32-way detached interruption and drainage. Separate independent reviews cover mathematics, exact original and source freeze, and actual executable readiness. [Controls](CONTROLS.json) · [Math review](MATH_REVIEW.md) · [Readiness](READINESS.md)
+
+## 5. Native containment
+
+The detached lease is reused from D409/D410 and requalified for D412. The outer Job has hard 32 GiB commitment, 32 process slots and 48,000 user-CPU-second emergency cap. The one separately sampled controller is inside the combined accounting and outside the worker-count limit. Each worker has one process, hard 1 GiB commitment and 1,165 user-CPU-second emergency cap. Useful dynamical worker width is the lesser of actual disjoint jobs, OS logical count, 32, and available physical/page commitment headroom after 2 GiB reserve. The native fixture verified 32 active workers plus controller with complete drainage. Guard sampled combined CPU at 47,000 s, wall at 7,050 s, reads at 7,600 MiB, writes at 1,750 MiB. Per-job lower guards are 1,130 combined CPU s, 1,720 active wall s, 224 MiB reads and 31 MiB writes. Stop guard drains after 15 seconds and verifies the actual stricter D412 1,200 CPU s and 1,800 wall s ceilings, rather than inheriting older job classifications. Each journal has a 29 MiB ordered stop and exact seal reservation. Start requires 18 GiB free disk, with a shared stop at 16 GiB plus 256 MiB. Worker arithmetic polls before named checks and at least each 128 charges; units and output chunks are bounded under h≤5 and N≤40. No shared-resource cap is multiplied. [Native supervisor](../../../tools/d412_run.py)
+
+## 6. Allocation and recovery
+
+I and three dedicated R1–R3 are issued with separate identical finite consumptive limits. One job per independent order, maximum 46 actually launched, within all per-job and aggregate maxima. Support is separately metered. Repair requires preserving failures and charges, executed regression, separate review, affected requalification, refreeze and fresh admission. Only a documented scientific invalidation may consume a dedicated reserve. Valid caps, honest INCOMPLETE and scoped nonfinding do not. [Issued contract](D412_ISSUED_PACKET.txt) · [Recovery](RECOVERY.md)
+
+## 7. Results and STOP
+
+Independently check selected witnesses and retained scoped counted frames and adverse records without replay. Publish compact aggregate and permitted public records with private raw custody indexed. Discovery remains PROVISIONAL. Certification and unrestricted count or supplier claims are outside this release. After one comparison, reviewed synthesis and custody close unused allocations and STOP for independent Director C01/S04.
