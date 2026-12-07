@@ -9529,7 +9529,7 @@ The Director accepts the ingestion, statistical reconciliation, implementation a
 
 ## D402 signed rank reconstruction and canonical predecessors
 
-Independently reviewed symbolic Development, pending Director C01/S04. A single pendant deletion's cumulative weight discrepancy is its D281 inflation column. Pure ordered multi-leaf compression and signed block widths use exactly the surviving rows, with both palettes and actual original names restored. For the two-addition one-donor case the projected columns characterize all three literal graceful predecessor compressions. A common representative reduces to pure factorable restoration. Actual pinned source ranks and a guarded physical quota matching characterize the remaining smaller-source fiber. [Proofs](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/PROOFS.md) · [Independent challenge](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/MATH_REVIEW.md)
+Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/D402_ACCEPTANCE.md). A single pendant deletion's cumulative weight discrepancy is its D281 inflation column. Pure ordered multi-leaf compression and signed block widths use exactly the surviving rows, with both palettes and actual original names restored. For the two-addition one-donor case the projected columns characterize all three literal graceful predecessor compressions. A common representative reduces to pure factorable restoration. Actual pinned source ranks and a guarded physical quota matching characterize the remaining smaller-source fiber. [Proofs](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/PROOFS.md) · [Independent challenge](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/MATH_REVIEW.md)
 
 ```lcl-capability
 {
@@ -9539,7 +9539,7 @@ Independently reviewed symbolic Development, pending Director C01/S04. A single 
     "D402"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Signed pendant blocks and canonical predecessors",
   "aliases": [
     "cumulative compression defects",
@@ -9567,7 +9567,8 @@ Independently reviewed symbolic Development, pending Director C01/S04. A single 
   ],
   "disposition": [
     "research/FINDINGS.md::## D402 signed rank reconstruction and canonical predecessors",
-    "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/MATH_REVIEW.md"
+    "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/D402_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/DECISION.md",
