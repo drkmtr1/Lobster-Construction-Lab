@@ -2253,3 +2253,7 @@ D409 accepts an independent rooted graft at exact port and quota premises. D410 
 ## D410 independently select parity-bank geometry
 
 The specific common-host cyclic shift and noncomplementary-compatible graft supply actual named families under their base and port premises. For arbitrary fixed R₀, the independent choice of matching, phase slots and temporary placements must guarantee a compatible coupled forest allocation, or an exact ordinary bypass must cover the original. The phase-word and extremal-owner tests consume supplied geometry. The finite S/F separation gives no universal selection or coverage claim. [Synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md)
+
+## D411 compatible original-sized gap geometry
+
+Select independently obtainable fixed-bank weights and actual phase-gap geometry, then establish coupled free-slot and difference completion on the exact fixed residual or an ordinary bypass. D410 remains exact at its accepted finite and symbolic scopes. [D411 worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md) · [D410 acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md)

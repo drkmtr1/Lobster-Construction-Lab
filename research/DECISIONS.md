@@ -2519,3 +2519,7 @@ The Director accepts D409 at exact symbolic and finite custody scope, retains A7
 ## D410 terminal comparison and STOP
 
 Publish the separate D409 acceptance and keep A7 through MT-07 and necessary MT-03/04. D410 used independently generated D384/D290 seed banks and a finite exact matched S/F comparison; F reused a checked S positive or used a complete same-context S no-good before the last physical assignment. Three roles were gated by literal auxiliary order and one by perfect-matching rigidity. I and all unused reserves closed. Preserve r14/v45, A4 OPEN, MT-15 separate and all prior scopes. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/DECISION.md) · [Admission](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/ADMISSION.md) · [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
+
+## D410 acceptance and D411 conditional authority
+
+Director accepts the exact symbolic and audited finite scope of D410 and retains A7 on fixed original R₀. D411 alone is issued. Use independent original-sized gap selection and actual joint reconstruction, with one comparison subject to release gates. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/DECISION.md)

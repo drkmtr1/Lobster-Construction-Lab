@@ -2256,3 +2256,7 @@ Preserve the D343 obstruction under complementary auxiliary compression, the fix
 ## D410 effective structured-menu and joint-allocation restrictions
 
 Three registered structured menus completed without a positive while their matched free lane found a nonidentity positive outside the full effective structured family. Retain the exact roster, temporary-owner projection and fixed-bank scopes. Separate owner-payment and slot Hall supports do not imply joint compatibility even in a small free connector path. No unrestricted graph failure, certification or fixed-residual membership follows. [Proofs](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md#6-exact-one-bank-allocation-and-its-limit) · [Results](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/RESULTS.json)
+
+## D410 Director disposition of restrictions
+
+Retain the exact separate-Hall obstruction, h=0 nonidentity inapplicability, all three unvisited order holds and matched structured-menu results at their finite scope. Discovery remains PROVISIONAL. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md)

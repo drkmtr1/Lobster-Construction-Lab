@@ -9932,7 +9932,7 @@ The Director accepts the independently reviewed symbolic results and exact finit
 
 ## D410 independent parity-bank release
 
-Independently reviewed symbolic Development supplies the common-host cyclic bypass, exact phase-word characterization, general matching moments, compatibility of the exterior graft with a noncomplementary eligible seed and exact one-bank resource allocation. The finite comparison produced six nonidentity occurrences, including three checked positives outside completed matched structured menus, and six identity controls. All Discovery is PROVISIONAL. Symbolic scope awaits separate Director disposition. [Proofs](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md) · [Synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md) · [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
+Independently reviewed symbolic Development supplies the common-host cyclic bypass, exact phase-word characterization, general matching moments, compatibility of the exterior graft with a noncomplementary eligible seed and exact one-bank resource allocation. The finite comparison produced six nonidentity occurrences, including three checked positives outside completed matched structured menus, and six identity controls. All Discovery is PROVISIONAL. The Director accepts the exact symbolic and finite custody scopes. [Acceptance](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md) · [Proofs](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/PROOFS.md) · [Synthesis](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/SYNTHESIS.md) · [Closeout](../evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -9942,7 +9942,7 @@ Independently reviewed symbolic Development supplies the common-host cyclic bypa
     "D410"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent parity-bank release, cyclic supply and compatible exterior grafts",
   "aliases": [
     "parity bank permutation",
@@ -9970,6 +9970,7 @@ Independently reviewed symbolic Development supplies the common-host cyclic bypa
   "disposition": [
     "research/FINDINGS.md::## D410 independent parity-bank release",
     "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/MATH_REVIEW.md",
+    "evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/D410_ACCEPTANCE.md",
     "evidence/validation/D410_INDEPENDENT_PARITY_BANK_RELEASE/CLOSEOUT.md"
   ],
   "navigation": [
