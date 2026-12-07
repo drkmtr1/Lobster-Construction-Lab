@@ -9474,7 +9474,7 @@ D401 completed one finite three-perspective campaign under baseline r14 with all
 
 ## A7-CPS retained mathematical evidence
 
-The Owner authorized research use of the retained mathematics at its verified scope. The original `ENGINEERING_FIXTURE_ONLY` metadata remains as provenance. The indexed corpus has 11,795 checked finite witness occurrences, with exact reconstruction derivations, observed defects and scoped adverse controls. Source supply, prior chain output, joint target search and target-derived GPU reverses retain different genealogy. [Verification and counts](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/VERIFICATION.md) · [Searchable lead catalog](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md) · [Local index](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md)
+The Director accepts the ingestion, statistical reconciliation, implementation and finite custody, with the lead catalog PROVISIONAL. The Owner authorized research use at the verified scope. [Acceptance and provisional parity note](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md). The original `ENGINEERING_FIXTURE_ONLY` metadata remains as provenance. The indexed corpus has 11,795 checked finite witness occurrences, with exact reconstruction derivations, observed defects and scoped adverse controls. Source supply, prior chain output, joint target search and target-derived GPU reverses retain different genealogy. [Verification and counts](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/VERIFICATION.md) · [Searchable lead catalog](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md) · [Local index](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md)
 
 ```lcl-capability
 {
@@ -9515,6 +9515,7 @@ The Owner authorized research use of the retained mathematics at its verified sc
   ],
   "disposition": [
     "research/FINDINGS.md::## A7-CPS retained mathematical evidence",
+    "evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md",
     "evidence/validation/A7_CPS_RETAINED_EVIDENCE/VERIFICATION.md"
   ],
   "navigation": [

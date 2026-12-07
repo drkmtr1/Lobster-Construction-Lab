@@ -1,0 +1,36 @@
+{
+  "checks": [
+    "research-index --check",
+    "research-catalog --check"
+  ],
+  "end": {
+    "active_process_limit": 1,
+    "cpu": 30.1875,
+    "memory_limit": 1073741824,
+    "peak_commit": 48824320,
+    "read": 42650486,
+    "wall": 275497.9531034,
+    "write": 2376371
+  },
+  "logical_input": 40064490,
+  "outputs": {
+    "research/CAPABILITY_CATALOG.json": {
+      "bytes": 859068,
+      "sha256": "9c1373f8aefe97a084a07ce8c373219efdf7fcf1136cb05baeceb6f71fd11b96"
+    },
+    "research/INDEX.json": {
+      "bytes": 1517303,
+      "sha256": "358267a27460021f642f059b0441bd99ab16cda34899a6089fd1c4b8d3742fbe"
+    }
+  },
+  "start": {
+    "active_process_limit": 1,
+    "cpu": 0.109375,
+    "memory_limit": 1073741824,
+    "peak_commit": 10416128,
+    "read": 1213501,
+    "wall": 275461.41872,
+    "write": 0
+  },
+  "status": "validated"
+}

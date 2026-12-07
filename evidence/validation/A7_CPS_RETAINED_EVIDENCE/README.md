@@ -2,6 +2,7 @@
 
 This is a local research resource for run `4349cfc7-c015-4f22-b7f7-ceccb63a7cac`. The Owner authorized evaluation and research use of the actual artifacts regardless of their originating `ENGINEERING_FIXTURE_ONLY` field. The exact origin field, job limits, source identities and outcome classifications remain in custody. Usable finite witnesses and reported adverse outcomes retain their stated scopes.
 
+- [Director acceptance and provisional parity note](DIRECTOR_ACCEPTANCE.md)
 - [Index and recovery instructions](INDEX_GUIDE.md)
 - [Executed verification and count reconciliation](VERIFICATION.md)
 - [Mathematical leads and source crosswalk](LEADS.md)

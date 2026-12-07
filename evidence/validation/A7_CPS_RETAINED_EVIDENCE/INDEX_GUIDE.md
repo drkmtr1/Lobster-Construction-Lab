@@ -43,11 +43,23 @@ GROUP BY family, original_order, max_section_branches, quota_distribution
 ORDER BY hits DESC;
 ```
 
+## Verify the index before scientific reliance
+
+From the repository root, hash the retained `index.sqlite` at the portable custody path above. The accepted schema-2 index must match this SHA-256:
+
+`423d93ac3581b20f86a21eb6fc097df1c3b8da91bf9cf2a95a322ad63123684c`
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath 'runs/retained-evidence/a7-cps/7b3121493f04dd2fe048c567c207d61aa65d48f046af0cde2d2cab24ffd44fda/index.sqlite'
+```
+
+Hold scientific reliance if the file is missing or its hash differs. Preserve the file and receipts, and reconcile the specific defect. Rebuild or reimport only when a need is demonstrated and applicable authority is in place. [Director acceptance](DIRECTOR_ACCEPTANCE.md)
+
 ## Local custody and recovery
 
 The ZIP remains intact. The detached summary has equal parsed JSON to the ZIP's embedded summary and a different SHA-256. The separate Director audit is retained as supplied. No archive code is executed. Progress lines are hashed without expansion into the index.
 
-Keep the three exact supplied files together in a local authorized directory. Verify their SHA-256 values against the receipt, then run:
+When a rebuild is demonstrably needed and authorized, keep the three exact supplied files together in a local authorized directory. Verify their SHA-256 values against the receipt, then run:
 
 ```powershell
 python -B tools/a7_cps_ingest.py import --inputs '<local-directory-with-the-three-unchanged-inputs>' --receipt runs/a7-cps-recovery-receipt.json
@@ -55,4 +67,4 @@ python -B tools/a7_cps_ingest.py import --inputs '<local-directory-with-the-thre
 
 The importer builds a separate SQLite file, checks its foreign keys and integrity, then publishes exclusively to a vacant final path. An identical reimport returns `ALREADY_INDEXED` and leaves the index bytes unchanged. A corrupted, occupied or wrong-schema index is held. Preserve that derivative under an unused local name before rebuilding at the expected path from the same pinned inputs. The archive and source files are never replaced. Keep the checkout source identities in the [manifest](MANIFEST.json) when rebuilding for comparison. Tool and runtime versions can change SQLite file bytes, so compare exact mathematical row counts and source identities as well as the installed receipt.
 
-The dataset and index were kept on the Owner's workstation. Git contains compact metadata and verification code only. External backup or publication remains outside this assignment's authority.
+The dataset and index were kept on the Owner's workstation. Git contains compact metadata and verification code only. The authorized synchronization covers the compact repository records. Local evidence stays at its exact recorded identities. External backup of the local files needs separate Owner authorization.

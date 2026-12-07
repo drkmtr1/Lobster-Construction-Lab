@@ -2447,3 +2447,7 @@ Reuse installed V5 initialization, ordinary candidate search and repair with one
 ## A7-CPS evidence integration and custody
 
 Use the Owner-supplied, content-addressed A7-CPS archive for retained verification and searchable mathematical lookup. Keeping the original classification as provenance permits evaluation on the actual exact artifacts without promoting the origin's scopes. Index explicit final-lift occurrences, distinct interface identities and chain steps separately. The raw archive, detached summary, Director audit and derived SQLite index remain local. No science or successor was issued. [Custody](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/CUSTODY.json) · [Separate review](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/REVIEW.md)
+
+## A7-CPS Director acceptance synchronization
+
+Record the finite Director disposition and publish the compact records by fast-forward under the Owner’s direction. Preserve the original local evidence identities and the pending D401 review boundary. [Acceptance](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md) · [Reviewed publication scope](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/ACCEPTANCE_INTAKE.json)

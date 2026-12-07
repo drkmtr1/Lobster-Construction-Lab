@@ -198,7 +198,7 @@ Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d`, peel `36ea
 
 ## Retrieval and historical custody
 
-A7-CPS retained verification is available for mathematical lookup at its finite scope. [Lead catalog](evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md) · [Index and recovery](evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md).
+A7-CPS ingestion is Director-accepted at its finite mathematical and engineering scope. [Acceptance](evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md). [Lead catalog](evidence/validation/A7_CPS_RETAINED_EVIDENCE/LEADS.md) · [Index and recovery](evidence/validation/A7_CPS_RETAINED_EVIDENCE/INDEX_GUIDE.md).
 
 Use the [roadmap](research/MASTER_THEOREM_ROADMAP.md) and [single selection worksheet](docs/RESEARCH_SELECTION.md) for navigation. [Findings](research/FINDINGS.md), [failures](research/FAILED_HYPOTHESES.md), [obligations](research/PROOF_OBLIGATIONS.md), [decisions](research/DECISIONS.md) and primary proofs own exact premises and dispositions. `python -m lcl context` displays live state; `python -m lcl capabilities` and `claim` navigate by mathematical interface.
 
