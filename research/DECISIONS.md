@@ -2491,3 +2491,7 @@ The single admitted comparison and independent retained audit are complete at th
 ## D406 acceptance and D407 conditional authority
 
 The Director accepts D406 at exact symbolic and finite custody scope, retains A7 and forwards D407 alone. C02 KEEP. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md)
+
+## D407 terminal comparison and STOP
+
+The one admitted finite comparison, independent retained-only audit and reviewed symbolic synthesis have completed. I and all unused reservations are closed. All Discovery stays PROVISIONAL and new symbolic findings await Director C01/S04. Keep A7 on fixed D358 R₀ and A4 open, with MT-15 separate. No successor is selected. [Worksheet](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/DECISION.md) · [Closeout](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/CLOSEOUT.md)

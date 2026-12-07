@@ -2225,3 +2225,7 @@ Supply actual reduced source and compatible numerical geometry and allocation to
 ## D407 independent source classes
 
 D406 accepts independent sweep-slot supply and exact conditional compatibility. The next bounded comparison separates sweep geometry from strong matching geometry while preserving the same actual reconstruction. General independent compatibility or an ordinary bypass remains open. [Separate acceptance](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/D406_ACCEPTANCE.md)
+
+## D407 marked ranks and physical compatibility remain coupled
+
+Select an actual physical reduction and independently graceful source that jointly supply marked endpoint ranks, retained interval crossings and restored physical payments throughout original fixed D358 R₀, or prove an exact ordinary bypass. Full strong family representation and exact local matching exchanges supply geometry at their own premises. A minimum-displacement release must also realize compensating connector weights and the marked restoration data. The compatible existence lemma across arbitrary structures remains open. [Precise duty](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md#narrowed-independent-supply-duty)

@@ -9776,3 +9776,53 @@ Director-accepted at exact symbolic and finite custody scope. [Separate acceptan
   "supersedes": []
 }
 ```
+
+## D407 matching spectral rigidity and independent source release
+
+Independent symbolic review is complete and Director disposition is pending. The exact square and first moments characterize strong perfect-matching maps and impose a sharp minimum nonzero displacement of six with explicit ownership exchange. All graceful contree maps lift to the full strong source family. Actual three-group releases have exact changed-owner conditions with scoped independent arm and path constructions. The completed finite comparison has 321 independently checked source occurrences and six independently checked target positives in two comparison contexts. Both source lanes recover the same C00 comparison reference log. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/PROOFS.md) · [Synthesis](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md) · [Audit](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/AUDIT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D407-MATCHING-SPECTRAL-RIGIDITY",
+  "investigations": [
+    "D407"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Matching spectral rigidity and independent source release",
+  "aliases": [
+    "strong source characterization",
+    "alternating complement cycles",
+    "matching displacement",
+    "three-group release"
+  ],
+  "mechanism": "Complete-alphabet moments characterize the strong family; alternating cycles and exact changed-owner palettes control physical release.",
+  "input": "A genuine perfect matching and an actual vertex bijection for the moment identities; an independent graceful strong source and complete released label inventories for a local switch.",
+  "topology": "Actual matched pairs, contree connectors, fixed hosts and changed physical owners.",
+  "domain": "Exact strong source characterization, sharp nonstrong displacement restriction and scoped independent arm and path constructions.",
+  "ports": "Physical pair endpoint phase, zero-host arms, and named changed and boundary connectors.",
+  "resources": "Exact vertex ranks, complementary pair indices, genuine matching weights, affected connector weights and any shared-edge corrections.",
+  "output": "Exact spectral restrictions, independent sources at the constructive premises and a precise local release criterion.",
+  "exclusion": "General compatible selection, target restoration necessity and accepted ordinary supplier expansion remain unresolved. Discovery is provisional.",
+  "dependencies": [
+    "K-D406-INDEPENDENT-SOURCE-SLOT-ALLOCATION",
+    "K-D405-SIMULTANEOUS-DEFICIENCY-RECONSTRUCTION",
+    "K-D404-MATCHING-DEFICIENCY-DESCENT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/PROOFS.md",
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D407 matching spectral rigidity and independent source release",
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/CLOSEOUT.md",
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/DECISION.md"
+  ],
+  "supersedes": []
+}
+```
