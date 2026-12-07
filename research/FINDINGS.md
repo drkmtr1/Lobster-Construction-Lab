@@ -9374,7 +9374,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
 
 ## D399 multi-angle provisional A7 evidence
 
-**Status:** PROVISIONAL bounded Discovery, pending independent Director review. The same 48 originals support three investigations of smaller-source reconstruction, independent initialization and ordinary repair, and joint numerical/physical allocation. Verified literal positives and adverse contrasts expose separate duties of source availability, cut coverage, neutral receipt transport and conditioned quota compatibility. [Lead catalog](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/LEAD_CATALOG.md) · [Closeout and evidence](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md)
+**Status:** PROVISIONAL bounded Discovery. The Director separately accepted the completed Discovery and audited custody at exact scope. [Disposition](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/D399_ACCEPTANCE.md). The same 48 originals support three investigations of smaller-source reconstruction, independent initialization and ordinary repair, and joint numerical/physical allocation. Verified literal positives and adverse contrasts expose separate duties of source availability, cut coverage, neutral receipt transport and conditioned quota compatibility. [Lead catalog](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/LEAD_CATALOG.md) · [Closeout and evidence](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -9410,7 +9410,8 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   ],
   "disposition": [
     "research/FINDINGS.md::## D399 multi-angle provisional A7 evidence",
-    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md"
+    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md",
+    "evidence/validation/D400_EVO2_A7_COMPATIBILITY/D399_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/ACCOUNT.md",

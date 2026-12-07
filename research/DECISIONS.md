@@ -2427,3 +2427,7 @@ Accept exact D398 symbolic scope, defer further D398 analysis, and retain all co
 ## D399 terminal disposition
 
 The single Owner-authorized D399 campaign used I for three sequential investigations, with each predecessor drained and independently audited before the next registration. All Discovery stays PROVISIONAL. A7 remains OPEN on fixed D358 R₀ through MT-07 and necessary MT-03/04. A4 remains OPEN as an alternate and MT-15 separate. Authority closed at STOP for independent Director C01/S04. [Single worksheet](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/DECISION.md) · [Closeout](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/CLOSEOUT.md)
+
+## D399 Director acceptance and D400 conditional authority
+
+Accept the completed D399 Discovery and independently audited custody, with all Discovery still PROVISIONAL. RETAIN A7 on fixed D358 R₀. C02 UPDATE NEEDED for the scoped Track B compute duty. [Separate acceptance](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/D399_ACCEPTANCE.md) · [D400 worksheet](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/DECISION.md)
