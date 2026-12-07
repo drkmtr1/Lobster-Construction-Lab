@@ -9827,3 +9827,53 @@ The Director accepts the independently reviewed symbolic results and finite evid
   "supersedes": []
 }
 ```
+
+## D408 joint spectral selection and defective ordinary reconstruction
+
+Independent symbolic review supports the nested mandatory matching palette, exact marked-owner bound, numerical band and exact joint physical allocation, and the scoped anchored exterior defective quotient construction. A complete restricted geometry may force positive old repetition excess under the final surviving connector palette. The finite comparison yielded four G and seven D positives in four historical contexts, with two D-positive complete restricted G nonfindings and nine capped jobs. All Discovery remains PROVISIONAL and symbolic claims await Director disposition. [Proofs](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md) · [Audit](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/AUDIT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D408-JOINT-SPECTRAL-SELECTION",
+  "investigations": [
+    "D408"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Joint complementary spectral selection and defective exterior supply",
+  "aliases": [
+    "mandatory matched palette",
+    "connector transport band",
+    "forced old repetitions",
+    "anchored exterior subdivision"
+  ],
+  "mechanism": "Nested complementary intervals fix the radial palette; marked physical owners and bounded connector transport isolate actual residual permissions.",
+  "input": "An actual perfect-matching tree and named D405 transport. Exterior supplier takes the specified quotient leaf and an independently graceful remaining quotient anchored at its actual host.",
+  "topology": "Genuine matched pairs, actual same-phase connectors, literal subdivision owners, terminal names and physical restored hosts.",
+  "domain": "Exact complementary G/D allocation, numerical band and defect screens, and independent one-exterior-subdivision supply at anchored leaf-quotient premises.",
+  "ports": "Marked restored, erased and retained physical owners with actual rank order.",
+  "resources": "Rank slots, mandatory radial weights, physical new legs and the exact connector inventory.",
+  "output": "Exact ordinary target witness at supplied jointly feasible geometry or independently supplied exterior premises, with reported finite contrasts at registered roles.",
+  "exclusion": "General compatible independent selection and unrestricted ordinary coverage remain open. Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY",
+    "K-D406-INDEPENDENT-SOURCE-SLOT-ALLOCATION",
+    "K-D405-SIMULTANEOUS-DEFICIENCY-RECONSTRUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/PROOFS.md",
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D408 joint spectral selection and defective ordinary reconstruction",
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md",
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md"
+  ],
+  "supersedes": []
+}
+```

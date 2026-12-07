@@ -2233,3 +2233,7 @@ Select an actual physical reduction and independently graceful source that joint
 ## D408 jointly choose physical and spectral data
 
 D407 closes the symbolic full-strong characterization, leaving compatible marked ranks and restoration payments unsupplied. Compare exact joint selection with graceful or genuinely defective complementary quotients. A7 still needs universal compatible independent supply on fixed R₀ or an exact ordinary bypass. [Selection worksheet](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md)
+
+## D408 select physical geometry and its forced source inventory
+
+Independently select compatible marked ranks, actual deletion or suppression logs and connector palettes throughout fixed original D358 R₀, or supply an exact ordinary bypass. The anchored leaf-quotient theorem discharges an explicit exterior interface. The minimum forced-defect bound can constrain a chosen frame, with compatible source existence still unresolved on arbitrary structures. Jointly selected G ranks do not supply an independent selection theorem. [Remaining duty](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md#independent-supply-and-the-remaining-theorem)

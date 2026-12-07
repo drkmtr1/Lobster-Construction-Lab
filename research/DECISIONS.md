@@ -2499,3 +2499,7 @@ The one admitted finite comparison, independent retained-only audit and reviewed
 ## D407 acceptance and D408 conditional authority
 
 The Director accepts D407 at exact symbolic and finite custody scope. S04 RETAIN A7 and C02 KEEP. D408 alone is forwarded for joint graceful and defective-source spectral selection under its gates. [Separate acceptance](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D407_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md)
+
+## D408 terminal comparison and STOP
+
+The one admitted comparison and independent retained audit closed with one I allocation. All unused reserves are closed. Preserve nine valid incomplete scopes, exact constrained contrasts and provisional computation. A7 stays on original R₀ and A4 remains open. The reviewed synthesis awaits independent Director C01/S04. No successor selected. [Decision worksheet](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md)

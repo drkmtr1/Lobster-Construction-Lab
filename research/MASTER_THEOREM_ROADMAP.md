@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D407. [Closeout](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/CLOSEOUT.md)
+- **Latest completed:** D408. [Closeout](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D407 at `a2b07b60b66453b69ea3d6bccd621c421110f105`. [Acceptance](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D407_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D408 independently reviewed the mandatory complementary palette, exact joint connector transport and an anchored defective-source exterior construction. Four G and seven D positives span four previously blocked contexts, with two D-positive complete restricted G contrasts and nine capped jobs. Discovery remains PROVISIONAL. [D408 synthesis](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md) · [D408 closeout](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md)
 
 The Director accepts D407 at its exact symbolic and audited custody scope. [Separate acceptance](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D407_ACCEPTANCE.md). D407 independently reviewed the full strong source characterization, sharp nonstrong matching displacement and exact local release. The single sampled comparison produced no rescue in its six primary historical blocks, with both lanes recovering a C00 comparison reference log. The finite outcomes remain PROVISIONAL. Universal independent compatibility and ordinary bypass remain open. [D407 synthesis](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md) · [D407 closeout](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/CLOSEOUT.md)
 
