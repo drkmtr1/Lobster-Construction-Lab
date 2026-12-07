@@ -9423,7 +9423,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
 
 ## D401 A7 reconnaissance, provisional
 
-D401 completed one finite three-perspective campaign under baseline r14 with all historical dispositions preserved. Its principal leads are a host-owned contiguous pendant bank with both an upper and an interior placement, simultaneous reverse deletions with adverse first steps, and opposite inherited/independent repair successes on same-order edited graphs. A7 remains open on fixed D358 R₀. [Lead catalog](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/LEAD_CATALOG.md) · [Closeout](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md)
+D401 completed one finite three-perspective campaign under baseline r14. The Director accepts the completed Discovery and independent evidence custody at its exact scope. All Discovery remains PROVISIONAL. [Separate acceptance](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/D401_ACCEPTANCE.md). Its principal leads are a host-owned contiguous pendant bank with both an upper and an interior placement, simultaneous reverse deletions with adverse first steps, and opposite inherited/independent repair successes on same-order edited graphs. A7 remains open on fixed D358 R₀. [Lead catalog](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/LEAD_CATALOG.md) · [Closeout](../evidence/validation/D401_A7_EXPLORATORY_RECONNAISSANCE/CLOSEOUT.md)
 
 ```lcl-capability
 {

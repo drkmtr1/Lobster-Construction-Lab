@@ -2451,3 +2451,7 @@ Use the Owner-supplied, content-addressed A7-CPS archive for retained verificati
 ## A7-CPS Director acceptance synchronization
 
 Record the finite Director disposition and publish the compact records by fast-forward under the Owner’s direction. Preserve the original local evidence identities and the pending D401 review boundary. [Acceptance](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md) · [Reviewed publication scope](../evidence/validation/A7_CPS_RETAINED_EVIDENCE/ACCEPTANCE_INTAKE.json)
+
+## D401 separate acceptance and full S04
+
+The Director accepts the completed D401 provisional Discovery and audited custody at its exact scope. RETAIN A7 on fixed D358 R₀. C02 KEEP. D402 is symbolic synthesis and Development only. [Disposition](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/D401_ACCEPTANCE.md)
