@@ -141,7 +141,7 @@
 - **Earlier accepted checkpoint:** D321 at exact symbolic scope; its fourteen conditional predicates remain UNVISITED / NOT RELEASED. [Separate acceptance](evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/D321_ACCEPTANCE.md).
 - **Governing policy:** Use the complete [operative baseline and §H](docs/LCL_DIRECTOR_POLICY_BASELINE.md), [AGENTS](AGENTS.md), [execution protocol](docs/RESEARCH_EXECUTION.md) and [Director mirror](chatgpt_project/PROJECT_INSTRUCTIONS.md). See the [revision 10/v42 transition](evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/README.md) and the unchanged [revision 9 recovery transition](evidence/validation/LCL_RECOVERY_POLICY_REV9/README.md). All earlier packets keep their exact authority, limits and evidence. The Owner controls external Project application.
 
-- **Primary milestone closure objective:** A7, adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/DECISION.md) · [Original residual and preserved A4](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).
+- **Primary milestone closure objective:** A7, adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/DECISION.md) · [Original residual and preserved A4](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).
 - **Authorized scope:** D405 alone is forwarded for reviewed Development and one conditional bounded retained-window comparison. Scientific release awaits executed admission. [Issued packet](evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D405_ISSUED_PACKET.txt). D400 remains closed by Owner STOP.
 
 ## Exact mathematical state
@@ -218,4 +218,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Complete D405 symbolic Development and source-bound admission.** [D404 acceptance](evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md) · [D405 authority](evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D405_ISSUED_PACKET.txt).
+**Execute the single admitted D405 retained-window comparison, then obtain the separate audit and synthesis review.** [D404 acceptance](evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md) · [D405 authority](evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D405_ISSUED_PACKET.txt).

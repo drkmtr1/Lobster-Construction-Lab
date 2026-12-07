@@ -1,0 +1,5 @@
+# Independent D405 mathematical-scope disposition
+
+`d405_math` independently derived and challenged the structural and numerical equations, including broad physical commutation, both terminal transports, shared neighbors, dependency at restored middles, exact deleted-row cumulative accounting, total detour and degree parity, assignment exactness and D357 coefficient normalization. The reviewer **PASS**ed the exact [primary manuscript](PROOFS.md), SHA-256 `597d24c31eb01653ac217307023eba9f169f45054b10f244a564e715406e036c`.
+
+The witness tests were challenged at the level of actual names. A full no-factor claim must check source-compatible alternate terminal transports, not only the selected receipt's mode. Coincident sibling repair is an exact factorizable pocket. The odd-band, maximum-incidence and exterior detour restrictions exclude their explicit domains. The reviewer independently hand-derived the mixed terminal control and the actual alternate mode in which its same literal witness factors. None supplies universal positive numerical selection or ordinary coverage. No research menus were traversed during mathematical review.
