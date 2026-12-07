@@ -1,0 +1,4200 @@
+{
+  "A": {
+    "EMPTY_RESOURCE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            3,
+            2,
+            2,
+            2
+          ],
+          "lineage": [
+            1
+          ],
+          "predecessors": [
+            [
+              1,
+              3,
+              [
+                0,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "EMPTY_RESOURCE"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "p0": 0,
+          "p1": 10,
+          "p2": 4,
+          "p3": 7
+        },
+        "offset": 1592,
+        "partial_offset": 1824,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "allocation": {
+          "detail": {
+            "labels": [],
+            "weights": [
+              8
+            ]
+          },
+          "forced": [
+            [
+              11,
+              11,
+              "p0"
+            ],
+            [
+              3,
+              7,
+              "p1"
+            ],
+            [
+              12,
+              12,
+              "p0"
+            ],
+            [
+              1,
+              9,
+              "p1"
+            ]
+          ],
+          "status": "EMPTY_RESOURCE"
+        },
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "EMPTY_RESOURCE"
+      }
+    },
+    "L0_POSITIVE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            3,
+            2,
+            2
+          ],
+          "lineage": [
+            2
+          ],
+          "predecessors": [
+            [
+              2,
+              3,
+              [
+                0,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "POSITIVE",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 24,
+            "positive": 3,
+            "visited": 27
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 12,
+          "POSITIVE": 3,
+          "SOURCE_FIBER_NEGATIVE": 12
+        },
+        "lane": "L0",
+        "marks": {
+          "p0": 0,
+          "p1": 10,
+          "p2": 3,
+          "p3": 7
+        },
+        "offset": 2511,
+        "ordinary_offset": 3183,
+        "partial_offset": 2743,
+        "path": false,
+        "repair_cycles": 1,
+        "repair_paths": 1,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "guards": [
+        {
+          "offset": 5728,
+          "receipt": {
+            "allocation": {
+              "detail": null,
+              "forced": [
+                [
+                  10,
+                  10,
+                  "p0"
+                ],
+                [
+                  11,
+                  11,
+                  "p0"
+                ],
+                [
+                  1,
+                  8,
+                  "p1"
+                ],
+                [
+                  2,
+                  7,
+                  "p1"
+                ],
+                [
+                  7,
+                  4,
+                  "p2"
+                ],
+                [
+                  8,
+                  5,
+                  "p2"
+                ],
+                [
+                  4,
+                  2,
+                  "p3"
+                ],
+                [
+                  5,
+                  1,
+                  "p3"
+                ]
+              ],
+              "hits": 0,
+              "keys": 1,
+              "status": "POSITIVE",
+              "transitions": 0
+            },
+            "event": "guard_cell",
+            "hole": 5,
+            "j": 2,
+            "marks": {
+              "p0": 0,
+              "p1": 9,
+              "p2": 3,
+              "p3": 6
+            },
+            "matching": [
+              [
+                1,
+                8,
+                "p1"
+              ],
+              [
+                2,
+                7,
+                "p1"
+              ],
+              [
+                4,
+                2,
+                "p3"
+              ],
+              [
+                5,
+                1,
+                "p3"
+              ],
+              [
+                7,
+                4,
+                "p2"
+              ],
+              [
+                8,
+                5,
+                "p2"
+              ],
+              [
+                10,
+                10,
+                "p0"
+              ],
+              [
+                11,
+                11,
+                "p0"
+              ]
+            ],
+            "removed": "l:p2:0",
+            "restored_weight": 2,
+            "source": {
+              "l:p0:0": 10,
+              "l:p0:1": 11,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p2:1": 7,
+              "l:p3:0": 4,
+              "l:p3:1": 5,
+              "p0": 0,
+              "p1": 9,
+              "p2": 3,
+              "p3": 6,
+              "z": 8
+            },
+            "status": "POSITIVE",
+            "target": {
+              "l:p0:0": 11,
+              "l:p0:1": 12,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p2:0": 5,
+              "l:p2:1": 8,
+              "l:p3:0": 4,
+              "l:p3:1": 6,
+              "p0": 0,
+              "p1": 10,
+              "p2": 3,
+              "p3": 7,
+              "z": 9
+            }
+          }
+        },
+        {
+          "offset": 6414,
+          "receipt": {
+            "allocation": {
+              "detail": null,
+              "forced": [
+                [
+                  10,
+                  10,
+                  "p0"
+                ],
+                [
+                  11,
+                  11,
+                  "p0"
+                ],
+                [
+                  1,
+                  8,
+                  "p1"
+                ],
+                [
+                  2,
+                  7,
+                  "p1"
+                ],
+                [
+                  7,
+                  4,
+                  "p2"
+                ],
+                [
+                  8,
+                  5,
+                  "p2"
+                ],
+                [
+                  4,
+                  2,
+                  "p3"
+                ],
+                [
+                  5,
+                  1,
+                  "p3"
+                ]
+              ],
+              "hits": 0,
+              "keys": 1,
+              "status": "POSITIVE",
+              "transitions": 0
+            },
+            "event": "guard_cell",
+            "hole": 5,
+            "j": 2,
+            "marks": {
+              "p0": 0,
+              "p1": 9,
+              "p2": 3,
+              "p3": 6
+            },
+            "matching": [
+              [
+                1,
+                8,
+                "p1"
+              ],
+              [
+                2,
+                7,
+                "p1"
+              ],
+              [
+                4,
+                2,
+                "p3"
+              ],
+              [
+                5,
+                1,
+                "p3"
+              ],
+              [
+                7,
+                4,
+                "p2"
+              ],
+              [
+                8,
+                5,
+                "p2"
+              ],
+              [
+                10,
+                10,
+                "p0"
+              ],
+              [
+                11,
+                11,
+                "p0"
+              ]
+            ],
+            "removed": "l:p2:1",
+            "restored_weight": 2,
+            "source": {
+              "l:p0:0": 10,
+              "l:p0:1": 11,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p2:0": 7,
+              "l:p3:0": 4,
+              "l:p3:1": 5,
+              "p0": 0,
+              "p1": 9,
+              "p2": 3,
+              "p3": 6,
+              "z": 8
+            },
+            "status": "POSITIVE",
+            "target": {
+              "l:p0:0": 11,
+              "l:p0:1": 12,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p2:0": 8,
+              "l:p2:1": 5,
+              "l:p3:0": 4,
+              "l:p3:1": 6,
+              "p0": 0,
+              "p1": 10,
+              "p2": 3,
+              "p3": 7,
+              "z": 9
+            }
+          }
+        },
+        {
+          "offset": 7654,
+          "receipt": {
+            "allocation": {
+              "detail": null,
+              "forced": [
+                [
+                  10,
+                  10,
+                  "p0"
+                ],
+                [
+                  11,
+                  11,
+                  "p0"
+                ],
+                [
+                  1,
+                  8,
+                  "p1"
+                ],
+                [
+                  2,
+                  7,
+                  "p1"
+                ],
+                [
+                  7,
+                  4,
+                  "p2"
+                ],
+                [
+                  8,
+                  5,
+                  "p2"
+                ],
+                [
+                  4,
+                  2,
+                  "p3"
+                ],
+                [
+                  5,
+                  1,
+                  "p3"
+                ]
+              ],
+              "hits": 0,
+              "keys": 1,
+              "status": "POSITIVE",
+              "transitions": 0
+            },
+            "event": "guard_cell",
+            "hole": 5,
+            "j": 2,
+            "marks": {
+              "p0": 0,
+              "p1": 9,
+              "p2": 3,
+              "p3": 6
+            },
+            "matching": [
+              [
+                1,
+                8,
+                "p1"
+              ],
+              [
+                2,
+                7,
+                "p1"
+              ],
+              [
+                4,
+                2,
+                "p3"
+              ],
+              [
+                5,
+                1,
+                "p3"
+              ],
+              [
+                7,
+                4,
+                "p2"
+              ],
+              [
+                8,
+                5,
+                "p2"
+              ],
+              [
+                10,
+                10,
+                "p0"
+              ],
+              [
+                11,
+                11,
+                "p0"
+              ]
+            ],
+            "removed": "z",
+            "restored_weight": 2,
+            "source": {
+              "l:p0:0": 10,
+              "l:p0:1": 11,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p2:0": 7,
+              "l:p2:1": 8,
+              "l:p3:0": 4,
+              "l:p3:1": 5,
+              "p0": 0,
+              "p1": 9,
+              "p2": 3,
+              "p3": 6
+            },
+            "status": "POSITIVE",
+            "target": {
+              "l:p0:0": 11,
+              "l:p0:1": 12,
+              "l:p1:0": 1,
+              "l:p1:1": 2,
+              "l:p2:0": 8,
+              "l:p2:1": 9,
+              "l:p3:0": 4,
+              "l:p3:1": 6,
+              "p0": 0,
+              "p1": 10,
+              "p2": 3,
+              "p3": 7,
+              "z": 5
+            }
+          }
+        }
+      ],
+      "ordinary": {
+        "allocation": {
+          "detail": null,
+          "forced": [
+            [
+              11,
+              11,
+              "p0"
+            ],
+            [
+              12,
+              12,
+              "p0"
+            ],
+            [
+              1,
+              9,
+              "p1"
+            ],
+            [
+              2,
+              8,
+              "p1"
+            ],
+            [
+              8,
+              5,
+              "p2"
+            ],
+            [
+              9,
+              6,
+              "p2"
+            ]
+          ],
+          "hits": 0,
+          "keys": 6,
+          "status": "POSITIVE",
+          "transitions": 9
+        },
+        "event": "ordinary_positive",
+        "matching": [
+          [
+            1,
+            9,
+            "p1"
+          ],
+          [
+            2,
+            8,
+            "p1"
+          ],
+          [
+            4,
+            3,
+            "p3"
+          ],
+          [
+            5,
+            2,
+            "p2"
+          ],
+          [
+            6,
+            1,
+            "p3"
+          ],
+          [
+            8,
+            5,
+            "p2"
+          ],
+          [
+            9,
+            6,
+            "p2"
+          ],
+          [
+            11,
+            11,
+            "p0"
+          ],
+          [
+            12,
+            12,
+            "p0"
+          ]
+        ],
+        "repair_components": [
+          {
+            "arcs": [
+              [
+                "+",
+                4,
+                3,
+                "p3"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "p3": 1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                5,
+                2,
+                "p2"
+              ],
+              [
+                "-",
+                5,
+                2,
+                "p3"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "kind": "cycle",
+            "net": {
+              "p2": 1,
+              "p3": -1
+            }
+          }
+        ],
+        "target": {
+          "l:p0:0": 11,
+          "l:p0:1": 12,
+          "l:p1:0": 1,
+          "l:p1:1": 2,
+          "l:p2:0": 5,
+          "l:p2:1": 8,
+          "l:p3:0": 4,
+          "l:p3:1": 6,
+          "p0": 0,
+          "p1": 10,
+          "p2": 3,
+          "p3": 7,
+          "z": 9
+        }
+      }
+    },
+    "MAXIMUM": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lineage": [
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "MAXIMUM"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "p0": 1,
+          "p1": 10,
+          "p2": 4,
+          "p3": 7
+        },
+        "offset": 815,
+        "partial_offset": 1048,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "MAXIMUM"
+      }
+    },
+    "PARITY": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            2,
+            2,
+            3
+          ],
+          "lineage": [
+            4
+          ],
+          "predecessors": [
+            [
+              4,
+              3,
+              [
+                0,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "PARITY"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "p0": 0,
+          "p1": 9,
+          "p2": 3,
+          "p3": 6
+        },
+        "offset": 19497,
+        "partial_offset": 19728,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "PARITY"
+      }
+    },
+    "fixed_weight_host_path": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            2,
+            3,
+            2
+          ],
+          "lineage": [
+            3
+          ],
+          "predecessors": [
+            [
+              3,
+              3,
+              [
+                0,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "POSITIVE",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 18,
+            "positive": 9,
+            "visited": 27
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 18,
+          "POSITIVE": 9
+        },
+        "lane": "L0",
+        "marks": {
+          "p0": 0,
+          "p1": 10,
+          "p2": 3,
+          "p3": 6
+        },
+        "offset": 10038,
+        "ordinary_offset": 10738,
+        "partial_offset": 10270,
+        "path": true,
+        "repair_cycles": 0,
+        "repair_paths": 1,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "partial",
+        "fixed_weight_host_path": {
+          "finish": [
+            7,
+            4,
+            "p2"
+          ],
+          "steps": []
+        },
+        "literal": {
+          "deficit": 1,
+          "descents": [],
+          "discarded": [],
+          "exposed_labels": [
+            7
+          ],
+          "exposed_weights": [
+            4
+          ],
+          "holes": [
+            7
+          ],
+          "matching": [
+            [
+              1,
+              9,
+              "p1"
+            ],
+            [
+              2,
+              8,
+              "p1"
+            ],
+            [
+              4,
+              2,
+              "p3"
+            ],
+            [
+              5,
+              1,
+              "p3"
+            ],
+            [
+              8,
+              5,
+              "p2"
+            ],
+            [
+              9,
+              6,
+              "p2"
+            ],
+            [
+              11,
+              11,
+              "p0"
+            ],
+            [
+              12,
+              12,
+              "p0"
+            ]
+          ],
+          "old_stretched": {
+            "l:p0:0": 12,
+            "l:p0:1": 11,
+            "l:p1:0": 2,
+            "l:p1:1": 1,
+            "l:p2:0": 9,
+            "l:p2:1": 8,
+            "l:p3:0": 5,
+            "l:p3:1": 4,
+            "p0": 0,
+            "p1": 10,
+            "p2": 3,
+            "p3": 6
+          },
+          "removed_name": null,
+          "removed_rank": null
+        }
+      }
+    }
+  },
+  "B": {
+    "EMPTY_RESOURCE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            3,
+            2,
+            2,
+            2
+          ],
+          "lineage": [
+            2
+          ],
+          "predecessors": [
+            [
+              2,
+              3,
+              [
+                0,
+                2,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "EMPTY_RESOURCE"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 3,
+          "b": 7,
+          "p0": 0,
+          "p1": 13,
+          "p2": 10
+        },
+        "offset": 2489,
+        "partial_offset": 2731,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "allocation": {
+          "detail": {
+            "labels": [],
+            "weights": [
+              11
+            ]
+          },
+          "forced": [
+            [
+              14,
+              14,
+              "p0"
+            ],
+            [
+              6,
+              7,
+              "p1"
+            ],
+            [
+              15,
+              15,
+              "p0"
+            ],
+            [
+              1,
+              12,
+              "p1"
+            ]
+          ],
+          "status": "EMPTY_RESOURCE"
+        },
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "EMPTY_RESOURCE"
+      }
+    },
+    "L1_COMPLETE_NONFINDING": {
+      "geometry": {
+        "defect": 3,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            1,
+            3,
+            3,
+            2
+          ],
+          "lineage": [
+            2,
+            3,
+            4
+          ],
+          "predecessors": [
+            [
+              3,
+              3,
+              [
+                0,
+                2,
+                1,
+                2,
+                3,
+                2
+              ]
+            ],
+            [
+              4,
+              3,
+              [
+                0,
+                2,
+                1,
+                3,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "COMPLETE_NONFINDING",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 66,
+            "positive": 0,
+            "visited": 66
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 41,
+          "SOURCE_FIBER_NEGATIVE": 25
+        },
+        "lane": "L1",
+        "marks": {
+          "a": 3,
+          "b": 5,
+          "p0": 0,
+          "p1": 13,
+          "p2": 9
+        },
+        "offset": 28662,
+        "ordinary_offset": 29415,
+        "partial_offset": 28927,
+        "path": false,
+        "repair_cycles": 0,
+        "repair_paths": 3,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "guards": [],
+      "ordinary": {
+        "allocation": {
+          "detail": null,
+          "forced": [
+            [
+              14,
+              14,
+              "p0"
+            ],
+            [
+              15,
+              15,
+              "p0"
+            ],
+            [
+              1,
+              12,
+              "p1"
+            ],
+            [
+              2,
+              11,
+              "p1"
+            ],
+            [
+              11,
+              6,
+              "b"
+            ],
+            [
+              12,
+              9,
+              "a"
+            ],
+            [
+              10,
+              7,
+              "a"
+            ]
+          ],
+          "hits": 0,
+          "keys": 7,
+          "status": "POSITIVE",
+          "transitions": 14
+        },
+        "event": "ordinary_positive",
+        "matching": [
+          [
+            1,
+            12,
+            "p1"
+          ],
+          [
+            2,
+            11,
+            "p1"
+          ],
+          [
+            4,
+            5,
+            "p2"
+          ],
+          [
+            6,
+            3,
+            "a"
+          ],
+          [
+            7,
+            2,
+            "b"
+          ],
+          [
+            8,
+            1,
+            "p2"
+          ],
+          [
+            10,
+            7,
+            "a"
+          ],
+          [
+            11,
+            6,
+            "b"
+          ],
+          [
+            12,
+            9,
+            "a"
+          ],
+          [
+            14,
+            14,
+            "p0"
+          ],
+          [
+            15,
+            15,
+            "p0"
+          ]
+        ],
+        "repair_components": [
+          {
+            "arcs": [
+              [
+                "+",
+                6,
+                3,
+                "a"
+              ],
+              [
+                "-",
+                8,
+                3,
+                "b"
+              ],
+              [
+                "+",
+                8,
+                1,
+                "p2"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "a": 1,
+              "b": -1,
+              "p2": 1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                10,
+                7,
+                "a"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                10
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "a": 1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                11,
+                6,
+                "b"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "b": 1
+            }
+          }
+        ],
+        "target": {
+          "a": 3,
+          "b": 5,
+          "l:a:0": 6,
+          "l:a:1": 10,
+          "l:b:0": 7,
+          "l:b:1": 11,
+          "l:p0:0": 14,
+          "l:p0:1": 15,
+          "l:p1:0": 1,
+          "l:p1:1": 2,
+          "l:p2:0": 4,
+          "l:p2:1": 8,
+          "p0": 0,
+          "p1": 13,
+          "p2": 9,
+          "z": 12
+        }
+      }
+    },
+    "MAXIMUM": {
+      "geometry": {
+        "defect": 2,
+        "descriptor": {
+          "G": [
+            1,
+            1,
+            3,
+            2,
+            2,
+            2
+          ],
+          "lineage": [
+            1,
+            0,
+            2
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                1,
+                3,
+                2,
+                2,
+                2
+              ]
+            ],
+            [
+              2,
+              3,
+              [
+                1,
+                1,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "MAXIMUM"
+        },
+        "guard_cells": {},
+        "lane": "L1",
+        "marks": {
+          "a": 3,
+          "b": 7,
+          "p0": 1,
+          "p1": 13,
+          "p2": 10
+        },
+        "offset": 7456,
+        "partial_offset": 7723,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "MAXIMUM"
+      }
+    },
+    "PARITY": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lineage": [
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                2,
+                2,
+                2,
+                2,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "PARITY"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 4,
+          "b": 7,
+          "p0": 1,
+          "p1": 13,
+          "p2": 10
+        },
+        "offset": 822,
+        "partial_offset": 1065,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "PARITY"
+      }
+    }
+  },
+  "C": {
+    "EMPTY_RESOURCE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            3,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "lineage": [
+            1
+          ],
+          "predecessors": [
+            [
+              1,
+              3,
+              [
+                0,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "EMPTY_RESOURCE"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 4,
+          "b": 13,
+          "p0": 0,
+          "p1": 16,
+          "p2": 7,
+          "p3": 10
+        },
+        "offset": 1761,
+        "partial_offset": 2015,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "allocation": {
+          "detail": {
+            "labels": [],
+            "weights": [
+              14
+            ]
+          },
+          "forced": [
+            [
+              17,
+              17,
+              "p0"
+            ],
+            [
+              3,
+              13,
+              "p1"
+            ],
+            [
+              18,
+              18,
+              "p0"
+            ],
+            [
+              19,
+              19,
+              "p0"
+            ],
+            [
+              1,
+              15,
+              "p1"
+            ]
+          ],
+          "status": "EMPTY_RESOURCE"
+        },
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "EMPTY_RESOURCE"
+      }
+    },
+    "L1_COMPLETE_NONFINDING": {
+      "geometry": {
+        "defect": 2,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            3,
+            2,
+            2,
+            3,
+            3
+          ],
+          "lineage": [
+            1,
+            2,
+            5
+          ],
+          "predecessors": [
+            [
+              2,
+              3,
+              [
+                0,
+                1,
+                2,
+                2,
+                2,
+                3,
+                3
+              ]
+            ],
+            [
+              5,
+              3,
+              [
+                0,
+                1,
+                3,
+                2,
+                2,
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "COMPLETE_NONFINDING",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 84,
+            "positive": 0,
+            "visited": 84
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 72,
+          "SOURCE_FIBER_NEGATIVE": 12
+        },
+        "lane": "L1",
+        "marks": {
+          "a": 2,
+          "b": 12,
+          "p0": 0,
+          "p1": 16,
+          "p2": 6,
+          "p3": 9
+        },
+        "offset": 16742,
+        "ordinary_offset": 17580,
+        "partial_offset": 17021,
+        "path": false,
+        "repair_cycles": 1,
+        "repair_paths": 2,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "guards": [],
+      "ordinary": {
+        "allocation": {
+          "detail": null,
+          "forced": [
+            [
+              18,
+              18,
+              "p0"
+            ],
+            [
+              19,
+              19,
+              "p0"
+            ],
+            [
+              17,
+              17,
+              "p0"
+            ],
+            [
+              1,
+              15,
+              "p1"
+            ]
+          ],
+          "hits": 3,
+          "keys": 130,
+          "status": "POSITIVE",
+          "transitions": 576
+        },
+        "event": "ordinary_positive",
+        "matching": [
+          [
+            1,
+            15,
+            "p1"
+          ],
+          [
+            3,
+            9,
+            "b"
+          ],
+          [
+            4,
+            5,
+            "p3"
+          ],
+          [
+            5,
+            7,
+            "b"
+          ],
+          [
+            7,
+            1,
+            "p2"
+          ],
+          [
+            8,
+            8,
+            "p1"
+          ],
+          [
+            10,
+            4,
+            "p2"
+          ],
+          [
+            11,
+            2,
+            "p3"
+          ],
+          [
+            13,
+            11,
+            "a"
+          ],
+          [
+            14,
+            12,
+            "a"
+          ],
+          [
+            15,
+            13,
+            "a"
+          ],
+          [
+            17,
+            17,
+            "p0"
+          ],
+          [
+            18,
+            18,
+            "p0"
+          ],
+          [
+            19,
+            19,
+            "p0"
+          ]
+        ],
+        "repair_components": [
+          {
+            "arcs": [
+              [
+                "+",
+                3,
+                9,
+                "b"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "b": 1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                13,
+                11,
+                "a"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                13
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "a": 1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                4,
+                5,
+                "p3"
+              ],
+              [
+                "-",
+                11,
+                5,
+                "p2"
+              ],
+              [
+                "+",
+                11,
+                2,
+                "p3"
+              ],
+              [
+                "-",
+                7,
+                2,
+                "p3"
+              ],
+              [
+                "+",
+                7,
+                1,
+                "p2"
+              ],
+              [
+                "-",
+                8,
+                1,
+                "p3"
+              ],
+              [
+                "+",
+                8,
+                8,
+                "p1"
+              ],
+              [
+                "-",
+                4,
+                8,
+                "b"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "kind": "cycle",
+            "net": {
+              "b": -1,
+              "p1": 1
+            }
+          }
+        ],
+        "target": {
+          "a": 2,
+          "b": 12,
+          "l:a:0": 13,
+          "l:a:1": 14,
+          "l:b:0": 3,
+          "l:b:1": 5,
+          "l:p0:0": 17,
+          "l:p0:1": 18,
+          "l:p0:2": 19,
+          "l:p1:0": 1,
+          "l:p1:1": 8,
+          "l:p2:0": 7,
+          "l:p2:1": 10,
+          "l:p3:0": 4,
+          "l:p3:1": 11,
+          "p0": 0,
+          "p1": 16,
+          "p2": 6,
+          "p3": 9,
+          "z": 15
+        }
+      }
+    },
+    "MAXIMUM": {
+      "geometry": {
+        "defect": 2,
+        "descriptor": {
+          "G": [
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "lineage": [
+            1,
+            0,
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              2,
+              [
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "MAXIMUM"
+        },
+        "guard_cells": {},
+        "lane": "L1",
+        "marks": {
+          "a": 4,
+          "b": 13,
+          "p0": 2,
+          "p1": 16,
+          "p2": 7,
+          "p3": 10
+        },
+        "offset": 7757,
+        "partial_offset": 8016,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "MAXIMUM"
+      }
+    },
+    "PARITY": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "lineage": [
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "PARITY"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 4,
+          "b": 13,
+          "p0": 1,
+          "p1": 16,
+          "p2": 7,
+          "p3": 10
+        },
+        "offset": 832,
+        "partial_offset": 1087,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "PARITY"
+      }
+    }
+  },
+  "D": {
+    "EMPTY_RESOURCE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            1
+          ],
+          "predecessors": [
+            [
+              1,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "EMPTY_RESOURCE"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 3,
+          "b": 13,
+          "c": 7,
+          "p0": 0,
+          "p1": 15,
+          "p2": 5,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 1721,
+        "partial_offset": 1996,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "allocation": {
+          "detail": {
+            "labels": [],
+            "weights": [
+              17
+            ]
+          },
+          "forced": [
+            [
+              16,
+              16,
+              "p0"
+            ],
+            [
+              2,
+              13,
+              "p1"
+            ],
+            [
+              1,
+              1,
+              "p0"
+            ]
+          ],
+          "status": "EMPTY_RESOURCE"
+        },
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "EMPTY_RESOURCE"
+      }
+    },
+    "L0_POSITIVE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            3
+          ],
+          "predecessors": [
+            [
+              3,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "POSITIVE",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 19,
+            "positive": 1,
+            "visited": 20
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 14,
+          "POSITIVE": 1,
+          "SOURCE_FIBER_NEGATIVE": 5
+        },
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 13,
+          "c": 7,
+          "p0": 0,
+          "p1": 15,
+          "p2": 4,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 3593,
+        "ordinary_offset": 4360,
+        "partial_offset": 3868,
+        "path": false,
+        "repair_cycles": 1,
+        "repair_paths": 1,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "guards": [
+        {
+          "offset": 7493,
+          "receipt": {
+            "allocation": {
+              "detail": null,
+              "forced": [
+                [
+                  15,
+                  15,
+                  "p0"
+                ],
+                [
+                  16,
+                  16,
+                  "p0"
+                ],
+                [
+                  1,
+                  13,
+                  "p1"
+                ],
+                [
+                  13,
+                  11,
+                  "a"
+                ],
+                [
+                  3,
+                  9,
+                  "b"
+                ],
+                [
+                  9,
+                  5,
+                  "p2"
+                ],
+                [
+                  5,
+                  7,
+                  "b"
+                ],
+                [
+                  11,
+                  3,
+                  "p4"
+                ],
+                [
+                  7,
+                  1,
+                  "c"
+                ]
+              ],
+              "hits": 0,
+              "keys": 1,
+              "status": "POSITIVE",
+              "transitions": 0
+            },
+            "event": "guard_cell",
+            "hole": 6,
+            "j": 3,
+            "marks": {
+              "a": 2,
+              "b": 12,
+              "c": 6,
+              "p0": 0,
+              "p1": 14,
+              "p2": 4,
+              "p3": 10,
+              "p4": 8
+            },
+            "matching": [
+              [
+                1,
+                13,
+                "p1"
+              ],
+              [
+                3,
+                9,
+                "b"
+              ],
+              [
+                5,
+                7,
+                "b"
+              ],
+              [
+                7,
+                1,
+                "c"
+              ],
+              [
+                9,
+                5,
+                "p2"
+              ],
+              [
+                11,
+                3,
+                "p4"
+              ],
+              [
+                13,
+                11,
+                "a"
+              ],
+              [
+                15,
+                15,
+                "p0"
+              ],
+              [
+                16,
+                16,
+                "p0"
+              ]
+            ],
+            "removed": "l:p3:0",
+            "restored_weight": 5,
+            "source": {
+              "a": 2,
+              "b": 12,
+              "c": 6,
+              "l:a:0": 13,
+              "l:b:0": 3,
+              "l:c:0": 7,
+              "l:p0:0": 15,
+              "l:p0:1": 16,
+              "l:p1:0": 1,
+              "l:p2:0": 9,
+              "l:p4:0": 11,
+              "p0": 0,
+              "p1": 14,
+              "p2": 4,
+              "p3": 10,
+              "p4": 8,
+              "z": 5
+            },
+            "status": "POSITIVE",
+            "target": {
+              "a": 2,
+              "b": 13,
+              "c": 7,
+              "l:a:0": 14,
+              "l:b:0": 3,
+              "l:c:0": 8,
+              "l:p0:0": 16,
+              "l:p0:1": 17,
+              "l:p1:0": 1,
+              "l:p2:0": 10,
+              "l:p3:0": 6,
+              "l:p4:0": 12,
+              "p0": 0,
+              "p1": 15,
+              "p2": 4,
+              "p3": 11,
+              "p4": 9,
+              "z": 5
+            }
+          }
+        }
+      ],
+      "ordinary": {
+        "allocation": {
+          "detail": null,
+          "forced": [
+            [
+              16,
+              16,
+              "p0"
+            ],
+            [
+              17,
+              17,
+              "p0"
+            ],
+            [
+              1,
+              14,
+              "p1"
+            ],
+            [
+              14,
+              12,
+              "a"
+            ],
+            [
+              3,
+              10,
+              "b"
+            ]
+          ],
+          "hits": 0,
+          "keys": 9,
+          "status": "POSITIVE",
+          "transitions": 27
+        },
+        "event": "ordinary_positive",
+        "matching": [
+          [
+            1,
+            14,
+            "p1"
+          ],
+          [
+            3,
+            10,
+            "b"
+          ],
+          [
+            5,
+            8,
+            "b"
+          ],
+          [
+            6,
+            5,
+            "p3"
+          ],
+          [
+            8,
+            1,
+            "c"
+          ],
+          [
+            10,
+            6,
+            "p2"
+          ],
+          [
+            12,
+            3,
+            "p4"
+          ],
+          [
+            14,
+            12,
+            "a"
+          ],
+          [
+            16,
+            16,
+            "p0"
+          ],
+          [
+            17,
+            17,
+            "p0"
+          ]
+        ],
+        "repair_components": [
+          {
+            "arcs": [
+              [
+                "+",
+                5,
+                8,
+                "b"
+              ],
+              [
+                "-",
+                12,
+                8,
+                "p2"
+              ],
+              [
+                "+",
+                12,
+                3,
+                "p4"
+              ],
+              [
+                "-",
+                10,
+                3,
+                "c"
+              ],
+              [
+                "+",
+                10,
+                6,
+                "p2"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "b": 1,
+              "c": -1,
+              "p4": 1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                8,
+                1,
+                "c"
+              ],
+              [
+                "-",
+                8,
+                1,
+                "p4"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "kind": "cycle",
+            "net": {
+              "c": 1,
+              "p4": -1
+            }
+          }
+        ],
+        "target": {
+          "a": 2,
+          "b": 13,
+          "c": 7,
+          "l:a:0": 14,
+          "l:b:0": 3,
+          "l:c:0": 8,
+          "l:p0:0": 16,
+          "l:p0:1": 17,
+          "l:p1:0": 1,
+          "l:p2:0": 10,
+          "l:p3:0": 6,
+          "l:p4:0": 12,
+          "p0": 0,
+          "p1": 15,
+          "p2": 4,
+          "p3": 11,
+          "p4": 9,
+          "z": 5
+        }
+      }
+    },
+    "MAXIMUM": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "MAXIMUM"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 3,
+          "b": 13,
+          "c": 7,
+          "p0": 1,
+          "p1": 15,
+          "p2": 5,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 850,
+        "partial_offset": 1126,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "MAXIMUM"
+      }
+    },
+    "PARITY": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            2
+          ],
+          "predecessors": [
+            [
+              2,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "PARITY"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 13,
+          "c": 7,
+          "p0": 0,
+          "p1": 15,
+          "p2": 5,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 2724,
+        "partial_offset": 2999,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "PARITY"
+      }
+    }
+  },
+  "E": {
+    "CORE_COLLISION": {
+      "geometry": {
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            3
+          ],
+          "lineage": [
+            6
+          ],
+          "predecessors": [
+            [
+              6,
+              1,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "CORE_COLLISION"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 6,
+          "l:p2:0": 9,
+          "p0": 0,
+          "p1": 13,
+          "p2": 4,
+          "p3": 11,
+          "p4": 8
+        },
+        "offset": 9911,
+        "screens": {
+          "core_collision": [
+            [
+              5,
+              [
+                [
+                  "b",
+                  "p3",
+                  4
+                ],
+                [
+                  "l:p2:0",
+                  "p2",
+                  5
+                ]
+              ]
+            ]
+          ],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "CORE_COLLISION"
+      }
+    },
+    "EMPTY_RESOURCE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            2,
+            1,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "lineage": [
+            2
+          ],
+          "predecessors": [
+            [
+              2,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "EMPTY_RESOURCE"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 7,
+          "l:p2:0": 10,
+          "p0": 0,
+          "p1": 13,
+          "p2": 5,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 2575,
+        "partial_offset": 2855,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "allocation": {
+          "detail": {
+            "labels": [],
+            "weights": [
+              9
+            ]
+          },
+          "forced": [
+            [
+              15,
+              15,
+              "p0"
+            ],
+            [
+              16,
+              16,
+              "p0"
+            ],
+            [
+              14,
+              14,
+              "p0"
+            ],
+            [
+              1,
+              12,
+              "p1"
+            ]
+          ],
+          "status": "EMPTY_RESOURCE"
+        },
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "EMPTY_RESOURCE"
+      }
+    },
+    "L0_POSITIVE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "lineage": [
+            3
+          ],
+          "predecessors": [
+            [
+              3,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "POSITIVE",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 17,
+            "positive": 1,
+            "visited": 18
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 13,
+          "POSITIVE": 1,
+          "SOURCE_FIBER_NEGATIVE": 4
+        },
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 7,
+          "l:p2:0": 10,
+          "p0": 0,
+          "p1": 13,
+          "p2": 4,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 3580,
+        "ordinary_offset": 4367,
+        "partial_offset": 3860,
+        "path": true,
+        "repair_cycles": 0,
+        "repair_paths": 1,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "guards": [
+        {
+          "offset": 6057,
+          "receipt": {
+            "allocation": {
+              "detail": null,
+              "forced": [
+                [
+                  14,
+                  14,
+                  "p0"
+                ],
+                [
+                  15,
+                  15,
+                  "p0"
+                ],
+                [
+                  13,
+                  13,
+                  "p0"
+                ],
+                [
+                  1,
+                  11,
+                  "p1"
+                ],
+                [
+                  3,
+                  7,
+                  "p3"
+                ],
+                [
+                  11,
+                  9,
+                  "a"
+                ],
+                [
+                  5,
+                  3,
+                  "p4"
+                ],
+                [
+                  7,
+                  1,
+                  "b"
+                ]
+              ],
+              "hits": 0,
+              "keys": 1,
+              "status": "POSITIVE",
+              "transitions": 0
+            },
+            "event": "guard_cell",
+            "hole": 5,
+            "j": 3,
+            "marks": {
+              "a": 2,
+              "b": 6,
+              "l:p2:0": 9,
+              "p0": 0,
+              "p1": 12,
+              "p2": 4,
+              "p3": 10,
+              "p4": 8
+            },
+            "matching": [
+              [
+                1,
+                11,
+                "p1"
+              ],
+              [
+                3,
+                7,
+                "p3"
+              ],
+              [
+                5,
+                3,
+                "p4"
+              ],
+              [
+                7,
+                1,
+                "b"
+              ],
+              [
+                11,
+                9,
+                "a"
+              ],
+              [
+                13,
+                13,
+                "p0"
+              ],
+              [
+                14,
+                14,
+                "p0"
+              ],
+              [
+                15,
+                15,
+                "p0"
+              ]
+            ],
+            "removed": "z",
+            "restored_weight": 5,
+            "source": {
+              "a": 2,
+              "b": 6,
+              "l:a:0": 11,
+              "l:b:0": 7,
+              "l:p0:0": 13,
+              "l:p0:1": 14,
+              "l:p0:2": 15,
+              "l:p1:0": 1,
+              "l:p2:0": 9,
+              "l:p3:0": 3,
+              "l:p4:0": 5,
+              "p0": 0,
+              "p1": 12,
+              "p2": 4,
+              "p3": 10,
+              "p4": 8
+            },
+            "status": "POSITIVE",
+            "target": {
+              "a": 2,
+              "b": 7,
+              "l:a:0": 12,
+              "l:b:0": 8,
+              "l:p0:0": 14,
+              "l:p0:1": 15,
+              "l:p0:2": 16,
+              "l:p1:0": 1,
+              "l:p2:0": 10,
+              "l:p3:0": 3,
+              "l:p4:0": 6,
+              "p0": 0,
+              "p1": 13,
+              "p2": 4,
+              "p3": 11,
+              "p4": 9,
+              "z": 5
+            }
+          }
+        }
+      ],
+      "ordinary": {
+        "allocation": {
+          "detail": null,
+          "forced": [
+            [
+              15,
+              15,
+              "p0"
+            ],
+            [
+              16,
+              16,
+              "p0"
+            ],
+            [
+              14,
+              14,
+              "p0"
+            ],
+            [
+              1,
+              12,
+              "p1"
+            ],
+            [
+              3,
+              8,
+              "p3"
+            ],
+            [
+              12,
+              10,
+              "a"
+            ],
+            [
+              5,
+              5,
+              "l:p2:0"
+            ],
+            [
+              6,
+              3,
+              "p4"
+            ],
+            [
+              8,
+              1,
+              "b"
+            ]
+          ],
+          "hits": 0,
+          "keys": 1,
+          "status": "POSITIVE",
+          "transitions": 0
+        },
+        "event": "ordinary_positive",
+        "matching": [
+          [
+            1,
+            12,
+            "p1"
+          ],
+          [
+            3,
+            8,
+            "p3"
+          ],
+          [
+            5,
+            5,
+            "l:p2:0"
+          ],
+          [
+            6,
+            3,
+            "p4"
+          ],
+          [
+            8,
+            1,
+            "b"
+          ],
+          [
+            12,
+            10,
+            "a"
+          ],
+          [
+            14,
+            14,
+            "p0"
+          ],
+          [
+            15,
+            15,
+            "p0"
+          ],
+          [
+            16,
+            16,
+            "p0"
+          ]
+        ],
+        "repair_components": [
+          {
+            "arcs": [
+              [
+                "+",
+                5,
+                5,
+                "l:p2:0"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "l:p2:0": 1
+            }
+          }
+        ],
+        "target": {
+          "a": 2,
+          "b": 7,
+          "l:a:0": 12,
+          "l:b:0": 8,
+          "l:p0:0": 14,
+          "l:p0:1": 15,
+          "l:p0:2": 16,
+          "l:p1:0": 1,
+          "l:p2:0": 10,
+          "l:p3:0": 3,
+          "l:p4:0": 6,
+          "p0": 0,
+          "p1": 13,
+          "p2": 4,
+          "p3": 11,
+          "p4": 9,
+          "z": 5
+        }
+      }
+    },
+    "MAXIMUM": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "lineage": [
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "MAXIMUM"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 3,
+          "b": 7,
+          "l:p2:0": 10,
+          "p0": 1,
+          "p1": 13,
+          "p2": 5,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 859,
+        "partial_offset": 1140,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "MAXIMUM"
+      }
+    },
+    "PARITY": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "lineage": [
+            1
+          ],
+          "predecessors": [
+            [
+              1,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "PARITY"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 3,
+          "b": 7,
+          "l:p2:0": 10,
+          "p0": 0,
+          "p1": 13,
+          "p2": 5,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 1718,
+        "partial_offset": 1998,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "PARITY"
+      }
+    },
+    "fixed_weight_host_path": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            3
+          ],
+          "lineage": [
+            3
+          ],
+          "predecessors": [
+            [
+              3,
+              2,
+              [
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "POSITIVE",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 17,
+            "positive": 1,
+            "visited": 18
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 13,
+          "POSITIVE": 1,
+          "SOURCE_FIBER_NEGATIVE": 4
+        },
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 7,
+          "l:p2:0": 10,
+          "p0": 0,
+          "p1": 13,
+          "p2": 4,
+          "p3": 11,
+          "p4": 9
+        },
+        "offset": 3580,
+        "ordinary_offset": 4367,
+        "partial_offset": 3860,
+        "path": true,
+        "repair_cycles": 0,
+        "repair_paths": 1,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "event": "partial",
+        "fixed_weight_host_path": {
+          "finish": [
+            5,
+            5,
+            "l:p2:0"
+          ],
+          "steps": []
+        },
+        "literal": {
+          "deficit": 1,
+          "descents": [],
+          "discarded": [],
+          "exposed_labels": [
+            5
+          ],
+          "exposed_weights": [
+            5
+          ],
+          "holes": [
+            5
+          ],
+          "matching": [
+            [
+              1,
+              12,
+              "p1"
+            ],
+            [
+              3,
+              8,
+              "p3"
+            ],
+            [
+              6,
+              3,
+              "p4"
+            ],
+            [
+              8,
+              1,
+              "b"
+            ],
+            [
+              12,
+              10,
+              "a"
+            ],
+            [
+              14,
+              14,
+              "p0"
+            ],
+            [
+              15,
+              15,
+              "p0"
+            ],
+            [
+              16,
+              16,
+              "p0"
+            ]
+          ],
+          "old_stretched": {
+            "a": 2,
+            "b": 7,
+            "l:a:0": 12,
+            "l:b:0": 8,
+            "l:p0:0": 14,
+            "l:p0:1": 15,
+            "l:p0:2": 16,
+            "l:p1:0": 1,
+            "l:p2:0": 10,
+            "l:p3:0": 3,
+            "l:p4:0": 6,
+            "p0": 0,
+            "p1": 13,
+            "p2": 4,
+            "p3": 11,
+            "p4": 9
+          },
+          "removed_name": null,
+          "removed_rank": null
+        }
+      }
+    }
+  },
+  "F": {
+    "EMPTY_RESOURCE": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            2,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            2
+          ],
+          "predecessors": [
+            [
+              2,
+              2,
+              [
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "EMPTY_RESOURCE"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 15,
+          "c": 11,
+          "l:p3:0": 6,
+          "p0": 0,
+          "p1": 17,
+          "p2": 5,
+          "p3": 13,
+          "p4": 7,
+          "p5": 9
+        },
+        "offset": 2715,
+        "partial_offset": 3017,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "receipt": {
+        "allocation": {
+          "detail": {
+            "labels": [],
+            "weights": [
+              13
+            ]
+          },
+          "forced": [
+            [
+              18,
+              18,
+              "p0"
+            ],
+            [
+              19,
+              19,
+              "p0"
+            ],
+            [
+              1,
+              16,
+              "p1"
+            ]
+          ],
+          "status": "EMPTY_RESOURCE"
+        },
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "EMPTY_RESOURCE"
+      }
+    },
+    "L0_COMPLETE_NONFINDING": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            4
+          ],
+          "predecessors": [
+            [
+              4,
+              1,
+              [
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "COMPLETE_NONFINDING",
+          "guarded_counts": {
+            "core_reject": 0,
+            "negative": 10,
+            "positive": 0,
+            "visited": 10
+          },
+          "ordinary_positive": true,
+          "status": "POSITIVE"
+        },
+        "guard_cells": {
+          "CORE_CROSSING": 10
+        },
+        "lane": "L0",
+        "marks": {
+          "a": 2,
+          "b": 15,
+          "c": 11,
+          "l:p3:0": 5,
+          "p0": 0,
+          "p1": 17,
+          "p2": 4,
+          "p3": 13,
+          "p4": 7,
+          "p5": 9
+        },
+        "offset": 4687,
+        "ordinary_offset": 5503,
+        "partial_offset": 4989,
+        "path": false,
+        "repair_cycles": 1,
+        "repair_paths": 1,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            "p0",
+            null
+          ],
+          "maximum": true,
+          "parity": 0
+        }
+      },
+      "guards": [],
+      "ordinary": {
+        "allocation": {
+          "detail": null,
+          "forced": [
+            [
+              18,
+              18,
+              "p0"
+            ],
+            [
+              19,
+              19,
+              "p0"
+            ],
+            [
+              1,
+              16,
+              "p1"
+            ],
+            [
+              16,
+              14,
+              "a"
+            ],
+            [
+              3,
+              12,
+              "b"
+            ],
+            [
+              14,
+              10,
+              "p2"
+            ],
+            [
+              12,
+              7,
+              "l:p3:0"
+            ],
+            [
+              6,
+              5,
+              "c"
+            ],
+            [
+              10,
+              3,
+              "p4"
+            ],
+            [
+              8,
+              1,
+              "p5"
+            ]
+          ],
+          "hits": 0,
+          "keys": 1,
+          "status": "POSITIVE",
+          "transitions": 0
+        },
+        "event": "ordinary_positive",
+        "matching": [
+          [
+            1,
+            16,
+            "p1"
+          ],
+          [
+            3,
+            12,
+            "b"
+          ],
+          [
+            6,
+            5,
+            "c"
+          ],
+          [
+            8,
+            1,
+            "p5"
+          ],
+          [
+            10,
+            3,
+            "p4"
+          ],
+          [
+            12,
+            7,
+            "l:p3:0"
+          ],
+          [
+            14,
+            10,
+            "p2"
+          ],
+          [
+            16,
+            14,
+            "a"
+          ],
+          [
+            18,
+            18,
+            "p0"
+          ],
+          [
+            19,
+            19,
+            "p0"
+          ]
+        ],
+        "repair_components": [
+          {
+            "arcs": [
+              [
+                "+",
+                6,
+                5,
+                "c"
+              ],
+              [
+                "-",
+                12,
+                5,
+                "p4"
+              ],
+              [
+                "+",
+                12,
+                7,
+                "l:p3:0"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            "kind": "path",
+            "net": {
+              "c": 1,
+              "l:p3:0": 1,
+              "p4": -1
+            }
+          },
+          {
+            "arcs": [
+              [
+                "+",
+                8,
+                1,
+                "p5"
+              ],
+              [
+                "-",
+                10,
+                1,
+                "p5"
+              ],
+              [
+                "+",
+                10,
+                3,
+                "p4"
+              ],
+              [
+                "-",
+                8,
+                3,
+                "c"
+              ]
+            ],
+            "endpoints": [
+              [
+                0,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            "kind": "cycle",
+            "net": {
+              "c": -1,
+              "p4": 1
+            }
+          }
+        ],
+        "target": {
+          "a": 2,
+          "b": 15,
+          "c": 11,
+          "l:a:0": 16,
+          "l:b:0": 3,
+          "l:c:0": 6,
+          "l:p0:0": 18,
+          "l:p0:1": 19,
+          "l:p1:0": 1,
+          "l:p2:0": 14,
+          "l:p3:0": 5,
+          "l:p4:0": 10,
+          "l:p5:0": 8,
+          "p0": 0,
+          "p1": 17,
+          "p2": 4,
+          "p3": 13,
+          "p4": 7,
+          "p5": 9,
+          "z": 12
+        }
+      }
+    },
+    "PARITY": {
+      "geometry": {
+        "defect": 1,
+        "descriptor": {
+          "G": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "lineage": [
+            0
+          ],
+          "predecessors": [
+            [
+              0,
+              1,
+              [
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "finish": {
+          "event": "geometry_finish",
+          "guard": "DEPENDENT_EXCLUSION",
+          "ordinary_positive": false,
+          "status": "PARITY"
+        },
+        "guard_cells": {},
+        "lane": "L0",
+        "marks": {
+          "a": 3,
+          "b": 15,
+          "c": 11,
+          "l:p3:0": 6,
+          "p0": 1,
+          "p1": 17,
+          "p2": 5,
+          "p3": 13,
+          "p4": 7,
+          "p5": 9
+        },
+        "offset": 878,
+        "partial_offset": 1181,
+        "path": false,
+        "screens": {
+          "core_collision": [],
+          "extreme_hosts": [
+            null,
+            null
+          ],
+          "maximum": false,
+          "parity": 1
+        }
+      },
+      "receipt": {
+        "event": "geometry_finish",
+        "guard": "DEPENDENT_EXCLUSION",
+        "ordinary_positive": false,
+        "status": "PARITY"
+      }
+    }
+  }
+}

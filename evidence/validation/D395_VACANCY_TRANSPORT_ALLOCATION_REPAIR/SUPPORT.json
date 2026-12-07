@@ -1,0 +1,215 @@
+{
+  "scope": "D395 separately measured support. Tool durations and native samples are differently bounded. Parent-only scopes omit child Git and connector charges. No complete token/connector wall rollup is represented.",
+  "acceptance_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 27.1875,
+      "memory_limit": 1073741824,
+      "peak_commit": 48586752,
+      "read": 41562900,
+      "wall": 223921.2849773,
+      "write": 2331568
+    },
+    "logical_input": 38977137,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 829494,
+        "sha256": "044ece0f5fed53536adca4eac88a0a862455420f6887d6e4b1c5493eb3af6179"
+      },
+      "research/INDEX.json": {
+        "bytes": 1502074,
+        "sha256": "ca208655f06364438d241b5e1e9d75413592b0a574a8bc30fff1461373643389"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.046875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10424320,
+      "read": 1213268,
+      "wall": 223893.9886987,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "acceptance_publication_git_parent": {
+    "cpu": 0.125,
+    "wall": 5.12786330000381,
+    "read": 2640049,
+    "write": 0
+  },
+  "acceptance_readback_git_parent": {
+    "cpu": 0.15625,
+    "wall": 1.1672419999958947,
+    "read": 354278,
+    "write": 0
+  },
+  "mathematical_development_and_proof_review": {
+    "scope": "Source-based derivation, documentary arithmetic and independent math challenge. No scientific candidate search; separate agent tool meters are not silently aggregated.",
+    "receipt": "MATH_REVIEW.md"
+  },
+  "original_freeze": {
+    "native_delta_read_bytes": 209808,
+    "native_delta_write_bytes": 72180,
+    "cpu_seconds": 0.03125,
+    "sampled_wall_seconds": 0.0291991,
+    "peak_commit_bytes": 12722176,
+    "receipt": "ORIGINAL_REVIEW.json"
+  },
+  "qualification_tool_durations_seconds": {
+    "d395ControlsFirst": 0.62238,
+    "d395ControlsPass": 0.5556357,
+    "d395Stop": 1.6514728,
+    "d395ControlsFinal": 0.6294874,
+    "d395StopFinal": 1.6597947,
+    "d395FreezeFirst": 0.5650158,
+    "d395FreezeFinal": 0.6076134
+  },
+  "implementation_hold_and_final_review": {
+    "held_wall_seconds": 0.288926,
+    "held_cpu_seconds": 0.1875,
+    "held_peak_bytes": 45199360,
+    "final_wall_seconds": 0.19612,
+    "final_cpu_seconds": 0.171875,
+    "final_peak_bytes": 44658688,
+    "receipt": "IMPLEMENTATION_REVIEW.md"
+  },
+  "scientific_launcher_and_seal_observation": {
+    "whole_tool_scope_wall_seconds": 2.4261605,
+    "note": "Includes worker and controller time; individual actual scientific counters and reserves are in RESULTS.json."
+  },
+  "summary_generation": {
+    "manifest_science": {
+      "L0_ordinary_positive": 6,
+      "verified_guarded_positive_cells_retained": 16,
+      "ordinary_with_guarded_positive": 5,
+      "initial_sealed_jobs": 6,
+      "L0_completed_jobs": 6,
+      "L1_releases": 2,
+      "incomplete_jobs": 0,
+      "L1_ordinary_positive": 2,
+      "ordinary_with_guarded_complete_nonfinding": 3,
+      "reruns": 0,
+      "invalidations": 0,
+      "reserves_closed_unused": 3,
+      "historical_archive_traversals": 0,
+      "numerical_promotions": 0
+    },
+    "logical_input": 157667,
+    "start": {
+      "read": 881860,
+      "write": 0,
+      "cpu": 0.078125,
+      "wall": 224991.2556571,
+      "peak_commit": 10440704,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1101498,
+      "write": 344858,
+      "cpu": 0.09375,
+      "wall": 224991.2805648,
+      "peak_commit": 11739136,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "compact_retained_read": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 11345920,
+      "read": 1266172,
+      "wall": 225067.9452153,
+      "write": 0
+    },
+    "logical_input": 406829,
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 9601024,
+      "read": 859343,
+      "wall": 225067.9301771,
+      "write": 0
+    }
+  },
+  "archiving": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "logical_raw_bytes": 157667,
+    "start": {
+      "read": 1014857,
+      "write": 0,
+      "cpu": 0.078125,
+      "wall": 225185.5393885,
+      "peak_commit": 10313728,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1306794,
+      "write": 31563,
+      "cpu": 0.078125,
+      "wall": 225185.6041655,
+      "peak_commit": 11776000,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "tool_scope_wall_seconds": 0.4489957
+  },
+  "retained_only_independent_audit": {
+    "logical_input_bytes": 990670,
+    "native_delta_read_bytes": 1173731,
+    "native_delta_write_bytes": 33838,
+    "cpu_seconds": 0.0625,
+    "sampled_wall_seconds": 0.0623058,
+    "peak_commit_bytes": 16027648,
+    "tool_scope_wall_seconds": 0.4466084,
+    "failed_documentary_attempt_tool_seconds": 0.4778452,
+    "receipt": "audit/AUDIT.json"
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 28.484375,
+      "memory_limit": 1073741824,
+      "peak_commit": 48934912,
+      "read": 41678973,
+      "wall": 225452.4302176,
+      "write": 2337833
+    },
+    "logical_input": 39093210,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 833794,
+        "sha256": "3321ec4e63f117d251ca25421b3e228d36be29767eba4421aac6102848f5c965"
+      },
+      "research/INDEX.json": {
+        "bytes": 1504039,
+        "sha256": "640cb9c59cf75d1de10cbb790243f1fc3479ee110a6c56c216e4f7599c5dd560"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10395648,
+      "read": 1213268,
+      "wall": 225423.7329592,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "manifest_publication_readback": {
+    "scope": "Manifest sampling lives inside MANIFEST.json. Commit, push and independent live readback use direct measured scope and conclude outside that immutable manifest. Tool and Git records own those observations."
+  }
+}

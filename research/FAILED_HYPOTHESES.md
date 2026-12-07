@@ -2172,3 +2172,7 @@ An affine source space may be confined to a complement pair, where a readiness o
 ## D394 marked-core, parity and guard limitations
 
 A parity-eligible fiber can fail ordinary matching, and an unguarded positive can fail every registered cut. Fixed-pair midpoint transport can fail at a guard when full re-pairing succeeds. A projected source matching cannot be inferred from distinct retained marked weights. The retained examples and their numerical scopes remain PROVISIONAL. [Proofs](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/SYNTHESIS.md)
+
+## D395 inherited geometry and guarded-source restrictions
+
+Distinct core differences and valid degree parity leave actual allocation requirements unresolved. Two completed restricted L0 menus fail ordinary allocation at every tested inherited geometry and have first positives after a one-vacancy move. At the supplied F geometry its fixed core crossing counts require restored weight 7 and every physical attachment host misses that receipt at the lone hole, although a literal ordinary repair exists. The finite comparison stays PROVISIONAL. H₀ and H₁ over original D358 R₀ remain separate from A7. [Proofs](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/PROOFS.md) · [Mechanistic synthesis](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SYNTHESIS.md)

@@ -2169,3 +2169,7 @@ Under smaller-tree gracefulness, supply some actual connected one/two-name delet
 ## A7 compatible core and physical deletion selection after D394
 
 For each actual original in fixed D358 R₀ under strict smaller-lobster gracefulness, select an actual one/two-name deletion, a compatible independently supplied marked smaller source and its named restoration, or prove an exact ordinary bypass. Guarded quota allocation is exact for supplied skeleton and cuts. General availability of appropriate source marks, p projection, actual deletion and quota supply remains open. A4 stays OPEN as alternate and MT-15 separate. [Current closure decision](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/DECISION.md) · [Remaining mechanism duties](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/SYNTHESIS.md)
+
+## A7 independent geometry and physical quota repair after D395
+
+Independently select some actual compatible one/two-name deletion and graceful smaller source for every original in fixed D358 R₀ under smaller-lobster gracefulness, or prove an exact ordinary bypass. The D395 consumer needs compatible transported geometry and complete signed host balance for its actual resources. No fixed order, displacement radius, arbitrary-source robustness or one-leaf restriction is intrinsic. [Closure worksheet](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/DECISION.md) · [Independent selector](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SELECTOR.md)

@@ -1,0 +1,3 @@
+# D395 live E02 intake
+
+Local/tracking and live canonical main were checked at `0b918abf49db25e77c23fe1d456e21ea773011de` with direct parent `a15acac92421be3f6ec415216badbe90f5346e61`, a clean sole checkout, exact baseline tag and peel, unchanged checker and operative protected sources. All four live E02 texts and the applicable opened governing and primary sources were reconciled. All 55 prior Git blobs and byte lengths matched at live intake, with no raw archive traversal or fresh full SHA-256 replay. Separate D394 acceptance and navigation were live-verified at `a18a354281f0d1d7d9b02b71bbdf43ee2d8f45c2` before Development. No prior numerical outcome is promoted. [Sources](INTAKE_SOURCES.json) · [Readback](D394_READBACK.json) · [Decision](DECISION.md)
