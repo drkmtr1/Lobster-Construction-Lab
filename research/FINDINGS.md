@@ -9580,7 +9580,7 @@ Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/val
 
 ## D403 retained signed comparison and host-owned rank runs
 
-All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-map signed rescue among eligible reported pure nonfindings. All recorded passes use a same-parent rank run for the donor and its sibling representative. The exact run theorem makes signed success equivalent to adjacent pure readiness on that identical source within this subdomain. A separately reviewed double-star formula proves same-map rescue on a family with a different graceful predecessor. All new symbolic findings await Director C01/S04. [Synthesis](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md) · [Independent audit](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/AUDIT.md)
+All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-map signed rescue among eligible reported pure nonfindings. All recorded passes use a same-parent rank run for the donor and its sibling representative. The exact run theorem makes signed success equivalent to adjacent pure readiness on that identical source within this subdomain. A separately reviewed double-star formula proves same-map rescue on a family with a different graceful predecessor. The Director accepts the independently reviewed symbolic scope and finite Discovery custody. [Separate acceptance](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/D403_ACCEPTANCE.md). [Synthesis](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md) · [Independent audit](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/AUDIT.md)
 
 ```lcl-capability
 {
@@ -9590,7 +9590,7 @@ All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-
     "D403"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Host-owned rank runs and signed compatibility",
   "aliases": [
     "same-map pure reduction",
@@ -9614,7 +9614,8 @@ All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-
   ],
   "disposition": [
     "research/FINDINGS.md::## D403 retained signed comparison and host-owned rank runs",
-    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/MATH_REVIEW.md"
+    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/MATH_REVIEW.md",
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/D403_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D403_RETAINED_SIGNED_RESCUE/DECISION.md",

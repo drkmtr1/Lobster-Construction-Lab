@@ -2202,3 +2202,5 @@ The Director accepts the D402 structural pendant-slack restriction and exact ord
 ## D403 matched adverse scope and the rank-run restriction
 
 Two literal common-row obstructions exclude every eligible signed triple on the five D401 contexts with reported pure nonfindings. The unrelated reviewed double-star family nevertheless has exact signed same-map rescue outside the rank-run condition. Within the same-parent host-owned run condition, every signed pass supplies pure adjacent readiness on the identical source. Other input maps, logs and ordinary gracefulness remain outside the restricted failure. [Exact mechanisms](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md) · [Audit](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/AUDIT.md)
+
+D403 rank-run redundancy and the two exact named row obstructions are Director-accepted at their stated scopes. [D403 separate acceptance](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/D403_ACCEPTANCE.md)
