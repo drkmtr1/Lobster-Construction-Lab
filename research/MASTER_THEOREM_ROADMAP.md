@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D402. [Closeout](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/CLOSEOUT.md)
+- **Latest completed:** D403. [Closeout](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/CLOSEOUT.md)
 - **Latest Director acceptance:** D402 at `f76957149e1e1ebe1c416117f3aca6b03badc479`. [Acceptance](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/D402_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D403 completed its retained-source comparison. No observed signed pass added compatibility beyond pure lifting on the frozen operands. The host-owned rank-run theorem explains the recorded passes, and a double-star construction demonstrates a same-map rescue through a different graceful predecessor. These scoped results leave fixed-residual independent selection open. [Synthesis](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md) · [Reviewed closeout](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/CLOSEOUT.md)
 
 D402 connects D281 columns to retained deletion defects and proves exact signed width reconstruction. The shared-representative route collapses to ordinary factorable restoration. With distinct representatives the three literal predecessor tests and guarded source fiber narrow the missing independent supply theorem. MT-03/04/07 and A7 remain open on the fixed residual. [Reviewed proofs](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/PROOFS.md) · [Closure worksheet](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/DECISION.md)
 

@@ -9577,3 +9577,49 @@ Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/val
   "supersedes": []
 }
 ```
+
+## D403 retained signed comparison and host-owned rank runs
+
+All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-map signed rescue among eligible reported pure nonfindings. All recorded passes use a same-parent rank run for the donor and its sibling representative. The exact run theorem makes signed success equivalent to adjacent pure readiness on that identical source within this subdomain. A separately reviewed double-star formula proves same-map rescue on a family with a different graceful predecessor. All new symbolic findings await Director C01/S04. [Synthesis](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md) · [Independent audit](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/AUDIT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D403-SIGNED-RANK-RUN",
+  "investigations": [
+    "D403"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Host-owned rank runs and signed compatibility",
+  "aliases": [
+    "same-map pure reduction",
+    "signed rescue through a new predecessor"
+  ],
+  "mechanism": "Equality of donor and recipient columns on a contiguous interval owned by the same actual pendant host.",
+  "input": "Independently graceful named source, actual unit restoration log and a donor/representative pair in one host-owned rank run.",
+  "topology": "Actual sibling run at any retained host, with a distinct actual representative at the restoration host.",
+  "domain": "Exact same-map equivalence within the run hypothesis. The symbolic double-star rescue is an independent example outside that hypothesis.",
+  "ports": "Preserve donor parent, retained sibling representative and the actual incoming host.",
+  "resources": "Strict rank intervals, actual pendant weights and both complete graceful alphabets.",
+  "output": "Exact pure adjacent readiness criterion and reduction of the corresponding signed guard.",
+  "exclusion": "No universal compatible source selection, additional ordinary coverage, certified computational exhaustion or residual membership.",
+  "dependencies": [
+    "K-D402-SIGNED-RANK-RECONSTRUCTION",
+    "K-D355-ADAPTIVE-RANK-GAP-INDUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D403 retained signed comparison and host-owned rank runs",
+    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/DECISION.md",
+    "evidence/validation/D403_RETAINED_SIGNED_RESCUE/CLOSEOUT.md"
+  ],
+  "supersedes": []
+}
+```

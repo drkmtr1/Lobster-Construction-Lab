@@ -2461,3 +2461,7 @@ The Director accepts the completed D401 provisional Discovery and audited custod
 The Owner authorized one symbolic Development stage after D401's separate acceptance, with zero scientific allocation. The reviewed manuscript compares ordered signed blocks, pure adaptive insertion, downward augmentation, marked fibers and A4. Signed canonical predecessor reductions and representative eligibility narrow the joint supply duty, with universal compatibility still open. No new scientific disposition or successor follows. [Single worksheet](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/DECISION.md) · [Terminal closeout](../evidence/validation/D402_SIGNED_RANK_RECONSTRUCTION/CLOSEOUT.md)
 
 The Director accepts D402 at exact symbolic scope and RETAINS A7. C02 KEEP. D403 alone is authorized, conditional on executed admission. [D402 separate acceptance](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/D402_ACCEPTANCE.md)
+
+## D403 one retained-source comparison and STOP
+
+Initial I completed at its registered finite scope and all unused reserves closed. Preserve the provisional comparison, exact row obstructions and symbolic candidate mechanisms without any ordinary coverage expansion. The host-owned rank-run equivalence explains the observed guard passes. Independent universal reconstruction remains open, with no successor selected. [Single worksheet](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/DECISION.md) · [Closeout](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/CLOSEOUT.md)
