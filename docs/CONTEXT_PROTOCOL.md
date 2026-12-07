@@ -1,5 +1,7 @@
 # LCL context and authority protocol — revision 8
 
+For installed V5 engines, exact inputs and qualified scope, see the [capability reference](V5_CAPABILITIES.md).
+
 <a id="1-mandatory-compact-session-intake"></a>
 <a id="3-hybrid-reliability"></a>
 ## 1. Compact session intake

@@ -1,5 +1,7 @@
 # Research selection and closeout — one reusable decision record — revision 11
 
+For installed V5 engines, exact inputs and qualified scope, see the [capability selection matrix](V5_CAPABILITIES.md#selecting-an-instrument-for-a-research-question).
+
 Apply [baseline S02–S07/E02/C01](LCL_DIRECTOR_POLICY_BASELINE.md) and the [roadmap](../research/MASTER_THEOREM_ROADMAP.md). This worksheet is navigation and procedure, not authority or a second status ledger. STATE owns the current packet/campaign. Use one completed record in DECISIONS or existing packet materials; cite it in the complete S06 prompt and final handoff. Update actual effects rather than rewriting anticipated effects. Bounded Discovery can start from a material uncertainty without a mature conjecture. Apply the persistent objective prospectively after verified deployment and reconciliation of affected contracts.
 
 <a id="1-what-happens-when-an-investigation-finishes"></a>

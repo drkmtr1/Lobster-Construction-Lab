@@ -1,5 +1,7 @@
 # Lobster Evidence Collector V5 in LCL
 
+For installed V5 engines, exact inputs and qualified scope, see the [canonical V5 capability reference](V5_CAPABILITIES.md).
+
 Use the existing Windows x64 Powerhouse installation under `%USERPROFILE%\Projects\Lobster-Evidence-Collector-V5`. The LCL adapter uses the bundled Python and the installed engines, scheduler, archive exporter and verifier. The database remains under the separate `Lobster-Evidence-Data-v5` directory. Every adapter control directory lives under ignored LCL `runs/`. No historical collector import is provided.
 
 Use V5 when the authorized mathematical question fits its exact engine scope. For A7 it can independently generate smaller sources and compare actual deletions, cuts and matched fixed or freely re-paired allocations. For A4 it can compare exact quota-pool counts and unknown parity on partial counts. Structure experiments and repair receipts can isolate useful mechanisms. V5 5.0.0 does not implement D395's displacement shell or its arbitrary alternating repair. Specialized algorithms and symbolic finite-to-general proofs remain appropriate. [Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md) · [Execution](RESEARCH_EXECUTION.md) · [Selection](RESEARCH_SELECTION.md) · [Qualification](../evidence/validation/LCL_V5_INTEGRATION/QUALIFICATION.md)

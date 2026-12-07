@@ -1,5 +1,7 @@
 # Experiments, verification, and recovery
 
+For installed V5 engines, exact inputs and qualified scope, see the [V5 capability reference](V5_CAPABILITIES.md).
+
 **Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under the [Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](RESEARCH_EXECUTION.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This transition adds administrative helpers; it does not change the existing scientific CLI capabilities or confer scientific qualification.
 
 ## Administrative workflow
