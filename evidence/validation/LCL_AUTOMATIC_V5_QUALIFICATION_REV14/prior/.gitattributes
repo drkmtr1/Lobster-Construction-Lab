@@ -1,0 +1,1224 @@
+# Run evidence is byte-addressed in its manifest; preserve it across platforms.
+evidence/runs/** -text
+examples/nonadjacent_seed_p5_001_pins.json -text
+# The direct K1 audit binds the proof's raw bytes.
+research/B4_THIRD_ZERO_HOST_K1_DIRECT.md -text
+# The Q1T2 audit binds both proof files by raw bytes.
+research/ALPHA_UPPER_BLOCK_GENERAL_HOST.md -text
+research/B4_UNPADDED_Q1T2.md -text
+
+# Preserve the rooted-core proof bytes used by the validation identity.
+research/B4_Q1T2_K1_ROOTED_CORE.md -text
+
+# Preserve the 1R22 proof bytes used by the validation identity.
+research/B4_UNPADDED_1R22_SUPPLIER.md -text
+
+# Preserve the 1R22 K=1 proof bytes used by the validation identity.
+research/B4_1R22_K1_ROOTED_CORE.md -text
+
+# Preserve the 12T2 supplier proof bytes used by the validation identity.
+research/B4_12T2_ZERO_HOST_SUPPLIER.md -text
+
+# Preserve the ordinary insertion and 12T2 K=1 proof bytes.
+research/ORDINARY_CUT_LEAF_INSERTION.md -text
+research/B4_12T2_K1_ROOTED_CORE.md -text
+
+# Preserve the 1R32 supplier proof bytes used in the evidence identity.
+research/B4_1R32_MINIMUM_HIGH_SUPPLIER.md -text
+
+# Preserve the 1R32 K=1 proof bytes used in the evidence identity.
+research/B4_1R32_K1_ROOTED_CORE.md -text
+
+# Preserve both 1RT2 proof files by their raw evidence identity.
+research/ALPHA_MINIMUM_HIGH_ZERO_HOST_COMPATIBILITY.md -text
+research/B4_1RT2_TWO_HOST_COMPATIBILITY.md -text
+
+# Preserve the 1RT2 K=1 proof by its raw evidence identity.
+research/B4_1RT2_K1_DIRECT_SINGLETON.md -text
+
+# Preserve the 1342 obstruction proof by its raw evidence identity.
+research/B4_1342_FIXED_LEDGER_UPPER_BLOCK_OBSTRUCTION.md -text
+
+# Preserve the all-ledger obstruction proof by its raw identity.
+research/B4_1342_ALL_LEDGER_PINNED_OBSTRUCTION.md -text
+
+# Preserve the reviewed relaxed-host prefilter proof bytes.
+research/B4_1342_RELAXED_HOST_SEED.md -text
+research/B4_1342_RELAXED_HOST_SEED_RESULT.md -text
+
+# Preserve the reviewed 1342 adjacent-exit proof by raw identity.
+research/B4_1342_U9_STRUCTURAL_OBSTRUCTION.md -text
+
+# Preserve the adjacent-exit label-one proof by raw audit identity.
+research/B4_1342_U9_A1_ANALYTIC_CLOSEOUT.md -text
+
+# Preserve the joint core pilot proof by raw evidence identity.
+research/B4_JOINT_MAX_ROOTED_CORE_PILOT.md -text
+
+# Preserve the joint direct-ledger proof by raw validation identity.
+research/B4_JOINT_22_DIRECT_LEDGER.md -text
+
+# Preserve the joint cut proof by raw validation identity.
+research/B4_JOINT_22_CUT_COMPAT.md -text
+
+# Preserve the audited C(2,3) proof by raw identity.
+research/B4_JOINT_23_MAX_ROOTED_CORE.md -text
+
+# Preserve the second-center proof by raw validation identity.
+research/B4_JOINT_SECOND_CENTER_CUT_READY_22.md -text
+
+# Preserve the nested-cut proof by raw validation identity.
+research/B4_JOINT_NESTED_CUT_TWO_HOST.md -text
+
+# Preserve the K=2 transport proof by raw evidence identity.
+research/B4_K2_D062_TWO_EDGE_TRANSPORT.md -text
+
+# Preserve the two-gap proof by raw evidence identity.
+research/B4_K2_D062_TWO_GAP_ORDER_PRESERVING.md -text
+
+# Preserve the adjacent rank proof by raw evidence identity.
+research/B4_K2_D062_S4_ADJACENT_RANK.md -text
+
+# Preserve the finite alpha-prefix proof by raw evidence identity.
+research/B4_K2_ALPHA_PREFIX_S4_9.md -text
+
+# Preserve the fixed-profile all-K proof by raw evidence identity.
+research/B4_2222_NONADJACENT_ALL_K.md -text
+
+# Preserve the third-center all-t/K proof by raw evidence identity.
+research/B4_22T2_ZERO_HOST_ALL_TK.md -text
+
+# Preserve the first-host obstruction proof by raw evidence identity.
+research/B4_D068_FIRST_HOST_UPPER_BLOCK.md -text
+
+# Preserve the alternative alpha proof by raw evidence identity.
+research/B4_D069_ALT_ALPHA_FIRST_HOST.md -text
+
+# Preserve the second-host obstruction proof by raw evidence identity.
+research/B4_D070_SECOND_HOST_LOWER_BLOCK.md -text
+
+# Preserve the pinned dual-block proof by raw evidence identity.
+research/B4_D071_PINNED_DUAL_BLOCK_OBSTRUCTION.md -text
+
+# Preserve the unpinned first-host dual-block proof by raw evidence identity.
+research/B4_D072_UNPIN_FIRST_HOST_DUAL_BLOCK.md -text
+
+# Preserve the exit-eight dual-block proof by raw evidence identity.
+research/B4_D073_U8_DUAL_BLOCK_STRUCTURAL.md -text
+
+# Preserve the exit-ten proof by raw evidence identity.
+research/B4_D074_U10_DUAL_BLOCK_FEASIBILITY.md -text
+
+# Preserve the direct 2322 alpha-prefix proof by raw evidence identity.
+research/B4_D075_DIRECT_2322_ALPHA_S4_10.md -text
+
+# Retain attached source bytes, including original Markdown whitespace.
+docs/strategy/LCL_Branched_Spine_Research_Roadmap_2026-11-22.md -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+tasks/LCL_Codex_R241_Arbitrary_Branched_Spine_2026-11-22.md -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+
+research/R241_PAIRED_BRANCHED_SPINE.md -text
+
+# Preserve the raw D079 task packet and proof identities.
+tasks/LCL_Codex_D079_TwoCenter_R241_Port_Falsifier_2026-11-22.md -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+research/R241_TWO_CENTER_PORT_FALSIFIER.md -text
+
+# Retain D080 task and proof as raw evidence sources.
+tasks/LCL_Codex_D080_Zero_To_One_R241_Bridge_2026-11-22.md -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+research/R241_ZERO_TO_ONE_BRIDGE.md -text
+
+# Preserve the raw D081 task and proof evidence.
+tasks/LCL_Codex_D081_Unequal_TwoCenter_R241_Return_2026-11-22.md -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+research/R241_UNEQUAL_TWO_CENTER_RETURN.md -text
+
+# Keep the published D082 specification and proof byte-addressable.
+tasks/LCL_Codex_D082_222_Strict_Return_2026-11-22.md -text
+research/R241_222_STRICT_RETURN.md -text
+
+# Bind D083 task and structural proof to their raw bytes.
+tasks/LCL_Codex_D083_223_Strict_Return_2026-11-22.md -text
+research/R241_223_STRICT_RETURN.md -text
+
+# Retain the D084 proof as a raw evidence source.
+research/R241_222_OFFSET_MENU.md -text
+
+# Retain the D085 proof as a raw evidence source.
+research/R241_232_TWO_PORT.md -text
+
+# Retain the D086 proof as a raw evidence source.
+research/R241_242_PORT_34.md -text
+
+# Retain the D087 proof as a raw evidence source.
+research/R241_2B2_SYMBOLIC_PORT34.md -text
+
+# Retain the D088 proof as a raw evidence source.
+research/R241_3B2_PORT44_SYMBOLIC.md -text
+
+# Retain the D089 proof as a raw evidence source.
+research/R241_3B3_PORT45_SYMBOLIC.md -text
+
+# Retain the D090 proof as a raw evidence source.
+research/R241_2B2_3B3_JOINT.md -text
+
+# Retain the D091 proof as a raw evidence source.
+research/R241_42_PORT53_RETURN.md -text
+
+# Retain the D092 proof as a raw evidence source.
+research/R241_43_PORT53_RETURN.md -text
+
+# Retain the D093 proof as a raw evidence source.
+research/R241_D090_REVERSE_BANDSWAP.md -text
+
+# Retain the D094 proof as a raw evidence source.
+research/R241_D090_D093_JOINT.md -text
+
+# Retain the D094 binary self-composition proof as a raw evidence source.
+research/R241_D094_BINARY_SELF_COMPOSITION.md -text
+
+# Retain the D096 zero-host specialization by raw evidence identity.
+research/R241_2AR_ZERO_HOST.md -text
+research/ALPHA_ZERO_HOST_LEAF_EXTENSION.md -text
+
+# Retain the D097 three-quota proof by raw evidence identity.
+research/R241_QAR_ALPHA_SUPPLIER.md -text
+
+# Retain the D098 named role transport proof by raw evidence identity.
+research/R241_NAMED_CENTER_ROLE_TRANSPORT.md -text
+
+# Retain the D099 lower-block obstruction proof by raw evidence identity.
+research/R241_43_2_LOWER_BLOCK.md -text
+
+# Retain the D100 signed-degree obstruction proof by raw evidence identity.
+research/R241_43_2_FIXED_EXIT3.md -text
+
+# Retain the D101 maximum-host proof by raw evidence identity.
+research/R241_42_2_MAXIMUM_HOST.md -text
+
+# Retain the D102 right-zero-host proof by raw evidence identity.
+research/R241_43_2_RIGHT_ZERO_HOST.md -text
+
+# Retain the D103 zero-entrance proof by raw evidence identity.
+research/R241_43_2_ZERO_ENTRANCE.md -text
+
+# Retain the D104 alpha obstruction proof by raw evidence identity.
+research/R241_43_2_LEFT_TERMINAL_ZERO.md -text
+
+# Retain the D105 ordinary graceful proof by raw evidence identity.
+research/ORDINARY_43_2_EXTREME_SPINE.md -text
+
+# Retain the D106 ordinary graceful transition proof by raw evidence identity.
+research/ORDINARY_43_3_EXTREME_SPINE.md -text
+
+# Retain the D107 symbolic ordinary growth proof by raw evidence identity.
+research/ORDINARY_43R_EXTREME_SPINE.md -text
+
+# Retain the D108 structural signed-seed proof by raw evidence identity.
+research/ORDINARY_53_2_SIGNED_SEED.md -text
+
+# Retain the D109 location-free signed proof by raw evidence identity.
+research/ORDINARY_53_2_FREE_REVERSAL.md -text
+
+# Retain the D110 magnitude-two proof by raw evidence identity.
+research/ORDINARY_53_2_MAGNITUDE_TWO.md -text
+
+# Retain the D111 ordinary seed proof by raw evidence identity.
+research/ORDINARY_53_2_DIRECT_SEED.md -text
+
+# Retain the D112 conditional growth proof by raw evidence identity.
+research/ORDINARY_EXTREME_SPINE_GROWTH.md -text
+
+# Retain the D113 odd-quota proof by raw evidence identity.
+research/ORDINARY_Q3_2_ODD_COMPLEMENTARY_SUPPLIER.md -text
+
+# Retain the D114 even-quota proof by raw evidence identity.
+research/ORDINARY_Q3_2_EVEN_COMPLEMENTARY_SUPPLIER.md -text
+
+# Retain the D115 two-quota proof by raw evidence identity.
+research/ORDINARY_QA_2_ODD_ODD_COMPLEMENTARY_SUPPLIER.md -text
+
+# Retain the D116 parity-dependent proof by raw evidence identity.
+research/ORDINARY_QA_2_PARITY_COMPLEMENTARY_SUPPLIER.md -text
+
+# Retain the D117 all-parity supplier proof by raw evidence identity.
+research/ORDINARY_QAR_ALL_PARITY_SUPPLIER.md -text
+
+# D118 frozen evidence and proof.
+research/ORDINARY_QA2_2_DISJOINT_R226_SUPPLIER.md -text
+
+# D119 frozen evidence and proof.
+research/ORDINARY_QAC_2_EVEN_C_DISJOINT_R226_SUPPLIER.md -text
+
+# D120 frozen evidence and proof.
+research/ORDINARY_QAC_2_ODD_C_DISJOINT_R226_SUPPLIER.md -text
+
+# D121 frozen evidence and proof.
+research/ORDINARY_QAC_2_TWO_ODD_ONE_EVEN_ROLE_TRANSPORT.md -text
+
+# D122 frozen evidence and proof.
+research/ORDINARY_QAC_2_TWO_EVEN_FIXED_CORE_CLASSIFICATION.md -text
+
+# D123 frozen evidence and proof.
+research/ORDINARY_U3U_2_MODIFIED_SHARED_MIDDLE_CORE.md -text
+
+# D124 frozen evidence and proof.
+research/ORDINARY_Q3C_2_UNEQUAL_MODIFIED_SHARED_MIDDLE_CORE.md -text
+
+# D125 frozen evidence and proof.
+research/ORDINARY_QACR_CONSOLIDATED_SEED_D112_GROWTH.md -text
+
+# D126 frozen evidence and proof.
+research/ORDINARY_634_2_MODIFIED_SHARED_MIDDLE_CORE.md -text
+
+# D127 frozen evidence and proof.
+research/ORDINARY_QAC_2_TWO_EVEN_OUTER_ODD_ROLE_TRANSPORT.md -text
+
+# D128 frozen evidence and proof.
+research/ORDINARY_4A4_2_MODIFIED_SHARED_MIDDLE_CORE.md -text
+
+# D129 frozen evidence and proof.
+research/ORDINARY_QAC_2_UNIFIED_MODIFIED_SHARED_MIDDLE_CORE.md -text
+
+# D130 frozen evidence and proof.
+research/ORDINARY_2AC_2_MODIFIED_CORE_CLASSIFICATION.md -text
+
+# D131 frozen evidence and proof.
+research/ORDINARY_SPINE_DEFICIT_TRANSITION.md -text
+
+# D132 frozen evidence and proof.
+research/ORDINARY_SPINE_TWO_CENTER_AFFINE_TRANSITION.md -text
+
+# D133 frozen evidence and proof.
+research/ORDINARY_SPINE_ARBITRARY_CENTER_AFFINE_OBSTRUCTION.md -text
+
+# D134 frozen evidence and proof.
+research/ORDINARY_SPINE_PIECEWISE_CUT_SPECTRUM_TRANSITION.md -text
+
+# D135 frozen evidence and proof.
+research/ORDINARY_SPINE_GENERAL_DISPLACEMENT_CYCLE_ALLOCATION.md -text
+
+# D136 frozen evidence and proof.
+research/ORDINARY_SPINE_INTERLEAVED_ROTATION_PACKET_ALLOCATION.md -text
+
+# D137 frozen evidence and proof.
+research/ORDINARY_SPINE_MIXED_MULTIPLICITY_CUT_STATE_BRIDGE.md -text
+
+# D138 frozen evidence and proof.
+research/ORDINARY_SPINE_CANONICAL_PLACEMENT_RIGIDITY.md -text
+
+# D139 frozen evidence and proof.
+research/ORDINARY_SPINE_TWO_CUT_BOUNDARY_LEAF_BRIDGE.md -text
+
+# D140 frozen evidence and proof.
+research/ORDINARY_SPINE_TWO_CUT_EXACT_QUOTA_CLASSIFICATION.md -text
+
+# D141 frozen evidence and proof.
+research/ORDINARY_SPINE_BOUNDARY_BLOCK_SPECTRAL_OBSTRUCTION.md -text
+
+# D142 frozen evidence and proof.
+research/ORDINARY_SPINE_VARIABLE_EXTERIOR_BRIDGE.md -text
+
+# D143 frozen proof, handoff and evidence. Preserve the accepted pilot proof bytes.
+research/ORDINARY_SPINE_PILOT_AFFINE_TWO_SECTION_REDUCTION.md -text
+research/ORDINARY_SPINE_TWO_SECTION_CUT_STATE.md -text
+handoffs/CODEX-20261124-ordinary-spine-two-section-cut-state.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_SECTION_CUT_STATE_001/** -text
+
+# D144 frozen proof, handoff and evidence.
+research/ORDINARY_SPINE_TWO_SECTION_GAP_ALLOCATION.md -text
+handoffs/CODEX-20261124-ordinary-spine-two-section-gap-allocation.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_SECTION_GAP_ALLOCATION_001/** -text
+
+# D145 frozen proof, handoff and evidence.
+research/ORDINARY_SPINE_TWO_SECTION_EXACT_GAP_CRITERION.md -text
+handoffs/CODEX-20261124-ordinary-spine-two-section-exact-gap-criterion.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_SECTION_EXACT_GAP_CRITERION_001/** -text
+
+# D146 frozen proof, handoff and evidence.
+research/ORDINARY_SPINE_TWO_SECTION_GENERAL_GAP_CRITERION.md -text
+handoffs/CODEX-20261124-ordinary-spine-two-section-general-gap-criterion.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_SECTION_GENERAL_GAP_CRITERION_001/** -text
+
+# D147 frozen proof, handoff and evidence.
+research/ORDINARY_SPINE_EXTERIOR_SUPPLY_REASSESSMENT.md -text
+handoffs/CODEX-20261124-ordinary-spine-exterior-supply-reassessment.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXTERIOR_SUPPLY_REASSESSMENT_001/** -text
+
+# D148 frozen matched exterior preparation, sources and handoff.
+research/matched_exterior_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_MATCHED_EXTERIOR_TWO_CENTER_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_MATCHED_EXTERIOR_TWO_CENTER_001/*.log -text whitespace=cr-at-eol
+handoffs/CODEX-20261124-matched-exterior-preparation.md -text
+
+# D148 official execution evidence and closeout handoff.
+evidence/runs/d148-matched-exterior-001/** -text
+handoffs/CODEX-20261124-matched-exterior-execution-closeout.md -text
+
+# D149 frozen symbolic proof, evidence and handoff.
+research/ORDINARY_SPINE_TWO_CENTER_EVEN_QUOTA_SUPPLIER.md -text
+handoffs/CODEX-20261124-ordinary-spine-two-center-even-quota-supplier.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_CENTER_EVEN_QUOTA_SUPPLIER_001/** -text
+
+# D150 frozen symbolic proof, evidence and handoff.
+research/ORDINARY_SPINE_TWO_TO_ONE_TERMINAL_SUPPLIER.md -text
+handoffs/CODEX-20261124-ordinary-spine-two-to-one-terminal-supplier.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_TO_ONE_TERMINAL_SUPPLIER_001/** -text
+
+# D151 frozen symbolic qualification proof, evidence and handoff.
+research/ORDINARY_SPINE_ONE_DIRECT_LEAF_EXTERIOR_OBSTRUCTION.md -text
+handoffs/CODEX-20261124-ordinary-spine-one-direct-leaf-exterior-obstruction.md -text
+evidence/validation/LCL_ORDINARY_SPINE_ONE_DIRECT_LEAF_EXTERIOR_STUDY_001/** -text
+
+# D152 frozen symbolic qualification proof, evidence and handoff.
+research/ORDINARY_SPINE_TWO_DIRECT_LEAF_BOUNDARY.md -text
+handoffs/CODEX-20261125-ordinary-spine-two-direct-leaf-boundary.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_DIRECT_LEAF_BOUNDARY_001/** -text
+
+# D153 frozen symbolic qualification proof, evidence and handoff.
+research/ORDINARY_SPINE_TWO_SECTION_TOPOLOGICAL_PARITY.md -text
+handoffs/CODEX-20261125-ordinary-spine-two-section-topological-parity.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_FIRST_CENTER_ONE_DIRECT_LEAF_001/** -text
+
+# D154 frozen parity-compatible preparation and output bindings.
+research/parity_exterior_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_PARITY_COMPATIBLE_TWO_FIRST_CENTER_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_PARITY_COMPATIBLE_TWO_FIRST_CENTER_001/*.log -text whitespace=cr-at-eol
+research/ORDINARY_SPINE_PARITY_COMPATIBLE_EXTERIOR_QUALIFICATION.md -text
+handoffs/CODEX-20261125-ordinary-spine-parity-compatible-exterior-preparation.md -text
+
+# D154 official execution closeout handoff.
+handoffs/CODEX-20261125-parity-compatible-exterior-execution-closeout.md -text
+
+# D155 frozen symbolic classification, evidence and handoff.
+research/ORDINARY_SPINE_TWO_FIRST_CENTER_PARAMETERIZED_CLASSIFICATION.md -text
+evidence/validation/LCL_ORDINARY_SPINE_TWO_FIRST_CENTER_PARAMETERIZED_CLASSIFICATION_001/** -text
+handoffs/CODEX-20261125-two-first-center-parameterized-classification.md -text
+
+# D156 frozen symbolic classification, evidence and handoff.
+research/ORDINARY_SPINE_ODD_FIRST_CENTER_PARAMETERIZED_CLASSIFICATION.md -text
+evidence/validation/LCL_ORDINARY_SPINE_ODD_FIRST_CENTER_PARAMETERIZED_CLASSIFICATION_001/** -text
+handoffs/CODEX-20261125-odd-first-center-parameterized-classification.md -text
+
+# D157 frozen symbolic cycle, evidence and handoff.
+research/ORDINARY_SPINE_ALTERNATING_EXCEPTIONAL_SPECTRUM.md -text
+evidence/validation/LCL_ORDINARY_SPINE_ALTERNATING_EXCEPTIONAL_SPECTRUM_001/** -text
+handoffs/CODEX-20261125-alternating-exceptional-cut-spectrum.md -text
+
+# D158 frozen symbolic bridge, evidence and handoff.
+research/ORDINARY_SPINE_EXCEPTIONAL_PHASE_PRESERVING_BRIDGE.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_PHASE_PRESERVING_BRIDGE_001/** -text
+handoffs/CODEX-20261125-exceptional-phase-preserving-bridge.md -text
+
+# D159 frozen symbolic proof, evidence and handoff.
+research/ORDINARY_SPINE_EXCEPTIONAL_BOUNDARY_STATE_ALLOCATION.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_BOUNDARY_STATE_ALLOCATION_001/** -text
+handoffs/CODEX-20261125-exceptional-boundary-state-allocation.md -text
+
+# D160 frozen symbolic proof, evidence and handoff.
+research/ORDINARY_SPINE_EXCEPTIONAL_FIVE_HOST_EXTERIOR_SUPPLY.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_FIVE_HOST_EXTERIOR_SUPPLY_001/** -text
+handoffs/CODEX-20261125-exceptional-five-host-exterior-supply.md -text
+
+# D161 frozen source, named input, evidence and handoff.
+research/exceptional_quota_four_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_FIVE_HOST_QUOTA_FOUR_MATCHED_001_PREP/** -text
+handoffs/CODEX-20261125-exceptional-first-quota-four-diagnostic-preparation.md -text
+
+# D161 completed official execution closeout receipts and archive.
+evidence/runs/d161-exceptional-quota-four-001/** -text
+handoffs/CODEX-20261125-exceptional-first-quota-four-diagnostic-closeout.md -text
+
+# D162 frozen symbolic proof, evidence and handoff.
+research/ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_QUOTA_CLASSIFICATION.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_ODD_FIRST_QUOTA_CLASSIFICATION_001/** -text
+handoffs/CODEX-20261125-exceptional-odd-first-quota-classification.md -text
+
+# D163 frozen symbolic proof, evidence and handoff.
+research/ORDINARY_SPINE_EXCEPTIONAL_EVEN_SECOND_QUOTA_EXTENSION.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_EVEN_SECOND_QUOTA_EXTENSION_001/** -text
+handoffs/CODEX-20261125-exceptional-even-second-quota-extension.md -text
+
+research/exceptional_four_first_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_MATCHED_001_PREP/** -text
+handoffs/CODEX-20261125-exceptional-four-first-center-diagnostic-preparation.md -text
+
+evidence/runs/d164-exceptional-four-first-001/** -text
+handoffs/CODEX-20261125-d164-four-first-center-diagnostic-closeout.md -text
+
+research/ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_PARITY_CHAIN.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_PARITY_CHAIN_001/** -text
+handoffs/CODEX-20261125-exceptional-four-first-center-parity-chain.md -text
+
+research/ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_EIGHT_DEFECT.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_FOUR_FIRST_CENTER_EIGHT_DEFECT_001/** -text
+handoffs/CODEX-20261125-exceptional-four-first-center-eight-defect.md -text
+
+research/ORDINARY_SPINE_EXCEPTIONAL_RESERVATION_SEMILINEAR.md -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_RESERVATION_SEMILINEAR_001/** -text
+handoffs/CODEX-20261125-exceptional-reservation-semilinear.md -text
+
+# Preserve D172 prepared source and evidence bytes.
+research/exceptional_alternate_exterior_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_ALTERNATE_EXTERIOR_MATCHED_001_PREP/** -text
+handoffs/CODEX-20261125-exceptional-alternate-exterior-preparation.md -text
+
+# Preserve D174 prepared sources and full named original records.
+research/exceptional_five_first_direct_001/** -text
+evidence/validation/LCL_ORDINARY_SPINE_EXCEPTIONAL_FIVE_FIRST_DIRECT_PLACEMENT_MATCHED_001_PREP/** -text
+handoffs/CODEX-20261125-exceptional-five-first-direct-placement-preparation.md -text
+
+# D235 frozen proof, static preparation, hand controls and handoff.
+research/FINITE_GROWTH_MARKED_HETEROGENEOUS_PAIR_COVERAGE.md -text
+research/d235_growth_marked_pair_kernel/** -text
+evidence/validation/D235_FINITE_GROWTH_MARKED_PAIR_COVERAGE/** -text
+handoffs/CODEX-20261128-d235-growth-marked-coverage.md -text
+
+# Preserve D235 one-shot operational and mathematical closeout artifacts by bytes.
+research/d235_operations/** -text
+evidence/validation/D235_OPERATIONAL_QUALIFICATION_001/** -text
+research/D235_D233_UNIT_PARTNER_MATHEMATICAL_CLOSURE.md -text
+handoffs/CODEX-20261128-d235-qualification-and-residual.md -text
+
+# D235 V2 recovery and evidence identities retain raw bytes.
+research/d235_operations_v2/** -text
+research/d235_growth_marked_pair_kernel_v2/** -text
+evidence/validation/D235_V2_OPERATIONAL_QUALIFICATION_001/** -text
+handoffs/CODEX-20261128-d235-v2-execution.md -text
+
+# Preserve D236 proof, deterministic control and handoff bytes.
+research/ARBITRARY_ODD_PHYSICAL_REDUCTION_AND_COMPATIBLE_KERNEL.md -text
+evidence/validation/D236_ARBITRARY_ODD_PHYSICAL_KERNEL/** -text
+handoffs/CODEX-20261128-d236-arbitrary-odd-physical-kernel.md -text
+
+# Preserve new D236 supplemental and D237 artifact byte identities.
+research/PAIRED_MATCHING_ODD_INVENTORY_CLOSURE.md -text
+evidence/validation/D237_PAIRED_MATCHING_ODD_INVENTORY/** -text
+evidence/validation/D236_P3_FLANK_GROWTH_SUPPLEMENT/** -text
+handoffs/CODEX-20261128-d237-paired-matching-closure.md -text
+
+# Preserve D238 static preparation and source identities byte-for-byte.
+research/d238_paired_closure/** -text
+evidence/validation/D238_EXACT_PAIRED_CLOSURE/** -text
+handoffs/CODEX-20261128-d238-paired-closure-preparation.md -text
+
+# Preserve D238 operational preparation and qualification identities byte-for-byte.
+research/d238_operations/** -text
+evidence/validation/D238_OPERATIONAL_QUALIFICATION_001/** -text
+handoffs/CODEX-20261128-d238-operational-qualification.md -text
+
+# Preserve D238 scientific execution handoff bytes.
+handoffs/CODEX-20261128-d238-scientific-execution.md -text
+
+# Preserve D239 mathematical and policy closeout artifact bytes.
+evidence/validation/D239_STRUCTURAL_SUPPLY_AND_RELIABILITY/** -text
+research/D239_BOTH_FLANK_FIVE_STRUCTURAL_SUPPLY.md -text
+handoffs/CODEX-20261128-d239-structural-supply-and-reliability.md -text
+docs/RESEARCH_RELIABILITY.md -text
+research/RECURRING_DEFECTS.md -text
+
+# Preserve D240 symbolic evidence and handoff bytes.
+evidence/validation/D240_UNIT_STEP_AFFINE_OBSTRUCTION/** -text
+research/D240_UNIT_STEP_AFFINE_OBSTRUCTION.md -text
+handoffs/CODEX-20261128-d240-unit-step-affine-obstruction.md -text
+
+evidence/validation/D241_MOVABLE_EXTERIOR_MARKS/** -text
+research/D241_MOVABLE_EXTERIOR_MARKS.md -text
+handoffs/CODEX-20261128-d241-movable-exterior-marks.md -text
+
+evidence/validation/D242_BINARY_INTERIOR_KERNEL_SUPPLY/** -text
+research/D242_BINARY_INTERIOR_KERNEL_SUPPLY.md -text
+handoffs/CODEX-20261128-d242-binary-interior-kernel-supply.md -text
+
+research/d242_binary_interior_kernel/** -text
+
+evidence/validation/D243_EXTERIOR_NEUTRAL_AUGMENTATION/** -text
+research/D243_EXTERIOR_NEUTRAL_AUGMENTATION.md -text
+handoffs/CODEX-20261128-d243-exterior-neutral-augmentation.md -text
+
+evidence/validation/D244_ARBITRARY_ODD_TERMINAL_CAP/** -text
+research/D244_ARBITRARY_ODD_TERMINAL_CAP.md -text
+handoffs/CODEX-20261129-d244-arbitrary-odd-terminal-cap.md -text
+
+research/d244_terminal_cap/** -text
+
+# Preserve D245 deterministic evidence and handoff identities.
+evidence/validation/D245_ADAPTIVE_ODD_CORE/** -text
+research/D245_ADAPTIVE_ARBITRARY_ODD_CORE.md -text
+handoffs/CODEX-20261129-d245-adaptive-arbitrary-odd-core.md -text
+
+# D246 exact evidence bytes.
+evidence/validation/D246_FREE_PAIR_AND_COMPULSORY_SINGLE/** -text
+
+research/D246_FREE_PAIR_AND_COMPULSORY_SINGLE.md -text
+handoffs/CODEX-20261129-d246-free-pair-and-compulsory-single.md -text
+
+# Preserve D247 evidence byte identities.
+evidence/validation/D247_SHARED_HIGH_RESERVOIR/** -text
+
+research/D247_SHARED_HIGH_RESERVOIR.md -text
+handoffs/CODEX-20261129-d247-shared-high-reservoir.md -text
+
+# Preserve D248 evidence byte identities.
+evidence/validation/D248_BALANCED_RESERVOIR/** -text
+
+research/D248_COMPLETE_UNIT_FREE_CORE.md -text
+handoffs/CODEX-20261129-d248-complete-unit-free-core.md -text
+
+# Preserve D249 evidence byte identities.
+evidence/validation/D249_ANCHOR_RELOCATION/** -text
+research/D249_INDEPENDENT_ANCHOR_RELOCATION.md -text
+research/D249_ONE_TRIPLE_SUPPLY.md -text
+handoffs/CODEX-20261129-d249-independent-anchor-relocation.md -text
+
+# Preserve D250 artifact bytes.
+evidence/validation/D250_PAIR_PATTERN/** -text
+research/D250_INDEPENDENT_PAIR_PATTERN_SUPPLY.md -text
+handoffs/CODEX-20261129-d250-independent-pair-pattern.md -text
+
+# Preserve context maintenance evidence bytes.
+evidence/validation/LCL_CONTEXT_OPT_001/** -text
+
+# Preserve LCL knowledge task evidence bytes.
+evidence/validation/LCL_KNOWLEDGE_001/** -text
+
+# Preserve D251 proof, handoff and fixed evidence byte identities.
+evidence/validation/D251_ADAPTIVE_BANKS/** -text
+research/D251_ADAPTIVE_MOVABLE_BANK_KERNEL.md -text
+handoffs/CODEX-20261129-d251-adaptive-movable-banks.md -text
+
+# Preserve D252 task science and evidence byte bindings.
+research/d252_size_five_cap/** -text
+research/D252_SIZE_FIVE_TERMINAL_CAP.md -text
+evidence/validation/D252_SIZE_FIVE_CAP/** -text
+evidence/runs/d252-widened-cap-001/** -text
+handoffs/CODEX-20261129-d252-size-five-cap.md -text
+
+# Preserve D253 task, proof and evidence byte bindings.
+research/d253_size_six_cap/** -text
+research/D253_SIZE_SIX_TERMINAL_CAP.md -text
+evidence/validation/D253_SIZE_SIX_CAP/** -text
+evidence/runs/d253-size-six-cap-001/** -text
+handoffs/CODEX-20261129-d253-size-six-cap.md -text
+
+# Preserve D254 task, proof and evidence byte bindings.
+research/d254_archived_donor/** -text
+research/D254_ARCHIVED_DONOR_CLOSURE.md -text
+evidence/validation/D254_ARCHIVED_DONOR/** -text
+evidence/runs/d254-*/** -text
+handoffs/CODEX-20261129-d254-archived-donor.md -text
+
+# Preserve D255 source and exact custody.
+research/d255_side_selective/** -text
+research/D255_SIDE_SELECTIVE_SUPPLY.md -text
+research/D255_ADAPTIVE_CLOSURE.md -text
+evidence/validation/D255_SIDE_SELECTIVE/** -text
+evidence/runs/d255-*/** -text
+handoffs/CODEX-20261129-d255-side-selective.md -text
+
+research/d256_size_seven_cap/** -text
+research/D256_SIZE_SEVEN_CAP.md -text
+evidence/validation/D256_SIZE_SEVEN_CAP/** -text
+evidence/runs/d256-*/** -text
+handoffs/CODEX-20261129-d256-size-seven-cap.md -text
+
+research/d257_relative_cap/** -text
+research/D257_RELATIVE_CAP_GROWTH.md -text
+evidence/validation/D257_RELATIVE_CAP/** -text
+handoffs/CODEX-20261129-d257-relative-cap.md -text
+
+research/d258_raised_pair/** -text
+research/D258_RAISED_PAIR_TWO_LEVEL.md -text
+evidence/validation/D258_RAISED_PAIR/** -text
+handoffs/CODEX-20261129-d258-raised-pair.md -text
+
+research/d259_small_return/** -text
+research/D259_SMALL_RETURN_BYPASS.md -text
+evidence/validation/D259_SMALL_RETURN/** -text
+handoffs/CODEX-20261129-d259-small-return.md -text
+
+research/d260_h2_bank/** -text
+research/D260_INDEPENDENT_H2_BANK.md -text
+evidence/validation/D260_H2_BANK/** -text
+handoffs/CODEX-20261129-d260-h2-bank.md -text
+
+research/d261_exceptional_basis/** -text
+research/D261_EXCEPTIONAL_COORDINATE_BASIS.md -text
+evidence/validation/D261_EXCEPTIONAL_BASIS/** -text
+handoffs/CODEX-20261129-d261-exceptional-basis.md -text
+
+research/d262_common_seven/** -text
+research/D262_COMMON_SEVEN_CORE.md -text
+evidence/validation/D262_COMMON_SEVEN/** -text
+handoffs/CODEX-20261129-d262-common-seven.md -text
+
+research/d263_balanced_pair/** -text
+research/D263_BALANCED_PAIR_AND_LARGE_LEFT.md -text
+evidence/validation/D263_BALANCED_PAIR/** -text
+handoffs/CODEX-20261129-d263-balanced-pair.md -text
+
+research/d264_small_right/** -text
+research/D264_WEIGHTED_EXTERIOR_AND_SMALL_RIGHT.md -text
+evidence/validation/D264_SMALL_RIGHT/** -text
+evidence/runs/d264-small-right*/** -text
+handoffs/CODEX-20261129-d264-small-right.md -text
+
+research/d265_adjacent_five/** -text
+research/D265_ADJACENT_FIVE_SMALL_RIGHT.md -text
+evidence/validation/D265_ADJACENT_FIVE/** -text
+handoffs/CODEX-20261129-d265-adjacent-five.md -text
+
+research/d266_bounded_free/** -text
+research/D266_BOUNDED_FREE_PHYSICAL_CLOSURE.md -text
+evidence/validation/D266_BOUNDED_FREE/** -text
+handoffs/CODEX-20261129-d266-bounded-free.md -text
+
+research/d267_even_packets/** -text
+research/D267_EVEN_RETURNING_PACKETS.md -text
+evidence/validation/D267_EVEN_PACKETS/** -text
+handoffs/CODEX-20261129-d267-even-packets.md -text
+
+research/d268_parity_skeleton/** -text
+research/D268_PARITY_ADAPTIVE_RECONSTRUCTION.md -text
+evidence/validation/D268_PARITY_SKELETON/** -text
+handoffs/CODEX-20261130-d268-parity-skeleton.md -text
+
+research/d269_transfer_orders/** -text
+research/D269_PARITY_ADAPTIVE_TRANSFER_ORDERS.md -text
+evidence/validation/D269_TRANSFER_ORDERS/** -text
+handoffs/CODEX-20261130-d269-transfer-orders.md -text
+
+research/d270_reflected_allocation/** -text
+research/D270_GENERAL_REFLECTED_ALLOCATION.md -text
+evidence/validation/D270_REFLECTED_ALLOCATION/** -text
+handoffs/CODEX-20261130-d270-reflected-allocation.md -text
+
+research/d271_parity_shells/** -text
+research/D271_PARITY_COMPLETE_LOCAL_SHELLS.md -text
+evidence/validation/D271_PARITY_SHELLS/** -text
+handoffs/CODEX-20261130-d271-parity-shells.md -text
+
+research/d272_support_separated/** -text
+research/D272_SUPPORT_SEPARATED_ALLOCATION.md -text
+evidence/validation/D272_SUPPORT_SEPARATED/** -text
+handoffs/CODEX-20261130-d272-support-separated.md -text
+
+research/d273_shared_row_parity/** -text
+research/D273_SIMULTANEOUS_SHARED_ROW_PARITY.md -text
+evidence/validation/D273_SHARED_ROW_PARITY/** -text
+handoffs/CODEX-20261130-d273-shared-row-parity.md -text
+
+research/d274_joint_row_parity/** -text
+research/D274_JOINT_ROW_PARITY.md -text
+evidence/validation/D274_JOINT_ROW_PARITY/** -text
+handoffs/CODEX-20261130-d274-joint-row-parity.md -text
+
+research/d275_mixed_packets/** -text
+research/D275_MIXED_RETURNING_PACKETS.md -text
+evidence/validation/D275_MIXED_PACKETS/** -text
+handoffs/CODEX-20261130-d275-mixed-packets.md -text
+
+research/d276_adaptive_mixed_packets/** -text
+research/D276_ADAPTIVE_MIXED_PACKET_MAGNITUDES.md -text
+evidence/validation/D276_ADAPTIVE_MIXED_PACKETS/** -text
+research/d277_parity_flexible/** -text
+research/D277_PARITY_FLEXIBLE_EXTERIOR.md -text
+evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/** -text
+evidence/validation/D277_PARITY_FLEXIBLE_EXTERIOR/D276_ACCEPTANCE.md text
+handoffs/CODEX-20261130-d277-parity-flexible-exterior.md -text
+research/d278_terminal_defects/** -text
+research/D278_PARITY_ADAPTIVE_TERMINAL_CAP.md -text
+evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/** -text
+evidence/validation/D278_TERMINAL_DEFECT_ABSORPTION/D277_ACCEPTANCE.md text
+handoffs/CODEX-20261130-d278-terminal-defect-absorption.md -text
+handoffs/CODEX-20261130-d276-adaptive-mixed-packets.md -text
+
+research/d279_two_axis_skew/** -text
+research/D279_PARITY_CHANGING_SKEW.md -text
+evidence/validation/D279_TWO_AXIS_SKEW/** -text
+evidence/validation/D279_TWO_AXIS_SKEW/D278_ACCEPTANCE.md text
+handoffs/CODEX-20261130-d279-two-axis-skew.md -text
+
+research/d280_signed_rounding/** -text
+research/D280_SIGNED_ROUNDING_TRANSPORT.md -text
+evidence/validation/D280_SIGNED_ROUNDING/** -text
+evidence/validation/D280_SIGNED_ROUNDING/D279_ACCEPTANCE.md text
+handoffs/CODEX-20261130-d280-signed-rounding.md -text
+
+research/d281_sibling_inflation/** -text
+research/D281_SIBLING_KERNEL_INFLATION.md -text
+evidence/validation/D281_SIBLING_INFLATION/** -text
+evidence/validation/D281_SIBLING_INFLATION/D280_ACCEPTANCE.md text
+handoffs/CODEX-20261130-d281-sibling-inflation.md -text
+
+research/d282_weighted_blocks/** -text
+research/D282_WEIGHTED_BLOCK_RECONSTRUCTION.md -text
+evidence/validation/D282_WEIGHTED_BLOCKS/** -text
+evidence/validation/D282_WEIGHTED_BLOCKS/D281_ACCEPTANCE.md text
+handoffs/CODEX-20261130-d282-weighted-blocks.md -text
+
+research/d283_affine_attachments/** -text
+research/D283_AFFINE_STRUCTURE_ATTACHMENT.md -text
+evidence/validation/D283_AFFINE_ATTACHMENTS/** -text
+handoffs/CODEX-20261201-d283-affine-attachments.md -text
+
+research/d284_dormant_banks/** -text
+research/D284_DORMANT_BANK_COMPATIBILITY.md -text
+evidence/validation/D284_DORMANT_BANKS/** -text
+research/D285_STRUCTURAL_PACKET_REPEATABILITY.md -text
+research/d285_structural_packets/*.py -text
+handoffs/CODEX-20261201-d285-structural-packets.md -text
+evidence/validation/D285_STRUCTURAL_PACKETS/** -text
+evidence/validation/D286_RANK_PROGRAMS/** -text
+research/D286_NONHEREDITARY_RANK_PROGRAMS.md -text
+research/d286_rank_programs/*.py -text
+handoffs/CODEX-20261201-d286-rank-programs.md -text
+evidence/validation/D287_WHOLE_SPINE/** -text
+research/D287_WHOLE_SPINE_RANK_GRAMMARS.md -text
+research/d287_whole_spine/*.py -text
+handoffs/CODEX-20261201-d287-whole-spine.md -text
+evidence/validation/D288_PAIRED_REDUCTION/** -text
+handoffs/CODEX-20261201-d284-dormant-banks.md -text
+research/D288_PAIRED_STRUCTURAL_REDUCTION.md -text
+research/d288_paired_reduction/*.py -text
+handoffs/CODEX-20261201-d288-paired-reduction.md -text
+evidence/validation/D289_RECURSIVE_PAIRING/** -text
+research/D289_RECURSIVE_PAIRING_SPLIT_INDEX.md -text
+research/d289_recursive_pairing/*.py -text
+handoffs/CODEX-20261201-d289-recursive-pairing.md -text
+evidence/validation/D290_ADAPTIVE_PHASE/** -text
+research/D290_ADAPTIVE_RECURSIVE_PHASE.md -text
+research/d290_adaptive_phase/*.py -text
+handoffs/CODEX-20261201-d290-adaptive-phase.md -text
+evidence/validation/D291_LANE_GAPS/** -text
+research/D291_ADAPTIVE_PARITY_LANE_GAPS.md -text
+research/d291_lane_gaps/*.py -text
+handoffs/CODEX-20261201-d291-lane-gaps.md -text
+evidence/validation/D292_WIDTH_RENEWAL/** -text
+research/D292_ARBITRARY_WIDTH_RENEWAL.md -text
+research/d292_width_renewal/*.py -text
+handoffs/CODEX-20261201-d292-width-renewal.md -text
+evidence/validation/D293_COMPACT_SPECTRUM/** -text
+research/D293_COMPACT_EXACT_SPECTRUM.md -text
+research/d293_compact_spectrum/*.py -text
+handoffs/CODEX-20261201-d293-compact-spectrum.md -text
+evidence/validation/D294_CORE_SPECTRUM/** -text
+research/D294_CORE_SPECTRUM_EXCHANGE.md -text
+research/d294_core_spectrum/*.py -text
+handoffs/CODEX-20261201-d294-core-spectrum.md -text
+evidence/validation/D295_RESIDUE_LAYERS/** -text
+research/D295_RESIDUE_LAYER_INFLATION.md -text
+research/d295_residue_layers/*.py -text
+handoffs/CODEX-20261201-d295-residue-layers.md -text
+evidence/validation/D296_AFFINE_STRIPS/** -text
+research/D296_NONUNIFORM_AFFINE_STRIPS.md -text
+research/d296_affine_strips/*.py -text
+handoffs/CODEX-20261201-d296-affine-strips.md -text
+evidence/validation/D297_CONSISTENT_BASES/** -text
+research/D297_ROOT_CONSISTENT_PARITY_BASES.md -text
+research/d297_consistent_bases/*.py -text
+handoffs/CODEX-20261201-d297-consistent-bases.md -text
+evidence/validation/D298_TWO_EXTREME_PACKING/** -text
+research/D298_TWO_EXTREME_CONSISTENT_PACKING.md -text
+research/d298_two_extreme_packing/*.py -text
+handoffs/CODEX-20261201-d298-two-extreme-packing.md -text
+evidence/validation/D299_MARKED_SUM_PAIRS/** -text
+research/D299_MARKED_CONSISTENT_SUM_PAIRS.md -text
+research/d299_marked_sum_pairs/*.py -text
+handoffs/CODEX-20261201-d299-marked-sum-pairs.md -text
+evidence/validation/D300_RESERVED_LAYER/** -text
+research/D300_RESERVED_LAYER.md -text
+research/d300_reserved_layer/** -text
+handoffs/CODEX-20261201-d300-reserved-layer.md -text
+
+# LCL policy revision 3 sources and exact-byte evidence
+docs/LCL_DIRECTOR_POLICY_BASELINE.md -text
+docs/RESEARCH_GOVERNANCE_REV3.md -text
+chatgpt_project/PROJECT_INSTRUCTIONS.md -text
+evidence/validation/LCL_POLICY_REV3/** -text
+# Preserve source whitespace in the supplied package and pre-edit snapshots.
+evidence/validation/LCL_POLICY_REV3/package/** -whitespace
+evidence/validation/LCL_POLICY_REV3/pre-edit/** -whitespace
+evidence/validation/LCL_POLICY_REV3/REPOSITORY_INTEGRATION.diff -whitespace
+evidence/validation/D301_RESIDUAL_PATHS/** -text
+research/d301_residual_paths/** -text
+research/D301_QUOTA_ADAPTIVE_RESIDUAL_PATHS.md -text
+handoffs/CODEX-20261201-d301-residual-paths.md -text
+# Retain the exact line endings of the sealed D301 selector claim.
+evidence/validation/D301_RESIDUAL_PATHS/SELECTOR.md whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+evidence/validation/D302_TRANSFER_RENEWAL/** -text
+evidence/validation/D302_TRANSFER_RENEWAL/director_package/** -whitespace
+research/d302_transfer_renewal/** -text
+handoffs/CODEX-20261202-d302-transfer-renewal.md -text
+evidence/validation/D303_CORE_SPECTRUM_EXCHANGE/** -text
+research/d303_core_spectrum_exchange/** -text
+handoffs/CODEX-20261202-d303-core-spectrum-exchange.md -text
+evidence/validation/D304_FOLDED_COLUMN_GROWTH/** -text
+evidence/validation/D304_FOLDED_COLUMN_GROWTH/archive_audit.py whitespace=-blank-at-eof
+research/d304_folded_column_growth/** -text
+handoffs/CODEX-20261202-d304-folded-column-growth.md -text
+evidence/validation/LCL_GOVERNANCE_REV4/** -text
+evidence/validation/LCL_GOVERNANCE_REV4/pre-edit/** -whitespace
+evidence/validation/LCL_GOVERNANCE_REV4/supplied/** -whitespace
+evidence/validation/LCL_GOVERNANCE_REV4/*.patch -whitespace
+evidence/validation/LCL_GOVERNANCE_REV4/ADMIN_TESTS_001.txt whitespace=cr-at-eol
+evidence/validation/D305_CONSISTENT_BAND_SUPPLY/** -text
+evidence/validation/D305_CONSISTENT_BAND_SUPPLY/archive_audit.py whitespace=-blank-at-eof
+evidence/validation/D305_CONSISTENT_BAND_SUPPLY/repair-01/source-before/evidence/validation/D305_CONSISTENT_BAND_SUPPLY/archive_audit.py whitespace=-blank-at-eof
+research/d305_consistent_band_supply/** -text
+handoffs/CODEX-20261202-d305-consistent-band-supply.md -text
+evidence/validation/D306_SPARSE_PRESERVING_GROWTH/** -text
+research/d306_sparse_preserving_growth/** -text
+
+handoffs/CODEX-20261202-d306-sparse-preserving-growth.md -text
+
+# D306 audited LF source bytes, including the two frozen final blank lines.
+evidence/validation/D306_SPARSE_PRESERVING_GROWTH/archive_audit.py whitespace=-blank-at-eof
+evidence/validation/D306_SPARSE_PRESERVING_GROWTH/repair-01/source-before/archive_audit.py whitespace=-blank-at-eof
+
+evidence/validation/D307_STRUCTURAL_AFFINE_REALIZABILITY/** -text
+research/d307_structural_affine_realizability/** -text
+handoffs/CODEX-20261202-d307-structural-affine-realizability.md -text
+
+evidence/validation/D308_NONLOCAL_SUBTREE_BRIDGES/** -text
+research/d308_nonlocal_subtree_bridges/** -text
+handoffs/CODEX-20261202-d308-nonlocal-subtree-bridges.md -text
+
+# Preserve the exact frozen D308 source bytes, including final blank lines.
+research/d308_nonlocal_subtree_bridges/bridge.py whitespace=-blank-at-eof
+research/d308_nonlocal_subtree_bridges/fixed.py whitespace=-blank-at-eof
+research/d308_nonlocal_subtree_bridges/search.py whitespace=-blank-at-eof
+
+evidence/validation/D309_COMMON_CENTER_EXCHANGE/** -text
+handoffs/CODEX-20261202-d309-common-center-exchange.md -text
+
+evidence/validation/D310_CORE_EDGE_SPLIT/** -text
+research/d310_core_edge_split/** -text
+handoffs/CODEX-20261202-d310-core-edge-split.md -text
+
+evidence/validation/D311_GLOBAL_RELEASE_RECONSTRUCTION/** -text
+research/d311_global_release/** -text
+handoffs/CODEX-20261202-d311-global-release.md -text
+
+
+evidence/validation/D312_PHASE_BALANCED_MATCHING/** -text
+handoffs/CODEX-20261202-d312-phase-balanced-matching.md -text
+
+evidence/validation/D313_DUAL_LANE_EMBEDDINGS/** -text
+handoffs/CODEX-20261202-d313-dual-lane-embeddings.md -text
+
+evidence/validation/D314_MIRRORED_ODD_COMPONENTS/** -text
+handoffs/CODEX-20261202-d314-mirrored-odd-components.md -text
+research/d314_mirror/** -text
+
+evidence/validation/D315_INDEPENDENT_ODD_GEOMETRY/** -text
+handoffs/CODEX-20261202-d315-independent-odd-geometry.md -text
+research/d315_independent/** -text
+
+evidence/validation/D316_ODD_MOMENT_RIGIDITY/** -text
+handoffs/CODEX-20261202-d316-odd-moment-rigidity.md -text
+research/d316_residual/** -text
+
+/evidence/validation/D317_EVEN_FOREST_SUPPLY/** -text
+/research/d317_even_forest/** -text
+/handoffs/CODEX-20261202-d317-even-forest-supply.md -text
+
+/evidence/validation/D318_CYCLIC_QUOTIENT_GEOMETRY/** -text
+/research/d318_cyclic_quotient/** -text
+/handoffs/CODEX-20261202-d318-cyclic-quotient-geometry.md -text
+
+/evidence/validation/D319_EDGE_SIGN_INTEGRATION/** -text
+/research/d319_edge_sign/** -text
+/handoffs/CODEX-20261202-d319-edge-sign-integration.md -text
+
+# Preserve the original trailing whitespace of the frozen D319 Repair 1 predecessor.
+/evidence/validation/D319_EDGE_SIGN_INTEGRATION/repair-01/predecessor-source/run.py whitespace=-blank-at-eol
+
+# Preserve the exact revision 5 governance evidence and unified-diff context markers.
+/evidence/validation/LCL_GOVERNANCE_REV5/** -text
+/evidence/validation/LCL_GOVERNANCE_REV5/EXACT_CHANGES.patch whitespace=-blank-at-eol
+/evidence/validation/LCL_GOVERNANCE_REV5/supplied/LCL_v35_to_v36_REVIEW.diff whitespace=-blank-at-eol
+/handoffs/CODEX-20261202-lcl-governance-rev5.md -text
+
+/evidence/validation/D320_DIRECT_CIRCULAR_CLASSES/** -text
+/research/d320_direct_classes/** -text
+/handoffs/CODEX-20261202-d320-direct-circular-classes.md -text
+
+# Preserve exact governance archive bytes and unified-diff blank context markers.
+/evidence/validation/LCL_GOVERNANCE_REV6/** -text
+/evidence/validation/LCL_GOVERNANCE_REV6/EXACT_CHANGES.patch whitespace=-blank-at-eol
+/evidence/validation/LCL_GOVERNANCE_REV6/supplied/LCL_REV5_TO_REV6_REVIEW.diff whitespace=-blank-at-eol
+/handoffs/CODEX-20261202-lcl-governance-rev6.md -text
+
+/evidence/validation/D321_SAME_ORDER_CORE_DESCENT/** -text
+/research/d321_core_descent/** -text
+/handoffs/CODEX-20261202-d321-same-order-core-descent.md -text
+
+/evidence/validation/D322_ADAPTIVE_PROMOTION_SUPPORT/** -text
+/research/d322_adaptive_promotion/** -text
+/handoffs/CODEX-20261202-d322-adaptive-promotion.md -text
+
+# Administrative workflow source bindings compare raw checkout bytes with Git blobs.
+# The Director baseline and Project mirror already have byte-preservation rules above.
+/STATE.md -text
+/AGENTS.md -text
+/research/MASTER_THEOREM_ROADMAP.md -text
+/docs/RESEARCH_SELECTION.md -text
+/docs/RESEARCH_EXECUTION.md -text
+
+# Byte-addressed workflow snapshots and the manifests and diffs that bind the reviews.
+/evidence/validation/LCL_WORKFLOW_TRANSITION/prior/** -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/pre-integration/** -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/PRE_EDIT_MANIFEST.json -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/PRE_INTEGRATION_MANIFEST.json -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/SOURCE_IDENTITIES.json -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/FINAL_SOURCE_IDENTITIES.json -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/EXACT_CHANGES.patch -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/INTEGRATION_CHANGES.patch -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/RECONCILIATION_CHANGES.patch -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/RECONCILIATION.md -text
+/evidence/validation/LCL_WORKFLOW_TRANSITION/INDEPENDENT_REVIEW.md -text
+/evidence/validation/LCL_WORKFLOW_WINDOWS_BYTE_IDENTITY/** -text
+/handoffs/CODEX-20261202-workflow-windows-byte-identity.md -text
+
+# Preserve the byte identities of the D334 certification artifacts and handoff.
+/evidence/validation/D334_POLYNOMIAL_REDUCTION_CERTIFICATION/** -text
+/handoffs/CODEX-20261203-d334-polynomial-reduction-certification.md -text
+
+# Preserve exact D335 input, control, audit and handoff bytes, including frozen final blank lines.
+/evidence/validation/D335_CERTIFICATION_RECOVERY/** -text whitespace=-blank-at-eof
+/handoffs/CODEX-20261203-d335-certification-recovery.md -text whitespace=-blank-at-eof
+
+# Preserve exact D336 frozen sources, controls and raw Discovery evidence.
+/evidence/validation/D336_TAIL_DEFECT_TRANSPORT/** -text
+/handoffs/CODEX-20261203-d336-tail-defect-transport.md -text
+
+# Preserve D337 graph, runtime and raw evidence bytes.
+/evidence/validation/D337_CORE_FIBER_REPAIR/** -text
+/handoffs/CODEX-20261203-d337-core-fiber-repair.md -text
+
+# Preserve D338 raw archive, frozen and handoff bytes.
+/evidence/validation/D338_DUAL_PRICED_RENEWAL/** -text
+/handoffs/CODEX-20261203-d338-dual-priced-renewal.md -text
+
+# Preserve D339 frozen inputs, exact archive and handoff bytes.
+/evidence/validation/D339_DISCRETE_SPECTRAL_AUGMENTATION/** -text
+/handoffs/CODEX-20261203-d339-discrete-spectral-augmentation.md -text
+
+# Preserve D340 exact proof, graph-freeze and handoff bytes.
+/evidence/validation/D340_PAIRED_REFLECTION_SWITCHING/** -text
+/handoffs/CODEX-20261203-d340-paired-reflection-switching.md -text
+
+# Preserve D341 graph, frame, raw and handoff identities.
+/evidence/validation/D341_LINEAR_MIGRATION_CODES/** -text
+/handoffs/CODEX-20261203-d341-linear-migration-codes.md -text
+
+# Preserve D342 reviewed symbolic proof and handoff bytes.
+/evidence/validation/D342_PHASE_RELEASED_QUOTIENT/** -text
+/handoffs/CODEX-20261204-d342-phase-released-quotient.md -text
+
+# Preserve D343 graph and reviewed proof custody.
+/evidence/validation/D343_AUXILIARY_MATCHING_COMPRESSION/** -text
+/handoffs/CODEX-20261204-d343-auxiliary-matching-compression.md -text
+
+/evidence/validation/D344_NESTED_CORE_GAP_ALLOCATION/** -text
+/handoffs/CODEX-20261204-d344-nested-core-gap-allocation.md -text
+
+/evidence/validation/D345_SIGNED_DISPLACEMENT_CYCLES/** -text
+
+/handoffs/CODEX-20261204-d345-signed-displacement-cycles.md -text
+
+/evidence/validation/D346_MARKED_CORE_LENGTH_COVERAGE/** -text
+
+/handoffs/CODEX-20261204-d346-marked-core-length-coverage.md -text
+
+/evidence/validation/D347_SIGNED_DOUBLING_ELIMINATION/** -text
+
+/handoffs/CODEX-20261204-d347-signed-doubling-elimination.md -text
+
+/evidence/validation/D348_CHRONOLOGICAL_GAP_COMPRESSION/** -text
+
+/handoffs/CODEX-20261204-d348-chronological-gap-compression.md -text
+
+/evidence/validation/D349_MULTIPORT_BOUNDARY_DECOMPOSITION/** -text
+
+/handoffs/CODEX-20261204-d349-multiport-boundary-decomposition.md -text
+
+/evidence/validation/D350_GLOBAL_INTEGER_THRESHOLD_COVERAGE/** -text
+
+/handoffs/CODEX-20261204-d350-global-integer-threshold-coverage.md -text
+
+/evidence/validation/LCL_RECOVERY_POLICY_REV9/** -text
+
+/docs/CONTEXT_PROTOCOL.md -text
+/docs/OPERATIONS.md -text
+/docs/KNOWLEDGE_PROTOCOL.md -text
+/docs/REPOSITORY_CONTINUITY.md -text
+/docs/QUALIFICATION_REGISTER.md -text
+/docs/GOVERNANCE_METADATA.md -text
+/handoffs/RESEARCH_PACKET_TEMPLATE.md -text
+/handoffs/templates/packet_fields.json -text
+/tools/lcl_workflow.py -text
+/tools/recovery_accounting.py -text
+/tools/governance_metadata.py -text
+
+/evidence/validation/D351_COMPACT_INTEGER_FEASIBILITY/** -text
+
+/handoffs/CODEX-20261204-d351-compact-integer-feasibility.md -text
+
+/evidence/validation/D352_PARENT_SQUARE_RANK_LIFT/** -text
+
+/handoffs/CODEX-20261204-d352-parent-square-rank-lift.md -text
+
+/evidence/validation/D353_LARGEST_SPECTRUM_CONTRACTION/** -text
+
+/handoffs/CODEX-20261204-d353-largest-spectrum-contraction.md -text
+
+/evidence/validation/D354_SAFE_SHELL_PAIR_RECONSTRUCTION/** -text
+
+/handoffs/CODEX-20261204-d354-safe-shell-pair-reconstruction.md -text
+
+/evidence/validation/D355_ADAPTIVE_RANK_GAP_INDUCTION/** -text
+
+/handoffs/CODEX-20261205-d355-adaptive-rank-gap-induction.md -text
+
+/evidence/validation/D356_RAINBOW_BASIS_RENEWAL/** -text
+
+/handoffs/CODEX-20261205-d356-rainbow-basis-renewal.md -text
+
+/evidence/validation/D357_ALGEBRAIC_QUOTA_NONVANISHING/** -text
+
+/evidence/validation/LCL_PERSISTENT_MILESTONE_CLOSURE_REV10/** -text
+/handoffs/CODEX-20261205-lcl-revision10-v42.md -text
+
+/evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/** -text
+
+/handoffs/CODEX-20261205-d357-algebraic-quota-nonvanishing.md -text
+
+/handoffs/CODEX-20261205-d358-algebraic-certificate-selection.md -text
+
+/evidence/validation/D359_PARITY_PRESERVING_CORE_PROMOTION/** -text
+
+/handoffs/CODEX-20261205-d359-parity-preserving-core-promotion.md -text
+
+/evidence/validation/D360_QUOTA_AWARE_RANK_GAP_SELECTION/** -text
+
+/handoffs/CODEX-20261205-d360-quota-aware-rank-gap-selection.md -text
+
+/evidence/validation/D361_AFFINE_BOUNDARY_MATCHING_SELECTION/** -text
+
+/handoffs/CODEX-20261205-d361-affine-boundary-matching-selection.md -text
+
+/evidence/validation/D362_LAYERED_AFFINE_QUOTA_SELECTION/** -text
+/handoffs/CODEX-20261205-d362-layered-affine-quota-selection.md -text
+
+/evidence/validation/D363_REFLECTION_INVOLUTION_NONVANISHING/** -text
+/handoffs/CODEX-20261205-d363-reflection-involution-nonvanishing.md -text
+
+/evidence/validation/D364_DIVIDED_POWER_SPINE_NONVANISHING/** -text
+/handoffs/CODEX-20261205-d364-divided-power-spine-nonvanishing.md -text
+
+/evidence/validation/LCL_DISCOVERY_TO_PROOF_REV11/** -text
+
+/evidence/validation/D365_DISCOVERY_DERIVED_TRIAD_REPAIR/** -text
+/handoffs/CODEX-20261205-d365-discovery-derived-triad-repair.md -text
+
+/evidence/validation/D366_BALANCED_ENTRY_COORDINATED_REPAIR/** -text
+/handoffs/CODEX-20261205-d366-balanced-entry-coordinated-repair.md -text
+
+/evidence/validation/D367_BALANCE_RESERVOIRS_CARRIER_TRANSPORT/** -text
+/handoffs/CODEX-20261205-d367-balance-reservoirs-carrier-transport.md -text
+
+/evidence/validation/D368_DISTRIBUTED_GAPS_CORRECTION_PACKETS/** -text
+/handoffs/CODEX-20261205-d368-distributed-gaps-correction-packets.md -text
+
+/evidence/validation/D369_GAP_PARITY_FIBER_CONNECTIVITY/** -text
+/handoffs/CODEX-20261205-d369-gap-parity-fiber-connectivity.md -text
+
+/evidence/validation/D370_EXCEPTIONAL_LABEL_NONVANISHING/** -text
+/handoffs/CODEX-20261205-d370-exceptional-label-nonvanishing.md -text
+
+/evidence/validation/D371_JOINT_MOMENT_BINARY_SPECTRA/** -text
+/handoffs/CODEX-20261205-d371-joint-moment-binary-spectra.md -text
+/evidence/validation/D372_QUOTA_SUPPORTED_GEOMETRY/** -text
+/handoffs/CODEX-20261205-d372-quota-supported-geometry.md -text
+/evidence/validation/D373_REFLECTED_CUT_EXPANSION/** -text
+/handoffs/CODEX-20261205-d373-reflected-cut-expansion.md -text
+/evidence/validation/D374_MONOTONE_BLOCK_SELECTION/** -text
+/handoffs/CODEX-20261205-d374-monotone-block-selection.md -text
+/evidence/validation/D375_CROSS_BAND_CIRCULATION/** -text
+/handoffs/CODEX-20261205-d375-cross-band-circulation.md -text
+/evidence/validation/D376_QUOTA_TRANSFER_CUT_SELECTION/** -text
+/handoffs/CODEX-20261205-d376-quota-transfer-cut-selection.md -text
+/evidence/validation/D377_MODULAR_QUOTA_SELECTION/** -text
+/handoffs/CODEX-20261205-d377-modular-quota-selection.md -text
+/evidence/validation/D378_NONUNIFORM_FINITE_DEFECT_TRANSPORT/** -text
+/handoffs/CODEX-20261205-d378-nonuniform-finite-defect-transport.md -text
+/evidence/validation/LCL_SYMBOLIC_BYPASS_WORKFLOW/** -text
+/handoffs/CODEX-20261205-lcl-symbolic-bypass-workflow.md -text
+/evidence/validation/D379_SYMMETRIC_COMPRESSION_ORDINARY_BYPASS/** -text
+/handoffs/CODEX-20261205-d379-symmetric-compression-ordinary-bypass.md -text
+/evidence/validation/D380_TWO_RECEIVER_REFLECTED_TRANSFER/** -text
+/handoffs/CODEX-20261205-d380-two-receiver-reflected-transfer.md -text
+/evidence/validation/D381_QUOTA_FIRST_ARITHMETIC_TRACK_GEOMETRY/** -text
+/handoffs/CODEX-20261206-d381-quota-first-arithmetic-track-geometry.md -text
+/evidence/validation/D382_FULL_SPECTRUM_ROOTED_PARENT_BLOCKS/** -text
+/handoffs/CODEX-20261206-d382-full-spectrum-rooted-parent-blocks.md -text
+/evidence/validation/D383_COORDINATED_SPECTRAL_DEFECT_CANCELLATION/** -text
+/handoffs/CODEX-20261206-d383-coordinated-spectral-defect-cancellation.md -text
+/evidence/validation/D384_SPARSE_DEFECT_COORDINATED_RELABELING/** -text
+/handoffs/CODEX-20261206-d384-sparse-defect-coordinated-relabeling.md -text
+/evidence/validation/D385_FRONTIER_STATE_ONE_HOLE/** -text
+/handoffs/CODEX-20261206-d385-frontier-state-one-hole.md -text
+/evidence/validation/D386_STRUCTURAL_FRONTIER_COMPRESSION/** -text
+/handoffs/CODEX-20261206-d386-structural-frontier-compression.md -text
+/evidence/validation/D387_STRUCTURAL_EXCEPTION_BUDGETS/** -text
+/handoffs/CODEX-20261206-d387-structural-exception-budgets.md -text
+/evidence/validation/D388_SUFFIX_PROFILES_DUAL_PALETTE_PULLBACK/** -text
+/handoffs/CODEX-20261206-d388-suffix-profiles-dual-palette-pullback.md -text
+/evidence/validation/D389_GLOBAL_CLEAN_CUT_ADAPTIVE_INDUCTION/** -text
+/handoffs/CODEX-20261206-d389-global-clean-cut-adaptive-induction.md -text
+/evidence/validation/D390_GLOBAL_READINESS_ADAPTIVE_RESTORATION/** -text
+/handoffs/CODEX-20261206-d390-global-readiness-adaptive-restoration.md -text
+/evidence/validation/D391_JOINT_EULERIAN_QUOTA_ADAPTIVE_KERNEL/** -text
+/handoffs/CODEX-20261206-d391-joint-eulerian-quota-adaptive-kernel.md -text
+/evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/** -text
+
+/handoffs/CODEX-20261206-d392-adaptive-deletion-cyclic-rank.md -text
+
+/evidence/validation/D393_AFFINE_SOURCE_SWITCHING/** -text
+/handoffs/CODEX-20261206-d393-affine-source-switching.md -text
+
+/evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/** -text
+/handoffs/CODEX-20261206-d394-core-fiber-adaptive-reconstruction.md -text
+
+/evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/** -text
+/handoffs/CODEX-20261206-d395-vacancy-transport-allocation-repair.md -text
+
+/evidence/validation/LCL_V5_INTEGRATION/** -text
+/handoffs/CODEX-20261206-lcl-v5-integration.md -text
+/tools/lcl_v5.py -text
+/tools/v5_*.py -text
+/docs/V5_INTEGRATION.md -text
+
+/evidence/validation/D396_GUARDED_RECEIPT_CYCLES/** -text
+/handoffs/CODEX-20261206-d396-guarded-receipt-cycles.md -text
+
+/tools/d396_*.py -text
+
+/evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/** -text
+/handoffs/CODEX-20261206-d397-sparse-defect-reconstruction.md -text
+/tools/d397_*.py -text
+/docs/V5_CAPABILITIES.md -text
+
+/evidence/validation/D398_SHARED_CUT_SELECTION/** -text
+/handoffs/CODEX-20261206-d398-shared-cut-selection.md -text
+/tools/d398_*.py -text
+
+/evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/** -text
+/handoffs/CODEX-20261206-d399-a7-multi-angle-discovery.md -text
+/tools/d399_*.py -text
+
+/evidence/validation/D400_EVO2_A7_COMPATIBILITY/** -text
+
+/tools/d400_*.py -text
+/tests/test_d400_cuts.py -text
+
+/handoffs/CODEX-20261206-d400-owner-interrupted.md -text

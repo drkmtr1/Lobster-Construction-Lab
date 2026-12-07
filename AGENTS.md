@@ -1,4 +1,4 @@
-# Lobster Construction Lab — execution-agent entry point — revision 11
+# Lobster Construction Lab — execution-agent entry point — revision 12
 
 For installed V5 engines, exact inputs and qualified scope, see the [capability reference](docs/V5_CAPABILITIES.md).
 
@@ -24,7 +24,7 @@ Agents may improve or replace algorithms within authority. Before consequential 
 
 ## Execution and evidence
 
-When using V5 Powerhouse, apply [H02 and D.3](docs/LCL_DIRECTOR_POLICY_BASELINE.md#d3--qualified-task-specific-execution-environments) through the [V5 procedures](docs/V5_INTEGRATION.md). Select the maximum supported and safe workers and appropriate memory automatically, enable Radeon for supported workloads, and qualify only previously unqualified correctness and safety paths. Record actual utilization and disclose technical limits or unavailable acceleration without silent fallback. Preserve issued scope and exact independent CPU checks.
+When using V5 Powerhouse for mathematical research, apply [H02 and D.3](docs/LCL_DIRECTOR_POLICY_BASELINE.md#d3--qualified-task-specific-execution-environments) through the [V5 procedures](docs/V5_INTEGRATION.md). Automatically qualify applicable existing paths for maximum supported and safe CPU concurrency and qualify and enable Radeon where technically supported. Use the maximum safe workload-appropriate memory. Reuse applicable qualification and correct safely resolvable in-scope limitations without repeat Owner approval. Carry out necessary correctness and safety qualification only. Preserve issued limits, executed admission and exact independent CPU checks. Record actual research utilization and disclose technical limitations or unavailable acceleration without silent fallback.
 
 Follow the consolidated [execution protocol](docs/RESEARCH_EXECUTION.md) for executed admission, qualification, scientific release, recovery, accounting and STOP. In newly issued hybrid packets, including Discovery, correct all safely resolvable in-scope defects with separate review and no repair-count cap or arbitrary cumulative support deadline. Meter support separately. Reserve three separately allocated qualifying scientific invalidation reruns unless the Owner expressly authorizes fewer. Their shared ceiling applies across the entire packet and all stages, sessions, modes and run identities. Retain original bytes, regression, affected requalification, refreeze and fresh admission; real scientific exhaustion remains INCOMPLETE. Earlier issued contracts retain their original limits. No standing permission for new installs, paid use, security changes, upstream writes or unbounded science. Ordinary in-scope edits, reading, review and authorized checks need no repeat approval. [Operations](docs/OPERATIONS.md) describes actual CLI behavior. Preserve Windows launchers and the standard-library path; do not change PowerShell execution policy or other permission settings.
 
