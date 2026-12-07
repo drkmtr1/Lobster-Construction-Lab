@@ -1,0 +1,53 @@
+{
+  "classification": "support only",
+  "clock_interval_ns": [
+    1796627307851319900,
+    1796627308522042000
+  ],
+  "command": [
+    "C:\\Users\\Will\\Projects\\Lobster-Evidence-Collector-V5\\windows-runtime\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "pycache_prefix=C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d400-gpu-reopen-a\\vacant-bytecode-prefix",
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\tools\\d400_gpu_qual.py",
+    "--worker",
+    "--count",
+    "4096",
+    "--orders",
+    "128",
+    "--batch",
+    "4096",
+    "--score-only"
+  ],
+  "disposition": "ENGINEERING-FIXTURE-RETURNED",
+  "native": {
+    "exit_code": 0,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 3125000,
+      "peak_process_commit": 78991360,
+      "peak_tree_commit": 80265216,
+      "read_bytes": 27356885,
+      "total_processes": 2,
+      "user_100ns": 2968750,
+      "write_bytes": 408289
+    },
+    "stop": null,
+    "wall_ms": 671
+  },
+  "plan": {
+    "cpu_ms": 120000,
+    "log_stop_bytes": 4194304,
+    "memory_bytes": 1073741824,
+    "processes": 1,
+    "read_stop_bytes": 268435456,
+    "wall_ms": 150000,
+    "write_stop_bytes": 268435456
+  },
+  "preflight_host": {
+    "available_physical_bytes": 48617197568,
+    "load_percent": 28,
+    "total_physical_bytes": 68340748288
+  }
+}

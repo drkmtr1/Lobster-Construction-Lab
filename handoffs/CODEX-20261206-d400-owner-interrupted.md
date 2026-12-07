@@ -1,0 +1,7 @@
+# D400 interrupted handoff
+
+**STOP under explicit Owner direction.** D400 ended before scientific admission. The shutdown check found no active D400 Job process, initial claim or scientific output directory. Initial I and R1–R3 closed unused. The independent analyses and fixed support receipts remain at their actual scopes. [Interrupted closeout](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/CLOSEOUT.md) · [Stop custody](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/STOP_CUSTODY.json)
+
+The separately verified D399 acceptance remains unchanged and all D399 Discovery remains PROVISIONAL. The Owner's deferral of further D398 analysis still applies. The revised permanent V5 procedure derives automatic maximum supported and safe capacity from actual workload and platform limits, enables Radeon on supported work and uses only necessary correctness and safety qualification. Routine benchmarking and hardware optimization are excluded. Role-specific instruction ownership remains permanent. The policy amendment authorizes no campaign. [D399 acceptance](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/D399_ACCEPTANCE.md) · [Compute correction directive](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/OWNER_DIRECTIVE.md)
+
+A7 remains OPEN on fixed D358 R₀ through MT-07 and necessary MT-03/04. A4 and MT-15 retain separate scope. [Worksheet](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/DECISION.md) · [STATE](../STATE.md)

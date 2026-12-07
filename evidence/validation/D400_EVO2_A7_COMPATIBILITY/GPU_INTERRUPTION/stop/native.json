@@ -1,0 +1,31 @@
+{
+  "command": [
+    "C:\\Users\\Will\\Projects\\Lobster-Evidence-Collector-V5\\windows-runtime\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "pycache_prefix=C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d400-gpu-stop-a\\vacant-cache",
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\tools\\d400_gpu_interrupt.py",
+    "--worker",
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d400-gpu-stop-a"
+  ],
+  "conservative_uncertain_proposal_debit": 4096,
+  "covered_scope": "Async submission without committed result; native drain",
+  "disposition": "PASS",
+  "native": {
+    "exit_code": 90,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 1562500,
+      "peak_process_commit": 72990720,
+      "peak_tree_commit": 74264576,
+      "read_bytes": 1968860,
+      "total_processes": 2,
+      "user_100ns": 1718750,
+      "write_bytes": 404363
+    },
+    "stop": "D400 watchdog: precharged asynchronous device ticket not committed",
+    "wall_ms": 428
+  },
+  "scientific_units": 0
+}

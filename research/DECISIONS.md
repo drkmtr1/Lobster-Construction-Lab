@@ -2431,3 +2431,7 @@ The single Owner-authorized D399 campaign used I for three sequential investigat
 ## D399 Director acceptance and D400 conditional authority
 
 Accept the completed D399 Discovery and independently audited custody, with all Discovery still PROVISIONAL. RETAIN A7 on fixed D358 R₀. C02 UPDATE NEEDED for the scoped Track B compute duty. [Separate acceptance](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/D399_ACCEPTANCE.md) · [D400 worksheet](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/DECISION.md)
+
+## D400 Owner-directed interruption
+
+D400 closed before scientific admission or execution. I and all three invalidation reserves closed unused. Preserve the mathematics, retained-source freeze and completed support evidence at their exact scope. The Owner authorizes only the narrow prospective compute-policy correction. A7 remains open on original fixed D358 R₀. [Interrupted closeout](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/CLOSEOUT.md) · [Owner directive](../evidence/validation/D400_EVO2_A7_COMPATIBILITY/COMPUTE_CORRECTION/OWNER_DIRECTIVE.md)

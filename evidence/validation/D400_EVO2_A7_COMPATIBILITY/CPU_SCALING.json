@@ -1,0 +1,5231 @@
+{
+  "combined": {
+    "d400-joint-n128-w16-a": {
+      "cpu_digest": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+      "device_ns": 390320,
+      "gpu_digest": "5234137a1c4304cc1f0d4bf656f70643c3ecc9c5d0fa8f42a0225781230a6c29",
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 95000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 21,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 90000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 19375000,
+          "peak_process_commit": 83947520,
+          "peak_tree_commit": 348823552,
+          "read_bytes": 73407816,
+          "total_processes": 20,
+          "user_100ns": 81562500,
+          "write_bytes": 11454403
+        },
+        "minimum_available_host_bytes": 48424099840,
+        "peak_active_processes": 20,
+        "stop": null,
+        "wall_ms": 2190
+      },
+      "qpc_overlap": 8,
+      "raw_files": {
+        "cpu-ready-14704.json": {
+          "bytes": 45,
+          "sha256": "fd986f93cb39eb9d3e0e9522c30c62e41804b6dfe97a7b0310a81f3f3810c6e2"
+        },
+        "cpu-ready-17664.json": {
+          "bytes": 45,
+          "sha256": "7ddd8f81ba5e008424e6dbd1d35ce1131e2a5c03c8e52faf1484a7d1fb01a314"
+        },
+        "cpu-ready-19032.json": {
+          "bytes": 45,
+          "sha256": "14c7ba483240834544399fc397e4bf07ba0a03455652807248441f7a3808650d"
+        },
+        "cpu-ready-19168.json": {
+          "bytes": 45,
+          "sha256": "52ff1a2d68950578f69d7180a21b82a928fdb4f6287a96e74aa2cc82af057379"
+        },
+        "cpu-ready-20524.json": {
+          "bytes": 45,
+          "sha256": "6596acaf9f296923c873cd90f9cc104bf6112eae19d920637afeb6eadc10ad52"
+        },
+        "cpu-ready-20720.json": {
+          "bytes": 45,
+          "sha256": "4f2f3a6878ac5e478d6ab548a2c76ecb5f08e521046a600f0b8fc756e58f2b90"
+        },
+        "cpu-ready-21340.json": {
+          "bytes": 45,
+          "sha256": "f81ad04dcb90eddb883d6ac786f1a83ef13e181f350b28d7c180fa75080dc1f7"
+        },
+        "cpu-ready-22176.json": {
+          "bytes": 45,
+          "sha256": "89c83da18b9b151a2d1e08950aa0b0f9a16e9db1c865b322c6de7783daaaa129"
+        },
+        "cpu-ready-24460.json": {
+          "bytes": 45,
+          "sha256": "6ee16e150dca889080f6b43a0705ee36830af2849c2adeccde2e4e1da96279cf"
+        },
+        "cpu-ready-2472.json": {
+          "bytes": 44,
+          "sha256": "e13be77a0ace1b63898425c775be6787195dda4ee73e19905ada1ee4203641b6"
+        },
+        "cpu-ready-25508.json": {
+          "bytes": 45,
+          "sha256": "1e1670ccb4a3fafaec17c56c511cd7c4dd89dcdcff83d47e63af12a57e54a74d"
+        },
+        "cpu-ready-25748.json": {
+          "bytes": 45,
+          "sha256": "c8e22f263a9c39f367caac5cef15552d13adcfd9540edf23507b3cf5a3471f6a"
+        },
+        "cpu-ready-29368.json": {
+          "bytes": 45,
+          "sha256": "4b66ff687cf9b3e58a31a3670cb58ea450a433e5cb8f07630563ef3c8efc6af1"
+        },
+        "cpu-ready-29848.json": {
+          "bytes": 45,
+          "sha256": "b9f6f60417d8b869695ade7d39367d27527f3cd203fba8f03dbdccb3f67071f3"
+        },
+        "cpu-ready-32136.json": {
+          "bytes": 45,
+          "sha256": "0cff0b66150776ac1e8263ce8698f1c8314501434c51ea7058d02ce827ed3b42"
+        },
+        "cpu-ready-7324.json": {
+          "bytes": 44,
+          "sha256": "d6efce85a878f689adfe638a5da203845b4e90eac7373ba41ee83cbb1ed5aca0"
+        },
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 679936,
+          "sha256": "cfcf24485de12fe25516303bf84deec890fb181a688832e11e8ed6095dfb7961"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "go": {
+          "bytes": 764,
+          "sha256": "b1a187036e046cbe4a62e8ba1bbba405f7fc3287699da78576bb1874479601e8"
+        },
+        "gpu.json": {
+          "bytes": 4866,
+          "sha256": "e9544ddbd5b85f26797abe5716ad862d7085e56107064cf2f5744924de8ab398"
+        },
+        "gpu.ready": {
+          "bytes": 536,
+          "sha256": "55b8ec0da4c1a81c1d218859450465e3dc287721ef8f6144481445e73b15cbfd"
+        },
+        "launch.json": {
+          "bytes": 12346,
+          "sha256": "d7c07856776f24f542fc9eeb6805ee81337bf44e36ee6273bf496b708f324f64"
+        },
+        "launch.native.json": {
+          "bytes": 1686,
+          "sha256": "dc78da19ddbbb859a83212b38010892bcbeedf61c37de36580e9a29258ad3062"
+        },
+        "launch.result.json": {
+          "bytes": 1104,
+          "sha256": "9a41418cdef40c3f37e6275a2ef4ac01323004b36cfba1cf7846c19d4db4369f"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 7291,
+          "sha256": "1b45ab3af09327f75a8177732787502ea3cc636e16f89d935fc99568db96cf3c"
+        }
+      }
+    },
+    "d400-joint-n128-w16-b": {
+      "cpu_digest": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+      "device_ns": 652120,
+      "gpu_digest": "5234137a1c4304cc1f0d4bf656f70643c3ecc9c5d0fa8f42a0225781230a6c29",
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 95000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 21,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 90000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 20312500,
+          "peak_process_commit": 83443712,
+          "peak_tree_commit": 349605888,
+          "read_bytes": 73433333,
+          "total_processes": 20,
+          "user_100ns": 79531250,
+          "write_bytes": 11178269
+        },
+        "minimum_available_host_bytes": 48266752000,
+        "peak_active_processes": 20,
+        "stop": null,
+        "wall_ms": 2139
+      },
+      "qpc_overlap": 5,
+      "raw_files": {
+        "cpu-ready-11232.json": {
+          "bytes": 45,
+          "sha256": "1ec0fc82aac46a36ff8cc897ca26311a88880692233ebc905cbd4c9022dc2707"
+        },
+        "cpu-ready-19392.json": {
+          "bytes": 45,
+          "sha256": "e104203fa9e1a66536d0e38d72b764ab1cab6cc0c09fa200fc5ff57bf9719931"
+        },
+        "cpu-ready-20628.json": {
+          "bytes": 45,
+          "sha256": "1166771ac92f0192a45c4345e89a0cbcb7c5d7189805d8410c523efa0f7dca81"
+        },
+        "cpu-ready-21628.json": {
+          "bytes": 45,
+          "sha256": "9b8b8e7df0b503ee58078100450dcef3e967d299fd4d6545c5e8eddb54048154"
+        },
+        "cpu-ready-22144.json": {
+          "bytes": 45,
+          "sha256": "07f5037aba68c9be19403340b8a4dfb227236b711be82bfe6fe909bc50310bc6"
+        },
+        "cpu-ready-23708.json": {
+          "bytes": 45,
+          "sha256": "de0282de346bbaf1d44be5013a231e47463a05cdb0d2eec045d31f07924556c2"
+        },
+        "cpu-ready-25136.json": {
+          "bytes": 45,
+          "sha256": "7d3cf8d6906d4d819fd544fb7e69bb16c8635130cde0dbd2541995351fd597a9"
+        },
+        "cpu-ready-26620.json": {
+          "bytes": 45,
+          "sha256": "a18259f39f4b6621cdeb3c49912e0e028ba2eb2a4ad0ad0e42c951175799b4a1"
+        },
+        "cpu-ready-27428.json": {
+          "bytes": 45,
+          "sha256": "869ae22671bf318ae93166fd4968ffa8793ba621f2e6091378e3fec02320797c"
+        },
+        "cpu-ready-28816.json": {
+          "bytes": 45,
+          "sha256": "94aac16d972a373555a4524c6f41baa839bd3b93a85ec816c612f93750094baa"
+        },
+        "cpu-ready-29036.json": {
+          "bytes": 45,
+          "sha256": "9a17fc686cb7ab24ff9f003fdc3f538d26241baf796e9901a12a35bdcf59c03f"
+        },
+        "cpu-ready-30628.json": {
+          "bytes": 45,
+          "sha256": "bd3bbca34a2c486642018aa28b961a6ffe0b0cf01b2c61b9e25631bd0786d6af"
+        },
+        "cpu-ready-30712.json": {
+          "bytes": 45,
+          "sha256": "b02d204a8debf7f23fc694d500ab64dfd872e3a864fed6150d161d27dc3c0dc8"
+        },
+        "cpu-ready-3160.json": {
+          "bytes": 44,
+          "sha256": "dc4825adbfa179d4b6e7341757eae6ebf8b240200f85cee0b4668e6226c723cc"
+        },
+        "cpu-ready-3212.json": {
+          "bytes": 44,
+          "sha256": "eaf45bbfc8604a9828d16535412ec8890efea56c9d2d07ebb3cff63c2b4389db"
+        },
+        "cpu-ready-32296.json": {
+          "bytes": 45,
+          "sha256": "06cea5059bae5ecc3faa6a4422ff6b7e842b3fc25e1e4d4a167929129562b2d6"
+        },
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 679936,
+          "sha256": "e34ca0da661a8e0c52f64caaa89307625464aecb847cbbb8d8c06c902d9d86c1"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "go": {
+          "bytes": 764,
+          "sha256": "ac81961b4884d7b5f34a4795f804de64f225d373971740d9881ab01650385312"
+        },
+        "gpu.json": {
+          "bytes": 4855,
+          "sha256": "5b110ea7c2b447f1af257a0faa5de53d6c936f53545cabeb529df0ae13afbcf2"
+        },
+        "gpu.ready": {
+          "bytes": 535,
+          "sha256": "0ea71c3ed18b995be338056abe432db271e30ad4217269a2eb10ad7135418daf"
+        },
+        "launch.json": {
+          "bytes": 12346,
+          "sha256": "9101e4a8b45450d886f0e732ccffd88ca9041510a3112a3d6cc301f83696d3ce"
+        },
+        "launch.native.json": {
+          "bytes": 1688,
+          "sha256": "88fe8c5d14a3516be9320cb03f0e1a5d2479998831f890f29b7288f537a51291"
+        },
+        "launch.result.json": {
+          "bytes": 1106,
+          "sha256": "30849b43434bae35b5f6ec43175b4d6370b6b21e7d7f11efd4106b3d621d9e6b"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 7322,
+          "sha256": "1014f7ba2a2a84225c48aae24302aa01c319af1f43a7055c7946e0c1a94f0cf3"
+        }
+      }
+    },
+    "d400-joint-n128-w8-a": {
+      "cpu_digest": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+      "device_ns": 130520,
+      "gpu_digest": "5234137a1c4304cc1f0d4bf656f70643c3ecc9c5d0fa8f42a0225781230a6c29",
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 95000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 13,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 90000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 15781250,
+          "peak_process_commit": 87801856,
+          "peak_tree_commit": 228114432,
+          "read_bytes": 53395191,
+          "total_processes": 12,
+          "user_100ns": 51875000,
+          "write_bytes": 15447423
+        },
+        "minimum_available_host_bytes": 48573689856,
+        "peak_active_processes": 12,
+        "stop": null,
+        "wall_ms": 2503
+      },
+      "qpc_overlap": 8,
+      "raw_files": {
+        "cpu-ready-24816.json": {
+          "bytes": 45,
+          "sha256": "d015a7d5fe4381fc8c9a956367a3cd63804bd1e379fe19141c89c7ff037ab1a5"
+        },
+        "cpu-ready-26272.json": {
+          "bytes": 45,
+          "sha256": "873b34abb16711929e90d8146d99af119d37adc7192c8794a8f70b4e3ca08a80"
+        },
+        "cpu-ready-26828.json": {
+          "bytes": 45,
+          "sha256": "d47ea7f8e1a2379bd1754ac6838a8d316dd146ddd079e84a08bda5bda7ecaa9d"
+        },
+        "cpu-ready-28864.json": {
+          "bytes": 45,
+          "sha256": "67dc923e6e51c056c2ae9bd41187923911bd7920723830e5da4678d278945f72"
+        },
+        "cpu-ready-30428.json": {
+          "bytes": 45,
+          "sha256": "42b2ffb1c158f94c34842e474ed3653184a24ac9c15cdfb83f5bc23fcbd06b30"
+        },
+        "cpu-ready-30760.json": {
+          "bytes": 45,
+          "sha256": "5f6ee9ca4a4be99a1343f4a2f73a894b147ba6c2193e86d17e3d7a495c8e89c6"
+        },
+        "cpu-ready-32004.json": {
+          "bytes": 45,
+          "sha256": "db161bbab2c10296218edc191b630f7f25a2f2c6e76d7a2b15be4f329dcc37c2"
+        },
+        "cpu-ready-5592.json": {
+          "bytes": 44,
+          "sha256": "0bb2a44c0ea1fdf94df07be6941344d0b2e0c01401422437444fa152f9739436"
+        },
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 671744,
+          "sha256": "71ccf102ddfe57641b96f9dfb2cd8591433b8f5d513ad07ba7c63b8c5b384134"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "go": {
+          "bytes": 405,
+          "sha256": "6ecb46abb2a11f38e99ade34afbf2f898e440210d0f1895a5fd7df015d5b9a80"
+        },
+        "gpu.json": {
+          "bytes": 4841,
+          "sha256": "1b942aa2532709a46b5dff17e4b23b8a452ceb67b6a10c1d9a2e7cc8c0b9ec14"
+        },
+        "gpu.ready": {
+          "bytes": 535,
+          "sha256": "d64a42ff087a87e1c9aba1553253175ab8c289adfc29bf4c1c2e3814b6efd78d"
+        },
+        "launch.json": {
+          "bytes": 12344,
+          "sha256": "1728d14746a156f92e7b37aba2e0485735527b973fb37ff7e097b0a8c7fcd268"
+        },
+        "launch.native.json": {
+          "bytes": 1685,
+          "sha256": "fcff86ed721ed70175544a6134ebc0c9e87e9d1b8edb1ff2e0a6338a8ac44823"
+        },
+        "launch.result.json": {
+          "bytes": 1103,
+          "sha256": "e770dd7a95bf8f0e53e17cbe06a3443f1f92c734d1633c5833aa4cddba24859f"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 6802,
+          "sha256": "4f34e7672c5c7613c0a4e872240fcfed6744207671ab50a929b8c6c3b11499e2"
+        }
+      }
+    },
+    "d400-joint-n128-w8-b": {
+      "cpu_digest": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+      "device_ns": 389440,
+      "gpu_digest": "5234137a1c4304cc1f0d4bf656f70643c3ecc9c5d0fa8f42a0225781230a6c29",
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 95000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 13,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 90000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 11875000,
+          "peak_process_commit": 84152320,
+          "peak_tree_commit": 227348480,
+          "read_bytes": 53377831,
+          "total_processes": 12,
+          "user_100ns": 56093750,
+          "write_bytes": 15507316
+        },
+        "minimum_available_host_bytes": 48388235264,
+        "peak_active_processes": 12,
+        "stop": null,
+        "wall_ms": 2141
+      },
+      "qpc_overlap": 8,
+      "raw_files": {
+        "cpu-ready-18804.json": {
+          "bytes": 45,
+          "sha256": "c3d065e058cfcce79009c26d5e45c8c633fca4a9f04b5769caa102c6acd02f02"
+        },
+        "cpu-ready-19520.json": {
+          "bytes": 45,
+          "sha256": "745ebcceebcce081586a9e83c9d0fea66c70001eb2568985412da48baa426311"
+        },
+        "cpu-ready-21976.json": {
+          "bytes": 45,
+          "sha256": "2f8c2e2a5b75a0653514b2547d2cd5370a243cb09c03bb268e67ced9f40626c5"
+        },
+        "cpu-ready-23656.json": {
+          "bytes": 45,
+          "sha256": "77537deae48f77a56e87680247d5937fa59d192ceea1b1456597d27f87c11faa"
+        },
+        "cpu-ready-28900.json": {
+          "bytes": 45,
+          "sha256": "876fbff66b45212957631ddfdd9e435826d8a905b242429566db94e4326103c5"
+        },
+        "cpu-ready-31984.json": {
+          "bytes": 45,
+          "sha256": "08c5f6216d17cbb1cc5d6bb4a4621f99f60d49073cdd110e5a085e4d33022a4c"
+        },
+        "cpu-ready-32672.json": {
+          "bytes": 45,
+          "sha256": "6b61112104e0c0f757c44be924e323eec7c9ee966b38159c6eb44610bd387f69"
+        },
+        "cpu-ready-7812.json": {
+          "bytes": 44,
+          "sha256": "306798e9873ee0eca117c2b33f62de5cb98811f628312adcb21d7b1d21841089"
+        },
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 679936,
+          "sha256": "ec9da0200f98165b4fa4a6cc4402f8296412d3df4a132950b971da2b0e0609ed"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "go": {
+          "bytes": 405,
+          "sha256": "67334eb2ac59ca08b71722389fae5ca36b8b8f0d1c3bfbb9338661149a12c6c7"
+        },
+        "gpu.json": {
+          "bytes": 4854,
+          "sha256": "819494de2ebb3fa798e1f0fc57c7fa1fa88ada09b140474f8840a71eb1837534"
+        },
+        "gpu.ready": {
+          "bytes": 536,
+          "sha256": "e66181875bdd576a5756686fba58c238573704c5e7e3881e992fa02437d32f41"
+        },
+        "launch.json": {
+          "bytes": 12344,
+          "sha256": "7fa061fb1b7abf8fa10b838edbd80655df83967c5a576f846f9f0c3233a310d4"
+        },
+        "launch.native.json": {
+          "bytes": 1683,
+          "sha256": "6a569caa1c693da280de97c025c3cca8ca3cef57938b25d787cbc3ecf91326e8"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "379f585e98dbd19bc550db3f8a5d10d0b0a185fd638b3ad0e3b3d5abd0cab56f"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 6857,
+          "sha256": "e3e663642ba0a25f396f0277bf0fd24dee0357ab223715a227bdf0ea63a095f6"
+        }
+      }
+    }
+  },
+  "control": {
+    "controls_sha256": "ba5d497740efb7d5969aade0d6cb5a6b43142df3bcb85e89e00b17d2e9d231ef",
+    "cumulative": {
+      "cpu_ms": 2032,
+      "read_stop_bytes": 75349529,
+      "wall_ms": 990,
+      "write_stop_bytes": 4281573
+    },
+    "exact_raw_sha256": {
+      "continuation-ledger.json": "7286e878c8981e86ea7bab81e2d71519a771f5e1bd0efb36bafc887727c69dfa",
+      "interrupted-ledger.json": "e4ee4aa2f787bc3fdac3ee5a56cc6f20592dcd054007decec0b7f453294a140a",
+      "pause-ledger.json": "f8c5de702f40dafe6ce17ff9f8a36e71b1e50106aede4d57a1ddd4fefaf6b822"
+    },
+    "final": {
+      "all_charges": 64,
+      "charge_states": {
+        "committed": 64
+      },
+      "complete": true,
+      "ordered_score_and_identity_sha256": "df18a70f27780bb9393d6c068839526363adf7a8f928efc6aa3281d5aa5cdb78",
+      "sampled_exact_scores": 128,
+      "scope": {
+        "slot-00": 4096,
+        "slot-01": 4096,
+        "slot-02": 4096,
+        "slot-03": 4096
+      },
+      "units_by_worker": {
+        "18224": 3328,
+        "19320": 3328,
+        "20908": 3328,
+        "22676": 512,
+        "26772": 3328,
+        "29124": 1024,
+        "30292": 768,
+        "6168": 768
+      }
+    },
+    "initial": {
+      "all_charges": 12,
+      "charge_states": {
+        "committed": 12
+      },
+      "complete": false,
+      "ordered_score_and_identity_sha256": "6aaf0cf0bbea74883fff10bbccff2fcc8a20c1187623c3485fc8551ac622fb0c",
+      "sampled_exact_scores": 24,
+      "scope": {
+        "slot-00": 1024,
+        "slot-01": 768,
+        "slot-02": 768,
+        "slot-03": 512
+      },
+      "units_by_worker": {
+        "22676": 512,
+        "29124": 1024,
+        "30292": 768,
+        "6168": 768
+      }
+    },
+    "interrupted": {
+      "all_charges": 10,
+      "charge_states": {
+        "committed": 7,
+        "reserved": 3
+      },
+      "complete": false,
+      "ordered_score_and_identity_sha256": "a2f3374794b0c6aa0c6d7fa075e44765312c756dbf7d6a4322351cbad6254c87",
+      "sampled_exact_scores": 14,
+      "scope": {
+        "slot-00": 512,
+        "slot-01": 512,
+        "slot-02": 512,
+        "slot-03": 256
+      },
+      "units_by_worker": {
+        "28900": 256,
+        "31460": 512,
+        "31644": 512,
+        "9576": 512
+      }
+    },
+    "native": {
+      "interrupt": {
+        "controller": {
+          "cpu_100ns": 0,
+          "read_bytes": 127676,
+          "write_bytes": 10
+        },
+        "native": {
+          "exit_code": 90,
+          "initial_limits": {
+            "cpu_ms": 90000,
+            "log_stop_bytes": 4194304,
+            "memory_bytes": 2147483648,
+            "processes": 7,
+            "read_stop_bytes": 536870912,
+            "wall_ms": 95000,
+            "write_stop_bytes": 268435456
+          },
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 1875000,
+            "peak_process_commit": 21487616,
+            "peak_tree_commit": 81506304,
+            "read_bytes": 37352552,
+            "total_processes": 6,
+            "user_100ns": 4375000,
+            "write_bytes": 726211
+          },
+          "minimum_available_host_bytes": 48530890752,
+          "peak_active_processes": 6,
+          "stop": "D400 disposable real interruption after a committed receipt",
+          "wall_ms": 385
+        },
+        "scheduler": null
+      },
+      "pause": {
+        "controller": {
+          "cpu_100ns": 312500,
+          "read_bytes": 287577,
+          "write_bytes": 10
+        },
+        "native": {
+          "exit_code": 0,
+          "initial_limits": {
+            "cpu_ms": 90000,
+            "log_stop_bytes": 4194304,
+            "memory_bytes": 2147483648,
+            "processes": 7,
+            "read_stop_bytes": 536870912,
+            "wall_ms": 95000,
+            "write_stop_bytes": 268435456
+          },
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 2656250,
+            "peak_process_commit": 20271104,
+            "peak_tree_commit": 80240640,
+            "read_bytes": 37441913,
+            "total_processes": 6,
+            "user_100ns": 5937500,
+            "write_bytes": 1030924
+          },
+          "minimum_available_host_bytes": 48523202560,
+          "peak_active_processes": 6,
+          "stop": null,
+          "wall_ms": 489
+        },
+        "scheduler": {
+          "id": "d400-cpu-orderly",
+          "metrics": {
+            "committed_chunks": 12,
+            "coordinator_cpu_seconds": 0.0625,
+            "cpu_score_batches": 12,
+            "device_qualification": {
+              "reason": "GPU disabled by frozen manifest",
+              "status": "disabled"
+            },
+            "effective_workers": 4,
+            "fallback_reasons": {},
+            "gpu_batches": 0,
+            "gpu_candidates": 0,
+            "gpu_kernel_ns": null,
+            "gpu_profiled_batches": 0,
+            "gpu_queue_ns": null,
+            "gpu_shared_buffer_peak": 0,
+            "gpu_utilization_percent": null,
+            "host_pid": 27560,
+            "logical_evidence_bytes": 10933,
+            "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+            "package_energy_joules": null,
+            "peak_active": 4,
+            "peak_backlog": 1,
+            "peak_resident_bytes": 26324992,
+            "reason": "operator pause",
+            "sampled_storage_peak": 114744,
+            "status": "paused",
+            "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+            "wall_seconds": 0.21444830001564696,
+            "worker_cpu_scope": "returned chunks only",
+            "worker_cpu_seconds": 0.109375,
+            "workspace_bytes": 691544,
+            "writer_bytes": 624587
+          },
+          "reason": "operator pause",
+          "status": "paused"
+        }
+      },
+      "resume": {
+        "controller": {
+          "cpu_100ns": 156250,
+          "read_bytes": 0,
+          "write_bytes": 10
+        },
+        "native": {
+          "exit_code": 0,
+          "initial_limits": {
+            "cpu_ms": 89109,
+            "log_stop_bytes": 4194304,
+            "memory_bytes": 2147483648,
+            "processes": 7,
+            "read_stop_bytes": 499141422,
+            "wall_ms": 94511,
+            "write_stop_bytes": 267404522
+          },
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 2812500,
+            "peak_process_commit": 20549632,
+            "peak_tree_commit": 79687680,
+            "read_bytes": 37620039,
+            "total_processes": 6,
+            "user_100ns": 8437500,
+            "write_bytes": 3250629
+          },
+          "minimum_available_host_bytes": 48523051008,
+          "peak_active_processes": 6,
+          "stop": null,
+          "wall_ms": 501
+        },
+        "scheduler": {
+          "id": "d400-cpu-orderly",
+          "metrics": {
+            "committed_chunks": 52,
+            "coordinator_cpu_seconds": 0.046875,
+            "cpu_score_batches": 52,
+            "device_qualification": {
+              "reason": "GPU disabled by frozen manifest",
+              "status": "disabled"
+            },
+            "effective_workers": 4,
+            "fallback_reasons": {},
+            "gpu_batches": 0,
+            "gpu_candidates": 0,
+            "gpu_kernel_ns": null,
+            "gpu_profiled_batches": 0,
+            "gpu_queue_ns": null,
+            "gpu_shared_buffer_peak": 0,
+            "gpu_utilization_percent": null,
+            "host_pid": 13684,
+            "logical_evidence_bytes": 47523,
+            "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+            "package_energy_joules": null,
+            "peak_active": 4,
+            "peak_backlog": 1,
+            "peak_resident_bytes": 128143360,
+            "reason": "all registered streams complete",
+            "sampled_storage_peak": 1614304,
+            "status": "complete",
+            "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+            "wall_seconds": 0.30818100000033155,
+            "worker_cpu_scope": "returned chunks only",
+            "worker_cpu_seconds": 0.375,
+            "workspace_bytes": 3002744,
+            "writer_bytes": 3045144
+          },
+          "reason": "all registered streams complete",
+          "status": "complete"
+        }
+      },
+      "stale": {
+        "controller": {
+          "cpu_100ns": 0,
+          "read_bytes": 0,
+          "write_bytes": 10
+        },
+        "native": {
+          "exit_code": 1,
+          "initial_limits": {
+            "cpu_ms": 90000,
+            "log_stop_bytes": 4194304,
+            "memory_bytes": 2147483648,
+            "processes": 7,
+            "read_stop_bytes": 536870912,
+            "wall_ms": 95000,
+            "write_stop_bytes": 268435456
+          },
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 625000,
+            "peak_process_commit": 13725696,
+            "peak_tree_commit": 15011840,
+            "read_bytes": 1560789,
+            "total_processes": 2,
+            "user_100ns": 312500,
+            "write_bytes": 535
+          },
+          "minimum_available_host_bytes": 48593371136,
+          "peak_active_processes": 2,
+          "stop": null,
+          "wall_ms": 110
+        },
+        "scheduler": null
+      }
+    },
+    "scope": "Disposable support only. Production evidence unopened.",
+    "status": "PASS"
+  },
+  "control_files": {
+    "CONTROL.json": {
+      "bytes": 6205,
+      "sha256": "1916099402a54f8d1c52c3e059c6aaf44e302d568225b0de8854b51e04c725a3"
+    },
+    "continuation-ledger.json": {
+      "bytes": 89717,
+      "sha256": "7286e878c8981e86ea7bab81e2d71519a771f5e1bd0efb36bafc887727c69dfa"
+    },
+    "d400-cpu-hard-stop/fixture/v5-coordinator.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "d400-cpu-hard-stop/fixture/v5.sqlite3": {
+      "bytes": 77824,
+      "sha256": "3e75469ea8d2e73cc9dde59562d654b80c8d9574029b488dbc37628dc77057ed"
+    },
+    "d400-cpu-hard-stop/fixture/v5.sqlite3-shm": {
+      "bytes": 32768,
+      "sha256": "2efe58650ac3ad456dff8e1f4bca507778c245ffb8fc63ac170d3a094769531c"
+    },
+    "d400-cpu-hard-stop/fixture/v5.sqlite3-wal": {
+      "bytes": 374952,
+      "sha256": "36ca3736f96c484d72cbc10c1f0170da379afa55a66395e5579ee1011f2e46c6"
+    },
+    "d400-cpu-hard-stop/launch.json": {
+      "bytes": 11881,
+      "sha256": "834fd4fba35578d675b05d040c0107021c8cce725b0a3322515cf5dc18637e8b"
+    },
+    "d400-cpu-hard-stop/launch.native.json": {
+      "bytes": 635,
+      "sha256": "76a5c55f33527d5d132d60ded941c33b7352652414e9a087c5353e4df04b16a3"
+    },
+    "d400-cpu-hard-stop/launch.ready": {
+      "bytes": 158,
+      "sha256": "e644badd1c08c7ec725e84ae8df242f0601a9add2dc4ece5c4758b3c2f4f87d5"
+    },
+    "d400-cpu-hard-stop/launch.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-hard-stop/launch.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-orderly/fixture/v5-coordinator.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "d400-cpu-orderly/fixture/v5.sqlite3": {
+      "bytes": 176128,
+      "sha256": "0660e063f5458a92fe218ea67c7fe08ee9b022b8d120e08d88d846da17555ae8"
+    },
+    "d400-cpu-orderly/fixture/v5.sqlite3-shm": {
+      "bytes": 32768,
+      "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+    },
+    "d400-cpu-orderly/fixture/v5.sqlite3-wal": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-orderly/launch.json": {
+      "bytes": 11879,
+      "sha256": "1ccea7af0adc3430133fa93692a09ef626e2a7863fe706e7d23b58704ffb90eb"
+    },
+    "d400-cpu-orderly/launch.native.json": {
+      "bytes": 1632,
+      "sha256": "df04f75193cfd8b9bb07c29988b2e8c3af6d837c182c7001ba3c88a653198cd4"
+    },
+    "d400-cpu-orderly/launch.ready": {
+      "bytes": 154,
+      "sha256": "d76a129c11c172e444055da106d2543df5610fe8345ea29d00a633e77c67d378"
+    },
+    "d400-cpu-orderly/launch.result.json": {
+      "bytes": 1054,
+      "sha256": "79d37e0350e67ef65beedff8282d8859e504adbc5d1ec38278f6e7741af01b42"
+    },
+    "d400-cpu-orderly/launch.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-orderly/launch.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-orderly/resume.json": {
+      "bytes": 11880,
+      "sha256": "e3fae3f9c1ccfdae089acb49460fea30e983831492490d7e731ee6095a9c870f"
+    },
+    "d400-cpu-orderly/resume.native.json": {
+      "bytes": 1668,
+      "sha256": "048036467ef2d5195446080594232d19623920a1c36a5101a93d69da7e355ddc"
+    },
+    "d400-cpu-orderly/resume.ready": {
+      "bytes": 154,
+      "sha256": "d76a129c11c172e444055da106d2543df5610fe8345ea29d00a633e77c67d378"
+    },
+    "d400-cpu-orderly/resume.result.json": {
+      "bytes": 1095,
+      "sha256": "f809d6b66a23b28f05abaadd6b49a4a4201bd7ffd0b0b14f6d276617f1c28d1d"
+    },
+    "d400-cpu-orderly/resume.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-orderly/resume.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "d400-cpu-stale/launch.json": {
+      "bytes": 11877,
+      "sha256": "b301f988591a4c29e7400e62e7f377534b3ab4d9a148f994b36242e68b6061b2"
+    },
+    "d400-cpu-stale/launch.native.json": {
+      "bytes": 566,
+      "sha256": "66e095b85c7f9ebe8c6ac5becb48029f96475617995a45fee440af0940333c5f"
+    },
+    "d400-cpu-stale/launch.stderr": {
+      "bytes": 535,
+      "sha256": "7ee2819a052dbbd9fcac06e977fe0edb465db672fff9e9a06f51e30b3e49f2f9"
+    },
+    "d400-cpu-stale/launch.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "interrupted-ledger.json": {
+      "bytes": 10060,
+      "sha256": "e4ee4aa2f787bc3fdac3ee5a56cc6f20592dcd054007decec0b7f453294a140a"
+    },
+    "pause-ledger.json": {
+      "bytes": 16808,
+      "sha256": "f8c5de702f40dafe6ce17ff9f8a36e71b1e50106aede4d57a1ddd4fefaf6b822"
+    }
+  },
+  "control_scope_path": "runs/d400-cpu-continuity-a",
+  "fixture_scope": "Disposable raw V5 CPU scoring and bounded mixed workloads only",
+  "matrix": {
+    "d400-cpu-n12-w1-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "31604": 65536
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 723056,
+        "write_bytes": 0
+      },
+      "config_sha256": "8349e7dac326064df19568c1b546c0059a25c3ea85c5d2029d7fd1bbcba4c632",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 1.0625,
+      "cpu_share_visible_pct": 2.02953086797066,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w1-a",
+      "max_pending": 1,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 4,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 781250,
+          "peak_process_commit": 20496384,
+          "peak_tree_commit": 32821248,
+          "read_bytes": 30703179,
+          "total_processes": 3,
+          "user_100ns": 9687500,
+          "write_bytes": 14670561
+        },
+        "minimum_available_host_bytes": 48082292736,
+        "peak_active_processes": 3,
+        "stop": null,
+        "wall_ms": 1636
+      },
+      "proposals_per_s": 40058.67970660147,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 417792,
+          "sha256": "ffb03a969bf3e82e6ba07ff94e1778c97d3d8328ff1d462f643cc5cc8f79e230"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11895,
+          "sha256": "8349e7dac326064df19568c1b546c0059a25c3ea85c5d2029d7fd1bbcba4c632"
+        },
+        "launch.native.json": {
+          "bytes": 1674,
+          "sha256": "94dc7f5e20441726e72823b766ecf11c65a45fd1132f3e4229cf5d845cdd398a"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "b1b0a45a2b0bd64211ddb19d7a77bbdff19b7f9b1638914d54166409d80d301f"
+        },
+        "launch.result.json": {
+          "bytes": 1097,
+          "sha256": "5ec742db6a48a0a26e967da98bfb60d9a3187c41430d4271044a5a608ce55e52"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2479,
+          "sha256": "c546386959ca44813f5dce4f9946d43cb13b6ae9defb0485c8b6f3307d9d8d12"
+        }
+      }
+    },
+    "d400-cpu-n12-w16-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "13684": 1536,
+          "13712": 1536,
+          "14956": 2048,
+          "16976": 9472,
+          "19544": 4864,
+          "20208": 2560,
+          "24940": 3584,
+          "26264": 8192,
+          "27708": 1792,
+          "27816": 3584,
+          "29812": 7168,
+          "29868": 2048,
+          "31372": 1792,
+          "32192": 2560,
+          "4344": 5376,
+          "660": 7424
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 723056,
+        "write_bytes": 0
+      },
+      "config_sha256": "72e232e9af6952944e8fd47d93cc24d674091f5495ef52912d67b76cef71c3bf",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 3.875,
+      "cpu_share_visible_pct": 17.575290275761976,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w16-a",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 12031250,
+          "peak_process_commit": 20459520,
+          "peak_tree_commit": 257957888,
+          "read_bytes": 68462969,
+          "total_processes": 18,
+          "user_100ns": 26718750,
+          "write_bytes": 5068166
+        },
+        "minimum_available_host_bytes": 48644022272,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 689
+      },
+      "proposals_per_s": 95117.56168359943,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 417792,
+          "sha256": "bb2b25dc5129b145c17b0d7af267c894fe62c271aa7c0b2a5ccb971828e05a1c"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "72e232e9af6952944e8fd47d93cc24d674091f5495ef52912d67b76cef71c3bf"
+        },
+        "launch.native.json": {
+          "bytes": 1681,
+          "sha256": "0571a55a5e6544f6a49b616f326f90fd0e75cc2c8baa2ad62b13d95438c265ad"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "4dd7152239290f44fd98d3b6d2df40901ae2ef05e6c01ce9160097bcdce1654d"
+        },
+        "launch.result.json": {
+          "bytes": 1104,
+          "sha256": "8174aa8aa48490447c442b6e428fd7b568346ed6caa4bda05c8b7db862568ad0"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2677,
+          "sha256": "b9544d8bc31dabdb2b8a72b1a66f29fd47b3fabad40dc4beb877b40eaa327db3"
+        }
+      }
+    },
+    "d400-cpu-n12-w16-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "13504": 5888,
+          "16192": 2560,
+          "17004": 4096,
+          "18248": 768,
+          "18256": 1792,
+          "18528": 3584,
+          "21668": 1024,
+          "24564": 7680,
+          "25472": 7936,
+          "26628": 6912,
+          "26928": 1792,
+          "27768": 2816,
+          "29548": 2304,
+          "30764": 2048,
+          "31736": 5120,
+          "5828": 9216
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 727152,
+        "write_bytes": 0
+      },
+      "config_sha256": "36469cbf30748e416cf5863323f71b4cdfc025ecfb1a8b2a44d59f046ea698b0",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 3.921875,
+      "cpu_share_visible_pct": 19.484673092209857,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w16-b",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 12968750,
+          "peak_process_commit": 21536768,
+          "peak_tree_commit": 260505600,
+          "read_bytes": 68467779,
+          "total_processes": 18,
+          "user_100ns": 26250000,
+          "write_bytes": 5199982
+        },
+        "minimum_available_host_bytes": 48533565440,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 629
+      },
+      "proposals_per_s": 104190.77901430843,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 421888,
+          "sha256": "6a26cf9be050b81730f74217ce1230a7a92a9f39374203f77c8f8af91714f794"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "36469cbf30748e416cf5863323f71b4cdfc025ecfb1a8b2a44d59f046ea698b0"
+        },
+        "launch.native.json": {
+          "bytes": 1681,
+          "sha256": "81afbccf3fdafd54ba968f357e81313fcae0c87bf9b4bce5f68bbcbf191294e8"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "0b0b3c65a62a31a5462d1feda380418b2d4db92abea1a017510a5b16c0dbb089"
+        },
+        "launch.result.json": {
+          "bytes": 1104,
+          "sha256": "b05cf25feabadd254fe679fa5519e55a166c4e098c21732cc9c334c472beda6a"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2678,
+          "sha256": "09c33f079b5ff760190e064dc2fcdd43451c9885130f9445168ae8fd24be0433"
+        }
+      }
+    },
+    "d400-cpu-n12-w32-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "17664": 3072,
+          "18000": 1792,
+          "2228": 10496,
+          "24124": 6656,
+          "25444": 7424,
+          "28124": 8192,
+          "28384": 12544,
+          "28820": 3584,
+          "656": 11776
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 727152,
+        "write_bytes": 0
+      },
+      "config_sha256": "dec630571d1fff645520224b60532ddc7087bc63b37007845553a2bf281b4ed6",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 6.78125,
+      "cpu_share_visible_pct": 26.065690344403446,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w32-a",
+      "max_pending": 32,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 35,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 21718750,
+          "peak_process_commit": 20385792,
+          "peak_tree_commit": 381239296,
+          "read_bytes": 103561138,
+          "total_processes": 32,
+          "user_100ns": 45781250,
+          "write_bytes": 3933290
+        },
+        "minimum_available_host_bytes": 48504463360,
+        "peak_active_processes": 32,
+        "stop": null,
+        "wall_ms": 813
+      },
+      "proposals_per_s": 80610.08610086101,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 421888,
+          "sha256": "0d4a01e883ec94dc33061916fae456501746f1a7d4778556aa844d6c039cf8df"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "dec630571d1fff645520224b60532ddc7087bc63b37007845553a2bf281b4ed6"
+        },
+        "launch.native.json": {
+          "bytes": 1687,
+          "sha256": "4f28b703080c9661767dca5515c4a87a7d82d5ea3b9da321708c5a4fc7cc555e"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "8c1d07ac35d07b606e76ea070f487228cfec5f1aeb4e72b80b855839962dfad6"
+        },
+        "launch.result.json": {
+          "bytes": 1104,
+          "sha256": "afd3d7666b882fd09b29542c869b5832a566e7458594e96cadd4409d8c1886e7"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2595,
+          "sha256": "c7221f4d4f345b03f3200348f6cd8d7bd4b29ea837ba7e73f698c223271d904f"
+        }
+      }
+    },
+    "d400-cpu-n12-w4-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "11980": 16896,
+          "19720": 15872,
+          "26828": 17152,
+          "31812": 15616
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 727152,
+        "write_bytes": 0
+      },
+      "config_sha256": "9191316457dbbb02f1b0e1caa1b88859ea09de763963f66eb6922db5e6ec046d",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 1.484375,
+      "cpu_share_visible_pct": 5.879178548795944,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w4-a",
+      "max_pending": 4,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 7,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 4218750,
+          "peak_process_commit": 20238336,
+          "peak_tree_commit": 79187968,
+          "read_bytes": 38258404,
+          "total_processes": 6,
+          "user_100ns": 10625000,
+          "write_bytes": 12193019
+        },
+        "minimum_available_host_bytes": 48811634688,
+        "peak_active_processes": 6,
+        "stop": null,
+        "wall_ms": 789
+      },
+      "proposals_per_s": 83062.10392902407,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 421888,
+          "sha256": "44398989fd78ea934fcad2cc19d8ad4d92bfd92f2a7d55b656f96b726ce1d7c1"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11895,
+          "sha256": "9191316457dbbb02f1b0e1caa1b88859ea09de763963f66eb6922db5e6ec046d"
+        },
+        "launch.native.json": {
+          "bytes": 1674,
+          "sha256": "17dce0ed635c34f422bde3951ddd7de3ff62cebb8dbb7cae7c18c2087798f88a"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "37bdb9598a5456fd95dca88f457f6c1f2b6ebfb25e72dd363bf83a676f0d3e66"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "b65dc2495ff89d0e4bb798f59bc0100cdde4614eb144c0652be136cf9f1102a0"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2521,
+          "sha256": "3b141137196e49a1bf2bcc1a3de9da8f14c126164823bddd4bbe7f6d72336e57"
+        }
+      }
+    },
+    "d400-cpu-n12-w8-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "20848": 7168,
+          "21976": 8704,
+          "26516": 7424,
+          "27252": 9472,
+          "28872": 8704,
+          "31220": 6912,
+          "31664": 7680,
+          "6536": 9472
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 723056,
+        "write_bytes": 0
+      },
+      "config_sha256": "78ce97db86798bc28e71f11638c314f05dec1da7441d5453d723bfc5f39db3e1",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 1.9375,
+      "cpu_share_visible_pct": 9.718599518459069,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w8-a",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 6406250,
+          "peak_process_commit": 21049344,
+          "peak_tree_commit": 138313728,
+          "read_bytes": 48310193,
+          "total_processes": 10,
+          "user_100ns": 12968750,
+          "write_bytes": 7765001
+        },
+        "minimum_available_host_bytes": 48760139776,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 623
+      },
+      "proposals_per_s": 105194.22150882825,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 417792,
+          "sha256": "e6b3409bcf22bbdf838bec4d6746269234a6c3b739f12202e2f20af6329e31bb"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11896,
+          "sha256": "78ce97db86798bc28e71f11638c314f05dec1da7441d5453d723bfc5f39db3e1"
+        },
+        "launch.native.json": {
+          "bytes": 1675,
+          "sha256": "37d23c5a198f3ac2af66c558fedce6da8df28f9d60b206f0700b311d5e4a2d4e"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "155bca15e2293083450a2a68f0ad7d8975c175fc6f7a8e04d1ff6c20f136cea7"
+        },
+        "launch.result.json": {
+          "bytes": 1099,
+          "sha256": "f2456b82f6086f3137c6bd8b06caf621adc289fd657091cc796d2a461b121614"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2569,
+          "sha256": "925c6f8a80e3d6e47d809a784f3f051516568e6dd01e583b59a8b8388a658dab"
+        }
+      }
+    },
+    "d400-cpu-n12-w8-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "70ada38b31552801cc6b896852a123b774c0dc9172d8dd515f4f6b1653db77ff",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "14684": 8960,
+          "17140": 7168,
+          "25312": 6912,
+          "25432": 7680,
+          "26048": 9472,
+          "29516": 8448,
+          "30292": 9472,
+          "31076": 7424
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 727152,
+        "write_bytes": 0
+      },
+      "config_sha256": "ae579af4fe3eda91d8fc6acebe280cfe2aca6ac01566ec39e00a02f085ad2af3",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 1.96875,
+      "cpu_share_visible_pct": 9.509032071097373,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n12-w8-b",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 5625000,
+          "peak_process_commit": 20373504,
+          "peak_tree_commit": 137375744,
+          "read_bytes": 48314667,
+          "total_processes": 10,
+          "user_100ns": 14062500,
+          "write_bytes": 7591936
+        },
+        "minimum_available_host_bytes": 48643678208,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 647
+      },
+      "proposals_per_s": 101292.1174652241,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 421888,
+          "sha256": "57289733baeeedb628f7b5fe2ab9585d39a9c37fe908ce1dcf7e7c759c2b6e5e"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11896,
+          "sha256": "ae579af4fe3eda91d8fc6acebe280cfe2aca6ac01566ec39e00a02f085ad2af3"
+        },
+        "launch.native.json": {
+          "bytes": 1674,
+          "sha256": "bbb8e900f98fb2b139053670a3455148f3dbad7eb2c68e8d68bcc559347e4ee2"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "c33bfceeabef47bbeaeacec0328081cb103f4857944cd28ed6d4753e83d3b82a"
+        },
+        "launch.result.json": {
+          "bytes": 1098,
+          "sha256": "1537bd901b5422e4961ae5cafdcfa6b6b0002b6aca0f0c84503321720274e86c"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2569,
+          "sha256": "0378fec68895cff0d279ca01e06c3a9e6982d26c03c6db733cec7baa99797a06"
+        }
+      }
+    },
+    "d400-cpu-n128-w1-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "32452": 65536
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 886896,
+        "write_bytes": 0
+      },
+      "config_sha256": "0fa44c6a186152bdef614dc051527c568e2df6fd354287ff846720d4da40f314",
+      "controller": {
+        "cpu_100ns": 468750,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 3.296875,
+      "cpu_share_visible_pct": 2.7958573609226596,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w1-a",
+      "max_pending": 1,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 4,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 4375000,
+          "peak_process_commit": 20389888,
+          "peak_tree_commit": 33927168,
+          "read_bytes": 32378191,
+          "total_processes": 3,
+          "user_100ns": 28125000,
+          "write_bytes": 16502809
+        },
+        "minimum_available_host_bytes": 48729534464,
+        "peak_active_processes": 3,
+        "stop": null,
+        "wall_ms": 3685
+      },
+      "proposals_per_s": 17784.531886024422,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 581632,
+          "sha256": "5a007df4ca0d22e10392aead9a205ece63b633c1969a7e99d8f88a5bb1b2fc33"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11897,
+          "sha256": "0fa44c6a186152bdef614dc051527c568e2df6fd354287ff846720d4da40f314"
+        },
+        "launch.native.json": {
+          "bytes": 1680,
+          "sha256": "1b7ee46e4349f2433c0846b1f81e20a0b7778d516738e9cc825e8379a139e185"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "852cfd9fad4d0fea2019b26b2e1147cdb99b596954fb6881ccc900dc6ac8eeb6"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "19b0a9d0dfccea7f874160f3e3f3f2a9ef87a03f7dc18fa843c12311e6f07365"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2485,
+          "sha256": "1bd9ca6ccc87ef48f89239054718e9ca22d07100ffc07249411d15beecc59aee"
+        }
+      }
+    },
+    "d400-cpu-n128-w16-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "11452": 4864,
+          "17216": 3328,
+          "19904": 4864,
+          "20664": 3584,
+          "20680": 3328,
+          "21240": 4352,
+          "24044": 4608,
+          "26204": 3328,
+          "2988": 3840,
+          "31372": 4864,
+          "32144": 3840,
+          "32616": 4096,
+          "4436": 3584,
+          "7960": 4096,
+          "8860": 3840,
+          "9112": 5120
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 468750,
+        "read_bytes": 899184,
+        "write_bytes": 0
+      },
+      "config_sha256": "e7212058e72e3328ec7e259fac5c6f90099bd7d5d6c05b4ebff36bb8bbcedcb2",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 8.375,
+      "cpu_share_visible_pct": 26.303391959798994,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w16-a",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 12187500,
+          "peak_process_commit": 20299776,
+          "peak_tree_commit": 270721024,
+          "read_bytes": 70158491,
+          "total_processes": 18,
+          "user_100ns": 71406250,
+          "write_bytes": 11621905
+        },
+        "minimum_available_host_bytes": 48504999936,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 995
+      },
+      "proposals_per_s": 65865.32663316582,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 593920,
+          "sha256": "04b47e2ae1a0bc9063ff239e365d57f2ef3ff3f39c27e1fde454f2007e7b1287"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11900,
+          "sha256": "e7212058e72e3328ec7e259fac5c6f90099bd7d5d6c05b4ebff36bb8bbcedcb2"
+        },
+        "launch.native.json": {
+          "bytes": 1688,
+          "sha256": "1e79d80c18f9430cccd68eb37d76c5ded5d8fed8a729c9fd87d2839e76e95a5f"
+        },
+        "launch.ready": {
+          "bytes": 137,
+          "sha256": "48c65e04ec9a5bf68e6dbc0ed7ec6a333b19d2a7007f649d95ee4f32d7094a1d"
+        },
+        "launch.result.json": {
+          "bytes": 1105,
+          "sha256": "e4fe564ed095b3a68289aac29839bff3f799f9e515f62063c3be623efe116823"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2682,
+          "sha256": "603dba8283ea17a8e2641d9a8e25b37c17cdd8d1d13ea6cd65d0a69467ece8c2"
+        }
+      }
+    },
+    "d400-cpu-n128-w16-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "12836": 4608,
+          "13044": 3840,
+          "13112": 4096,
+          "14956": 3840,
+          "20956": 3840,
+          "21296": 5120,
+          "22584": 3584,
+          "27448": 3584,
+          "29472": 4096,
+          "30712": 3328,
+          "31392": 4864,
+          "32144": 3328,
+          "32152": 4608,
+          "7544": 3328,
+          "8072": 4096,
+          "9360": 5376
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 895088,
+        "write_bytes": 0
+      },
+      "config_sha256": "458a662e8fbe2729da4424b927d301b3b28c0eff4c6cbc9a1873128bcaa2faea",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 8.8125,
+      "cpu_share_visible_pct": 25.785639044943817,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w16-b",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 15000000,
+          "peak_process_commit": 20496384,
+          "peak_tree_commit": 273006592,
+          "read_bytes": 70032229,
+          "total_processes": 18,
+          "user_100ns": 72968750,
+          "write_bytes": 10431935
+        },
+        "minimum_available_host_bytes": 48332890112,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 1068
+      },
+      "proposals_per_s": 61363.29588014981,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 589824,
+          "sha256": "783cf9f5d257beccb9ad4b5dcef100b9e1f82707e6a384221f71c6323cdef145"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11900,
+          "sha256": "458a662e8fbe2729da4424b927d301b3b28c0eff4c6cbc9a1873128bcaa2faea"
+        },
+        "launch.native.json": {
+          "bytes": 1687,
+          "sha256": "7ebd52283106a1362bbf2f00a7b6c58d86b1c9b7ba947f7106d20cc08652825f"
+        },
+        "launch.ready": {
+          "bytes": 137,
+          "sha256": "472bdbc867cfd72500e17876b0e64568d60041c679b166d2d3445017bda3b67e"
+        },
+        "launch.result.json": {
+          "bytes": 1103,
+          "sha256": "66f6c482c4c31cb6900b0e5b6d892e865c10106cfa3b90bf87dfe9c8fe9c4f34"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2683,
+          "sha256": "a546c94a689b68221e6903d50eac3bc9f20f15720959728590370f91e5203a34"
+        }
+      }
+    },
+    "d400-cpu-n128-w32-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "12036": 1024,
+          "13284": 1024,
+          "14292": 512,
+          "14744": 1792,
+          "14816": 1536,
+          "1576": 4864,
+          "20356": 1280,
+          "20444": 3072,
+          "21308": 256,
+          "21648": 768,
+          "22296": 256,
+          "2320": 768,
+          "24324": 3840,
+          "25724": 5120,
+          "25820": 2560,
+          "26060": 2560,
+          "26080": 1536,
+          "27108": 6400,
+          "27204": 3328,
+          "27812": 4352,
+          "28228": 256,
+          "29548": 5888,
+          "31056": 256,
+          "31228": 4352,
+          "32112": 512,
+          "32376": 2304,
+          "32504": 5120
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 899184,
+        "write_bytes": 0
+      },
+      "config_sha256": "ee41ca9c5dbedf93f18d5b715cfad3fd535599a24cd3c389e91af9714045511f",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 12.484375,
+      "cpu_share_visible_pct": 35.596415944343065,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w32-a",
+      "max_pending": 32,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 35,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 27968750,
+          "peak_process_commit": 20582400,
+          "peak_tree_commit": 508395520,
+          "read_bytes": 110437810,
+          "total_processes": 34,
+          "user_100ns": 96718750,
+          "write_bytes": 9099608
+        },
+        "minimum_available_host_bytes": 48311820288,
+        "peak_active_processes": 34,
+        "stop": null,
+        "wall_ms": 1096
+      },
+      "proposals_per_s": 59795.6204379562,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 593920,
+          "sha256": "c99b68007da1b131f5f74ce40b3a9456a46059c109fb1a2fa7cb7b7aba865863"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11900,
+          "sha256": "ee41ca9c5dbedf93f18d5b715cfad3fd535599a24cd3c389e91af9714045511f"
+        },
+        "launch.native.json": {
+          "bytes": 1688,
+          "sha256": "7b1cc49171957aa088362b7a30fa497d40ba903839290b5464175e5680cca276"
+        },
+        "launch.ready": {
+          "bytes": 137,
+          "sha256": "dbc36d60bb5be11b4b3529d1420b30ecaf800bbc1d90841c7262d73f5e7ddd04"
+        },
+        "launch.result.json": {
+          "bytes": 1104,
+          "sha256": "058c8eaff005b07fd5d44bf3bcede6fbb4b0320abb38fa3a3be555f542cabd08"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2820,
+          "sha256": "5e7ff986fafa4c8bf1a2da86886da212046f367529fef33f16fd5650b8fe67a3"
+        }
+      }
+    },
+    "d400-cpu-n128-w4-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "20012": 16640,
+          "23708": 16128,
+          "29184": 16384,
+          "29712": 16384
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 890992,
+        "write_bytes": 0
+      },
+      "config_sha256": "badcafba234f35de2e63ed894f4a4bccf3fbc27e4872a1b3d66745952067ea2a",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 3.703125,
+      "cpu_share_visible_pct": 9.04083251953125,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w4-a",
+      "max_pending": 4,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 7,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 4062500,
+          "peak_process_commit": 21479424,
+          "peak_tree_commit": 82620416,
+          "read_bytes": 40039918,
+          "total_processes": 6,
+          "user_100ns": 32968750,
+          "write_bytes": 17398959
+        },
+        "minimum_available_host_bytes": 48699043840,
+        "peak_active_processes": 6,
+        "stop": null,
+        "wall_ms": 1280
+      },
+      "proposals_per_s": 51200.0,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 585728,
+          "sha256": "0315e1a027323025e1f94afad0bcd23541cd8006d61b43161b1d73a733fa9ff8"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11897,
+          "sha256": "badcafba234f35de2e63ed894f4a4bccf3fbc27e4872a1b3d66745952067ea2a"
+        },
+        "launch.native.json": {
+          "bytes": 1677,
+          "sha256": "0690d9c516742a4354f90acb84fbfb064cdcca08472708486561d80e84af2f18"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "c882dea5a53ad5580f47348cb42329b2a687d4374dd1f5aefea97a60477a31ed"
+        },
+        "launch.result.json": {
+          "bytes": 1103,
+          "sha256": "b42fc95c9b9b9c5e37b6c51bd5cd9a1ba17d3934b32d28c35cdabf7fee0037ad"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2524,
+          "sha256": "1aad0a648823667cecdb4b5efdd01d1831a7f87c62ecc6b1d7641f8ff369b862"
+        }
+      }
+    },
+    "d400-cpu-n128-w8-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "13684": 7936,
+          "20348": 7680,
+          "30772": 7936,
+          "32176": 8704,
+          "32448": 8448,
+          "32712": 8704,
+          "5576": 8192,
+          "8908": 7936
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 468750,
+        "read_bytes": 890992,
+        "write_bytes": 0
+      },
+      "config_sha256": "247f9e0f0f668b8a65ae8a15830eff12bd0fc772a8082aea8d6881492c32747e",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 5.0,
+      "cpu_share_visible_pct": 15.531809145129225,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w8-a",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 8281250,
+          "peak_process_commit": 20545536,
+          "peak_tree_commit": 145346560,
+          "read_bytes": 49977027,
+          "total_processes": 10,
+          "user_100ns": 41406250,
+          "write_bytes": 14582542
+        },
+        "minimum_available_host_bytes": 48591450112,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 1006
+      },
+      "proposals_per_s": 65145.12922465209,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 585728,
+          "sha256": "ef148bb8b68ceb4bd48356fa218dbfa211e4564276550ca22dc76dcf4629314c"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "247f9e0f0f668b8a65ae8a15830eff12bd0fc772a8082aea8d6881492c32747e"
+        },
+        "launch.native.json": {
+          "bytes": 1685,
+          "sha256": "943838b8cd4ac3b6a646c9687039a98ed2876e20d6945e902f1ecacd624d5280"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "7db75bb3d297454f535a43011b3df20ad673f6ed1cba367671480bd0210afda4"
+        },
+        "launch.result.json": {
+          "bytes": 1102,
+          "sha256": "0bff0b638c22e1c3f8db410ef3d526c33ed94e0159c40fb01b046f33600c1bf7"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2578,
+          "sha256": "a379373e47a11b750e5aba4989a6dc4639fb4f0ccb38d5856ad08fca4fc18c78"
+        }
+      }
+    },
+    "d400-cpu-n128-w8-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "d6109280e7cf1c2c5e67604ae3f3be06c35c57dae67ae8a254b80abfdde35835",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "19960": 7680,
+          "20496": 8448,
+          "20572": 8192,
+          "27216": 7680,
+          "27768": 8448,
+          "28788": 8448,
+          "32488": 8192,
+          "5828": 8448
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 468750,
+        "read_bytes": 899184,
+        "write_bytes": 0
+      },
+      "config_sha256": "e3b286fc5a13e1eab3ff5cff506b86441b8b73f423014426e23cf692cf42bdf9",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 6.296875,
+      "cpu_share_visible_pct": 16.276041666666664,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n128-w8-b",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 7968750,
+          "peak_process_commit": 21049344,
+          "peak_tree_commit": 145244160,
+          "read_bytes": 50022461,
+          "total_processes": 10,
+          "user_100ns": 54687500,
+          "write_bytes": 15426910
+        },
+        "minimum_available_host_bytes": 48465031168,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 1209
+      },
+      "proposals_per_s": 54206.782464846976,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 593920,
+          "sha256": "d02f825765c4bfbba3e4a4836bc18e5343430ca411b126deae967567d962d528"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "e3b286fc5a13e1eab3ff5cff506b86441b8b73f423014426e23cf692cf42bdf9"
+        },
+        "launch.native.json": {
+          "bytes": 1685,
+          "sha256": "840b946b08b3a8a7cc16c3ec2db98b0c46e96c6efbabc4f5d578b5490133ecf7"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "5b3b4a6dc69c06a9d6739ebd241b03f5914774185c3d2d6679c40d3aee517b11"
+        },
+        "launch.result.json": {
+          "bytes": 1102,
+          "sha256": "ea6d8b3dc60b139762a178d5b061816d243eaf7fefd06e9fc19d1dc6ba7bed4d"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2579,
+          "sha256": "8b7991a825395438f04b0ff1ef331b1e765fef62fc41fec9d75086032cccbb3d"
+        }
+      }
+    },
+    "d400-cpu-n48-w1-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "25904": 65536
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 821360,
+        "write_bytes": 0
+      },
+      "config_sha256": "e13ac1f3c5af5523a85b2a016b3fa5c03bd98dbdda4873c049cb79c075ec1c6f",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 1.59375,
+      "cpu_share_visible_pct": 2.324063812412506,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w1-a",
+      "max_pending": 1,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 4,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 1875000,
+          "peak_process_commit": 20791296,
+          "peak_tree_commit": 33550336,
+          "read_bytes": 31329867,
+          "total_processes": 3,
+          "user_100ns": 13906250,
+          "write_bytes": 15454100
+        },
+        "minimum_available_host_bytes": 48795688960,
+        "peak_active_processes": 3,
+        "stop": null,
+        "wall_ms": 2143
+      },
+      "proposals_per_s": 30581.42790480635,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 516096,
+          "sha256": "6f923abcd7d700639532e8791dbe6f362e0f2d6234de6d9c4cb40ed94d8c49f7"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11895,
+          "sha256": "e13ac1f3c5af5523a85b2a016b3fa5c03bd98dbdda4873c049cb79c075ec1c6f"
+        },
+        "launch.native.json": {
+          "bytes": 1679,
+          "sha256": "1475901b5c1e3cda7f49e0729a2f1361418ac7d44d3eb0787b172db959edfad2"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "46b9af70f73c5d4fd1ca63f89d64b1fb90f1874db02b16263465d623edb7c6a4"
+        },
+        "launch.result.json": {
+          "bytes": 1100,
+          "sha256": "3d2eaa712b84c3b21bb73d753cdf372ff08841f417f9fe3350aa0730f5a10d94"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2484,
+          "sha256": "9b9322900b5c3feaefd6414f505bed6fb4024ea5ee15abca5789a4d4343b0e4e"
+        }
+      }
+    },
+    "d400-cpu-n48-w16-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "11312": 5120,
+          "13268": 3072,
+          "13868": 5632,
+          "19592": 2560,
+          "19944": 2560,
+          "20196": 3840,
+          "23004": 3072,
+          "23040": 6656,
+          "24476": 5888,
+          "24572": 5120,
+          "24612": 2304,
+          "30644": 3072,
+          "31064": 3072,
+          "32176": 6656,
+          "32484": 3584,
+          "32712": 3328
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 468750,
+        "read_bytes": 825456,
+        "write_bytes": 0
+      },
+      "config_sha256": "a80f16f62c7f300581c0940bb8f00b8f8a04b3d9dc9cb4c7c0727f809990868e",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 5.640625,
+      "cpu_share_visible_pct": 21.89683618012422,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w16-a",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 13125000,
+          "peak_process_commit": 21307392,
+          "peak_tree_commit": 262565888,
+          "read_bytes": 69085561,
+          "total_processes": 18,
+          "user_100ns": 43281250,
+          "write_bytes": 7829357
+        },
+        "minimum_available_host_bytes": 48485343232,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 805
+      },
+      "proposals_per_s": 81411.1801242236,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 520192,
+          "sha256": "6e0f1ee2d590f8993c6a0b8b8d1ae45e06c3e21fb75e058aa3ec6627d9a6536d"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "a80f16f62c7f300581c0940bb8f00b8f8a04b3d9dc9cb4c7c0727f809990868e"
+        },
+        "launch.native.json": {
+          "bytes": 1680,
+          "sha256": "8e67f8021347854704e94fe4fe4f0f542e6e5a7acdc76e546eb64339cce53f03"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "fd7f07f3e633b896ee3ac7ae9f4eef3cbd94e5e735d109c29a2213475a65726e"
+        },
+        "launch.result.json": {
+          "bytes": 1103,
+          "sha256": "274c6b4cfb8d18888baa0b99f64aec0ce70710de644a1ea140b82df83a9e8316"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2679,
+          "sha256": "8e006d6d58324343bd11d915b15bc7b9905d56bd6f63572faa9c66a4ad4d886b"
+        }
+      }
+    },
+    "d400-cpu-n48-w16-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "20552": 5376,
+          "21400": 4352,
+          "21432": 6400,
+          "21976": 3584,
+          "22604": 4352,
+          "24488": 3328,
+          "29644": 3072,
+          "30056": 2560,
+          "30252": 3072,
+          "30356": 5120,
+          "32136": 6144,
+          "4932": 2560,
+          "600": 2816,
+          "8016": 5632,
+          "8036": 3072,
+          "8156": 4096
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 825456,
+        "write_bytes": 0
+      },
+      "config_sha256": "a132c8d733f27e42c218598cb1ac00585a6af49ecf679e04655a60d92515f4d7",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 5.25,
+      "cpu_share_visible_pct": 22.818150208623088,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w16-b",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 10156250,
+          "peak_process_commit": 20570112,
+          "peak_tree_commit": 263614464,
+          "read_bytes": 69090371,
+          "total_processes": 18,
+          "user_100ns": 42343750,
+          "write_bytes": 7425573
+        },
+        "minimum_available_host_bytes": 48481959936,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 719
+      },
+      "proposals_per_s": 91148.81780250349,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 520192,
+          "sha256": "503cc14ba66f5017ddecfebeac2e1718ad350787c5f4f95cf80494bc58371627"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "a132c8d733f27e42c218598cb1ac00585a6af49ecf679e04655a60d92515f4d7"
+        },
+        "launch.native.json": {
+          "bytes": 1680,
+          "sha256": "4f3476020bcfa4e2665ab9da0b11ffc93a6964dc6c92aeae1ac2bd9c61c7e712"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "be956d8f4892002e006e654ec2ce589a1d7550f3c1b6f067a285e083bd752c91"
+        },
+        "launch.result.json": {
+          "bytes": 1103,
+          "sha256": "dcd407e4bf3d7322f17ac2554afc09ebb8c60beb8c1797a648439c3b342246b4"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2673,
+          "sha256": "1b5c70c108c84ad09040478fa0e8ddbd2297ee1bcaf7a4553045d57332fd1d27"
+        }
+      }
+    },
+    "d400-cpu-n48-w32-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "10016": 2048,
+          "20444": 6912,
+          "22200": 4608,
+          "22300": 7168,
+          "23020": 256,
+          "23944": 4864,
+          "24280": 1280,
+          "26476": 8448,
+          "27812": 5632,
+          "28060": 8960,
+          "28344": 3584,
+          "29980": 9728,
+          "5116": 2048
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 825456,
+        "write_bytes": 0
+      },
+      "config_sha256": "5bd5358c8416ed459b1097f4dd48052dac78d42e8cec192aa8ca58e423aa37d2",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 8.8125,
+      "cpu_share_visible_pct": 28.10108418367347,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w32-a",
+      "max_pending": 32,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 35,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 26718750,
+          "peak_process_commit": 20496384,
+          "peak_tree_commit": 456089600,
+          "read_bytes": 109272554,
+          "total_processes": 34,
+          "user_100ns": 61093750,
+          "write_bytes": 7457006
+        },
+        "minimum_available_host_bytes": 48396898304,
+        "peak_active_processes": 34,
+        "stop": null,
+        "wall_ms": 980
+      },
+      "proposals_per_s": 66873.4693877551,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 520192,
+          "sha256": "34a4d291a830c981711775ce2121c2991613ee407fc2d195f8bc2a63873be979"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "5bd5358c8416ed459b1097f4dd48052dac78d42e8cec192aa8ca58e423aa37d2"
+        },
+        "launch.native.json": {
+          "bytes": 1687,
+          "sha256": "c654876c086f110557c35b16ff8f65c9323a624c3afd8a649413c2d15a6594ec"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "21f93778bca11ef8ccd249545698e4fdf91399b2fc9da8f2ede98dc77e3b3ad8"
+        },
+        "launch.result.json": {
+          "bytes": 1104,
+          "sha256": "8e00dfcf02a793a88e773596d56b9e57bd182808e6c649c3d9788ad06cc04e1c"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2645,
+          "sha256": "7273795288f459d25e4e8c973775ac53fb3fe57c35db21c041869c1839f1fd84"
+        }
+      }
+    },
+    "d400-cpu-n48-w4-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "19856": 16128,
+          "20504": 16384,
+          "26076": 16384,
+          "5368": 16640
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 829552,
+        "write_bytes": 0
+      },
+      "config_sha256": "40111d97af619afb96acb922be656284a5a1db47091b9c032563abdc4af27377",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 2.09375,
+      "cpu_share_visible_pct": 7.54667675893887,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w4-a",
+      "max_pending": 4,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 7,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 4062500,
+          "peak_process_commit": 20217856,
+          "peak_tree_commit": 79548416,
+          "read_bytes": 38962916,
+          "total_processes": 6,
+          "user_100ns": 16875000,
+          "write_bytes": 16309211
+        },
+        "minimum_available_host_bytes": 48769859584,
+        "peak_active_processes": 6,
+        "stop": null,
+        "wall_ms": 867
+      },
+      "proposals_per_s": 75589.38869665514,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 524288,
+          "sha256": "5c09f7601f1d9d3bda9645dc8ecbe51e61c85f4f811d4b294980aa72bea7b99c"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11895,
+          "sha256": "40111d97af619afb96acb922be656284a5a1db47091b9c032563abdc4af27377"
+        },
+        "launch.native.json": {
+          "bytes": 1674,
+          "sha256": "5873c5bb49b32ef2022563b21b9044ad9258565a1a3fd507465162fb8f9182e8"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "26a380f86422fb11182ad12bd69067cd30f4ecdda90452773ac3b81c21ac9c79"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "8d374e16854c933b8f1ba58f5f3ef250fe23cc60876a715d3155f85cf909ccb8"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2520,
+          "sha256": "e2c4b1b45fe36c2c2f81570a3473802365a023b577755609073ee762891bdda0"
+        }
+      }
+    },
+    "d400-cpu-n48-w8-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "15992": 7424,
+          "20708": 7936,
+          "27252": 8960,
+          "28504": 9216,
+          "30076": 8704,
+          "32136": 7424,
+          "4324": 8704,
+          "9084": 7168
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 821360,
+        "write_bytes": 0
+      },
+      "config_sha256": "ecaaf42c301d02c503131ac0e172f1e44c00f8500a375b29a243ebf7f612ed76",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 3.0,
+      "cpu_share_visible_pct": 12.533422459893048,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w8-a",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 6250000,
+          "peak_process_commit": 20832256,
+          "peak_tree_commit": 140746752,
+          "read_bytes": 48928689,
+          "total_processes": 10,
+          "user_100ns": 23593750,
+          "write_bytes": 10691016
+        },
+        "minimum_available_host_bytes": 48692756480,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 748
+      },
+      "proposals_per_s": 87614.97326203209,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 520192,
+          "sha256": "30b900fda9a12e75abb1bf579d2bd82b4290f81b19ed99ac5949e095c3a7baa1"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11896,
+          "sha256": "ecaaf42c301d02c503131ac0e172f1e44c00f8500a375b29a243ebf7f612ed76"
+        },
+        "launch.native.json": {
+          "bytes": 1680,
+          "sha256": "ec4909178f1621cdcb4939d0b6548f0431a45c825c7cfe804d4c8f85e85cb20b"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "41504e5a16d0cd44149edcc1c2f945691cc2e3d535887f92bc7149290747ad86"
+        },
+        "launch.result.json": {
+          "bytes": 1098,
+          "sha256": "126560c61a0077d8f37640a3a01c615b70cfc3ec6f96d19fe7ac49ae8bc3ce0f"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2573,
+          "sha256": "83cc48941fc861d8340359c8d1526ca96a7caaa55b4d4a31f1cf02f0638427e0"
+        }
+      }
+    },
+    "d400-cpu-n48-w8-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "639d414f297d82a9a7474f3797e6d147c2efcfa2e661de659aa347687f903bc3",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "12284": 7424,
+          "17212": 7424,
+          "20492": 8192,
+          "22468": 7936,
+          "26828": 8192,
+          "31852": 7936,
+          "32412": 9216,
+          "32608": 9216
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 825456,
+        "write_bytes": 0
+      },
+      "config_sha256": "467d7ffec3fea4f1f77eaba0b60996a21880d6283c78c609ce53df910e4e25f5",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 2.96875,
+      "cpu_share_visible_pct": 12.402865975935828,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n48-w8-b",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 6875000,
+          "peak_process_commit": 20439040,
+          "peak_tree_commit": 140935168,
+          "read_bytes": 48933163,
+          "total_processes": 10,
+          "user_100ns": 22656250,
+          "write_bytes": 10670394
+        },
+        "minimum_available_host_bytes": 48635224064,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 748
+      },
+      "proposals_per_s": 87614.97326203209,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 520192,
+          "sha256": "64ddcfd61a9e37637dc4bc436d3d19e40122ca6ab9ca829f1a734111bb2eb255"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11896,
+          "sha256": "467d7ffec3fea4f1f77eaba0b60996a21880d6283c78c609ce53df910e4e25f5"
+        },
+        "launch.native.json": {
+          "bytes": 1682,
+          "sha256": "530d89a900469dbe81c31b7fef6415ece136d0b6f6aa4e5343b7541d4f3643c0"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "5bddf62e401e8260e814bafcc1516af38c17564527c2e1b98114d34dac934bee"
+        },
+        "launch.result.json": {
+          "bytes": 1100,
+          "sha256": "23a45a6e4b005f2235683bd154c250640f23cc508079648ffc0d04a9fa273ad5"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2577,
+          "sha256": "13796e7015748fc031e015c21ba3d61287d2ca7fd2be35256c16154962560937"
+        }
+      }
+    },
+    "d400-cpu-n96-w1-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "29464": 65536
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 886896,
+        "write_bytes": 0
+      },
+      "config_sha256": "1fc442451eae8c4b1ee18307fe8d5653454984ce1bd36b41f617023e714fcd7e",
+      "controller": {
+        "cpu_100ns": 937500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 2.765625,
+      "cpu_share_visible_pct": 2.737592057332911,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w1-a",
+      "max_pending": 1,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 4,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 3437500,
+          "peak_process_commit": 20705280,
+          "peak_tree_commit": 34082816,
+          "read_bytes": 32091723,
+          "total_processes": 3,
+          "user_100ns": 23281250,
+          "write_bytes": 16216340
+        },
+        "minimum_available_host_bytes": 48660426752,
+        "peak_active_processes": 3,
+        "stop": null,
+        "wall_ms": 3157
+      },
+      "proposals_per_s": 20758.948368704467,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 581632,
+          "sha256": "25c91ae7bd04087a8a0857128a5bff47b130d7713f114e130b7d49c017afbb0c"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11895,
+          "sha256": "1fc442451eae8c4b1ee18307fe8d5653454984ce1bd36b41f617023e714fcd7e"
+        },
+        "launch.native.json": {
+          "bytes": 1679,
+          "sha256": "82db849c616ff86f0a54c0dbe60a2718f59ccd5d06286618545af3cba2f3b283"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "b53f9451d2a1a1d08d7b34a96e1355fe5e87893ff2255a03598584026f0abe5c"
+        },
+        "launch.result.json": {
+          "bytes": 1100,
+          "sha256": "bc41df4175cbca2bf7843504ed67cd192bbc8ac82fc0e11fcdcb00ab98454f83"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2484,
+          "sha256": "63c2b884600f17df7fc0e1198ef940251ce858804e2e4bb33c54aad4c243b7da"
+        }
+      }
+    },
+    "d400-cpu-n96-w16-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "13144": 5376,
+          "19512": 3584,
+          "21304": 3328,
+          "22248": 4864,
+          "2384": 4608,
+          "24300": 3328,
+          "26848": 4352,
+          "26896": 3328,
+          "28992": 3584,
+          "29668": 3840,
+          "29812": 4608,
+          "29848": 3328,
+          "30976": 4352,
+          "31188": 3584,
+          "31508": 5376,
+          "636": 4096
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 895088,
+        "write_bytes": 0
+      },
+      "config_sha256": "b232eb34213601f292b3cb743ff52f184e3ba2c6086e2da4cc13dd9eeacf9deb",
+      "controller": {
+        "cpu_100ns": 156250,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 7.09375,
+      "cpu_share_visible_pct": 24.96392877252252,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w16-a",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 15625000,
+          "peak_process_commit": 20471808,
+          "peak_tree_commit": 270098432,
+          "read_bytes": 69810553,
+          "total_processes": 18,
+          "user_100ns": 55156250,
+          "write_bytes": 10903163
+        },
+        "minimum_available_host_bytes": 48524566528,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 888
+      },
+      "proposals_per_s": 73801.8018018018,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 589824,
+          "sha256": "90d15b167147d700e3698a59d31611648287b616c7f4bb19a3409c6439eafe6c"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "b232eb34213601f292b3cb743ff52f184e3ba2c6086e2da4cc13dd9eeacf9deb"
+        },
+        "launch.native.json": {
+          "bytes": 1684,
+          "sha256": "34c184c152f088132044da2cf197f0b0e6cd6e2c0fd38c3726345b88dc7943b0"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "7f2f204330b4000ca8f64628ff9224e21796d003fd5a04284a7e37715ca321ea"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "5a882c29ed4150d32bf7c55f40e237e08c695fb49387e992ec8be20f5bb3e13b"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2680,
+          "sha256": "d9847f5feb6b2c1daa6b9b4502ad8a50d2d32afc04e5a649ec589d16bcc48e8d"
+        }
+      }
+    },
+    "d400-cpu-n96-w16-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "12452": 4864,
+          "13664": 4608,
+          "15512": 5120,
+          "22040": 4096,
+          "22560": 3584,
+          "22808": 2816,
+          "23968": 5376,
+          "24196": 3584,
+          "24544": 4096,
+          "29420": 4096,
+          "30360": 3072,
+          "30412": 3840,
+          "30692": 3328,
+          "4560": 5120,
+          "4656": 4608,
+          "8232": 3328
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 895088,
+        "write_bytes": 0
+      },
+      "config_sha256": "ee8a563df181e5d28151917c62c9dabe92daf7fecbd736165be3e6a82ec4936a",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 7.234375,
+      "cpu_share_visible_pct": 25.778132126567844,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w16-b",
+      "max_pending": 16,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 19,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 15156250,
+          "peak_process_commit": 21327872,
+          "peak_tree_commit": 269320192,
+          "read_bytes": 69782594,
+          "total_processes": 18,
+          "user_100ns": 56875000,
+          "write_bytes": 10779730
+        },
+        "minimum_available_host_bytes": 48401825792,
+        "peak_active_processes": 18,
+        "stop": null,
+        "wall_ms": 877
+      },
+      "proposals_per_s": 74727.48004561003,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 589824,
+          "sha256": "11e11728c4b0cc202b6f8d4a2150e11934216e80c13c2c6e8e7928fdb7caeda0"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "ee8a563df181e5d28151917c62c9dabe92daf7fecbd736165be3e6a82ec4936a"
+        },
+        "launch.native.json": {
+          "bytes": 1684,
+          "sha256": "8a3a1bfb1aa95b71dfcf705559b5d9c61a96c42e2b6bc21098f3e3f7a5156008"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "28c04353b49b1b4391abd9903a1f4a5b3a6cffcbb82a721dd3a4759334e22802"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "28759cebac0b5535cd6c675be35afd86e3407865975220aa0d36be883117a54e"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2680,
+          "sha256": "bdd654a7e7771c089b7f2ea4805e018b02033ad5fd7401cd5a84fd188483b132"
+        }
+      }
+    },
+    "d400-cpu-n96-w32-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "16608": 2048,
+          "17380": 3072,
+          "18248": 5376,
+          "18796": 768,
+          "19340": 512,
+          "20052": 1280,
+          "20064": 4352,
+          "20528": 3072,
+          "24092": 4352,
+          "27968": 5120,
+          "29408": 6400,
+          "29912": 6656,
+          "31096": 512,
+          "31312": 5120,
+          "31516": 2304,
+          "32308": 6400,
+          "5656": 2304,
+          "8992": 5888
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 468750,
+        "read_bytes": 899184,
+        "write_bytes": 0
+      },
+      "config_sha256": "35c790c64c333bc5993cb29538f80c08a689eb56d1b8f1beabd1b1b07daa56ca",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 11.21875,
+      "cpu_share_visible_pct": 34.60868089832182,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w32-a",
+      "max_pending": 32,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 35,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 25468750,
+          "peak_process_commit": 20729856,
+          "peak_tree_commit": 481439744,
+          "read_bytes": 110011491,
+          "total_processes": 34,
+          "user_100ns": 86406250,
+          "write_bytes": 7750139
+        },
+        "minimum_available_host_bytes": 48342810624,
+        "peak_active_processes": 34,
+        "stop": null,
+        "wall_ms": 1013
+      },
+      "proposals_per_s": 64694.96544916092,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 593920,
+          "sha256": "d730ede32ad823422401f361d3b4f10ab65135c49510760d4bafea5cabba4f2c"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11898,
+          "sha256": "35c790c64c333bc5993cb29538f80c08a689eb56d1b8f1beabd1b1b07daa56ca"
+        },
+        "launch.native.json": {
+          "bytes": 1685,
+          "sha256": "24b040d75e9e303569546f3c522d69f712a7258dc7db2b78af6394fbbff8aee9"
+        },
+        "launch.ready": {
+          "bytes": 135,
+          "sha256": "aa0da4e88c88653410bf2618413409fa1f6fae1a7d06e3e2e664a3d0180c64c8"
+        },
+        "launch.result.json": {
+          "bytes": 1101,
+          "sha256": "88e42a9e157f513db9beab8413590a11480b2f76a1b78c0aec0b9205e3287c3e"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2705,
+          "sha256": "cb667f802d8809214b4d5f9ed078a0cc8a61a219ef85fe597aa8cbf3757b6a3a"
+        }
+      }
+    },
+    "d400-cpu-n96-w4-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "20260": 16384,
+          "31816": 16384,
+          "3212": 16128,
+          "32696": 16640
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 890992,
+        "write_bytes": 0
+      },
+      "config_sha256": "24deb858d1f5570842bc718a0c3a3b54aeadd43e4f718f1e97612735f852be53",
+      "controller": {
+        "cpu_100ns": 468750,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 3.109375,
+      "cpu_share_visible_pct": 8.857608819507748,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w4-a",
+      "max_pending": 4,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 7,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 5625000,
+          "peak_process_commit": 20250624,
+          "peak_tree_commit": 82280448,
+          "read_bytes": 39749348,
+          "total_processes": 6,
+          "user_100ns": 25000000,
+          "write_bytes": 17264938
+        },
+        "minimum_available_host_bytes": 48651751424,
+        "peak_active_processes": 6,
+        "stop": null,
+        "wall_ms": 1097
+      },
+      "proposals_per_s": 59741.112123974475,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 585728,
+          "sha256": "b9d46915375af57e5b33899ff7f74a93332fef974a7fb1fbaad7f5bb5d39909f"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11895,
+          "sha256": "24deb858d1f5570842bc718a0c3a3b54aeadd43e4f718f1e97612735f852be53"
+        },
+        "launch.native.json": {
+          "bytes": 1671,
+          "sha256": "f9ba57651623f9f5c4bc66dd2f0ddc1d2a50535fa495ea1387cf93db7f98c477"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "fbde35396d0ad7a9d4b119a11c939425f66dceb1b4815b910b83fa9ef4eff60f"
+        },
+        "launch.result.json": {
+          "bytes": 1092,
+          "sha256": "4884433f3f6c5ee52a27f2115e5a3d353ac060b4e88104fdbad3c7e793f16164"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2517,
+          "sha256": "4cf8f1a1cba319d8d67e0c5d5a1fc28539782e14e6cd6e0c0b4c0be06fd6ed21"
+        }
+      }
+    },
+    "d400-cpu-n96-w8-a": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "21812": 8448,
+          "22732": 8448,
+          "22936": 7936,
+          "29964": 7936,
+          "30124": 8448,
+          "30248": 7680,
+          "31468": 8448,
+          "9420": 8192
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 312500,
+        "read_bytes": 890992,
+        "write_bytes": 0
+      },
+      "config_sha256": "b87c46f31af8d6b2017f45deab893133bbaeab2608b5797bb30881f13d38ff2c",
+      "controller": {
+        "cpu_100ns": 0,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 4.078125,
+      "cpu_share_visible_pct": 14.99310661764706,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "cf1caa8fe075586e7f9e4ab4aeb0df49cf1013edd85e46f25e347f00f40a77bd",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w8-a",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 6250000,
+          "peak_process_commit": 20414464,
+          "peak_tree_commit": 144306176,
+          "read_bytes": 49682353,
+          "total_processes": 10,
+          "user_100ns": 34531250,
+          "write_bytes": 13517420
+        },
+        "minimum_available_host_bytes": 48643850240,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 850
+      },
+      "proposals_per_s": 77101.17647058824,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 585728,
+          "sha256": "0c3905b83cbc407feadb13c341b5f201676c19c0a2e299e230893934350d0a6b"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11896,
+          "sha256": "b87c46f31af8d6b2017f45deab893133bbaeab2608b5797bb30881f13d38ff2c"
+        },
+        "launch.native.json": {
+          "bytes": 1671,
+          "sha256": "8b010ac4bab7c372f121f02d1fb8bf3a6b9c9310cb5fe1fdae7436439fbc5c2a"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "36f20818ec2adf41d020fd3cea9eaa5c1433527282280d4d6402078933fded53"
+        },
+        "launch.result.json": {
+          "bytes": 1094,
+          "sha256": "63a47c6edf702df8c814b6d7b7cc07689bb5bba9ffdd681318ea1cd6bedf1209"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2565,
+          "sha256": "b1940aaa93676b06f091c56cbab7eeffa0ffdb96fed6622b7791d704af80fa36"
+        }
+      }
+    },
+    "d400-cpu-n96-w8-b": {
+      "audit": {
+        "all_charges": 256,
+        "charge_states": {
+          "committed": 256
+        },
+        "complete": true,
+        "ordered_score_and_identity_sha256": "e04a9dac78388a370a34035a62a843183f36fc7dfa23a3f9f52e6bf4e17ca36c",
+        "sampled_exact_scores": 512,
+        "scope": {
+          "slot-00": 2048,
+          "slot-01": 2048,
+          "slot-02": 2048,
+          "slot-03": 2048,
+          "slot-04": 2048,
+          "slot-05": 2048,
+          "slot-06": 2048,
+          "slot-07": 2048,
+          "slot-08": 2048,
+          "slot-09": 2048,
+          "slot-10": 2048,
+          "slot-11": 2048,
+          "slot-12": 2048,
+          "slot-13": 2048,
+          "slot-14": 2048,
+          "slot-15": 2048,
+          "slot-16": 2048,
+          "slot-17": 2048,
+          "slot-18": 2048,
+          "slot-19": 2048,
+          "slot-20": 2048,
+          "slot-21": 2048,
+          "slot-22": 2048,
+          "slot-23": 2048,
+          "slot-24": 2048,
+          "slot-25": 2048,
+          "slot-26": 2048,
+          "slot-27": 2048,
+          "slot-28": 2048,
+          "slot-29": 2048,
+          "slot-30": 2048,
+          "slot-31": 2048
+        },
+        "units_by_worker": {
+          "15992": 8704,
+          "21568": 7936,
+          "22436": 8448,
+          "25860": 8704,
+          "28864": 8192,
+          "30032": 7680,
+          "30880": 7936,
+          "31052": 7936
+        }
+      },
+      "audit_support": {
+        "cpu_100ns": 156250,
+        "read_bytes": 886896,
+        "write_bytes": 0
+      },
+      "config_sha256": "160ba1f437d0e3bf33d946f2544ee894dae33ec028aef760f3a65752f02cd555",
+      "controller": {
+        "cpu_100ns": 312500,
+        "read_bytes": 0,
+        "write_bytes": 10
+      },
+      "cpu_seconds": 4.796875,
+      "cpu_share_visible_pct": 15.358846695696721,
+      "installed_bound": {
+        "d397_run.py": "18a0ccc27a93b6ac4e70bd1f621089b203a7b81e21c3c77779a9b934e4705392",
+        "d400_cpu.py": "bdc0ff6015e847c2f0d44458d176c200c8522af0ae11b2591f5b8da02b16b7a3",
+        "v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3",
+        "v5_release.py": "f49be2a7f14d2ca7b30a1915abee09813a120647373d4bf5bc769253d4139319",
+        "verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+      },
+      "local_path": "runs/d400-cpu-n96-w8-b",
+      "max_pending": 8,
+      "native": {
+        "exit_code": 0,
+        "initial_limits": {
+          "cpu_ms": 180000,
+          "log_stop_bytes": 4194304,
+          "memory_bytes": 4294967296,
+          "processes": 11,
+          "read_stop_bytes": 1610612736,
+          "wall_ms": 180000,
+          "write_stop_bytes": 536870912
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 7656250,
+          "peak_process_commit": 20946944,
+          "peak_tree_commit": 144592896,
+          "read_bytes": 49682731,
+          "total_processes": 10,
+          "user_100ns": 40000000,
+          "write_bytes": 14110706
+        },
+        "minimum_available_host_bytes": 48503885824,
+        "peak_active_processes": 10,
+        "stop": null,
+        "wall_ms": 976
+      },
+      "proposals_per_s": 67147.54098360655,
+      "raw_files": {
+        "fixture/v5-coordinator.lock": {
+          "bytes": 1,
+          "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+        },
+        "fixture/v5.sqlite3": {
+          "bytes": 581632,
+          "sha256": "7e1d7b88f1bde0955e2fd5e5e7b16d440e55d6fa651f596c1c8f7352d346d48d"
+        },
+        "fixture/v5.sqlite3-shm": {
+          "bytes": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "fixture/v5.sqlite3-wal": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.json": {
+          "bytes": 11896,
+          "sha256": "160ba1f437d0e3bf33d946f2544ee894dae33ec028aef760f3a65752f02cd555"
+        },
+        "launch.native.json": {
+          "bytes": 1682,
+          "sha256": "33e71cd8dbadbc00e01cfb0fd18f62ad4495809fbe93eb7c4b3065d16c6824bd"
+        },
+        "launch.ready": {
+          "bytes": 133,
+          "sha256": "1b2c94e9b9d6c2490b6f45d249e7a5e04d4ddb8796a37bf4bf5a7ca9ecdf12f5"
+        },
+        "launch.result.json": {
+          "bytes": 1100,
+          "sha256": "6de65bb63f419ca82da1dab5a23663d25c3262e7a8e0b802ac4d57088bb003c1"
+        },
+        "launch.stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "launch.stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "receipt.json": {
+          "bytes": 2577,
+          "sha256": "45e4e10a082f8778052d4faa4cb1ec386ecbe3bb2a6cf49fff298c4fbbc106aa"
+        }
+      }
+    }
+  }
+}

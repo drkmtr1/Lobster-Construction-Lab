@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d400_science_control.py", line 122, in <module>
+    child(Path(arg).resolve(strict=True))
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d400_science_control.py", line 71, in child
+    order[j["job"]]=source_original(j,r,out)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d400_science.py", line 156, in source_original
+    result[str(log["ordinal"])] = complete_log(log["source"],archived,prefix,lane,ledger)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d400_science.py", line 63, in complete_log
+    used = prefix["used"]
+           ~~~~~~^^^^^^^^
+KeyError: 'used'

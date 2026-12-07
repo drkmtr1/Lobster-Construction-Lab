@@ -1,0 +1,38 @@
+{
+  "command": [
+    "C:\\Users\\Will\\Projects\\Lobster-Evidence-Collector-V5\\windows-runtime\\python.exe",
+    "-I",
+    "-B",
+    "-X",
+    "pycache_prefix=C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d400-source-control-a\\vacant-cache",
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\tools\\d400_sources_control.py",
+    "C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\runs\\d400-source-control-a",
+    "--worker"
+  ],
+  "disposition": "PASS",
+  "limits": {
+    "cpu_ms": 90000,
+    "log_stop_bytes": 8388608,
+    "memory_bytes": 805306368,
+    "processes": 1,
+    "read_stop_bytes": 268435456,
+    "wall_ms": 120000,
+    "write_stop_bytes": 268435456
+  },
+  "native": {
+    "exit_code": 0,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 2500000,
+      "peak_process_commit": 77443072,
+      "peak_tree_commit": 78725120,
+      "read_bytes": 26996511,
+      "total_processes": 2,
+      "user_100ns": 7812500,
+      "write_bytes": 825174
+    },
+    "stop": null,
+    "wall_ms": 1209
+  },
+  "scope": "independent fixed source-only engineering controls"
+}
