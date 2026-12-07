@@ -9624,3 +9624,53 @@ All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-
   "supersedes": []
 }
 ```
+
+## D404 named matching-deficiency descent and reverse scope
+
+Independently reviewed, pending Director C01/S04. A maximum matching decomposes by actual positive pendant hosts and zero-quota core paths. Each prescribed named descent reduces deficiency by one and inherits actual matching ancestry, ending at an independently graceful perfect base. Exact fixed-order subdivision and full local release have strong-source obstructions. One distinct named path log supplies a constructive local rescue. All finite D404 outcomes remain PROVISIONAL and no ordinary domain expands. [Proofs](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Synthesis](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D404-MATCHING-DEFICIENCY-DESCENT",
+  "investigations": [
+    "D404"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Matching-deficiency descent and independent perfect endpoint",
+  "aliases": [
+    "zero-quota runs",
+    "physical suppression",
+    "paired-base reverse geometry"
+  ],
+  "mechanism": "Exact pendant surplus and odd zero path deficit with named one-step reduction and contree matching lift.",
+  "input": "Actual finite lobster with named core and physical pendant quotas. Reverse menus additionally require a compatible independent graceful smaller map.",
+  "topology": "Surplus leaf deletion, off-spine terminal suppression and internal degree-two suppression at a registered odd zero-run position.",
+  "domain": "Universal structural nonsingleton descent and exact conditional fixed-order or D310 reverse tests.",
+  "ports": "Actual surviving merger host, recorded connector and original names, with exact local release.",
+  "resources": "Matching deficiency, physical pairs, label and difference palettes and exact selected inverse geometry.",
+  "output": "Perfect matching terminal graph with independently graceful map, structural matching inheritance and scoped reconstruction bounds and obstructions.",
+  "exclusion": "No universal inverse selection, fixed log robustness, residual membership, numerical promotion or ordinary coverage expansion.",
+  "dependencies": [
+    "K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
+    "K-D312-PHASE-BALANCED-TWO-LANE",
+    "K-D343-AUXILIARY-MATCHING-COMPRESSION",
+    "K-D355-ADAPTIVE-RANK-GAP-INDUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md",
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D404 named matching-deficiency descent and reverse scope",
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md",
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/DECISION.md"
+  ],
+  "supersedes": []
+}
+```

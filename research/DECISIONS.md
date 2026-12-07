@@ -2467,3 +2467,7 @@ The Director accepts D402 at exact symbolic scope and RETAINS A7. C02 KEEP. D403
 Initial I completed at its registered finite scope and all unused reserves closed. Preserve the provisional comparison, exact row obstructions and symbolic candidate mechanisms without any ordinary coverage expansion. The host-owned rank-run equivalence explains the observed guard passes. Independent universal reconstruction remains open, with no successor selected. [Single worksheet](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/DECISION.md) · [Closeout](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/CLOSEOUT.md)
 
 The Director accepts D403 and RETAINS A7. Routine signed representative exploration retires tactically. D404 alone is forwarded, with C02 KEEP. [D403 separate acceptance](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/D403_ACCEPTANCE.md)
+
+## D404 complete finite tranche and STOP
+
+Initial I completed the entered frozen menus and all unused reserves close. Retain the universal structural theorem, exact scope of the independently reviewed reverse filters and the finite Discovery contrast at its PROVISIONAL evidence level. No ordinary coverage expands and the next decision belongs to independent Director C01/S04. [Single worksheet](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/DECISION.md) · [Terminal closeout](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md)

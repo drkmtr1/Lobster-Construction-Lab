@@ -1,0 +1,7 @@
+# D404 terminal closeout
+
+**STOP for independent Director C01/S04 on D404.** The independent symbolic descent and single admitted finite comparison are complete. Initial I closed after normal drain. R1–R3 closed unused. All computational Discovery stays PROVISIONAL. [Account](ACCOUNT.md) · [Retained audit](AUDIT.md) · [Exact outcomes](RESULTS.json)
+
+The named structural selector lowers matching deficiency by one and supplies a perfect-matching endpoint independently for every nonsingleton original. Compatibility of the numerical reverse is separate. A strong-map path family supplies an exact fixed-log obstruction to both local releases, while a different symbolic physical log admits a constructive local rescue. The fixed retained comparison has six complete chains on three original caterpillars, 14 first blockers and 121 unvisited steps. The four historical fixed-map controls remain separate and all go in the opposite deficiency direction. [Primary proofs](PROOFS.md) · [Synthesis](SYNTHESIS.md) · [Independent challenges](MATH_REVIEW.md)
+
+The exact remaining duty is independently compatible numerical state selection throughout fixed D358 R₀ or an ordinary bypass. D403 is separately accepted at its precise symbolic and finite custody scope. D398 stays deferred, D400 closed, A7 and A4 open and MT-15 separate. No ordinary coverage expands. A7-CPS literal data remain local at their verified identities. [Closure worksheet](DECISION.md) · [Custody](CUSTODY_I.json) · [Terminal handoff](../../../handoffs/CODEX-20261207-d404-matching-deficiency-descent.md)
