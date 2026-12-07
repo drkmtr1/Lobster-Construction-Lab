@@ -1,0 +1,63 @@
+{
+  "allocation": "I",
+  "authority": "One retained-window comparison. D.1 admission and all independent prelaunch reviews.",
+  "budget": {
+    "candidates": 235336,
+    "checks": 1400,
+    "contexts": 24,
+    "differences": 8392718
+  },
+  "frozen": "f27463fc00dde032e5ec9f77e5cc296c7c391c4f3a11a7323dae7d6855837fea",
+  "lanes": 24,
+  "limits": {
+    "cpu_ms": 3500000,
+    "log_stop_bytes": 2097152,
+    "memory_bytes": 2147483648,
+    "processes": 26,
+    "read_stop_bytes": 1879048192,
+    "wall_ms": 1760000,
+    "write_stop_bytes": 402653184
+  },
+  "local_receipt_sha256": "2fd8343c46764a7f383086b761014b0333d533caee3ddab43b81e2bf6ca2d791",
+  "main": "500dfbf3ccdf7ece173a03df5c1514d88dac8b39",
+  "output": "runs/d405-retained-7b11/I",
+  "reservations": {
+    "R1": "fresh admission only",
+    "R2": "fresh admission only",
+    "R3": "fresh admission only"
+  },
+  "sources": {
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/ADMISSION.md": "444b2e26608cbc96e9be8268cf31b3cbf753a288018fa4cfb0e99238c59f04fe",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CONTROLS.json": "4894fd023ba40a233e7038d8d98f04201b31614ff3f5824647da969210fe7171",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md": "9fa12393df0163e775aaa4830bc082483af6e251ae82df60d2b889e79136d185",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D405_ISSUED_PACKET.txt": "4843c4d0b9e609162cae52fdfba1457d422ab206fde376a4883191a5f65dc57d",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/DECISION.md": "7f836a54651e18632a4ab6eeeffc80f0cae417376b1abb57ed744c55fd7bd0e0",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/FROZEN_PUBLIC.json": "c5933ea5b23b4203309375e91755bc929e16ce58df1a05da49fe3a33477ad7ab",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/MATH_REVIEW.md": "08d801eb04e445182d37108db1c60cc408403009a04886cef6c67c3299f66c8a",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md": "597d24c31eb01653ac217307023eba9f169f45054b10f244a564e715406e036c",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/READINESS.md": "edc4da2566ec40a8a2d08efa0c90d5bfd755812680199e0ecacc5b736375ed63",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/ROSTER_REVIEW.md": "11d5e824a47fe633540bd88322e46e3f10246cf84cb4b1659e4073d763c17f84",
+    "lcl/__init__.py": "134055506d3e9cd4fa538177844d28a44d5ab567ec220cf54048e63d1a8a7374",
+    "lcl/model.py": "7cfe57895aaf6ec977f3ce6ff948ecdc6ed9d9629c4b28c603d57200db4849a6",
+    "lcl/verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "runtime/Lib/collections/__init__.py": "d2fc9237b0bd9618a822b1e102d695921a5c7f28a2c773aa2565e8fcf7968903",
+    "runtime/Lib/ctypes/__init__.py": "4de65813947684ce4f64705784ac7c811c77bbcc6c81d815333c58bc5c17a7ab",
+    "runtime/Lib/encodings/__init__.py": "f5386daf877e1b48c0bb1daf06822dfc459d2a4da7303ca025c1390603794b00",
+    "runtime/Lib/hashlib.py": "406f36c3db109c14f737a8d99e6897d3ab8620be454abdbb3a4ce09c95713388",
+    "runtime/Lib/heapq.py": "5bdbf0450b6721f00fb0508fce97625c9560a87ccae8d551d94a3e220c8195e6",
+    "runtime/Lib/json/__init__.py": "bc68a579fe440d42c27faa82505e29189b78179e31f5c13fb5da802bcb8d8754",
+    "runtime/Lib/pathlib/__init__.py": "62b3b842bda77ca6245f8c8657b8c72540e383fb9aa70e4c3a705947cc8611fd",
+    "runtime/Lib/subprocess.py": "5ce782ff58a517656bf1069f760e8b1127eb63ff440ded7b92573197f03ece04",
+    "runtime/python.exe": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+    "runtime/python313.dll": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+    "tools/d403_run.py": "95e0ff716fd243df9513dd556022923646232ac163f452a77808dba0e5247a15",
+    "tools/d403_signed.py": "9bbd241cd23495d5ae5a299f48c0afa10512d8ab5a0987963398a0e1091c0ab2",
+    "tools/d404_core.py": "df3b1f07409f89e2906e66635b5813d12daf893649c6f500c1831eef6521a190",
+    "tools/d405_batch.py": "40545b9a34f4596c3823ee06552bda37a9fe810defe678164283b30dc80e17aa",
+    "tools/d405_controls.py": "04ced6aa850e78d325264cce3f765fe58c8208c5fa2958a0e7b41e30173be480",
+    "tools/d405_freeze.py": "4ad737aa50aaaa2eee1fdf272df8bf7edb1224169ab601891516b935ddbad839",
+    "tools/d405_run.py": "63e63c810d3ab79c10a02ea522c17c81976b5f98ac59dc6c1040d8a7b3a568a0",
+    "tools/d405_worker.py": "4739285e8c7eebb77509eeed692929a5bcb991ad594677dc58d7d868b3744b2b",
+    "tools/v5_native.py": "4b89381c861dfc93e3d0f375c35407e54554860f08888f13c6f0dcca02eadeb3"
+  }
+}

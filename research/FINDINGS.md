@@ -9675,3 +9675,52 @@ Director-accepted at exact symbolic and finite custody scope. [Separate acceptan
   "supersedes": []
 }
 ```
+
+## D405 simultaneous named reconstruction and exact scope
+
+Independently reviewed, pending Director C01/S04. Different odd runs support disjoint suppressed names and exact simultaneous physical reconstruction. Exact cumulative and total accounting, parity/detour restrictions and a joint palette criterion allow nongraceful intermediates. The public two-terminal crossed-payment witness has no factor through its eligible retained logs and maps while preserving old weight order. All numerical outcomes are PROVISIONAL. [Proofs](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D405-SIMULTANEOUS-DEFICIENCY-RECONSTRUCTION",
+  "investigations": [
+    "D405"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Simultaneous named deficiency batches and physical joint palettes",
+  "aliases": [
+    "subdivision gap conservation",
+    "restored middle quota",
+    "crossed clean-cut payments"
+  ],
+  "mechanism": "Independent physical suppression supports, exact rank-hole embedding and cumulative accounting, then dependent subdivision receipts and colored pendant quotas.",
+  "input": "Actual named deficiency window with independently graceful smaller source, actual suppression and pendant logs, and chosen order-preserving rank gaps.",
+  "topology": "Internal subdivision, terminal subdivision or physical source rename, and restored former surplus leaves at actual parents.",
+  "domain": "Exact conditional arbitrary finite batch allocation, scoped parity, extent, interval and clean-cut restrictions; finite retained windows only for Discovery.",
+  "ports": "Actual bypass endpoints, marked terminal centers, source-token renamings and quota hosts.",
+  "resources": "Actual vertex ranks, missing differences, old owner crossings, paired subdivision payments, physical host quotas.",
+  "output": "Exact preserved original topology with both complete spectra when a compatible joint allocation exists.",
+  "exclusion": "No universal existence, numerical promotion, restriction of ordinary proof architectures or ordinary coverage expansion.",
+  "dependencies": [
+    "K-D404-MATCHING-DEFICIENCY-DESCENT",
+    "K-D310-CORE-EDGE-ADAPTIVE-SPLIT",
+    "K-D355-ADAPTIVE-RANK-GAP-INDUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D405 simultaneous named reconstruction and exact scope",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/DECISION.md"
+  ],
+  "supersedes": []
+}
+```

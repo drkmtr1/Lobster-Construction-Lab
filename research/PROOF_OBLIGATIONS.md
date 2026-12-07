@@ -2209,3 +2209,7 @@ Supply some independent compatible graceful source and exact named inverse, or a
 ## D405 numerical compatibility across deficiency batches
 
 D404 structural termination and independent base supply are accepted. Prove independent compatible numerical return on the original fixed residual, possibly by simultaneous batches, or an independent ordinary bypass. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)
+
+## D405 independent batch palette selection
+
+Supply a compatible independent source and actual physical logs together with a feasible numerical batch palette, or an ordinary bypass across fixed original D358 R₀. Clean crossed payments specify one terminal-rename mechanism. Literal subdivision needs matched interval and connector occupancy, required exterior detours, and compatible actual pendant quotas. [Narrowed obligation](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md#implications-for-a7)

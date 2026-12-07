@@ -2475,3 +2475,7 @@ Initial I completed the entered frozen menus and all unused reserves close. Reta
 ## D404 Director disposition and D405 authority
 
 The Director accepts D404 at its exact scope and retains A7 and the original fixed residual. D405 alone is forwarded conditionally. C02 KEEP. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)
+
+## D405 complete bounded comparison and STOP
+
+Single I completed, and R1–R3 closed unused. Preserve the D404 acceptance and the reviewed D405 proofs pending Director disposition. The finite comparison is PROVISIONAL and does not authorize a successor. [Single worksheet](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md)

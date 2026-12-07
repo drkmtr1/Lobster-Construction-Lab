@@ -2212,3 +2212,7 @@ Matching deficiency decrease and an independent perfect base do not imply compat
 ## D404 Director disposition
 
 The exact fixed-map and fixed-log restrictions are accepted. Earlier finite negative and unvisited scopes retain their original evidence status. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)
+
+## D405 exact scope of simultaneous compensation
+
+Two literal subdivisions cannot use coincident cuts, and a positive coincident sibling batch always factors in the given source order. No historical block had a positive in the 18 entered fixed-order windows. This finite traversal leaves alternative sources and other reconstruction architectures open. [Proofs](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md) · [Outcomes](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/RESULTS.json)

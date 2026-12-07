@@ -1,0 +1,4136 @@
+{
+  "accounting": {
+    "charged": {
+      "actual_candidate_differences": 1619171,
+      "candidates": 235336,
+      "checks": 83,
+      "differences": 8360731
+    },
+    "dispositions": {
+      "0": 190694,
+      "1": 44623,
+      "2": 19
+    }
+  },
+  "allocations": {
+    "I": "closed",
+    "R1": "closed-unused",
+    "R2": "closed-unused",
+    "R3": "closed-unused"
+  },
+  "contexts": [
+    {
+      "blocker": null,
+      "bound": 224,
+      "charged": {
+        "actual_candidate_differences": 1040,
+        "candidates": 224,
+        "checks": 17,
+        "differences": 1688
+      },
+      "classification": "sequential-positive / simultaneous positive",
+      "corpus": "D401",
+      "counts": {
+        "0": 32,
+        "1": 188,
+        "2": 4
+      },
+      "cpu": 0.0,
+      "elapsed": 0.01788160001160577,
+      "evaluated_prefix": 224,
+      "failure": null,
+      "historical": "sequential-positive",
+      "id": "S0-0-0-k2",
+      "k": 2,
+      "mechanisms": {
+        "prescribed": 3
+      },
+      "selected": 3,
+      "status": "complete",
+      "tape_sha256": "157bf2c0a4d23916563ea9f57f6cc4625e8611cc69f33a9bf66bde1b27d31f2e"
+    },
+    {
+      "blocker": null,
+      "bound": 224,
+      "charged": {
+        "actual_candidate_differences": 1040,
+        "candidates": 224,
+        "checks": 17,
+        "differences": 1688
+      },
+      "classification": "sequential-positive / simultaneous positive",
+      "corpus": "D401",
+      "counts": {
+        "0": 32,
+        "1": 188,
+        "2": 4
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.02023870003176853,
+      "evaluated_prefix": 224,
+      "failure": null,
+      "historical": "sequential-positive",
+      "id": "S0-0-1-k2",
+      "k": 2,
+      "mechanisms": {
+        "prescribed": 3
+      },
+      "selected": 3,
+      "status": "complete",
+      "tape_sha256": "01fd51ed80826e217c0c7656012c4cbf1304d5e0d62a3ec94d889bc099dd2fb2"
+    },
+    {
+      "blocker": null,
+      "bound": 528,
+      "charged": {
+        "actual_candidate_differences": 3276,
+        "candidates": 528,
+        "checks": 11,
+        "differences": 5951
+      },
+      "classification": "sequential-positive / simultaneous positive",
+      "corpus": "D401",
+      "counts": {
+        "0": 150,
+        "1": 375,
+        "2": 3
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.02400949998991564,
+      "evaluated_prefix": 528,
+      "failure": null,
+      "historical": "sequential-positive",
+      "id": "S0-1-0-k2",
+      "k": 2,
+      "mechanisms": {
+        "prescribed": 2
+      },
+      "selected": 2,
+      "status": "complete",
+      "tape_sha256": "3a649e904b00eb5bafa92e73fd079c90398ab05b525662e7feadcfc894c4a289"
+    },
+    {
+      "blocker": null,
+      "bound": 528,
+      "charged": {
+        "actual_candidate_differences": 3276,
+        "candidates": 528,
+        "checks": 9,
+        "differences": 5931
+      },
+      "classification": "sequential-positive / simultaneous positive",
+      "corpus": "D401",
+      "counts": {
+        "0": 150,
+        "1": 375,
+        "2": 3
+      },
+      "cpu": 0.0,
+      "elapsed": 0.029410200018901378,
+      "evaluated_prefix": 528,
+      "failure": null,
+      "historical": "sequential-positive",
+      "id": "S0-1-1-k2",
+      "k": 2,
+      "mechanisms": {
+        "none": 1,
+        "prescribed": 1
+      },
+      "selected": 2,
+      "status": "complete",
+      "tape_sha256": "42f494f5308f0a9f3168d5f8a30ea26d438ada0c3b256a30754017a2fa72b875"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 480,
+      "charged": {
+        "actual_candidate_differences": 3508,
+        "candidates": 480,
+        "checks": 1,
+        "differences": 7238
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 286,
+        "1": 194
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.02213789999950677,
+      "evaluated_prefix": 480,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-0-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "3bf90024f909176771534315f7d0605a57302ef7f83ed2945fc818cd9fd558a6"
+    },
+    {
+      "blocker": "terminal",
+      "bound": 480,
+      "charged": {
+        "actual_candidate_differences": 3166,
+        "candidates": 480,
+        "checks": 1,
+        "differences": 7238
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 414,
+        "1": 66
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.04964889999246225,
+      "evaluated_prefix": 480,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-0-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "ac5dbcbe58da5034b37823d3bf67b304550e0251cc855668e0cefa55dfdc28fb"
+    },
+    {
+      "blocker": "internal",
+      "bound": 462,
+      "charged": {
+        "actual_candidate_differences": 4999,
+        "candidates": 462,
+        "checks": 1,
+        "differences": 9738
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 194,
+        "1": 268
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.02276759996311739,
+      "evaluated_prefix": 462,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-1-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "f3bdb681513d2a771cdbf90e3f435bad646e8fce3b1b25e92064d8c9833a12a1"
+    },
+    {
+      "blocker": "internal",
+      "bound": 506,
+      "charged": {
+        "actual_candidate_differences": 5618,
+        "candidates": 506,
+        "checks": 1,
+        "differences": 11170
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 240,
+        "1": 266
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.02611770003568381,
+      "evaluated_prefix": 506,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-1-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "884ad396932fafd2ba38ef4d89458794d38baab03d667139ed4ad8d19914821a"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 112,
+      "charged": {
+        "actual_candidate_differences": 476,
+        "candidates": 112,
+        "checks": 1,
+        "differences": 798
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 24,
+        "1": 88
+      },
+      "cpu": 0.0,
+      "elapsed": 0.011953999986872077,
+      "evaluated_prefix": 112,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-2-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "d2696d4aab6544e88eb70e074a26e8004388149089cde0582f2c230c4efe7334"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 112,
+      "charged": {
+        "actual_candidate_differences": 476,
+        "candidates": 112,
+        "checks": 1,
+        "differences": 798
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 24,
+        "1": 88
+      },
+      "cpu": 0.0,
+      "elapsed": 0.012137999990954995,
+      "evaluated_prefix": 112,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-2-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "f8dd6c6486016ccead545b7d1eef9082f37f242475a60cc2ac26ecd6a6ea4485"
+    },
+    {
+      "blocker": null,
+      "bound": 112,
+      "charged": {
+        "actual_candidate_differences": 476,
+        "candidates": 112,
+        "checks": 7,
+        "differences": 836
+      },
+      "classification": "sequential-positive / simultaneous positive",
+      "corpus": "D401",
+      "counts": {
+        "0": 24,
+        "1": 85,
+        "2": 3
+      },
+      "cpu": 0.0,
+      "elapsed": 0.015394899994134903,
+      "evaluated_prefix": 112,
+      "failure": null,
+      "historical": "sequential-positive",
+      "id": "S1-3-0-k2",
+      "k": 2,
+      "mechanisms": {
+        "prescribed": 2
+      },
+      "selected": 2,
+      "status": "complete",
+      "tape_sha256": "db0adb61a1efda2dc5208d0e7884f1ae972205c702dccbc0ad514aa8a4c846a6"
+    },
+    {
+      "blocker": null,
+      "bound": 112,
+      "charged": {
+        "actual_candidate_differences": 476,
+        "candidates": 112,
+        "checks": 4,
+        "differences": 817
+      },
+      "classification": "sequential-positive / simultaneous positive",
+      "corpus": "D401",
+      "counts": {
+        "0": 24,
+        "1": 86,
+        "2": 2
+      },
+      "cpu": 0.0,
+      "elapsed": 0.014509500004351139,
+      "evaluated_prefix": 112,
+      "failure": null,
+      "historical": "sequential-positive",
+      "id": "S1-3-1-k2",
+      "k": 2,
+      "mechanisms": {
+        "prescribed": 1
+      },
+      "selected": 1,
+      "status": "complete",
+      "tape_sha256": "b6761351764b6055a8934c27a1d6b49ae9676d92e6d467357a49005296d5281b"
+    },
+    {
+      "blocker": "internal",
+      "bound": 3120,
+      "charged": {
+        "actual_candidate_differences": 58026,
+        "candidates": 3120,
+        "checks": 1,
+        "differences": 121788
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 2364,
+        "1": 756
+      },
+      "cpu": 0.078125,
+      "elapsed": 0.0868427999666892,
+      "evaluated_prefix": 3120,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-0-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "28d28165dbda6ab06af3be79f900b392deb97ad67c406af28a613dfc6f25180a"
+    },
+    {
+      "blocker": "terminal",
+      "bound": 3120,
+      "charged": {
+        "actual_candidate_differences": 56900,
+        "candidates": 3120,
+        "checks": 1,
+        "differences": 121788
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 2686,
+        "1": 434
+      },
+      "cpu": 0.0625,
+      "elapsed": 0.08746539999265224,
+      "evaluated_prefix": 3120,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-0-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "5e8a7f6c0ef114b26cd53eefa47ee3f066b36cd324f10b5674c9e728387e3435"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 2450,
+      "charged": {
+        "actual_candidate_differences": 58603,
+        "candidates": 2450,
+        "checks": 1,
+        "differences": 120144
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 1936,
+        "1": 514
+      },
+      "cpu": 0.078125,
+      "elapsed": 0.07105560001218691,
+      "evaluated_prefix": 2450,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-1-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "987afb4a25f684fadd081a184401f55249cf02ed7bee7897fdb3715a8a5ec022"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 2162,
+      "charged": {
+        "actual_candidate_differences": 48176,
+        "candidates": 2162,
+        "checks": 1,
+        "differences": 99540
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 1856,
+        "1": 306
+      },
+      "cpu": 0.03125,
+      "elapsed": 0.06099949998315424,
+      "evaluated_prefix": 2162,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-1-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "71de956eb86aab86e88e759eed7b7b0a305e1a2e72f3cf95ab0f56f3828e0f28"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 1332,
+      "charged": {
+        "actual_candidate_differences": 22976,
+        "candidates": 1332,
+        "checks": 1,
+        "differences": 48020
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 1166,
+        "1": 166
+      },
+      "cpu": 0.03125,
+      "elapsed": 0.04073230002541095,
+      "evaluated_prefix": 1332,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-2-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "4ee3f9e1806e3522550bac3aefc6bfa4b5aa6aca98fd84217bbde44482df9ac6"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 1260,
+      "charged": {
+        "actual_candidate_differences": 21526,
+        "candidates": 1260,
+        "checks": 1,
+        "differences": 44166
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 892,
+        "1": 368
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.03940799995325506,
+      "evaluated_prefix": 1260,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-2-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "2e934cad9a775ef9134480471ac8b20ad3c8fd604e6d78e053a8f9a7c52ed6eb"
+    },
+    {
+      "blocker": "internal",
+      "bound": 462,
+      "charged": {
+        "actual_candidate_differences": 4991,
+        "candidates": 462,
+        "checks": 1,
+        "differences": 9738
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 196,
+        "1": 266
+      },
+      "cpu": 0.0,
+      "elapsed": 0.02170709997881204,
+      "evaluated_prefix": 462,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-3-0-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "3e0e7ed5556cad0fb631bb63b300f087147fb9e3fa101a4e718071bd549aeba0"
+    },
+    {
+      "blocker": "internal",
+      "bound": 506,
+      "charged": {
+        "actual_candidate_differences": 5058,
+        "candidates": 506,
+        "checks": 1,
+        "differences": 11170
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 380,
+        "1": 126
+      },
+      "cpu": 0.015625,
+      "elapsed": 0.019442499964497983,
+      "evaluated_prefix": 506,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-3-1-k2",
+      "k": 2,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "cd304debd71fdb7c6b640477bd010812488770e892b1edb974bb868b03c0a8ca"
+    },
+    {
+      "blocker": "internal",
+      "bound": 21252,
+      "charged": {
+        "actual_candidate_differences": 117315,
+        "candidates": 21252,
+        "checks": 1,
+        "differences": 467596
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "D401",
+      "counts": {
+        "0": 10548,
+        "1": 10704
+      },
+      "cpu": 0.125,
+      "elapsed": 0.1335961000295356,
+      "evaluated_prefix": 21252,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S1-1-0-k3",
+      "k": 3,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "9670be1c65aa0fcca710f4fbe430982ef82e741c48b447191a6de95ff266a6f4"
+    },
+    {
+      "blocker": "pendant",
+      "bound": 46620,
+      "charged": {
+        "actual_candidate_differences": 283950,
+        "candidates": 46620,
+        "checks": 1,
+        "differences": 1678386
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 37440,
+        "1": 9180
+      },
+      "cpu": 0.234375,
+      "elapsed": 0.23345940001308918,
+      "evaluated_prefix": 46620,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-2-1-k3",
+      "k": 3,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "22f2cf9eb89160163b6c7212a2025c7c7cbd475ce819fb64db014de8d506db38"
+    },
+    {
+      "blocker": "terminal",
+      "bound": 127920,
+      "charged": {
+        "actual_candidate_differences": 797234,
+        "candidates": 127920,
+        "checks": 1,
+        "differences": 5116908
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 118956,
+        "1": 8964
+      },
+      "cpu": 0.546875,
+      "elapsed": 0.5522927000420168,
+      "evaluated_prefix": 127920,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-0-1-k3",
+      "k": 3,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "1ac059d599517e3d5374fc883b7229f45ce309e9a5e0466a4ffab5fbd78e9393"
+    },
+    {
+      "blocker": "internal",
+      "bound": 21252,
+      "charged": {
+        "actual_candidate_differences": 116589,
+        "candidates": 21252,
+        "checks": 1,
+        "differences": 467596
+      },
+      "classification": "scoped simultaneous nonfinding",
+      "corpus": "CPS",
+      "counts": {
+        "0": 10680,
+        "1": 10572
+      },
+      "cpu": 0.125,
+      "elapsed": 0.12104769999859855,
+      "evaluated_prefix": 21252,
+      "failure": null,
+      "historical": "historical-block",
+      "id": "S2-3-0-k3",
+      "k": 3,
+      "mechanisms": {},
+      "selected": 0,
+      "status": "complete",
+      "tape_sha256": "6318d8408a8159d4909764e34514622f762446f93f9ca8e9d7ea95f449b0b039"
+    }
+  ],
+  "groups": [
+    {
+      "counts": {
+        "assignments": 16564,
+        "candidate_positives": 0,
+        "contexts": 14,
+        "retained": 0
+      },
+      "historical": "historical-block",
+      "k": 2,
+      "positive": false
+    },
+    {
+      "counts": {
+        "assignments": 1728,
+        "candidate_positives": 19,
+        "contexts": 6,
+        "none": 1,
+        "prescribed": 12,
+        "retained": 13
+      },
+      "historical": "sequential-positive",
+      "k": 2,
+      "positive": true
+    },
+    {
+      "counts": {
+        "assignments": 217044,
+        "candidate_positives": 0,
+        "contexts": 4,
+        "retained": 0
+      },
+      "historical": "historical-block",
+      "k": 3,
+      "positive": false
+    }
+  ],
+  "public_witnesses": {
+    "S0-0-0-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            3,
+            6,
+            7
+          ],
+          "mode": 0,
+          "new": [
+            6,
+            3,
+            4,
+            3
+          ],
+          "old": [
+            2,
+            4,
+            5
+          ],
+          "ordinal": 0
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            6,
+            7
+          ],
+          "mode": 1,
+          "new": [
+            6,
+            4,
+            3
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 56
+        },
+        {
+          "cuts": [
+            0,
+            5
+          ],
+          "holes": [
+            0,
+            6
+          ],
+          "mode": 1,
+          "old": [
+            3,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            3,
+            6,
+            7
+          ],
+          "mode": 2,
+          "new": [
+            6,
+            3,
+            3
+          ],
+          "old": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "ordinal": 112
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 2,
+          "old": [
+            2,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            6,
+            7
+          ],
+          "mode": 3,
+          "new": [
+            6,
+            3
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 168
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 3,
+          "old": [
+            2,
+            2,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "selected": [
+        {
+          "assigned": [
+            2,
+            5
+          ],
+          "cuts": [
+            2,
+            4
+          ],
+          "factors": {
+            "1": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 5,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 3,
+                      "D401-A00:s:4": 4,
+                      "D401-A00:s:5": 2
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 2,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:0": 5,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 4,
+                      "D401-A00:s:5": 3
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            2,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A00:b:0:0": 2,
+            "D401-A00:b:2:0": 0,
+            "D401-A00:s:0": 6,
+            "D401-A00:s:1": 1,
+            "D401-A00:s:2": 7,
+            "D401-A00:s:3": 4,
+            "D401-A00:s:4": 5,
+            "D401-A00:s:5": 3
+          },
+          "missing": [
+            1,
+            2,
+            4
+          ],
+          "mode": 1,
+          "new": [
+            4,
+            1,
+            2
+          ],
+          "old": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 86,
+          "weights": [
+            4,
+            7,
+            5,
+            6,
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "assigned": [
+            6,
+            5
+          ],
+          "cuts": [
+            5,
+            5
+          ],
+          "factors": {
+            "2": [
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 4,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 3,
+                      "D401-A00:s:4": 2,
+                      "D401-A00:s:5": 5
+                    },
+                    "missing": [
+                      2,
+                      4
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        3,
+                        3
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 4,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:0": 5,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 3,
+                      "D401-A00:s:5": 2
+                    },
+                    "missing": [
+                      2
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        1,
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "3": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 5,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 3,
+                      "D401-A00:s:4": 2,
+                      "D401-A00:s:5": 4
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 4,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:0": 5,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 3,
+                      "D401-A00:s:5": 2
+                    },
+                    "missing": [
+                      2
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        1,
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            5,
+            6
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A00:b:0:0": 4,
+            "D401-A00:b:2:0": 0,
+            "D401-A00:s:0": 6,
+            "D401-A00:s:1": 1,
+            "D401-A00:s:2": 7,
+            "D401-A00:s:3": 3,
+            "D401-A00:s:4": 2,
+            "D401-A00:s:5": 5
+          },
+          "missing": [
+            2,
+            3,
+            5
+          ],
+          "mode": 2,
+          "new": [
+            2,
+            5,
+            3
+          ],
+          "old": [
+            1,
+            4,
+            6,
+            7
+          ],
+          "ordinal": 163,
+          "weights": [
+            2,
+            7,
+            5,
+            6,
+            4,
+            1,
+            3
+          ]
+        },
+        {
+          "assigned": [
+            2,
+            5
+          ],
+          "cuts": [
+            2,
+            4
+          ],
+          "factors": {
+            "3": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 5,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 3,
+                      "D401-A00:s:4": 2,
+                      "D401-A00:s:5": 4
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 2,
+                      "D401-A00:b:2:0": 0,
+                      "D401-A00:s:0": 5,
+                      "D401-A00:s:1": 1,
+                      "D401-A00:s:2": 6,
+                      "D401-A00:s:3": 4,
+                      "D401-A00:s:5": 3
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            2,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A00:b:0:0": 2,
+            "D401-A00:b:2:0": 0,
+            "D401-A00:s:0": 6,
+            "D401-A00:s:1": 1,
+            "D401-A00:s:2": 7,
+            "D401-A00:s:3": 4,
+            "D401-A00:s:4": 3,
+            "D401-A00:s:5": 5
+          },
+          "missing": [
+            2,
+            4
+          ],
+          "mode": 3,
+          "new": [
+            4,
+            2
+          ],
+          "old": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 198,
+          "weights": [
+            4,
+            7,
+            5,
+            6,
+            3,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "S0-0-1-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            3,
+            6,
+            7
+          ],
+          "mode": 0,
+          "new": [
+            5,
+            4,
+            5,
+            2
+          ],
+          "old": [
+            2,
+            4,
+            5
+          ],
+          "ordinal": 0
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            6,
+            7
+          ],
+          "mode": 1,
+          "new": [
+            5,
+            4,
+            2
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 56
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 1,
+          "old": [
+            3,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            3,
+            6,
+            7
+          ],
+          "mode": 2,
+          "new": [
+            5,
+            5,
+            2
+          ],
+          "old": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "ordinal": 112
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 2,
+          "old": [
+            2,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            6,
+            7
+          ],
+          "mode": 3,
+          "new": [
+            5,
+            2
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 168
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 3,
+          "old": [
+            1,
+            3,
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "selected": [
+        {
+          "assigned": [
+            2,
+            5
+          ],
+          "cuts": [
+            2,
+            4
+          ],
+          "factors": {
+            "1": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 4,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:0": 2,
+                      "D401-A00:s:1": 3,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:5": 1
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 3,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:1": 2,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:4": 1,
+                      "D401-A00:s:5": 4
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            2,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A00:b:0:0": 4,
+            "D401-A00:b:2:0": 7,
+            "D401-A00:s:0": 2,
+            "D401-A00:s:1": 3,
+            "D401-A00:s:2": 0,
+            "D401-A00:s:3": 6,
+            "D401-A00:s:4": 1,
+            "D401-A00:s:5": 5
+          },
+          "missing": [
+            1,
+            2,
+            4
+          ],
+          "mode": 1,
+          "new": [
+            2,
+            1,
+            4
+          ],
+          "old": [
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 86,
+          "weights": [
+            2,
+            7,
+            1,
+            3,
+            6,
+            5,
+            4
+          ]
+        },
+        {
+          "assigned": [
+            2,
+            1
+          ],
+          "cuts": [
+            1,
+            1
+          ],
+          "factors": {
+            "2": [
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 1,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:0": 4,
+                      "D401-A00:s:1": 3,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:5": 2
+                    },
+                    "missing": [
+                      2,
+                      4
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        3,
+                        3
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 4,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:1": 3,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:4": 1,
+                      "D401-A00:s:5": 2
+                    },
+                    "missing": [
+                      2
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        1,
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "3": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 2,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:0": 4,
+                      "D401-A00:s:1": 3,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:5": 1
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 4,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:1": 3,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:4": 1,
+                      "D401-A00:s:5": 2
+                    },
+                    "missing": [
+                      2
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        1,
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            1,
+            2
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A00:b:0:0": 2,
+            "D401-A00:b:2:0": 7,
+            "D401-A00:s:0": 5,
+            "D401-A00:s:1": 4,
+            "D401-A00:s:2": 0,
+            "D401-A00:s:3": 6,
+            "D401-A00:s:4": 1,
+            "D401-A00:s:5": 3
+          },
+          "missing": [
+            2,
+            3,
+            5
+          ],
+          "mode": 2,
+          "new": [
+            3,
+            5,
+            2
+          ],
+          "old": [
+            1,
+            4,
+            6,
+            7
+          ],
+          "ordinal": 127,
+          "weights": [
+            3,
+            7,
+            1,
+            4,
+            6,
+            5,
+            2
+          ]
+        },
+        {
+          "assigned": [
+            2,
+            5
+          ],
+          "cuts": [
+            2,
+            4
+          ],
+          "factors": {
+            "3": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "023580f35959144a5fc131ef584e3e7b6bcfdf14046f02275d7a00f590f9e377",
+                    "labels": {
+                      "D401-A00:b:0:0": 2,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:0": 4,
+                      "D401-A00:s:1": 3,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:5": 1
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "d8ab91a2ddcf961c91ce4b8c933d590ec9fd9b555cbd4182dd2fb391baf3de22",
+                    "labels": {
+                      "D401-A00:b:0:0": 3,
+                      "D401-A00:b:2:0": 6,
+                      "D401-A00:s:1": 2,
+                      "D401-A00:s:2": 0,
+                      "D401-A00:s:3": 5,
+                      "D401-A00:s:4": 1,
+                      "D401-A00:s:5": 4
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            2,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A00:b:0:0": 2,
+            "D401-A00:b:2:0": 7,
+            "D401-A00:s:0": 4,
+            "D401-A00:s:1": 3,
+            "D401-A00:s:2": 0,
+            "D401-A00:s:3": 6,
+            "D401-A00:s:4": 1,
+            "D401-A00:s:5": 5
+          },
+          "missing": [
+            2,
+            4
+          ],
+          "mode": 3,
+          "new": [
+            2,
+            4
+          ],
+          "old": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 198,
+          "weights": [
+            2,
+            7,
+            1,
+            3,
+            6,
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    "S0-1-0-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            7,
+            10,
+            11
+          ],
+          "mode": 0,
+          "new": [
+            10,
+            3,
+            5,
+            6
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 0,
+          "old": [
+            3,
+            3,
+            5,
+            6,
+            6,
+            9,
+            10
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            10,
+            11
+          ],
+          "mode": 1,
+          "new": [
+            10,
+            5,
+            6
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinal": 132
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 1,
+          "old": [
+            3,
+            3,
+            5,
+            6,
+            6,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            7,
+            10,
+            11
+          ],
+          "mode": 2,
+          "new": [
+            10,
+            3,
+            6
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "ordinal": 264
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 2,
+          "old": [
+            1,
+            3,
+            3,
+            5,
+            6,
+            6,
+            9,
+            10
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            10,
+            11
+          ],
+          "mode": 3,
+          "new": [
+            10,
+            6
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinal": 396
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 3,
+          "old": [
+            1,
+            3,
+            3,
+            5,
+            6,
+            6,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "selected": [
+        {
+          "assigned": [
+            2,
+            5
+          ],
+          "cuts": [
+            2,
+            4
+          ],
+          "factors": {
+            "1": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "0618ac5f85a077da6f5df96b6dfe28c7a5aef0a1f0ff250fceeff335e818ae97",
+                    "labels": {
+                      "D401-A12:b:3:0": 0,
+                      "D401-A12:b:6:0": 8,
+                      "D401-A12:s:0": 9,
+                      "D401-A12:s:2": 1,
+                      "D401-A12:s:3": 10,
+                      "D401-A12:s:4": 3,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 2,
+                      "D401-A12:s:7": 5,
+                      "D401-A12:s:8": 4,
+                      "D401-A12:s:9": 6
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "8de66fb64eff25c80016121924f737a311bb26befe9dfecf7ae9ab857e4eea8d",
+                    "labels": {
+                      "D401-A12:b:3:0": 0,
+                      "D401-A12:b:6:0": 8,
+                      "D401-A12:s:0": 2,
+                      "D401-A12:s:1": 9,
+                      "D401-A12:s:2": 1,
+                      "D401-A12:s:3": 10,
+                      "D401-A12:s:4": 4,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 3,
+                      "D401-A12:s:7": 5,
+                      "D401-A12:s:9": 6
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            2,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A12:b:3:0": 0,
+            "D401-A12:b:6:0": 9,
+            "D401-A12:s:0": 2,
+            "D401-A12:s:1": 10,
+            "D401-A12:s:2": 1,
+            "D401-A12:s:3": 11,
+            "D401-A12:s:4": 4,
+            "D401-A12:s:5": 8,
+            "D401-A12:s:6": 3,
+            "D401-A12:s:7": 6,
+            "D401-A12:s:8": 5,
+            "D401-A12:s:9": 7
+          },
+          "missing": [
+            1,
+            2,
+            8
+          ],
+          "mode": 1,
+          "new": [
+            8,
+            1,
+            2
+          ],
+          "old": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "ordinal": 178,
+          "weights": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            7,
+            4,
+            5,
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "assigned": [
+            2,
+            5
+          ],
+          "cuts": [
+            2,
+            4
+          ],
+          "factors": {
+            "3": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "0618ac5f85a077da6f5df96b6dfe28c7a5aef0a1f0ff250fceeff335e818ae97",
+                    "labels": {
+                      "D401-A12:b:3:0": 0,
+                      "D401-A12:b:6:0": 8,
+                      "D401-A12:s:0": 9,
+                      "D401-A12:s:2": 1,
+                      "D401-A12:s:3": 10,
+                      "D401-A12:s:4": 3,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 2,
+                      "D401-A12:s:7": 5,
+                      "D401-A12:s:8": 6,
+                      "D401-A12:s:9": 4
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "8de66fb64eff25c80016121924f737a311bb26befe9dfecf7ae9ab857e4eea8d",
+                    "labels": {
+                      "D401-A12:b:3:0": 0,
+                      "D401-A12:b:6:0": 8,
+                      "D401-A12:s:0": 2,
+                      "D401-A12:s:1": 9,
+                      "D401-A12:s:2": 1,
+                      "D401-A12:s:3": 10,
+                      "D401-A12:s:4": 4,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 3,
+                      "D401-A12:s:7": 5,
+                      "D401-A12:s:9": 6
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            2,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A12:b:3:0": 0,
+            "D401-A12:b:6:0": 9,
+            "D401-A12:s:0": 2,
+            "D401-A12:s:1": 10,
+            "D401-A12:s:2": 1,
+            "D401-A12:s:3": 11,
+            "D401-A12:s:4": 4,
+            "D401-A12:s:5": 8,
+            "D401-A12:s:6": 3,
+            "D401-A12:s:7": 6,
+            "D401-A12:s:8": 7,
+            "D401-A12:s:9": 5
+          },
+          "missing": [
+            2,
+            8
+          ],
+          "mode": 3,
+          "new": [
+            8,
+            2
+          ],
+          "old": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "ordinal": 442,
+          "weights": [
+            11,
+            6,
+            8,
+            9,
+            10,
+            7,
+            4,
+            5,
+            3,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "S0-1-1-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            7,
+            10,
+            11
+          ],
+          "mode": 0,
+          "new": [
+            6,
+            7,
+            9,
+            2
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            7
+          ],
+          "holes": [
+            0,
+            8
+          ],
+          "mode": 0,
+          "old": [
+            3,
+            3,
+            5,
+            6,
+            6,
+            9,
+            10
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            10,
+            11
+          ],
+          "mode": 1,
+          "new": [
+            6,
+            7,
+            2
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinal": 132
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 1,
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            7,
+            10,
+            11
+          ],
+          "mode": 2,
+          "new": [
+            6,
+            9,
+            2
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "ordinal": 264
+        },
+        {
+          "cuts": [
+            0,
+            5
+          ],
+          "holes": [
+            0,
+            6
+          ],
+          "mode": 2,
+          "old": [
+            2,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            10,
+            11
+          ],
+          "mode": 3,
+          "new": [
+            6,
+            2
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "ordinal": 396
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 3,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            7,
+            9,
+            10
+          ]
+        }
+      ],
+      "selected": [
+        {
+          "assigned": [
+            6,
+            9
+          ],
+          "cuts": [
+            6,
+            8
+          ],
+          "factors": {
+            "1": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "8de66fb64eff25c80016121924f737a311bb26befe9dfecf7ae9ab857e4eea8d",
+                    "labels": {
+                      "D401-A12:b:3:0": 2,
+                      "D401-A12:b:6:0": 10,
+                      "D401-A12:s:0": 4,
+                      "D401-A12:s:1": 6,
+                      "D401-A12:s:2": 5,
+                      "D401-A12:s:3": 8,
+                      "D401-A12:s:4": 3,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 0,
+                      "D401-A12:s:7": 9,
+                      "D401-A12:s:9": 1
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "0618ac5f85a077da6f5df96b6dfe28c7a5aef0a1f0ff250fceeff335e818ae97",
+                    "labels": {
+                      "D401-A12:b:3:0": 2,
+                      "D401-A12:b:6:0": 10,
+                      "D401-A12:s:0": 4,
+                      "D401-A12:s:2": 5,
+                      "D401-A12:s:3": 7,
+                      "D401-A12:s:4": 3,
+                      "D401-A12:s:5": 6,
+                      "D401-A12:s:6": 0,
+                      "D401-A12:s:7": 9,
+                      "D401-A12:s:8": 1,
+                      "D401-A12:s:9": 8
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            6,
+            9
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A12:b:3:0": 2,
+            "D401-A12:b:6:0": 11,
+            "D401-A12:s:0": 4,
+            "D401-A12:s:1": 6,
+            "D401-A12:s:2": 5,
+            "D401-A12:s:3": 8,
+            "D401-A12:s:4": 3,
+            "D401-A12:s:5": 7,
+            "D401-A12:s:6": 0,
+            "D401-A12:s:7": 10,
+            "D401-A12:s:8": 1,
+            "D401-A12:s:9": 9
+          },
+          "missing": [
+            1,
+            2,
+            8
+          ],
+          "mode": 1,
+          "new": [
+            2,
+            1,
+            8
+          ],
+          "old": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "ordinal": 238,
+          "weights": [
+            6,
+            11,
+            2,
+            1,
+            3,
+            5,
+            4,
+            7,
+            10,
+            9,
+            8
+          ]
+        },
+        {
+          "assigned": [
+            3,
+            7
+          ],
+          "cuts": [
+            3,
+            6
+          ],
+          "factors": {
+            "3": [
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "8de66fb64eff25c80016121924f737a311bb26befe9dfecf7ae9ab857e4eea8d",
+                    "labels": {
+                      "D401-A12:b:3:0": 2,
+                      "D401-A12:b:6:0": 10,
+                      "D401-A12:s:0": 3,
+                      "D401-A12:s:1": 5,
+                      "D401-A12:s:2": 6,
+                      "D401-A12:s:3": 8,
+                      "D401-A12:s:4": 4,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 0,
+                      "D401-A12:s:7": 9,
+                      "D401-A12:s:9": 1
+                    },
+                    "missing": [
+                      5
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        2,
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "graceful": false,
+                "intermediates": [
+                  {
+                    "graph": "0618ac5f85a077da6f5df96b6dfe28c7a5aef0a1f0ff250fceeff335e818ae97",
+                    "labels": {
+                      "D401-A12:b:3:0": 2,
+                      "D401-A12:b:6:0": 10,
+                      "D401-A12:s:0": 4,
+                      "D401-A12:s:2": 5,
+                      "D401-A12:s:3": 8,
+                      "D401-A12:s:4": 3,
+                      "D401-A12:s:5": 7,
+                      "D401-A12:s:6": 0,
+                      "D401-A12:s:7": 9,
+                      "D401-A12:s:8": 1,
+                      "D401-A12:s:9": 6
+                    },
+                    "missing": [
+                      2
+                    ],
+                    "order": 1,
+                    "repeated": [
+                      [
+                        5,
+                        2
+                      ]
+                    ]
+                  }
+                ],
+                "permutation": [
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "holes": [
+            3,
+            7
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A12:b:3:0": 2,
+            "D401-A12:b:6:0": 11,
+            "D401-A12:s:0": 3,
+            "D401-A12:s:1": 5,
+            "D401-A12:s:2": 6,
+            "D401-A12:s:3": 9,
+            "D401-A12:s:4": 4,
+            "D401-A12:s:5": 8,
+            "D401-A12:s:6": 0,
+            "D401-A12:s:7": 10,
+            "D401-A12:s:8": 1,
+            "D401-A12:s:9": 7
+          },
+          "missing": [
+            2,
+            6
+          ],
+          "mode": 3,
+          "new": [
+            2,
+            6
+          ],
+          "old": [
+            1,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "ordinal": 462,
+          "weights": [
+            7,
+            11,
+            2,
+            1,
+            3,
+            5,
+            4,
+            8,
+            10,
+            9,
+            6
+          ]
+        }
+      ]
+    },
+    "S1-0-0-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            7,
+            14,
+            15
+          ],
+          "mode": 0,
+          "new": [
+            4,
+            4,
+            11
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 0,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11,
+            11,
+            12,
+            14
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            14,
+            15
+          ],
+          "mode": 1,
+          "new": [
+            4,
+            4
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "ordinal": 240
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 1,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            11,
+            12,
+            14
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-0-1-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            14,
+            15
+          ],
+          "mode": 0,
+          "new": [
+            8,
+            9,
+            9
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 0,
+          "old": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            9,
+            11,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            14,
+            15
+          ],
+          "mode": 1,
+          "new": [
+            8,
+            9
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "ordinal": 240
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 1,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            9,
+            11,
+            11,
+            13,
+            14
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-1-0-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            10,
+            16,
+            20,
+            21
+          ],
+          "mode": 0,
+          "new": [
+            5,
+            21,
+            5,
+            15
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 0,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            13,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-1-0-k3": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1,
+            2
+          ],
+          "cuts": [
+            0,
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1,
+            2
+          ],
+          "inversion": false,
+          "missing": [
+            10,
+            16,
+            17,
+            20,
+            21,
+            22
+          ],
+          "mode": 0,
+          "new": [
+            20,
+            6,
+            22,
+            3,
+            5,
+            15
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            18,
+            19
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            1,
+            5
+          ],
+          "mode": 0,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            13,
+            15,
+            16,
+            19,
+            20
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1,
+            2
+          ],
+          "cuts": [
+            0,
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1,
+            2
+          ],
+          "inversion": false,
+          "missing": [
+            10,
+            16,
+            20,
+            21,
+            22
+          ],
+          "mode": 1,
+          "new": [
+            21,
+            5,
+            21,
+            5,
+            15
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19
+          ],
+          "ordinal": 10626
+        },
+        {
+          "cuts": [
+            0,
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            1,
+            5
+          ],
+          "mode": 1,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            13,
+            15,
+            16,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-1-1-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            7,
+            11,
+            21,
+            22
+          ],
+          "mode": 0,
+          "new": [
+            8,
+            15,
+            16,
+            5
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 0,
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            18,
+            19,
+            21
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-2-0-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            3,
+            6,
+            7
+          ],
+          "mode": 0,
+          "new": [
+            5,
+            5,
+            2
+          ],
+          "old": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 0,
+          "old": [
+            2,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            6,
+            7
+          ],
+          "mode": 1,
+          "new": [
+            5,
+            5
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 56
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 1,
+          "old": [
+            2,
+            2,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-2-1-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            3,
+            6,
+            7
+          ],
+          "mode": 0,
+          "new": [
+            3,
+            6,
+            3
+          ],
+          "old": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 0,
+          "old": [
+            2,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            6,
+            7
+          ],
+          "mode": 1,
+          "new": [
+            3,
+            3
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 56
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 1,
+          "old": [
+            1,
+            3,
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "selected": []
+    },
+    "S1-3-0-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            1,
+            6,
+            7
+          ],
+          "mode": 0,
+          "new": [
+            1,
+            4,
+            5
+          ],
+          "old": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            5
+          ],
+          "holes": [
+            0,
+            6
+          ],
+          "mode": 0,
+          "old": [
+            3,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            6,
+            7
+          ],
+          "mode": 1,
+          "new": [
+            4,
+            3
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 56
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 1,
+          "old": [
+            2,
+            2,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "selected": [
+        {
+          "assigned": [
+            5,
+            4
+          ],
+          "cuts": [
+            4,
+            4
+          ],
+          "factors": {
+            "0": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "6e3706e5d116b083b2367ed5d4a0da666514279554e5c528ea09d9681f9e9a13",
+                    "labels": {
+                      "D401-A05:b:1:0": 1,
+                      "D401-A05:b:2:0": 4,
+                      "D401-A05:l:1:0:0": 5,
+                      "D401-A05:l:2:0:1": 2,
+                      "D401-A05:s:0": 0,
+                      "D401-A05:s:1": 6,
+                      "D401-A05:s:2": 3
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "holes": [
+            4,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A05:b:1:0": 1,
+            "D401-A05:b:2:0": 5,
+            "D401-A05:l:1:0:0": 6,
+            "D401-A05:l:2:0:0": 4,
+            "D401-A05:l:2:0:1": 2,
+            "D401-A05:s:0": 0,
+            "D401-A05:s:1": 7,
+            "D401-A05:s:2": 3
+          },
+          "missing": [
+            1,
+            2,
+            3
+          ],
+          "mode": 0,
+          "new": [
+            1,
+            3,
+            2
+          ],
+          "old": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 45,
+          "weights": [
+            5,
+            6,
+            1,
+            3,
+            2,
+            7,
+            4
+          ]
+        },
+        {
+          "assigned": [
+            4,
+            5
+          ],
+          "cuts": [
+            4,
+            4
+          ],
+          "factors": {
+            "1": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "6e3706e5d116b083b2367ed5d4a0da666514279554e5c528ea09d9681f9e9a13",
+                    "labels": {
+                      "D401-A05:b:1:0": 1,
+                      "D401-A05:b:2:0": 2,
+                      "D401-A05:l:1:0:0": 5,
+                      "D401-A05:l:2:0:1": 4,
+                      "D401-A05:s:0": 0,
+                      "D401-A05:s:1": 6,
+                      "D401-A05:s:2": 3
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "holes": [
+            4,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A05:b:1:0": 1,
+            "D401-A05:b:2:0": 2,
+            "D401-A05:l:1:0:0": 6,
+            "D401-A05:l:2:0:0": 4,
+            "D401-A05:l:2:0:1": 5,
+            "D401-A05:s:0": 0,
+            "D401-A05:s:1": 7,
+            "D401-A05:s:2": 3
+          },
+          "missing": [
+            2,
+            3
+          ],
+          "mode": 1,
+          "new": [
+            2,
+            3
+          ],
+          "old": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 100,
+          "weights": [
+            5,
+            6,
+            2,
+            3,
+            1,
+            7,
+            4
+          ]
+        }
+      ]
+    },
+    "S1-3-1-k2": {
+      "adverse": [
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            3,
+            6,
+            7
+          ],
+          "mode": 0,
+          "new": [
+            3,
+            1,
+            6
+          ],
+          "old": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "ordinal": 0
+        },
+        {
+          "cuts": [
+            0,
+            3
+          ],
+          "holes": [
+            0,
+            4
+          ],
+          "mode": 0,
+          "old": [
+            2,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "assigned": [
+            0,
+            1
+          ],
+          "cuts": [
+            0,
+            0
+          ],
+          "holes": [
+            0,
+            1
+          ],
+          "inversion": false,
+          "missing": [
+            6,
+            7
+          ],
+          "mode": 1,
+          "new": [
+            3,
+            2
+          ],
+          "old": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "ordinal": 56
+        },
+        {
+          "cuts": [
+            0,
+            1
+          ],
+          "holes": [
+            0,
+            2
+          ],
+          "mode": 1,
+          "old": [
+            1,
+            3,
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "selected": [
+        {
+          "assigned": [
+            4,
+            5
+          ],
+          "cuts": [
+            4,
+            4
+          ],
+          "factors": {
+            "1": [
+              {
+                "graceful": true,
+                "intermediates": [
+                  {
+                    "graph": "8d661d078b0c7e2da630e59daadcfaea7f08628407644d57a497b900a818c106",
+                    "labels": {
+                      "D401-A05:b:1:0": 2,
+                      "D401-A05:b:2:0": 1,
+                      "D401-A05:l:1:0:0": 3,
+                      "D401-A05:l:2:0:0": 4,
+                      "D401-A05:s:0": 6,
+                      "D401-A05:s:1": 0,
+                      "D401-A05:s:2": 5
+                    },
+                    "missing": [],
+                    "order": 1,
+                    "repeated": []
+                  }
+                ],
+                "permutation": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "holes": [
+            4,
+            5
+          ],
+          "inversion": false,
+          "labels": {
+            "D401-A05:b:1:0": 2,
+            "D401-A05:b:2:0": 1,
+            "D401-A05:l:1:0:0": 3,
+            "D401-A05:l:2:0:0": 4,
+            "D401-A05:l:2:0:1": 5,
+            "D401-A05:s:0": 7,
+            "D401-A05:s:1": 0,
+            "D401-A05:s:2": 6
+          },
+          "missing": [
+            3,
+            4
+          ],
+          "mode": 1,
+          "new": [
+            3,
+            4
+          ],
+          "old": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "ordinal": 100,
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            6
+          ]
+        }
+      ]
+    }
+  }
+}
