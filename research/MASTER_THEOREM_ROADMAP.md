@@ -3,11 +3,11 @@
 ## Current navigation
 
 - **Latest completed:** D404. [Closeout](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md)
-- **Latest Director acceptance:** D403 at `f17b3480a6bdbb50c3f44a9d4f1c87195a6e4606`. [Acceptance](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/D403_ACCEPTANCE.md)
+- **Latest Director acceptance:** D404 at `2572af5b5f597a6fc5629b0972d050d017937440`. [Acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-D404 proves named matching-deficiency descent and an independent perfectly matched endpoint. Exact strong-map obstructions and the separate physical-log rescue delimit reverse compatibility. The one finite comparison reached three originals, with universal numerical selection still open. [Proofs](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Synthesis](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md) · [Closeout](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md)
+The Director accepts D404 at its exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md). D404 proves named matching-deficiency descent and an independent perfectly matched endpoint. Exact strong-map obstructions and the separate physical-log rescue delimit reverse compatibility. The one finite comparison reached three originals, with universal numerical selection still open. [Proofs](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Synthesis](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md) · [Closeout](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md)
 
 D403 completed its retained-source comparison. No observed signed pass added compatibility beyond pure lifting on the frozen operands. The host-owned rank-run theorem explains the recorded passes, and a double-star construction demonstrates a same-map rescue through a different graceful predecessor. These scoped results leave fixed-residual independent selection open. [Synthesis](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/SYNTHESIS.md) · [Reviewed closeout](../evidence/validation/D403_RETAINED_SIGNED_RESCUE/CLOSEOUT.md)
 

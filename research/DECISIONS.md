@@ -2471,3 +2471,7 @@ The Director accepts D403 and RETAINS A7. Routine signed representative explorat
 ## D404 complete finite tranche and STOP
 
 Initial I completed the entered frozen menus and all unused reserves close. Retain the universal structural theorem, exact scope of the independently reviewed reverse filters and the finite Discovery contrast at its PROVISIONAL evidence level. No ordinary coverage expands and the next decision belongs to independent Director C01/S04. [Single worksheet](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/DECISION.md) · [Terminal closeout](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md)
+
+## D404 Director disposition and D405 authority
+
+The Director accepts D404 at its exact scope and retains A7 and the original fixed residual. D405 alone is forwarded conditionally. C02 KEEP. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)

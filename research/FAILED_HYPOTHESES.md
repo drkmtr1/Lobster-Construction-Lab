@@ -2208,3 +2208,7 @@ D403 rank-run redundancy and the two exact named row obstructions are Director-a
 ## D404 exact structural and strong-source reverse restrictions
 
 Matching deficiency decrease and an independent perfect base do not imply compatible inverse on a fixed map and suppression log. The strong-source matched and nonmatching filters, plus the two flank exchanges, rule out both full local choices on the named path family with the stated log and both independent full-contree sweeps. A different log has a scoped constructive rescue. Finite chain failures and the four opposite-direction controls retain their exact reported or independently derived scopes. [Proofs and boundaries](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Retained contrasts](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md)
+
+## D404 Director disposition
+
+The exact fixed-map and fixed-log restrictions are accepted. Earlier finite negative and unvisited scopes retain their original evidence status. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)

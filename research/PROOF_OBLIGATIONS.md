@@ -2205,3 +2205,7 @@ D403 accepted no enlargement of ordinary supply. D404 targets independent struct
 ## D404 compatible numerical return along deficiency descent
 
 Supply some independent compatible graceful source and exact named inverse, or an ordinary bypass, for every actual original on fixed D358 R₀. Structural deficiency descent and perfect-base initialization supply no guarantee that a reconstructed state returns with a suitable physical host, connector or released palette for the next step. The remaining lemma must supply that compatibility across arbitrary chosen appropriate routes, with known alternatives kept open. [Exact remaining duty](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md#the-stronger-mathematical-distinction-and-remaining-selector) · [Closure worksheet](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/DECISION.md)
+
+## D405 numerical compatibility across deficiency batches
+
+D404 structural termination and independent base supply are accepted. Prove independent compatible numerical return on the original fixed residual, possibly by simultaneous batches, or an independent ordinary bypass. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)

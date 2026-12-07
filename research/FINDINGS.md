@@ -9627,7 +9627,7 @@ All D403 Discovery is PROVISIONAL. The bounded comparison found no matched same-
 
 ## D404 named matching-deficiency descent and reverse scope
 
-Independently reviewed, pending Director C01/S04. A maximum matching decomposes by actual positive pendant hosts and zero-quota core paths. Each prescribed named descent reduces deficiency by one and inherits actual matching ancestry, ending at an independently graceful perfect base. Exact fixed-order subdivision and full local release have strong-source obstructions. One distinct named path log supplies a constructive local rescue. All finite D404 outcomes remain PROVISIONAL and no ordinary domain expands. [Proofs](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Synthesis](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md)
+Director-accepted at exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md). A maximum matching decomposes by actual positive pendant hosts and zero-quota core paths. Each prescribed named descent reduces deficiency by one and inherits actual matching ancestry, ending at an independently graceful perfect base. Exact fixed-order subdivision and full local release have strong-source obstructions. One distinct named path log supplies a constructive local rescue. All finite D404 outcomes remain PROVISIONAL and no ordinary domain expands. [Proofs](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Synthesis](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -9637,7 +9637,7 @@ Independently reviewed, pending Director C01/S04. A maximum matching decomposes 
     "D404"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Matching-deficiency descent and independent perfect endpoint",
   "aliases": [
     "zero-quota runs",
@@ -9665,7 +9665,8 @@ Independently reviewed, pending Director C01/S04. A maximum matching decomposes 
   ],
   "disposition": [
     "research/FINDINGS.md::## D404 named matching-deficiency descent and reverse scope",
-    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/MATH_REVIEW.md"
+    "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/MATH_REVIEW.md",
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md",
