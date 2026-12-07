@@ -9278,7 +9278,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
 
 ## D397 exact sparse-defect rank reconstruction
 
-**Status:** Independently reviewed Development pending Director C01/S04. Exact threshold conservation, physical one-gap intersection, single-branch supply and fixed-start interval obstructions. The one audited frozen comparison stays PROVISIONAL. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)
+**Status:** Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md). Exact threshold conservation, physical one-gap intersection, single-branch supply and fixed-start interval obstructions. The one audited frozen comparison stays PROVISIONAL. [Proofs](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -9286,7 +9286,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "id": "K-D397-SPARSE-DEFECT-RECONSTRUCTION",
   "title": "Independent sparse-defect rank reconstruction",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D397"
   ],
@@ -9298,7 +9298,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "mechanism": "Conserve cumulative weight counts under one/two actual rank gaps and exact restored incidences.",
   "input": "Actual induced Q under D355, independent named label bijection even when defective, physical cuts and removed name assignment.",
   "topology": "One actual leaf, two actual leaves, or terminal arm. D384 supplies named lobster starts.",
-  "domain": "Independently reviewed conditional criteria and an exact scoped one-branch supplier await Director C01/S04. Bounded Discovery remains PROVISIONAL.",
+  "domain": "Independently reviewed conditional criteria and an exact scoped one-branch supplier are Director-accepted. Bounded Discovery remains PROVISIONAL.",
   "ports": "Actual attachment hosts and physical hole assignments.",
   "resources": "Complete name/label alphabet, old edge multiplicities, cumulative shift and actual restored receipts.",
   "output": "Exact conditional ordinary reconstruction and independently supplied guarded single-branch domain.",
@@ -9312,6 +9312,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   ],
   "disposition": [
     "research/FINDINGS.md::## D397 exact sparse-defect rank reconstruction",
+    "evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md",
     "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/MATH_REVIEW.md",
     "evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md"
   ],

@@ -2411,3 +2411,7 @@ The Director accepts the exact D396 symbolic scope and retains A7 on original D3
 ## D397 terminal disposition
 
 D397 completes the independently reviewed symbolic and admitted bounded discriminator. RETAIN A7 pending independent Director C01/S04. A4 stays OPEN and all Discovery stays PROVISIONAL. [Single worksheet](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/CLOSEOUT.md)
+
+## D397 Director acceptance and D398 authority
+
+Accept exact D397 symbolic scope and retain PROVISIONAL evidence at its original limits. RETAIN A7 on fixed D358 R₀. D398 is the sole newly forwarded conditional packet. [Disposition](../evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md)
