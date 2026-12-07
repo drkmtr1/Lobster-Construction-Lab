@@ -1,0 +1,206 @@
+{
+  "scope": "D393 source reconciliation, fixed documentary and qualification work, independent challenge/readiness, current retained-only audit, archival and publication. Separately scoped samples are not an aggregate resource claim.",
+  "acceptance_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 27.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 49508352,
+      "read": 41335092,
+      "wall": 216694.1299226,
+      "write": 2319514
+    },
+    "logical_input": 38749329,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 821334,
+        "sha256": "1ada782a054b4d4cb6ab972f1677efb3a7104b1c6dd5414524681d364ee6c1cc"
+      },
+      "research/INDEX.json": {
+        "bytes": 1498180,
+        "sha256": "597409ccddf59264fe35eaba44fc5515ef99b562ae0893afb707d88b88ca5977"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.046875,
+      "memory_limit": 1073741824,
+      "peak_commit": 10416128,
+      "read": 1213268,
+      "wall": 216667.0190686,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "acceptance_publication_git_parent_only": {
+    "cpu": 0.125,
+    "wall": 5.2569235999835655,
+    "read": 2627851,
+    "write": 0
+  },
+  "acceptance_readback_git_parent_only": {
+    "cpu": 0.0625,
+    "wall": 1.1365878999931738,
+    "read": 351348,
+    "write": 0
+  },
+  "acceptance_readback_note": "D392 intake used live GitHub sources and object IDs. Secondary connector readback closed transport; a separate canonical live Git ref plus committed object verification completed. Native Git child and remote transport measurement not supplied.",
+  "original_source_freeze": {
+    "logical_input": 239524,
+    "native_read_increment": 449816,
+    "native_write_increment": 50855,
+    "cpu_seconds": 0.015625,
+    "wall_seconds": 0.0156409,
+    "peak_commit_bytes": 14065664,
+    "tool_wall_seconds": 0.4308257,
+    "receipt": "ORIGINAL_REVIEW.json"
+  },
+  "original_freeze_schema_read": {
+    "native_read_increment": 239524,
+    "native_stdout_increment": 8202,
+    "cpu_seconds_sampled": 0,
+    "wall_seconds": 0.003655,
+    "peak_commit_bytes": 11317248
+  },
+  "qualification": {
+    "held_source_freeze": "prequalification-gate-path/SOURCE_FREEZE.json",
+    "held_controls": "prequalification-gate-path/CONTROL_RECEIPT.json",
+    "failed_fixed_fixture": "prequalification-gate-path/FAILURE.json",
+    "final_native_control": "CONTROL_RECEIPT.json",
+    "native_stop_parent_and_worker": "STOP_RECEIPT.json",
+    "final_tool_wall_seconds": 0.5221305,
+    "failed_fixture_tool_wall_seconds": 0.5053242,
+    "final_watchdog_fixture_tool_wall_seconds": 1.5872342000000002,
+    "final_standalone_freeze_wall_seconds": 0.5502923
+  },
+  "independent_held_readiness": {
+    "hash_wall_seconds": 0.2906,
+    "cpu_seconds": 0.234375,
+    "powershell_peak_paged_bytes": 45121536
+  },
+  "independent_final_readiness": {
+    "hash_wall_seconds": 0.194773,
+    "cpu_seconds": 0.171875,
+    "powershell_peak_paged_bytes": 44740608,
+    "receipt": "IMPLEMENTATION_REVIEW.md"
+  },
+  "release": {
+    "fresh_group_wall_seconds": 0.022107600001618266,
+    "storage_free_bytes": 1478146301952,
+    "identity": "c564f07c4baff62fec6b32c84260c9ea2147393556468c21ae8c5ad7c500a271"
+  },
+  "retained_audit": {
+    "logical_input": 1389520,
+    "native_read_increment": 1572581,
+    "native_write_increment": 18457,
+    "cpu_seconds": 0.09375,
+    "wall_seconds": 0.0963855,
+    "peak_commit_bytes": 16158720,
+    "tool_wall_seconds": 0.4792397,
+    "receipt": "audit/AUDIT.json"
+  },
+  "current_scientific_receipt_extraction": {
+    "start": {
+      "read": 886202,
+      "write": 0,
+      "cpu": 0.046875,
+      "wall": 217503.5060683,
+      "peak_commit": 10424320,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 1914891,
+      "write": 293412,
+      "cpu": 0.078125,
+      "wall": 217503.5428906,
+      "peak_commit": 12120064,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "logical_input": 983824
+  },
+  "current_compact_summary_read": {
+    "finish": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 10182656,
+      "read": 1153140,
+      "wall": 217739.480026,
+      "write": 0
+    },
+    "logical_input": 293412,
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.0625,
+      "memory_limit": 1073741824,
+      "peak_commit": 9625600,
+      "read": 859728,
+      "wall": 217739.47175,
+      "write": 0
+    }
+  },
+  "current_archive": {
+    "cases": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "logical_raw_bytes": 983824,
+    "start": {
+      "read": 1014857,
+      "write": 0,
+      "cpu": 0.09375,
+      "wall": 217796.2184156,
+      "peak_commit": 10358784,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    },
+    "end": {
+      "read": 2315290,
+      "write": 90655,
+      "cpu": 0.15625,
+      "wall": 217796.2921037,
+      "peak_commit": 11362304,
+      "memory_limit": 1073741824,
+      "active_process_limit": 1
+    }
+  },
+  "terminal_navigation": {
+    "end": {
+      "active_process_limit": 1,
+      "cpu": 27.609375,
+      "memory_limit": 1073741824,
+      "peak_commit": 49692672,
+      "read": 41443493,
+      "wall": 217940.0926996,
+      "write": 2325499
+    },
+    "logical_input": 38857730,
+    "outputs": {
+      "research/CAPABILITY_CATALOG.json": {
+        "bytes": 825349,
+        "sha256": "5d1fd1a1349686ff6e62d687197bda84f3f923192e90e11beb1ffdd3303bc362"
+      },
+      "research/INDEX.json": {
+        "bytes": 1500150,
+        "sha256": "14e20bca2a6c6d552975aa606c41c8c0b80abb4f0a174cf8f513d26ffcd5bec0"
+      }
+    },
+    "start": {
+      "active_process_limit": 1,
+      "cpu": 0.078125,
+      "memory_limit": 1073741824,
+      "peak_commit": 10420224,
+      "read": 1213268,
+      "wall": 217912.2535649,
+      "write": 0
+    },
+    "status": "validated"
+  },
+  "review_boundaries": "Independent mathematics and synthesis review used no native process. No historical archive traversal, science replay, target search or H03 numerical reliance. The exact post-publication local parent and live ref readback measurements are returned on command completion outside the already frozen manifest. Surrounding children and connector transport totals are unavailable."
+}

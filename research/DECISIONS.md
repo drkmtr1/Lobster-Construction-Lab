@@ -2375,3 +2375,7 @@ Director ACCEPTED D390 at exact symbolic scope. RETAIN A7 on original D358 R₀ 
 ## Separate D391 acceptance and D392 terminal review boundary
 
 Director ACCEPTED D391 at exact symbolic scope and completed full D391 S04. RETAIN A7 on original fixed D358 R₀ through MT-07 and necessary MT-03/04, with A4 OPEN as alternate and C02 KEEP r11/v43. D392 has reached its symbolic and bounded Discovery exit with all numerical evidence PROVISIONAL. STOP for independent Director C01/S04. [Separate acceptance](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/D391_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d392-adaptive-deletion-cyclic-rank.md)
+
+## Separate D392 acceptance and D393 terminal review boundary
+
+Director ACCEPTED D392 at exact symbolic scope and completed full D392 S04. RETAIN A7 on original fixed D358 R₀ through MT-07 and necessary MT-03/04. A4 remains OPEN as an alternate. C02 KEEP r11/v43. D393 reached its reviewed Development and bounded comparison exit, with all numerical outcomes PROVISIONAL. STOP for independent Director C01/S04. [Separate acceptance](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/D392_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d393-affine-source-switching.md)

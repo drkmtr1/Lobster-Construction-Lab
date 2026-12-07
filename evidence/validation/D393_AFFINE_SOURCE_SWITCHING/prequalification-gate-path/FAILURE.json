@@ -1,0 +1,7 @@
+{
+  "chunk_id": "ba4215",
+  "wall_time_seconds": 0.5053242,
+  "exit_code": 1,
+  "original_token_count": 296,
+  "output": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D393_AFFINE_SOURCE_SWITCHING\\worker393.py\", line 465, in <module>\r\n    main(sys.argv[1:])\r\n    ~~~~^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D393_AFFINE_SOURCE_SWITCHING\\worker393.py\", line 440, in main\r\n    checks=controls393.run(ROOT,native,run_case,checked_seal,gate,preflight_io,\r\n                           exact_boundary,planned_pulse_bytes,WATCHDOG_READ_BOOK,CAPS)\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D393_AFFINE_SOURCE_SWITCHING\\controls393.py\", line 226, in run\r\n    two = run_case(\"fixed-p2-gate\", adverse, d / \"p2-gate\", native)\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D393_AFFINE_SOURCE_SWITCHING\\worker393.py\", line 265, in run_case\r\n    tally=run_comparison(rec,meter,lambda row:meter.emit(log,row))\r\n  File \"C:\\Users\\Will\\Projects\\Lobster_Construction_Lab\\evidence\\validation\\D393_AFFINE_SOURCE_SWITCHING\\affine393.py\", line 348, in run\r\n    raise ValueError(\"unregistered frame order\")\r\nValueError: unregistered frame order\r\n"
+}

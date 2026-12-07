@@ -1,0 +1,4856 @@
+{
+  "A:0:diag:global_conflict": {
+    "axis": 0,
+    "case": "A",
+    "diagnostic": {
+      "combination": 64,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1980
+  },
+  "A:0:diag:literal_pin": {
+    "axis": 0,
+    "case": "A",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        1
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1980
+  },
+  "A:0:diag:projected_pin": {
+    "axis": 1,
+    "case": "A",
+    "diagnostic": {
+      "combination": 131076,
+      "cut": 10,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        1,
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 3004
+  },
+  "A:1:P1:b:p1:0:0:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "A",
+    "frame": 1,
+    "offset": 167256,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 5,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 4,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p2:0": 7,
+          "l:b:p1:1:0": 3,
+          "l:b:p1:1:1": 4,
+          "l:b:p2:0:0": 6,
+          "p0": 5,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p2:0": 7,
+          "l:b:p1:1:0": 3,
+          "l:b:p1:1:1": 4,
+          "l:b:p2:0:0": 6,
+          "p0": 5,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p2:0": 8,
+          "l:b:p1:0:0": 5,
+          "l:b:p1:1:0": 3,
+          "l:b:p1:1:1": 4,
+          "l:b:p2:0:0": 7,
+          "p0": 6,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p2:0": 7,
+      "l:b:p1:1:0": 3,
+      "l:b:p1:1:1": 4,
+      "l:b:p2:0:0": 6,
+      "p0": 5,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8
+    }
+  },
+  "A:1:P1:b:p1:0:5:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "A",
+    "frame": 1,
+    "offset": 191472,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 9,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 0,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 31,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p1"
+          ],
+          [
+            "b:p1:1",
+            "p3"
+          ],
+          [
+            "p2",
+            "b:p2:0"
+          ],
+          [
+            "l:b:p1:1:0",
+            "l:b:p2:0:0"
+          ],
+          [
+            "l:b:p1:1:1",
+            "p0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 9,
+          "b:p1:1": 8,
+          "b:p2:0": 2,
+          "l:b:p1:1:0": 6,
+          "l:b:p1:1:1": 5,
+          "l:b:p2:0:0": 3,
+          "p0": 4,
+          "p1": 0,
+          "p2": 7,
+          "p3": 1
+        },
+        "source": {
+          "b:p1:0": 9,
+          "b:p1:1": 8,
+          "b:p2:0": 2,
+          "l:b:p1:1:0": 6,
+          "l:b:p1:1:1": 5,
+          "l:b:p2:0:0": 3,
+          "p0": 4,
+          "p1": 0,
+          "p2": 7,
+          "p3": 1
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 10,
+          "b:p1:1": 9,
+          "b:p2:0": 3,
+          "l:b:p1:0:0": 0,
+          "l:b:p1:1:0": 7,
+          "l:b:p1:1:1": 6,
+          "l:b:p2:0:0": 4,
+          "p0": 5,
+          "p1": 1,
+          "p2": 8,
+          "p3": 2
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p2:0": 7,
+      "l:b:p1:1:0": 3,
+      "l:b:p1:1:1": 4,
+      "l:b:p2:0:0": 6,
+      "p0": 5,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8
+    }
+  },
+  "A:1:P1:p0:1:1:1": {
+    "bound_baseline": {
+      "C": false,
+      "E0": false,
+      "E1": false,
+      "L": false,
+      "R": false
+    },
+    "case": "A",
+    "frame": 1,
+    "offset": 180499,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 5,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 5,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 4,
+        "mask": 1,
+        "maximum_edge": [
+          "p0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 5,
+          "b:p1:1": 1,
+          "b:p2:0": 7,
+          "l:b:p1:1:0": 3,
+          "l:b:p1:1:1": 4,
+          "l:b:p2:0:0": 6,
+          "p0": 0,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p2:0": 7,
+          "l:b:p1:1:0": 3,
+          "l:b:p1:1:1": 4,
+          "l:b:p2:0:0": 6,
+          "p0": 5,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p2:0": 8,
+          "l:b:p1:0:0": 5,
+          "l:b:p1:1:0": 3,
+          "l:b:p1:1:1": 4,
+          "l:b:p2:0:0": 7,
+          "p0": 6,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p2:0": 7,
+      "l:b:p1:1:0": 3,
+      "l:b:p1:1:1": 4,
+      "l:b:p2:0:0": 6,
+      "p0": 5,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8
+    }
+  },
+  "A:1:diag:global_conflict": {
+    "axis": 0,
+    "case": "A",
+    "diagnostic": {
+      "combination": 256,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 168677
+  },
+  "A:1:diag:literal_pin": {
+    "axis": 0,
+    "case": "A",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 168677
+  },
+  "A:1:diag:projected_pin": {
+    "axis": 2,
+    "case": "A",
+    "diagnostic": {
+      "combination": 16388,
+      "cut": 6,
+      "host": "b:p1:0",
+      "low": 3,
+      "ranks": [
+        0,
+        2
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 173606
+  },
+  "B:0:diag:global_conflict": {
+    "axis": 0,
+    "case": "B",
+    "diagnostic": {
+      "combination": 512,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 2033
+  },
+  "B:0:diag:literal_pin": {
+    "axis": 0,
+    "case": "B",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 10,
+      "ranks": [
+        2
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 2033
+  },
+  "B:0:diag:projected_pin": {
+    "axis": 2,
+    "case": "B",
+    "diagnostic": {
+      "combination": 131088,
+      "cut": 11,
+      "host": "b:p1:0",
+      "low": 10,
+      "ranks": [
+        2,
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 4232
+  },
+  "B:1:P1:p0:0:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": false,
+      "E1": false,
+      "L": true,
+      "R": true
+    },
+    "case": "B",
+    "frame": 1,
+    "offset": 148419,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p2:0",
+          "l:b:p2:0:0"
+        ],
+        "cut": 3,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p2:0",
+          "l:b:p2:0:0"
+        ],
+        "low": 5,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p2:0",
+          "l:b:p2:0:0"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 7,
+          "b:p2:0": 0,
+          "l:b:p1:0:1": 4,
+          "l:b:p2:0:0": 10,
+          "l:b:p2:0:1": 2,
+          "l:p0:0": 3,
+          "l:p3:0": 6,
+          "p0": 8,
+          "p1": 1,
+          "p2": 9,
+          "p3": 5
+        },
+        "source": {
+          "b:p1:0": 8,
+          "b:p2:0": 0,
+          "l:b:p1:0:1": 3,
+          "l:b:p2:0:0": 10,
+          "l:b:p2:0:1": 2,
+          "l:p0:0": 4,
+          "l:p3:0": 6,
+          "p0": 7,
+          "p1": 1,
+          "p2": 9,
+          "p3": 5
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 9,
+          "b:p2:0": 0,
+          "l:b:p1:0:0": 3,
+          "l:b:p1:0:1": 4,
+          "l:b:p2:0:0": 11,
+          "l:b:p2:0:1": 2,
+          "l:p0:0": 5,
+          "l:p3:0": 7,
+          "p0": 8,
+          "p1": 1,
+          "p2": 10,
+          "p3": 6
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 7,
+      "b:p2:0": 0,
+      "l:b:p1:0:1": 4,
+      "l:b:p2:0:0": 10,
+      "l:b:p2:0:1": 2,
+      "l:p0:0": 3,
+      "l:p3:0": 6,
+      "p0": 8,
+      "p1": 1,
+      "p2": 9,
+      "p3": 5
+    }
+  },
+  "B:1:P1:p0:5:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": false,
+      "E1": false,
+      "L": true,
+      "R": true
+    },
+    "case": "B",
+    "frame": 1,
+    "offset": 177048,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 10,
+        "base_maximum_edge": [
+          "b:p2:0",
+          "l:b:p2:0:0"
+        ],
+        "cut": 7,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p2:0",
+          "l:b:p2:0:0"
+        ],
+        "low": 4,
+        "mask": 31,
+        "maximum_edge": [
+          "b:p2:0",
+          "l:b:p2:0:0"
+        ],
+        "pairs": [
+          [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ],
+          [
+            "p1",
+            "p2"
+          ],
+          [
+            "l:b:p2:0:1",
+            "p0"
+          ],
+          [
+            "l:p0:0",
+            "b:p1:0"
+          ],
+          [
+            "l:b:p1:0:1",
+            "l:p3:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 3,
+          "b:p2:0": 10,
+          "l:b:p1:0:1": 6,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 8,
+          "l:p0:0": 7,
+          "l:p3:0": 4,
+          "p0": 2,
+          "p1": 9,
+          "p2": 1,
+          "p3": 5
+        },
+        "source": {
+          "b:p1:0": 2,
+          "b:p2:0": 10,
+          "l:b:p1:0:1": 7,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 8,
+          "l:p0:0": 6,
+          "l:p3:0": 4,
+          "p0": 3,
+          "p1": 9,
+          "p2": 1,
+          "p3": 5
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 2,
+          "b:p2:0": 11,
+          "l:b:p1:0:0": 7,
+          "l:b:p1:0:1": 8,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 9,
+          "l:p0:0": 6,
+          "l:p3:0": 4,
+          "p0": 3,
+          "p1": 10,
+          "p2": 1,
+          "p3": 5
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 7,
+      "b:p2:0": 0,
+      "l:b:p1:0:1": 4,
+      "l:b:p2:0:0": 10,
+      "l:b:p2:0:1": 2,
+      "l:p0:0": 3,
+      "l:p3:0": 6,
+      "p0": 8,
+      "p1": 1,
+      "p2": 9,
+      "p3": 5
+    }
+  },
+  "B:1:diag:global_conflict": {
+    "axis": 0,
+    "case": "B",
+    "diagnostic": {
+      "combination": 128,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 149951
+  },
+  "B:1:diag:literal_pin": {
+    "axis": 0,
+    "case": "B",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 10,
+      "ranks": [
+        7
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 149951
+  },
+  "B:1:diag:projected_pin": {
+    "axis": 7,
+    "case": "B",
+    "diagnostic": {
+      "combination": 524300,
+      "cut": 10,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        7,
+        0
+      ],
+      "rows": [
+        [
+          6,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 168482
+  },
+  "C:0:diag:global_conflict": {
+    "axis": 0,
+    "case": "C",
+    "diagnostic": {
+      "combination": 128,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1969
+  },
+  "C:0:diag:literal_pin": {
+    "axis": 0,
+    "case": "C",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p2:0",
+      "low": 9,
+      "ranks": [
+        4
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1969
+  },
+  "C:0:diag:projected_pin": {
+    "axis": 4,
+    "case": "C",
+    "diagnostic": {
+      "combination": 16385,
+      "cut": 9,
+      "host": "b:p2:0",
+      "low": 8,
+      "ranks": [
+        4,
+        0
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 6083
+  },
+  "C:1:P1:b:p1:0:0:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "C",
+    "frame": 1,
+    "offset": 97170,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 10,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p2:0": 3,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p2:0": 3,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 0,
+          "b:p2:0": 3,
+          "l:b:p1:0:0": 10,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 3,
+      "l:b:p2:0:0": 5,
+      "l:b:p2:0:1": 6,
+      "l:p2:0": 7,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 4
+    }
+  },
+  "C:1:P1:b:p1:0:5:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "C",
+    "frame": 1,
+    "offset": 121803,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 9,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 0,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 31,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p1"
+          ],
+          [
+            "p0",
+            "p3"
+          ],
+          [
+            "p2",
+            "l:p2:0"
+          ],
+          [
+            "b:p2:0",
+            "l:b:p2:0:1"
+          ],
+          [
+            "p4",
+            "l:b:p2:0:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 9,
+          "b:p2:0": 6,
+          "l:b:p2:0:0": 4,
+          "l:b:p2:0:1": 3,
+          "l:p2:0": 2,
+          "p0": 8,
+          "p1": 0,
+          "p2": 7,
+          "p3": 1,
+          "p4": 5
+        },
+        "source": {
+          "b:p1:0": 9,
+          "b:p2:0": 6,
+          "l:b:p2:0:0": 4,
+          "l:b:p2:0:1": 3,
+          "l:p2:0": 2,
+          "p0": 8,
+          "p1": 0,
+          "p2": 7,
+          "p3": 1,
+          "p4": 5
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 10,
+          "b:p2:0": 7,
+          "l:b:p1:0:0": 0,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 4,
+          "l:p2:0": 3,
+          "p0": 9,
+          "p1": 1,
+          "p2": 8,
+          "p3": 2,
+          "p4": 6
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 3,
+      "l:b:p2:0:0": 5,
+      "l:b:p2:0:1": 6,
+      "l:p2:0": 7,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 4
+    }
+  },
+  "C:1:P1:l:b:p2:0:0:1:0:1": {
+    "bound_baseline": {
+      "C": false,
+      "E0": false,
+      "E1": false,
+      "L": false,
+      "R": false
+    },
+    "case": "C",
+    "frame": 1,
+    "offset": 117712,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 8,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 5,
+        "host": "l:b:p2:0:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 1,
+        "mask": 8,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p2:0",
+            "l:b:p2:0:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p2:0": 5,
+          "l:b:p2:0:0": 3,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source": {
+          "b:p1:0": 3,
+          "b:p2:0": 9,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 1,
+          "l:p2:0": 7,
+          "p0": 6,
+          "p1": 5,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 3,
+          "b:p2:0": 10,
+          "l:b:p1:0:0": 5,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 1,
+          "l:p2:0": 8,
+          "p0": 7,
+          "p1": 6,
+          "p2": 2,
+          "p3": 9,
+          "p4": 4
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 3,
+      "l:b:p2:0:0": 5,
+      "l:b:p2:0:1": 6,
+      "l:p2:0": 7,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 4
+    }
+  },
+  "C:1:P1:l:b:p2:0:1:0:0:0": {
+    "bound_baseline": null,
+    "case": "C",
+    "frame": 1,
+    "offset": 96480,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 5,
+        "host": "l:b:p2:0:1",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 1,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p2:0": 3,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source": {
+          "b:p1:0": 6,
+          "b:p2:0": 9,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 1,
+          "l:p2:0": 7,
+          "p0": 5,
+          "p1": 3,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 7,
+          "b:p2:0": 10,
+          "l:b:p1:0:0": 5,
+          "l:b:p2:0:0": 0,
+          "l:b:p2:0:1": 1,
+          "l:p2:0": 8,
+          "p0": 6,
+          "p1": 3,
+          "p2": 2,
+          "p3": 9,
+          "p4": 4
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 3,
+      "l:b:p2:0:0": 5,
+      "l:b:p2:0:1": 6,
+      "l:p2:0": 7,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 4
+    }
+  },
+  "C:1:P1:p0:1:1:0": {
+    "bound_baseline": null,
+    "case": "C",
+    "frame": 1,
+    "offset": 100266,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 1,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 10,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 1,
+        "maximum_edge": [
+          "p0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 1,
+          "b:p2:0": 3,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 0,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p2:0": 3,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p2:0": 3,
+          "l:b:p1:0:0": 10,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 4
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 3,
+      "l:b:p2:0:0": 5,
+      "l:b:p2:0:1": 6,
+      "l:p2:0": 7,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 4
+    }
+  },
+  "C:1:diag:global_conflict": {
+    "axis": 0,
+    "case": "C",
+    "diagnostic": {
+      "combination": 256,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 97857
+  },
+  "C:1:diag:literal_pin": {
+    "axis": 0,
+    "case": "C",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 97857
+  },
+  "C:1:diag:projected_pin": {
+    "axis": 2,
+    "case": "C",
+    "diagnostic": {
+      "combination": 65537,
+      "cut": 9,
+      "host": "b:p1:0",
+      "low": 6,
+      "ranks": [
+        0,
+        2
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 103368
+  },
+  "D:0:diag:global_conflict": {
+    "axis": 0,
+    "case": "D",
+    "diagnostic": {
+      "combination": 128,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1961
+  },
+  "D:0:diag:literal_pin": {
+    "axis": 0,
+    "case": "D",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        4
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1961
+  },
+  "D:0:diag:projected_pin": {
+    "axis": 4,
+    "case": "D",
+    "diagnostic": {
+      "combination": 32771,
+      "cut": 10,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        4,
+        0
+      ],
+      "rows": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 6083
+  },
+  "D:1:P1:b:p1:0:0:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "D",
+    "frame": 1,
+    "offset": 120887,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 4,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 3,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p2:0": 7,
+          "b:p3:0": 5,
+          "l:b:p2:0:0": 3,
+          "l:b:p3:0:0": 4,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 6
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p2:0": 7,
+          "b:p3:0": 5,
+          "l:b:p2:0:0": 3,
+          "l:b:p3:0:0": 4,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 6
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 0,
+          "b:p2:0": 8,
+          "b:p3:0": 6,
+          "l:b:p1:0:0": 4,
+          "l:b:p2:0:0": 3,
+          "l:b:p3:0:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 7
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 7,
+      "b:p3:0": 5,
+      "l:b:p2:0:0": 3,
+      "l:b:p3:0:0": 4,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 6
+    }
+  },
+  "D:1:P1:b:p1:0:5:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "D",
+    "frame": 1,
+    "offset": 145509,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 9,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 0,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 31,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p1"
+          ],
+          [
+            "p0",
+            "p3"
+          ],
+          [
+            "p2",
+            "b:p2:0"
+          ],
+          [
+            "l:b:p2:0:0",
+            "p4"
+          ],
+          [
+            "l:b:p3:0:0",
+            "b:p3:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 9,
+          "b:p2:0": 2,
+          "b:p3:0": 4,
+          "l:b:p2:0:0": 6,
+          "l:b:p3:0:0": 5,
+          "p0": 8,
+          "p1": 0,
+          "p2": 7,
+          "p3": 1,
+          "p4": 3
+        },
+        "source": {
+          "b:p1:0": 9,
+          "b:p2:0": 2,
+          "b:p3:0": 4,
+          "l:b:p2:0:0": 6,
+          "l:b:p3:0:0": 5,
+          "p0": 8,
+          "p1": 0,
+          "p2": 7,
+          "p3": 1,
+          "p4": 3
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 10,
+          "b:p2:0": 3,
+          "b:p3:0": 5,
+          "l:b:p1:0:0": 0,
+          "l:b:p2:0:0": 7,
+          "l:b:p3:0:0": 6,
+          "p0": 9,
+          "p1": 1,
+          "p2": 8,
+          "p3": 2,
+          "p4": 4
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 7,
+      "b:p3:0": 5,
+      "l:b:p2:0:0": 3,
+      "l:b:p3:0:0": 4,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 6
+    }
+  },
+  "D:1:P1:p0:1:1:1": {
+    "bound_baseline": {
+      "C": false,
+      "E0": false,
+      "E1": false,
+      "L": false,
+      "R": false
+    },
+    "case": "D",
+    "frame": 1,
+    "offset": 123979,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 1,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 4,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 3,
+        "mask": 1,
+        "maximum_edge": [
+          "p0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 1,
+          "b:p2:0": 7,
+          "b:p3:0": 5,
+          "l:b:p2:0:0": 3,
+          "l:b:p3:0:0": 4,
+          "p0": 0,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 6
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p2:0": 7,
+          "b:p3:0": 5,
+          "l:b:p2:0:0": 3,
+          "l:b:p3:0:0": 4,
+          "p0": 1,
+          "p1": 9,
+          "p2": 2,
+          "p3": 8,
+          "p4": 6
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p2:0": 8,
+          "b:p3:0": 6,
+          "l:b:p1:0:0": 4,
+          "l:b:p2:0:0": 3,
+          "l:b:p3:0:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 7
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p2:0": 7,
+      "b:p3:0": 5,
+      "l:b:p2:0:0": 3,
+      "l:b:p3:0:0": 4,
+      "p0": 1,
+      "p1": 9,
+      "p2": 2,
+      "p3": 8,
+      "p4": 6
+    }
+  },
+  "D:1:diag:global_conflict": {
+    "axis": 0,
+    "case": "D",
+    "diagnostic": {
+      "combination": 256,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 122260
+  },
+  "D:1:diag:literal_pin": {
+    "axis": 0,
+    "case": "D",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 122260
+  },
+  "D:1:diag:projected_pin": {
+    "axis": 2,
+    "case": "D",
+    "diagnostic": {
+      "combination": 65552,
+      "cut": 9,
+      "host": "b:p1:0",
+      "low": 6,
+      "ranks": [
+        0,
+        2
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 128458
+  },
+  "E:0:P1:b:p1:0:0:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "E",
+    "frame": 0,
+    "offset": 2030,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 10,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:0:0": 10,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p1:2": 2,
+      "l:b:p1:1:0": 5,
+      "l:b:p1:2:0": 3,
+      "l:b:p1:2:1": 8,
+      "l:p1:0": 4,
+      "p0": 6,
+      "p1": 9,
+      "p2": 7
+    }
+  },
+  "E:0:P1:b:p1:0:5:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "E",
+    "frame": 0,
+    "offset": 21208,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 9,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 0,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 31,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p1"
+          ],
+          [
+            "b:p1:1",
+            "l:b:p1:2:1"
+          ],
+          [
+            "b:p1:2",
+            "p2"
+          ],
+          [
+            "l:b:p1:2:0",
+            "p0"
+          ],
+          [
+            "l:p1:0",
+            "l:b:p1:1:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 9,
+          "b:p1:1": 8,
+          "b:p1:2": 7,
+          "l:b:p1:1:0": 4,
+          "l:b:p1:2:0": 6,
+          "l:b:p1:2:1": 1,
+          "l:p1:0": 5,
+          "p0": 3,
+          "p1": 0,
+          "p2": 2
+        },
+        "source": {
+          "b:p1:0": 9,
+          "b:p1:1": 8,
+          "b:p1:2": 7,
+          "l:b:p1:1:0": 4,
+          "l:b:p1:2:0": 6,
+          "l:b:p1:2:1": 1,
+          "l:p1:0": 5,
+          "p0": 3,
+          "p1": 0,
+          "p2": 2
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 10,
+          "b:p1:1": 9,
+          "b:p1:2": 8,
+          "l:b:p1:0:0": 0,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 7,
+          "l:b:p1:2:1": 2,
+          "l:p1:0": 6,
+          "p0": 4,
+          "p1": 1,
+          "p2": 3
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p1:2": 2,
+      "l:b:p1:1:0": 5,
+      "l:b:p1:2:0": 3,
+      "l:b:p1:2:1": 8,
+      "l:p1:0": 4,
+      "p0": 6,
+      "p1": 9,
+      "p2": 7
+    }
+  },
+  "E:0:P1:l:p1:0:1:1:1": {
+    "bound_baseline": {
+      "C": false,
+      "E0": false,
+      "E1": false,
+      "L": false,
+      "R": false
+    },
+    "case": "E",
+    "frame": 0,
+    "offset": 10072,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 4,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 10,
+        "host": "l:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 1,
+        "maximum_edge": [
+          "l:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "l:p1:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 4,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 0,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:0:0": 10,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p1:2": 2,
+      "l:b:p1:1:0": 5,
+      "l:b:p1:2:0": 3,
+      "l:b:p1:2:1": 8,
+      "l:p1:0": 4,
+      "p0": 6,
+      "p1": 9,
+      "p2": 7
+    }
+  },
+  "E:0:P1:p0:1:1:0": {
+    "bound_baseline": null,
+    "case": "E",
+    "frame": 0,
+    "offset": 14612,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 6,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 10,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 1,
+        "maximum_edge": [
+          "p0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 6,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 0,
+          "p1": 9,
+          "p2": 7
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 6,
+          "p0": 4,
+          "p1": 9,
+          "p2": 7
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:0:0": 10,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 6,
+          "p0": 4,
+          "p1": 9,
+          "p2": 7
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p1:2": 2,
+      "l:b:p1:1:0": 5,
+      "l:b:p1:2:0": 3,
+      "l:b:p1:2:1": 8,
+      "l:p1:0": 4,
+      "p0": 6,
+      "p1": 9,
+      "p2": 7
+    }
+  },
+  "E:0:P1:p2:1:1:0": {
+    "bound_baseline": null,
+    "case": "E",
+    "frame": 0,
+    "offset": 17154,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 7,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 10,
+        "host": "p2",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 9,
+        "mask": 1,
+        "maximum_edge": [
+          "p1",
+          "p2"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p2"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 7,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 0
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 7,
+          "p0": 4,
+          "p1": 9,
+          "p2": 6
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:0:0": 10,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 7,
+          "p0": 4,
+          "p1": 9,
+          "p2": 6
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p1:1": 1,
+      "b:p1:2": 2,
+      "l:b:p1:1:0": 5,
+      "l:b:p1:2:0": 3,
+      "l:b:p1:2:1": 8,
+      "l:p1:0": 4,
+      "p0": 6,
+      "p1": 9,
+      "p2": 7
+    }
+  },
+  "E:0:diag:global_conflict": {
+    "axis": 0,
+    "case": "E",
+    "diagnostic": {
+      "combination": 256,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 2753
+  },
+  "E:0:diag:literal_pin": {
+    "axis": 0,
+    "case": "E",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 2753
+  },
+  "E:0:diag:projected_pin": {
+    "axis": 1,
+    "case": "E",
+    "diagnostic": {
+      "combination": 131080,
+      "cut": 5,
+      "host": "b:p1:0",
+      "low": 3,
+      "ranks": [
+        0,
+        1
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 4530
+  },
+  "F:0:diag:global_conflict": {
+    "axis": 0,
+    "case": "F",
+    "diagnostic": {
+      "combination": 256,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1994
+  },
+  "F:0:diag:literal_pin": {
+    "axis": 0,
+    "case": "F",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 10,
+      "ranks": [
+        5
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 1994
+  },
+  "F:0:diag:projected_pin": {
+    "axis": 5,
+    "case": "F",
+    "diagnostic": {
+      "combination": 524300,
+      "cut": 10,
+      "host": "b:p1:0",
+      "low": 9,
+      "ranks": [
+        5,
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "frame": 0,
+    "offset": 7351
+  },
+  "F:1:P1:b:p1:0:0:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "F",
+    "frame": 1,
+    "offset": 144639,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 0,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 11,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 10,
+        "mask": 0,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 0,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 0,
+          "b:p4:0": 6,
+          "l:b:p4:0:0": 7,
+          "l:p2:0": 4,
+          "l:p3:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 3,
+          "p5": 8
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p4:0": 6,
+          "l:b:p4:0:0": 7,
+          "l:p2:0": 4,
+          "l:p3:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 3,
+          "p5": 8
+        },
+        "source_dimension": 0,
+        "target": {
+          "b:p1:0": 0,
+          "b:p4:0": 6,
+          "l:b:p1:0:0": 11,
+          "l:b:p4:0:0": 7,
+          "l:p2:0": 4,
+          "l:p3:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 3,
+          "p5": 8
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p4:0": 6,
+      "l:b:p4:0:0": 7,
+      "l:p2:0": 4,
+      "l:p3:0": 5,
+      "p0": 1,
+      "p1": 10,
+      "p2": 2,
+      "p3": 9,
+      "p4": 3,
+      "p5": 8
+    }
+  },
+  "F:1:P1:b:p1:0:5:0:0": {
+    "bound_baseline": {
+      "C": true,
+      "E0": true,
+      "E1": true,
+      "L": true,
+      "R": true
+    },
+    "case": "F",
+    "frame": 1,
+    "offset": 164631,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 10,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 0,
+        "host": "b:p1:0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 10,
+        "mask": 31,
+        "maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p1"
+          ],
+          [
+            "p0",
+            "p3"
+          ],
+          [
+            "p2",
+            "p5"
+          ],
+          [
+            "p4",
+            "l:b:p4:0:0"
+          ],
+          [
+            "l:p2:0",
+            "b:p4:0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 10,
+          "b:p4:0": 4,
+          "l:b:p4:0:0": 3,
+          "l:p2:0": 6,
+          "l:p3:0": 5,
+          "p0": 9,
+          "p1": 0,
+          "p2": 8,
+          "p3": 1,
+          "p4": 7,
+          "p5": 2
+        },
+        "source": {
+          "b:p1:0": 10,
+          "b:p4:0": 4,
+          "l:b:p4:0:0": 3,
+          "l:p2:0": 6,
+          "l:p3:0": 5,
+          "p0": 9,
+          "p1": 0,
+          "p2": 8,
+          "p3": 1,
+          "p4": 7,
+          "p5": 2
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 11,
+          "b:p4:0": 5,
+          "l:b:p1:0:0": 0,
+          "l:b:p4:0:0": 4,
+          "l:p2:0": 7,
+          "l:p3:0": 6,
+          "p0": 10,
+          "p1": 1,
+          "p2": 9,
+          "p3": 2,
+          "p4": 8,
+          "p5": 3
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p4:0": 6,
+      "l:b:p4:0:0": 7,
+      "l:p2:0": 4,
+      "l:p3:0": 5,
+      "p0": 1,
+      "p1": 10,
+      "p2": 2,
+      "p3": 9,
+      "p4": 3,
+      "p5": 8
+    }
+  },
+  "F:1:P1:p0:1:1:1": {
+    "bound_baseline": {
+      "C": false,
+      "E0": false,
+      "E1": false,
+      "L": false,
+      "R": false
+    },
+    "case": "F",
+    "frame": 1,
+    "offset": 147121,
+    "receipt": {
+      "event": "positive",
+      "first": null,
+      "stage": "P1",
+      "witness": {
+        "axis": 1,
+        "base_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "cut": 11,
+        "host": "p0",
+        "input_maximum_edge": [
+          "b:p1:0",
+          "p1"
+        ],
+        "low": 10,
+        "mask": 1,
+        "maximum_edge": [
+          "p0",
+          "p1"
+        ],
+        "pairs": [
+          [
+            "b:p1:0",
+            "p0"
+          ]
+        ],
+        "parent": "b:p1:0",
+        "pin_dimension": 0,
+        "readiness_dimension": 1,
+        "removed": "l:b:p1:0:0",
+        "representative_source": {
+          "b:p1:0": 1,
+          "b:p4:0": 6,
+          "l:b:p4:0:0": 7,
+          "l:p2:0": 4,
+          "l:p3:0": 5,
+          "p0": 0,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 3,
+          "p5": 8
+        },
+        "source": {
+          "b:p1:0": 0,
+          "b:p4:0": 6,
+          "l:b:p4:0:0": 7,
+          "l:p2:0": 4,
+          "l:p3:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 3,
+          "p5": 8
+        },
+        "source_dimension": 1,
+        "target": {
+          "b:p1:0": 0,
+          "b:p4:0": 6,
+          "l:b:p1:0:0": 11,
+          "l:b:p4:0:0": 7,
+          "l:p2:0": 4,
+          "l:p3:0": 5,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 9,
+          "p4": 3,
+          "p5": 8
+        }
+      }
+    },
+    "representative": "l:b:p1:0:0",
+    "source": {
+      "b:p1:0": 0,
+      "b:p4:0": 6,
+      "l:b:p4:0:0": 7,
+      "l:p2:0": 4,
+      "l:p3:0": 5,
+      "p0": 1,
+      "p1": 10,
+      "p2": 2,
+      "p3": 9,
+      "p4": 3,
+      "p5": 8
+    }
+  },
+  "F:1:diag:global_conflict": {
+    "axis": 0,
+    "case": "F",
+    "diagnostic": {
+      "combination": 512,
+      "cut": 0,
+      "low": 0,
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 145339
+  },
+  "F:1:diag:literal_pin": {
+    "axis": 0,
+    "case": "F",
+    "diagnostic": {
+      "combination": 0,
+      "cut": 0,
+      "host": "b:p1:0",
+      "low": 10,
+      "ranks": [
+        0
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 145339
+  },
+  "F:1:diag:projected_pin": {
+    "axis": 2,
+    "case": "F",
+    "diagnostic": {
+      "combination": 262146,
+      "cut": 10,
+      "host": "b:p1:0",
+      "low": 7,
+      "ranks": [
+        0,
+        2
+      ],
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "frame": 1,
+    "offset": 149607
+  }
+}

@@ -9078,3 +9078,52 @@ D392 gives exact complementary-class balance, common-origin selection, named R/C
   "supersedes": []
 }
 ```
+
+## D393 affine source switching and joint restoration
+
+**Status:** Independently reviewed symbolic Development complete. Separate Director C01/S04 pending. The bounded six-job comparison and independent audit remain PROVISIONAL. [Closeout](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/CLOSEOUT.md)
+
+Physical option cycles and shared affine crossing equations give exact fixed-source restoration selection, including coincident two-name restoration symbolically. The P8 control proves strict scope beyond C on its given source. A midpoint-block selector and complement-closure obstruction clarify the remaining independent starting-source duty. [Proofs](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/PROOFS.md) · [Synthesis](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D393-AFFINE-SOURCE-READINESS",
+  "title": "Physical affine source switching and joint readiness",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D393"
+  ],
+  "aliases": [
+    "graceful source switching",
+    "midpoint component reflection",
+    "joint affine cut equations",
+    "complement closed orbit"
+  ],
+  "mechanism": "Use directed weight-option cycles and the physical paired-bit cut space, then impose exact crossing flags and actual host pins.",
+  "input": "An actual supplied graceful smaller source, its named rooted deletion transport, and a numerical reflection axis/cut.",
+  "topology": "Actual one-leaf restoration, symbolic same-cut two-name restoration, and exact structural literal-weight-preserving midpoint blocks.",
+  "domain": "Independent symbolic review complete. One bounded comparison remains PROVISIONAL. Director C01/S04 pending.",
+  "ports": "Actual reflected owners, numerical midpoint if present, cut-facing retained host and literal removed names.",
+  "resources": "Both alphabets, same host bit constraints, exact physical weights, ordered low prefixes.",
+  "output": "Exact fixed-source affine readiness, strict fixed-source rescue beyond circular insertion, and conditional class selection.",
+  "exclusion": "Universal favorable source availability, unrestricted arbitrary-axis selection and D355 distinct-cut coverage from this tool.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D393_AFFINE_SOURCE_SWITCHING/PROOFS.md",
+    "evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D393 affine source switching and joint restoration",
+    "evidence/validation/D393_AFFINE_SOURCE_SWITCHING/MATH_REVIEW.md",
+    "evidence/validation/D393_AFFINE_SOURCE_SWITCHING/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D393_AFFINE_SOURCE_SWITCHING/DECISION.md",
+    "evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

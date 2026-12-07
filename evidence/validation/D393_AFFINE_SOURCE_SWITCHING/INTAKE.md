@@ -1,0 +1,3 @@
+# D393 E02 intake
+
+The exact live canonical main, parent and sole clean local writer were verified. The four direct live E02 governing sources and full operative baseline, Director mirror and applicable procedures were retrieved at the D392 terminal. Scientific custody matched all 48 manifested Git blob identities and lengths without raw historical archive or replay. Prior D392 results retain PROVISIONAL scope. Separate acceptance and all navigation were verified at `d7449711917c7a75d021bcb26a7e33a3db8f670d` before Development. The connector later closed transport; separate live canonical Git ref and committed object identity verified readback. [Source bindings](INTAKE_SOURCES.json) · [Separate readback](D392_READBACK.json) · [D393 worksheet](DECISION.md)

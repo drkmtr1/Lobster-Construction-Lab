@@ -2161,3 +2161,7 @@ Preserve original fixed D358 R₀. Prove that every actual target has some physi
 ## A7 adaptive deletion classes after D392
 
 Prove that each actual T in the original fixed D358 residual has some connected actual one/two-name deletion and a compatible graceful smaller source under smaller-lobster gracefulness, or supply an exact ordinary bypass. Correlated rooted classes allow independent support-hit certificates at their proved scope. Graceful rotation can improve source compatibility, while a target-only circular completion requires its own ordinary proof when compression fails. No independent compatible choice throughout R₀ follows. A4 remains OPEN as alternate. MT-15 is separate. [Single worksheet](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/DECISION.md) · [Independent selector](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md)
+
+## A7 independently compatible graceful-source selection after D393
+
+Under smaller-tree gracefulness, supply some actual connected one/two-name deletion and compatible graceful source throughout fixed original D358 R₀, or give an exact ordinary bypass. Physical affine switching gives exact conditional one-axis and coincident-gap selection. An arbitrary graceful start may have confined or readiness-adverse reachability. A4 remains OPEN as alternate and MT-15 is separate. [D393 worksheet](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/DECISION.md) · [Exact remaining conditions](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SYNTHESIS.md)

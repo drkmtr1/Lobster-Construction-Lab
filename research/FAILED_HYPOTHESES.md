@@ -2164,3 +2164,7 @@ Even host-type totals are sufficient for unconstrained pairing only. Exact suppo
 ## D392 root coverage and cyclic reconstruction restrictions
 
 The exact P8 source has no circular completion at either eligible host of its single deletion class. Exact P7 circular reconstruction can also have nongraceful actual deletion compression, so target success alone does not imply D355 compatibility. Class balance alone can leave incompatible origin conditions. The provisional six-job comparison gives further adverse operands at the retained scope, with no all-source or ordinary exclusion. [Proofs](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/PROOFS.md) · [Selector](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SELECTOR.md) · [Synthesis](../evidence/validation/D392_ADAPTIVE_DELETION_CYCLIC_RANK/SYNTHESIS.md)
+
+## D393 fixed-source switching restrictions
+
+An affine source space may be confined to a complement pair, where a readiness obstruction persists at every graceful-switch depth. Conversely, additional reachable sources can preserve the obstruction at the first two stages without implying longer-history closure. Exact scoped P8 rescue and the five provisional restricted P2 nonfindings preserve their distinct hypotheses. [Selector](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SELECTOR.md) · [Synthesis](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SYNTHESIS.md)
