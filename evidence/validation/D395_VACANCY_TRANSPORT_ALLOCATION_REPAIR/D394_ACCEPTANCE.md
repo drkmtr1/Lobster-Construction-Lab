@@ -1,0 +1,9 @@
+# Separate Director acceptance of D394
+
+The Owner-forwarded D395 packet records Director **ACCEPTANCE** of D394 at exact symbolic scope. The D394 terminal is `0b918abf49db25e77c23fe1d456e21ea773011de`, direct parent `a15acac92421be3f6ec415216badbe90f5346e61`. [Closeout](../D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/CLOSEOUT.md) · [Proofs](../D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/PROOFS.md)
+
+Accepted claims cover joint marked-skeleton source fibers and one/two-gap named reconstruction, exact physical colored quota feasibility and DP bounds, forced maximum-label tails, physical quota parity and midpoint flow, guarded compulsory recoloring, adaptive inherited projections and exact collision restrictions.
+
+The Director directly matched all 55 manifested Git identities and lengths totaling 731,713 bytes. Preserve six sealed jobs, all 36 actual single-deletion logs, 14 positive P1 source fibers, six positive P1 cells, two checked coincident P2 witnesses, zero observed 20 inversions, both distinct-cut blocks unvisited, zero scientific reruns and three closed unused reserves. All computational evidence remains PROVISIONAL. No fresh full raw SHA-256 audit, scientific or independent exhaustion replay, or numerical promotion. Preserve the actual interrupted-cursor HOLD, correction, affected regressions, refreeze and independent readiness. [Custody](D394_CUSTODY.json) · [Audit](../D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/AUDIT_REVIEW.md) · [Recovery](../D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/RECOVERY.md)
+
+Full S04 RETAIN A7 through MT-07 and necessary MT-03/04 on original fixed D358 R₀. A4 remains OPEN; preserve D309/D335, D355, D357, D389–D394, all prior exact domains and alternate MT-12/13. MT-15 remains separate. Pivot to independent source-derived vacancy and allocation repair. C02 KEEP r11/v43. D395 alone may proceed after this separate acceptance is live-verified. [Only current worksheet](DECISION.md)

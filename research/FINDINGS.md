@@ -9130,7 +9130,7 @@ Physical option cycles and shared affine crossing equations give exact fixed-sou
 
 ## D394 marked-core source fibers and adaptive restoration
 
-**Status:** Independently reviewed symbolic Development complete, Director C01/S04 pending. The six-job retained comparison remains PROVISIONAL. [Closeout](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/CLOSEOUT.md)
+**Status:** Director-accepted at exact symbolic scope. The comparison and independent audit remain PROVISIONAL. [Separate acceptance](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/D394_ACCEPTANCE.md) [Closeout](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/CLOSEOUT.md)
 
 The marked-core quota fiber combines exact named D355 restoration words with D357 physical allocation. Forced top-label tails, exact projection guards and fixed-pair quota transport identify meaningful scoped supply and remaining independent geometry. [Proofs](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/PROOFS.md) · [Mechanisms](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/SYNTHESIS.md)
 
@@ -9140,7 +9140,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "id": "K-D394-MARKED-CORE-JOINT-FIBER",
   "title": "Joint marked-core source fibers and physical rank-gap restoration",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D394"
   ],
@@ -9153,7 +9153,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "mechanism": "Use actual restored weights to derive a D355 crossing word and solve the exact physical D357 source quota fiber with that word.",
   "input": "An actual named smaller skeleton with independently supplied marks and actual boundary hosts.",
   "topology": "One true leaf or two true leaves/terminal arm, inherited physical core marks and named original graph.",
-  "domain": "Independent symbolic review complete. Six-job comparison remains PROVISIONAL. Director C01/S04 pending.",
+  "domain": "Director-accepted at exact symbolic scope. One bounded comparison remains PROVISIONAL.",
   "ports": "Actual physical boundary hosts, deleted names, projected unused rank and restored gap order.",
   "resources": "Both source and target inventories, physical parallel colors, actual quotas and exact weight-indexed crossing words.",
   "output": "Exact guarded feasible source and named restoration, alternate source positivity and sufficient fixed-cell recoloring.",
