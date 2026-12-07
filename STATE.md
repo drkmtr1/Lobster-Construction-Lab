@@ -228,4 +228,4 @@ The [byte-exact pre-integration STATE](evidence/validation/LCL_WORKFLOW_TRANSITI
 
 ## One next action
 
-**Develop and admit the single D408 matched comparison under the issued gates.** [Authority](evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D408_ISSUED_PACKET.txt) · [Worksheet](evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md)
+**Execute the admitted D408 matched comparison after verified live release, then audit and review the synthesis.** [Authority](evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D408_ISSUED_PACKET.txt) · [Worksheet](evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md)
