@@ -2220,3 +2220,7 @@ Two literal subdivisions cannot use coincident cuts, and a positive coincident s
 ## D405 Director disposition
 
 The Director accepts the exact fixed-geometry and literal factorization restrictions. Finite nonfindings retain their restricted PROVISIONAL scope. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)
+
+## D406 exact Hall and diameter-endpoint limitations
+
+Group-slot Hall plus individual weight support does not imply joint selection. A seven-name lobster has no almost-perfect matching exposing any diameter endpoint, blocking the printed preprint premise. The conditional Δ+1 lift and the theorem statement keep their separate scopes. Complete new-menu nonfindings and valid capped scopes stay provisional. [Proofs](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/PROOFS.md) · [Literature correction](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/LITERATURE.md) · [Observed limits](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/RESULTS.json)

@@ -2217,3 +2217,7 @@ Supply a compatible independent source and actual physical logs together with a 
 ## D406 independent geometry and physical slots
 
 D405 establishes a joint batch consumer, leaving its independent supply open. Select the actual log, independent source geometry and compatible numerical and physical allocation throughout fixed R₀, or prove an ordinary bypass. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)
+
+## D406 universal independent geometry remains open
+
+Supply actual reduced source and compatible numerical geometry and allocation together throughout fixed original D358 R₀ or an exact ordinary bypass. Fixed geometry can reduce to marked-group selection and phase quotas. The proof still needs independent selectable geometry, actual hosts and retained spectrum, or a justified alternate ordinary route. [Exact narrowed obligation](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md#alternate-physical-reduction-and-what-is-still-missing)

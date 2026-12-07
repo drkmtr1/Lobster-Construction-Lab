@@ -1,0 +1,7 @@
+# D406 terminal closeout
+
+**STOP for independent Director C01/S04 on D406.** Independent Development gives constructive strong source families, exact physical slot allocation, the fixed-geometry marked-group reduction and the precise literature correction. The one admitted finite comparison and separate audit are complete at the measured scope. All computational Discovery is **PROVISIONAL**. I and unused R1–R3 are closed. [Proofs](PROOFS.md) · [Audit](AUDIT.md) · [Accounts](ACCOUNT.md)
+
+Five previously blocked reference contexts lift with different canonical sweeps. Three checked joint witnesses improve over the canonical assignment in their exact matched cell, although every positive log also has some canonical lift. One fresh topology role lifts under an alternate physical log while its two other registered menus complete without a new positive. Two three-name contexts are valid INCOMPLETE at their actual caps. [Synthesis](SYNTHESIS.md) · [Results](RESULTS.json)
+
+The D405 Director acceptance was published separately. A7 and A4 remain open on their accepted domains and MT-15 is separate. The independent supply of compatible physical logs, source geometry and allocation throughout original fixed D358 R₀ remains unresolved. No ordinary coverage expands. D398 stays deferred, D400 closed and all literal A7-CPS materials remain local. [D405 acceptance](D405_ACCEPTANCE.md) · [Closure worksheet](DECISION.md) · [Handoff](../../../handoffs/CODEX-20261207-d406-independent-source-slot-allocation.md)

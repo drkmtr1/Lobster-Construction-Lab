@@ -2483,3 +2483,7 @@ Single I completed, and R1–R3 closed unused. Preserve the D404 acceptance and 
 ## D405 acceptance and D406 conditional authority
 
 The Director accepts D405, retains A7 on the original fixed residual and prioritizes independent source geometry over routine fixed-map menu enlargement. D406 alone is forwarded. C02 KEEP. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)
+
+## D406 terminal comparison and STOP
+
+The single admitted comparison and independent retained audit are complete at their stated scopes. Preserve reviewed mathematical results pending Director disposition, evidence classifications and two genuine cap stops. I and unused R1–R3 are closed. [Selection worksheet](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/DECISION.md) · [Closeout](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/CLOSEOUT.md)

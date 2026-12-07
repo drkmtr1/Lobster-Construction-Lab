@@ -9725,3 +9725,53 @@ Director-accepted at its exact symbolic and finite custody scope. [Separate acce
   "supersedes": []
 }
 ```
+
+## D406 independent source geometry and exact slot allocation
+
+Independently reviewed, pending Director C01/S04. Actual strong-contree sweep families are independent, with joint allocation governed by exact physical group and difference covers. A same-phase exchange can change only the restored payment, and five historical fixed-source blocks lift under alternate canonical sweeps. The finite outcomes remain PROVISIONAL. [Proofs](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md) · [Literature correction](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/LITERATURE.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D406-INDEPENDENT-SOURCE-SLOT-ALLOCATION",
+  "investigations": [
+    "D406"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Independent contree slots and exact joint reconstruction",
+  "aliases": [
+    "same-phase slot exchange",
+    "marked-group slot selection",
+    "strong source family"
+  ],
+  "mechanism": "Contree sweep slots and rank-free matching orientation supply graceful sources. Actual fixed and per-group edge rows consume the target spectrum jointly.",
+  "input": "Actual perfect-matching lobster, oriented contree path covering nonleaves, named D405 compatible physical inverse, supplied cuts and hole assignment.",
+  "topology": "Genuine matched pairs, actual nonmatching connectors, literal or renamed subdivisions, and actual pendant hosts including placed middles.",
+  "domain": "Exact conditional fixed-geometry slot allocation for finite batches. Strong sweep families independently available under the perfect-matching premise.",
+  "ports": "Actual path hosts, independent matched source groups, terminal name images and restored physical incidences.",
+  "resources": "Each group slot and each physical final difference exactly once, with weighted owner coupling or a prescribed-payment matching subcase.",
+  "output": "Compatible strong source and exact named original where a cover exists, with fixed-geometry marked-group parameter bound.",
+  "exclusion": "No universal compatible supply, canonical necessity, numeric promotion or accepted ordinary coverage expansion.",
+  "dependencies": [
+    "K-D405-SIMULTANEOUS-DEFICIENCY-RECONSTRUCTION",
+    "K-D404-MATCHING-DEFICIENCY-DESCENT",
+    "K-D355-ADAPTIVE-RANK-GAP-INDUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/PROOFS.md",
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/SYNTHESIS.md",
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/LITERATURE.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D406 independent source geometry and exact slot allocation",
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/CLOSEOUT.md",
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/DECISION.md"
+  ],
+  "supersedes": []
+}
+```
