@@ -2168,3 +2168,7 @@ The exact P8 source has no circular completion at either eligible host of its si
 ## D393 fixed-source switching restrictions
 
 An affine source space may be confined to a complement pair, where a readiness obstruction persists at every graceful-switch depth. Conversely, additional reachable sources can preserve the obstruction at the first two stages without implying longer-history closure. Exact scoped P8 rescue and the five provisional restricted P2 nonfindings preserve their distinct hypotheses. [Selector](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SELECTOR.md) · [Synthesis](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SYNTHESIS.md)
+
+## D394 marked-core, parity and guard limitations
+
+A parity-eligible fiber can fail ordinary matching, and an unguarded positive can fail every registered cut. Fixed-pair midpoint transport can fail at a guard when full re-pairing succeeds. A projected source matching cannot be inferred from distinct retained marked weights. The retained examples and their numerical scopes remain PROVISIONAL. [Proofs](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/SYNTHESIS.md)

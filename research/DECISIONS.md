@@ -2379,3 +2379,7 @@ Director ACCEPTED D391 at exact symbolic scope and completed full D391 S04. RETA
 ## Separate D392 acceptance and D393 terminal review boundary
 
 Director ACCEPTED D392 at exact symbolic scope and completed full D392 S04. RETAIN A7 on original fixed D358 R₀ through MT-07 and necessary MT-03/04. A4 remains OPEN as an alternate. C02 KEEP r11/v43. D393 reached its reviewed Development and bounded comparison exit, with all numerical outcomes PROVISIONAL. STOP for independent Director C01/S04. [Separate acceptance](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/D392_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d393-affine-source-switching.md)
+
+## Separate D393 acceptance and D394 terminal review boundary
+
+Director ACCEPTED D393 at exact symbolic scope and completed full D393 S04. RETAIN A7 on fixed original D358 R₀ through MT-07 and necessary MT-03/04. Preserve A4 OPEN alternate and C02 KEEP r11/v43. D394 reached its reviewed Development and one bounded comparison exit, with every numerical outcome PROVISIONAL. STOP for independent Director C01/S04. [Acceptance](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/D393_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/DECISION.md) · [Handoff](../handoffs/CODEX-20261206-d394-core-fiber-adaptive-reconstruction.md)

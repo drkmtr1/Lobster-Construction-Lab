@@ -2165,3 +2165,7 @@ Prove that each actual T in the original fixed D358 residual has some connected 
 ## A7 independently compatible graceful-source selection after D393
 
 Under smaller-tree gracefulness, supply some actual connected one/two-name deletion and compatible graceful source throughout fixed original D358 R₀, or give an exact ordinary bypass. Physical affine switching gives exact conditional one-axis and coincident-gap selection. An arbitrary graceful start may have confined or readiness-adverse reachability. A4 remains OPEN as alternate and MT-15 is separate. [D393 worksheet](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/DECISION.md) · [Exact remaining conditions](../evidence/validation/D393_AFFINE_SOURCE_SWITCHING/SYNTHESIS.md)
+
+## A7 compatible core and physical deletion selection after D394
+
+For each actual original in fixed D358 R₀ under strict smaller-lobster gracefulness, select an actual one/two-name deletion, a compatible independently supplied marked smaller source and its named restoration, or prove an exact ordinary bypass. Guarded quota allocation is exact for supplied skeleton and cuts. General availability of appropriate source marks, p projection, actual deletion and quota supply remains open. A4 stays OPEN as alternate and MT-15 separate. [Current closure decision](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/DECISION.md) · [Remaining mechanism duties](../evidence/validation/D394_CORE_FIBER_ADAPTIVE_RECONSTRUCTION/SYNTHESIS.md)

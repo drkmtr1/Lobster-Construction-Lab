@@ -1,0 +1,809 @@
+{
+  "A": {
+    "('one_cell', 'OTHER_UNROOTED_CLASS', False, True, False, False)": {
+      "block": null,
+      "changes": {
+        "changed_colors": 3,
+        "changed_pairs": 3,
+        "changed_rows": 3
+      },
+      "end_cut": false,
+      "event": "one_cell",
+      "host": "p1",
+      "midpoint_path": null,
+      "offset": 9845,
+      "projection": null,
+      "relation": "OTHER_UNROOTED_CLASS",
+      "witness": {
+        "baseline_exact": [],
+        "cuts": [
+          6
+        ],
+        "kind": "single",
+        "matching": [
+          [
+            2,
+            3,
+            "b:p2:0"
+          ],
+          [
+            3,
+            2,
+            "b:p1:0"
+          ],
+          [
+            6,
+            6,
+            "b:p1:1"
+          ],
+          [
+            7,
+            7,
+            "b:p1:1"
+          ],
+          [
+            8,
+            4,
+            "p2"
+          ]
+        ],
+        "order": [
+          "p0"
+        ],
+        "ranks": {
+          "b:p1:0": 1,
+          "b:p1:1": 0,
+          "b:p2:0": 5,
+          "p1": 9,
+          "p2": 4
+        },
+        "removed": [
+          "p0"
+        ],
+        "restored_weights": [
+          4
+        ],
+        "source": {
+          "b:p1:0": 1,
+          "b:p1:1": 0,
+          "b:p2:0": 5,
+          "l:b:p1:0:0": 3,
+          "l:b:p1:1:0": 6,
+          "l:b:p1:1:1": 7,
+          "l:b:p2:0:0": 2,
+          "p1": 9,
+          "p2": 4,
+          "p3": 8
+        },
+        "target": {
+          "b:p1:0": 1,
+          "b:p1:1": 0,
+          "b:p2:0": 5,
+          "l:b:p1:0:0": 3,
+          "l:b:p1:1:0": 7,
+          "l:b:p1:1:1": 8,
+          "l:b:p2:0:0": 2,
+          "p0": 6,
+          "p1": 10,
+          "p2": 4,
+          "p3": 9
+        },
+        "word": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "('one_cell', 'OTHER_UNROOTED_CLASS', True, True, False, False)": {
+      "block": null,
+      "changes": {
+        "changed_colors": 3,
+        "changed_pairs": 3,
+        "changed_rows": 3
+      },
+      "end_cut": true,
+      "event": "one_cell",
+      "host": "p1",
+      "midpoint_path": null,
+      "offset": 7881,
+      "projection": null,
+      "relation": "OTHER_UNROOTED_CLASS",
+      "witness": {
+        "baseline_exact": [],
+        "cuts": [
+          0
+        ],
+        "kind": "single",
+        "matching": [
+          [
+            2,
+            3,
+            "b:p2:0"
+          ],
+          [
+            3,
+            2,
+            "b:p1:0"
+          ],
+          [
+            6,
+            6,
+            "b:p1:1"
+          ],
+          [
+            7,
+            7,
+            "b:p1:1"
+          ],
+          [
+            8,
+            4,
+            "p2"
+          ]
+        ],
+        "order": [
+          "p0"
+        ],
+        "ranks": {
+          "b:p1:0": 1,
+          "b:p1:1": 0,
+          "b:p2:0": 5,
+          "p1": 9,
+          "p2": 4
+        },
+        "removed": [
+          "p0"
+        ],
+        "restored_weights": [
+          10
+        ],
+        "source": {
+          "b:p1:0": 1,
+          "b:p1:1": 0,
+          "b:p2:0": 5,
+          "l:b:p1:0:0": 3,
+          "l:b:p1:1:0": 6,
+          "l:b:p1:1:1": 7,
+          "l:b:p2:0:0": 2,
+          "p1": 9,
+          "p2": 4,
+          "p3": 8
+        },
+        "target": {
+          "b:p1:0": 2,
+          "b:p1:1": 1,
+          "b:p2:0": 6,
+          "l:b:p1:0:0": 4,
+          "l:b:p1:1:0": 7,
+          "l:b:p1:1:1": 8,
+          "l:b:p2:0:0": 3,
+          "p0": 0,
+          "p1": 10,
+          "p2": 5,
+          "p3": 9
+        },
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "B": {
+    "('two_cell', '', False, False, False, False)": {
+      "block": "coincident",
+      "changes": {},
+      "end_cut": false,
+      "event": "two_cell",
+      "offset": 73333,
+      "projection": 0,
+      "witness": {
+        "baseline_exact": [],
+        "cuts": [
+          6,
+          6
+        ],
+        "kind": "two-leaves",
+        "matching": [
+          [
+            4,
+            1,
+            "p0"
+          ],
+          [
+            5,
+            3,
+            "b:p2:0"
+          ],
+          [
+            6,
+            4,
+            "b:p2:0"
+          ],
+          [
+            7,
+            6,
+            "b:p1:0"
+          ]
+        ],
+        "order": [
+          "l:b:p1:0:0",
+          "l:p3:0"
+        ],
+        "ranks": {
+          "b:p1:0": 1,
+          "b:p2:0": 2,
+          "p0": 3,
+          "p1": 8,
+          "p2": 0,
+          "p3": 9
+        },
+        "removed": [
+          "l:b:p1:0:0",
+          "l:p3:0"
+        ],
+        "restored_weights": [
+          4,
+          5
+        ],
+        "source": {
+          "b:p1:0": 1,
+          "b:p2:0": 2,
+          "l:b:p1:0:1": 7,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 6,
+          "l:p0:0": 4,
+          "p0": 3,
+          "p1": 8,
+          "p2": 0,
+          "p3": 9
+        },
+        "target": {
+          "b:p1:0": 1,
+          "b:p2:0": 2,
+          "l:b:p1:0:0": 6,
+          "l:b:p1:0:1": 9,
+          "l:b:p2:0:0": 5,
+          "l:b:p2:0:1": 8,
+          "l:p0:0": 4,
+          "l:p3:0": 7,
+          "p0": 3,
+          "p1": 10,
+          "p2": 0,
+          "p3": 11
+        },
+        "word": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "SOURCE_NEGATIVE": {
+      "offset": 14976,
+      "receipt": {
+        "coincident_skipped": 22,
+        "distinct_skipped": 110,
+        "event": "projection",
+        "h": {
+          "b:p1:0": 1,
+          "b:p2:0": 2,
+          "p0": 3,
+          "p1": 8,
+          "p2": 0,
+          "p3": 9
+        },
+        "p": 0,
+        "removed": [
+          "l:b:p1:0:0",
+          "l:b:p1:0:1"
+        ],
+        "status": "SOURCE_NEGATIVE"
+      }
+    },
+    "SOURCE_POSITIVE": {
+      "offset": 17910,
+      "receipt": {
+        "event": "projection",
+        "h": {
+          "b:p1:0": 2,
+          "b:p2:0": 3,
+          "p0": 4,
+          "p1": 8,
+          "p2": 1,
+          "p3": 9
+        },
+        "p": 5,
+        "removed": [
+          "l:b:p1:0:0",
+          "l:b:p2:0:0"
+        ],
+        "status": "SOURCE_POSITIVE"
+      }
+    }
+  },
+  "C": {
+    "('two_cell', '', False, False, False, False)": {
+      "block": "coincident",
+      "changes": {},
+      "end_cut": false,
+      "event": "two_cell",
+      "offset": 50324,
+      "projection": 9,
+      "witness": {
+        "baseline_exact": [],
+        "cuts": [
+          3,
+          3
+        ],
+        "kind": "two-leaves",
+        "matching": [
+          [
+            1,
+            7,
+            "p1"
+          ],
+          [
+            3,
+            3,
+            "b:p1:0"
+          ],
+          [
+            5,
+            1,
+            "p3"
+          ],
+          [
+            7,
+            5,
+            "p2"
+          ]
+        ],
+        "order": [
+          "l:b:p2:0:0",
+          "l:b:p2:0:1"
+        ],
+        "ranks": {
+          "b:p1:0": 0,
+          "b:p2:0": 4,
+          "p1": 8,
+          "p2": 2,
+          "p3": 6
+        },
+        "removed": [
+          "l:b:p2:0:0",
+          "l:b:p2:0:1"
+        ],
+        "restored_weights": [
+          2,
+          3
+        ],
+        "source": {
+          "b:p1:0": 0,
+          "b:p2:0": 4,
+          "l:b:p1:0:0": 3,
+          "l:p2:0": 7,
+          "p0": 1,
+          "p1": 8,
+          "p2": 2,
+          "p3": 6,
+          "p4": 5
+        },
+        "target": {
+          "b:p1:0": 0,
+          "b:p2:0": 6,
+          "l:b:p1:0:0": 5,
+          "l:b:p2:0:0": 3,
+          "l:b:p2:0:1": 4,
+          "l:p2:0": 9,
+          "p0": 1,
+          "p1": 10,
+          "p2": 2,
+          "p3": 8,
+          "p4": 7
+        },
+        "word": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "SOURCE_NEGATIVE": {
+      "offset": 13157,
+      "receipt": {
+        "coincident_skipped": 20,
+        "distinct_skipped": 90,
+        "event": "projection",
+        "h": {
+          "b:p2:0": 3,
+          "p1": 7,
+          "p2": 1,
+          "p3": 5
+        },
+        "p": 0,
+        "removed": [
+          "b:p1:0",
+          "l:b:p1:0:0"
+        ],
+        "status": "SOURCE_NEGATIVE"
+      }
+    },
+    "SOURCE_POSITIVE": {
+      "offset": 17614,
+      "receipt": {
+        "event": "projection",
+        "h": {
+          "b:p1:0": 0,
+          "b:p2:0": 4,
+          "p1": 8,
+          "p2": 2,
+          "p3": 6
+        },
+        "p": 9,
+        "removed": [
+          "l:b:p1:0:0",
+          "l:b:p2:0:0"
+        ],
+        "status": "SOURCE_POSITIVE"
+      }
+    }
+  },
+  "D": {
+    "('one_cell', 'OTHER_UNROOTED_CLASS', True, False, True, False)": {
+      "block": null,
+      "changes": {
+        "changed_colors": 1,
+        "changed_pairs": 0,
+        "changed_rows": 1
+      },
+      "end_cut": true,
+      "event": "one_cell",
+      "host": "b:p2:0",
+      "midpoint_path": [
+        [
+          "b:p2:0",
+          "b:p1:0",
+          "l:b:p2:0:0",
+          2,
+          2
+        ]
+      ],
+      "offset": 9135,
+      "projection": null,
+      "relation": "OTHER_UNROOTED_CLASS",
+      "witness": {
+        "baseline_exact": [],
+        "cuts": [
+          10
+        ],
+        "kind": "single",
+        "matching": [
+          [
+            2,
+            2,
+            "b:p1:0"
+          ],
+          [
+            5,
+            3,
+            "b:p3:0"
+          ],
+          [
+            6,
+            5,
+            "p3"
+          ],
+          [
+            7,
+            4,
+            "p1"
+          ]
+        ],
+        "order": [
+          "l:b:p2:0:0"
+        ],
+        "ranks": {
+          "b:p1:0": 4,
+          "b:p2:0": 0,
+          "b:p3:0": 8,
+          "p1": 3,
+          "p2": 9,
+          "p3": 1
+        },
+        "removed": [
+          "l:b:p2:0:0"
+        ],
+        "restored_weights": [
+          10
+        ],
+        "source": {
+          "b:p1:0": 4,
+          "b:p2:0": 0,
+          "b:p3:0": 8,
+          "l:b:p1:0:0": 2,
+          "l:b:p3:0:0": 5,
+          "p0": 7,
+          "p1": 3,
+          "p2": 9,
+          "p3": 1,
+          "p4": 6
+        },
+        "target": {
+          "b:p1:0": 4,
+          "b:p2:0": 0,
+          "b:p3:0": 8,
+          "l:b:p1:0:0": 2,
+          "l:b:p2:0:0": 10,
+          "l:b:p3:0:0": 5,
+          "p0": 7,
+          "p1": 3,
+          "p2": 9,
+          "p3": 1,
+          "p4": 6
+        },
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "E": {
+    "('one_cell', 'SAME_DELETE', True, False, False, False)": {
+      "block": null,
+      "changes": {
+        "changed_colors": 0,
+        "changed_pairs": 0,
+        "changed_rows": 0
+      },
+      "end_cut": true,
+      "event": "one_cell",
+      "host": "b:p1:0",
+      "midpoint_path": [],
+      "offset": 6933,
+      "projection": null,
+      "relation": "SAME_DELETE",
+      "witness": {
+        "baseline_exact": [
+          {
+            "predicates": {
+              "C": true,
+              "E0": true,
+              "E1": true,
+              "L": true,
+              "R": true
+            },
+            "start_host": "b:p1:0"
+          }
+        ],
+        "cuts": [
+          10
+        ],
+        "kind": "single",
+        "matching": [
+          [
+            3,
+            1,
+            "b:p1:2"
+          ],
+          [
+            4,
+            5,
+            "p1"
+          ],
+          [
+            5,
+            4,
+            "b:p1:1"
+          ],
+          [
+            6,
+            3,
+            "p1"
+          ],
+          [
+            7,
+            2,
+            "p1"
+          ],
+          [
+            8,
+            6,
+            "b:p1:2"
+          ]
+        ],
+        "order": [
+          "l:b:p1:0:0"
+        ],
+        "ranks": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "p1": 9
+        },
+        "removed": [
+          "l:b:p1:0:0"
+        ],
+        "restored_weights": [
+          10
+        ],
+        "source": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        },
+        "target": {
+          "b:p1:0": 0,
+          "b:p1:1": 1,
+          "b:p1:2": 2,
+          "l:b:p1:0:0": 10,
+          "l:b:p1:1:0": 5,
+          "l:b:p1:2:0": 3,
+          "l:b:p1:2:1": 8,
+          "l:p1:0": 4,
+          "p0": 6,
+          "p1": 9,
+          "p2": 7
+        },
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "F": {
+    "('one_cell', 'OTHER_UNROOTED_CLASS', False, True, False, False)": {
+      "block": null,
+      "changes": {
+        "changed_colors": 3,
+        "changed_pairs": 3,
+        "changed_rows": 3
+      },
+      "end_cut": false,
+      "event": "one_cell",
+      "host": "p3",
+      "midpoint_path": null,
+      "offset": 8961,
+      "projection": null,
+      "relation": "OTHER_UNROOTED_CLASS",
+      "witness": {
+        "baseline_exact": [],
+        "cuts": [
+          4
+        ],
+        "kind": "single",
+        "matching": [
+          [
+            3,
+            5,
+            "p2"
+          ],
+          [
+            4,
+            1,
+            "b:p1:0"
+          ],
+          [
+            6,
+            4,
+            "p1"
+          ],
+          [
+            7,
+            2,
+            "p4"
+          ],
+          [
+            10,
+            10,
+            "b:p4:0"
+          ]
+        ],
+        "order": [
+          "l:p3:0"
+        ],
+        "ranks": {
+          "b:p1:0": 5,
+          "b:p4:0": 0,
+          "p1": 2,
+          "p2": 8,
+          "p3": 1,
+          "p4": 9
+        },
+        "removed": [
+          "l:p3:0"
+        ],
+        "restored_weights": [
+          3
+        ],
+        "source": {
+          "b:p1:0": 5,
+          "b:p4:0": 0,
+          "l:b:p1:0:0": 4,
+          "l:b:p4:0:0": 10,
+          "l:p2:0": 3,
+          "p0": 6,
+          "p1": 2,
+          "p2": 8,
+          "p3": 1,
+          "p4": 9,
+          "p5": 7
+        },
+        "target": {
+          "b:p1:0": 6,
+          "b:p4:0": 0,
+          "l:b:p1:0:0": 5,
+          "l:b:p4:0:0": 11,
+          "l:p2:0": 3,
+          "l:p3:0": 4,
+          "p0": 7,
+          "p1": 2,
+          "p2": 9,
+          "p3": 1,
+          "p4": 10,
+          "p5": 8
+        },
+        "word": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  }
+}
