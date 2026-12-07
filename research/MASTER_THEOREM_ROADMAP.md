@@ -3,7 +3,7 @@
 ## Current navigation
 
 - **Latest completed:** D398. [Closeout](../evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md)
-- **Latest Director acceptance:** D397 at `22022926d623bd6fa20d7a5fbdc51a9d981310a3`. [Acceptance](../evidence/validation/D398_SHARED_CUT_SELECTION/D397_ACCEPTANCE.md)
+- **Latest Director acceptance:** D398 at `813b7eec525f0e45bc15c228d7c772d7a7fc8097`. [Acceptance](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/D398_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 

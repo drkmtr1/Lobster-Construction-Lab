@@ -9326,7 +9326,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
 
 ## D398 shared-cut structural selection
 
-**Status:** Independently reviewed Development pending Director C01/S04. Exact cumulative conservation, adaptive bank separation obstruction and independently selectable scoped relays. The one six-original comparison remains PROVISIONAL. [Proofs](../evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)
+**Status:** Director-accepted at exact symbolic scope. [Separate acceptance](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/D398_ACCEPTANCE.md). Exact cumulative conservation, adaptive bank separation obstruction and independently selectable scoped relays. The one six-original comparison remains PROVISIONAL. [Proofs](../evidence/validation/D398_SHARED_CUT_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D398_SHARED_CUT_SELECTION/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -9334,7 +9334,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "id": "K-D398-SHARED-CUT-SELECTION",
   "title": "Disjoint separation shells and independent shared-cut relays",
   "kind": "formulation",
-  "status": "pending",
+  "status": "accepted",
   "investigations": [
     "D398"
   ],
@@ -9346,7 +9346,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "mechanism": "Pack disjoint equal-weight separation supports and construct local high receipts around a contiguous child reservoir.",
   "input": "Actual named retained tree, directed witnessing spine, independent labels or actual quotas in a reviewed relay domain.",
   "topology": "Contiguous nested lobster section blocks with endpoint child roots; named actual connected deletions.",
-  "domain": "Independently reviewed arbitrary finite-k conservation and scoped relays and exclusions. Await Director C01/S04. Bounded Discovery remains PROVISIONAL.",
+  "domain": "Independently reviewed arbitrary finite-k conservation and scoped relays and exclusions. Director-accepted at exact symbolic scope. Bounded Discovery remains PROVISIONAL.",
   "ports": "Physical attachment endpoints, actual branch centers and pendant banks, inherited child block.",
   "resources": "Complete ranks, weight prefixes, signed cut increments and joint high-weight inventory.",
   "output": "Exact bank-preserving cut obstructions and independently selectable buffered/modular relay families, with exact conditional named cut compatibility.",
@@ -9360,6 +9360,7 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   ],
   "disposition": [
     "research/FINDINGS.md::## D398 shared-cut structural selection",
+    "evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/D398_ACCEPTANCE.md",
     "evidence/validation/D398_SHARED_CUT_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md"
   ],

@@ -2419,3 +2419,7 @@ Accept exact D397 symbolic scope and retain PROVISIONAL evidence at its original
 ## D398 terminal disposition
 
 D398 completed reviewed symbolic Development and the sole bounded comparison. Pending independent Director C01/S04, A7 remains primary and OPEN on fixed original D358 R₀. Discovery remains PROVISIONAL. [Single worksheet](../evidence/validation/D398_SHARED_CUT_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D398_SHARED_CUT_SELECTION/CLOSEOUT.md)
+
+## D398 Director acceptance and D399 authority
+
+Accept exact D398 symbolic scope, defer further D398 analysis, and retain all computational outcomes as PROVISIONAL. RETAIN A7 on fixed D358 R₀. D399 alone has sequential conditional authority. [Disposition](../evidence/validation/D399_A7_MULTI_ANGLE_DISCOVERY/D398_ACCEPTANCE.md)
