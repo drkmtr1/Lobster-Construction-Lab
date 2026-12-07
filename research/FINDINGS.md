@@ -9678,7 +9678,7 @@ Director-accepted at exact symbolic and finite custody scope. [Separate acceptan
 
 ## D405 simultaneous named reconstruction and exact scope
 
-Independently reviewed, pending Director C01/S04. Different odd runs support disjoint suppressed names and exact simultaneous physical reconstruction. Exact cumulative and total accounting, parity/detour restrictions and a joint palette criterion allow nongraceful intermediates. The public two-terminal crossed-payment witness has no factor through its eligible retained logs and maps while preserving old weight order. All numerical outcomes are PROVISIONAL. [Proofs](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md)
+Director-accepted at its exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md). Different odd runs support disjoint suppressed names and exact simultaneous physical reconstruction. Exact cumulative and total accounting, parity/detour restrictions and a joint palette criterion allow nongraceful intermediates. The public two-terminal crossed-payment witness has no factor through its eligible retained logs and maps while preserving old weight order. All numerical outcomes are PROVISIONAL. [Proofs](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -9688,7 +9688,7 @@ Independently reviewed, pending Director C01/S04. Different odd runs support dis
     "D405"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Simultaneous named deficiency batches and physical joint palettes",
   "aliases": [
     "subdivision gap conservation",
@@ -9715,7 +9715,8 @@ Independently reviewed, pending Director C01/S04. Different odd runs support dis
   ],
   "disposition": [
     "research/FINDINGS.md::## D405 simultaneous named reconstruction and exact scope",
-    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/MATH_REVIEW.md"
+    "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md",

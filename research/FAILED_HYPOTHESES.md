@@ -2216,3 +2216,7 @@ The exact fixed-map and fixed-log restrictions are accepted. Earlier finite nega
 ## D405 exact scope of simultaneous compensation
 
 Two literal subdivisions cannot use coincident cuts, and a positive coincident sibling batch always factors in the given source order. No historical block had a positive in the 18 entered fixed-order windows. This finite traversal leaves alternative sources and other reconstruction architectures open. [Proofs](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/PROOFS.md) · [Outcomes](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/RESULTS.json)
+
+## D405 Director disposition
+
+The Director accepts the exact fixed-geometry and literal factorization restrictions. Finite nonfindings retain their restricted PROVISIONAL scope. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)

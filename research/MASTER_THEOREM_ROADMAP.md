@@ -3,11 +3,11 @@
 ## Current navigation
 
 - **Latest completed:** D405. [Closeout](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md)
-- **Latest Director acceptance:** D404 at `2572af5b5f597a6fc5629b0972d050d017937440`. [Acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md)
+- **Latest Director acceptance:** D405 at `0b1b49377f6a4f3559ca2f8fc5676b0eaf61e6b1`. [Acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-D405 independently reviewed simultaneous physical restoration and exact joint allocation. It recorded a literal nonfactorable two-terminal witness on one sequential-positive context, with no matching rescue in 18 historical-block windows. Numerical selection remains open. [D405 synthesis](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md) · [D405 closeout](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md)
+The Director accepts D405 at its exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md). D405 independently reviewed simultaneous physical restoration and exact joint allocation. It recorded a literal nonfactorable two-terminal witness on one sequential-positive context, with no matching rescue in 18 historical-block windows. Numerical selection remains open. [D405 synthesis](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md) · [D405 closeout](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md)
 
 The Director accepts D404 at its exact symbolic and finite custody scope. [Separate acceptance](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/D404_ACCEPTANCE.md). D404 proves named matching-deficiency descent and an independent perfectly matched endpoint. Exact strong-map obstructions and the separate physical-log rescue delimit reverse compatibility. The one finite comparison reached three originals, with universal numerical selection still open. [Proofs](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/PROOFS.md) · [Synthesis](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/SYNTHESIS.md) · [Closeout](../evidence/validation/D404_MATCHING_DEFICIENCY_DESCENT/CLOSEOUT.md)
 

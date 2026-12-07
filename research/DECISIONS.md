@@ -2479,3 +2479,7 @@ The Director accepts D404 at its exact scope and retains A7 and the original fix
 ## D405 complete bounded comparison and STOP
 
 Single I completed, and R1–R3 closed unused. Preserve the D404 acceptance and the reviewed D405 proofs pending Director disposition. The finite comparison is PROVISIONAL and does not authorize a successor. [Single worksheet](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/CLOSEOUT.md)
+
+## D405 acceptance and D406 conditional authority
+
+The Director accepts D405, retains A7 on the original fixed residual and prioritizes independent source geometry over routine fixed-map menu enlargement. D406 alone is forwarded. C02 KEEP. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)

@@ -2213,3 +2213,7 @@ D404 structural termination and independent base supply are accepted. Prove inde
 ## D405 independent batch palette selection
 
 Supply a compatible independent source and actual physical logs together with a feasible numerical batch palette, or an ordinary bypass across fixed original D358 R₀. Clean crossed payments specify one terminal-rename mechanism. Literal subdivision needs matched interval and connector occupancy, required exterior detours, and compatible actual pendant quotas. [Narrowed obligation](../evidence/validation/D405_SIMULTANEOUS_DEFICIENCY_RECONSTRUCTION/SYNTHESIS.md#implications-for-a7)
+
+## D406 independent geometry and physical slots
+
+D405 establishes a joint batch consumer, leaving its independent supply open. Select the actual log, independent source geometry and compatible numerical and physical allocation throughout fixed R₀, or prove an ordinary bypass. [Separate acceptance](../evidence/validation/D406_INDEPENDENT_SOURCE_SLOT_ALLOCATION/D405_ACCEPTANCE.md)
