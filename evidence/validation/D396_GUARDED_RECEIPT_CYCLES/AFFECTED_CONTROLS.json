@@ -1,0 +1,583 @@
+{
+  "effective_coordinator": "87a6f5f107436fd387e781fe599f15a3dffca3df4cae4cbb5c185c8073d4e885",
+  "effective_worker": "76af65102fc885133f50ced75f65e2cc9a56728af787b4e07468299ee9f73087",
+  "refuse_before_first_lease": {
+    "charges": [],
+    "gated_samples": 0,
+    "native": {
+      "exit_code": 0,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 937500,
+        "peak_process_commit": 14868480,
+        "peak_tree_commit": 16146432,
+        "read_bytes": 2616699,
+        "total_processes": 2,
+        "user_100ns": 625000,
+        "write_bytes": 58773
+      },
+      "stop": null,
+      "wall_ms": 191
+    },
+    "per_permit_max": {
+      "kernel_100ns": 937500,
+      "read_bytes": 2616699,
+      "user_100ns": 625000,
+      "write_bytes": 58773
+    },
+    "record_frames": 0,
+    "result": {
+      "id": "d396-qa-1091f7268c600b60",
+      "metrics": {
+        "committed_chunks": 0,
+        "coordinator_cpu_seconds": 0.015625,
+        "cpu_score_batches": 0,
+        "device_qualification": {
+          "reason": "GPU disabled by frozen manifest",
+          "status": "disabled"
+        },
+        "effective_workers": 1,
+        "fallback_reasons": {},
+        "gpu_batches": 0,
+        "gpu_candidates": 0,
+        "gpu_kernel_ns": null,
+        "gpu_profiled_batches": 0,
+        "gpu_queue_ns": null,
+        "gpu_shared_buffer_peak": 0,
+        "gpu_utilization_percent": null,
+        "host_pid": 20044,
+        "logical_evidence_bytes": 0,
+        "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+        "package_energy_joules": null,
+        "peak_active": 0,
+        "peak_backlog": 0,
+        "peak_resident_bytes": 24985600,
+        "reason": "D396 pre-dispatch retained or storage headroom",
+        "sampled_storage_peak": 114816,
+        "status": "limited",
+        "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+        "wall_seconds": 0.017362300015520304,
+        "worker_cpu_scope": "returned chunks only",
+        "worker_cpu_seconds": 0,
+        "workspace_bytes": 114816,
+        "writer_bytes": 0
+      },
+      "reason": "D396 pre-dispatch retained or storage headroom",
+      "status": "limited"
+    }
+  },
+  "scope": "Unrelated fresh engineering fixtures only. No research-original candidate execution.",
+  "upper_order_cpu": {
+    "charges": [
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 8
+      },
+      {
+        "reserved": 8,
+        "state": "committed",
+        "used": 1
+      }
+    ],
+    "gated_samples": 88,
+    "native": {
+      "exit_code": 0,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 7500000,
+        "peak_process_commit": 28741632,
+        "peak_tree_commit": 50630656,
+        "read_bytes": 55422469,
+        "total_processes": 3,
+        "user_100ns": 88750000,
+        "write_bytes": 109622205
+      },
+      "stop": null,
+      "wall_ms": 10963
+    },
+    "per_permit_max": {
+      "kernel_100ns": 937500,
+      "read_bytes": 2992138,
+      "user_100ns": 6093750,
+      "write_bytes": 2839566
+    },
+    "record_frames": 553,
+    "result": {
+      "id": "d396-qa-d9bf8d54485c3dfd",
+      "metrics": {
+        "committed_chunks": 88,
+        "coordinator_cpu_seconds": 1.671875,
+        "cpu_score_batches": 1,
+        "device_qualification": {
+          "reason": "GPU disabled by frozen manifest",
+          "status": "disabled"
+        },
+        "effective_workers": 1,
+        "fallback_reasons": {},
+        "gpu_batches": 0,
+        "gpu_candidates": 0,
+        "gpu_kernel_ns": null,
+        "gpu_profiled_batches": 0,
+        "gpu_queue_ns": null,
+        "gpu_shared_buffer_peak": 0,
+        "gpu_utilization_percent": null,
+        "host_pid": 7112,
+        "logical_evidence_bytes": 1169578,
+        "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+        "package_energy_joules": null,
+        "peak_active": 1,
+        "peak_backlog": 1,
+        "peak_resident_bytes": 69300224,
+        "reason": "all registered streams complete",
+        "sampled_storage_peak": 18139840,
+        "status": "complete",
+        "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+        "wall_seconds": 10.808943200012436,
+        "worker_cpu_scope": "returned chunks only",
+        "worker_cpu_seconds": 7.234375,
+        "workspace_bytes": 10257848,
+        "writer_bytes": 86204312
+      },
+      "reason": "all registered streams complete",
+      "status": "complete"
+    }
+  },
+  "wal_reader_bound": {
+    "after_drain_bytes": 0,
+    "blocked_no_new_lease": true,
+    "held_bytes": 20212752
+  },
+  "wal_start_denied": true,
+  "wire_burst_rejected": true
+}

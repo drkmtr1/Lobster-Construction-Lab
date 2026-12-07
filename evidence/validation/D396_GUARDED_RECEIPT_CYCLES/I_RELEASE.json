@@ -1,0 +1,52 @@
+{
+  "allocation": "I",
+  "bindings": {
+    "admission": {
+      "path": "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/ADMISSION.md",
+      "sha256": "10a9dda0162ae26f96907c168799fd468696bdc89ac1d6bd620eb7fa56033b4f"
+    },
+    "authority": {
+      "path": "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/V5_ACCEPTANCE.md",
+      "sha256": "99fd0ee094ced6abab02b8b9587c32c34a780e63300628d5e91c6459bf0be7f1"
+    },
+    "io_headroom": {
+      "path": "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/AFFECTED_CONTROLS.json",
+      "sha256": "e417a42a7281b96d5e89b03e790e788e4f3549291d7b09a30300b3349600182d"
+    },
+    "mathematics": {
+      "path": "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/MATH_REVIEW.md",
+      "sha256": "45a01fd6d5dba9a637d9d1f28481f22d5dff0ff32642e498a101b1db36d568b5"
+    },
+    "readiness": {
+      "path": "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/READINESS.md",
+      "sha256": "667e1110872e55d54e844af9a41a6ecfe13001fbbf2733cf59108c8442a14c06"
+    }
+  },
+  "campaign_mode": "Discovery",
+  "checkpoint": "7cd00eb23f9e708b78371573f879f5b986f82562",
+  "disposition": "RELEASED",
+  "execution_path": "d396-guarded-lease",
+  "limits": {
+    "cpu_ms": 6900000,
+    "log_bytes": 33554432,
+    "log_stop_bytes": 16777216,
+    "memory_bytes": 1073741824,
+    "processes": 4,
+    "read_bytes": 8589934592,
+    "read_headroom_bytes": 1073741824,
+    "read_stop_bytes": 7516192768,
+    "retained_bytes": 536870912,
+    "storage_bytes": 4294967296,
+    "wall_ms": 3490000,
+    "write_bytes": 17179869184,
+    "write_headroom_bytes": 2147483648,
+    "write_stop_bytes": 15032385536
+  },
+  "max_launches": 3,
+  "packet_sha256": "df7eba8b176be4f812d9b3850c3d171b09ba1bfb9df2fa11ee1c3cfcd96c6c74",
+  "plan_sha256": "35efc9b17dcfbbc238979773760f8f5d3743c506fd536fe579633a6c3eaf09bb",
+  "readiness_scope": "First fresh registration; later resume needs remaining SQLite opening scan bound.",
+  "recovery": "orderly-checkpoints-only",
+  "schema": 1,
+  "state_blob": "b448bc2e981bff2c0902687f78253855498691b9"
+}

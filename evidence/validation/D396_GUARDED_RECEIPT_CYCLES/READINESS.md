@@ -1,0 +1,9 @@
+# D396 separate implementation readiness
+
+**READY for initial guarded CPU launch from a fresh registration with zero retained rows.** Independent source and fixed-fixture review held the stock path for I/O, cumulative logs, retention, WAL backlog and context provenance. The final correction addresses these within the issued allocation. No parallel V5 snapshot or dashboard access during science. Replay-free evidence capture avoids stock export's independent pool enumeration.
+
+A native sample permits exactly one ≤8-unit lease. The worker and writer bound each to 4 MiB serialized cursor, 1 MiB records and 80 frames. Retained byte checks occur before dispatch and commit. WAL startup above 32 MiB is refused. The parent checks 4096-byte pages, disables automatic checkpoints and cache spilling, requires successful TRUNCATE before another lease if WAL is above 16 MiB, and leaves 128 MiB to the stage storage boundary. Independent readiness accepted the issued 1/2 GiB read/write reserve under these controls. This is conservative sampled guarding with exact native reconciliation.
+
+Final fixed control SHA-256 `e417a42a7281b96d5e89b03e790e788e4f3549291d7b09a30300b3349600182d`. Scoped overlay SHA-256 `051c1663c2e46ec6d903c2910ade7174bb6367397c3202f73bb1793fe9cef65f`. Unrelated order-32 CPU fixture completed 88 leases and 553 frames. Maximum sampled permit intervals read 2,992,138 B and wrote 2,839,566 B. Peak Job commit was 50,630,656 B. A real held reader blocked checkpoint at 20,212,752 WAL B. On reader drain WAL truncated to zero. The oversize startup wall, wire and retained denials were exercised. [Final controls](AFFECTED_CONTROLS.json) · [Held predecessor](recovery/PRE_WAL_CONTROL.json)
+
+A nonempty orderly resume needs independently justified remaining native startup-scan headroom. First release does not waive this predicate. No production GPU, autonomous recovery, scientific stock export replay or numerical promotion.

@@ -2176,3 +2176,7 @@ A parity-eligible fiber can fail ordinary matching, and an unguarded positive ca
 ## D395 inherited geometry and guarded-source restrictions
 
 Distinct core differences and valid degree parity leave actual allocation requirements unresolved. Two completed restricted L0 menus fail ordinary allocation at every tested inherited geometry and have first positives after a one-vacancy move. At the supplied F geometry its fixed core crossing counts require restored weight 7 and every physical attachment host misses that receipt at the lone hole, although a literal ordinary repair exists. The finite comparison stays PROVISIONAL. H₀ and H₁ over original D358 R₀ remain separate from A7. [Proofs](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/PROOFS.md) · [Mechanistic synthesis](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SYNTHESIS.md)
+
+## D396 exact matched-scope limits
+
+Anchored V5 free positives did not demonstrate necessary re-pairing. Restricted reported fixed or free exhaustion and unequal exposure imply no universal negative. In the actual checked coincident two-leaf witnesses, the smaller final receipt can gain one, leaving both isolated first payments wrong despite no 20. This is fixed-assignment first-order failure only. [Exact retained selection](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/SYNTHESIS.md)

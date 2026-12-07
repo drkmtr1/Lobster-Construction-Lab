@@ -1,0 +1,96 @@
+{
+  "task_id": "D396",
+  "profile": "Owner-forwarded D396",
+  "disposition": "conditional-engineering-and-finite-discovery",
+  "mode": "Discovery",
+  "baseline": 11,
+  "accepted_engineering_commit": "9f356cf1a59160e573570305b46df0c18679ed7c",
+  "authority_checkpoint": "7cd00eb23f9e708b78371573f879f5b986f82562",
+  "decision": "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md",
+  "limits": {
+    "allocations": [
+      "I",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "reruns_max": 3,
+    "originals": 24,
+    "order": 32,
+    "units_per_original": 2184,
+    "units": 52416,
+    "workers": 1,
+    "processes": 4,
+    "memory_bytes": 1073741824,
+    "cpu_ms": 7200000,
+    "wall_ms": 3600000,
+    "read_bytes": 8589934592,
+    "write_bytes": 17179869184,
+    "retained_bytes": 536870912,
+    "storage_bytes": 4294967296,
+    "log_bytes": 33554432,
+    "gpu": 0,
+    "launches_per_allocation": 3,
+    "guard": {
+      "cpu_ms": 6900000,
+      "wall_ms": 3490000,
+      "read_stop_bytes": 7516192768,
+      "write_stop_bytes": 15032385536,
+      "log_stop_bytes": 16777216
+    }
+  },
+  "v5": {
+    "config": {
+      "mode": "Investigate a mechanism",
+      "milestone": "A7",
+      "profile": "Balanced",
+      "seed": 202612061720395,
+      "orders": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        32
+      ],
+      "families": [
+        "stratified",
+        "branches",
+        "empty",
+        "direct"
+      ],
+      "max_originals": 24,
+      "workers": 1,
+      "gpu": false,
+      "memory_mb": 768,
+      "storage_mb": 2048,
+      "disk_reserve_mb": 24576,
+      "wall_seconds": 3480,
+      "chunk_units": 8,
+      "allocation_contexts": 8,
+      "depth": 3,
+      "beam": 8,
+      "holdout_percent": 25,
+      "budget": {
+        "sources": 128,
+        "source_only": 256,
+        "starts": 8,
+        "repair": 64,
+        "direct": 128,
+        "lifts": 384,
+        "screens": 192,
+        "fixed": 512,
+        "free": 512,
+        "count": 0
+      },
+      "question": "Which independently supplied smaller source, physical deletion, marked geometry and cuts admit a named guarded allocation, and when does a matched success require changing the old label and weight pairing?",
+      "premises": "Use exact D355 rank-gap reconstruction, D357 physical colored matching, D394 guarded source fibers and D395 allocation repair. Independently verify actual deletion and the smaller source. A source derived from target labels is not a supplier.",
+      "comparison": "Compare fixed/free only at the exact original, physical deletion, independent source anchor, marks, projection, cuts and physical assignment. Keep direct ordinary results separate.",
+      "prediction": "Some genuinely matched successful guarded allocations require changing old label/weight pairings. Their literal physical quota-balanced cycles may suggest an independent selector.",
+      "adverse": "Preserve actual named cut conflicts, exhausted reported fixed scopes, incomplete and unvisited cells and any direct target witness without an independently supplied guarded predecessor. No necessity from unequal or incomplete exposure.",
+      "bridge": "Seek a structural selector for independently compatible source and quota-balanced guarded exchanges across arbitrary actual lobsters.",
+      "gap": "Independent compatible selection over original D358 R0 under smaller-lobster gracefulness or an exact ordinary bypass.",
+      "exit": "End with the registered comparison and retained informative contrasts, its complete finite stream scope or the first binding cap or material gate. Return for independent Director C01/S04."
+    }
+  }
+}

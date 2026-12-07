@@ -21,7 +21,7 @@ from v5_release import inventory, sha
 REPO = Path(__file__).resolve().parents[1]
 APP = Path.home() / "Projects" / "Lobster-Evidence-Collector-V5"
 PRODUCTION = Path.home() / "Projects" / "Lobster-Evidence-Data-v5"
-ADAPTER = ("lcl_v5.py", "v5_native.py", "v5_bridge.py", "v5_release.py", "v5_evidence.py")
+ADAPTER = ("lcl_v5.py", "v5_native.py", "v5_bridge.py", "v5_release.py", "v5_evidence.py", "v5_d396.py")
 STAGES = {"sources", "source_only", "starts", "repair", "direct", "lifts", "screens", "fixed", "free", "count"}
 SUPPORT = dict(memory_bytes=1 << 30, processes=4, cpu_ms=45_000, wall_ms=90_000,
                read_stop_bytes=256 << 20, write_stop_bytes=128 << 20, log_stop_bytes=16 << 20)
@@ -80,7 +80,7 @@ def packet_options(packet):
     return options
 
 
-def invoke(app, action, args, folder, *, limits=SUPPORT, stop=None):
+def invoke(app, action, args, folder, *, limits=SUPPORT, stop=None, observe=None):
     if os.name != "nt":
         raise ValueError("This adapter is qualified only for its native Windows Job path")
     if shutil.disk_usage(folder.parent).free < 24 << 30:
@@ -93,7 +93,7 @@ def invoke(app, action, args, folder, *, limits=SUPPORT, stop=None):
     env.pop("LEC5_QA_WATCH", None)
     env.update(TEMP=str(folder), TMP=str(folder))
     result = execute(command, limits, folder / "stdout.txt", folder / "stderr.txt",
-                     cwd=app, env=env, stop=stop)
+                     cwd=app, env=env, stop=stop, observe=observe)
     write_new(folder / "native.json", dict(result, limits=limits))
     if result["stop"] or result["exit_code"] not in (0, 1):
         return result, None
@@ -214,6 +214,18 @@ def require_release(out, plan, release, packet):
             or r["limits"]["read_stop_bytes"] + r["limits"]["read_headroom_bytes"] > r["limits"]["read_bytes"]
             or r["limits"]["write_stop_bytes"] + r["limits"]["write_headroom_bytes"] > r["limits"]["write_bytes"]):
         raise ValueError("Release lacks a supported native envelope and I/O closeout headroom")
+    definition = read_json(packet)
+    if definition.get("task_id") == "D396":
+        issued = definition["limits"]
+        guard = issued["guard"]
+        for key in ("cpu_ms", "wall_ms", "read_bytes", "write_bytes", "memory_bytes", "storage_bytes",
+                    "retained_bytes", "log_bytes", "processes"):
+            if type(r["limits"].get(key)) is not int or not 0 < r["limits"][key] <= issued[key]:
+                raise ValueError(f"D396 release exceeds or omits {key}")
+        if any(r["limits"][k] > v for k,v in guard.items()) or r["max_launches"] > issued["launches_per_allocation"]:
+            raise ValueError("D396 release exceeds an issued guard")
+        if r.get("execution_path") != "d396-guarded-lease":
+            raise ValueError("D396 requires the independently qualified one-lease path")
     return r
 
 
@@ -339,9 +351,25 @@ def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
             if limits[guard] <= 0:
                 raise ValueError(f"The shared {key} allowance is exhausted")
         idx = f"launch-{len(prior)+1:04d}"
+        guarded = r is not None and r.get("execution_path") == "d396-guarded-lease"
+        if guarded:
+            prior_logs = sum((out / ledger.stem / name).stat().st_size
+                             for ledger in prior for name in ("stdout.txt", "stderr.txt"))
+            limits["log_stop_bytes"] = min(limits["log_stop_bytes"], r["limits"]["log_bytes"] - (8 << 20) - prior_logs)
+            if limits["log_stop_bytes"] <= 0:
+                raise ValueError("Shared native log headroom exhausted")
         write_new(out / f"{idx}.json", {"before": before, "limits": limits, "spent_before": spent})
-        args = ["--root", root] + ([] if r else ["--qa"]) + ["resume", plan["campaign"]]
-        native, value = invoke(app, "cli", args, out / idx, limits=limits, stop=stop)
+        if guarded:
+            from v5_d396 import Lease
+            gate = Lease(out / idx)
+            def allow():
+                reason = stop() if stop is not None else None
+                return reason or gate.grant()
+            args = [root, plan["campaign"], "production", out / idx, total["retained_bytes"]]
+            native, value = invoke(app, "d396-run", args, out / idx, limits=limits, stop=allow)
+        else:
+            args = ["--root", root] + ([] if r else ["--qa"]) + ["resume", plan["campaign"]]
+            native, value = invoke(app, "cli", args, out / idx, limits=limits, stop=stop)
         after = check_database(root, plan, out)
         status = ("INCOMPLETE" if native["stop"] or value is None or after["status"] in ("running", "limited")
                   else after["status"].upper())
@@ -349,6 +377,9 @@ def dispatch(app, out, plan, *, resume, release=None, packet=None, stop=None):
         if (any(spent[k] + used > total[k] for k, used in actual.items())
                 or actual["cpu_ms"] > limits["cpu_ms"] or actual["wall_ms"] > limits["wall_ms"]
                 or r and after["retained_record_bytes"] > total["retained_bytes"]):
+            status = "EXCEEDED_LIMIT_HOLD"
+        if guarded and prior_logs + sum((out / idx / name).stat().st_size
+                                        for name in ("stdout.txt", "stderr.txt")) > total["log_bytes"]:
             status = "EXCEEDED_LIMIT_HOLD"
         record = {"status": status, "v5": value, "before": before, "after": after, "native": native,
                   "evidence": "engineering fixture" if r is None else "PROVISIONAL pending LCL scope and review"}

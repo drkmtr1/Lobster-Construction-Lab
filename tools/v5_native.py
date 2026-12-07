@@ -107,7 +107,7 @@ class Job:
         self.close(self.handle)
 
 
-def execute(command, limits, stdout, stderr, *, cwd, env, stop=None):
+def execute(command, limits, stdout, stderr, *, cwd, env, stop=None, observe=None):
     """The child waits on stdin before importing V5 or dispatching any workers."""
     start = time.monotonic()
     reason = None
@@ -122,6 +122,8 @@ def execute(command, limits, stdout, stderr, *, cwd, env, stop=None):
                 child.stdin.close()
                 while child.poll() is None:
                     a = job.sample()
+                    if observe is not None:
+                        observe(a)
                     elapsed = time.monotonic() - start
                     if elapsed >= limits["wall_ms"] / 1000:
                         reason = "supervisor wall cutoff"

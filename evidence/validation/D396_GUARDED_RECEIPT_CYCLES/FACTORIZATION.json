@@ -1,0 +1,211 @@
+{
+  "counts": [
+    [
+      [
+        "two leaves",
+        "distinct",
+        "factorable",
+        "no 20"
+      ],
+      45
+    ],
+    [
+      [
+        "arm",
+        "distinct",
+        "factorable",
+        "no 20"
+      ],
+      9
+    ],
+    [
+      [
+        "two leaves",
+        "coincident",
+        "no factor",
+        "no 20"
+      ],
+      17
+    ],
+    [
+      [
+        "two leaves",
+        "coincident",
+        "factorable",
+        "no 20"
+      ],
+      42
+    ]
+  ],
+  "representatives": {
+    "arm|distinct|factorable|no 20": {
+      "actual_removed": [
+        "s:1",
+        "s:0"
+      ],
+      "assignment": [
+        "s:1",
+        "s:0"
+      ],
+      "cuts": [
+        0,
+        2
+      ],
+      "first_orders": [
+        {
+          "first": "s:1",
+          "first_cut": 0,
+          "intermediate_weights": [
+            6,
+            4,
+            3,
+            5,
+            2,
+            1
+          ],
+          "second_cut": 3
+        }
+      ],
+      "job": "00000-single",
+      "lift_id": "659f3daf6917c0f3eff0db5e1125d0fbd14cf7f09e168dcead1ef610521b3ff5",
+      "source_id": "2070733b9fb004c2c58ac0afaac2bd00167a1b5e15c6c1c351ebb75a83ec6fdd",
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "two leaves|coincident|factorable|no 20": {
+      "actual_removed": [
+        "b:0:0",
+        "b:0:1"
+      ],
+      "assignment": [
+        "b:0:0",
+        "b:0:1"
+      ],
+      "cuts": [
+        0,
+        0
+      ],
+      "first_orders": [
+        {
+          "first": "b:0:0",
+          "first_cut": 0,
+          "intermediate_weights": [
+            5,
+            6,
+            1,
+            2,
+            3,
+            4
+          ],
+          "second_cut": 1
+        },
+        {
+          "first": "b:0:1",
+          "first_cut": 0,
+          "intermediate_weights": [
+            5,
+            6,
+            1,
+            2,
+            3,
+            4
+          ],
+          "second_cut": 0
+        }
+      ],
+      "job": "00003-single",
+      "lift_id": "e6eb1a5f9e27ff1702ea9edd9770d43e40b485e3fbfa72d20201e535bf9aaacc",
+      "source_id": "cc438d27a8d4e8cb573fd85ac9af9dd4418bab40f5d883c663519ae5cc1d2002",
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "two leaves|coincident|no factor|no 20": {
+      "actual_removed": [
+        "s:0",
+        "l:4:0:0"
+      ],
+      "assignment": [
+        "s:0",
+        "l:4:0:0"
+      ],
+      "cuts": [
+        1,
+        1
+      ],
+      "first_orders": [],
+      "job": "00000-single",
+      "lift_id": "3b2fc17a7cd4e68b60a9bb63d08821b6fdf6204481e982495c29a328eae95c90",
+      "source_id": "028ce924699a9a49face3a528448c2b8d579c88a6154fa73e566d9e1b71d477d",
+      "word": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "two leaves|distinct|factorable|no 20": {
+      "actual_removed": [
+        "s:0",
+        "b:2:0"
+      ],
+      "assignment": [
+        "s:0",
+        "b:2:0"
+      ],
+      "cuts": [
+        0,
+        2
+      ],
+      "first_orders": [
+        {
+          "first": "s:0",
+          "first_cut": 0,
+          "intermediate_weights": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "second_cut": 3
+        },
+        {
+          "first": "b:2:0",
+          "first_cut": 2,
+          "intermediate_weights": [
+            6,
+            5,
+            4,
+            2,
+            3,
+            1
+          ],
+          "second_cut": 0
+        }
+      ],
+      "job": "00000-single",
+      "lift_id": "c0c48d35cbd90da3c4c47580f763d066e7b57dac7311647d0d403d1ba3e5db74",
+      "source_id": "08dc0ab86316676e8f372d05c17644dbed518f735358fa9748b018074ce694f5",
+      "word": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "scope": "Fixed supplied D396 positive witnesses only. Literal symbolic order factorization, no search or source resupply."
+}

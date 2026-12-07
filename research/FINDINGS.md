@@ -9226,3 +9226,51 @@ The marked-core quota fiber combines exact named D355 restoration words with D35
   "supersedes": []
 }
 ```
+
+## D396 guarded receipt cycles and matched restoration
+
+**Status:** Independently reviewed Development pending Director C01/S04. Exact guarded disjoint colored cycles with aggregate quotas, fixed-word Hall and a fixed coincident first-payment criterion. The one bounded V5 campaign remains PROVISIONAL. [Proofs](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/PROOFS.md) · [Synthesis](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D396-GUARDED-RECEIPT-CYCLES",
+  "title": "Guarded physical receipt cycles and fixed-word host selection",
+  "kind": "formulation",
+  "status": "pending",
+  "investigations": [
+    "D396"
+  ],
+  "aliases": [
+    "guarded receipt cycles",
+    "anchored fixed pairing",
+    "same-cut factorability"
+  ],
+  "mechanism": "Contract the independently supplied complete pairing and use disjoint guarded replacements with total signed physical quota balance.",
+  "input": "Caller-retained actual graph, actual deletion, independently supplied graceful smaller source and exact marks, cuts and assignment.",
+  "topology": "Actual one/two-name deletion and named full reconstruction, with physical guard resources.",
+  "domain": "Supplied anchored operands and exact permitted crossing words. Reviewed Development awaiting Director C01/S04.",
+  "ports": "Actual boundary hosts, retained core, directed contracted slots, and literal hole assignment.",
+  "resources": "Both exact inventories and actual color quotas.",
+  "output": "Exact conditional cycle and fixed-word Hall criteria plus exact clean coincident first-payment criterion on its fixed two-leaf scope.",
+  "exclusion": "Independent geometry throughout R0, universal selection and certified computational exhaustion remain open.",
+  "dependencies": [
+    "K-D395-VACANCY-TRANSPORT-ALLOCATION-REPAIR"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/PROOFS.md",
+    "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/SELECTOR.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D396 guarded receipt cycles and matched restoration",
+    "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/MATH_REVIEW.md",
+    "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md",
+    "evidence/validation/D396_GUARDED_RECEIPT_CYCLES/SYNTHESIS.md"
+  ],
+  "supersedes": []
+}
+```

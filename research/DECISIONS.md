@@ -2399,3 +2399,7 @@ The existing V5 installation is linked to LCL through a source-bound Windows ada
 ## V5 separate engineering disposition and D396 authority
 
 The Director accepts V5 within tested independent engineering scope. D395 exact symbolic acceptance and PROVISIONAL numbers stay intact. RETAIN A7, A4 OPEN, C02 KEEP r11/v43. The Owner forwarded only D396 and its conditional authority. [Engineering disposition](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/V5_ACCEPTANCE.md)
+
+## D396 terminal V5 scientific boundary
+
+D396 used only initial I and closed all three unused reserves. Review exact symbolic Development and provisional matched Discovery independently at C01/S04. RETAIN prior A7 objective pending Director action, A4 OPEN and r11/v43 unchanged. [Decision](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md) · [Terminal](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/CLOSEOUT.md)

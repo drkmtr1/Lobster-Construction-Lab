@@ -1,0 +1,80 @@
+{
+  "after": {
+    "charges": {
+      "committed": 6165
+    },
+    "created": 1796616296.3659291,
+    "id": "f7643fb61dcadeef319f8bb2d8b0a8e8",
+    "reason": "all registered streams complete",
+    "retained_record_bytes": 51995717,
+    "started": null,
+    "status": "complete",
+    "wall_used": 212.51163409999572
+  },
+  "before": {
+    "charges": {},
+    "created": 1796616296.3659291,
+    "id": "f7643fb61dcadeef319f8bb2d8b0a8e8",
+    "reason": null,
+    "retained_record_bytes": 0,
+    "started": null,
+    "status": "ready",
+    "wall_used": 0.0
+  },
+  "evidence": "PROVISIONAL pending LCL scope and review",
+  "native": {
+    "exit_code": 0,
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 157187500,
+      "peak_process_commit": 52727808,
+      "peak_tree_commit": 74231808,
+      "read_bytes": 1485855062,
+      "total_processes": 3,
+      "user_100ns": 951562500,
+      "write_bytes": 2332611374
+    },
+    "stop": null,
+    "wall_ms": 212687
+  },
+  "status": "COMPLETE",
+  "v5": {
+    "id": "f7643fb61dcadeef319f8bb2d8b0a8e8",
+    "metrics": {
+      "committed_chunks": 6165,
+      "coordinator_cpu_seconds": 39.75,
+      "cpu_score_batches": 24,
+      "device_qualification": {
+        "reason": "GPU disabled by frozen manifest",
+        "status": "disabled"
+      },
+      "effective_workers": 1,
+      "fallback_reasons": {},
+      "gpu_batches": 0,
+      "gpu_candidates": 0,
+      "gpu_kernel_ns": null,
+      "gpu_profiled_batches": 0,
+      "gpu_queue_ns": null,
+      "gpu_shared_buffer_peak": 0,
+      "gpu_utilization_percent": null,
+      "host_pid": 19916,
+      "logical_evidence_bytes": 51995717,
+      "memory_scope": "sampled process-tree RSS sum and reported device buffer high water",
+      "package_energy_joules": null,
+      "peak_active": 1,
+      "peak_backlog": 1,
+      "peak_resident_bytes": 93773824,
+      "reason": "all registered streams complete",
+      "sampled_storage_peak": 87997104,
+      "status": "complete",
+      "storage_policy": "Reserve space for pending checkpoints and final export before dispatch. In-flight writes settle before an orderly low-space pause.",
+      "wall_seconds": 212.51163409999572,
+      "worker_cpu_scope": "returned chunks only",
+      "worker_cpu_seconds": 61.875,
+      "workspace_bytes": 87839528,
+      "writer_bytes": 1952014870
+    },
+    "reason": "all registered streams complete",
+    "status": "complete"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "actual_source": {
+    "edges": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "b",
+        "e"
+      ],
+      [
+        "b",
+        "f"
+      ]
+    ],
+    "names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "spine": [
+      "a",
+      "b"
+    ]
+  },
+  "actual_target": {
+    "edges": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "b",
+        "e"
+      ],
+      [
+        "b",
+        "f"
+      ],
+      [
+        "a",
+        "g"
+      ]
+    ],
+    "names": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g"
+    ],
+    "spine": [
+      "a",
+      "b"
+    ]
+  },
+  "cycles": [
+    {
+      "new": [
+        [
+          4,
+          "b"
+        ],
+        [
+          1,
+          "b"
+        ]
+      ],
+      "old": [
+        [
+          1,
+          "a"
+        ],
+        [
+          4,
+          "a"
+        ]
+      ],
+      "old_guard_conflicts": [],
+      "rows": [
+        1,
+        4
+      ],
+      "signed_quota": {
+        "a": -2,
+        "b": 2
+      }
+    },
+    {
+      "new": [
+        [
+          2,
+          "a"
+        ],
+        [
+          3,
+          "a"
+        ]
+      ],
+      "old": [
+        [
+          3,
+          "b"
+        ],
+        [
+          2,
+          "b"
+        ]
+      ],
+      "old_guard_conflicts": [
+        3
+      ],
+      "rows": [
+        2,
+        3
+      ],
+      "signed_quota": {
+        "a": 2,
+        "b": -2
+      }
+    }
+  ],
+  "exact_impossible_fixed_row": [
+    3,
+    2,
+    "b"
+  ],
+  "free_source": {
+    "a": 0,
+    "b": 5,
+    "c": 3,
+    "d": 2,
+    "e": 4,
+    "f": 1
+  },
+  "labels": {
+    "a": 0,
+    "b": 5,
+    "c": 4,
+    "d": 1,
+    "e": 3,
+    "f": 2
+  },
+  "restored_edge_weight": 2,
+  "scope": "Independent fixed named arithmetic-only control; no candidate iteration.",
+  "target": {
+    "a": 0,
+    "b": 6,
+    "c": 4,
+    "d": 3,
+    "e": 5,
+    "f": 1,
+    "g": 2
+  }
+}

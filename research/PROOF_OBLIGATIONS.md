@@ -2173,3 +2173,7 @@ For each actual original in fixed D358 R₀ under strict smaller-lobster gracefu
 ## A7 independent geometry and physical quota repair after D395
 
 Independently select some actual compatible one/two-name deletion and graceful smaller source for every original in fixed D358 R₀ under smaller-lobster gracefulness, or prove an exact ordinary bypass. The D395 consumer needs compatible transported geometry and complete signed host balance for its actual resources. No fixed order, displacement radius, arbitrary-source robustness or one-leaf restriction is intrinsic. [Closure worksheet](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/DECISION.md) · [Independent selector](../evidence/validation/D395_VACANCY_TRANSPORT_ALLOCATION_REPAIR/SELECTOR.md)
+
+## A7 guarded compatible source selection after D396
+
+Select, independently for each original in the fixed D358 R₀, some actual deletion and graceful smaller source with complete compatible guarded geometry, or an exact ordinary bypass. Guarded local cycles and host Hall criteria are exact consumers with independent input and renewal duties unresolved. [Worksheet](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md)
