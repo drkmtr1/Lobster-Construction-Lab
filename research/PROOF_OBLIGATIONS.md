@@ -2229,3 +2229,7 @@ D406 accepts independent sweep-slot supply and exact conditional compatibility. 
 ## D407 marked ranks and physical compatibility remain coupled
 
 Select an actual physical reduction and independently graceful source that jointly supply marked endpoint ranks, retained interval crossings and restored physical payments throughout original fixed D358 R₀, or prove an exact ordinary bypass. Full strong family representation and exact local matching exchanges supply geometry at their own premises. A minimum-displacement release must also realize compensating connector weights and the marked restoration data. The compatible existence lemma across arbitrary structures remains open. [Precise duty](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md#narrowed-independent-supply-duty)
+
+## D408 jointly choose physical and spectral data
+
+D407 closes the symbolic full-strong characterization, leaving compatible marked ranks and restoration payments unsupplied. Compare exact joint selection with graceful or genuinely defective complementary quotients. A7 still needs universal compatible independent supply on fixed R₀ or an exact ordinary bypass. [Selection worksheet](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md)

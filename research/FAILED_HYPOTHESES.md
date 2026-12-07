@@ -2232,3 +2232,7 @@ The Director accepts the exact Hall obstruction and preprint premise correction.
 ## D407 finite source-class rescue restrictions
 
 The six primary historical-block contexts supplied no positive in the admitted sampled strong non-sweep and nonstrong banks and their registered physical roles. Four strong source-only traversals hit their trial bounds and remain INCOMPLETE. Two star-contree roles yield empty non-sweep banks at their exact structural scope. Separately, one- or two-pair releases cannot give a graceful nonstrong source from a strong source. None of these restrictions excludes wider independent supply, alternate logs, rank-changing restoration or an ordinary bypass. [Exact scope and contrasts](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md) · [Receipts](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/RESULTS.json)
+
+## D407 Director disposition of restricted nonfindings
+
+Retain the no-rescue scope for the six primary historical contexts, the four source-only INCOMPLETE roles, and the exact one/two-pair obstruction. The Director accepts finite custody and reviewed symbolic restrictions. Numerical observations remain PROVISIONAL. [Acceptance](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D407_ACCEPTANCE.md)

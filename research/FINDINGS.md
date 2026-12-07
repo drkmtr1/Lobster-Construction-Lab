@@ -9779,7 +9779,7 @@ Director-accepted at exact symbolic and finite custody scope. [Separate acceptan
 
 ## D407 matching spectral rigidity and independent source release
 
-Independent symbolic review is complete and Director disposition is pending. The exact square and first moments characterize strong perfect-matching maps and impose a sharp minimum nonzero displacement of six with explicit ownership exchange. All graceful contree maps lift to the full strong source family. Actual three-group releases have exact changed-owner conditions with scoped independent arm and path constructions. The completed finite comparison has 321 independently checked source occurrences and six independently checked target positives in two comparison contexts. Both source lanes recover the same C00 comparison reference log. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/PROOFS.md) · [Synthesis](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md) · [Audit](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/AUDIT.md)
+The Director accepts the independently reviewed symbolic results and finite evidence custody at exact scope. [Separate acceptance](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D407_ACCEPTANCE.md). The exact square and first moments characterize strong perfect-matching maps and impose a sharp minimum nonzero displacement of six with explicit ownership exchange. All graceful contree maps lift to the full strong source family. Actual three-group releases have exact changed-owner conditions with scoped independent arm and path constructions. The completed finite comparison has 321 independently checked source occurrences and six independently checked target positives in two comparison contexts. Both source lanes recover the same C00 comparison reference log. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/PROOFS.md) · [Synthesis](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/SYNTHESIS.md) · [Audit](../evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/AUDIT.md)
 
 ```lcl-capability
 {
@@ -9789,7 +9789,7 @@ Independent symbolic review is complete and Director disposition is pending. The
     "D407"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Matching spectral rigidity and independent source release",
   "aliases": [
     "strong source characterization",
@@ -9817,7 +9817,8 @@ Independent symbolic review is complete and Director disposition is pending. The
   ],
   "disposition": [
     "research/FINDINGS.md::## D407 matching spectral rigidity and independent source release",
-    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/MATH_REVIEW.md"
+    "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/MATH_REVIEW.md",
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/D407_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D407_MATCHING_SPECTRAL_RIGIDITY/CLOSEOUT.md",
