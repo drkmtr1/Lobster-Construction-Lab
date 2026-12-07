@@ -1,0 +1,114 @@
+{
+  "native.json": {
+    "combined_cpu_ms": 8640.625,
+    "combined_io": {
+      "read_bytes": 122744438,
+      "write_bytes": 1068136
+    },
+    "device_charged_ns": 23850300,
+    "exit_code": 0,
+    "limits": {
+      "active_ram_floor": 8724152320,
+      "cpu_ms": 220000,
+      "device_bytes": 1048576,
+      "disk_floor": 25904021504,
+      "log_stop_bytes": 8388608,
+      "memory_bytes": 39476355072,
+      "processes": 35,
+      "read_stop_bytes": 1073741824,
+      "retained_stop_bytes": 34225520640,
+      "startup": {
+        "free_storage_bytes": 1475226583040,
+        "host": {
+          "available_physical_bytes": 48334725120,
+          "load_percent": 29,
+          "total_physical_bytes": 68340748288
+        }
+      },
+      "wall_ms": 120000,
+      "workers": 32,
+      "write_stop_bytes": 1073741824
+    },
+    "measured": {
+      "active_processes": 0,
+      "kernel_100ns": 35156250,
+      "peak_process_commit": 86523904,
+      "peak_tree_commit": 620150784,
+      "read_bytes": 122744438,
+      "total_processes": 34,
+      "user_100ns": 50156250,
+      "write_bytes": 1068126
+    },
+    "sampled": {
+      "available_ram_min": 47732363264,
+      "free_disk_min": 1475224547328,
+      "peak_active_processes": 34,
+      "retained_max": 278003
+    },
+    "stop": null,
+    "stopwatch_wall_seconds": 4.470368200010853,
+    "supervisor_cpu_seconds": 0.109375,
+    "supervisor_io": [
+      0,
+      10
+    ],
+    "uncertain_device_ticket": null,
+    "wall_ms": 4470
+  },
+  "campaign.json": {
+    "pause": false,
+    "sealed": [
+      "fixture-00",
+      "fixture-01",
+      "fixture-02",
+      "fixture-03",
+      "fixture-04",
+      "fixture-05",
+      "fixture-06",
+      "fixture-07",
+      "fixture-08",
+      "fixture-09",
+      "fixture-10",
+      "fixture-11",
+      "fixture-12",
+      "fixture-13",
+      "fixture-14",
+      "fixture-15",
+      "fixture-16",
+      "fixture-17",
+      "fixture-18",
+      "fixture-19",
+      "fixture-20",
+      "fixture-21",
+      "fixture-22",
+      "fixture-23",
+      "fixture-24",
+      "fixture-25",
+      "fixture-26",
+      "fixture-27",
+      "fixture-28",
+      "fixture-29",
+      "fixture-30",
+      "fixture-31"
+    ],
+    "unvisited": [],
+    "worker_processes": 32
+  },
+  "device.json": {
+    "bytes": 33278,
+    "identity": {
+      "compute_units": 20,
+      "driver": "3686.0 (PAL,LC)",
+      "global_reported_bytes": 115585384448,
+      "host_unified_memory": true,
+      "max_single_allocation_reported_bytes": 98247576780,
+      "name": "gfx1151",
+      "profiling_resolution_ns": 1,
+      "vendor": "Advanced Micro Devices, Inc.",
+      "version": "OpenCL 2.0 AMD-APP (3686.0)"
+    },
+    "limit": 1048576
+  },
+  "gpu_tickets": 41,
+  "gpu_kernel_ns": 319160
+}
