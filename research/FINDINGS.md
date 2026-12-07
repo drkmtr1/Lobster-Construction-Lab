@@ -9830,7 +9830,7 @@ The Director accepts the independently reviewed symbolic results and finite evid
 
 ## D408 joint spectral selection and defective ordinary reconstruction
 
-Independent symbolic review supports the nested mandatory matching palette, exact marked-owner bound, numerical band and exact joint physical allocation, and the scoped anchored exterior defective quotient construction. A complete restricted geometry may force positive old repetition excess under the final surviving connector palette. The finite comparison yielded four G and seven D positives in four historical contexts, with two D-positive complete restricted G nonfindings and nine capped jobs. All Discovery remains PROVISIONAL and symbolic claims await Director disposition. [Proofs](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md) · [Audit](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/AUDIT.md)
+The Director accepts the independently reviewed symbolic results and exact finite custody. [Separate acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md). The reviewed work supplies the nested mandatory matching palette, exact marked-owner bound, numerical band and exact joint physical allocation, and the scoped anchored exterior defective quotient construction. A complete restricted geometry may force positive old repetition excess under the final surviving connector palette. The finite comparison yielded four G and seven D positives in four historical contexts, with two D-positive complete restricted G nonfindings and nine capped jobs. All Discovery remains PROVISIONAL at this finite scope. [Proofs](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md) · [Audit](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/AUDIT.md)
 
 ```lcl-capability
 {
@@ -9840,7 +9840,7 @@ Independent symbolic review supports the nested mandatory matching palette, exac
     "D408"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Joint complementary spectral selection and defective exterior supply",
   "aliases": [
     "mandatory matched palette",
@@ -9868,7 +9868,8 @@ Independent symbolic review supports the nested mandatory matching palette, exac
   ],
   "disposition": [
     "research/FINDINGS.md::## D408 joint spectral selection and defective ordinary reconstruction",
-    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/MATH_REVIEW.md"
+    "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md",

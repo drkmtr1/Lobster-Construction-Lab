@@ -2503,3 +2503,7 @@ The Director accepts D407 at exact symbolic and finite custody scope. S04 RETAIN
 ## D408 terminal comparison and STOP
 
 The one admitted comparison and independent retained audit closed with one I allocation. All unused reserves are closed. Preserve nine valid incomplete scopes, exact constrained contrasts and provisional computation. A7 stays on original R₀ and A4 remains open. The reviewed synthesis awaits independent Director C01/S04. No successor selected. [Decision worksheet](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md)
+
+## D408 acceptance and D409 conditional authority
+
+The Director accepts D408 at exact symbolic and finite custody scope. S04 RETAIN A7, C02 KEEP. D409 alone is issued with symbolic Development followed by one separately gated matched comparison if applicable. [Separate acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md)

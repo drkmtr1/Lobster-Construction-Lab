@@ -2237,3 +2237,7 @@ D407 closes the symbolic full-strong characterization, leaving compatible marked
 ## D408 select physical geometry and its forced source inventory
 
 Independently select compatible marked ranks, actual deletion or suppression logs and connector palettes throughout fixed original D358 R₀, or supply an exact ordinary bypass. The anchored leaf-quotient theorem discharges an explicit exterior interface. The minimum forced-defect bound can constrain a chosen frame, with compatible source existence still unresolved on arbitrary structures. Jointly selected G ranks do not supply an independent selection theorem. [Remaining duty](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md#independent-supply-and-the-remaining-theorem)
+
+## D409 independently select compatible auxiliary compression
+
+D408 accepts scoped independent exterior supply and exact joint connector transport. A7 still requires compatible independent supply or an ordinary bypass across the original fixed residual. In D409 distinguish the actual auxiliary topology, graceful quotient premise and genuine defect compensation. [Selection worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md)

@@ -2240,3 +2240,7 @@ Retain the no-rescue scope for the six primary historical contexts, the four sou
 ## D408 scoped graceful-source and exterior obstructions
 
 At the public L01 successful defective frame, two old connector repetitions in excess of the distinct spectrum are forced by the residual inventory and its physically erased owners. The finite matched lane additionally reported complete restricted G nonfindings at two D-positive logs. Preserve all nine INCOMPLETE jobs. The exact exterior parity obstruction applies to all-exterior batches comprising only connector subdivisions when the inserted count is two or three modulo four, and the single exterior odd-order quotient excludes every graceful complementary source at that fixed transport. No unrestricted original failure follows. [Proofs](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md)
+
+## D408 Director disposition of scoped restrictions
+
+D408 accepted at exact symbolic and audited custody scope. Preserve both complete restricted G nonfindings, nine INCOMPLETE jobs, exterior parity restrictions and the L01 fixed-frame obstruction. All computational evidence stays PROVISIONAL. [Separate acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md)
