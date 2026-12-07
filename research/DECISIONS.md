@@ -2403,3 +2403,7 @@ The Director accepts V5 within tested independent engineering scope. D395 exact 
 ## D396 terminal V5 scientific boundary
 
 D396 used only initial I and closed all three unused reserves. Review exact symbolic Development and provisional matched Discovery independently at C01/S04. RETAIN prior A7 objective pending Director action, A4 OPEN and r11/v43 unchanged. [Decision](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/DECISION.md) · [Terminal](../evidence/validation/D396_GUARDED_RECEIPT_CYCLES/CLOSEOUT.md)
+
+## D396 Director acceptance and D397 sequential scope
+
+The Director accepts the exact D396 symbolic scope and retains A7 on original D358 R₀. D396 Discovery stays PROVISIONAL. D397 documentation precedes freeze and Discovery requires executed admission. [Disposition](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/D396_ACCEPTANCE.md)
