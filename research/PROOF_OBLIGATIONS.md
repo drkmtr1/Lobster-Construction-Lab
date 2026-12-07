@@ -2241,3 +2241,7 @@ Independently select compatible marked ranks, actual deletion or suppression log
 ## D409 independently select compatible auxiliary compression
 
 D408 accepts scoped independent exterior supply and exact joint connector transport. A7 still requires compatible independent supply or an ordinary bypass across the original fixed residual. In D409 distinguish the actual auxiliary topology, graceful quotient premise and genuine defect compensation. [Selection worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md)
+
+## D409 compatible independent auxiliary geometry
+
+The inverse-doubling graft theorem supplies renewable unequal actual auxiliary quotas on an explicit named backbone and phase interface. For arbitrary fixed R₀ the open duty is to choose an independent compatible physical matching, phase-slot allocation and connector crossings, or prove an exact ordinary bypass outside the strictly smaller auxiliary quotient architecture. Neither the fixed-slot P6 separation nor the bounded comparison supplies this universal choice. [Remaining duty](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md#remaining-duty-and-exit)

@@ -2244,3 +2244,7 @@ At the public L01 successful defective frame, two old connector repetitions in e
 ## D408 Director disposition of scoped restrictions
 
 D408 accepted at exact symbolic and audited custody scope. Preserve both complete restricted G nonfindings, nine INCOMPLETE jobs, exterior parity restrictions and the L01 fixed-frame obstruction. All computational evidence stays PROVISIONAL. [Separate acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md)
+
+## D409 exact architecture obstruction and finite negative scope
+
+Allowing arbitrary defective auxiliary ranks leaves both matching classes of the stated D343 infinite-family obstruction in force. The exterior-span argument handles the common-host class and the mixed-host interior-center argument forces the graceful extremes. Independently, h≤1 precludes a compatible defective quotient. The remaining finite D nonfinding is confined to its issued matching and exact registered phase-slot frames. All 15 capped jobs preserve their observed positives and unvisited scope. [Proofs](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/PROOFS.md) · [Exact outcomes](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/RESULTS.json)

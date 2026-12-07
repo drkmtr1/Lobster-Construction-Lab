@@ -1,0 +1,797 @@
+{
+  "available_at_start": {
+    "available": 42927214592,
+    "page_available": 95881535488,
+    "total": 68340748288
+  },
+  "available_logical": 32,
+  "combined": {
+    "cpu_100ns": 8502031250,
+    "read": 35897862,
+    "write": 8226104
+  },
+  "elapsed": 61.5977957000141,
+  "evidence_before_seal": 8225714,
+  "freeze": "431e9123de28258394ce9b176ad204c90904af549c46a3830cf510cc197faa4c",
+  "guards": {
+    "cpu": 58000,
+    "drain": 20,
+    "job_cpu": 2390,
+    "job_read": 234881024,
+    "job_wall": 3490,
+    "job_write": 32505856,
+    "read": 7969177600,
+    "wall": 7050,
+    "write": 1782579200
+  },
+  "individual": {
+    "memory": 1073741824,
+    "processes": 1,
+    "user_cpu_ms": 2450000
+  },
+  "measured": {
+    "active_processes": 0,
+    "kernel_100ns": 574375000,
+    "peak_process_commit": 14086144,
+    "peak_tree_commit": 385253376,
+    "read_bytes": 35897862,
+    "total_processes": 39,
+    "user_100ns": 7893593750,
+    "write_bytes": 8211785
+  },
+  "peak_commit": 401195008,
+  "peak_in_job": 32,
+  "peak_worker_leases": 32,
+  "purpose": "science",
+  "reason": null,
+  "remaining": [],
+  "roles": {
+    "00-D": {
+      "elapsed": 3.8469679000554606,
+      "evidence_before_seal": 52319,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 2968750,
+        "peak_process_commit": 13889536,
+        "peak_tree_commit": 13889536,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 31250000,
+        "write_bytes": 52319
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "00-G": {
+      "elapsed": 0.6882426000083797,
+      "evidence_before_seal": 28017,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 781250,
+        "peak_process_commit": 13475840,
+        "peak_tree_commit": 13475840,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 5625000,
+        "write_bytes": 28017
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "01-D": {
+      "elapsed": 3.721575000032317,
+      "evidence_before_seal": 62397,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 2343750,
+        "peak_process_commit": 13697024,
+        "peak_tree_commit": 13697024,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 30937500,
+        "write_bytes": 62397
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "01-G": {
+      "elapsed": 50.429050800041296,
+      "evidence_before_seal": 505763,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 29375000,
+        "peak_process_commit": 13111296,
+        "peak_tree_commit": 13111296,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 441093750,
+        "write_bytes": 505763
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "02-D": {
+      "elapsed": 46.63375719997566,
+      "evidence_before_seal": 161929,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 28125000,
+        "peak_process_commit": 13766656,
+        "peak_tree_commit": 13766656,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 395000000,
+        "write_bytes": 161929
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "02-G": {
+      "elapsed": 45.053210799989756,
+      "evidence_before_seal": 150344,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 30625000,
+        "peak_process_commit": 13590528,
+        "peak_tree_commit": 13590528,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 384375000,
+        "write_bytes": 150344
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "03-D": {
+      "elapsed": 61.21886710001854,
+      "evidence_before_seal": 183109,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 40468750,
+        "peak_process_commit": 13545472,
+        "peak_tree_commit": 13545472,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 517500000,
+        "write_bytes": 183109
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "03-G": {
+      "elapsed": 61.543508299975656,
+      "evidence_before_seal": 127918,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 32812500,
+        "peak_process_commit": 12972032,
+        "peak_tree_commit": 12972032,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 544062500,
+        "write_bytes": 127918
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "04-D": {
+      "elapsed": 46.72633360000327,
+      "evidence_before_seal": 161929,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 26875000,
+        "peak_process_commit": 14086144,
+        "peak_tree_commit": 14086144,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 395625000,
+        "write_bytes": 161929
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "04-G": {
+      "elapsed": 45.05067540000891,
+      "evidence_before_seal": 150345,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 29843750,
+        "peak_process_commit": 13709312,
+        "peak_tree_commit": 13709312,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 386875000,
+        "write_bytes": 150345
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "05-D": {
+      "elapsed": 61.30707939999411,
+      "evidence_before_seal": 183110,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 36875000,
+        "peak_process_commit": 13021184,
+        "peak_tree_commit": 13021184,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 527187500,
+        "write_bytes": 183110
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "05-G": {
+      "elapsed": 61.31695210002363,
+      "evidence_before_seal": 127919,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 37500000,
+        "peak_process_commit": 13213696,
+        "peak_tree_commit": 13213696,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 534375000,
+        "write_bytes": 127919
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "06-D": {
+      "elapsed": 8.62706289999187,
+      "evidence_before_seal": 76561,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 5468750,
+        "peak_process_commit": 13344768,
+        "peak_tree_commit": 13344768,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 70625000,
+        "write_bytes": 76561
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "06-G": {
+      "elapsed": 0.7366971999872476,
+      "evidence_before_seal": 24327,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 468750,
+        "peak_process_commit": 13561856,
+        "peak_tree_commit": 13561856,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 4843750,
+        "write_bytes": 24327
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "07-D": {
+      "elapsed": 46.215099500026554,
+      "evidence_before_seal": 319742,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 25937500,
+        "peak_process_commit": 13324288,
+        "peak_tree_commit": 13324288,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 386406250,
+        "write_bytes": 319742
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "07-G": {
+      "elapsed": 47.81310020003002,
+      "evidence_before_seal": 334962,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 29531250,
+        "peak_process_commit": 13070336,
+        "peak_tree_commit": 13070336,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 413125000,
+        "write_bytes": 334962
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "08-D": {
+      "elapsed": 1.4005146999843419,
+      "evidence_before_seal": 36072,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 1093750,
+        "peak_process_commit": 13611008,
+        "peak_tree_commit": 13611008,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 8750000,
+        "write_bytes": 36072
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "08-G": {
+      "elapsed": 4.2625671999994665,
+      "evidence_before_seal": 57258,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 2968750,
+        "peak_process_commit": 13115392,
+        "peak_tree_commit": 13115392,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 35000000,
+        "write_bytes": 57258
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "09-D": {
+      "elapsed": 25.588875900022686,
+      "evidence_before_seal": 178270,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 15937500,
+        "peak_process_commit": 13824000,
+        "peak_tree_commit": 13824000,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 213750000,
+        "write_bytes": 178270
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "09-G": {
+      "elapsed": 51.88189150003018,
+      "evidence_before_seal": 326705,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 32187500,
+        "peak_process_commit": 13549568,
+        "peak_tree_commit": 13549568,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 450468750,
+        "write_bytes": 326705
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "10-D": {
+      "elapsed": 0.5150418000412174,
+      "evidence_before_seal": 25844,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 312500,
+        "peak_process_commit": 13590528,
+        "peak_tree_commit": 13590528,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 1562500,
+        "write_bytes": 25844
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "10-G": {
+      "elapsed": 2.893042300012894,
+      "evidence_before_seal": 38771,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 2187500,
+        "peak_process_commit": 13201408,
+        "peak_tree_commit": 13201408,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 23593750,
+        "write_bytes": 38771
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "11-D": {
+      "elapsed": 37.99916100001428,
+      "evidence_before_seal": 277532,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 20781250,
+        "peak_process_commit": 13795328,
+        "peak_tree_commit": 13795328,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 318281250,
+        "write_bytes": 277532
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "11-G": {
+      "elapsed": 49.76213779998943,
+      "evidence_before_seal": 343846,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 28125000,
+        "peak_process_commit": 13045760,
+        "peak_tree_commit": 13045760,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 432812500,
+        "write_bytes": 343846
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "12-D": {
+      "elapsed": 2.034096600022167,
+      "evidence_before_seal": 45845,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 1562500,
+        "peak_process_commit": 13594624,
+        "peak_tree_commit": 13594624,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 13281250,
+        "write_bytes": 45845
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "12-G": {
+      "elapsed": 3.2333526000147685,
+      "evidence_before_seal": 75494,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 3281250,
+        "peak_process_commit": 13000704,
+        "peak_tree_commit": 13000704,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 23125000,
+        "write_bytes": 75494
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "13-D": {
+      "elapsed": 2.7251697999890894,
+      "evidence_before_seal": 89227,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 1875000,
+        "peak_process_commit": 13602816,
+        "peak_tree_commit": 13602816,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 18750000,
+        "write_bytes": 89227
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "13-G": {
+      "elapsed": 5.564381499949377,
+      "evidence_before_seal": 207569,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 4218750,
+        "peak_process_commit": 13750272,
+        "peak_tree_commit": 13750272,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 44531250,
+        "write_bytes": 207569
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "14-G": {
+      "elapsed": 0.547833000018727,
+      "evidence_before_seal": 13772,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 312500,
+        "peak_process_commit": 13234176,
+        "peak_tree_commit": 13234176,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 1093750,
+        "write_bytes": 13772
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "15-D": {
+      "elapsed": 0.8348177000298165,
+      "evidence_before_seal": 19559,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 781250,
+        "peak_process_commit": 13213696,
+        "peak_tree_commit": 13213696,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 4843750,
+        "write_bytes": 19559
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "15-G": {
+      "elapsed": 0.5270452999975532,
+      "evidence_before_seal": 20069,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 781250,
+        "peak_process_commit": 13615104,
+        "peak_tree_commit": 13615104,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 937500,
+        "write_bytes": 20069
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "16-D": {
+      "elapsed": 1.4474853000137955,
+      "evidence_before_seal": 42037,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 1250000,
+        "peak_process_commit": 12967936,
+        "peak_tree_commit": 12967936,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 10312500,
+        "write_bytes": 42037
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "16-G": {
+      "elapsed": 5.284497999993619,
+      "evidence_before_seal": 116260,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 3125000,
+        "peak_process_commit": 13529088,
+        "peak_tree_commit": 13529088,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 42031250,
+        "write_bytes": 116260
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "17-D": {
+      "elapsed": 5.599722400016617,
+      "evidence_before_seal": 173914,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 4375000,
+        "peak_process_commit": 13029376,
+        "peak_tree_commit": 13029376,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 46250000,
+        "write_bytes": 173914
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "17-G": {
+      "elapsed": 55.40503099997295,
+      "evidence_before_seal": 2167639,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 37812500,
+        "peak_process_commit": 13561856,
+        "peak_tree_commit": 13561856,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 470156250,
+        "write_bytes": 2167639
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "18-D": {
+      "elapsed": 2.9962754999869503,
+      "evidence_before_seal": 57893,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 1718750,
+        "peak_process_commit": 13668352,
+        "peak_tree_commit": 13668352,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 25312500,
+        "write_bytes": 57893
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "18-G": {
+      "elapsed": 3.175904499948956,
+      "evidence_before_seal": 66997,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 2343750,
+        "peak_process_commit": 13828096,
+        "peak_tree_commit": 13828096,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 26406250,
+        "write_bytes": 66997
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "19-D": {
+      "elapsed": 18.092454099969473,
+      "evidence_before_seal": 253393,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 14062500,
+        "peak_process_commit": 13860864,
+        "peak_tree_commit": 13860864,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 150312500,
+        "write_bytes": 253393
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    },
+    "19-G": {
+      "elapsed": 54.475950699998066,
+      "evidence_before_seal": 927128,
+      "exit_code": 0,
+      "killed": false,
+      "measured": {
+        "active_processes": 0,
+        "kernel_100ns": 33281250,
+        "peak_process_commit": 13606912,
+        "peak_tree_commit": 13606912,
+        "read_bytes": 920458,
+        "total_processes": 1,
+        "user_100ns": 463125000,
+        "write_bytes": 927128
+      },
+      "reason": null,
+      "supervisor_initial_commit": 14049280,
+      "within_job": true
+    }
+  },
+  "shared": {
+    "memory": 30064771072,
+    "processes": 33,
+    "user_cpu_ms": 59000000
+  },
+  "within_allocation": true
+}

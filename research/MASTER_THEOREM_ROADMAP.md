@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D408. [Closeout](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md)
+- **Latest completed:** D409. [Closeout](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md)
 - **Latest Director acceptance:** D408 at `7e6297c6250ece5c5ae6d958486695ae4da30c1b`. [Acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D409 independently reviewed defective auxiliary compression, the persistent star obstruction and independently constructible rooted quota grafts. One bounded comparison produced 49 independently checked positives across eight originals, with 15 jobs INCOMPLETE. All Discovery remains PROVISIONAL. [D409 synthesis](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md) · [D409 closeout](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md)
 
 The Director accepts D408 at its exact symbolic and audited custody scope. [Separate acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md). D408 independently reviewed the mandatory complementary palette, exact joint connector transport and an anchored defective-source exterior construction. Four G and seven D positives span four previously blocked contexts, with two D-positive complete restricted G contrasts and nine capped jobs. Discovery remains PROVISIONAL. [D408 synthesis](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/SYNTHESIS.md) · [D408 closeout](../evidence/validation/D408_JOINT_SPECTRAL_SELECTION/CLOSEOUT.md)
 

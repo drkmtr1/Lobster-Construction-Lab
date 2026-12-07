@@ -9878,3 +9878,53 @@ The Director accepts the independently reviewed symbolic results and exact finit
   "supersedes": []
 }
 ```
+
+## D409 defect-tolerant matched compression and independent grafts
+
+Independent review supports the exact arbitrary-quotient compression palette, two-hole defect restrictions, the fixed-slot P6 separation, the two matching classes of the D343 obstruction and the rooted inverse-doubling quota cycles. The finite G/D comparison produced 22 G and 27 D checked certificates across eight named originals with 15 INCOMPLETE jobs, one completed restricted D nonfinding and one mathematically inapplicable D slot. All Discovery stays PROVISIONAL and the symbolic results await Director disposition. [Proofs](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/PROOFS.md) · [Synthesis](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md) · [Audit](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/AUDIT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D409-DEFECT-TOLERANT-AUXILIARY-QUOTIENT",
+  "investigations": [
+    "D409"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Defect-tolerant named auxiliary quotient compression and independent grafts",
+  "aliases": [
+    "auxiliary compression palette",
+    "inverse doubling quota cycles",
+    "defective auxiliary quotient",
+    "two-deletion crossing windows"
+  ],
+  "mechanism": "Nested genuine intervals pay the compressed odd complement independently. Actual compressed connectors must exactly fill the remaining even-rank bins.",
+  "input": "Actual named lobster, a nonleaf-saturating matching, temporary mates at unmatched leaves and an actual quotient rank map. The graft supplier starts from an independent successful seed with a genuine zero witness port.",
+  "topology": "Genuine matching groups, actual same-phase connectors, physical unmatched-leaf hosts and rooted two-host grafts.",
+  "domain": "Exact fixed-matching compression criterion with arbitrary quotient ranks; scoped infinite star obstruction and renewable independently supplied grafts.",
+  "ports": "Physical retained zero port, both host phases and actual temporary-owner intervals.",
+  "resources": "Actual quotient ranks, phase slots, temporary endpoint labels, deleted radial weights and required compressed connector bins.",
+  "output": "Exact named original when both inventories close; independent selectable unequal auxiliary quotas in the proved graft family.",
+  "exclusion": "Universal compatible selection and ordinary coverage expansion remain unresolved. The finite comparison is provisional.",
+  "dependencies": [
+    "K-D408-JOINT-SPECTRAL-SELECTION",
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY",
+    "K-D404-MATCHING-DEFICIENCY-DESCENT"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/PROOFS.md",
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D409 defect-tolerant matched compression and independent grafts",
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/MATH_REVIEW.md"
+  ],
+  "navigation": [
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md",
+    "evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md"
+  ],
+  "supersedes": []
+}
+```

@@ -2507,3 +2507,7 @@ The one admitted comparison and independent retained audit closed with one I all
 ## D408 acceptance and D409 conditional authority
 
 The Director accepts D408 at exact symbolic and finite custody scope. S04 RETAIN A7, C02 KEEP. D409 alone is issued with symbolic Development followed by one separately gated matched comparison if applicable. [Separate acceptance](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/D408_ACCEPTANCE.md) · [Single worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md)
+
+## D409 terminal comparison and STOP
+
+One admitted matched G/D comparison, exact retained audit and independently reviewed synthesis are complete. I and all three unused reserves closed. Keep A7 open on original fixed R₀, A4 open and MT-15 separate. All Discovery remains PROVISIONAL and the symbolic work awaits Director C01/S04. [Closure worksheet](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/DECISION.md) · [Closeout](../evidence/validation/D409_DEFECT_TOLERANT_AUXILIARY_QUOTIENT/CLOSEOUT.md)
