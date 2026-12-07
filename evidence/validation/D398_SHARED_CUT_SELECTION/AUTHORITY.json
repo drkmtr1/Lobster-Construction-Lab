@@ -1,0 +1,92 @@
+{
+  "allocations": {
+    "each_cpu_s": 3600,
+    "each_final": 864,
+    "each_lifts": 1800000,
+    "each_logical": 138000000000,
+    "each_occurrences": 6,
+    "each_raw_bytes": 805306368,
+    "each_sources": 3600000,
+    "each_wall_s": 5400,
+    "names": [
+      "I",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "reserves": "Only separate qualifying invalidation release after affected recovery",
+    "task_cpu_s": 14400,
+    "task_final": 3456,
+    "task_lifts": 7200000,
+    "task_logical": 552000000000,
+    "task_occurrences": 24,
+    "task_raw_bytes": 3221225472,
+    "task_sources": 14400000,
+    "task_wall_s": 21600
+  },
+  "alternates": [
+    "A4 OPEN",
+    "MT-15 separate"
+  ],
+  "caps_per_occurrence": {
+    "beams": 2,
+    "combined_commit_bytes": 1342177280,
+    "cpu_s": 600,
+    "directions": 2,
+    "final": 144,
+    "frame_bytes": 131072,
+    "gpu": 0,
+    "job_commit_bytes": 1073741824,
+    "job_processes": 3,
+    "lift": 300000,
+    "local_options": 48,
+    "logical": 23000000000,
+    "logs": 8,
+    "logs_bytes": 2097152,
+    "max_outstanding": 32,
+    "order": 45,
+    "raw_bytes": 134217728,
+    "read_bytes": 536870912,
+    "sections": 45,
+    "sources": 600000,
+    "wall_s": 900,
+    "width": 4,
+    "workers": 1,
+    "write_bytes": 1073741824
+  },
+  "constraints": [
+    "No D397 replay",
+    "No production DB",
+    "CPU-only V5 runtime",
+    "No further campaign"
+  ],
+  "costs": {
+    "final": 65536,
+    "lift": 8192,
+    "source": 32768,
+    "startup": 1000000
+  },
+  "d397_acceptance": "8fc63581744ba2cc89c94900d77461736ce2c24e",
+  "d397_checkpoint": "22022926d623bd6fa20d7a5fbdc51a9d981310a3",
+  "evidence_status": "PROVISIONAL",
+  "exit": "STOP for independent Director C01/S04",
+  "guard": {
+    "closeout_floor_bytes": 134217728,
+    "cpu_s": 540,
+    "storage_floor_bytes": 25769803776,
+    "wall_s": 840
+  },
+  "investigation": "D398",
+  "objective": "A7 through MT-07 and necessary MT-03/04 on fixed D358 R0",
+  "owner_forwarded": "D398 only, symbolic Development and one conditional comparison",
+  "revisions": {
+    "AGENTS": 9,
+    "active_director": 44,
+    "baseline": 11,
+    "context": 8,
+    "execution": 9,
+    "repository_advisory_mirror": 43,
+    "selection": 11
+  },
+  "uncertainty": "Whether independently selected numerical block orders reduce disjoint section demand and gain named rank-gap restorations"
+}

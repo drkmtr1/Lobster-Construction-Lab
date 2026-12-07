@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d398_worker.py", line 319, in <module>
+    main()
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d398_worker.py", line 312, in main
+    catalog = json.loads(read_bound(args["catalog"],args["catalog_sha"],MIB))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d398_worker.py", line 25, in read_bound
+    raise ValueError("Frozen input or source identity drift")
+ValueError: Frozen input or source identity drift
