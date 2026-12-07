@@ -8,6 +8,8 @@ Use V5 when the authorized mathematical question fits its exact engine scope. Fo
 
 ## Prepare and bind a campaign
 
+Apply the [canonical H02/D.3 compute duty](LCL_DIRECTOR_POLICY_BASELINE.md#d3--qualified-task-specific-execution-environments). Compare measured worker scaling, whole-pipeline overhead and useful Radeon workloads under actual shared-memory and native limits. Record the chosen path, alternates, exact independent CPU checks and technically justified exceptions in the existing admission and closeout. A smaller configurable worker count can remain appropriate if the exact workload or qualification shows why. A stage that cannot use GPU productively uses an explicit qualified path inside its authority.
+
 Run the following with LCL's existing Python from the repository root. Commands which use a research packet require the current E02 intake and the actual issued packet. Draft preparation produces no database or campaign.
 
 ```powershell
@@ -24,7 +26,7 @@ Add `--named path/to/originals.json` for a separately retained array of actual g
 
 ## Register, execute and checkpoint
 
-The following forms are available for a future separately issued and admitted CPU campaign. The engineering handoff releases zero science.
+The following forms describe the historical one-worker CPU adapter. Their exact qualification remains available where applicable. A wider path needs separately reviewed admission and real executed qualifications.
 
 ```powershell
 python tools/lcl_v5.py register runs/v5-plan --packet path/to/packet.json --release path/to/release.json
@@ -35,7 +37,7 @@ python tools/lcl_v5.py pause runs/v5-plan
 python tools/lcl_v5.py resume runs/v5-plan --packet path/to/packet.json --release path/to/release.json
 ```
 
-The release has schema 1, explicit `disposition=RELEASED`, `plan_sha256`, `packet_sha256`, exact `checkpoint` and `state_blob`, a LCL `campaign_mode`, a finite `max_launches` and `recovery=orderly-checkpoints-only`. Its `bindings` object identifies independently preserved repository files by `path` and `sha256` for `authority`, `admission`, `mathematics`, `readiness` and `io_headroom`. The resource `limits` bind `memory_bytes`, `processes`, `cpu_ms`, `wall_ms`, `read_stop_bytes`, `write_stop_bytes`, `log_stop_bytes`, `read_bytes`, `write_bytes`, `storage_bytes`, `retained_bytes`, `read_headroom_bytes` and `write_headroom_bytes`. The initial path uses one mathematical worker, four allowed native processes, CPU only, ≤1 GiB Job commit and a ≥24 GiB disk floor. Those are qualified-envelope conditions and the packet can require smaller limits. The gate consumes explicit authorized evidence and compares current inputs. It cannot decide whether the signed-off mathematics, I/O headroom proof or authority is substantively adequate.
+The release has schema 1, explicit `disposition=RELEASED`, `plan_sha256`, `packet_sha256`, exact `checkpoint` and `state_blob`, a LCL `campaign_mode`, a finite `max_launches` and `recovery=orderly-checkpoints-only`. Its `bindings` object identifies independently preserved repository files by `path` and `sha256` for `authority`, `admission`, `mathematics`, `readiness` and `io_headroom`. The resource `limits` bind `memory_bytes`, `processes`, `cpu_ms`, `wall_ms`, `read_stop_bytes`, `write_stop_bytes`, `log_stop_bytes`, `read_bytes`, `write_bytes`, `storage_bytes`, `retained_bytes`, `read_headroom_bytes` and `write_headroom_bytes`. The historical adapter path uses one mathematical worker, four allowed native processes, CPU only, ≤1 GiB Job commit and a ≥24 GiB disk floor. Those are qualified-envelope conditions and the packet can require smaller limits. The gate consumes explicit authorized evidence and compares current inputs. It cannot decide whether the signed-off mathematics, I/O headroom proof or authority is substantively adequate.
 
 The Windows Job bounds process and tree commit, active process count and user CPU. A measured supervisor bounds active wall and observes combined Job CPU and native I/O. Each native drain and final measurement remains in the shared allowance. I/O thresholds are sampled guards and need packet-specific headroom for in-flight work and finalization. Device and kernel resources outside the process tree are separate. Registered storage accounting and adapter evidence budgets have different scopes. Packet review must establish applicability and additional caps as needed before release.
 
