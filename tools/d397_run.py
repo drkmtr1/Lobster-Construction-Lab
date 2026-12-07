@@ -34,10 +34,13 @@ def exclusive(path, obj):
         stream.write(wire(obj))
 
 
-def frozen_files():
+def frozen_files(mode="D397 initial"):
     paths = {name: CAPSULE/name for name in BINDINGS}
     paths.update({name: ROOT/"tools"/name for name in
                   ("d397_run.py", "d397_worker.py", "d397_controls.py", "v5_native.py")})
+    if mode != "D397 initial":
+        paths.update({n: CAPSULE/n for n in ("RECOVERY_ADMISSION.md", "RECOVERY_READINESS.md",
+                                             "RECOVERY_CONTROLS.json", "recovery/I_RELEASE.json")})
     paths.update({"engine_graph.py": APP/"engine_graph.py", "python.exe": PYTHON,
                   "python312.dll": PYTHON.parent/"python312.dll",
                   "python312.zip": PYTHON.parent/"python312.zip",
@@ -48,12 +51,13 @@ def frozen_files():
 
 
 def checked_release(release, live):
-    if release.get("mode") != "D397 initial" or release.get("checkpoint") != live:
+    mode = release.get("mode")
+    if mode not in ("D397 initial", "D397 R1", "D397 I continuation") or release.get("checkpoint") != live:
         raise ValueError("Wrong mode or stale authority")
     local = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     if local != live or release.get("state_sha256") != file_sha(ROOT/"STATE.md"):
         raise ValueError("Checkout or live STATE differs")
-    files = frozen_files()
+    files = frozen_files(mode)
     if release.get("files") != files:
         raise ValueError("Frozen source, runtime, roster, or gate drift")
     return files
@@ -80,6 +84,7 @@ class Controller:
 
 def contained(job, out, engine_sha, *, limits=None, fixture_stop=None):
     limits = LIMITS if limits is None else limits
+    out = out.resolve()
     out.mkdir()
     start = time.monotonic()
     controller = Controller()
@@ -140,6 +145,28 @@ def contained(job, out, engine_sha, *, limits=None, fixture_stop=None):
     return result
 
 
+def recovery_scope(release, jobs):
+    prior = CAPSULE/"recovery"/"I-INVALIDATED"
+    paths = ("allocation.json", "launch.json", "00008-single/native.json",
+             "00008-single/stderr.txt")
+    identities = {name: file_sha(prior/name) for name in paths}
+    if release.get("failed_initial_files") != identities:
+        raise ValueError("Recovery is not bound to the sealed initial launch")
+    initial = json.loads((prior/"allocation.json").read_bytes())
+    attempted = initial["jobs"]
+    names = [job["job"] for job in jobs]
+    if len(attempted) != 1 or attempted[0]["job"] != names[0] or initial["unvisited"] != names[1:]:
+        raise ValueError("Recovery scopes differ from the failed and unvisited originals")
+    if names[0] != "00008-single" or attempted[0]["native"]["retained_raw_bytes"] != 0:
+        raise ValueError("Unexpected earlier candidate exposure")
+    if b"FileNotFoundError" not in (prior/"00008-single"/"stderr.txt").read_bytes():
+        raise ValueError("Expected pre-candidate path failure is missing")
+    if release["mode"] == "D397 R1" and release.get("allocation") == "R1":
+        return jobs[:1], "d397-R1"
+    if release["mode"] == "D397 I continuation" and release.get("allocation") == "I":
+        return jobs[1:], "d397-I-continuation"
+    raise ValueError("Unknown recovery allocation")
+
 def main():
     release_file, output = map(Path, sys.argv[1:])
     release = json.loads(release_file.read_bytes())
@@ -159,11 +186,16 @@ def main():
     expected = [{"reverse": r, "branch_order": b} for b in (0,-1) for r in (False,True)]
     if freeze["start_slots"] != expected:
         raise ValueError("D397 directed start ordering differs")
-    if output.resolve() != (ROOT/"runs"/"d397-I").resolve():
+    directory = "d397-I"
+    if release["mode"] != "D397 initial":
+        jobs, directory = recovery_scope(release, jobs)
+    if output.resolve() != (ROOT/"runs"/directory).resolve():
         raise ValueError("Use the exclusive issued initial allocation directory")
     output.mkdir()
     exclusive(output/"launch.json", {"checkpoint": remote[0], "release_sha256": file_sha(release_file),
-                                     "max_operations": max_ops, "job_order": [job["job"] for job in jobs]})
+                                     "max_operations": sum(JOB_OPS + SEED_OPS*job["independent_start_slots"] +
+                                      PROPOSAL_OPS*job["cut_assignment_slots"] for job in jobs),
+                                     "job_order": [job["job"] for job in jobs], "mode": release["mode"]})
     completed = []
     for job in jobs:
         result = contained(job, output/job["job"], files["engine_graph.py"])

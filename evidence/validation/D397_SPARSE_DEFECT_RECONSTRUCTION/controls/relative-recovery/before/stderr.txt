@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d397_worker.py", line 213, in <module>
+    main()
+  File "C:\Users\Will\Projects\Lobster_Construction_Lab\tools\d397_worker.py", line 204, in main
+    body = job_file.read_bytes()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "pathlib.py", line 1019, in read_bytes
+  File "pathlib.py", line 1013, in open
+FileNotFoundError: [Errno 2] No such file or directory: 'runs\\d397-relative-review-406a44e507c1\\before\\job.json'

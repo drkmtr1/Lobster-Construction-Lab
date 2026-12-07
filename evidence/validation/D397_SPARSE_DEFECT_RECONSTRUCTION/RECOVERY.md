@@ -7,3 +7,7 @@ Independent readiness also found an existing V5 bytecode cache could make a sour
 The final affected fixtures cover actual contained success, interruption, raw/charge consistency and checked denial on stale or drifted bindings. The wall guard was tightened by five seconds for native stop and accounting headroom. [Readiness](READINESS.md) Â· [Executed controls](CONTROLS.json) Â· [Preserved intermediate source and failure](recovery/)
 
 These were pre-release preparation corrections on unrelated fixtures. No scientific rerun was allocated for them. Reserve dispositions belong to the terminal account.
+
+## First native release
+
+The first released original failed before the worker loaded its roster because the CLI passed a relative output subtree while starting the child inside that subtree. The affected precision is one consumed original occurrence, zero proposals, zero seeds, and eight unvisited originals. The independently requalified correction and separate allowance bookings are recorded in [recovery admission](RECOVERY_ADMISSION.md).

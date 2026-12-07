@@ -458,24 +458,86 @@ def audit_job(job, slots, directory, native):
     }
 
 
-def main():
-    raw_dir, output, release_path = map(Path, sys.argv[1:])
-    frozen, frozen_sha = read_document(CAPSULE / "FROZEN.json", 512 << 10)
-    need(frozen_sha == FROZEN_SHA, "Independent original freeze drift")
+def audit_attempt(raw_dir, release_path, frozen, checker_sha, expected_jobs):
     release, release_sha = read_document(release_path, 512 << 10)
-    need(release["files"]["FROZEN.json"] == frozen_sha, "Release differs from retained original freeze")
-    checker_sha = sha256((ROOT / "lcl" / "verify.py").read_bytes()).hexdigest()
+    need(release["files"]["FROZEN.json"] == FROZEN_SHA, "Release differs from retained original freeze")
     need(release["files"]["lcl.verify"] == checker_sha, "Original checker differs from release")
     launch, launch_sha = read_document(raw_dir / "launch.json", 64 << 10)
     allocation, allocation_sha = read_document(raw_dir / "allocation.json", 512 << 10)
     need(launch["checkpoint"] == release["checkpoint"] and launch["release_sha256"] == release_sha,
          "Launch differs from retained release")
-    jobs = [job["job"] for job in frozen["jobs"]]
-    need(jobs == launch["job_order"], "Launch does not have the frozen job order")
+    need(expected_jobs == launch["job_order"], "Launch differs from exact authorized job slice")
+    jobs = {job["job"]: job for job in frozen["jobs"]}
     visited = allocation["jobs"]
-    need(jobs == [r["job"] for r in visited] + allocation["unvisited"], "Native job order, prefix or suffix differs")
-    reports = [audit_job(job, frozen["start_slots"], raw_dir / job["job"], item["native"])
-               for job, item in zip(frozen["jobs"], visited)]
+    need(expected_jobs == [r["job"] for r in visited] + allocation["unvisited"], "Native job order, prefix or suffix differs")
+    reports = [audit_job(jobs[item["job"]], frozen["start_slots"], raw_dir / item["job"], item["native"])
+               for item in visited]
+    identity = {"checkpoint": launch["checkpoint"], "release_sha256": release_sha, "launch_sha256": launch_sha,
+                "allocation_sha256": allocation_sha, "launched_order": [r["job"] for r in visited],
+                "unvisited_at_release_stop": allocation["unvisited"]}
+    return reports, identity, visited
+
+
+def native_totals(entries):
+    return {
+        "launched_original_occurrences": len(entries),
+        "cpu_100ns": sum(row["native"]["combined_cpu_100ns"] for row in entries),
+        "wall_ms": sum(row["native"]["combined_wall_ms"] for row in entries),
+        "read_bytes": sum(row["native"]["combined_read"] for row in entries),
+        "write_bytes": sum(row["native"]["combined_write"] for row in entries),
+        "retained_raw_bytes": sum(row["native"]["retained_raw_bytes"] for row in entries),
+        "log_bytes": sum(row["native"]["log_bytes"] for row in entries),
+        "peak_tree_commit_bytes": max((row["native"]["measured"]["peak_tree_commit"] for row in entries), default=0),
+    }
+
+
+def check_allocation(totals):
+    need(totals["launched_original_occurrences"] <= 9 and totals["cpu_100ns"] <= 2160 * 10_000_000
+         and totals["wall_ms"] <= 2880 * 1000 and totals["read_bytes"] <= 5 << 30
+         and totals["write_bytes"] <= 10 << 30 and totals["retained_raw_bytes"] <= 576 << 20
+         and totals["peak_tree_commit_bytes"] <= 1 << 30 and totals["charged_operations"] <= 1_200_000_000,
+         "An allocation's retained charges exceed D397 authority")
+
+
+def main():
+    args = list(map(Path, sys.argv[1:]))
+    need(len(args) in (3, 7), "Usage: initial-raw audit-output initial-release [continued-I-raw continued-I-release R1-raw R1-release]")
+    raw_dir, output, release_path = args[:3]
+    frozen, frozen_sha = read_document(CAPSULE / "FROZEN.json", 512 << 10)
+    need(frozen_sha == FROZEN_SHA, "Independent original freeze drift")
+    checker_sha = sha256((ROOT / "lcl" / "verify.py").read_bytes()).hexdigest()
+    order = [job["job"] for job in frozen["jobs"]]
+    first, identities, occurrences = audit_attempt(raw_dir, release_path, frozen, checker_sha, order)
+    attempts = {"I": identities}
+    invalidated = []
+    if len(args) == 7:
+        i_dir, i_release, r1_dir, r1_release = args[3:]
+        need(len(first) == 1 and first[0]["job"] == order[0] and first[0]["raw_bytes"] == 0
+             and first[0]["charged_starts"] == 0 and first[0]["charged_cut_assignments"] == 0,
+             "Original invalidated scope does not match the startup-only failure")
+        failed = first[0]
+        stderr = (raw_dir / failed["job"] / "stderr.txt").read_bytes()
+        need(b"FileNotFoundError" in stderr and b"job.json" in stderr
+             and occurrences[0]["native"]["exit_code"] != 0,
+             "The original invalidated attempt lacks the released startup-failure receipt")
+        failed.update(status="INVALIDATED_BEFORE_START", startup_stderr_sha256=sha256(stderr).hexdigest(),
+                      conservative_unrecorded_job_charge=PER_JOB)
+        invalidated.append(failed)
+        remaining, i_identity, i_occurrences = audit_attempt(i_dir, i_release, frozen, checker_sha, order[1:])
+        replacement, r1_identity, r1_occurrences = audit_attempt(r1_dir, r1_release, frozen, checker_sha, order[:1])
+        reports = replacement + remaining
+        attempts.update({"I_continuation": i_identity, "R1": r1_identity})
+        by_allocation = {
+            "I": {**native_totals(occurrences + i_occurrences),
+                  "charged_operations": PER_JOB + sum(r["charged_operations"] for r in remaining)},
+            "R1": {**native_totals(r1_occurrences), "charged_operations": sum(r["charged_operations"] for r in replacement)},
+        }
+    else:
+        reports = first
+        by_allocation = {"I": {**native_totals(occurrences),
+                               "charged_operations": sum(r["charged_operations"] for r in reports)}}
+    for measured in by_allocation.values():
+        check_allocation(measured)
     totals = {
         key: sum(row[key] for row in reports)
         for key in (
@@ -484,7 +546,9 @@ def main():
             "distinct_positive_source_cut_assignments", "adverse_samples",
         )
     }
-    omitted = frozen["jobs"][len(reports):]
+    entered = {report["job"] for report in reports}
+    need(len(entered) == len(reports), "Selected final attempts duplicate a frozen original")
+    omitted = [job for job in frozen["jobs"] if job["job"] not in entered]
     totals["unvisited_cut_assignments"] += sum(job["cut_assignment_slots"] for job in omitted)
     totals["unvisited_starts"] += sum(job["independent_start_slots"] for job in omitted)
     need(frozen["counts"]["cut_assignment_slots"] == totals["charged_cut_assignments"] + totals["unvisited_cut_assignments"],
@@ -495,11 +559,12 @@ def main():
     totals["reported_unresolved_start_seeds"] = totals["charged_starts"] - totals["committed_start_seeds"]
     verdict = {
         "status": "PASS_RETAINED_SCOPE", "frozen_sha256": frozen_sha, "original_checker_sha256": checker_sha,
-        "release_sha256": release_sha, "launch_sha256": launch_sha, "allocation_sha256": allocation_sha,
+        "attempt_identities": attempts, "native_consumption_by_allocation": by_allocation,
+        "invalidated_occurrences_excluded_from_mathematical_comparison": invalidated,
         "qualification_scope": "Recomputed every retained start and literal positive, sampled first adverse "
                                "receipt per start and byte code, checked all immutable counters and scope. "
                                "No full adverse identity replay or independent exhaustion claim.",
-        "totals": totals, "jobs": reports, "wholly_unvisited_jobs": allocation["unvisited"],
+        "totals": totals, "jobs": reports, "wholly_unvisited_jobs": [job["job"] for job in omitted],
     }
     with output.open("xb") as file:
         file.write(encode(verdict))
