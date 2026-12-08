@@ -10508,7 +10508,7 @@ D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functiona
 
 ## D420 joint quota growth and aggregate spectral selection
 
-D420 derives exact single-point affine certification, quota-colored aggregate span/threshold selection, physical host coefficient tests, correlation components for at most three slots and scoped one/two-gap constructions. The retained comparison distinguishes unit-only reconstruction, a correlated ray and exact independent host scaling within one frame. It completed 430 source maps and 3,425 targets, with 6,907 F-only, 2,691 R-not-P and 12 P assignments, all PROVISIONAL. The independently reviewed symbolic scope awaits Director disposition. [Proofs](../evidence/validation/D420_JOINT_QUOTA_GROWTH/PROOFS.md) · [Synthesis](../evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS.md) · [Exact scope](../evidence/validation/D420_JOINT_QUOTA_GROWTH/RESULTS.json)
+D420 derives exact single-point affine certification, quota-colored aggregate span/threshold selection, physical host coefficient tests, correlation components for at most three slots and scoped one/two-gap constructions. The retained comparison distinguishes unit-only reconstruction, a correlated ray and exact independent host scaling within one frame. It completed 430 source maps and 3,425 targets, with 6,907 F-only, 2,691 R-not-P and 12 P assignments, all PROVISIONAL. The Director accepts the exact independently reviewed symbolic and audited custody scope. [Separate D420 acceptance](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/D420_ACCEPTANCE.md). [Proofs](../evidence/validation/D420_JOINT_QUOTA_GROWTH/PROOFS.md) · [Synthesis](../evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS.md) · [Exact scope](../evidence/validation/D420_JOINT_QUOTA_GROWTH/RESULTS.json)
 
 ```lcl-capability
 {
@@ -10518,7 +10518,7 @@ D420 derives exact single-point affine certification, quota-colored aggregate sp
     "D420"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Joint quota-directed growth and aggregate spectral selection",
   "aliases": [
     "single-point affine ray",
@@ -10535,7 +10535,7 @@ D420 derives exact single-point affine certification, quota-colored aggregate sp
   "ports": "Actual old parent and ordered numerical gap, including coincident slots and either exterior.",
   "resources": "Original vertex and difference palettes, old crossings, unique span indices, physical quotas and host coefficient balance.",
   "output": "Exact scoped named unit or affine restore, or a conditional exclusion at the supplied frame.",
-  "exclusion": "Reviewed D420 symbolic results await Director disposition. All Discovery remains PROVISIONAL. Fixed D358 coverage and universal supplier duty are unchanged.",
+  "exclusion": "Director acceptance covers the independently reviewed symbolic and audited custody scope. All Discovery remains PROVISIONAL. Fixed D358 coverage and universal supplier duty are unchanged.",
   "dependencies": [
     "K-D419-ACTIVE-SUPPORT-GROWTH-CIRCULATION",
     "K-A7-CPS-R05-WEIGHTED-LAYOUT-SUPPLY"
@@ -10549,7 +10549,7 @@ D420 derives exact single-point affine certification, quota-colored aggregate sp
     "research/FINDINGS.md::## D420 joint quota growth and aggregate spectral selection",
     "evidence/validation/D420_JOINT_QUOTA_GROWTH/MATH_REVIEW.md",
     "evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D420_JOINT_QUOTA_GROWTH/CLOSEOUT.md"
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/D420_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D420_JOINT_QUOTA_GROWTH/DECISION.md",
