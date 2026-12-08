@@ -10086,7 +10086,7 @@ Reviewed symbolic Development supplies actual anchored matched bases, arbitrary 
 
 ## D413 maximum donor matching and quota-adaptive gap supply
 
-Reviewed symbolic Development supplies exact maximum saturated donor matchings, independent quota/slot objectives, a single-central-gap obstruction and a scoped distributed clean-cut construction. The bounded comparison completed 47 new orders and reused two exact D412 fibers. Forty-one orders are positive with 341 positive geometries and 370 host-pool terms. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
+Reviewed symbolic Development supplies exact maximum saturated donor matchings, independent quota/slot objectives, a single-central-gap obstruction and a scoped distributed clean-cut construction. The bounded comparison completed 47 new orders and reused two exact D412 fibers. Forty-one orders are positive with 341 positive geometries and 370 host-pool terms. All Discovery remains PROVISIONAL. The Director accepts exact symbolic and finite custody scope. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md) · [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -10096,7 +10096,7 @@ Reviewed symbolic Development supplies exact maximum saturated donor matchings, 
     "D413"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Maximum nonleaf-saturating donor selection and distributed clean gap restoration",
   "aliases": [
     "maximum matching donor",
@@ -10112,7 +10112,7 @@ Reviewed symbolic Development supplies exact maximum saturated donor matchings, 
   "ports": "Each odd zero run exposes an actual odd-positioned vertex, with opposite-side clean cuts and actual active pendant hosts in the distributed theorem.",
   "resources": "Actual donor matching, host quotas, genuine rank slots, retained spectrum and gap-dependent host pools.",
   "output": "Independent donor, quota and slot supply with exact scoped sufficient distributed reconstruction; finite coefficient contrasts.",
-  "exclusion": "Joint positive reconstruction across the fixed original D358 residual remains open. All computational results are PROVISIONAL and symbolic Director acceptance is pending.",
+  "exclusion": "Joint positive reconstruction across the fixed original D358 residual remains open. All computational results are PROVISIONAL and the symbolic scope is Director-accepted.",
   "dependencies": [
     "K-D412-GENUINE-BASE-INTERIOR-GAPS",
     "K-D411-ORIGINAL-SIZED-GAP-SELECTION",
@@ -10126,6 +10126,7 @@ Reviewed symbolic Development supplies exact maximum saturated donor matchings, 
   "disposition": [
     "research/FINDINGS.md::## D413 maximum donor matching and quota-adaptive gap supply",
     "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md",
     "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md"
   ],
   "navigation": [

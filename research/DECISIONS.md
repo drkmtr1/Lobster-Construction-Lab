@@ -2543,3 +2543,7 @@ Director accepts D412 at exact reviewed scope and retains fixed original R₀. D
 ## D413 terminal comparison and STOP
 
 Executed the one admitted D413 finite comparison after separate D412 acceptance. Retain 47 complete new orders, two exact D412 reuses, the reviewed structural and numerical criteria and all finite adverse scopes. All Discovery stays PROVISIONAL. I and unused R1–R3 close. A7 remains on fixed original R₀, A4 remains OPEN and MT-15 stays separate. STOP for independent Director C01/S04. [Decision](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md) · [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
+
+## D413 acceptance and D414 conditional authority
+
+The Director accepts D413 at exact scope and retains A7 on fixed original R₀. D414 alone investigates independent internal matched-star supply and weighted quotient compatibility, with one gated comparison. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md)

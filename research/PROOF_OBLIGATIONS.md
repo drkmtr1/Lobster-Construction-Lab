@@ -2277,3 +2277,7 @@ D412’s anchored matched bases and interior factor leave compatible joint suppl
 ## D413 compatible clean thresholds or distributed compensation
 
 Independently select actual donor matching, source order and compatible host-specific clean thresholds sufficient for combined rank-gap payments. If the clean premise fails, supply exact coordinated shifts and original host-pool nonvanishing, or prove an ordinary bypass across fixed D358 R₀. Topology-only quota/offset optimization supplies partial data. MT-07 and necessary MT-03/04 remain open, A4 stays an alternate and MT-15 stays separate. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md)
+
+## D414 independent compatible weighted quotient supply
+
+The Director-accepted D413 structure supplies maximum saturated donor configurations with exact demand. Determine whether an independent nested internal-star supply leaves a generally selectable weighted quotient, or an exact alternate ordinary route, throughout fixed original D358 R₀. [Worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md)
