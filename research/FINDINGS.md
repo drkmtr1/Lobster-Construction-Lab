@@ -10454,7 +10454,7 @@ Independently verified R05 certificate data give exact weighted-slot partitions 
 
 ## D419 active-support growth circulation and exact two-bank geometry
 
-D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functional growth circulations with unbounded primitive lengths at a fixed partner port, exact gluing by two-order precedence, same-side visibility and facing-inner pair conditions, the arbitrary-multiplicity bare-star exclusion, and finite residue coverage. The 1,052-source comparison is PROVISIONAL. All 680 locally complete map/lane lists have a named pair obstruction under the stated retained geometry. The reviewed symbolic conclusions await Director disposition. [Proofs](../evidence/validation/D419_GROWTH_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS.md) · [Retained scope](../evidence/validation/D419_GROWTH_CIRCULATION/RESULTS.json)
+D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functional growth circulations with unbounded primitive lengths at a fixed partner port, exact gluing by two-order precedence, same-side visibility and facing-inner pair conditions, the arbitrary-multiplicity bare-star exclusion, and finite residue coverage. The 1,052-source comparison is PROVISIONAL. All 680 locally complete map/lane lists have a named pair obstruction under the stated retained geometry. The Director accepts the exact reviewed symbolic and audited scope. [D419 acceptance](../evidence/validation/D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md). [Proofs](../evidence/validation/D419_GROWTH_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS.md) · [Retained scope](../evidence/validation/D419_GROWTH_CIRCULATION/RESULTS.json)
 
 ```lcl-capability
 {
@@ -10464,7 +10464,7 @@ D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functiona
     "D419"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Active-support growth circulations and paired precedence",
   "aliases": [
     "clean cycle banks",
@@ -10480,7 +10480,7 @@ D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functiona
   "ports": "Actual retained physical host and literal old label-gap slots. Preserve coincident tokens and exact target incidence.",
   "resources": "Both palettes, independent bank parameters, exact crossing and prefix counts, shared precedence and residue compatibility.",
   "output": "Scoped named growth, exact compatibility tests or supplied-menu structural obstructions.",
-  "exclusion": "D419 symbolic results independently challenged and pending Director disposition. Discovery remains PROVISIONAL; the matched comparison retained no joint positive and does not expand ordinary domains.",
+  "exclusion": "D419 is Director-accepted at its exact independently challenged symbolic and audited scope. Discovery remains PROVISIONAL; the matched comparison retained no joint positive and does not expand ordinary domains.",
   "dependencies": [
     "K-A7-CPS-R05-WEIGHTED-LAYOUT-SUPPLY"
   ],
@@ -10493,6 +10493,7 @@ D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functiona
     "research/FINDINGS.md::## D419 active-support growth circulation and exact two-bank geometry",
     "evidence/validation/D419_GROWTH_CIRCULATION/MATH_REVIEW.md",
     "evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md",
     "evidence/validation/D419_GROWTH_CIRCULATION/CLOSEOUT.md"
   ],
   "navigation": [

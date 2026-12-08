@@ -2599,3 +2599,7 @@ The Director accepts the exact independently reviewed R05 mathematics and audite
 ## D419 independent growth circulation closeout
 
 S04 RETAIN A7 on original fixed D358 \(R_0\). The 69-role D419 comparison completed on its retained prefixes after separately reviewed qualifying R1 replacement. The first I remains invalidated and fully accounted. Four source jobs remain INCOMPLETE, one corresponding growth role is unentered and R2/R3 are unused and closed. Discovery remains PROVISIONAL with zero checked joint positives and precise retained pair obstructions. Independently reviewed Development and synthesis await Director disposition. C02 KEEP r14/v47, A4 open, MT-15 separate, D398 deferred and D400 STOP. [One closure worksheet](../evidence/validation/D419_GROWTH_CIRCULATION/DECISION.md) · [Terminal handoff](../evidence/validation/D419_GROWTH_CIRCULATION/CLOSEOUT.md)
+
+## Separate D419 Director acceptance
+
+Accept exact D419 symbolic and audited retained scope, with an actual lower bound for residual baselines above one in addition to congruences. Preserve all D419 Discovery as PROVISIONAL, initial invalidation, R1, the four source caps, one unentered growth role and the closed allocations. Retain A7 on fixed D358 R₀ and tactically pivot to quota-directed correlated growth under the authorized D420 packet only. [D419 acceptance](../evidence/validation/D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md).
