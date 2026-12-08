@@ -1,0 +1,38 @@
+{
+  "documentary_regression": {
+    "cause": "A concurrent documentation-only wording normalization changed catalog source bytes between build and check.",
+    "disposition": "Rebuilt from stable documentation and ran both checks in sequence.",
+    "prior_locator": "runs/retained-evidence/a7-cps-r05/93317bf275ff60b7251d7b2312685fdc638a8b8e80dc67e38f75523328d2033d/navigation-01-catalog.json",
+    "prior_sha256": "c1be3df8cd75f55389d93b87a3904aaca09a95ae3f8792b25b36717213c17813"
+  },
+  "end": {
+    "active_process_limit": 1,
+    "cpu": 37.703125,
+    "memory_limit": 1073741824,
+    "peak_commit": 50888704,
+    "read": 45068995,
+    "wall": 326180.1698184,
+    "write": 2503318
+  },
+  "logical_input": 42482547,
+  "outputs": {
+    "research/CAPABILITY_CATALOG.json": {
+      "bytes": 942306,
+      "sha256": "c30c53018c8191a5f6194e68cb04956cc5bd7fe18615683000bb2b7054c00904"
+    },
+    "research/INDEX.json": {
+      "bytes": 1561012,
+      "sha256": "95475a6a4bb11a8359ebca59728c2bc12925f5b34799a32c58de1b6f8f8ca667"
+    }
+  },
+  "start": {
+    "active_process_limit": 1,
+    "cpu": 0.109375,
+    "memory_limit": 1073741824,
+    "peak_commit": 10182656,
+    "read": 1213953,
+    "wall": 326142.1266013,
+    "write": 0
+  },
+  "status": "validated"
+}

@@ -1,0 +1,27 @@
+{
+  "bytes": 26707,
+  "complete_original_transport_verified": false,
+  "dom_record_sha256": "f580aa7185781100c6a33a3cdffd58e2df0110a7caf168a6113aacbddfe20e12",
+  "failed_support": {
+    "locator": "runs/retained-evidence/a7-cps-r05/93317bf275ff60b7251d7b2312685fdc638a8b8e80dc67e38f75523328d2033d/verification-01-failed.py",
+    "reason": "The display release includes v; the exact certificate field omits it. The initial metadata assertion stopped before template checks.",
+    "regression": "The isolated verifier checks the exact literal and retains the display label separately. The entire frozen certificate set passed thereafter.",
+    "sha256": "7929b27125662f660fab3648244ae2e3ed6acd69b377838109222d4bef104542"
+  },
+  "local_archive": "runs/retained-evidence/a7-cps-r05/93317bf275ff60b7251d7b2312685fdc638a8b8e80dc67e38f75523328d2033d/A7-CPS-R05-Mathematical-Evidence-Review.zip",
+  "payload_manifest": "DOMAINS.json#manifest",
+  "preserved_filename": "A7-CPS-R05-Mathematical-Evidence-Review.zip",
+  "producer_release_label": "v0.8.0",
+  "producer_release_literal": "0.8.0",
+  "producer_run": "b83105ec-5c9a-4296-ba24-6935af393923",
+  "requested_alias": "A7-CPS-R05-Mathematical-Evidence-Review(1).zip",
+  "sha256": "93317bf275ff60b7251d7b2312685fdc638a8b8e80dc67e38f75523328d2033d",
+  "verification_source": "tools/a7_cps_r05_verify.py",
+  "verification_support": {
+    "cpu_seconds": 0.03125,
+    "runtime": "3.13.17",
+    "scientific_jobs": 0,
+    "wall_seconds": 0.023788299993611872
+  },
+  "verifier_sha256": "10ba0a5e42ace05ca01aa7cb88c6cdf1279c3ab2bcf25f524cfa534d5e1328e8"
+}

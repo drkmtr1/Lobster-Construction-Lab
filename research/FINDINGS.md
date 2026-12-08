@@ -10401,3 +10401,52 @@ D418 proves the leaf-only normalized tail, exact borrowed-pair restrictions, ind
   "supersedes": []
 }
 ```
+
+## A7-CPS R05 weighted-layout construction and named growth
+
+Independently verified R05 certificate data give exact weighted-slot partitions on 20 named core/support domains. Nineteen domains have verified minimal baselines and independently growable unit slots. Job 12 has a complementary three-layout selector. In its third layout the separately proved formula covers all positive odd \(x\) and all positive \(y,z\), including \(z=1\). The scoped unit and pair inverses preserve the actual source names and physical hosts. Independent review passed and separate Director disposition is pending. Producer provenance is PROVISIONAL. [Proofs](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/PROOFS.md) · [Exact scope](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/DOMAINS.json) · [Independent review](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-A7-CPS-R05-WEIGHTED-LAYOUT-SUPPLY",
+  "investigations": [
+    "A7-CPS-R05"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Independent weighted layouts and complementary quota supply",
+  "aliases": [
+    "weighted-slot partition",
+    "unit-slot growth",
+    "parity-cell supply",
+    "complementary layouts",
+    "named sibling restoration"
+  ],
+  "mechanism": "Exact cumulative intervening-width equations bind both palettes. Homogeneous slot directions and complementary physical layouts supply the registered quota orthants.",
+  "input": "Actual named marked tree, fixed slot and edge-block order, structural singleton widths, and admissible integral pendant widths.",
+  "topology": "Seven exact named cores and twenty actual core/support domains. A separately proved Job 12 marked support boundary retains the physical names.",
+  "domain": "Nineteen zero-unit-column orthants and one complementary three-layout orthant. Scoped order-preserving one- and two-sibling inverses from the independently generated smaller source.",
+  "ports": "Actual host and end of its pendant slot. Growth may use coincident cuts or split its new sibling labels across slots.",
+  "resources": "Every label and difference, actual physical host widths and support, integral base and direction equations, exact old-to-new rank transport.",
+  "output": "Independent complete constructions on registered orthants and scope-bound named restoration, including a Job 12 simultaneous-only pair.",
+  "exclusion": "Independent reviews passed and separate Director disposition is pending. Producer evidence remains PROVISIONAL. General selection, full campaign verification and strict ordinary expansion are unestablished.",
+  "dependencies": [],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/PROOFS.md",
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/DOMAINS.json"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## A7-CPS R05 weighted-layout construction and named growth",
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/MATH_REVIEW.md",
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/OVERLAP.md",
+    "research/D207_SUPPLIER_INVENTORY.md",
+    "handoffs/CODEX-20261207-r05-retained-math.md"
+  ],
+  "supersedes": []
+}
+```
