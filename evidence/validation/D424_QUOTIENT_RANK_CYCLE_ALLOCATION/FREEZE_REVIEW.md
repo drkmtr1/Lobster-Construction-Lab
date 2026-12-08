@@ -1,0 +1,7 @@
+# Independent original and frame freeze
+
+`/root/d422_freeze` independently rederived the ordered frozen selection, actual named H and K, physical contraction owners, normalized pool, graph identities, every alias result and bank hash and all public projections. Disposition PASS. All discarded aliases keep the same physical shell, component, host incidence and singleton rank pool. Their old quotient maps differ solely by an admitted permutation.
+
+All 2,668 D423 frame identities were inspected. The 604 eligible occurrences are 184 direct and 420 retained-source. Deduplication preserves 128 direct and 278 retained-source groups, 406 in all. Exactly 208 groups have one alias and 198 have two. All eligible roots have rank zero and every forward component uses ranks [1,d] with attachment rank d. D423 has one eligible prior source-positive occurrence. Its literal map is retained on source status alone. No new source or target allocation was attempted in the freeze.
+
+Private freeze 619,884 bytes, SHA-256 `be5db5ba0f50b16cb9324235f374e8122f817fd2532aee91e98b67dec291f0f5`. Public projection 242,487 bytes, SHA-256 `db556f06fd6dc24b6f7f6ff13bf5ae96a0854eb2db3a12e14d36903d9f66b37c`. Input selector 7,424 bytes, SHA-256 `0aad77118b1a6bce71b8dedded5c99b6535723ef0991cb97eb32710ec3e03908`. [Exact public alias projection](FROZEN_PUBLIC.json) · [Allocation selection](../../../tools/d424_inputs.py)
