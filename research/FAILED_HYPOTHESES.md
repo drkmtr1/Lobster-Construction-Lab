@@ -2308,3 +2308,7 @@ For a nonpath caterpillar core with positive surplus at each host, the union of 
 ## D417 reflected and supplied-mark restrictions
 
 Reflected palette equality on a nonpath is excluded by distinct radix widths across every rank order. Ordinary free assignment can repair reflected ownership at identical marks. At the specified three-arm star marks, the exact free test has a divisibility and cycle-parity restriction. An adaptive width move supplies some cases beyond those matched marks. Preserve the 2,256 valid capped F/G cells and 156 selected-but-unentered cells at their exact scopes. No ordinary or residual exclusion follows from the numerical findings. [Proofs](../evidence/validation/D417_WEIGHTED_GEOMETRY/PROOFS.md) · [Synthesis](../evidence/validation/D417_WEIGHTED_GEOMETRY/SYNTHESIS.md) · [Audit](../evidence/validation/D417_WEIGHTED_GEOMETRY/AUDIT.md)
+
+## D418 fixed-map and one-first limitations
+
+A fully checked failed one-hole source can have a simultaneous-only borrowed-pair recovery. The exact family and retained examples rule out a general fixed-map one-first factor requirement. At fixed geometry and actual guard, the first independent source can collide while another exact dual-spectrum fiber succeeds. A single first source or unselected guard cannot establish impossibility. Preserve all exact scoped nonfindings and provisional exposure. [Proofs](../evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md) · [Synthesis](../evidence/validation/D418_TAIL_JOINT_PORT/SYNTHESIS.md)

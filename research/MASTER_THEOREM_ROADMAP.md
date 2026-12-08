@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D417. [Closeout](../evidence/validation/D417_WEIGHTED_GEOMETRY/CLOSEOUT.md)
+- **Latest completed:** D418. [Closeout](../evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md)
 - **Latest Director acceptance:** D417 at `71d3d7feef7c863a995ea19e8c76e7951a62bfd9`. [Acceptance](../evidence/validation/D418_TAIL_JOINT_PORT/D417_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D418 independently supplies scoped tail-normalized simultaneous reconstruction and the exact physical old/new guard interface. The retained comparison is PROVISIONAL. Compatible independent source, both palettes and actual port selection throughout fixed R₀ remain open. [Proofs](../evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md) · [Synthesis](../evidence/validation/D418_TAIL_JOINT_PORT/SYNTHESIS.md) · [Retained audit](../evidence/validation/D418_TAIL_JOINT_PORT/AUDIT.md).
 
 The Director accepts D417 at exact symbolic and audited custody scope. [Acceptance](../evidence/validation/D418_TAIL_JOINT_PORT/D417_ACCEPTANCE.md). D417 supplies a reviewed weighted-shell theorem, an independent balanced-core selector and an exact marked-star nonnested supply and reconstruction within their scoped hypotheses. The finite comparison remains PROVISIONAL. Independent joint geometry, allocation and named compatible source selection throughout fixed R₀ remains open. [Proofs](../evidence/validation/D417_WEIGHTED_GEOMETRY/PROOFS.md) · [Synthesis](../evidence/validation/D417_WEIGHTED_GEOMETRY/SYNTHESIS.md) · [Retained audit](../evidence/validation/D417_WEIGHTED_GEOMETRY/AUDIT.md).
 

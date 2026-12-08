@@ -10348,3 +10348,55 @@ D417 gives the exact weighted reflected reconstruction criterion, independent ba
   "supersedes": []
 }
 ```
+
+## D418 tail-normalized named paired supply and exact joint ports
+
+D418 proves the leaf-only normalized tail, exact borrowed-pair restrictions, independently supplied simultaneous-only named families and the fixed dual-spectrum port fiber. The reviewed synthesis separates strict inversions, mixed middle payments and quota-balanced repairs. Only I ran, with all 265 jobs sealed. Discovery is PROVISIONAL. [Proofs](../evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md) · [Synthesis](../evidence/validation/D418_TAIL_JOINT_PORT/SYNTHESIS.md) · [Closeout](../evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D418-TAIL-NORMALIZED-PAIRED-SUPPLY",
+  "investigations": [
+    "D418"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Tail-normalized named paired supply and exact joint ports",
+  "aliases": [
+    "borrowed exterior leaf",
+    "tail-one prepend",
+    "simultaneous-only restoration",
+    "dual-spectrum port fiber",
+    "middle-zone factorization"
+  ],
+  "mechanism": "Normalize forced old tail, retain actual port ownership, select both source and stretched palettes jointly. Independent explicit families give simultaneous-only examples.",
+  "input": "Independently graceful actual smaller map or independent connected marked geometry with exact named source quotas and cuts.",
+  "topology": "Named lobster or its actual marked connected smaller source with pendant and separately handled terminal-arm logs.",
+  "domain": "Tail normalization, borrowed-leaf restrictions, fixed guard fibers, independently supplied arbitrary-inversion family and actual scope of the finite D418 comparison.",
+  "ports": "Actual marked zero and named retained hosts, connected inner name in an arm.",
+  "resources": "Old vertex and two edge spectra, actual quotas, exact transformed cut incidences and parity.",
+  "output": "Scoped named reconstruction or exact supplied-cell feasibility. Provisional retained matched contrasts.",
+  "exclusion": "Awaiting Director disposition. No general independent supply or strict accepted ordinary domain expansion across fixed D358 R₀.",
+  "dependencies": [
+    "K-D417-WEIGHTED-CORE-GEOMETRY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md",
+    "evidence/validation/D418_TAIL_JOINT_PORT/SYNTHESIS.md",
+    "research/MASTER_PROOF_WORKING.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D418 tail-normalized named paired supply and exact joint ports",
+    "evidence/validation/D418_TAIL_JOINT_PORT/MATH_REVIEW.md",
+    "evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md",
+    "evidence/validation/D418_TAIL_JOINT_PORT/ADMISSION.md",
+    "handoffs/CODEX-20261207-d418-tail-normalized-ports.md"
+  ],
+  "supersedes": []
+}
+```

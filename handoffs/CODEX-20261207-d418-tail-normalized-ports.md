@@ -1,0 +1,9 @@
+# D418 Director terminal handoff
+
+December 7, 2026, Pacific/Honolulu.
+
+**STOP for independent Director C01/S04.** Separate D417 acceptance `f9701eebdd047d59ae9d18c83688db2c3da7c3de` preceded Development. Live admission `ef6ae4b48d80e94ab3d59bd8004effb21c1a6a6a` preceded the only I release. All 265 jobs sealed and all unused reserves closed. All D418 Discovery remains PROVISIONAL and unselected scopes stay exact. [Acceptance](../evidence/validation/D418_TAIL_JOINT_PORT/D417_ACCEPTANCE.md) · [Admission](../evidence/validation/D418_TAIL_JOINT_PORT/ADMISSION.md) · [Account](../evidence/validation/D418_TAIL_JOINT_PORT/ACCOUNT.md)
+
+Exact normalization shrinks leaf-only exterior resources, and the borrowed pair can require a genuinely simultaneous interior repair. The scoped derivations give independent arbitrarily-many-inversion sources, quantify a distinct noninversion factorization obstruction, and show quota-preserving old/new allocation exchange and an exact direct parity-repair criterion. The separate audit matched actual named positives, cut/guard dispositions and the complete 1,130-member local archive. [Proofs](../evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md) · [Synthesis](../evidence/validation/D418_TAIL_JOINT_PORT/SYNTHESIS.md) · [Retained audit](../evidence/validation/D418_TAIL_JOINT_PORT/AUDIT.md) · [Local custody](../evidence/validation/D418_TAIL_JOINT_PORT/CUSTODY_I.json)
+
+A7 remains open on the original fixed D358 R₀, A4 open, and MT-15 separate. The missing duty is independent compatible physical marks, port and joint palettes, or an exact ordinary bypass throughout the fixed residual. No successor selected. [Working master proof](../research/MASTER_PROOF_WORKING.md) · [Worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md) · [Navigation](../evidence/validation/D418_TAIL_JOINT_PORT/TERMINAL_NAVIGATION.json) · [Manifest](../evidence/validation/D418_TAIL_JOINT_PORT/MANIFEST.json)

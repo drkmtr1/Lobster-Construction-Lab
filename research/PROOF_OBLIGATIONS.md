@@ -2301,3 +2301,7 @@ The host-only path criterion and ordinary bypasses for the explicit radix family
 ## D417 joint weighted geometry and actual compatible port
 
 For each original fixed D358 residual case, independently supply a compatible named smaller graph, weighted marks, coupled physical label/weight allocation and a usable named one/two-vertex inverse, or give an exact ordinary bypass. The balanced-core and three-arm star selectors discharge only their exact supplied subdomains. Parity, collision and fixed-fiber feasibility do not ensure port selection. Preserve D416's architectural limitation and A4 as a distinct open route. [Proofs](../evidence/validation/D417_WEIGHTED_GEOMETRY/PROOFS.md) · [Working proof](MASTER_PROOF_WORKING.md) · [Selection worksheet](../evidence/validation/D417_WEIGHTED_GEOMETRY/DECISION.md)
+
+## D418 independent paired geometries and usable physical ports
+
+Select independent actual smaller source geometries, their exact old and stretched inventories and an actual compatible one/two-name port through the fixed D358 residual, or give an independent ordinary bypass. Neither exterior-tail availability, a single independently graceful source nor exact fixed-geometry guard feasibility selects the required joint operand on arbitrary marked lobsters. For the interior architecture, independently supply the relevant crossing signature and physical port or replace it with another exact route. [Primary proof](../evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md) · [Working proof](MASTER_PROOF_WORKING.md)

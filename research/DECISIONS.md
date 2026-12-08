@@ -2579,3 +2579,7 @@ The reviewed symbolic results leave the issued broader uncertainty live. Initial
 ## D417 acceptance and D418 conditional authority
 
 The Director accepts D417 at exact symbolic and audited finite custody scope, retaining A7 on fixed R₀. D418 alone investigates tail-normalized adaptive two-name supply and joint port selection. [Acceptance](../evidence/validation/D418_TAIL_JOINT_PORT/D417_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md)
+
+## D418 single comparison, synthesis and STOP
+
+The initial I allocation alone ran after verification of the actual live release. All 265 jobs and their selected cells sealed. Preserve the exact T1/T2 scopes, independent simultaneous-only and coupled portfolio conclusions, all provisional observations and unselected input scopes. Close R1–R3 unused. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md) · [Closeout](../evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md)
