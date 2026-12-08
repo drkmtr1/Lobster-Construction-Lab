@@ -1,0 +1,29 @@
+# D413 executed Discovery admission
+
+## 1. Actual originals, independent donors and questions
+
+Freeze seven retained roles plus exactly two literal structural controls. F15/F14 is a separate h=0 constructive control and CPS880 stays outside this comparison. Use maximum saturated L left-flank assignment and Q independently minimized active-host cost with literal maximum donor changes and tie resolution. There are 18 actual matching roles. The C/W comparison uses the same two witnessing path directions, exact independent strong supply and optionally quota-ranked matching slots. The L/Q comparison keeps source-selection policies matched across their different actual donor matchings. Fully crossing central quota bounds discriminate a subset of these exact independent sources. The reviewed distributed construction leaves a broader compatible-cut or joint spectrum existence question. [Decision](DECISION.md) · [Freeze review](ROSTER_REVIEW.md)
+
+## 2. Stable input, execution and reuse
+
+The independently reviewed local raw roster digest is bound by the committed public projection. The actual licensed path uses isolated installed CPython and unchanged D412 exact gap and host-pool code, introduced through the D413 release wrapper with amended limits and rejection of every duplicate or exact reuse. The two verified D412 identities remain read-only retained evidence and are excluded before the first candidate. Both numerical orientations bind to the canonical actual order with proof of complement count transport. The same exact original checker applies. Exact committed tools, runtime imports, native Jobs and fresh exclusive local directory are checked at verified live main. V5 stock lacks this donor selector and arbitrary-h gap-summed coefficient. No V5 execution, accelerator, installation or paid use. [Proofs](PROOFS.md) · [Roster](FROZEN_PUBLIC.json)
+
+## 3. Charges and representation
+
+All eligible geometries of each new frozen order use D412's exact exterior peeling and actual reduced quotas. Charge one original-size geometry, actual old edge-difference budget, conservative owner and residual pool precharges, and full named checks and completed/provisional coefficient receipts. Retain actual structures, charged unfinished cursor and exact frame disposition. No parity-only exclusion and no nondecreasing-crossing restriction apply. The independent roster arithmetic gives at most 73,497 frames, 10,224,293 allocation prefixes, 1,445,907,872 conservative transitions and 3,933,692 differences across the 47 new jobs, well within the aggregate envelope without relying on heuristic rejection rates. Keep the 31 retained D412 frames separate from new charges.
+
+## 4. Executed affected controls and independent scopes
+
+Execute disposable exact maximum and saturation oracle, even/odd runs, eligible off-path donor and rejected even-index adjacency, literal host quotas, independently enumerated slot optima, central equality and reflection orbits, central singleton obstruction and nonpath distributed opposite-side clean choices. The inherited exact pool engine was rechecked against tiny literal order/host permutations, odd/even-positive/zero, defective and inversion cases, exact complement and exterior factor. Native checks used isolated absolute paths, exclusive output, altered actual host and source, stale hash, actual reused-job rejection, allocation precharge, sampled aggregate and job read stop, limited hard commitment, 32 detached worker interruptions and exact drain. Separate independent mathematical, freeze and implementation-readiness reviews bind actual bytes and scope. [Controls](CONTROLS.json) · [Math review](MATH_REVIEW.md) · [Readiness](READINESS.md)
+
+## 5. Native budgets and conservative guard
+
+The same detached double-Job lease model has one active process per worker and 1 GiB hard per-job commitment. Outer hard limit 32 processes and 32 GiB, with one sampled supervisor and charged commitment and CPU. Width is actual safe useful disjoint jobs, detected processors and memory headroom, capped at 32. Hard user CPU limits are 1,165 s per job and 48,000 s shared. Lower combined guards are 1,130 s/1,720 active wall s per job and 47,000 s/7,050 active wall s shared. Per-job staged read/write guards are 224/31 MiB, and the final actual seal checks 256/32 MiB as issued. Shared native reads and writes guard at 7,600/1,750 MiB. At a guard, pause jobs, bound drain at 15 s with emergency lower kill limits, and record exact final stricter D413 outcomes. The journal internal limit reserves seal headroom. All bound work polls at finite exact chunks. Start disk 18 GiB; shared lower free-space stop 16 GiB plus 256 MiB. The controller samples physical memory and native commit separately. [Runner](../../../tools/d413_run.py)
+
+## 6. Dedicated recovery and separate support
+
+I and R1/R2/R3 have separate consumptive maxima and one packet-wide aggregate, with simultaneous safeguards unchanged. Preparation, reviews, native qualification, exact retained reuse audits, and publication are accounted separately. Safely resolvable defects require preserved failed bytes, executed regressions, independent challenge, affected requalification, refreeze and fresh admission. Only a documented scientific invalidation can release a dedicated replacement. Valid cap and scoped counts do not. [Issued packet](D413_ISSUED_PACKET.txt) · [Recovery](RECOVERY.md)
+
+## 7. Evidence and STOP
+
+Retain exact full or partial per-order tapes and scores, actual names, host ownership, gap and allocation certificates and bounded adverse samples. Audit all retained certificates, arithmetic scopes and selected admissibility checks without regenerating the full menus. Private custody stays local. Discovery remains PROVISIONAL with no scientific promotion or certification. Close I and unused reserves and stop for independent Director C01/S04 after one comparison or a genuine authorized blocker.
