@@ -10149,7 +10149,7 @@ Reviewed symbolic Development allocates internal matched-star spectra independen
     "D414"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent nested matched-star spectra and exact weighted connector allocation",
   "aliases": [
     "matched-star block",
@@ -10165,7 +10165,7 @@ Reviewed symbolic Development allocates internal matched-star spectra independen
   "ports": "Actual genuine mates, unique active host per pair and literal connector owners.",
   "resources": "Four endpoint block bounds per group, mate positions bounded by physical quota and the exact remaining separator weights.",
   "output": "Exact fixed assignment quota domain, integer reconstruction and mate-position count, with unit-to-quota supply on strong natural frames.",
-  "exclusion": "Arbitrary compatible weighted frame selection and fixed original residual coverage remain open. Computational Discovery remains PROVISIONAL. Symbolic Director acceptance is pending.",
+  "exclusion": "Arbitrary compatible weighted frame selection and fixed original residual coverage remain open. Computational Discovery remains PROVISIONAL. The exact symbolic scope is Director-accepted.",
   "dependencies": [
     "K-D413-MAXIMUM-MATCHING-DONOR-SELECTION",
     "K-D412-GENUINE-BASE-INTERIOR-GAPS",
@@ -10179,6 +10179,7 @@ Reviewed symbolic Development allocates internal matched-star spectra independen
   "disposition": [
     "research/FINDINGS.md::## D414 independent nested matched-star spectra and weighted quotient supply",
     "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/MATH_REVIEW.md",
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/D414_ACCEPTANCE.md",
     "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md"
   ],
   "navigation": [

@@ -2288,3 +2288,7 @@ Preserve the central and all-clean scope restrictions, finite selection counterc
 ## D414 fixed strong and unit-ray restrictions
 
 The issued 514 strong frames give no nonnatural compatible separator assignment. An exact proof forces natural in the stated h≤3 strong architecture. Defective compression can supply a weighted target on the scoped examples, and exact correlated quotas can work with some or all unit rays failing. These architectural and finite contrasts do not establish unrestricted impossibility or a necessary proof architecture. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Results](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/RESULTS.json)
+
+## D414 Director disposition
+
+Preserve every scoped architectural obstruction and finite adverse outcome. All D414 Discovery remains PROVISIONAL, with all allocations closed. [Acceptance](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/D414_ACCEPTANCE.md)

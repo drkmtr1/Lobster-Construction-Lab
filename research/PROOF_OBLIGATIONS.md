@@ -2285,3 +2285,7 @@ The Director-accepted D413 structure supplies maximum saturated donor configurat
 ## D414 independent weighted quotient selection
 
 Select actual matched-star order, orientation and separator ownership so the exact quota domain contains the original's physical quota vector across fixed D358 R₀, or supply an exact alternate ordinary route. Internal palettes are independently available in the selected structural entry, and Hall, leaf-order and disjoint mate-bank constraints are exact where proved. Complete joint compatibility through MT-03/04 and MT-07 remains open. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Synthesis](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS.md)
+
+## D415 arbitrary annotated weighted chamber cover
+
+Establish independent compatible coverage of every quota-order chamber across all admissible physical quotient structures or supply an exact ordinary bypass on fixed D358 R₀. The working master proof records the conditional assembly and missing hypotheses. [Working proof](MASTER_PROOF_WORKING.md) · [Worksheet](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/DECISION.md)

@@ -2551,3 +2551,7 @@ The Director accepts D413 at exact scope and retains A7 on fixed original R₀. 
 ## D414 terminal comparison and STOP
 
 After separate D413 acceptance, execute the single admitted D414 comparison. Preserve all reviewed symbolic results, weighted and correlated mechanisms and complete finite menu scopes. I and unused R1–R3 close. All computational outcomes remain PROVISIONAL. A7 remains open on the exact original R₀, with A4 open and MT-15 separate. [Worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md) · [Closeout](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md)
+
+## D414 acceptance and D415 conditional authority
+
+The Director accepts D414 at exact scope and retains A7 on fixed original R₀. D415 alone investigates independent weighted chamber coverage and integrates the master proof. [Acceptance](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/D414_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/DECISION.md)
