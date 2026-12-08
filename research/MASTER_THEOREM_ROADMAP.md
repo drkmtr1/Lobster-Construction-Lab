@@ -3,11 +3,11 @@
 ## Current navigation
 
 - **Latest completed:** D412. [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
-- **Latest Director acceptance:** D411 at `b10d057b9e9ffec1120ab34f188f4ae404ffb2d6`. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Latest Director acceptance:** D412 at `3a7cd11e96e9c8b3905f41166c1a56e40586b18a`. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-D412 completed reviewed Development and one bounded comparison. The exact exterior factor and scoped independent central interior supply leave jointly positive interior geometry for arbitrary actual hosts open. All D412 Discovery stays PROVISIONAL. [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
+The Director accepts D412 at exact symbolic and audited finite custody scope. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md). D412 completed reviewed Development and one bounded comparison. The exact exterior factor and scoped independent central interior supply leave jointly positive interior geometry for arbitrary actual hosts open. All D412 Discovery stays PROVISIONAL. [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
 
 The Director accepts D411 at exact symbolic and audited custody scope, with its aggregate-only summary correction. [Acceptance](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCEPTANCE.md) · [Accounting](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/D411_ACCOUNTING_ADDENDUM.md). D411 completed reviewed Development and one bounded comparison. It supplies independently anchored partial gap geometry and two PROVISIONAL component-release contrasts. Joint free-slot and spectrum supply on fixed original R₀ remains open. [Synthesis](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D411_ORIGINAL_SIZED_GAP_SELECTION/CLOSEOUT.md)
 

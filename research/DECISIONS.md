@@ -2535,3 +2535,7 @@ The Director accepts D411 exactly, records the corrected 12,069,634,452 transiti
 ## D412 terminal comparison and STOP
 
 The separate Director acceptance and D411 summary correction precede the exact D412 release. Use 46 distinct named order representatives from independent strong and defective source recipes. Record inline exact host-pool counts, cap and no-replay scope, even-positive geometries, and the restricted F15 nonfinding. I and unused R1–R3 close. Preserve fixed original R₀, A4 OPEN, MT-15 separate and the existing authority boundary. [Worksheet](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/DECISION.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
+
+## D412 acceptance and D413 conditional authority
+
+Director accepts D412 at exact reviewed scope and retains fixed original R₀. D413 alone investigates maximum-matching donor and quota-aware source selection with one gated comparison. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md)

@@ -2272,3 +2272,7 @@ Preserve compact prescribed-weight and joint geometry obstructions, finite outsi
 ## D412 exterior and finite fixed-order restrictions
 
 Both exterior gaps are impossible in an exact ordered extension. Peeling its one allowable tail shows nonadjacent base extremes obstruct every extension of that exact order. The registered F15 matching role completed eight zero orders, confined to its independent strong and defective schedule menu. Preserve the matched D411 target-derived nonstrong compression and its separate provenance. Even characteristic-two coefficients do not imply a zero host-pool count. [Proofs](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md) · [Results](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/RESULTS.json)
+
+## D412 Director disposition of ordered restrictions
+
+Preserve exterior obstruction, parity limits and all exact finite ordered-menu results. D412 Discovery remains PROVISIONAL, with closed allocations. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md)

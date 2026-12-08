@@ -10035,7 +10035,7 @@ Reviewed symbolic Development supplies exact phase-gap and capacity recovery, in
 
 ## D412 genuine-base reconstruction and interior coefficients
 
-Reviewed symbolic Development supplies actual anchored matched bases, arbitrary simultaneous rank gaps, exact exterior-tail factorization and a scoped independent central interior construction. The comparison completed 46 fixed-order jobs, yielding 23 positive orders across seven exact roles, 251 positive geometries, 281 host-pool terms, and checked old-weight inversion, even-positive and independently defective-supply mechanisms. Discovery remains PROVISIONAL and exact symbolic scope awaits Director review. [Proofs](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md) · [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
+Reviewed symbolic Development supplies actual anchored matched bases, arbitrary simultaneous rank gaps, exact exterior-tail factorization and a scoped independent central interior construction. The comparison completed 46 fixed-order jobs, yielding 23 positive orders across seven exact roles, 251 positive geometries, 281 host-pool terms, and checked old-weight inversion, even-positive and independently defective-supply mechanisms. Discovery remains PROVISIONAL. The Director accepts exact symbolic and finite custody scope. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md). [Proofs](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/PROOFS.md) · [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
 
 ```lcl-capability
 {
@@ -10045,7 +10045,7 @@ Reviewed symbolic Development supplies actual anchored matched bases, arbitrary 
     "D412"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Anchored genuine bases, exact exterior factor and interior quota coefficients",
   "aliases": [
     "ordered genuine-base extension",
@@ -10073,6 +10073,7 @@ Reviewed symbolic Development supplies actual anchored matched bases, arbitrary 
   "disposition": [
     "research/FINDINGS.md::## D412 genuine-base reconstruction and interior coefficients",
     "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/MATH_REVIEW.md",
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md",
     "evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md"
   ],
   "navigation": [

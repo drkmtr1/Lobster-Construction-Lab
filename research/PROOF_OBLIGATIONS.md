@@ -2269,3 +2269,7 @@ Select an independent actual source order whose simultaneous ordered restoration
 ## D412 interior nonvanishing on the original fixed residual
 
 Matched actual base and zero/mate supply no longer require target labels. The scoped central gap coefficient supplies its specified actual path-contree pair quota patterns. A7 still needs an independently selectable positive interior coefficient allowing legitimate exterior factors, or an exact ordinary bypass, across arbitrary cores and distributed actual hosts throughout original D358 R₀. [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md)
+
+## D413 independent donor and numerical selection
+
+D412’s anchored matched bases and interior factor leave compatible joint supply open. Independently select actual donors, quotas and source ranks that admit exact reconstruction, or an exact ordinary bypass on the fixed original R₀. [Worksheet](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md)
