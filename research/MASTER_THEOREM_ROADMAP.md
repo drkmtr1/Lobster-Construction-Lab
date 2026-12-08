@@ -2,12 +2,14 @@
 
 ## Current navigation
 
-- **Latest completed:** D426. [Local closeout](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/CLOSEOUT.md)
+- **Latest completed:** D427. [Local closeout](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D426 at `6407b2e1519c19fc4f059181e522da3e87aad72e`. [Separate D426 acceptance](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/D426_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D427 supplies an independently compatible spectral split at every actual caterpillar core edge, quota-independent terminal supply with a zero-root backbone, and exact conditional reflected port allocation. General lobster split selection and the fixed A7 residual remain open. D427 Discovery remains PROVISIONAL. [Primary proofs](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/SYNTHESIS_REVIEW.md) · [Terminal scope](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/CLOSEOUT.md).
 
 D426 establishes exact spectral integration, independent strict interface separations and scoped structural selection. Discovery and corrected prior/new rank attribution remain PROVISIONAL. Fixed residual source/spectrum and actual restoration compatibility remain open. [Proofs](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS_REVIEW.md) · [Closeout](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/CLOSEOUT.md).
 

@@ -1,0 +1,8 @@
+# D427 qualification and recovery
+
+Before release, the initial history freeze undercounted D396 literal graph identities because its original roster used the names field. The original bytes are retained in runs/d427-core-a927/support-before-history-normalization. The corrected freeze authenticates all 24 D396 archive and graph identities, with all 154 D427 topology roles unchanged. Separate byte verification, complete actual graph reconstruction and consumed-history binding passed. [History](SOURCE_OVERLAP.md) · [Independent freeze](FREEZE_REVIEW.md)
+
+Disposable qualification found that A could exclude a J orientation whose processing had stopped before deciding it, and that an ineligible anchor could count as an entered adaptive completion. The correction excludes certified outcomes or the strict earlier completed sign prefix, keeps the interrupted orientation live, and checks anchor eligibility first. Review also challenged the zero-pool B=Q supplier distinction and exact consumed-history binding. The independent readiness and final fixed and native controls passed. Earlier evidence stays in runs/d427-core-a927/fixed-control-development and native-qualification-01. [Fixed controls](FIXED_CONTROLS.json) · [Independent readiness](READINESS.md) · [Native controls](NATIVE_CONTROLS.json)
+
+Git reported a pre-existing stale Codex capture reference during automatic maintenance. The local acceptance, admission and terminal commits have independent Git identity readbacks. No protected ref changed. No D427 science was invalidated and no replacement was admitted. Valid scientific caps remain INCOMPLETE.
+

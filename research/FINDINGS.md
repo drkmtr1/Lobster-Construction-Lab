@@ -10877,3 +10877,55 @@ Increasing old weight assignment and actual named signed edge integration give a
   "supersedes": []
 }
 ```
+
+
+## D427 independent spectral core contraction and physical split
+
+Physical contraction gives an exact smaller quotient and conditional spectral split. Root-zero terminal, reflected quota and coordinated caterpillar constructions give independent supply at their stated scopes. Director review is pending. [Primary proofs](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D427-SPECTRAL-CORE-CONTRACTION",
+  "investigations": [
+    "D427"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independent quotient geometry and actual spectral core split",
+  "aliases": [
+    "core contraction",
+    "paired pendant allocation",
+    "root-zero terminal reserve removal",
+    "reflected extreme port",
+    "compatible caterpillar core split"
+  ],
+  "mechanism": "Insert a missing weight, integrate permitted signed component potentials, and allocate residual label and weight pairs to physical named pendant pools.",
+  "input": "An actual nonleaf core edge, literal contraction log and independently supplied source-extensible partial backbone. Scoped independent suppliers select additional operands.",
+  "topology": "Actual lobster core contractions with literal u/v boundary ownership and heterogeneous pendant pools; all caterpillar core edges under coordinated independent sweeps.",
+  "domain": "Exact old-weight-order and uniform component-sign interface; arbitrary terminal quotas at a compact zero-root backbone; exact reflected-port quota selection.",
+  "ports": "Original split endpoints and actual old boundary and pendant owners, including empty pools.",
+  "resources": "Old and new label and weight palettes, relative coordinates, max-owner translation, physical quotas and reflection pairs.",
+  "output": "Exact named quotient and original witnesses at the stated compatibility scope.",
+  "exclusion": "General independent adaptive split supply across fixed R₀ remains open. Numerical Discovery is PROVISIONAL. Induced-deletion A7-J is unchanged.",
+  "dependencies": [
+    "K-D426-DUAL-SPECTRAL-INTEGRATION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/PROOFS.md",
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/SYMBOLIC_SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/MATH_REVIEW.md",
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/DECISION.md",
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/RESULTS.json",
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```

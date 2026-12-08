@@ -19,3 +19,10 @@ H01 starts with symbolic Development. The no-reserve terminal theorem solves a r
 
 S07 bridge is actual spectral splits on arbitrary lobster core edges and heterogeneous physical quotas. Gap is independently compatible split or existing induced-deletion selection with well-founded completion throughout fixed R₀, or exact ordinary bypass. Exit after the one admitted bounded comparison and reviewed synthesis. Results are provisional and need separate Director disposition.
 
+
+## Actual effects and terminal exit
+
+Reviewed Development supplies the terminal zero-root theorem without a quota reserve, an exact reflected extreme-port selector and an independent compatible split at every actual caterpillar core edge. The verified unbounded F/J family changes actual owner selection, with existing ordinary overlap. The one bounded comparison gives 15 positive roles, including one strict supplied-geometry J gain with the same role already positive in F. A's 139 attempted roles all remain INCOMPLETE at the first configuration. All Discovery is PROVISIONAL and all allocations closed. This narrows the open supplier obligation to an independently selectable pinned terminal root, a compatible two-sided or nonextreme alternative, or a distinct ordinary route on the unchanged residual. No milestone or strict ordinary-domain expansion follows. [Reviewed synthesis](SYNTHESIS_REVIEW.md) · [Account](ACCOUNT.md) · [Closeout](CLOSEOUT.md)
+
+**STOP for independent Director C01/S04.**
+
