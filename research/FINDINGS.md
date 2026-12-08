@@ -10361,7 +10361,7 @@ D418 proves the leaf-only normalized tail, exact borrowed-pair restrictions, ind
     "D418"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Tail-normalized named paired supply and exact joint ports",
   "aliases": [
     "borrowed exterior leaf",
@@ -10377,7 +10377,7 @@ D418 proves the leaf-only normalized tail, exact borrowed-pair restrictions, ind
   "ports": "Actual marked zero and named retained hosts, connected inner name in an arm.",
   "resources": "Old vertex and two edge spectra, actual quotas, exact transformed cut incidences and parity.",
   "output": "Scoped named reconstruction or exact supplied-cell feasibility. Provisional retained matched contrasts.",
-  "exclusion": "Awaiting Director disposition. No general independent supply or strict accepted ordinary domain expansion across fixed D358 R₀.",
+  "exclusion": "Director-accepted at exact symbolic scope. Discovery remains PROVISIONAL. No general independent supply or strict accepted ordinary domain expansion across fixed D358 R₀.",
   "dependencies": [
     "K-D417-WEIGHTED-CORE-GEOMETRY"
   ],
@@ -10390,6 +10390,7 @@ D418 proves the leaf-only normalized tail, exact borrowed-pair restrictions, ind
   "disposition": [
     "research/FINDINGS.md::## D418 tail-normalized named paired supply and exact joint ports",
     "evidence/validation/D418_TAIL_JOINT_PORT/MATH_REVIEW.md",
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/D418_ACCEPTANCE.md",
     "evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md"
   ],
   "navigation": [

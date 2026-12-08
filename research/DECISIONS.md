@@ -2583,3 +2583,7 @@ The Director accepts D417 at exact symbolic and audited finite custody scope, re
 ## D418 single comparison, synthesis and STOP
 
 The initial I allocation alone ran after verification of the actual live release. All 265 jobs and their selected cells sealed. Preserve the exact T1/T2 scopes, independent simultaneous-only and coupled portfolio conclusions, all provisional observations and unselected input scopes. Close R1–R3 unused. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md) · [Closeout](../evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md)
+
+## D418 acceptance and R05 integration authority
+
+The Director accepts D418 at exact symbolic and audited finite evidence scope. A7 retains its fixed original residual and R05 authorizes verification and documentation only. [Acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/D418_ACCEPTANCE.md)
