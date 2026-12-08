@@ -10675,7 +10675,7 @@ An independently labeled alpha shell and rigid actual quotient components give e
     "D423"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independently supplied shell quotient and simultaneous binary reconstruction",
   "aliases": [
     "alpha shell expansion",
@@ -10690,7 +10690,7 @@ An independently labeled alpha shell and rigid actual quotient components give e
   "ports": "The unique actual shell attachment edge of each component plus actual D355 restored incidences.",
   "resources": "Complete source and target palettes, exact original edge owners and cut choices.",
   "output": "Named graceful source and prescribed original restoration if satisfiable, plus exact fixed-frame rejection.",
-  "exclusion": "No universal adaptive frame supply or ordinary-domain expansion. All finite results PROVISIONAL. Separate Director disposition pending.",
+  "exclusion": "No universal adaptive frame supply or ordinary-domain expansion. All finite results PROVISIONAL. Director accepted at exact reviewed symbolic scope.",
   "dependencies": [
     "K-D422-EXTREME-COMPONENT-ORIENTATION",
     "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION"
@@ -10704,12 +10704,65 @@ An independently labeled alpha shell and rigid actual quotient components give e
     "research/FINDINGS.md::## D423 independent shell quotient and joint binary reconstruction",
     "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/MATH_REVIEW.md",
     "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/CLOSEOUT.md"
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/CLOSEOUT.md",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/D423_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/DECISION.md",
     "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/RESULTS.json",
     "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```
+
+## D424 independently released singleton quotient ranks
+
+Independent gracefulness of the quotient survives permutation of its exact singleton rank pool at root zero. The actual physical host imposes a translated or reflected residual position. This yields scoped independent cycle selectors and a whole-frame exact joint reconstruction with marked actual names and the target palette. Twenty matched lift positives and 13 direct positives remain PROVISIONAL. Two J maps outside their I banks have corresponding I positives. The symbolic scope awaits separate Director disposition. [Proofs](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D424-QUOTIENT-RANK-CYCLE-ALLOCATION",
+  "investigations": [
+    "D424"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Released root-zero quotient rank and joint physical reconstruction",
+  "aliases": [
+    "singleton rank release",
+    "physical quota permutation",
+    "affine port cycles",
+    "joint target mask"
+  ],
+  "mechanism": "Permute the independently graceful root-zero singleton rank pool over actual ports, and allocate it against the exact named source and stretched target palettes.",
+  "input": "An actual expanded alpha shell, an independently graceful root-first quotient with a fixed forward component, physical singleton owners, and optional named D355 restoration.",
+  "topology": "Named trees with a root-zero D290 quotient and at most one nonsingleton continuation.",
+  "domain": "Exact fixed-frame rank release and reconstruction. Independent top-continuation interval and one-lower cycles, plus the exact two-lower run split and collision condition.",
+  "ports": "Actual shifted shell connectors and boundary restored incidences, including marked old singleton names.",
+  "resources": "Released quotient ranks, physical class quotas, residual positions and exact target differences.",
+  "output": "An exact named graceful source and compatible target within the chosen physical frame, or exact scoped rejection if completed.",
+  "exclusion": "Universal adaptive frame supply and ordinary-domain expansion are open. All D424 Discovery remains PROVISIONAL and separate Director disposition is pending.",
+  "dependencies": [
+    "K-D423-SHELL-QUOTIENT-BINARY-RECONSTRUCTION",
+    "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/PROOFS.md",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D424 independently released singleton quotient ranks",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/MATH_REVIEW.md",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/DECISION.md",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/RESULTS.json",
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/WITNESS_INDEX.json"
   ],
   "supersedes": []
 }
