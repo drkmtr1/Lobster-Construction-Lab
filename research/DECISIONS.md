@@ -2567,3 +2567,7 @@ The Director accepts D415 at its exact scope, retains A7 on fixed R₀, and issu
 ## D416 symbolic exit and STOP
 
 The reviewed structural obstruction discharges the requested architecture test. Exact prior ordinary routes cover the explicit excluded family. Keep the mixed-support and mate-incidence distinctions, preserve the fixed residual objective and retire universal host-only nested coverage as a standalone route at its refuted scope. Zero scientific execution. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/CLOSEOUT.md)
+
+## D416 acceptance and D417 conditional authority
+
+The Director accepts D416 at exact scope and retains A7 on fixed original R₀. D417 alone investigates independent weighted marks and nonnested allocation with one conditional Discovery tranche. [Acceptance](../evidence/validation/D417_WEIGHTED_GEOMETRY/D416_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D417_WEIGHTED_GEOMETRY/DECISION.md)

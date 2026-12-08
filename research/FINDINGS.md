@@ -10245,7 +10245,7 @@ D415 proves fixed-frame chamber and exact finite union scope, connected matching
 
 ## D416 host-only nested obstruction and named ordinary bypass
 
-D416 proves the path criterion for full-dimensional host-only nested quota supply, separates nonpath radix quotas from every such frame, and supplies them ordinarily at previously accepted scopes. Partial supports and actual mate incidences admit precise independent criteria. Pending Director disposition after separate mathematical challenge. [Proofs](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/SYNTHESIS.md) · [Review](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md)
+D416 proves the path criterion for full-dimensional host-only nested quota supply, separates nonpath radix quotas from every such frame, and supplies them ordinarily at previously accepted scopes. Partial supports and actual mate incidences admit precise independent criteria. Director-accepted at exact scope. [Acceptance](../evidence/validation/D417_WEIGHTED_GEOMETRY/D416_ACCEPTANCE.md). [Proofs](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/SYNTHESIS.md) · [Review](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10255,7 +10255,7 @@ D416 proves the path criterion for full-dimensional host-only nested quota suppl
     "D416"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Nested host-only quota obstruction and independent ordinary routes",
   "aliases": [
     "host-only path criterion",
@@ -10271,7 +10271,7 @@ D416 proves the path criterion for full-dimensional host-only nested quota suppl
   "ports": "Literal star centers and genuine mates. Named one-leaf restoration uses a separately supplied zero at the surviving actual host.",
   "resources": "Physical star spectra, separator owner equations, quota inequalities, exact named pendant reservoirs.",
   "output": "Exact host-only path criterion, nonpath radix exclusions, supported-region selectors, and scoped independent original reconstruction.",
-  "exclusion": "No strict ordinary domain expansion or universal resolution on fixed D358 R₀. A moving-mate quotient can be nonpath and supply a full-dimensional region. Pending Director disposition.",
+  "exclusion": "No strict ordinary domain expansion or universal resolution on fixed D358 R₀. A moving-mate quotient can be nonpath and supply a full-dimensional region. Director-accepted at exact scope.",
   "dependencies": [
     "K-D415-QUOTA-CHAMBER-COMPATIBILITY",
     "K-D414-NESTED-MATCHED-STAR-BLOCKS"
@@ -10285,6 +10285,7 @@ D416 proves the path criterion for full-dimensional host-only nested quota suppl
   "disposition": [
     "research/FINDINGS.md::## D416 host-only nested obstruction and named ordinary bypass",
     "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/D416_ACCEPTANCE.md",
     "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/CLOSEOUT.md"
   ],
   "navigation": [
