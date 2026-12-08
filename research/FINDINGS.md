@@ -10563,7 +10563,7 @@ D420 derives exact single-point affine certification, quota-colored aggregate sp
 
 ## D421 inverse spectral and physical level selection
 
-D421 integrates assigned old difference shifts on actual tree paths and recovers all gap multiplicities from a rank-monotone potential. Typed forest parity gives the exact structural height criterion, and arbitrary edge-type counts are structurally attainable. Middle-level mass, extreme ownership and shared endpoints restrict numerical realizability. For topology-selected caterpillar sweeps, a supplied compatible restored spectrum admits exact independently selected marked sibling ranks through invariant nested intervals. The mathematical challenge is separate from Director acceptance. [Proofs](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/PROOFS.md) · [Independent challenge](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MATH_REVIEW.md)
+D421 integrates assigned old difference shifts on actual tree paths and recovers all gap multiplicities from a rank-monotone potential. Typed forest parity gives the exact structural height criterion, and arbitrary edge-type counts are structurally attainable. Middle-level mass, extreme ownership and shared endpoints restrict numerical realizability. For topology-selected caterpillar sweeps, a supplied compatible restored spectrum admits exact independently selected marked sibling ranks through invariant nested intervals. The Director partially accepts these exact scopes and rejects height uniqueness and fixed unordered extreme masses. [Separate disposition](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/D421_ACCEPTANCE.md). [Proofs](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/PROOFS.md) · [Independent challenge](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MATH_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10573,7 +10573,7 @@ D421 integrates assigned old difference shifts on actual tree paths and recovers
     "D421"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Inverse spectral and physical level selection for one or two restored names",
   "aliases": [
     "inverse rank potential",
@@ -10588,7 +10588,7 @@ D421 integrates assigned old difference shifts on actual tree paths and recovers
   "ports": "Specified actual old hosts, the named restored vertices, and exact slot and payment ownership.",
   "resources": "Both complete label and edge-difference inventories, cut multiplicities, typed level mass and shared physical edge endpoints.",
   "output": "All inverse gap placements for feasible assignments and exact conditional named restoration, or independently selected ranked ports within the scoped sweep family.",
-  "exclusion": "Independent mathematical challenge is separate from Director acceptance. General compatible source selection on fixed D358 R₀ remains open. No Discovery or ordinary-domain expansion.",
+  "exclusion": "Director acceptance excludes extreme-height uniqueness and fixed unordered extreme masses, corrected in D422. General compatible source selection on fixed D358 R₀ remains open. No Discovery or ordinary-domain expansion.",
   "dependencies": [
     "K-D420-JOINT-QUOTA-SPECTRAL-GROWTH"
   ],
@@ -10600,12 +10600,64 @@ D421 integrates assigned old difference shifts on actual tree paths and recovers
   "disposition": [
     "research/FINDINGS.md::## D421 inverse spectral and physical level selection",
     "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MATH_REVIEW.md",
-    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/CLOSEOUT.md"
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/D421_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/DECISION.md",
     "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SOURCES.md",
     "handoffs/CODEX-20261207-d421-inverse-spectral-selection.md"
+  ],
+  "supersedes": []
+}
+```
+
+## D422 corrected extreme-component orientation
+
+The middle membership is fixed by the incident side of each type-1 component when type 2 is nonempty. Every actual component of the extreme type-2 forest independently orients its two sides and contributes its two-term weighted population factor. Exact name pins and top-two old-owner constraints narrow selectable geometry before graceful realization. A mixed type-1 component blocks independent distinct-host scaling in any realized two-slot leaf ray and gives literal simultaneous-only restoration at its proved scope. D422 checked 12 mixed positives among three bounded matched cells, all PROVISIONAL. There is no complete independent numerical selector. [Proofs](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS_REVIEW.md) · [Scope](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/DECISION.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D422-EXTREME-COMPONENT-ORIENTATION",
+  "investigations": [
+    "D422"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independent extreme components for typed source geometry",
+  "aliases": [
+    "pinned level population polynomial",
+    "three-level tree correction",
+    "joint physical top-two anchor",
+    "mixed extreme paired port"
+  ],
+  "mechanism": "Type-0 contraction, bipartition of type-1 components, independent orientation of the type-2 extreme forest, exact weighted population DP and joint physical rank-band pins.",
+  "input": "Actual typed retained tree, positive fiber populations and selected original deletion with proposed restored spectrum.",
+  "topology": "Actual named tree with type-0 fibers and type-1 components, with named leaf/arm restoration ports.",
+  "domain": "Exact structural height realization and pinned mass selection, shared-endpoint and marked-band projection, and scoped fixed-ray renewal.",
+  "ports": "Actual marked hosts, simultaneous pair holes and joined physical owners of largest two old weights.",
+  "resources": "Exact level-mass coefficients, rank-band domains, old maximum-owner wedge and both target palettes.",
+  "output": "Complete structural component orientations and exact feasibility of the stated population/anchor projection before graceful realization.",
+  "exclusion": "Separate Director disposition pending. Finite Discovery is PROVISIONAL. No universal independent numerical realization or ordinary-domain expansion.",
+  "dependencies": [
+    "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION",
+    "K-D420-JOINT-QUOTA-SPECTRAL-GROWTH"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/PROOFS.md",
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D422 corrected extreme-component orientation",
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/DECISION.md",
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/RESULTS.json",
+    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/AUDIT.md"
   ],
   "supersedes": []
 }

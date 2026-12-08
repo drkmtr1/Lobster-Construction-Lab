@@ -1,0 +1,192 @@
+{
+  "lanes": {
+    "U": {
+      "frames:EXPOSED": 165,
+      "frames:INTERVAL_REJECT": 428,
+      "frames:MARK_REJECT": 156,
+      "frames:SHARED_ENDPOINT_REJECT": 42,
+      "jobs": 405,
+      "mixed_restoration_positive_jobs": 0,
+      "mixed_sources": 0,
+      "reconstruction:POSITIVE": 29,
+      "reconstruction:PROSPECTIVE_SPECTRUM_MISMATCH": 255,
+      "reconstruction:TARGET_PALETTE_REJECT": 132,
+      "reconstruction:entered": 416,
+      "restoration_positive_jobs": 6,
+      "restore_scope:COMPLETE": 405,
+      "source_positive_jobs": 31,
+      "source_scope:COMPLETE": 379,
+      "source_scope:INCOMPLETE: primitive transition cap": 5,
+      "source_scope:SOURCE_BANK_CAP": 21,
+      "sources": 208,
+      "stored_witnesses": 29
+    },
+    "V": {
+      "frames:EXPOSED": 365,
+      "frames:INTERVAL_REJECT": 2640,
+      "frames:MARK_REJECT": 366,
+      "frames:SHARED_ENDPOINT_REJECT": 100,
+      "jobs": 405,
+      "mixed_restoration_positive_jobs": 3,
+      "mixed_sources": 98,
+      "reconstruction:POSITIVE": 41,
+      "reconstruction:PROSPECTIVE_SPECTRUM_MISMATCH": 371,
+      "reconstruction:TARGET_PALETTE_REJECT": 192,
+      "reconstruction:entered": 604,
+      "restoration_positive_jobs": 9,
+      "restore_scope:COMPLETE": 405,
+      "source_positive_jobs": 43,
+      "source_scope:COMPLETE": 362,
+      "source_scope:INCOMPLETE: primitive transition cap": 9,
+      "source_scope:ORIENTATION_CAP": 1,
+      "source_scope:SOURCE_BANK_CAP": 33,
+      "sources": 302,
+      "stored_witnesses": 41
+    },
+    "baseline": {
+      "jobs": 24,
+      "mixed_restoration_positive_jobs": 0,
+      "mixed_sources": 0,
+      "reconstruction:POSITIVE": 370,
+      "reconstruction:TARGET_PALETTE_REJECT": 50926,
+      "reconstruction:entered": 51296,
+      "restoration_positive_jobs": 9,
+      "restore_scope:COMPLETE": 24,
+      "source_positive_jobs": 12,
+      "source_scope:INCOMPLETE: attempted rank assignment cap": 12,
+      "source_scope:SOURCE_BANK_CAP": 12,
+      "sources": 192,
+      "stored_witnesses": 122
+    }
+  },
+  "native_final_sha": "f68c3c8119d592d5b99cc91ddbc4cbcf4cbdb9c5bed1880d10922b45bef88b97",
+  "paired_positive_availability": {
+    "False/False": 396,
+    "False/True": 3,
+    "True/True": 6
+  },
+  "paired_source_availability": {
+    "False/False": 362,
+    "False/True": 12,
+    "True/True": 31
+  },
+  "patterns_sha": "ae16b9c68ad19a5cae83640175e5f949688f4c744893f8fe4107ef5bbc7d5a6c",
+  "release_sha": "aa8f2680ba603fd1dd6b00fde61b1de5bbcc7a2910a19c5b5fc227f5a7fe271a",
+  "retained_mechanisms": {
+    "U": {
+      "ARM_NOT_A_PENDANT_RAY": 1,
+      "F-only": 22,
+      "R-not-P": 6,
+      "no_graceful_proper_subset": 15,
+      "strict_inversion": 1
+    },
+    "V": {
+      "ARM_NOT_A_PENDANT_RAY": 1,
+      "F-only": 22,
+      "R-not-P": 18,
+      "no_graceful_proper_subset": 27,
+      "strict_inversion": 1
+    },
+    "baseline": {
+      "ARM_NOT_A_PENDANT_RAY": 8,
+      "F-only": 16,
+      "P": 92,
+      "R-not-P": 6,
+      "no_graceful_proper_subset": 12,
+      "strict_inversion": 2
+    }
+  },
+  "scope": "The baseline retains first mechanism representatives per source. U/V preserve literal positives.",
+  "selection": {
+    "attempts": 1536,
+    "cells": 405,
+    "patterns_by_family": {
+      "multiple": 192,
+      "one": 165
+    },
+    "unique_patterns": 1535
+  },
+  "status": "PROVISIONAL",
+  "strict_mixed_cells": [
+    {
+      "U": {
+        "frames": {
+          "MARK_REJECT": 2
+        },
+        "ops": 686,
+        "ranks": 0,
+        "restore_scope": "COMPLETE",
+        "restores": 0,
+        "source_scope": "COMPLETE",
+        "sources": 0
+      },
+      "V": {
+        "frames": {
+          "EXPOSED": 5,
+          "MARK_REJECT": 4
+        },
+        "ops": 104156,
+        "ranks": 6326,
+        "restore_scope": "COMPLETE",
+        "restores": 1,
+        "source_scope": "SOURCE_BANK_CAP",
+        "sources": 8
+      },
+      "cell": 8,
+      "log": "case:111:log:15"
+    },
+    {
+      "U": {
+        "frames": {
+          "EXPOSED": 2
+        },
+        "ops": 44576,
+        "ranks": 4554,
+        "restore_scope": "COMPLETE",
+        "restores": 0,
+        "source_scope": "COMPLETE",
+        "sources": 4
+      },
+      "V": {
+        "frames": {
+          "EXPOSED": 3
+        },
+        "ops": 214690,
+        "ranks": 3860,
+        "restore_scope": "COMPLETE",
+        "restores": 6,
+        "source_scope": "SOURCE_BANK_CAP",
+        "sources": 8
+      },
+      "cell": 18,
+      "log": "case:111:log:17"
+    },
+    {
+      "U": {
+        "frames": {
+          "MARK_REJECT": 2
+        },
+        "ops": 612,
+        "ranks": 0,
+        "restore_scope": "COMPLETE",
+        "restores": 0,
+        "source_scope": "COMPLETE",
+        "sources": 0
+      },
+      "V": {
+        "frames": {
+          "EXPOSED": 4,
+          "MARK_REJECT": 2
+        },
+        "ops": 166339,
+        "ranks": 3423,
+        "restore_scope": "COMPLETE",
+        "restores": 5,
+        "source_scope": "SOURCE_BANK_CAP",
+        "sources": 8
+      },
+      "cell": 12,
+      "log": "case:46:log:07"
+    }
+  ]
+}
