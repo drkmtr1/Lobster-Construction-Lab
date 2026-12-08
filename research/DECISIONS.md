@@ -2595,3 +2595,7 @@ D418's separate acceptance at the Director's exact symbolic and audited finite s
 ## Director acceptance of retained R05 mathematics
 
 The Director accepts the exact independently reviewed R05 mathematics and audited retained scope. Producer provenance remains PROVISIONAL and strict ordinary-domain expansion remains unestablished. The separate acceptance and live readback are a prerequisite for the Owner-authorized D419 packet. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md).
+
+## D419 independent growth circulation closeout
+
+S04 RETAIN A7 on original fixed D358 \(R_0\). The 69-role D419 comparison completed on its retained prefixes after separately reviewed qualifying R1 replacement. The first I remains invalidated and fully accounted. Four source jobs remain INCOMPLETE, one corresponding growth role is unentered and R2/R3 are unused and closed. Discovery remains PROVISIONAL with zero checked joint positives and precise retained pair obstructions. Independently reviewed Development and synthesis await Director disposition. C02 KEEP r14/v47, A4 open, MT-15 separate, D398 deferred and D400 STOP. [One closure worksheet](../evidence/validation/D419_GROWTH_CIRCULATION/DECISION.md) · [Terminal handoff](../evidence/validation/D419_GROWTH_CIRCULATION/CLOSEOUT.md)

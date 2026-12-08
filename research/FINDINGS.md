@@ -10451,3 +10451,56 @@ Independently verified R05 certificate data give exact weighted-slot partitions 
   "supersedes": []
 }
 ```
+
+## D419 active-support growth circulation and exact two-bank geometry
+
+D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functional growth circulations with unbounded primitive lengths at a fixed partner port, exact gluing by two-order precedence, same-side visibility and facing-inner pair conditions, the arbitrary-multiplicity bare-star exclusion, and finite residue coverage. The 1,052-source comparison is PROVISIONAL. All 680 locally complete map/lane lists have a named pair obstruction under the stated retained geometry. The reviewed symbolic conclusions await Director disposition. [Proofs](../evidence/validation/D419_GROWTH_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS.md) · [Retained scope](../evidence/validation/D419_GROWTH_CIRCULATION/RESULTS.json)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D419-ACTIVE-SUPPORT-GROWTH-CIRCULATION",
+  "investigations": [
+    "D419"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Active-support growth circulations and paired precedence",
+  "aliases": [
+    "clean cycle banks",
+    "nonclean run balance",
+    "facing-inner parity",
+    "support activation",
+    "residue cylinders"
+  ],
+  "mechanism": "Active width strata, exact local growth kernels and clean circulations, paired affine row projections and dual precedence. Same-side visibility and facing-inner interleaving simplify exact compatibility.",
+  "input": "Independently supplied actual named graceful source, physical growth hosts, old label and difference gap orders and optional retained residuals.",
+  "topology": "Actual support of arbitrary tree or lobster operands, with a scoped constructive long-cycle caterpillar family and concrete R05 support activation.",
+  "domain": "Weighted layout activation on an exact face, certified pure growth on matching finite orders, pinned-port arbitrarily long cycles, exact restricted bare-star obstruction and finite residue coverage.",
+  "ports": "Actual retained physical host and literal old label-gap slots. Preserve coincident tokens and exact target incidence.",
+  "resources": "Both palettes, independent bank parameters, exact crossing and prefix counts, shared precedence and residue compatibility.",
+  "output": "Scoped named growth, exact compatibility tests or supplied-menu structural obstructions.",
+  "exclusion": "D419 symbolic results independently challenged and pending Director disposition. Discovery remains PROVISIONAL; the matched comparison retained no joint positive and does not expand ordinary domains.",
+  "dependencies": [
+    "K-A7-CPS-R05-WEIGHTED-LAYOUT-SUPPLY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D419_GROWTH_CIRCULATION/PROOFS.md",
+    "evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D419 active-support growth circulation and exact two-bank geometry",
+    "evidence/validation/D419_GROWTH_CIRCULATION/MATH_REVIEW.md",
+    "evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D419_GROWTH_CIRCULATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D419_GROWTH_CIRCULATION/DECISION.md",
+    "evidence/validation/D419_GROWTH_CIRCULATION/RESULTS.json",
+    "evidence/validation/D419_GROWTH_CIRCULATION/AUDIT.md",
+    "handoffs/CODEX-20261207-d419-growth-circulations.md"
+  ],
+  "supersedes": []
+}
+```

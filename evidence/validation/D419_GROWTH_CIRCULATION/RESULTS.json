@@ -1,0 +1,4428 @@
+{
+  "active_peaks": {
+    "growth": {
+      "active": 20,
+      "leased": 32
+    },
+    "source": {
+      "active": 19,
+      "leased": 32
+    }
+  },
+  "aggregate_native": {
+    "cpu": 44.671875,
+    "peak": 235405312,
+    "read": 137425548,
+    "write": 485577
+  },
+  "all_host_masks": {
+    "FFF": 680,
+    "FFT": 76,
+    "FTT": 284,
+    "TTT": 12
+  },
+  "counters": {
+    "checks": 2104,
+    "dfs": 14293160,
+    "global_nodes": 4940,
+    "local_tests": 4353256,
+    "operations": 39331059392,
+    "pair_attempts": 6244
+  },
+  "elapsed": 5.616543699987233,
+  "exact_obstructions_on_retained_menus": {
+    "L1 both_above_boundary": 12,
+    "L2 both_above_boundary": 264,
+    "L2 both_below_boundary": 32,
+    "L3 both_above_boundary": 264,
+    "L3 both_below_boundary": 104,
+    "L3 odd_opposite_facing": 4
+  },
+  "lane_dispositions": {
+    "L1 COMPLETE_SELECTED_MENU": 12,
+    "L1 LOCAL_EMPTY": 1040,
+    "L2 COMPLETE_SELECTED_MENU": 296,
+    "L2 LOCAL_EMPTY": 756,
+    "L3 COMPLETE_SELECTED_MENU": 372,
+    "L3 LOCAL_EMPTY": 680
+  },
+  "local_options": {
+    "all": 35238,
+    "host gained from nonclean L3": 658,
+    "long clean_cycle": 1386,
+    "long nonclean": 11260
+  },
+  "mode": "PROVISIONAL retained-only synthesis",
+  "native_sha256": "473c53e600f15b3ccfa7c70f9b91c43389a573ff25485da6d48ceaedee0059a5",
+  "rank_compression_examples": {
+    "L1 F->F": {
+      "base": "H1-all-zero",
+      "base_ordinal": 3,
+      "ordinal": 3,
+      "role": "H1-all-at-0"
+    },
+    "L1 F->T": {
+      "base": "H1-all-zero",
+      "base_ordinal": 0,
+      "ordinal": 0,
+      "role": "H1-all-at-1"
+    },
+    "L2 F->F": {
+      "base": "H1-all-zero",
+      "base_ordinal": 8,
+      "ordinal": 14,
+      "role": "H1-all-at-0"
+    },
+    "L2 T->F": {
+      "base": "H1-all-zero",
+      "base_ordinal": 0,
+      "ordinal": 0,
+      "role": "H1-all-ones"
+    },
+    "L2 T->T": {
+      "base": "H1-all-zero",
+      "base_ordinal": 3,
+      "ordinal": 3,
+      "role": "H1-all-at-0"
+    },
+    "L3 F->F": {
+      "base": "H1-all-zero",
+      "base_ordinal": 8,
+      "ordinal": 14,
+      "role": "H1-all-at-0"
+    },
+    "L3 T->F": {
+      "base": "H1-all-zero",
+      "base_ordinal": 0,
+      "ordinal": 0,
+      "role": "H1-all-ones"
+    },
+    "L3 T->T": {
+      "base": "H1-all-zero",
+      "base_ordinal": 3,
+      "ordinal": 3,
+      "role": "H1-all-at-0"
+    }
+  },
+  "rank_compression_matched_support": {
+    "L1 F->F": 246,
+    "L1 F->T": 10,
+    "L2 F->F": 98,
+    "L2 T->F": 44,
+    "L2 T->T": 114,
+    "L3 F->F": 98,
+    "L3 T->F": 16,
+    "L3 T->T": 142
+  },
+  "raw_receipts": [
+    {
+      "maps": 16,
+      "raw": "db3dff4e0d0f01e3befe2e01cbb594fddb151387b3ff737d4b9522c3b209066e",
+      "receipts": {
+        "growth": "8c85adfd9a25d59cc9ad22f1da6a048e4c042f1c591b668041448131541314b7",
+        "source": "2776492b7eabcca9752b82a7f15c4727cb91ebfbbdff071c9b5c20901ba2f979"
+      },
+      "role": "H1-all-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "51de0c9e99a5ff76cbba011d38b89f0c79f9134597ba0c29f762acec3e7dbaf0",
+      "receipts": {
+        "growth": "885193649e6ce820f45922ab455cc4c33e81c99ded915123e73cfd573d31b9b3",
+        "source": "fe8be103eb4b084ad34463394df82896635f01d1b003cb03f42533be02cc1659"
+      },
+      "role": "H1-all-at-1"
+    },
+    {
+      "maps": 16,
+      "raw": "1c0f52625b5e54baf1ca36264b04079830eafc162246c6097fdf62772b56b875",
+      "receipts": {
+        "growth": "48960896164674f2105d1cc6ab59ff9bdb1f7d3b2fe1020b5f5f79f529b9fac2",
+        "source": "dd1a72dbf0e0a160c65ae94ba5b4e639fbf909464dd981f14a3c1aa2e8911e5f"
+      },
+      "role": "H1-all-at-2"
+    },
+    {
+      "maps": 16,
+      "raw": "b9badac4a5c21a90019496dc17b34fb71c4f77e25953f88eaf8c7b1beb869ee9",
+      "receipts": {
+        "growth": "a24f92911f8f69d45e448a011a1f4493d751a63264e5b71f247eeb66305a399e",
+        "source": "90e4a2211eabcb6bd32d894c07d91f8a2ada6e5a02728106a7a82596471c32f8"
+      },
+      "role": "H1-all-at-3"
+    },
+    {
+      "maps": 16,
+      "raw": "ecd641113b5811dd2246899ea37fbfda7e62b61a178dbac8a17356eca1195dab",
+      "receipts": {
+        "growth": "571d06b09e18c5c572d724261d3fe3ca5146590f79555aa44f8991c1b651cd44",
+        "source": "8ac9269082cc45db71a5356c3e16b0fb515bba0375b3383fc0bd1091f9eeabf2"
+      },
+      "role": "H1-all-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "382724605693c9f237d20177a2018247ff396eae05c1759a81ebdea0f6eb4ae7",
+      "receipts": {
+        "growth": "99da051278a7699715cb1fd5ba9ef9e931f98501c8c9824afe39c48afd607619",
+        "source": "10eb19aa228e7ff85dcefa27d59ec40877d09c016f68702b6d38ba9dc85e9f2d"
+      },
+      "role": "H1-all-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "d91a1276e5bf5b9e9e3f9a05535a106efe7a49bdf41591cd80c57cf0b762e5a4",
+      "receipts": {
+        "growth": "14ff7a33514f83fcd9e2c0851ccf3fb1b3a195bae9b42abe73de88879c1775a2",
+        "source": "defa8a2a2ba369519a5858f8e1a08c3b577feafd93baaa12c68a95049951bfd1"
+      },
+      "role": "H1-all-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "ea1d5745398ef29a5d800f97e756d0e780c2e743fb5cedead8487b15dd123bcb",
+      "receipts": {
+        "growth": "fd3e2efcf3e29a625b8e06d05e40c878a0d70ef94210578cb541eccd0ac82de0",
+        "source": "f15a4988bc40467b469cbe6b1093457266ab5a932f9aa3a876447fce8c457e0e"
+      },
+      "role": "H1-all-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "84d6390e1d0edd5267119846b523350d7e0f1dfcc8ea48bd05f8b672a313bf13",
+      "receipts": {
+        "growth": "e5c45028ee124cf9fed2013a1fb414e3a68fa8a77c705f9d3d7e6ba379437cc4",
+        "source": "196e51d2433bbcc3df802895cd38a072c84c930a73925046c40739d72f268613"
+      },
+      "role": "H1-leaves-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "3cdaa6093c2ad40fcf002684185053d3884aeedcc6809bf64652fc5cbc596581",
+      "receipts": {
+        "growth": "864b25ea6d8e948c2ac0ac1f644c8da948f356e104ebeaa9aaeeca3c9804b0f0",
+        "source": "e7e9b50c5dca8f77c3cfa488e8a98db075d9a186238622ccc81c646412f0c0f1"
+      },
+      "role": "H1-leaves-at-3"
+    },
+    {
+      "maps": 16,
+      "raw": "19ccfc421a0ebe77152fba4fb9d059a62a04276d3e944e6b48d8a740a7f03e4e",
+      "receipts": {
+        "growth": "69980ab451064586caac6c7f17a5d3cb122a9760d6bdc809a74583fb00231f37",
+        "source": "5971cd2c882e87d30ef0b44102f30c82ccfa63a196a97dff28bfb9e0a464bb71"
+      },
+      "role": "H1-leaves-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "2317ef8eb3c2d8f997749c626393a716be3288bac5b5c3cc9fb97df817959e93",
+      "receipts": {
+        "growth": "9bd8df24c4435e66e1476d5ad0b73dcaea5d7867dd3dd54977bf7c8bec4351b2",
+        "source": "e4b0b8fbe604476de1e8f568af5de2ba1e729d0b04639ea717904f976dc1e4ac"
+      },
+      "role": "H1-leaves-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "c1b690fe1387b7278f7d86904a6ecb834bcc2211eb2636179837db095755944d",
+      "receipts": {
+        "growth": "1cf6bd8d03bc2d5e5d63d7b420e448ca113e23904d6471c7e7fb02baf06b0549",
+        "source": "f1e13f4f97a8054162c5973569cabbab50ef757191c315bb07e544777c86b177"
+      },
+      "role": "H1-leaves-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "140fb038408e827726f91c592b73db93fcb7d751cb65bcba73b8e438c8e19a02",
+      "receipts": {
+        "growth": "35279944a09c9a36b9bc476a4b73629ae10d13f647b335ea19f809b22d1e5992",
+        "source": "d60c0631604f9312093364141dcdf82e8cdd81b78706aa75e0a9c44a2145edd3"
+      },
+      "role": "H1-leaves-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "a1653663a49fa0c7ccea8dc8cb8e2a243f4993a9cba4abc4fdf7a972f3548571",
+      "receipts": {
+        "growth": "cd72e2edbe25769acaf618a0d33acd21fa9237b58eb46a62404aa058240bcaa9",
+        "source": "4731d091de09e7bf68bea4fc80059403f2453abffb01a81e8018caa1963aefa6"
+      },
+      "role": "H2-all-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "68017e6a3bbd0b139fc435c87b85a2a870de3ee9cae93e315fe5d94b3bfb4cfb",
+      "receipts": {
+        "growth": "044c687881192b8ec8092855ddba24680d261f319a456f4e534539582e368e25",
+        "source": "5bbc5d032116792cc5756952f3f8ee6598585141167ade6ce8c0db775275b133"
+      },
+      "role": "H2-all-at-1"
+    },
+    {
+      "maps": 16,
+      "raw": "2e902651d6ddee56d4601011efefdf1aa4971274d42a3aee201923d508031350",
+      "receipts": {
+        "growth": "a2f07e19123e8cd3ef06f8cec163aa2d38b659168ef7397579a22098fbd3b7ca",
+        "source": "fd04618b88f97f97d29f482f144f5ae02fdd1fe1c82eda48fceb12b3ecd13cfc"
+      },
+      "role": "H2-all-at-2"
+    },
+    {
+      "maps": 16,
+      "raw": "b7a33292032681073d07a6edc8f442449bda59e0036c0d7039dac8a46492346a",
+      "receipts": {
+        "growth": "d9e34bb7b3b1608cf3d1b032202de8493abd847f87486f060628452a38980a6b",
+        "source": "db72800ad1e7ae165a6b80c426b157afb5c0d53cbcc13576b8f503df1ddffa7e"
+      },
+      "role": "H2-all-at-3"
+    },
+    {
+      "maps": 16,
+      "raw": "0956ae964e149879eb835d4d10ca44d2e867e2b0be549b06c8582e9421b89fb7",
+      "receipts": {
+        "growth": "99a2311ac9b07096d2a56a89d1f9e6cc12fb4ef06f365199f4a781a9a0edfb9c",
+        "source": "90bcefd218595bfd54bed3cb89ab081c4d4d8fbb09c8a1920d95d9f4f72251ca"
+      },
+      "role": "H2-all-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "ab0b1f065df77523d1acdaa34737a759fb0728494df31addf948b86ca11fbd04",
+      "receipts": {
+        "growth": "1dd10134b8fcd5952e7a4dad8328307a3f01d54fccc14eb19b6faa48914e116e",
+        "source": "37af33dcb4759745fa82108eca14d136eab9ca2cd811572139186401c2ce021f"
+      },
+      "role": "H2-all-at-b:1:1"
+    },
+    {
+      "maps": 16,
+      "raw": "30b1ea72a5b9a72172092d67cac09b79f70270f7e02bb1e985238e3269ad1c5d",
+      "receipts": {
+        "growth": "a4119aa3d74f800200bd7995fab90e9b1299cc4cc12427b75ee39c2ad5b199ec",
+        "source": "672473e94f780e077d735033fbef6a7abbbbae3aad6fa24413f8261fc3d89e0a"
+      },
+      "role": "H2-all-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "5b36acf08717088e2e73cd515ecdfded8033becbb4e0ce246372d1679e33d2dc",
+      "receipts": {
+        "growth": "3f661f2f6e5ff59f9c947f9dfde0950e704d074f2271fcecc3dab364fb15639a",
+        "source": "a891de54b06c78ab369ab72d9cdcedd65cdf0a8bfd229226ee41528923c3744e"
+      },
+      "role": "H2-all-at-b:2:1"
+    },
+    {
+      "maps": 4,
+      "raw": "e105584d4e8bd20cc221d68d5c530bee70ebd75e010479b0d0eda347c43a1fda",
+      "receipts": {
+        "growth": "0ac19993934fc753f41288ea009f198ccc4d7393c90044d8d0b461a57d69b9bc",
+        "source": "cc035dc7edc84a03572054ea4599232542bae85aec64213e14094ba625f0ed7f"
+      },
+      "role": "H2-all-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "872c200b2bf579b0fd42cec740d1437c4111ba4fa488842926cc8957b6e92a73",
+      "receipts": {
+        "growth": "c609c2207013299e7aaf8448af2a0759fed2514a1401a887b390da8bd78c5294",
+        "source": "413fe8b09904d5b31e64585a7c47e83b5e6b82d953c70862f3faa9593b580045"
+      },
+      "role": "H2-all-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "935e1ec13a7a5664a5c60f11a8520b93634c09f1ce880c745751b1fa7cbd4af9",
+      "receipts": {
+        "growth": "7498fadb8f73c58c794f1c4b2246ad7fbb258d212a24c70a1c5f33ef34fd470e",
+        "source": "c519a6d93fbdb7705f68dc258f9c76a5864007c8eaab25a5726db16103680e6a"
+      },
+      "role": "H2-leaves-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "3f9c57615a7917a3f93566ff552fd560a843a7c10534281f5de531f23fc5f325",
+      "receipts": {
+        "growth": "84626932a976e36e4bfff777bf0f4579f836f99e1655700eb4a5967f9f49f9a1",
+        "source": "ae0a3c61d769ea1102a903e34683b6e0c9bf4aa4912d63b6113db4b90c64fa42"
+      },
+      "role": "H2-leaves-at-3"
+    },
+    {
+      "maps": 16,
+      "raw": "526b6f2bedb7bffff7dd9f96aba3ce18c639a91787c5e534f720cc8c09284338",
+      "receipts": {
+        "growth": "9ae3eb6e1e341c7ba8388cb0765e5e4144cc4785995ebf4e36a9d5d8b9d26390",
+        "source": "225cc25cfc1cd1dee3c7b071ee895b545f494b18668e59a2af8dfc7a27d41f26"
+      },
+      "role": "H2-leaves-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "715596b37c7be28251d10ec1b76525c66f9fd4d5344d4028f64ba89915ec2044",
+      "receipts": {
+        "growth": "2ba99811029af1819477ad4da64ab5fbbfb52ecd95185b0a1764e8663359f26f",
+        "source": "1e9be08e18c5838ef254bf542dfea84ac0af18ac3aae0e7813375ee18b75393a"
+      },
+      "role": "H2-leaves-at-b:1:1"
+    },
+    {
+      "maps": 16,
+      "raw": "e87c73c9423fcff7c54c551c1052ff9925aa416bc9b195385ef7ba078ddba4fd",
+      "receipts": {
+        "growth": "f9857b52c3dd81df6e5237744cb1705ebf37cae3df84931dbaad2458d8973d19",
+        "source": "e22d3da3f542494b557de9888bdef9ddb030b60ed7b70daf66a8d5aa030306f4"
+      },
+      "role": "H2-leaves-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "ad1b6533b79fc5cb6e6dc284c08f2d17a580d31d9bb42076b9a034a3f75f9823",
+      "receipts": {
+        "growth": "890dfc48591d9ac064108394d944379484378586d5072757f09769fb0246b021",
+        "source": "d65f6948078ca172c1c8b1902aa62fda3e9791311053af424c73b544507b964b"
+      },
+      "role": "H2-leaves-at-b:2:1"
+    },
+    {
+      "maps": 16,
+      "raw": "7ea4f2385e6ac045206f3953f32b99f3ae4649f0832b1497511e6c2d939324a7",
+      "receipts": {
+        "growth": "7ede9c081eb67255cbd074e79e19f04afa87c409395c7171323c538c78ba0d1f",
+        "source": "6a8da4507a61d08ad46395574f3dc3af7a3e38923ffaf6428981a3cbfdb4ac2d"
+      },
+      "role": "H2-leaves-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "05af4429c8f3ef3339da1f593802d33007277c25b1c0c64073bac0bd1377985d",
+      "receipts": {
+        "growth": "fa05368b8dbe7ba0c10b19c1299c2144444204525251e05956ca4818e5ee6e08",
+        "source": "f209a975cfcc36f95cf858aa8b0adb822d05d2f91206a437ab2668924abe8e28"
+      },
+      "role": "H2-leaves-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "96f320039603549f0b9d113bf7882d29b7b5d6d0c2a83048c9a50c100b0a4b78",
+      "receipts": {
+        "growth": "4a0f9798abc7b47011bd3175d51de47ed8eb3f1cc56785a06f51be12542e3326",
+        "source": "3e80c4041bf79dcdbb3b4b937ab896f033a9af853840689259e861ddde7681d4"
+      },
+      "role": "H3-all-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "6f64524ba312410b65fc36570f945b98561de9536b41b3350bf180690c3f7a83",
+      "receipts": {
+        "growth": "00bcdcc97c5d0e43acb29f64c7dd8ecd776daac268e4ca3a34df7e7ce397a844",
+        "source": "19e2f6f97ab5f019a1882f61a7c9795fd340f696f416526574c49a7fb96770ea"
+      },
+      "role": "H3-all-at-1"
+    },
+    {
+      "maps": 16,
+      "raw": "f9e8bb51975efa5bb7ebb4bb16accc699475dde9e5bb1668efb926386a96f05f",
+      "receipts": {
+        "growth": "121b256fe563662524fe50094c569f778bc8e9647114d77bb47c8427fad2af7d",
+        "source": "106780f95d7d2fdbab9ca31e3dd843c32cfd8966df6447a708b863740a1f3771"
+      },
+      "role": "H3-all-at-2"
+    },
+    {
+      "maps": 16,
+      "raw": "8770d0ba9847244ddfc73f2483042b1325324100cb93323ab2340b122a9732fa",
+      "receipts": {
+        "growth": "866bae28abcc74467ec69e41964c392e3be8922b38225ef32661b1d1a4b0896a",
+        "source": "881f1b6a2533850dbaec46cf5420d36062a26230184cd9c66609f8b9b6706241"
+      },
+      "role": "H3-all-at-3"
+    },
+    {
+      "maps": 16,
+      "raw": "e5c94c25267cd063666ab99e98a5bfc9ab7420132076e0c492eb473b3236478c",
+      "receipts": {
+        "growth": "aeca04d7beb34c239821926b409619388e85d816c290670dd93fa93a3ebb06b2",
+        "source": "481e2fce2590eb4d2f52702584836b8ea8696efe94594ae637e2ea4e657f8d47"
+      },
+      "role": "H3-all-at-4"
+    },
+    {
+      "maps": 16,
+      "raw": "e8425d0ea692fc163a08021c430dc05b0eef8671b687429de77c52829102a2e4",
+      "receipts": {
+        "growth": "bad6fdee402fe58f2fd79e61d50b925943717eb666f2887bc2685eb442a4df65",
+        "source": "2407ad83675b580d707734077a11a4ad8a828492d884842359aa8e3782819ede"
+      },
+      "role": "H3-all-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "7ad8c957f934d44a0a5d9560104a1460498ab39f9af39ff971e86deb068fe32c",
+      "receipts": {
+        "growth": "7668bacdbaae9c45f3f90d1ac8e2a41d7e47e0cb0c16dd7b2dead44534da82d8",
+        "source": "eabfd6f43f30c8017a9b5a70839fc8d1dcc57f4dd4da2d8353da25097b6eeda6"
+      },
+      "role": "H3-all-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "42eb301f81a5c460d60bdc33aaa5676d392f2cdacbccf6dc00a5a9a4e1abb4f3",
+      "receipts": {
+        "growth": "a87752d6a6a1049f99e3c01db676a2d5dd5e215050bb662b77e108ae240e0932",
+        "source": "e86042020426b42871ebe2ae41bc6f76b3b180a6d84c4a1ae808b8cdf0f8ef13"
+      },
+      "role": "H3-all-at-b:3:0"
+    },
+    {
+      "maps": 4,
+      "raw": "8bef7192b472b5e4b86d9d168d211b485da8aadb1d017bde8f38a41e571a2afb",
+      "receipts": {
+        "growth": "293829a837c617a239fe1e90d85b75277cc68700a3c8d16e0ffd9278b327533d",
+        "source": "49e3efad7818856a432b3dfe3cd83b97bdb8713f14fa3c52fab413dff5e5b51c"
+      },
+      "role": "H3-all-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "5bb31edb49f0e814f0ab5281be4b2403cea9ef60dfc7886d02ea9d04f21cdadd",
+      "receipts": {
+        "growth": "dac6248b8325ad6c47bd92155a67e0e76cbc53b8d3354bd0296b19df459aec3a",
+        "source": "61f34186b36c1cc11e03f576a9d042d109539515292a40f95305287141b6ab4c"
+      },
+      "role": "H3-all-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "1922e51292ce8c45fa6a9d5ebcff37ef3dbb497d872fc112a8e8da51f165a70f",
+      "receipts": {
+        "growth": "262e055715152e43cc99f53a41d93647f59070650a124a2843cb815dee32b740",
+        "source": "4c4357803910d7fdaf378ef07193a70ba0518f439c141d7fb09e37b4b115f9aa"
+      },
+      "role": "H3-leaves-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "ff46b9e224a5f69b5880644969723c44b46feac260608502bae07b0b0562ef31",
+      "receipts": {
+        "growth": "dcaf467bd13dece6293f6de8dc75c0ff975792e9a3a7e9ac23e046a4dc1e8792",
+        "source": "ac64ee3404af31767595952fee49e6c05dbbc60c1e0e8008ffae1825bc00185c"
+      },
+      "role": "H3-leaves-at-4"
+    },
+    {
+      "maps": 16,
+      "raw": "660c3bf2c33704d79599990ec70981580970e239794a25d051447e729aa6d0be",
+      "receipts": {
+        "growth": "7ce7855701bdd84759c3fbbff8a2b0a72eaf3ef2265429776b10d28e6d93ffe5",
+        "source": "2193e026a222cc950bcfd3629c1360c85796ce82b2295c1512c5112ceb325e95"
+      },
+      "role": "H3-leaves-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "75f6d9e84cf56ca219daee15ae4d33f8f2fffed271ce775ba240d3416db6c22d",
+      "receipts": {
+        "growth": "89d550fd053f9aa57cc9f837aeedb82efdd9c53f6e2347dc91263ba9b8e1765e",
+        "source": "305b65d6016f98cba2b4a1c6bea135530bfd7e7addd5939b85429517101e3dc9"
+      },
+      "role": "H3-leaves-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "a3eec6627158d313a8bb3b1c65bc389e9c59fd167eaa1b7bdba859c71152ff19",
+      "receipts": {
+        "growth": "9262e9e8f8dd93ce0d4ef965b0c052f8fe176f79f7fc481161993c5540427dfb",
+        "source": "cdfa3302ecca9d804493983ba712c617d30a97ece1ac6927d08c735b4c38dfac"
+      },
+      "role": "H3-leaves-at-b:3:0"
+    },
+    {
+      "maps": 16,
+      "raw": "20eab3cabb285b13e826ee44c70fd7d81c73861b9387deeb269dec47433b3f8f",
+      "receipts": {
+        "growth": "44922e8f27395aff155c86d86ac33d2b206ac0b12faa5c5c32b11ed4bdec7f42",
+        "source": "c46692d62a1c3482565a769f4b6cd5e11931cea17f399cc8fe1cf96d6401e360"
+      },
+      "role": "H3-leaves-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "0cc92ef4cb59d1e1f523ac4d967182ee04c0cf985c34242fcacebd3ef886e47a",
+      "receipts": {
+        "growth": "fae42f99b2d5d697584148ca9430643c76e842d6e77c484dea89e3153187c738",
+        "source": "092740b9ecd356d88896d92530b77f8e476f21c3107038f2cbc064038af6821e"
+      },
+      "role": "H3-leaves-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "485e9d9d6f0362f875ae6de1b612c1548c80b5c78fb7c42a57f426311653fc53",
+      "receipts": {
+        "growth": "c97b2dbd9b560e7b160262a99457b788763edbd94e9bd1989e965f6a4764bbfb",
+        "source": "865f353d2d4ade8e3111fdd881dabd71ceebc7a5352b2164437ac2ed902aa1ba"
+      },
+      "role": "H4-all-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "ec57b0ab2e38132f4b2ffec8c2f3258118ec6857c4d21d56d3a0ac2adb633357",
+      "receipts": {
+        "growth": "b92a34500dcf95d69dd626d4908fa362b4c13d17531b561b20942424c7f0de77",
+        "source": "be62be51b77f3b023766c852314d24476b93a723141881d0ff72f07c5b4d709f"
+      },
+      "role": "H4-all-at-1"
+    },
+    {
+      "maps": 16,
+      "raw": "6301e012f3b1a241c489f3f85a6cfe4a373b6fd1cc62d2cc99c514fb563bff49",
+      "receipts": {
+        "growth": "78148699848377701972fab3cd3115caa5109542f7c99f570fe92d262e4faaac",
+        "source": "b80f2e1f1f65827af5a5cc823d45c18a8038eb02938854ec9c6be4b43acca041"
+      },
+      "role": "H4-all-at-2"
+    },
+    {
+      "maps": 16,
+      "raw": "9ca0ab420f77a4aba66facd4f74c750c80b3788de543ec71791273413bfb7bcd",
+      "receipts": {
+        "growth": "06c4dbaebd0c83ebe8a51ee014636de725af780619ec003133f641a9fb39b8fb",
+        "source": "bf624cc16bef4c685224fffe40c7c8e8a7536f54b1be77cf86e6b97081973e9a"
+      },
+      "role": "H4-all-at-3"
+    },
+    {
+      "maps": 16,
+      "raw": "c795bd6f589bcc4dd00657918afbf417c0b518cee6c9d145c717092cc0265bf7",
+      "receipts": {
+        "growth": "4f45cd393dcb7818697155b97f9f0b9aea5fc6455d23f6d063e5dca4a64f6a16",
+        "source": "5ec889e0c3d8420e9a688ecdbbb08e81da7dc5f175879088aef7fa51fa3b3741"
+      },
+      "role": "H4-all-at-4"
+    },
+    {
+      "maps": 16,
+      "raw": "a1511f7969b1f3c94ef17cfc1e1e74efb246b523e362716371c787ac96bcd3e3",
+      "receipts": {
+        "growth": "62d95d3f08e30bc9061e29f2fa1d06624862166bd9476aaebc4f6b7b79a3f55b",
+        "source": "c06d8c7d7cb9830368e3fb0af8866a9d52b8bf10230af0f27676f58dcd202de4"
+      },
+      "role": "H4-all-at-5"
+    },
+    {
+      "maps": 16,
+      "raw": "26dfb0c7b501e13f35d84f981b555c4cd2b2807d9ad34a315b2ae94ab9ade8e7",
+      "receipts": {
+        "growth": "66aad9502fbe793115f415f0342420c4a2f36c500d31259dd1d02800ea993ff6",
+        "source": "7b1397426ba4be8a09207a30f052ddeb9a3e38c8687a37c1656cc3688b4d9519"
+      },
+      "role": "H4-all-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "e995616ebc8823a16a65a4ef20ef225be2c63277bdda07a9337dbf68cbf9848b",
+      "receipts": {
+        "growth": "c1489d77c0647a85b221952597510d2046fa5cd560c47ee7d3a7c20f835d1bab",
+        "source": "52ac0873f2da7e09543f1dc3cce475e0a654c45c33278664405115dc67f50368"
+      },
+      "role": "H4-all-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "664aafad37ccb3dde0828ec86fc6901a7bc9076517fcb87774c86290a6af41e6",
+      "receipts": {
+        "growth": "104c01d228dcb8a275049ef9cab51a9781cc92c3ff13156ff6894da0d9f57260",
+        "source": "51278ee270540efb6dced07500324e04e25946f5fb4ddc5b6b656f36ae305ef1"
+      },
+      "role": "H4-all-at-b:3:0"
+    },
+    {
+      "maps": 16,
+      "raw": "c5d09177e34b1cffbb5c4db9ba7a031fa0beee37968c5dd2164688ccb2027edd",
+      "receipts": {
+        "growth": "0dadb7200114d7fac53d7fb2f7a3544c9e4d9ef588714faedb9c0e7c79d55f82",
+        "source": "53582974f50e586aa7e734dec7498b6cd153df0ac0f2b8416776cc4b314af083"
+      },
+      "role": "H4-all-at-b:4:0"
+    },
+    {
+      "maps": 4,
+      "raw": "3f22ad5d36aabf71e9cb7b7088037275d2de2e5095fbc474fd0c6a09ba3883a3",
+      "receipts": {
+        "growth": "cc581d611a5492bc54cf515d34ebdfb7659c443c2fe0767b6933ae5371d20aec",
+        "source": "ac30a1b030b253e88ab08e281f8373a3ba58bac29c801261f8ebfbadd380e02e"
+      },
+      "role": "H4-all-ones"
+    },
+    {
+      "maps": 16,
+      "raw": "5939b2da86d29a6c35b8b92076d26997f9783d62bddcb00a6dcfe45c45123b93",
+      "receipts": {
+        "growth": "7197d5b3768ca96f4e8671bd7397629efe2be27eaf56f8f12671725ad690954b",
+        "source": "22bfac1a01ad10315d46cbecf7fc2426940504a9732808c9d9a3e9288a386d62"
+      },
+      "role": "H4-all-zero"
+    },
+    {
+      "maps": 16,
+      "raw": "988057472d853d6a5ea731750a22f42fd075ec811dca8eacb42c935bfac13348",
+      "receipts": {
+        "growth": "51d2d972bcd28ee3d4d89bd0009413c0f830bab49b1ce4bcd61b94f14fcc071c",
+        "source": "6e9c725b310aacd013b90ea9c4d2cde91238f5a2f5f45fcacd5a3731652bf871"
+      },
+      "role": "H4-leaves-at-0"
+    },
+    {
+      "maps": 16,
+      "raw": "4f09a1de222b515c5307cd81375dfde6b3b127fadcf1f1d7011ac001414ac5a5",
+      "receipts": {
+        "growth": "1ee9c7cf073f289edb3be8fb3f267c83707beabe9a5d008030514efdbc72a377",
+        "source": "a68a0124f0192e5c40c3bc72d4cdeab2d804d7da34d33cf663edc4625d4d27d4"
+      },
+      "role": "H4-leaves-at-5"
+    },
+    {
+      "maps": 16,
+      "raw": "d374e770e85227edbf6f10e8f0755250005ab7e376e417268c709ff5255539ea",
+      "receipts": {
+        "growth": "3341e492c83acaacf5f39fe89c177857e77d03d50ee9c42dcc4aa4f63926ec40",
+        "source": "729b460287e7f4cd3c29643862510a773a604ddf54dd3d2b14a0f6a9d2e58163"
+      },
+      "role": "H4-leaves-at-b:1:0"
+    },
+    {
+      "maps": 16,
+      "raw": "f789dcc0b923de39e02faa27eeb69a89db4203f209c37929124248cb81d26a7e",
+      "receipts": {
+        "growth": "3cc9496105b737c5d52ae9cab9a37268d7abc1528aca8dd429d38d1f7e7397ce",
+        "source": "dc27245d09f7d2d3f8e3b39051bc7ba494bb0a29cf125774601b80ec7ee0149f"
+      },
+      "role": "H4-leaves-at-b:2:0"
+    },
+    {
+      "maps": 16,
+      "raw": "566a6cc0246cd168bff96e1d56e1b2a6cd53623ba48c7bd09ed9271756f73631",
+      "receipts": {
+        "growth": "7abdcc9040620cab3ac15ed204e90e18a86cce20596b2d573900b0d706e43f62",
+        "source": "cb92a29f63f18148a337b7412204a379eb25b9ebba0ac5fd680929e847df2307"
+      },
+      "role": "H4-leaves-at-b:3:0"
+    },
+    {
+      "maps": 16,
+      "raw": "b4e923509f80eab4b9278c06d239e8b515d2ccb7f8f5097dd12366cfb881a184",
+      "receipts": {
+        "growth": "e33fa765cd6ec5fe7f5d2fbafbd13c401d97934c7bcaaef855b41fabfdec807e",
+        "source": "a9d5b4656cc9e996885a69dc471e8698d7a75e09dfbdd4c944dc54d8e1f0dbab"
+      },
+      "role": "H4-leaves-at-b:4:0"
+    },
+    {
+      "maps": 16,
+      "raw": "338edfef4cd60f1540754684082703d3b6bc5ef127d05089ff96bb6cd4efd9fb",
+      "receipts": {
+        "growth": "0f584dd881794121a8aebf5637e787f3d8256b942b78a3dd67d23203eb2305fe",
+        "source": "29d58c4c212dc294e049a368b046124f5ea4cade8648292616a563cac501a86b"
+      },
+      "role": "H4-leaves-zero"
+    }
+  ],
+  "release_sha256": "191c51b94ffd5a1998f0192c42e650d91efcd54763206bec7c99c7b5a2811297",
+  "residual_summary": {
+    "H1 all ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "maps": 16
+    },
+    "H1 all single": {
+      "L1": 8,
+      "L2": 44,
+      "L3": 44,
+      "maps": 96
+    },
+    "H1 all zero": {
+      "L1": 0,
+      "L2": 6,
+      "L3": 6,
+      "maps": 16
+    },
+    "H1 leaves ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "maps": 16
+    },
+    "H1 leaves single": {
+      "L1": 0,
+      "L2": 16,
+      "L3": 16,
+      "maps": 64
+    },
+    "H1 leaves zero": {
+      "L1": 0,
+      "L2": 6,
+      "L3": 6,
+      "maps": 16
+    },
+    "H2 all ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "maps": 4
+    },
+    "H2 all single": {
+      "L1": 0,
+      "L2": 56,
+      "L3": 92,
+      "maps": 128
+    },
+    "H2 all zero": {
+      "L1": 0,
+      "L2": 16,
+      "L3": 16,
+      "maps": 16
+    },
+    "H2 leaves ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "maps": 16
+    },
+    "H2 leaves single": {
+      "L1": 0,
+      "L2": 24,
+      "L3": 60,
+      "maps": 96
+    },
+    "H2 leaves zero": {
+      "L1": 0,
+      "L2": 16,
+      "L3": 16,
+      "maps": 16
+    },
+    "H3 all ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "maps": 4
+    },
+    "H3 all single": {
+      "L1": 2,
+      "L2": 28,
+      "L3": 28,
+      "maps": 128
+    },
+    "H3 all zero": {
+      "L1": 0,
+      "L2": 6,
+      "L3": 6,
+      "maps": 16
+    },
+    "H3 leaves ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 4,
+      "maps": 16
+    },
+    "H3 leaves single": {
+      "L1": 0,
+      "L2": 16,
+      "L3": 16,
+      "maps": 80
+    },
+    "H3 leaves zero": {
+      "L1": 0,
+      "L2": 6,
+      "L3": 6,
+      "maps": 16
+    },
+    "H4 all ones": {
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "maps": 4
+    },
+    "H4 all single": {
+      "L1": 2,
+      "L2": 32,
+      "L3": 32,
+      "maps": 160
+    },
+    "H4 all zero": {
+      "L1": 0,
+      "L2": 4,
+      "L3": 4,
+      "maps": 16
+    },
+    "H4 leaves ones": {
+      "maps": 0
+    },
+    "H4 leaves single": {
+      "L1": 0,
+      "L2": 16,
+      "L3": 16,
+      "maps": 96
+    },
+    "H4 leaves zero": {
+      "L1": 0,
+      "L2": 4,
+      "L3": 4,
+      "maps": 16
+    }
+  },
+  "residue_domains": [],
+  "retained_examples": {
+    "FFT": {
+      "map_index": 4,
+      "mask": "FFT",
+      "obstructions": [
+        [
+          "L3",
+          {
+            "hosts": [
+              "b:2:1",
+              "b:1:0"
+            ],
+            "kind": "both_below_boundary",
+            "local_words": [
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  2,
+                  4,
+                  6
+                ],
+                [
+                  1,
+                  3,
+                  5,
+                  7
+                ]
+              ]
+            ],
+            "ranks": [
+              4,
+              7
+            ]
+          }
+        ]
+      ],
+      "options": [
+        [
+          {
+            "gaps": [
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              3
+            ],
+            "thresholds": [
+              3
+            ]
+          },
+          {
+            "gaps": [
+              4,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              3,
+              3
+            ],
+            "thresholds": [
+              3,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              6
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              6
+            ],
+            "thresholds": [
+              6
+            ]
+          },
+          {
+            "gaps": [
+              7
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              7
+            ],
+            "thresholds": [
+              7
+            ]
+          },
+          {
+            "gaps": [
+              8
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              8
+            ],
+            "thresholds": [
+              8
+            ]
+          },
+          {
+            "gaps": [
+              9
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              9
+            ],
+            "thresholds": [
+              9
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4
+            ],
+            "origin": [
+              "nonclean",
+              "one_two"
+            ],
+            "payments": [
+              2,
+              4
+            ],
+            "thresholds": [
+              null,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              6,
+              6
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              6,
+              6
+            ],
+            "thresholds": [
+              6,
+              6
+            ]
+          },
+          {
+            "gaps": [
+              6,
+              7
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              6,
+              7
+            ],
+            "thresholds": [
+              6,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              6,
+              8
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              6,
+              8
+            ],
+            "thresholds": [
+              6,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              6,
+              9
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              6,
+              9
+            ],
+            "thresholds": [
+              6,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              7,
+              7
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              7,
+              7
+            ],
+            "thresholds": [
+              7,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              7,
+              8
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              7,
+              8
+            ],
+            "thresholds": [
+              7,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              7,
+              9
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              7,
+              9
+            ],
+            "thresholds": [
+              7,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              8,
+              8
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              8,
+              8
+            ],
+            "thresholds": [
+              8,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              8,
+              9
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              8,
+              9
+            ],
+            "thresholds": [
+              8,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              9,
+              9
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              9,
+              9
+            ],
+            "thresholds": [
+              9,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              5
+            ],
+            "thresholds": [
+              5,
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              6
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              6
+            ],
+            "thresholds": [
+              null,
+              3,
+              6
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              7
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              7
+            ],
+            "thresholds": [
+              null,
+              3,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              8
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              8
+            ],
+            "thresholds": [
+              null,
+              3,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              9
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              9
+            ],
+            "thresholds": [
+              null,
+              3,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5,
+              6
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              5,
+              6
+            ],
+            "thresholds": [
+              5,
+              2,
+              null,
+              6
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "thresholds": [
+              5,
+              2,
+              null,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5,
+              8
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              5,
+              8
+            ],
+            "thresholds": [
+              5,
+              2,
+              null,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5,
+              9
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              5,
+              9
+            ],
+            "thresholds": [
+              5,
+              2,
+              null,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              2,
+              4,
+              4
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              2,
+              4,
+              4
+            ],
+            "thresholds": [
+              null,
+              null,
+              3,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              6,
+              6
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              6,
+              6
+            ],
+            "thresholds": [
+              null,
+              3,
+              6,
+              6
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              6,
+              7
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              6,
+              7
+            ],
+            "thresholds": [
+              null,
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "thresholds": [
+              null,
+              3,
+              6,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              6,
+              9
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              6,
+              9
+            ],
+            "thresholds": [
+              null,
+              3,
+              6,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              7,
+              7
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              7,
+              7
+            ],
+            "thresholds": [
+              null,
+              3,
+              7,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              7,
+              8
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              7,
+              8
+            ],
+            "thresholds": [
+              null,
+              3,
+              7,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              7,
+              9
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              7,
+              9
+            ],
+            "thresholds": [
+              null,
+              3,
+              7,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              8,
+              8
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              8,
+              8
+            ],
+            "thresholds": [
+              null,
+              3,
+              8,
+              8
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              8,
+              9
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              8,
+              9
+            ],
+            "thresholds": [
+              null,
+              3,
+              8,
+              9
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              9,
+              9
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              2,
+              4,
+              9,
+              9
+            ],
+            "thresholds": [
+              null,
+              3,
+              9,
+              9
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              1
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              5
+            ],
+            "thresholds": [
+              5
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              1
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              5,
+              5
+            ],
+            "thresholds": [
+              5,
+              5
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4
+            ],
+            "origin": [
+              "nonclean",
+              "one_two"
+            ],
+            "payments": [
+              4,
+              2
+            ],
+            "thresholds": [
+              null,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              5
+            ],
+            "origin": [
+              "nonclean",
+              "one_two"
+            ],
+            "payments": [
+              4,
+              1
+            ],
+            "thresholds": [
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              3,
+              2
+            ],
+            "thresholds": [
+              2,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean",
+              "one_two"
+            ],
+            "payments": [
+              3,
+              1
+            ],
+            "thresholds": [
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              2,
+              4
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              5,
+              4,
+              2
+            ],
+            "thresholds": [
+              5,
+              null,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              2,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              5,
+              4,
+              1
+            ],
+            "thresholds": [
+              5,
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              5,
+              3,
+              1
+            ],
+            "thresholds": [
+              5,
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              1,
+              2,
+              4
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              5,
+              5,
+              4,
+              2
+            ],
+            "thresholds": [
+              5,
+              5,
+              null,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              1,
+              2,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              5,
+              5,
+              4,
+              1
+            ],
+            "thresholds": [
+              5,
+              5,
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              1,
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              5,
+              5,
+              3,
+              1
+            ],
+            "thresholds": [
+              5,
+              5,
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              2,
+              4,
+              4
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              4,
+              4,
+              2,
+              2
+            ],
+            "thresholds": [
+              null,
+              null,
+              3,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              2,
+              4,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              4,
+              4,
+              2,
+              1
+            ],
+            "thresholds": [
+              null,
+              null,
+              3,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              2,
+              5,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              4,
+              4,
+              1,
+              1
+            ],
+            "thresholds": [
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              3,
+              4,
+              4
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              4,
+              3,
+              2,
+              2
+            ],
+            "thresholds": [
+              null,
+              2,
+              3,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              4,
+              3,
+              2,
+              1
+            ],
+            "thresholds": [
+              null,
+              2,
+              3,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              3,
+              5,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              4,
+              3,
+              1,
+              1
+            ],
+            "thresholds": [
+              null,
+              2,
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3,
+              4,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              3,
+              3,
+              2,
+              1
+            ],
+            "thresholds": [
+              2,
+              2,
+              3,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3,
+              5,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              3,
+              3,
+              1,
+              1
+            ],
+            "thresholds": [
+              2,
+              2,
+              null,
+              null
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              3
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              2
+            ],
+            "thresholds": [
+              2
+            ]
+          },
+          {
+            "gaps": [
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              3
+            ],
+            "thresholds": [
+              3
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              5
+            ],
+            "origin": [
+              "nonclean",
+              "one_two"
+            ],
+            "payments": [
+              1,
+              4
+            ],
+            "thresholds": [
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              2,
+              2
+            ],
+            "thresholds": [
+              2,
+              2
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              2,
+              3
+            ],
+            "thresholds": [
+              2,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              4,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              3,
+              3
+            ],
+            "thresholds": [
+              3,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              2,
+              4
+            ],
+            "thresholds": [
+              null,
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              4
+            ],
+            "thresholds": [
+              null,
+              3,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              2,
+              5,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              1,
+              4,
+              4
+            ],
+            "thresholds": [
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              3,
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              2,
+              2,
+              4
+            ],
+            "thresholds": [
+              null,
+              2,
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "thresholds": [
+              null,
+              2,
+              3,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4,
+              4,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              3,
+              3,
+              4
+            ],
+            "thresholds": [
+              null,
+              3,
+              3,
+              null
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              2,
+              4,
+              6
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              6,
+              4,
+              2
+            ],
+            "thresholds": [
+              null,
+              3,
+              6
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              7,
+              5,
+              3,
+              1
+            ],
+            "thresholds": [
+              5,
+              2,
+              null,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              0
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              9
+            ],
+            "thresholds": [
+              9
+            ]
+          },
+          {
+            "gaps": [
+              0,
+              0
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              9,
+              9
+            ],
+            "thresholds": [
+              9,
+              9
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              3,
+              5
+            ],
+            "origin": [
+              "nonclean",
+              "one_two"
+            ],
+            "payments": [
+              1,
+              3
+            ],
+            "thresholds": [
+              2,
+              null
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3,
+              5,
+              5
+            ],
+            "origin": [
+              "nonclean"
+            ],
+            "payments": [
+              1,
+              1,
+              3,
+              3
+            ],
+            "thresholds": [
+              2,
+              2,
+              null,
+              null
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              3
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              2
+            ],
+            "thresholds": [
+              2
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              2,
+              2
+            ],
+            "thresholds": [
+              2,
+              2
+            ]
+          }
+        ]
+      ],
+      "physical_hosts": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "b:1:0",
+        "b:1:1",
+        "b:2:0",
+        "b:2:1"
+      ],
+      "role": "H2-all-at-3",
+      "source": {
+        "labels": {
+          "0": 6,
+          "1": 0,
+          "2": 5,
+          "3": 1,
+          "b:1:0": 7,
+          "b:1:1": 8,
+          "b:2:0": 2,
+          "b:2:1": 4,
+          "residual:3": 3
+        },
+        "source": "bounded exact source-only DFS"
+      },
+      "source_edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "1",
+          "b:1:0"
+        ],
+        [
+          "1",
+          "b:1:1"
+        ],
+        [
+          "2",
+          "b:2:0"
+        ],
+        [
+          "2",
+          "b:2:1"
+        ],
+        [
+          "3",
+          "residual:3"
+        ]
+      ],
+      "source_graph_digest": "6cb8a7db99c9267fd9174bd3631059e5cf355d0d3372082d1a2244235315191a"
+    },
+    "FTT": {
+      "map_index": 0,
+      "mask": "FTT",
+      "obstructions": [
+        [
+          "L2",
+          {
+            "hosts": [
+              "b:1:0",
+              "2"
+            ],
+            "kind": "both_above_boundary",
+            "local_words": [
+              [
+                [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              ],
+              [
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ]
+            ],
+            "ranks": [
+              1,
+              2
+            ]
+          }
+        ],
+        [
+          "L3",
+          {
+            "hosts": [
+              "b:1:0",
+              "2"
+            ],
+            "kind": "both_above_boundary",
+            "local_words": [
+              [
+                [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              ],
+              [
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  5
+                ]
+              ]
+            ],
+            "ranks": [
+              1,
+              2
+            ]
+          }
+        ]
+      ],
+      "options": [
+        [
+          {
+            "gaps": [
+              6
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              6
+            ],
+            "thresholds": [
+              6
+            ]
+          },
+          {
+            "gaps": [
+              7
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              7
+            ],
+            "thresholds": [
+              7
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              2,
+              4
+            ],
+            "thresholds": [
+              4,
+              2
+            ]
+          },
+          {
+            "gaps": [
+              6,
+              6
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              6,
+              6
+            ],
+            "thresholds": [
+              6,
+              6
+            ]
+          },
+          {
+            "gaps": [
+              6,
+              7
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              6,
+              7
+            ],
+            "thresholds": [
+              6,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              7,
+              7
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              7,
+              7
+            ],
+            "thresholds": [
+              7,
+              7
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              3,
+              5
+            ],
+            "origin": [
+              "clean_cycle"
+            ],
+            "payments": [
+              1,
+              3,
+              5
+            ],
+            "thresholds": [
+              5,
+              1,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              1
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              5
+            ],
+            "thresholds": [
+              5
+            ]
+          },
+          {
+            "gaps": [
+              2
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              4
+            ],
+            "thresholds": [
+              4
+            ]
+          },
+          {
+            "gaps": [
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              2
+            ],
+            "thresholds": [
+              2
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              1
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              5,
+              5
+            ],
+            "thresholds": [
+              5,
+              5
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              2
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              5,
+              4
+            ],
+            "thresholds": [
+              5,
+              4
+            ]
+          },
+          {
+            "gaps": [
+              1,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              5,
+              2
+            ],
+            "thresholds": [
+              5,
+              2
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              2
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              4,
+              4
+            ],
+            "thresholds": [
+              4,
+              4
+            ]
+          },
+          {
+            "gaps": [
+              2,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              4,
+              2
+            ],
+            "thresholds": [
+              4,
+              2
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              5
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              3,
+              1
+            ],
+            "thresholds": [
+              1,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              4,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              2,
+              2
+            ],
+            "thresholds": [
+              2,
+              2
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              3
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              1
+            ],
+            "thresholds": [
+              1
+            ]
+          },
+          {
+            "gaps": [
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              2
+            ],
+            "thresholds": [
+              2
+            ]
+          },
+          {
+            "gaps": [
+              5
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              3
+            ],
+            "thresholds": [
+              3
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              1,
+              1
+            ],
+            "thresholds": [
+              1,
+              1
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              1,
+              2
+            ],
+            "thresholds": [
+              1,
+              2
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              5
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              1,
+              3
+            ],
+            "thresholds": [
+              1,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              4,
+              4
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              2,
+              2
+            ],
+            "thresholds": [
+              2,
+              2
+            ]
+          },
+          {
+            "gaps": [
+              4,
+              5
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              2,
+              3
+            ],
+            "thresholds": [
+              2,
+              3
+            ]
+          },
+          {
+            "gaps": [
+              5,
+              5
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              3,
+              3
+            ],
+            "thresholds": [
+              3,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              3,
+              4
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              2,
+              1
+            ],
+            "thresholds": [
+              1,
+              2
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "origin": [
+              "clean_cycle"
+            ],
+            "payments": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "thresholds": [
+              4,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "gaps": [
+              3
+            ],
+            "origin": [
+              "clean_cycle",
+              "one_two"
+            ],
+            "payments": [
+              1
+            ],
+            "thresholds": [
+              1
+            ]
+          },
+          {
+            "gaps": [
+              3,
+              3
+            ],
+            "origin": [
+              "one_two"
+            ],
+            "payments": [
+              1,
+              1
+            ],
+            "thresholds": [
+              1,
+              1
+            ]
+          }
+        ]
+      ],
+      "physical_hosts": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "b:1:0",
+        "b:2:0"
+      ],
+      "role": "H1-all-at-0",
+      "source": {
+        "labels": {
+          "0": 0,
+          "1": 5,
+          "2": 2,
+          "3": 4,
+          "b:1:0": 1,
+          "b:2:0": 3,
+          "residual:0": 6
+        },
+        "source": "D290 caterpillar sweep"
+      },
+      "source_edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "1",
+          "b:1:0"
+        ],
+        [
+          "2",
+          "b:2:0"
+        ],
+        [
+          "0",
+          "residual:0"
+        ]
+      ],
+      "source_graph_digest": "2b4bb81fcef7f7552268e77ea139bd524d1ca182fb87c22e04989e784ec9fa82"
+    },
+    "longest_clean": {
+      "host": "5",
+      "map_index": 2,
+      "mask": "FTT",
+      "option": {
+        "gaps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "origin": [
+          "clean_cycle"
+        ],
+        "payments": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "thresholds": [
+          8,
+          7,
+          4,
+          3,
+          1,
+          2,
+          5,
+          6,
+          9,
+          10
+        ]
+      },
+      "physical_hosts": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "b:1:0",
+        "b:2:0",
+        "b:3:0",
+        "b:4:0"
+      ],
+      "role": "H4-all-at-0",
+      "source": {
+        "labels": {
+          "0": 4,
+          "1": 6,
+          "2": 2,
+          "3": 8,
+          "4": 0,
+          "5": 10,
+          "b:1:0": 3,
+          "b:2:0": 7,
+          "b:3:0": 1,
+          "b:4:0": 9,
+          "residual:0": 5
+        },
+        "source": "D290 caterpillar sweep"
+      },
+      "source_edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "4",
+          "5"
+        ],
+        [
+          "1",
+          "b:1:0"
+        ],
+        [
+          "2",
+          "b:2:0"
+        ],
+        [
+          "3",
+          "b:3:0"
+        ],
+        [
+          "4",
+          "b:4:0"
+        ],
+        [
+          "0",
+          "residual:0"
+        ]
+      ],
+      "source_graph_digest": "c083bcead39bc949457f3c896b860bf916fddbc7794ee45b7dd0cde128b539de"
+    },
+    "odd_opposite_facing": {
+      "lane": "L3",
+      "map_index": 4,
+      "mask": "FFT",
+      "obstruction": {
+        "hosts": [
+          "b:3:0",
+          "b:2:0"
+        ],
+        "kind": "odd_opposite_facing",
+        "local_words": [
+          [
+            [
+              7
+            ]
+          ],
+          [
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ]
+        ],
+        "ranks": [
+          5,
+          8
+        ]
+      },
+      "physical_hosts": [
+        "0",
+        "4",
+        "b:1:0",
+        "b:2:0",
+        "b:3:0"
+      ],
+      "role": "H3-leaves-ones",
+      "source": {
+        "labels": {
+          "0": 11,
+          "1": 0,
+          "2": 1,
+          "3": 10,
+          "4": 4,
+          "b:1:0": 12,
+          "b:2:0": 8,
+          "b:3:0": 5,
+          "residual:0": 3,
+          "residual:4": 7,
+          "residual:b:1:0": 2,
+          "residual:b:2:0": 6,
+          "residual:b:3:0": 9
+        },
+        "source": "bounded exact source-only DFS"
+      },
+      "source_edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "1",
+          "b:1:0"
+        ],
+        [
+          "2",
+          "b:2:0"
+        ],
+        [
+          "3",
+          "b:3:0"
+        ],
+        [
+          "0",
+          "residual:0"
+        ],
+        [
+          "4",
+          "residual:4"
+        ],
+        [
+          "b:1:0",
+          "residual:b:1:0"
+        ],
+        [
+          "b:2:0",
+          "residual:b:2:0"
+        ],
+        [
+          "b:3:0",
+          "residual:b:3:0"
+        ]
+      ],
+      "source_graph_digest": "aacced25f1e87f44ea62010fc4575dfbe99a5c203b59842ef145757f34b0033e"
+    }
+  },
+  "roles": {
+    "H1-all-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "db3dff4e0d0f01e3befe2e01cbb594fddb151387b3ff737d4b9522c3b209066e",
+      "source_sha256": "b9d7dc2e7aa39ae6aba672644c3c941ec68a70994945453016cd4def1114cbe6",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H1-all-at-1": {
+      "local_all_hosts": {
+        "L1": 4,
+        "L2": 14,
+        "L3": 14
+      },
+      "maps": 16,
+      "raw_sha256": "51de0c9e99a5ff76cbba011d38b89f0c79f9134597ba0c29f762acec3e7dbaf0",
+      "source_sha256": "63b6311c6daa16e41f34b6bd32f1f6432d4e46453d42485f304df07ea0d0d40f",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L1 both_above_boundary": 4,
+        "L2 both_above_boundary": 13,
+        "L2 both_below_boundary": 1,
+        "L3 both_above_boundary": 13,
+        "L3 both_below_boundary": 1
+      }
+    },
+    "H1-all-at-2": {
+      "local_all_hosts": {
+        "L1": 4,
+        "L2": 14,
+        "L3": 14
+      },
+      "maps": 16,
+      "raw_sha256": "1c0f52625b5e54baf1ca36264b04079830eafc162246c6097fdf62772b56b875",
+      "source_sha256": "b899914acc47d9d862952009dad6174faf3f51f49deb2a899d35efe11dbfaf40",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L1 both_above_boundary": 4,
+        "L2 both_above_boundary": 13,
+        "L2 both_below_boundary": 1,
+        "L3 both_above_boundary": 13,
+        "L3 both_below_boundary": 1
+      }
+    },
+    "H1-all-at-3": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "b9badac4a5c21a90019496dc17b34fb71c4f77e25953f88eaf8c7b1beb869ee9",
+      "source_sha256": "105ac32136ce8ad22935c71c47bc4945c0dc77ffd9f1ed7feb907b6f9945c94b",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H1-all-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "ecd641113b5811dd2246899ea37fbfda7e62b61a178dbac8a17356eca1195dab",
+      "source_sha256": "66c0cfce5b126bb0a74dcf53f89d14b03a84d48b0e90a9cc63761bc53e017dab",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H1-all-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "382724605693c9f237d20177a2018247ff396eae05c1759a81ebdea0f6eb4ae7",
+      "source_sha256": "f708a3f1bab8514254e3b298de668682886d4548c52a4c852c6744254c95df8b",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H1-all-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "d91a1276e5bf5b9e9e3f9a05535a106efe7a49bdf41591cd80c57cf0b762e5a4",
+      "source_sha256": "dbba3117366a03b59ead65ac3d8b6c26196c6369e39b395e70feabbbbb7357c2",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H1-all-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 6,
+        "L3": 6
+      },
+      "maps": 16,
+      "raw_sha256": "ea1d5745398ef29a5d800f97e756d0e780c2e743fb5cedead8487b15dd123bcb",
+      "source_sha256": "0299238923c8a62b24e170b3c505d84bf1183efa79105283e09385048f219592",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 6,
+        "L3 both_above_boundary": 6
+      }
+    },
+    "H1-leaves-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "84d6390e1d0edd5267119846b523350d7e0f1dfcc8ea48bd05f8b672a313bf13",
+      "source_sha256": "a6f8028807d918841c8eee369fd9e05d7c80a874f739e5668db730dfa026b170",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H1-leaves-at-3": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "3cdaa6093c2ad40fcf002684185053d3884aeedcc6809bf64652fc5cbc596581",
+      "source_sha256": "43e878fdca4660eb1c37d59aaed03a7d65d9c0f525a7406f5792f41cf8a8760e",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H1-leaves-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "19ccfc421a0ebe77152fba4fb9d059a62a04276d3e944e6b48d8a740a7f03e4e",
+      "source_sha256": "8cc1a3ba34badfae49a9ec5a932b1c7d535e73aee00ff5ab9662ea81af18e46c",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H1-leaves-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "2317ef8eb3c2d8f997749c626393a716be3288bac5b5c3cc9fb97df817959e93",
+      "source_sha256": "3baabd8df6f41798c30d3b28fed60c54fbe6828edf64943df735f2fe06d3c0ec",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H1-leaves-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "c1b690fe1387b7278f7d86904a6ecb834bcc2211eb2636179837db095755944d",
+      "source_sha256": "ad164721beab40caee13314afe0278cdbd4df031d6f7111bb5eab05eff74aa47",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H1-leaves-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 6,
+        "L3": 6
+      },
+      "maps": 16,
+      "raw_sha256": "140fb038408e827726f91c592b73db93fcb7d751cb65bcba73b8e438c8e19a02",
+      "source_sha256": "1b81e4e658e9b4ded9554d388ac4e962f872ea8b069a4b46c876614b5e6cd6ba",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 6,
+        "L3 both_above_boundary": 6
+      }
+    },
+    "H2-all-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "a1653663a49fa0c7ccea8dc8cb8e2a243f4993a9cba4abc4fdf7a972f3548571",
+      "source_sha256": "7e557bfcc98f0a50097a154f01466b08ad3a1164a2ca358a22e5bd5b5c53e16c",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H2-all-at-1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 16,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "68017e6a3bbd0b139fc435c87b85a2a870de3ee9cae93e315fe5d94b3bfb4cfb",
+      "source_sha256": "ace7837414334e125b2c278e09396638f0035ab1469ecea6f761081283b226bc",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 16,
+        "L3 both_above_boundary": 16
+      }
+    },
+    "H2-all-at-2": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 16,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "2e902651d6ddee56d4601011efefdf1aa4971274d42a3aee201923d508031350",
+      "source_sha256": "67fb2b3be716e052fbfc76cfcf6d9c9d28f058a6ec32015418c222cbc95f756e",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 16,
+        "L3 both_above_boundary": 16
+      }
+    },
+    "H2-all-at-3": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "b7a33292032681073d07a6edc8f442449bda59e0036c0d7039dac8a46492346a",
+      "source_sha256": "6d5c1a27a51e9488f24b1ea95b574ec1c3d336c8feb67e581d0c4c2b08161433",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4,
+        "L3 both_below_boundary": 12
+      }
+    },
+    "H2-all-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "0956ae964e149879eb835d4d10ca44d2e867e2b0be549b06c8582e9421b89fb7",
+      "source_sha256": "6d3bbdfae2c6f56eeb691841b10c967f8ca8b0faebc21bd2a25c4ae18948722b",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H2-all-at-b:1:1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "ab0b1f065df77523d1acdaa34737a759fb0728494df31addf948b86ca11fbd04",
+      "source_sha256": "bc6e311c24ba0fbdc335a9bf0a18f84e28b58e6cc6b0c84d96d4e1864bb7dbd7",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H2-all-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "30b1ea72a5b9a72172092d67cac09b79f70270f7e02bb1e985238e3269ad1c5d",
+      "source_sha256": "f051bd2863748cf81a08ebd36d91b8b5346fa37769584d3ed0fc76be4aad3863",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4,
+        "L3 both_below_boundary": 12
+      }
+    },
+    "H2-all-at-b:2:1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "5b36acf08717088e2e73cd515ecdfded8033becbb4e0ce246372d1679e33d2dc",
+      "source_sha256": "929057b3ec9413f8c6283e9796d97a5fa97fc945925f05bd1287711e6780ae16",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4,
+        "L3 both_below_boundary": 12
+      }
+    },
+    "H2-all-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 4,
+      "raw_sha256": "e105584d4e8bd20cc221d68d5c530bee70ebd75e010479b0d0eda347c43a1fda",
+      "source_sha256": "db9f28b11635ca27095ab785d4ff30c008f70a2263412450cfe3a823e5de420c",
+      "source_status": "INCOMPLETE",
+      "structural_obstructions": {}
+    },
+    "H2-all-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 16,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "872c200b2bf579b0fd42cec740d1437c4111ba4fa488842926cc8957b6e92a73",
+      "source_sha256": "a9998f7c124acf55b559764823e0c26193370808e7422010d11f91ad4cccfef2",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 16,
+        "L3 both_above_boundary": 16
+      }
+    },
+    "H2-leaves-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "935e1ec13a7a5664a5c60f11a8520b93634c09f1ce880c745751b1fa7cbd4af9",
+      "source_sha256": "6eef233976aa655fa8ef2a08b16f28e2b6ff85860fb9e8f63ed04505886a62d9",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H2-leaves-at-3": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "3f9c57615a7917a3f93566ff552fd560a843a7c10534281f5de531f23fc5f325",
+      "source_sha256": "79b2e659bdfaf7cf21c0c3cc3418c64c29aae2e5b7cac2e2c08ce1bbe37c55dd",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4,
+        "L3 both_below_boundary": 12
+      }
+    },
+    "H2-leaves-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "526b6f2bedb7bffff7dd9f96aba3ce18c639a91787c5e534f720cc8c09284338",
+      "source_sha256": "e526cc50a76fd70571e1a294cd383cee317378fec75fbb1eb8e361a1d7c57083",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H2-leaves-at-b:1:1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "715596b37c7be28251d10ec1b76525c66f9fd4d5344d4028f64ba89915ec2044",
+      "source_sha256": "444d10c392d1e50c46d0e7fcb4a91c35bf8cafdb3c2730d4f73b8c5f673f2f12",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H2-leaves-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "e87c73c9423fcff7c54c551c1052ff9925aa416bc9b195385ef7ba078ddba4fd",
+      "source_sha256": "72e3b2c2d527e0be46205ce69106902bc56c4bbd7613986207daa92aee99871f",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4,
+        "L3 both_below_boundary": 12
+      }
+    },
+    "H2-leaves-at-b:2:1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "ad1b6533b79fc5cb6e6dc284c08f2d17a580d31d9bb42076b9a034a3f75f9823",
+      "source_sha256": "e412f404d06c4cb062eef9ae7c192fadc1e2e7569d11210720aeb982c119aed5",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4,
+        "L3 both_below_boundary": 12
+      }
+    },
+    "H2-leaves-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "7ea4f2385e6ac045206f3953f32b99f3ae4649f0832b1497511e6c2d939324a7",
+      "source_sha256": "812cef9634d9995385c291bc3b7cbf9dcd61619a8dfc27317ab5a623d5cee11f",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H2-leaves-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 16,
+        "L3": 16
+      },
+      "maps": 16,
+      "raw_sha256": "05af4429c8f3ef3339da1f593802d33007277c25b1c0c64073bac0bd1377985d",
+      "source_sha256": "6d47d30d4d34aeb73d492411a5e274884aad78dcedbb1b7c41a75a56c47783fd",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 16,
+        "L3 both_above_boundary": 16
+      }
+    },
+    "H3-all-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "96f320039603549f0b9d113bf7882d29b7b5d6d0c2a83048c9a50c100b0a4b78",
+      "source_sha256": "43016e651e3036fa109e02d398039d91c05fb4689879913f0652d0d850132a0c",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-all-at-1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "6f64524ba312410b65fc36570f945b98561de9536b41b3350bf180690c3f7a83",
+      "source_sha256": "f7e4fede83cde3f785d0d98f0415480cebddcdc67ecc45db05cf36c66ea74202",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H3-all-at-2": {
+      "local_all_hosts": {
+        "L1": 2,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "f9e8bb51975efa5bb7ebb4bb16accc699475dde9e5bb1668efb926386a96f05f",
+      "source_sha256": "dfdd4906f636048fb2c65d34727c593fcc8fe0e0abe3904713944a85b0c073ef",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L1 both_above_boundary": 2,
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H3-all-at-3": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "8770d0ba9847244ddfc73f2483042b1325324100cb93323ab2340b122a9732fa",
+      "source_sha256": "3f296c62c0a1a56c0ab2b273865aabf709c48ea65dcae8735baba6f18abbb0da",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H3-all-at-4": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "e5c94c25267cd063666ab99e98a5bfc9ab7420132076e0c492eb473b3236478c",
+      "source_sha256": "8e720cfbf96a2bb1498e9b958468fd6bf6a118c9a83894dec08a74872d995193",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-all-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "e8425d0ea692fc163a08021c430dc05b0eef8671b687429de77c52829102a2e4",
+      "source_sha256": "e43cc52fd8f8fd1a6d6897517133cfee139367e7499fdef2532be2f18e46106d",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-all-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "7ad8c957f934d44a0a5d9560104a1460498ab39f9af39ff971e86deb068fe32c",
+      "source_sha256": "d7afd751d398ee5a487960e984a649bd188f7ed23de8c7727a77443bbb32c204",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H3-all-at-b:3:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "42eb301f81a5c460d60bdc33aaa5676d392f2cdacbccf6dc00a5a9a4e1abb4f3",
+      "source_sha256": "ed6cd9aa026f079d2643f3fcc87719ff66e602fb188d058d074958a313a136f8",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-all-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 4,
+      "raw_sha256": "8bef7192b472b5e4b86d9d168d211b485da8aadb1d017bde8f38a41e571a2afb",
+      "source_sha256": "c51e596e902b3606daa113db2e804c338e57e9779e092020048f1d73f24b2167",
+      "source_status": "INCOMPLETE",
+      "structural_obstructions": {}
+    },
+    "H3-all-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 6,
+        "L3": 6
+      },
+      "maps": 16,
+      "raw_sha256": "5bb31edb49f0e814f0ab5281be4b2403cea9ef60dfc7886d02ea9d04f21cdadd",
+      "source_sha256": "c203404d11e1882c810aa2a870b47c326cbcb8ce3bdd8f5407564b0bfd6c2b1b",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 6,
+        "L3 both_above_boundary": 6
+      }
+    },
+    "H3-leaves-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "1922e51292ce8c45fa6a9d5ebcff37ef3dbb497d872fc112a8e8da51f165a70f",
+      "source_sha256": "9cd6a886b4221e1b38928828ad8734692fe5df79d6cd327ce6ce77c95963e022",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-leaves-at-4": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "ff46b9e224a5f69b5880644969723c44b46feac260608502bae07b0b0562ef31",
+      "source_sha256": "9b6a2561968c206ffe46f8c6e4e8429599e76ae55f55a47202bcd2bbfd97b6a0",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-leaves-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "660c3bf2c33704d79599990ec70981580970e239794a25d051447e729aa6d0be",
+      "source_sha256": "365679aed624063a3d49678c75cd52e8eb078dd4f35a9e101bf894a2ab685fd7",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-leaves-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "75f6d9e84cf56ca219daee15ae4d33f8f2fffed271ce775ba240d3416db6c22d",
+      "source_sha256": "2d03778f2f3a5125cef5e99f2b5601dec219744d4bc98880efb3366be31c2f9d",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H3-leaves-at-b:3:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "a3eec6627158d313a8bb3b1c65bc389e9c59fd167eaa1b7bdba859c71152ff19",
+      "source_sha256": "060e50c0d5816c130d55c1f99a14cb8cd4caf20ef37120d8f598899298096f27",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 2,
+        "L2 both_below_boundary": 2,
+        "L3 both_above_boundary": 2,
+        "L3 both_below_boundary": 2
+      }
+    },
+    "H3-leaves-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "20eab3cabb285b13e826ee44c70fd7d81c73861b9387deeb269dec47433b3f8f",
+      "source_sha256": "84ba1587c7505f9349d8f2e0f0af0a8d0fd67a801942036357f7f86af2c1bb24",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L3 odd_opposite_facing": 4
+      }
+    },
+    "H3-leaves-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 6,
+        "L3": 6
+      },
+      "maps": 16,
+      "raw_sha256": "0cc92ef4cb59d1e1f523ac4d967182ee04c0cf985c34242fcacebd3ef886e47a",
+      "source_sha256": "06f83c1110b7b44e6d6fef6237aa9faec4df180529918c8f09e9765a48d4b1ec",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_below_boundary": 6,
+        "L3 both_below_boundary": 6
+      }
+    },
+    "H4-all-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "485e9d9d6f0362f875ae6de1b612c1548c80b5c78fb7c42a57f426311653fc53",
+      "source_sha256": "305eb44c3737f3fc722589ae1301a4acd8de160cb2c8ca4c66ca45e4e13e0294",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-1": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "ec57b0ab2e38132f4b2ffec8c2f3258118ec6857c4d21d56d3a0ac2adb633357",
+      "source_sha256": "2eec4b2b5bf812537443699b7bba0f72376eb3563194435ab46dd6f508bcccc9",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-2": {
+      "local_all_hosts": {
+        "L1": 1,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "6301e012f3b1a241c489f3f85a6cfe4a373b6fd1cc62d2cc99c514fb563bff49",
+      "source_sha256": "13b6642c2fb2c296e94ac3c8381a4a8c5979d7e5a8ab55768e344cb549c7b319",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L1 both_above_boundary": 1,
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-3": {
+      "local_all_hosts": {
+        "L1": 1,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "9ca0ab420f77a4aba66facd4f74c750c80b3788de543ec71791273413bfb7bcd",
+      "source_sha256": "10d91b1e58132abf5577f5eef9c315c19e0761aca9ff6e76099556a71f49251b",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L1 both_above_boundary": 1,
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-4": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "c795bd6f589bcc4dd00657918afbf417c0b518cee6c9d145c717092cc0265bf7",
+      "source_sha256": "9d5f8c0e32a443ae1452a3bdf80f7ea603dd1ad8482c8575078f26aeddbc0071",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-5": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "a1511f7969b1f3c94ef17cfc1e1e74efb246b523e362716371c787ac96bcd3e3",
+      "source_sha256": "5449afa30102fa4e28ce96ee206a04306a6c1b8e9d0a9a8abd2ed0c1151a0383",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "26dfb0c7b501e13f35d84f981b555c4cd2b2807d9ad34a315b2ae94ab9ade8e7",
+      "source_sha256": "e8b590dcde30d79c9654d0908cb3f634b9d4efe6c8b52b63976b006b14b64ca9",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "e995616ebc8823a16a65a4ef20ef225be2c63277bdda07a9337dbf68cbf9848b",
+      "source_sha256": "2c7e8b3ef52f9e5186affbb567ce85acce092e2a58706baf1cce3f2d849f9b8d",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H4-all-at-b:3:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "664aafad37ccb3dde0828ec86fc6901a7bc9076517fcb87774c86290a6af41e6",
+      "source_sha256": "1b8145ff1fe66a5ce0eaa7f22c0c3c656e6bcf0ad18b92f8f55c1281f03495a9",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H4-all-at-b:4:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "c5d09177e34b1cffbb5c4db9ba7a031fa0beee37968c5dd2164688ccb2027edd",
+      "source_sha256": "6300968d07bae7fb50d23889d3063b355904240fd4a53f7c03b0735b3ec58ec2",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-all-ones": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 4,
+      "raw_sha256": "3f22ad5d36aabf71e9cb7b7088037275d2de2e5095fbc474fd0c6a09ba3883a3",
+      "source_sha256": "cc07ab7fecd20feddedf6ea4012e6c12e95b7d81a4ce768c188018422bfe3b14",
+      "source_status": "INCOMPLETE",
+      "structural_obstructions": {}
+    },
+    "H4-all-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "5939b2da86d29a6c35b8b92076d26997f9783d62bddcb00a6dcfe45c45123b93",
+      "source_sha256": "874aeb35beef277f2745826dc9dc5b955bc597a3e5c1b4b0786ee6e8047a10e0",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-leaves-at-0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "988057472d853d6a5ea731750a22f42fd075ec811dca8eacb42c935bfac13348",
+      "source_sha256": "0dd11b37fd04a0ac1c07878a8053ef91d1c7cc91db4429e0a9ef18de09866340",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-leaves-at-5": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "4f09a1de222b515c5307cd81375dfde6b3b127fadcf1f1d7011ac001414ac5a5",
+      "source_sha256": "8ee8cb4e0f45255d3902ed291517652e76b4514f8a2ce228c257e9536d309ea4",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-leaves-at-b:1:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "d374e770e85227edbf6f10e8f0755250005ab7e376e417268c709ff5255539ea",
+      "source_sha256": "29388865f5334d2c1474fc1c596fd34578c6f483a58e1cdc28ba378d7a7e31c3",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-leaves-at-b:2:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "f789dcc0b923de39e02faa27eeb69a89db4203f209c37929124248cb81d26a7e",
+      "source_sha256": "1fd7d97f1e596bde85f2902ed470f5d91b6d2ae8272df69f583f4c6fd24b33fb",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H4-leaves-at-b:3:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 0,
+        "L3": 0
+      },
+      "maps": 16,
+      "raw_sha256": "566a6cc0246cd168bff96e1d56e1b2a6cd53623ba48c7bd09ed9271756f73631",
+      "source_sha256": "4e1360fd7081061fa48df6cbef7e62bf76776ab81ea0acfc1d2d2acb6473207d",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {}
+    },
+    "H4-leaves-at-b:4:0": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "b4e923509f80eab4b9278c06d239e8b515d2ccb7f8f5097dd12366cfb881a184",
+      "source_sha256": "b09c0b0a96e5d86ad36bfba9778f7e8ebb3acfd7d40e1c7e137164c3406a3137",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    },
+    "H4-leaves-ones": {
+      "local_all_hosts": {},
+      "maps": 0,
+      "raw_sha256": null,
+      "source_sha256": "43ad064ac4f485374d5226ba12cfeb9426a558ced1d73687a0f8ba5ec4e0064b",
+      "source_status": "INCOMPLETE",
+      "structural_obstructions": {}
+    },
+    "H4-leaves-zero": {
+      "local_all_hosts": {
+        "L1": 0,
+        "L2": 4,
+        "L3": 4
+      },
+      "maps": 16,
+      "raw_sha256": "338edfef4cd60f1540754684082703d3b6bc5ef127d05089ff96bb6cd4efd9fb",
+      "source_sha256": "249e785a242bb41c733cce3449acb3bf979270653a9d4cca00476bf9eee3958d",
+      "source_status": "PREFIX_16",
+      "structural_obstructions": {
+        "L2 both_above_boundary": 4,
+        "L3 both_above_boundary": 4
+      }
+    }
+  },
+  "roster_sha256": "4538b3bbad7bcd5a97f895dfcdd86ae4ff1e19a395aaa29108ac9bbb5814eaef",
+  "source_maps": 1052,
+  "sources": {
+    "INCOMPLETE": 4,
+    "PREFIX_16": 65
+  },
+  "unselected_local_options": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 154
+  }
+}
