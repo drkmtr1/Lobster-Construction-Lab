@@ -1,0 +1,48 @@
+{
+  "I_conservative_scientific_charge": {
+    "checks": 1408,
+    "dfs": 8000000,
+    "global_nodes": 19200000,
+    "local_tests": 249728,
+    "operations": 2280000000000,
+    "pair_attempts": 19200000
+  },
+  "admission": "e1bf80b247f486e39c5f041f1fe6d7f902b598f3",
+  "allocation": "R1",
+  "entered_uncertain": [
+    "H1-leaves-at-0",
+    "H1-leaves-at-3",
+    "H1-leaves-ones",
+    "H1-leaves-zero"
+  ],
+  "failed_files": {
+    "H1-leaves-at-0-source/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-at-0-source/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-at-3-source/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-at-3-source/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-ones-source/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-ones-source/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-zero-source/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "H1-leaves-zero-source/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "failing_role": "H1-leaves-at-b:1:0",
+  "failure": "WinError 123 in output.mkdir before Popen for literal colon-containing role. Previous workers were terminated by closing the shared Job.",
+  "freeze": "4538b3bbad7bcd5a97f895dfcdd86ae4ff1e19a395aaa29108ac9bbb5814eaef",
+  "independent_review": "PASS",
+  "initial_local": "runs/d419-circulation-4e63/I",
+  "invalidated": "I",
+  "maximal_uncertain_native_charge": {
+    "cpu": 2400,
+    "elapsed": 900,
+    "read": 536870912,
+    "write": 1073741824
+  },
+  "observations": "Read-only reviewer independently matched all 138 components, the two required encoded lifecycle phases, all five disposable native hashes and drained seals, the original I release, and all eight preserved initial pipe byte identities.",
+  "recovery_controls_sha256": "d3ac1f530f562c846ec6debd57bde5d2770eb4f1ffe75093aa13141aba990012",
+  "release_I_sha256": "df629cef89a7b8cc7e14d6d04666e64aa06b6e5a96e43660c4d764a1694ed063",
+  "reviewer_snapshot": {
+    "controls": "19f68be4eb76bfbd0fe667252cd9764a7d77e717bf29852f95efef54590ce04d",
+    "runner": "85934d186bc4cde2f9f1803022f0c100eb480723b3849b1b6cc514d69ae6e8c1"
+  },
+  "unentered_initial_roles": 65
+}

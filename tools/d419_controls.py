@@ -5,14 +5,15 @@ from itertools import accumulate
 import json
 from pathlib import Path
 import sys
+from urllib.parse import unquote
 from zipfile import ZipFile
 
 tools = Path(__file__).resolve().parent
 sys.path[:0] = [str(tools),str(tools.parent)]
 from a7_cps_r05_verify import Layout, canonical
 from d419_growth import growth, local_programs, pair_projections, precedence_order, visible
-from d419_inputs import DOC, FIXTURE, Limit, Meter, PER_ROLE, ROOT, digest, named_core, put, require, role
-from d419_run import launch
+from d419_inputs import DOC, FIXTURE, Limit, Meter, PER_ROLE, ROOT, digest, freeze, named_core, put, require, role
+from d419_run import launch, phase_key
 from lcl.model import build_graph, graph_digest
 from lcl.verify import verify_certificate
 
@@ -108,8 +109,19 @@ def mathematics(output):
 
 
 def native(output):
+    names={}
+    for row in freeze()["roles"]:
+        for phase in ("source","growth"):
+            literal=row["key"]
+            slug=phase_key(literal,phase)
+            require(unquote(slug.removesuffix("-"+phase))==literal and
+                    not set(slug).intersection("\\/:*?\"<>|") and slug.casefold() not in names and
+                    not slug.endswith((".", " ")),"Role alias or unsafe native component")
+            names[slug.casefold()]=literal
+    require(len(names)==138,"Missing role/phase path controls")
     g=named_core(3,{})
-    row=role("fixture",g,["0","1","2"],[])
+    key="fixture-at-b:1:0"
+    row=role(key,g,["0","1","2"],[])
     scope=output/"DISPOSABLE.json"
     put(scope,dict(purpose=FIXTURE,roles=[row]))
     controls={}
@@ -117,25 +129,29 @@ def native(output):
                         ("force",{}),("io",{"job_write":64*1024})):
         result=launch(scope,output/mode,mode=mode,fixture_guards=guards)
         require(result["within_allocation"] and result["shared_job"]["active_processes"]==0,"Undrained Job fixture")
-        source=result["source"].get("fixture",{})
+        source=result["source"].get(key,{})
+        # Reproduce the WinError path error through the same native lease path.
+        require(":" not in phase_key(key,"source") and
+                (output/mode/phase_key(key,"source")/"NATIVE.json").is_file(),"Unsafe role path")
         if mode=="lifecycle":
-            require("fixture" in result["growth"] and not result["lost"],"Incomplete isolated lifecycle")
+            require(key in result["growth"] and not result["lost"],"Incomplete isolated lifecycle")
         elif mode=="memory":
             require(source["status"]=="MEMORY_DENIED","No native memory denial")
         elif mode=="force":
-            require(result["native"]["fixture-source"]["killed"],"Native force guard did not execute")
+            require(result["native"][phase_key(key,"source")]["killed"],"Native force guard did not execute")
         else:
             require(source["status"]=="INCOMPLETE","Expected native guard did not stop")
         controls[mode]=dict(native_sha256=digest((output/mode/"NATIVE.json").read_bytes()),
                             isolated_read=result["physical"]["read"],isolated_write=result["physical"]["write"],
-                            cpu=result["physical"]["cpu"],elapsed=result["elapsed"],drained=True)
+                            cpu=result["physical"]["cpu"],elapsed=result["elapsed"],drained=True,
+                            literal_role=key,safe_directory=phase_key(key,"source"))
     try:
         launch(scope,output/"lifecycle",mode="lifecycle")
     except ValueError as exc:
         require("Exclusive" in str(exc),"Wrong fresh-output guard")
     else:
         raise ValueError("Duplicate output was not rejected")
-    return controls
+    return controls|{"issued_safe_components":len(names)}
 
 
 if __name__=="__main__":

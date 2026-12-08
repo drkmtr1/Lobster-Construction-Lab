@@ -9,6 +9,7 @@ import shutil
 import subprocess
 import sys
 import time
+from urllib.parse import quote
 
 tools = Path(__file__).resolve().parent
 sys.path[:0] = [str(tools),str(tools.parent)]
@@ -32,6 +33,27 @@ RECORDS = ("ISSUED_SCOPE.md","DECISION.md","PROOFS.md","MATH_REVIEW.md","FROZEN.
            "FREEZE_REVIEW.md","CONTROLS.json","READINESS.md","ADMISSION.md")
 
 
+def phase_key(key,phase):
+    """Reversibly encode literal role names as Windows-safe components."""
+    return quote(key,safe="")+"-"+phase
+
+
+def allocation_records(out):
+    require(out.parent==ALLOCATION and out.name in ("I","R1") and not out.exists() and
+            not any((out.parent/r).exists() for r in ("R2","R3")),"Unbound or already spent allocation")
+    if out.name=="R1":
+        recovery = json.loads((DOC/"RECOVERY_R1.json").read_bytes())
+        initial = out.parent/"I"
+        require(initial.is_dir() and recovery["allocation"]=="R1" and recovery["invalidated"]=="I" and
+                recovery["freeze"]==sha(DOC/"FROZEN.json") and recovery["independent_review"]=="PASS",
+                "Replacement has no reviewed initial invalidation")
+        observed = {p.relative_to(initial).as_posix():sha(p) for p in initial.rglob("*") if p.is_file()}
+        require(observed==recovery["failed_files"],"Invalidated attempt bytes changed")
+        return ("RECOVERY_R1.json","RECOVERY_R1.md","CONTROLS_R1.json")
+    require(not (out.parent/"R1").exists(),"Replacement namespace already used")
+    return ()
+
+
 def binding(roster,out):
     def git(*args):
         return subprocess.check_output(["git",*args],cwd=ROOT).decode().strip()
@@ -41,8 +63,8 @@ def binding(roster,out):
             "Unverified live clean D419 authority")
     require(len([w for w in git("worktree","list","--porcelain").splitlines() if w.startswith("worktree ")])==1,
             "Sole execution checkout required")
-    require(roster==DOC/"FROZEN.json" and out==ALLOCATION/"I" and not any(
-        (out.parent/r).exists() for r in ("I","R1","R2","R3")), "Unbound or already spent I")
+    records = RECORDS + allocation_records(out)
+    require(roster==DOC/"FROZEN.json","Expected tracked original freeze")
     require(sha(roster)==sha(DOC/"FROZEN.json"),"Freeze does not match tracked admission")
     runtime = Path(sys.executable).resolve().parent
     runtime_paths = list(runtime_files())+[runtime/p for p in (
@@ -51,7 +73,7 @@ def binding(roster,out):
         "DLLs/_hashlib.pyd","DLLs/_ctypes.pyd","DLLs/libcrypto-3.dll","DLLs/libffi-8.dll",
         "vcruntime140.dll","vcruntime140_1.dll",
     )]
-    inputs = set([ROOT/p for p in SOURCES]+[DOC/p for p in RECORDS]+runtime_paths)
+    inputs = set([ROOT/p for p in SOURCES]+[DOC/p for p in records]+runtime_paths)
     for module in tuple(sys.modules.values()):
         for attribute in ("__file__","__cached__"):
             path = getattr(module,attribute,None)
@@ -61,7 +83,7 @@ def binding(roster,out):
                     inputs.add(path)
     hashes = {(p.relative_to(ROOT).as_posix() if p.is_relative_to(ROOT) else
                "runtime/"+p.relative_to(runtime).as_posix()):sha(p) for p in inputs}
-    return dict(main=head,freeze=sha(roster),output=out.relative_to(ROOT).as_posix(),allocation="I",
+    return dict(main=head,freeze=sha(roster),output=out.relative_to(ROOT).as_posix(),allocation=out.name,
                 sources=hashes,shared=SHARED,guards=GUARDS)
 
 
@@ -76,7 +98,8 @@ def launch(roster,out,*,admitted=None,mode="science",fixture_guards=None):
     require(out.is_relative_to(ROOT/"runs") and not out.exists(),"Exclusive ignored output required")
     require(scope["purpose"]==(SCIENCE if science else FIXTURE),"Fixture/science mismatch")
     if science:
-        require(admitted==identity and wire(scope)==wire(freeze()) and out==ALLOCATION/"I" and
+        allocation_records(out)
+        require(admitted==identity and wire(scope)==wire(freeze()) and
                 fixture_guards is None,"Unadmitted input or guard")
     bounds, reservations = budgets(scope)
     guards = GUARDS | (fixture_guards or {})
@@ -115,7 +138,7 @@ def launch(roster,out,*,admitted=None,mode="science",fixture_guards=None):
         return None
 
     def earlier(key):
-        done = native.get(f"{key}-source")
+        done = native.get(phase_key(key,"source"))
         if not done:
             return dict(cpu=0,wall=0,read=0,write=0,evidence=0)
         used = done["measured"]
@@ -151,8 +174,8 @@ def launch(roster,out,*,admitted=None,mode="science",fixture_guards=None):
                     if any(previous[f]>=guards["job_"+f] for f in ("cpu","wall","read","write")):
                         unentered.append([key,phase,"role continuation reservation unavailable"])
                         continue
-                    leaf = f"{key}-{phase}"
-                    bank = out/f"{key}-source"/"BANK.json"
+                    leaf = phase_key(key,phase)
+                    bank = out/phase_key(key,"source")/"BANK.json"
                     bank_hash = source[key]["bank"] if phase=="growth" else "-"
                     command = [sys.executable,"-I","-B",str(tools/"d419_worker.py"),str(roster),identity,
                                str(out/leaf),key,phase,str(bank),bank_hash,mode]
@@ -218,7 +241,7 @@ def launch(roster,out,*,admitted=None,mode="science",fixture_guards=None):
     retained = bytes_tree(out)
     charges = Counter()
     for key in keys:
-        if any(leaf in lost for leaf in (f"{key}-source",f"{key}-growth")):
+        if any(phase_key(key,phase) in lost for phase in ("source","growth")):
             charges.update(bounds[key])
         else:
             charges.update(final.get(key,source.get(key,{})).get("counts",{}))
