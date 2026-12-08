@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D415. [Closeout](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/CLOSEOUT.md)
+- **Latest completed:** D416. [Closeout](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D415 at `575e1a5f67c90490b96cde2bd05460d8f13f0122`. [Acceptance](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D416 independently proves the full-support host-only path criterion for nested stars and constructs explicit nonpath architectural exclusions with accepted ordinary bypasses. It narrows the physical quota and port-selection duty without discharging MT-03/04/07 throughout fixed R₀. [Proofs](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md) · [Independent challenge](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md) · [Synthesis](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/SYNTHESIS.md).
 
 The [working master proof](MASTER_PROOF_WORKING.md) assembles the conditional universal argument, open premises and alternate routes. The Director accepts D415 at exact symbolic and audited custody scope. [Acceptance](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md). D415 reviewed exact affine chamber coverage, connected structural reduction, matching-normalization and a scoped exterior ordinary bypass. The one completed comparison remains PROVISIONAL. Universal C-J or a distinct ordinary bypass on fixed R₀ is unsupplied. [Proofs](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md) · [Synthesis](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md).
 

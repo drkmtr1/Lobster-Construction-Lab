@@ -1,0 +1,7 @@
+# D416 terminal closeout
+
+**STOP for independent Director C01/S04.** D415's separate acceptance was published and read back at `1233c5eec61e58f3f4bb9f79ee2370cb9bc2c644` before D416 Development. Its symbolic results and finite custody retain their exact accepted scopes. All its Discovery remains PROVISIONAL. I and unused R1–R3 remain closed. [Acceptance](D415_ACCEPTANCE.md) · [Intake](INTAKE.json)
+
+D416 completed one independent mathematical challenge and integrated the developed proof into the working master proof. It establishes the fully supported host-only path criterion, explicit nonpath radix exclusions, an exact supported host-side test and a quota-priority criterion for general fixed actual annotations. Accepted magnitude or named residue-plus-exterior constructions supply every explicit exclusion. No strict ordinary-domain expansion is claimed. [Proofs](PROOFS.md) · [Independent challenge](MATH_REVIEW.md) · [Synthesis](SYNTHESIS.md) · [Working master proof](../../../research/MASTER_PROOF_WORKING.md)
+
+No science ran. A7 remains open on the original fixed D358 residual, with A4 OPEN and MT-15 separate. D398 remains deferred, D400 stopped and C02 KEEP r14/v47. The remaining theorem needs jointly compatible independent physical and numerical selection or an exact ordinary bypass throughout the original residual. The packet ends here. [Decision](DECISION.md) · [Account](ACCOUNT.md) · [Navigation](TERMINAL_NAVIGATION.json) · [Manifest](MANIFEST.json) · [Terminal handoff](../../../handoffs/CODEX-20261207-d416-structural-compatibility.md)

@@ -1,0 +1,9 @@
+# D416 Director terminal handoff
+
+December 7, 2026, Pacific/Honolulu.
+
+**STOP for independent Director C01/S04.** The exact D415 Director acceptance reached live main at `1233c5eec61e58f3f4bb9f79ee2370cb9bc2c644` before new symbolic Development. D415's finite evidence remains PROVISIONAL and its allocations are closed. [D415 acceptance](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md)
+
+D416 proves that full independent nested quota supply in the pendant-supported host-only family requires a path core. Every nonpath core has explicit quota vectors outside all nested frames, with ordinary supply by previously accepted constructions. On general actual matched-star annotations, zero support and moving mate incidences change the restriction. The proof separates fixed-support identities, feasible quota regions and a topology-bound selector on separated priority regions. [Proof](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md) · [Independent challenge](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md) · [Synthesis](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/SYNTHESIS.md)
+
+The working master proof and authoritative ledgers carry the precise residual obligation. D416 ran zero science and adds no accepted ordinary domain. A7, C-J and W-J remain open on original fixed D358 R₀, A4 remains OPEN, and MT-15 is separate. No successor selected. [Master proof](../research/MASTER_PROOF_WORKING.md) · [Decision](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md) · [Account](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/ACCOUNT.md) · [Terminal navigation](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/TERMINAL_NAVIGATION.json) · [Manifest](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MANIFEST.json)

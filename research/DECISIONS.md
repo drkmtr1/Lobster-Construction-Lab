@@ -2563,3 +2563,7 @@ The sole admitted retained-positive comparison completed after separate D414 acc
 ## D415 acceptance and D416 symbolic authority
 
 The Director accepts D415 at its exact scope, retains A7 on fixed R₀, and issues D416 alone for symbolic structural obstruction and ordinary bypass synthesis. [Acceptance](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md)
+
+## D416 symbolic exit and STOP
+
+The reviewed structural obstruction discharges the requested architecture test. Exact prior ordinary routes cover the explicit excluded family. Keep the mixed-support and mate-incidence distinctions, preserve the fixed residual objective and retire universal host-only nested coverage as a standalone route at its refuted scope. Zero scientific execution. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md) · [Closeout](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/CLOSEOUT.md)

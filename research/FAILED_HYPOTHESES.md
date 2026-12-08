@@ -2300,3 +2300,7 @@ An interior group insertion preserving old mate positions, orientations and inhe
 ## D415 Director disposition
 
 Preserve scoped preserving-insertion obstructions and retained-menu separators. All D415 Discovery stays PROVISIONAL and its allocations closed. [Acceptance](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md)
+
+## D416 universal host-only nested-star supply
+
+For a nonpath caterpillar core with positive surplus at each host, the union of all D414 host-only nested frames lies in finitely many proper affine hyperplanes. The radix quotas exclude all orders, orientations and separator assignments. This refutes that architecture as a universal supplier at its exact scope. Mixed support and actual moving-mate incidence have distinct compatibility criteria. Every explicit radix example has accepted ordinary supply. [Proofs](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md) · [Independent challenge](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md)

@@ -10242,3 +10242,55 @@ D415 proves fixed-frame chamber and exact finite union scope, connected matching
   "supersedes": []
 }
 ```
+
+## D416 host-only nested obstruction and named ordinary bypass
+
+D416 proves the path criterion for full-dimensional host-only nested quota supply, separates nonpath radix quotas from every such frame, and supplies them ordinarily at previously accepted scopes. Partial supports and actual mate incidences admit precise independent criteria. Pending Director disposition after separate mathematical challenge. [Proofs](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md) · [Synthesis](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/SYNTHESIS.md) · [Review](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D416-STRUCTURAL-COMPATIBILITY-OBSTRUCTION",
+  "investigations": [
+    "D416"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Nested host-only quota obstruction and independent ordinary routes",
+  "aliases": [
+    "host-only path criterion",
+    "radix quota exclusion",
+    "quota priority signs",
+    "actual mate pins",
+    "named exterior bypass"
+  ],
+  "mechanism": "Compare actual connector and separator coefficients on declared support, then use independent ordinary suppliers for the explicit excluded family.",
+  "input": "Actual named caterpillar core with pendant quotas at every host, or separately a fixed actual D414 maximum matched-star annotation and declared support.",
+  "topology": "Host-only quotient connectors for the path criterion. General actual connector incidences for the unary pin and priority regime.",
+  "domain": "All independently varying positive surpluses in the host-only frame, partial supported identity tests, general fixed annotated separated regions, and ordinary supply at the stated radix quotas.",
+  "ports": "Literal star centers and genuine mates. Named one-leaf restoration uses a separately supplied zero at the surviving actual host.",
+  "resources": "Physical star spectra, separator owner equations, quota inequalities, exact named pendant reservoirs.",
+  "output": "Exact host-only path criterion, nonpath radix exclusions, supported-region selectors, and scoped independent original reconstruction.",
+  "exclusion": "No strict ordinary domain expansion or universal resolution on fixed D358 R₀. A moving-mate quotient can be nonpath and supply a full-dimensional region. Pending Director disposition.",
+  "dependencies": [
+    "K-D415-QUOTA-CHAMBER-COMPATIBILITY",
+    "K-D414-NESTED-MATCHED-STAR-BLOCKS"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/PROOFS.md",
+    "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/SYNTHESIS.md",
+    "research/MASTER_PROOF_WORKING.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D416 host-only nested obstruction and named ordinary bypass",
+    "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md",
+    "handoffs/CODEX-20261207-d416-structural-compatibility.md"
+  ],
+  "supersedes": []
+}
+```
