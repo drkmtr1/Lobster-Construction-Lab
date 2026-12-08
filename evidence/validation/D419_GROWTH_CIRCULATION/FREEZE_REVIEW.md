@@ -1,0 +1,5 @@
+# Independent D419 topology freeze
+
+A separate read-only reviewer independently regenerated all actual names, spine and branch incidences, the two support sets and each exact residual. All 69 named role rows and their source/core digests matched the unchanged graph verifier. Counts are 14, 18, 17 and 20 in H1–H4, respectively. The 69 roles contain 44 distinct named source graphs because some bare and single-residual bases recur across support strata. Those stratum associations remain separate. The largest source has order 20 and the largest support has ten actual hosts.
+
+The verified frozen byte SHA-256 is \(\texttt{4538b3bbad7bcd5a97f895dfcdd86ae4ff1e19a395aaa29108ac9bbb5814eaef}\). The freeze contains actual topology and role data. Source maps are created only after executed admission, sealed in a first wave, and then bound read-only in the growth wave. D290 sweeps and D294 unit coronas are constructive entries. The named bounded DFS is target-independent provisional search. No previously solved enlarged map participates. [Freeze](FROZEN.json) · [Authority](ISSUED_SCOPE.md)
