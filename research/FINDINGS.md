@@ -10083,3 +10083,55 @@ Reviewed symbolic Development supplies actual anchored matched bases, arbitrary 
   "supersedes": []
 }
 ```
+
+## D413 maximum donor matching and quota-adaptive gap supply
+
+Reviewed symbolic Development supplies exact maximum saturated donor matchings, independent quota/slot objectives, a single-central-gap obstruction and a scoped distributed clean-cut construction. The bounded comparison completed 47 new orders and reused two exact D412 fibers. Forty-one orders are positive with 341 positive geometries and 370 host-pool terms. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D413-MAXIMUM-MATCHING-DONOR-SELECTION",
+  "investigations": [
+    "D413"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Maximum nonleaf-saturating donor selection and distributed clean gap restoration",
+  "aliases": [
+    "maximum matching donor",
+    "odd zero-run donor",
+    "quota-ranked contree slots",
+    "central gap obstruction",
+    "distributed clean cuts"
+  ],
+  "mechanism": "Match odd zero runs to adjacent positive donors, fix actual residual quotas, independently arrange genuine contree slots and use available clean cuts or exact joint gap allocation.",
+  "input": "Actual named lobster with actual nonleaf core and pendant quotas; distributed criterion also requires the stated fully crossing strong base and host-side clean thresholds.",
+  "topology": "Named odd zero-quota path components and their available positive donors, with genuine matched-base contree and physical host incidences.",
+  "domain": "Exact maximum saturated matching characterization and quota optimum for actual lobsters (with elementary cases); fixed-sweep offset optimum and scoped sufficient distributed-gap reconstruction.",
+  "ports": "Each odd zero run exposes an actual odd-positioned vertex, with opposite-side clean cuts and actual active pendant hosts in the distributed theorem.",
+  "resources": "Actual donor matching, host quotas, genuine rank slots, retained spectrum and gap-dependent host pools.",
+  "output": "Independent donor, quota and slot supply with exact scoped sufficient distributed reconstruction; finite coefficient contrasts.",
+  "exclusion": "Joint positive reconstruction across the fixed original D358 residual remains open. All computational results are PROVISIONAL and symbolic Director acceptance is pending.",
+  "dependencies": [
+    "K-D412-GENUINE-BASE-INTERIOR-GAPS",
+    "K-D411-ORIGINAL-SIZED-GAP-SELECTION",
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md",
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D413 maximum donor matching and quota-adaptive gap supply",
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md",
+    "evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/ADMISSION.md"
+  ],
+  "supersedes": []
+}
+```

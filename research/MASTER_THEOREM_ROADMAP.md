@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D412. [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
+- **Latest completed:** D413. [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D412 at `3a7cd11e96e9c8b3905f41166c1a56e40586b18a`. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D413 supplies independent maximum nonleaf-saturating donor selection, exact active-host and slot-cost optimization, a single-central-gap obstruction and scoped distributed clean-cut supply. Its one bounded comparison completed 47 new jobs and reused two independently verified D412 fibers. Discovery remains PROVISIONAL and compatible numerical supply on fixed R₀ remains open. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
 
 The Director accepts D412 at exact symbolic and audited finite custody scope. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md). D412 completed reviewed Development and one bounded comparison. The exact exterior factor and scoped independent central interior supply leave jointly positive interior geometry for arbitrary actual hosts open. All D412 Discovery stays PROVISIONAL. [Synthesis](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/SYNTHESIS.md) · [Closeout](../evidence/validation/D412_GENUINE_BASE_INTERIOR_GAPS/CLOSEOUT.md)
 

@@ -2273,3 +2273,7 @@ Matched actual base and zero/mate supply no longer require target labels. The sc
 ## D413 independent donor and numerical selection
 
 D412’s anchored matched bases and interior factor leave compatible joint supply open. Independently select actual donors, quotas and source ranks that admit exact reconstruction, or an exact ordinary bypass on the fixed original R₀. [Worksheet](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/DECISION.md)
+
+## D413 compatible clean thresholds or distributed compensation
+
+Independently select actual donor matching, source order and compatible host-specific clean thresholds sufficient for combined rank-gap payments. If the clean premise fails, supply exact coordinated shifts and original host-pool nonvanishing, or prove an ordinary bypass across fixed D358 R₀. Topology-only quota/offset optimization supplies partial data. MT-07 and necessary MT-03/04 remain open, A4 stays an alternate and MT-15 stays separate. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md)

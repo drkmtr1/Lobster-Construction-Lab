@@ -2276,3 +2276,7 @@ Both exterior gaps are impossible in an exact ordered extension. Peeling its one
 ## D412 Director disposition of ordered restrictions
 
 Preserve exterior obstruction, parity limits and all exact finite ordered-menu results. D412 Discovery remains PROVISIONAL, with closed allocations. [Acceptance](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/D412_ACCEPTANCE.md)
+
+## D413 central-gap and selection limits
+
+A fully crossing strong base from a maximum saturated matching cannot supply three or more active singleton quotas through one central gap. Cleanliness of every cut forces a path contree in the stated strong architecture; the separate nonpath distributed witness and the high-count single noncentral control preserve wider exact possibilities. The two F18-L offset reductions decreased the complete matched coefficients, and two changed donors produced restricted zero order menus while their L counterparts were positive with equal total and active-host counts. Preserve all finite scopes as PROVISIONAL. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md)
