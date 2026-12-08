@@ -2293,3 +2293,7 @@ Establish independent compatible coverage of every quota-order chamber across al
 ## D415 remaining joint compatibility theorem C-J
 
 Supply compatible frame-domain cover independently across arbitrary annotated quotient structures and heterogeneous quotas, or supply exact ordinary bypasses throughout fixed D358 R₀. At fixed topology and support, the changed-matching menu and affine cover representation are available. Numerical compatibility of arbitrary actual group attachments is still unsupplied, especially below the exterior port bound or across an interior reconfiguration. A7-J and A4 remain separate alternatives under the same closure objective. [Master proof](MASTER_PROOF_WORKING.md) · [Proofs](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md) · [Synthesis](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md)
+
+## D416 structural coverage versus an ordinary bypass
+
+Characterize a structural source of full-dimensional weighted frame failure and derive an independent ordinary reconstruction where possible, under actual named scope. General A7-J, C-J/W-J and A4 remain open. [Worksheet](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/DECISION.md)

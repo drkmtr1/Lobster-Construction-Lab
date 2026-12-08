@@ -2296,3 +2296,7 @@ Preserve every scoped architectural obstruction and finite adverse outcome. All 
 ## D415 preserving-insertion and restricted chamber limits
 
 An interior group insertion preserving old mate positions, orientations and inherited separator owners fails on an actual cut-crossing edge. A positive baseline and selected quota order leave exact affine restrictions for particular supplied frames. Individual frame failure never implies union failure. The three retained CPS462-Q separators concern only the tested positive-frame menu and do not restrict ordinary gracefulness. [Proofs](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md) · [Exact scope](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md)
+
+## D415 Director disposition
+
+Preserve scoped preserving-insertion obstructions and retained-menu separators. All D415 Discovery stays PROVISIONAL and its allocations closed. [Acceptance](../evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md)

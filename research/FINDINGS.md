@@ -10202,7 +10202,7 @@ D415 proves fixed-frame chamber and exact finite union scope, connected matching
     "D415"
   ],
   "kind": "conditional-consumer",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact integer quota chamber certificates and exterior port reconstruction",
   "aliases": [
     "weak order quota chamber",
@@ -10218,7 +10218,7 @@ D415 proves fixed-frame chamber and exact finite union scope, connected matching
   "ports": "Actual retained connector port, new star host or genuine mate, true prescribed smaller target.",
   "resources": "Integer quota/rank inventory, signed pins, separator ownership, chamber baselines and recession directions.",
   "output": "Exact restricted coverage certificates or separating vectors, and named original reconstruction under the stated exterior bound.",
-  "exclusion": "Universal C-J, W-J and A7-J remain unresolved on fixed D358 R₀. Discovery remains PROVISIONAL and Director acceptance of D415 is pending.",
+  "exclusion": "Universal C-J, W-J and A7-J remain unresolved on fixed D358 R₀. Discovery remains PROVISIONAL and D415 symbolic results are Director-accepted at exact scope.",
   "dependencies": [
     "K-D414-NESTED-MATCHED-STAR-BLOCKS",
     "K-D413-MAXIMUM-MATCHING-DONOR-SELECTION"
@@ -10232,6 +10232,7 @@ D415 proves fixed-frame chamber and exact finite union scope, connected matching
   "disposition": [
     "research/FINDINGS.md::## D415 exact physical quota chambers and structural compatibility",
     "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/MATH_REVIEW.md",
+    "evidence/validation/D416_STRUCTURAL_COMPATIBILITY_OBSTRUCTION/D415_ACCEPTANCE.md",
     "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/CLOSEOUT.md"
   ],
   "navigation": [
