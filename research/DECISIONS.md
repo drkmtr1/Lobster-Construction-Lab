@@ -2571,3 +2571,7 @@ The reviewed structural obstruction discharges the requested architecture test. 
 ## D416 acceptance and D417 conditional authority
 
 The Director accepts D416 at exact scope and retains A7 on fixed original R₀. D417 alone investigates independent weighted marks and nonnested allocation with one conditional Discovery tranche. [Acceptance](../evidence/validation/D417_WEIGHTED_GEOMETRY/D416_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D417_WEIGHTED_GEOMETRY/DECISION.md)
+
+## D417 controlled Discovery, synthesis and STOP
+
+The reviewed symbolic results leave the issued broader uncertainty live. Initial I alone ran after readback of the exact release, with all 80 jobs sealed and 45 roles retaining valid placement caps. All unused allocations close. Preserve reviewed independent quota constructions, exact retained contrasts and the fixed residual. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D417_WEIGHTED_GEOMETRY/DECISION.md) · [Closeout](../evidence/validation/D417_WEIGHTED_GEOMETRY/CLOSEOUT.md)

@@ -10295,3 +10295,55 @@ D416 proves the path criterion for full-dimensional host-only nested quota suppl
   "supersedes": []
 }
 ```
+
+## D417 weighted shells and nonnested original supply
+
+D417 gives the exact weighted reflected reconstruction criterion, independent balanced-core two-quota selection, the marked-star ratio and changed-geometry suppliers and scoped actual named lifts. The single finite comparison distinguishes released ownership, changed physical geometry and compatible source ports. All Discovery remains PROVISIONAL, with 45 roles retaining capped branches. [Proofs](../evidence/validation/D417_WEIGHTED_GEOMETRY/PROOFS.md) · [Synthesis](../evidence/validation/D417_WEIGHTED_GEOMETRY/SYNTHESIS.md) · [Closeout](../evidence/validation/D417_WEIGHTED_GEOMETRY/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D417-WEIGHTED-CORE-GEOMETRY",
+  "investigations": [
+    "D417"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Weighted reflected shells and scoped nonnested quota supply",
+  "aliases": [
+    "weighted alternating-path spectrum",
+    "one variable boundary",
+    "nonextremal physical port",
+    "star ratio test",
+    "adjacent width move"
+  ],
+  "mechanism": "Weighted core intervals and explicit literal pendants, exact colored host fibers and independent nonnested allocations under stated structural conditions.",
+  "input": "An actual marked caterpillar core, independent graceful core ranks and actual physical quotas. The explicit balanced-core and star routes independently select their specified orders.",
+  "topology": "Named lobster or one-leaf smaller source through its actual connected marked core. The ratio and adaptive suppliers use an actual three-arm marked star.",
+  "domain": "Exact reflected shell and interval tests, balanced bipartition two-quota supplier, exact fixed marks and adaptive star family, and scoped physical lift ports.",
+  "ports": "Actual boundary host of a selected variable or exterior block, and actual zero or center host on the scoped star.",
+  "resources": "Vertex rank intervals, actual core-edge payments, physical colored labels and weights, parity and named D355 cut.",
+  "output": "Exact scoped ordinary maps or named lifted targets, plus retained matters for wider source supply.",
+  "exclusion": "D417 awaits Director disposition. Discovery stays PROVISIONAL. No universal joint compatibility or strict accepted ordinary coverage expansion.",
+  "dependencies": [
+    "K-D416-STRUCTURAL-COMPATIBILITY-OBSTRUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/PROOFS.md",
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/SYNTHESIS.md",
+    "research/MASTER_PROOF_WORKING.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D417 weighted shells and nonnested original supply",
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/MATH_REVIEW.md",
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/DECISION.md",
+    "evidence/validation/D417_WEIGHTED_GEOMETRY/ADMISSION.md",
+    "handoffs/CODEX-20261207-d417-weighted-geometry.md"
+  ],
+  "supersedes": []
+}
+```
