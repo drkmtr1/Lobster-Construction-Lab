@@ -2,12 +2,14 @@
 
 ## Current navigation
 
-- **Latest completed:** D420. [Local closeout](../evidence/validation/D420_JOINT_QUOTA_GROWTH/CLOSEOUT.md)
+- **Latest completed:** D421. [Local closeout](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D420 at `eadf6419a80cafdf58232d3b4215ed6d4b12dd30`. [D420 acceptance](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/D420_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D420_JOINT_QUOTA_GROWTH/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D421 gives exact displacement inversion, typed partitions and scoped independent selection of ranked ports. A full interval matching can fail the shared actual edge-owner requirement. Universal compatible source selection or ordinary bypass remains open on the original fixed residual. [Proofs](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SYNTHESIS.md). No D421 Discovery. The reviewed symbolic scope is pending Director disposition.
 
 D420 provides exact aggregate ray and per-host coefficient interfaces and a reviewed comparison of correlated growth on retained named D419 sources. Independent compatible common-source and quota geometry throughout fixed D358 \(R_0\) remain open. The Director accepts D420 at exact independently reviewed symbolic and audited custody scope. D420 Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D420_JOINT_QUOTA_GROWTH/PROOFS.md) · [Synthesis](../evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS.md)
 

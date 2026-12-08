@@ -10560,3 +10560,53 @@ D420 derives exact single-point affine certification, quota-colored aggregate sp
   "supersedes": []
 }
 ```
+
+## D421 inverse spectral and physical level selection
+
+D421 integrates assigned old difference shifts on actual tree paths and recovers all gap multiplicities from a rank-monotone potential. Typed forest parity gives the exact structural height criterion, and arbitrary edge-type counts are structurally attainable. Middle-level mass, extreme ownership and shared endpoints restrict numerical realizability. For topology-selected caterpillar sweeps, a supplied compatible restored spectrum admits exact independently selected marked sibling ranks through invariant nested intervals. The mathematical challenge is separate from Director acceptance. [Proofs](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/PROOFS.md) · [Independent challenge](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION",
+  "investigations": [
+    "D421"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Inverse spectral and physical level selection for one or two restored names",
+  "aliases": [
+    "inverse rank potential",
+    "three-level edge types",
+    "old edge owner incidence",
+    "marked sibling slots"
+  ],
+  "mechanism": "Integrate desired old difference shifts on the actual tree, screen typed level mass and joint old owners, and select marked ranks within nested caterpillar sweep pools.",
+  "input": "Actual D355 deletion, specified restored spectrum, and either an independently graceful source or an actual oriented caterpillar sweep family.",
+  "topology": "Named retained tree with an actual leaf, leaf pair or terminal-arm restoration.",
+  "domain": "Exact fixed-map inverse transport, structural height realizability, proved ordered-architecture obstructions, and independent marked port selection within the prescribed caterpillar sweep and spectrum.",
+  "ports": "Specified actual old hosts, the named restored vertices, and exact slot and payment ownership.",
+  "resources": "Both complete label and edge-difference inventories, cut multiplicities, typed level mass and shared physical edge endpoints.",
+  "output": "All inverse gap placements for feasible assignments and exact conditional named restoration, or independently selected ranked ports within the scoped sweep family.",
+  "exclusion": "Independent mathematical challenge is separate from Director acceptance. General compatible source selection on fixed D358 R₀ remains open. No Discovery or ordinary-domain expansion.",
+  "dependencies": [
+    "K-D420-JOINT-QUOTA-SPECTRAL-GROWTH"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/PROOFS.md",
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D421 inverse spectral and physical level selection",
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/DECISION.md",
+    "evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SOURCES.md",
+    "handoffs/CODEX-20261207-d421-inverse-spectral-selection.md"
+  ],
+  "supersedes": []
+}
+```

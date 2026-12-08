@@ -1,0 +1,11 @@
+# D421 private Director handoff
+
+**Disposition:** completed one symbolic Development and retained-evidence synthesis with independent mathematical challenge. This handoff records work for review. D421 has no Director acceptance. [Closeout](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/CLOSEOUT.md)
+
+The separately recorded D420 acceptance was read back at `9c02ca8bbd8cb1a09af9aebf236e34537f5d91b5`, parent D420 terminal `eadf6419a80cafdf58232d3b4215ed6d4b12dd30`. Live GitHub remains at `cc78bbfedc29ebf145f075632b9e89a3d72f01e8`. The local D421 terminal commit identity is carried in the private transfer receipt to avoid a self-reference. The previous stale capture-ref maintenance limitation remains. [Exact acceptance](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/D420_ACCEPTANCE.md) · [Source and protected custody record](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SOURCES.md)
+
+The useful distinction is structural type feasibility versus actual shared-endpoint feasibility. An infinite path family passes interval matching but cannot realize the prescribed old owners. A topology-selected caterpillar sweep gives a genuine marked-rank supplier at its exact fixed spectral premises. Interior sibling and arm reconstructions restrict actual level mass, while an exterior successful pair always factors. The inverse and structural proofs, reviewed limitations and actual retained controls leave the universal independent source/port selection theorem open on fixed D358 R₀. [Proofs](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/PROOFS.md) · [Independent challenge](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MATH_REVIEW.md) · [Retained synthesis](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SYNTHESIS.md)
+
+Zero scientific execution. The prior D420 transfer is referenced by exact digest and retained provenance without duplicating it. Existing Discovery remains PROVISIONAL. A7 remains coupled MT-03/04/07, A4 OPEN, MT-15 separate. [Issued packet](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/ISSUED_PACKET.txt) · [Worksheet](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/DECISION.md) · [Manifest](../evidence/validation/D421_INVERSE_SPECTRAL_SOURCE_SELECTION/MANIFEST.json)
+
+**STOP for independent Director C01/S04.**
