@@ -2,12 +2,14 @@
 
 ## Current navigation
 
-- **Latest completed:** D424. [Local closeout](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/CLOSEOUT.md)
+- **Latest completed:** D425. [Local closeout](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D424 at `cad7c4732ecc89f103c25b3abeed399ce578f4a5`. [Separate D424 acceptance](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/D424_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D425 supplies an independently selectable actual full-core shell family and scoped adaptive numerical and renewable proofs. The 2,710-geometry comparison remains PROVISIONAL. Adaptive compatible frame existence or an independent ordinary bypass through fixed R₀ remains OPEN. [Proofs](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS.md) · [Terminal scope](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/CLOSEOUT.md).
 
 D424 gives exact independent singleton-rank release and scoped affine cycle selection. The full joint state tests named restoration at fixed frame and cuts. The admitted 406-group outcomes are PROVISIONAL. Adaptive physical frame existence or ordinary bypass through fixed D358 R₀ remains OPEN. [Proofs](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS.md) · [Terminal scope](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/CLOSEOUT.md).
 

@@ -10718,7 +10718,7 @@ An independently labeled alpha shell and rigid actual quotient components give e
 
 ## D424 independently released singleton quotient ranks
 
-Independent gracefulness of the quotient survives permutation of its exact singleton rank pool at root zero. The actual physical host imposes a translated or reflected residual position. This yields scoped independent cycle selectors and a whole-frame exact joint reconstruction with marked actual names and the target palette. Twenty matched lift positives and 13 direct positives remain PROVISIONAL. Two J maps outside their I banks have corresponding I positives. The symbolic scope awaits separate Director disposition. [Proofs](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS.md)
+Independent gracefulness of the quotient survives permutation of its exact singleton rank pool at root zero. The actual physical host imposes a translated or reflected residual position. This yields scoped independent cycle selectors and a whole-frame exact joint reconstruction with marked actual names and the target palette. Twenty matched lift positives and 13 direct positives remain PROVISIONAL. Two J maps outside their I banks have corresponding I positives. The Director accepts the exact reviewed symbolic scope. [Separate acceptance](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/D424_ACCEPTANCE.md). [Proofs](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/PROOFS.md) · [Synthesis](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS.md)
 
 ```lcl-capability
 {
@@ -10728,7 +10728,7 @@ Independent gracefulness of the quotient survives permutation of its exact singl
     "D424"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Released root-zero quotient rank and joint physical reconstruction",
   "aliases": [
     "singleton rank release",
@@ -10743,7 +10743,7 @@ Independent gracefulness of the quotient survives permutation of its exact singl
   "ports": "Actual shifted shell connectors and boundary restored incidences, including marked old singleton names.",
   "resources": "Released quotient ranks, physical class quotas, residual positions and exact target differences.",
   "output": "An exact named graceful source and compatible target within the chosen physical frame, or exact scoped rejection if completed.",
-  "exclusion": "Universal adaptive frame supply and ordinary-domain expansion are open. All D424 Discovery remains PROVISIONAL and separate Director disposition is pending.",
+  "exclusion": "Universal adaptive frame supply and ordinary-domain expansion are open. All D424 Discovery remains PROVISIONAL and the Director accepts the exact reviewed symbolic scope.",
   "dependencies": [
     "K-D423-SHELL-QUOTIENT-BINARY-RECONSTRUCTION",
     "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION"
@@ -10757,12 +10757,67 @@ Independent gracefulness of the quotient survives permutation of its exact singl
     "research/FINDINGS.md::## D424 independently released singleton quotient ranks",
     "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/MATH_REVIEW.md",
     "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/CLOSEOUT.md"
+    "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/CLOSEOUT.md",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/D424_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/DECISION.md",
     "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/RESULTS.json",
     "evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```
+
+## D425 independently selectable full-core shells and physical quota ranks
+
+D425 establishes a universal structural caterpillar shell family with actual optional leaves, parity-optimal sibling exchanges and exact one-rare-side source selection at a fixed shell and spine. The synthesis proves forced affine prefixes, signed residue restrictions, an exact repeated-shift count selector on a common low host, exact opposed two-host sibling geometry, an unbounded explicit directed spine comparison and scoped facing-pair renewal. All finite evidence stays PROVISIONAL and separate Director disposition is pending. [Proofs](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D425-ADAPTIVE-FULL-CORE-SHELL-SELECTION",
+  "investigations": [
+    "D425"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independent full-core shells, quota-adaptive rank selectors and named restoration",
+  "aliases": [
+    "adaptive lobster shell",
+    "sibling rank parity extremum",
+    "rare-side displacement",
+    "two-host reflection",
+    "forced affine prefix",
+    "facing pair renewal"
+  ],
+  "mechanism": "Select actual core/spine shell with optional pendants, independently sweep alpha ranks, move actual siblings to quota-directed slots, and realize the star quotient by exact physical port allocation.",
+  "input": "Actual named lobster, independent shell spine and eligible actual leaves, physical quotas and optional legal one/two-name reconstruction.",
+  "topology": "A caterpillar actual nonleaf core, with any selected actual pendants at its witnessing spine.",
+  "domain": "Universal structural shell family. Exact conditional one-rare-side and opposed two-host numerical supply, same-shift residue class, alternate-spine ordinary family, and scoped facing pair renewal.",
+  "ports": "Actual shell/cut facing hosts, released actual exterior named classes and marked restored edge incidences.",
+  "resources": "Named physical sibling slots, signed offsets, quotas, released root-star ranks and both original palettes.",
+  "output": "Exact source and restored original at supplied feasible geometry, plus scoped independent selectors and ordinary bypasses.",
+  "exclusion": "No established universal adaptive frame availability or strict ordinary-domain expansion. All finite evidence PROVISIONAL, separate Director disposition pending.",
+  "dependencies": [
+    "K-D424-QUOTIENT-RANK-CYCLE-ALLOCATION",
+    "K-D423-SHELL-QUOTIENT-BINARY-RECONSTRUCTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/PROOFS.md",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D425 independently selectable full-core shells and physical quota ranks",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/MATH_REVIEW.md",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/DECISION.md",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/RESULTS.json",
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/WITNESS_INDEX.json"
   ],
   "supersedes": []
 }
