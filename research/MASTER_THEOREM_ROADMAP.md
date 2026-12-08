@@ -3,7 +3,7 @@
 ## Current navigation
 
 - **Latest completed:** D424. [Local closeout](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/CLOSEOUT.md)
-- **Latest Director acceptance:** D423 at `fa799ea68c885d0b59a81f16fe20be6edd812a3b`. [Separate D423 acceptance](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/D423_ACCEPTANCE.md).
+- **Latest Director acceptance:** D424 at `cad7c4732ecc89f103c25b3abeed399ce578f4a5`. [Separate D424 acceptance](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/D424_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D424_QUOTIENT_RANK_CYCLE_ALLOCATION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
