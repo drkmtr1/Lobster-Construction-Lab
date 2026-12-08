@@ -205,7 +205,7 @@ def prior_r(row, occurrences, stream, ancestors, memo):
     return best, [p["origin"] for p in candidates]
 
 
-def select_row(row, auth, source, ancestors, memo):
+def select_row(row, auth, source, ancestors, memo, *, all_ranks=False):
     key = row["key"]
     role = PRIOR_RUN + "/I/" + auth["path"] + "/"
     terminal = json.loads(source[role + "FINAL.json"])
@@ -246,7 +246,7 @@ def select_row(row, auth, source, ancestors, memo):
                          result_file=role + "RESULTS.jsonl")
             by_map[key_tuple].append((rec, bank, code, donor))
     # Only the immutable source bank and actual source names inform this decision.
-    selected = sorted(by_map)[:2]
+    selected = sorted(by_map) if all_ranks else sorted(by_map)[:2]
     stream = results.splitlines(keepends=True)
     require(len(stream) == len(ordinals) == terminal["entered"] and all(
         raw_sha(stream[t["result_line"] - 1]) == t["sha_seal_result"] for t in ordinals.values()),

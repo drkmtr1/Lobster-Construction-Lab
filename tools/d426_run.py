@@ -1,6 +1,8 @@
 """D426 local controller. Uses verified unchanged Windows Job containment."""
 import argparse
 from collections import Counter,deque
+from hashlib import sha256
+import json
 import os
 from pathlib import Path
 import shutil
@@ -14,6 +16,7 @@ sys.path[:0]=[str(TOOLS),str(TOOLS.parent)]
 from d426_inputs import (ALLOC,AUTHORITY,DOC,FIXTURE,FROZEN,LIVE,PRIOR_ARCHIVE_SHA,PRIOR_RUN,PURPOSE,ROOT,encode,load,require,sha,write)
 from d426_engine import GEN_OPS,GEN_STATES,SOURCE_OPS,SOURCE_STATES
 import d426_source
+from d426_rank_carry import CARRY
 from d403_run import Controller,runtime_files
 from d405_run import host_memory
 from d409_run import Lease,total_cpu
@@ -55,6 +58,7 @@ def science_gate(out):
             git("ls-remote","origin","refs/heads/main").split()==[LIVE,"refs/heads/main"],"Authority drift")
     gate=load(DOC/"RELEASE_GATE.json")
     require(gate["attempt"]=="I" and gate["freeze_sha"]==sha(FROZEN),"Private freeze changed")
+    require(gate.get("rank_carry_sha")==sha(CARRY),"Full preverified historical rank carry is unbound")
     require(git("show", "HEAD:evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/RELEASE_GATE.json")
             ==(DOC/"RELEASE_GATE.json").read_text(encoding="utf-8").strip(),"Gate differs from committed source")
     require(sha(ROOT/PRIOR_RUN/"I-retained.zip")==PRIOR_ARCHIVE_SHA,"D425 retained custody drift")
@@ -63,7 +67,7 @@ def science_gate(out):
     actual=bindings()
     for p,digest in gate["exact_hashes"].items():
         require(actual.get(p)==digest,"Reviewed identity changed: "+p)
-    return dict(local_main=head,live_main=LIVE,freeze_sha=sha(FROZEN),attempt="I",caps=CAPS,guards=BASE,
+    return dict(local_main=head,live_main=LIVE,freeze_sha=sha(FROZEN),rank_carry_sha=gate["rank_carry_sha"],attempt="I",caps=CAPS,guards=BASE,
                 python=sys.version,interpreter=sys.executable,bindings=actual)
 
 def sealed(path,key,digest,lease,budget,science):
@@ -135,13 +139,21 @@ def launch(scope,out,mode,release=None,fixture_cap=None):
     pending=deque()
     seen=set()
     budgets=role_budgets(rows)
+    carry=scope.get("rank_carry",{})
+    if science:
+        raw_carry=CARRY.read_bytes()
+        require(sha256(raw_carry).hexdigest()==release["rank_carry_sha"],
+                "The actually decoded rank carry changed after gate validation")
+        exact_carry=json.loads(raw_carry)
+        require(exact_carry["freeze"]==release["freeze_sha"],"Carry bound to another role freeze")
+        carry=exact_carry["rows"]
     for i,row in enumerate(rows):
         key=row["key"]
         slug=quote(key,safe="")
         require(unquote(slug)==key and slug.casefold() not in seen,"Lossy Windows role encoding")
         seen.add(slug.casefold())
         path=inbound/f"{i:03d}.json"
-        digest=write(path,dict(purpose=scope["purpose"],row=row,fixture_cap=fixture_cap))
+        digest=write(path,dict(purpose=scope["purpose"],row=row,fixture_cap=fixture_cap,rank_carry=carry.get(key,{})))
         pending.append((key,out/slug,path,digest))
     active={}
     results={}

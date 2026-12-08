@@ -14,12 +14,21 @@ from d426_inputs import FIXTURE,PURPOSE,encode,require,sha,write
 from d426_source import generate_sources
 
 
-def run(row,out,mode,fixture_cap):
+def carry_rank_prefix(source, lookup):
+    """Apply a historical receipt after independent source selection."""
+    prior=lookup.get(source["digest"])
+    if prior is None:
+        return source
+    require(source["labels"]==prior["labels"],"Historical prefix literal identity mismatch")
+    return source | {"prior_R":prior["prior_R"]}
+
+
+def run(row,out,mode,fixture_cap,rank_carry):
     require(not Path(sys.pycache_prefix).exists(),"Isolation cache prefix occupied")
     gen=Meter(out/"pause",32 if mode=="source-cap" else GEN_OPS,GEN_STATES)
     generated=generate_sources(row["Q"],row["reused"],gen)
     require(len(generated["maps"])<=2 and len(row["reused"])<=2,"Too many exact source maps")
-    bank=row["reused"]+generated["maps"]
+    bank=row["reused"]+[carry_rank_prefix(source,rank_carry) for source in generated["maps"]]
     require(len(bank)==len({x["digest"] for x in bank}),"Exact duplicate source map")
     require(all(sha256(encode(s["labels"])).hexdigest()==s["digest"] for s in bank),"Changed literal map digest")
     bank_payload=encode(dict(key=row["key"],frozen=bank,generation={k:v for k,v in generated.items() if k!="maps"}))
@@ -81,7 +90,7 @@ def main():
         write(out/"FINAL.json",rec | dict(status="PAUSED_FIXTURE"))
         return
     write(out/"FINAL.json",rec | dict(status="SEALED") |
-          run(row,out,mode,scope.get("fixture_cap")))
+          run(row,out,mode,scope.get("fixture_cap"),scope.get("rank_carry",{})))
     if mode=="corrupt":
         with (out/"RESULTS.jsonl").open("ab") as f:
             f.write(b"disposable altered D426 result\n")

@@ -161,9 +161,43 @@ def native(root):
     return dict(records=records,members=len(payloads),pack_sha=sha(pack),path=root.as_posix(),fixture_limit=limit)
 
 
+def carry_control(root):
+    from d426_engine import literal_rank
+    from d426_source import generate_sources
+    from lcl.verify import verify_certificate
+
+    row,_=path_fixture()
+    made=generate_sources(row["Q"],row["reused"],Meter(None,50_000_000,2_000_000))["maps"][0]
+    status=[]
+    positive=None
+    for c,order in rank_menu(row):
+        ranks=literal_rank(made["labels"],c,order)
+        ok=verify_certificate(row["original"],ranks)["valid"]
+        status.append("+" if ok else "-")
+        if ok:
+            positive=dict(target=ranks,cuts=c,hole_names=order)
+            break
+    lookup={made["digest"]:dict(labels=made["labels"],prior_R=dict(
+        scope="COMPLETE" if len(status)==8 else "POSITIVE_PREFIX",checked=len(status),menu=8,
+        status="".join(status),positive=positive,inherited=False,origin="disposable independent prior rank oracle"))}
+    name=row["key"]
+    out=root/"rank-carry"
+    result=launch(dict(purpose=FIXTURE,rows=[row],rank_carry={name:lookup}),out,"fixture")
+    entry=result["results"][name]
+    require(entry["authenticated"] and not result["final_native"]["active_processes"],"Carry lifecycle failed")
+    files=out/entry["path"]
+    raw=[json.loads(x) for x in (files/"RESULTS.jsonl").read_bytes().splitlines()]
+    sr=next(x for x in raw if x["digest"]==made["digest"])
+    require(sr["R_prior"]["checked"]==len(status) and sr["tapes"]["R"].startswith("".join(status))
+            and sr["counts"].get("R_cells",0)==8-len(status),"Exact generated-map receipt was replayed")
+    return dict(digest=made["digest"],copied=len(status),new=8-len(status),receipt=sha(out/"NATIVE_FINAL.json"))
+
+
+
 if __name__=="__main__":
     root=Path(sys.argv[1]).resolve()
     root.mkdir()
     math=mathematical()
     write(root/"MATH.json",math)
-    write(root/"CONTROLS.json",dict(math=math,native=native(root),status="PASS"))
+    carry=carry_control(root)
+    write(root/"CONTROLS.json",dict(math=math,rank_carry=carry,native=native(root),status="PASS"))

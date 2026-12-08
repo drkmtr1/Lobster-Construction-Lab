@@ -10771,7 +10771,7 @@ Independent gracefulness of the quotient survives permutation of its exact singl
 
 ## D425 independently selectable full-core shells and physical quota ranks
 
-D425 establishes a universal structural caterpillar shell family with actual optional leaves, parity-optimal sibling exchanges and exact one-rare-side source selection at a fixed shell and spine. The synthesis proves forced affine prefixes, signed residue restrictions, an exact repeated-shift count selector on a common low host, exact opposed two-host sibling geometry, an unbounded explicit directed spine comparison and scoped facing-pair renewal. All finite evidence stays PROVISIONAL and separate Director disposition is pending. [Proofs](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS_REVIEW.md)
+D425 establishes a universal structural caterpillar shell family with actual optional leaves, parity-optimal sibling exchanges and exact one-rare-side source selection at a fixed shell and spine. The synthesis proves forced affine prefixes, signed residue restrictions, an exact repeated-shift count selector on a common low host, exact opposed two-host sibling geometry, an unbounded explicit directed spine comparison and scoped facing-pair renewal. The Director accepts the exact reviewed symbolic scope. All finite evidence stays PROVISIONAL. [Separate acceptance](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/D425_ACCEPTANCE.md). [Proofs](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10781,7 +10781,7 @@ D425 establishes a universal structural caterpillar shell family with actual opt
     "D425"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent full-core shells, quota-adaptive rank selectors and named restoration",
   "aliases": [
     "adaptive lobster shell",
@@ -10798,7 +10798,7 @@ D425 establishes a universal structural caterpillar shell family with actual opt
   "ports": "Actual shell/cut facing hosts, released actual exterior named classes and marked restored edge incidences.",
   "resources": "Named physical sibling slots, signed offsets, quotas, released root-star ranks and both original palettes.",
   "output": "Exact source and restored original at supplied feasible geometry, plus scoped independent selectors and ordinary bypasses.",
-  "exclusion": "No established universal adaptive frame availability or strict ordinary-domain expansion. All finite evidence PROVISIONAL, separate Director disposition pending.",
+  "exclusion": "No established universal adaptive frame availability or strict ordinary-domain expansion. All finite evidence PROVISIONAL, exact symbolic scope Director-accepted.",
   "dependencies": [
     "K-D424-QUOTIENT-RANK-CYCLE-ALLOCATION",
     "K-D423-SHELL-QUOTIENT-BINARY-RECONSTRUCTION"
@@ -10812,12 +10812,66 @@ D425 establishes a universal structural caterpillar shell family with actual opt
     "research/FINDINGS.md::## D425 independently selectable full-core shells and physical quota ranks",
     "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/CLOSEOUT.md"
+    "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/CLOSEOUT.md",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/D425_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/DECISION.md",
     "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/RESULTS.json",
     "evidence/validation/D425_ADAPTIVE_FULL_CORE_SHELL_SELECTION/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```
+
+## D426 independently supplied spectral cuts and signed reconstruction
+
+Increasing old weight assignment and actual named signed edge integration give an exact reconstruction interface permitting old vertex order changes. Full nested sweeps have identical literal R and W0 solution sets. Distinct unbounded families give strict W0-over-R and W1-over-both separations. Anchored heavy forests, disjoint signed components and exact vacancy runs supply reusable scoped selectors. The one finite comparison and its localized R replay correction remain PROVISIONAL pending Director disposition. [Primary proofs](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D426-DUAL-SPECTRAL-INTEGRATION",
+  "investigations": [
+    "D426"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independent spectral cuts and actual signed edge integration",
+  "aliases": [
+    "spectral gap restoration",
+    "fixed old signs",
+    "pendant direction release",
+    "signed subtree vacancy",
+    "nonmonotone old vertex ranks"
+  ],
+  "mechanism": "Assign an increasing image of the old spectrum and integrate exact new and old named edge magnitudes with fixed or released old directions.",
+  "input": "An actual legal connected one/two-name deletion, independently graceful retained tree, spectral cuts and named restored weight owners.",
+  "topology": "Actual retained and original named trees, with independently selectable special D290, heavy-edge backbone, leaf or disjoint component structures.",
+  "domain": "Exact rank/spectral correspondence, nested-sweep equivalence, independently supplied unbounded strict separations and scoped signed-component and vacancy selection.",
+  "ports": "Actual restored incidences, pendant and terminal arm owners, and actual rooted boundary edges for direction release.",
+  "resources": "Complete old/new weight spectrum, maximum anchor, integer potentials, parity classes and exact named holes.",
+  "output": "Original graceful map if exactly supplied; fixed-frame nonfindings and symbolic architecture obstructions at explicit scopes.",
+  "exclusion": "Universal compatibility on fixed D358 R₀ is open. Discovery stays PROVISIONAL and separately pending Director disposition; repeated prior rank cells excluded as new evidence.",
+  "dependencies": [
+    "K-D425-ADAPTIVE-FULL-CORE-SHELL-SELECTION",
+    "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/PROOFS.md",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D426 independently supplied spectral cuts and signed reconstruction",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/MATH_REVIEW.md",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/DECISION.md",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/RESULTS.json",
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/WITNESS_INDEX.json"
   ],
   "supersedes": []
 }

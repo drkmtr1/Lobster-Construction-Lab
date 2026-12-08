@@ -1,0 +1,9 @@
+# D426 terminal closeout
+
+**STOP for independent Director C01/S04.** Separate D425 acceptance preceded Development. The reviewed mathematics gives an arbitrary-alpha obstruction to the D425 shell architecture on specified actual families, exact spectral-gap integration and physical occupancy, R/W0 equivalence on full nested sweeps, independent unbounded W1 and W0 separations, and scoped single-leaf or subtree vacancy repair. Universal compatible supply remains open. [D425 acceptance](D425_ACCEPTANCE.md) · [Primary proof](PROOFS.md) · [Reviewed synthesis](SYNTHESIS_REVIEW.md)
+
+I sealed 198 sources across 65 actual roles. W1 gave 12 strict gains against completed R and W0 on the same sources, 24 named witnesses. The R and spectral routes together cover 56 entered diagnostics with an original witness; this is PROVISIONAL and establishes no residual membership or accepted ordinary-domain expansion. Ten source banks remain INCOMPLETE; all actual comparison scopes were sealed. [Exact results](RESULTS.json) · [Audit](AUDIT.md)
+
+The issued no-replay guard missed exact prior R prefixes on 18 independently regenerated D290 maps. The 3,543 repeated R cells retain their full original charges and are disqualified as new evidence. All matched statuses and targets agree with the authenticated earlier receipts. The carry rule was corrected and separately qualified; no science reran. Exact original bytes, repaired evidence attribution, scoped deviations and authority for independent disposition remain intact. [Recovery](RECOVERY.md) · [Custody](CUSTODY_I.json)
+
+I and unused R1–R3 closed. A7 remains selected through MT-03/04/07 on fixed D358 R₀. A4 OPEN, MT-15 separate, C02 KEEP v48, D398 deferred, D400 STOP. No automatic successor and no push. [Private handoff](../../../handoffs/CODEX-20261208-d426-dual-spectral-integration.md)
