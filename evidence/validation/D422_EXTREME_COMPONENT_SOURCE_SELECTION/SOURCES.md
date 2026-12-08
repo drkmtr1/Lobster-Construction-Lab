@@ -1,0 +1,7 @@
+# D422 source checkpoint
+
+At D421 terminal `5a9098f03b775472ca7d65fc675a3d4a119fc66e` verified operative r14 baseline, AGENTS r12, execution r12, selection r11, context r8, packet procedure r11, OPERATIONS, continuity and knowledge files at the exact same Git identities as the [D421 source binding](../D421_INVERSE_SPECTRAL_SOURCE_SELECTION/SOURCES.md). Local D421 partial disposition `14d712d8f561da87e6d3a84c77ae65ad05cb00d1` precedes this work. Both live/local identities and protected tag/peel matched at intake. Live main is `cc78bbfedc29ebf145f075632b9e89a3d72f01e8`. Existing stale capture-reference warning persists with no maintenance action.
+
+The desktop's exact forwarded user-message bytes, including literal escape characters, are stored in [ISSUED_PACKET.txt](ISSUED_PACKET.txt), SHA-256 `e0bffc179b670a93b6005a75a9548709b4649788fa6c71e69437848f1be52ef4`. The [D421 disposition](D421_ACCEPTANCE.md), [fixed controls](FIXED_CONTROLS.md), [freeze review](FREEZE_REVIEW.md) and [science inputs](FROZEN_PUBLIC.json) bind the derivative sources. The 1,064,048-byte D421 private transfer SHA `c5b26637e2be8e16885e030f051f6381da8ffcf4e0f48c9c0e9c5411391d5f1b` and referenced D420 transfer retain prior bytes and are not duplicated. The accepted CPS index, archive and R05 package are local at their registered custody. Actual marked proofs use D353/D355/D421 with separate D419/D420 controls and prior accepted R05.
+
+No external publication. All computational D422 outputs, when admitted, remain PROVISIONAL.

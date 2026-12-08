@@ -1,0 +1,5 @@
+# D422 independent mathematical challenge
+
+The separate mathematical reviewer `/root/d422_math` independently derived and **passed** [PROOFS.md](PROOFS.md) SHA-256 `3ba81dc4169bf8875258a435217ef07c77c40d2d0fa6cadfa63778ae29cf1b24`. The review checked both falsifiers, middle/fiber invariance, isolated extreme components and equal exponents, pins and integer DP, absent types, marginal domino support, literal host/payment alternatives, and the exact top-two anchor with both orientations and optional type-1 second weight. The anchor-before-orientation projection is exact for population and name/rank-band pins only. Hall, complete ordinary old rank realization and target spectra remain distinct. The review explicitly corrects the missed inference in the original D421 review.
+
+The reviewer independently verified the [fixed retained controls](FIXED_CONTROLS.md), using the accepted read-only index and already retained original-bound certificates. These operands were not used to generate any prospective source. D422 remains pending separate Director decision.
