@@ -3,11 +3,13 @@
 ## Current navigation
 
 - **Latest completed:** D418. [Closeout](../evidence/validation/D418_TAIL_JOINT_PORT/CLOSEOUT.md)
-- **Latest Director acceptance:** D418 at `211e64e5c8e09db94aecc9ebbc9122bc073aa0a6`. [Acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/D418_ACCEPTANCE.md)
+- **Latest Director acceptance:** D418 at `211e64e5c8e09db94aecc9ebbc9122bc073aa0a6`. [Acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/D418_ACCEPTANCE.md).
+
+- **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
 
-The separate R05 retained review registers 20 exact weighted-layout construction domains and scoped named restoration interfaces. This strengthens the available MT-03/04/07 construction mechanisms at those hypotheses and leaves independent universal supply across original fixed D358 \(R_0\) open. R05 awaits separate Director disposition. [Exact domains](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/DOMAINS.json) · [Primary proofs](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/PROOFS.md) · [Prior coverage](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/OVERLAP.md) · [Handoff](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/CLOSEOUT.md)
+The separate R05 retained review registers 20 exact weighted-layout construction domains and scoped named restoration interfaces. This strengthens the available MT-03/04/07 construction mechanisms at those hypotheses and leaves independent universal supply across original fixed D358 \(R_0\) open. The Director accepts the exact independently reviewed R05 scope. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md). [Exact domains](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/DOMAINS.json) · [Primary proofs](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/PROOFS.md) · [Prior coverage](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/OVERLAP.md) · [Handoff](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/CLOSEOUT.md)
 
 The Director accepts D418 at exact symbolic and audited evidence scope. [Acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/D418_ACCEPTANCE.md). D418 independently supplies scoped tail-normalized simultaneous reconstruction and the exact physical old/new guard interface. The retained comparison is PROVISIONAL. Compatible independent source, both palettes and actual port selection throughout fixed R₀ remain open. [Proofs](../evidence/validation/D418_TAIL_JOINT_PORT/PROOFS.md) · [Synthesis](../evidence/validation/D418_TAIL_JOINT_PORT/SYNTHESIS.md) · [Retained audit](../evidence/validation/D418_TAIL_JOINT_PORT/AUDIT.md).
 

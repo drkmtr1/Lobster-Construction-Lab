@@ -2591,3 +2591,7 @@ The Director accepts D418 at exact symbolic and audited finite evidence scope. A
 ## D418 acceptance and A7-CPS R05 retained mathematical integration
 
 D418's separate acceptance at the Director's exact symbolic and audited finite scopes is live. All numerical Discovery, including ranked but unselected scopes, retains its PROVISIONAL disposition and all allocations are closed. R05 was integrated as separate retained evidence with an exact domain register, independent review and scoped symbolic extensions awaiting Director disposition. Its original bytes and full certificate payload are under private local custody. No science, rerun, successor or ordinary-domain expansion was released. S04 retains A7 through MT-03/04/07 on the original fixed D358 \(R_0\), with A4 open and MT-15 separate. C02 KEEP r14/v47, D398 deferral and D400 STOP continue. [D418 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/D418_ACCEPTANCE.md) · [R05 disposition](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/CLOSEOUT.md) · [Scope comparison](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/OVERLAP.md)
+
+## Director acceptance of retained R05 mathematics
+
+The Director accepts the exact independently reviewed R05 mathematics and audited retained scope. Producer provenance remains PROVISIONAL and strict ordinary-domain expansion remains unestablished. The separate acceptance and live readback are a prerequisite for the Owner-authorized D419 packet. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md).

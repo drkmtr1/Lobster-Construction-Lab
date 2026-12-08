@@ -10404,7 +10404,7 @@ D418 proves the leaf-only normalized tail, exact borrowed-pair restrictions, ind
 
 ## A7-CPS R05 weighted-layout construction and named growth
 
-Independently verified R05 certificate data give exact weighted-slot partitions on 20 named core/support domains. Nineteen domains have verified minimal baselines and independently growable unit slots. Job 12 has a complementary three-layout selector. In its third layout the separately proved formula covers all positive odd \(x\) and all positive \(y,z\), including \(z=1\). The scoped unit and pair inverses preserve the actual source names and physical hosts. Independent review passed and separate Director disposition is pending. Producer provenance is PROVISIONAL. [Proofs](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/PROOFS.md) · [Exact scope](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/DOMAINS.json) · [Independent review](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/MATH_REVIEW.md)
+Independently verified R05 certificate data give exact weighted-slot partitions on 20 named core/support domains. Nineteen domains have verified minimal baselines and independently growable unit slots. Job 12 has a complementary three-layout selector. In its third layout the separately proved formula covers all positive odd \(x\) and all positive \(y,z\), including \(z=1\). The scoped unit and pair inverses preserve the actual source names and physical hosts. The Director accepts this exact independently reviewed construction and custody scope. Producer provenance is PROVISIONAL. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md). [Proofs](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/PROOFS.md) · [Exact scope](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/DOMAINS.json) · [Independent review](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/MATH_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10414,7 +10414,7 @@ Independently verified R05 certificate data give exact weighted-slot partitions 
     "A7-CPS-R05"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent weighted layouts and complementary quota supply",
   "aliases": [
     "weighted-slot partition",
@@ -10430,7 +10430,7 @@ Independently verified R05 certificate data give exact weighted-slot partitions 
   "ports": "Actual host and end of its pendant slot. Growth may use coincident cuts or split its new sibling labels across slots.",
   "resources": "Every label and difference, actual physical host widths and support, integral base and direction equations, exact old-to-new rank transport.",
   "output": "Independent complete constructions on registered orthants and scope-bound named restoration, including a Job 12 simultaneous-only pair.",
-  "exclusion": "Independent reviews passed and separate Director disposition is pending. Producer evidence remains PROVISIONAL. General selection, full campaign verification and strict ordinary expansion are unestablished.",
+  "exclusion": "Director-accepted at exact reviewed symbolic and audited scope. Producer evidence remains PROVISIONAL. General selection, full campaign verification and strict ordinary expansion are unestablished.",
   "dependencies": [],
   "compatibility": [],
   "primary": [
@@ -10440,6 +10440,7 @@ Independently verified R05 certificate data give exact weighted-slot partitions 
   "disposition": [
     "research/FINDINGS.md::## A7-CPS R05 weighted-layout construction and named growth",
     "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/MATH_REVIEW.md",
+    "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md",
     "evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/CLOSEOUT.md"
   ],
   "navigation": [
