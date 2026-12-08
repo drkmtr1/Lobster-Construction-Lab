@@ -10308,7 +10308,7 @@ D417 gives the exact weighted reflected reconstruction criterion, independent ba
     "D417"
   ],
   "kind": "extension-supplier",
-  "status": "pending",
+  "status": "accepted",
   "title": "Weighted reflected shells and scoped nonnested quota supply",
   "aliases": [
     "weighted alternating-path spectrum",
@@ -10324,7 +10324,7 @@ D417 gives the exact weighted reflected reconstruction criterion, independent ba
   "ports": "Actual boundary host of a selected variable or exterior block, and actual zero or center host on the scoped star.",
   "resources": "Vertex rank intervals, actual core-edge payments, physical colored labels and weights, parity and named D355 cut.",
   "output": "Exact scoped ordinary maps or named lifted targets, plus retained matters for wider source supply.",
-  "exclusion": "D417 awaits Director disposition. Discovery stays PROVISIONAL. No universal joint compatibility or strict accepted ordinary coverage expansion.",
+  "exclusion": "D417 is Director-accepted at exact symbolic and audited custody scope. Discovery stays PROVISIONAL. No universal joint compatibility or strict accepted ordinary coverage expansion.",
   "dependencies": [
     "K-D416-STRUCTURAL-COMPATIBILITY-OBSTRUCTION"
   ],
@@ -10337,6 +10337,7 @@ D417 gives the exact weighted reflected reconstruction criterion, independent ba
   "disposition": [
     "research/FINDINGS.md::## D417 weighted shells and nonnested original supply",
     "evidence/validation/D417_WEIGHTED_GEOMETRY/MATH_REVIEW.md",
+    "evidence/validation/D418_TAIL_JOINT_PORT/D417_ACCEPTANCE.md",
     "evidence/validation/D417_WEIGHTED_GEOMETRY/CLOSEOUT.md"
   ],
   "navigation": [

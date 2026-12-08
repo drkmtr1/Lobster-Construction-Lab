@@ -2575,3 +2575,7 @@ The Director accepts D416 at exact scope and retains A7 on fixed original R₀. 
 ## D417 controlled Discovery, synthesis and STOP
 
 The reviewed symbolic results leave the issued broader uncertainty live. Initial I alone ran after readback of the exact release, with all 80 jobs sealed and 45 roles retaining valid placement caps. All unused allocations close. Preserve reviewed independent quota constructions, exact retained contrasts and the fixed residual. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D417_WEIGHTED_GEOMETRY/DECISION.md) · [Closeout](../evidence/validation/D417_WEIGHTED_GEOMETRY/CLOSEOUT.md)
+
+## D417 acceptance and D418 conditional authority
+
+The Director accepts D417 at exact symbolic and audited finite custody scope, retaining A7 on fixed R₀. D418 alone investigates tail-normalized adaptive two-name supply and joint port selection. [Acceptance](../evidence/validation/D418_TAIL_JOINT_PORT/D417_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D418_TAIL_JOINT_PORT/DECISION.md)

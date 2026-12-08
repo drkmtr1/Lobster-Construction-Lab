@@ -1,0 +1,20 @@
+\## 3. Mathematical Development\
+\
+Independently challenge and develop T1–T3 below. Preserve the original Director derivations separately.\
+\
+T1. Let independently graceful Q have order N, connected marked subtree H containing every nonleaf and every retained attachment host, marked zero host r and maximum marked label M. By descending largest weights, all labels M+1,…,N−1 belong to actual pendants at r. Removing those t=N−1−M names yields graceful Q₀ on [0,M].\
+\
+For any finite sorted leaf-only insertion cuts preserving zero, classify interior cuts 1≤c≤M and exterior cuts M+1≤c≤N. If there are p interior cuts, the new maximum marked label is M+p. Every old tail label and newly inserted exterior hole lies above M+p. Therefore those new exterior names must be actual leaves at r. The remaining source and restored names use exactly [0,M+p]. Prove the iff between full restoration and interior restoration on Q₀ plus the named exterior tail.\
+\
+When t>0, a prepend cut c=0 is impossible for leaf-only restoration: the new zero leaf cannot meet a marked vertex carrying the maximum target label. Treat t=0 and complementation explicitly. Do not apply this reasoning unchanged to a terminal arm.\
+\
+T2. If independent graceful Q₁=T−{z} has a complete one-hole nonfinding for its actual deleted leaf z, but has maximum-label pendant y at zero host, delete y to obtain independent graceful Q₂=T−{z,y}. For t≥2 in Q₁, prove that any successful borrowed-leaf paired rescue must use two interior cuts. A tail restoration of y would factor through the already tested one-hole source, and z at zero would already permit an exterior unit lift. Handle t=1 separately.\
+\
+Establish the exact invariance of interior restoration under changes in exterior-tail magnitude. Distinguish a rescue from a failed fixed Q₁ map, a different graceful intermediate, and a genuinely nonfactorable pair. Compare D394's existing endpoint compression and D403's same-source rescue; no duplicate novelty claim.\
+\
+T3. With positive block widths w_i and marks h_i=Σ\_(a\<i)w_a, define C_i=deg_Q(u_i)−1 and S_a=Σ\_(i>a)C_i mod 2. Then P(h)=Σ\_(a\<k−1)w_a S_a mod 2.\
+\
+If P(h)=1 and the final width exceeds one, some S_a is odd. Transfer one unit from the final width into that interior width. Prove parity flips, order and injection remain valid, and forced-tail demand decreases by one. For initially distinct core weights, an added unit at one boundary causes a collision exactly when a crossing old weight d is followed by a noncrossing old weight d+1. This leaves joint allocation unresolved.\
+\
+Develop a port-conditioned joint allocation on independent marks without enumerating a solved target. For each unused source label x, actual host u and supplied cuts, a permissible tuple consumes x, old weight d=|x−h(u)|, stretched weight D=|F(x)−F(h(u))| and one physical quota at u. Account first for actual retained marked edges and restored edges, including a terminal arm's inner incidence. Exact consumption of both old and new difference inventories, all source labels and all physical quotas is necessary and sufficient for the fixed geometry and cuts. Compare D394/D396's existing guarded consumers. Use T1 to remove provably redundant exterior resources. No claim of universal selection from a supplied cell.\
+\
