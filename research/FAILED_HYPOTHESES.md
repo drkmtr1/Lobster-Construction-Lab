@@ -2292,3 +2292,7 @@ The issued 514 strong frames give no nonnatural compatible separator assignment.
 ## D414 Director disposition
 
 Preserve every scoped architectural obstruction and finite adverse outcome. All D414 Discovery remains PROVISIONAL, with all allocations closed. [Acceptance](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/D414_ACCEPTANCE.md)
+
+## D415 preserving-insertion and restricted chamber limits
+
+An interior group insertion preserving old mate positions, orientations and inherited separator owners fails on an actual cut-crossing edge. A positive baseline and selected quota order leave exact affine restrictions for particular supplied frames. Individual frame failure never implies union failure. The three retained CPS462-Q separators concern only the tested positive-frame menu and do not restrict ordinary gracefulness. [Proofs](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md) · [Exact scope](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md)

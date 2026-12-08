@@ -10189,3 +10189,55 @@ Reviewed symbolic Development allocates internal matched-star spectra independen
   "supersedes": []
 }
 ```
+
+## D415 exact physical quota chambers and structural compatibility
+
+D415 proves fixed-frame chamber and exact finite union scope, connected matching retention, topology-only fixed-support matching normalization and a scoped exterior star lift. The comparison completed 397 jobs and 398 assignments, with 115 covering their actual chamber and 14 covering role-local actual unions. Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md) · [Synthesis](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md) · [Closeout](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D415-QUOTA-CHAMBER-COMPATIBILITY",
+  "investigations": [
+    "D415"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Exact integer quota chamber certificates and exterior port reconstruction",
+  "aliases": [
+    "weak order quota chamber",
+    "signed affine quota domain",
+    "anchored two-dimensional chamber union",
+    "exterior star lift",
+    "matching normalization"
+  ],
+  "mechanism": "Represent weak-order quotas by nonnegative integer prefix increments, reduce fixed assignments to exact affine inequalities and compare physically transported chamber-domain unions.",
+  "input": "Actual annotated lobster quotient and fixed frame or exact specified common physical-family menu. The exterior lift needs a smaller graceful original and actual port distance.",
+  "topology": "Actual named genuine stars with maximum saturated matching, physical connecting leaves and retained quotient structures.",
+  "domain": "Exact frame chamber criterion, finite complement, one-dimensional/anchored two-dimensional union checks, connected quotient pruning and scoped exterior ordinary reconstruction.",
+  "ports": "Actual retained connector port, new star host or genuine mate, true prescribed smaller target.",
+  "resources": "Integer quota/rank inventory, signed pins, separator ownership, chamber baselines and recession directions.",
+  "output": "Exact restricted coverage certificates or separating vectors, and named original reconstruction under the stated exterior bound.",
+  "exclusion": "Universal C-J, W-J and A7-J remain unresolved on fixed D358 R₀. Discovery remains PROVISIONAL and Director acceptance of D415 is pending.",
+  "dependencies": [
+    "K-D414-NESTED-MATCHED-STAR-BLOCKS",
+    "K-D413-MAXIMUM-MATCHING-DONOR-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md",
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md",
+    "research/MASTER_PROOF_WORKING.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D415 exact physical quota chambers and structural compatibility",
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/MATH_REVIEW.md",
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/DECISION.md",
+    "evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/ADMISSION.md"
+  ],
+  "supersedes": []
+}
+```

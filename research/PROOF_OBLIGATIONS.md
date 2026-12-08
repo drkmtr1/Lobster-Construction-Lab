@@ -2289,3 +2289,7 @@ Select actual matched-star order, orientation and separator ownership so the exa
 ## D415 arbitrary annotated weighted chamber cover
 
 Establish independent compatible coverage of every quota-order chamber across all admissible physical quotient structures or supply an exact ordinary bypass on fixed D358 R₀. The working master proof records the conditional assembly and missing hypotheses. [Working proof](MASTER_PROOF_WORKING.md) · [Worksheet](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/DECISION.md)
+
+## D415 remaining joint compatibility theorem C-J
+
+Supply compatible frame-domain cover independently across arbitrary annotated quotient structures and heterogeneous quotas, or supply exact ordinary bypasses throughout fixed D358 R₀. At fixed topology and support, the changed-matching menu and affine cover representation are available. Numerical compatibility of arbitrary actual group attachments is still unsupplied, especially below the exterior port bound or across an interior reconfiguration. A7-J and A4 remain separate alternatives under the same closure objective. [Master proof](MASTER_PROOF_WORKING.md) · [Proofs](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/PROOFS.md) · [Synthesis](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/SYNTHESIS.md)

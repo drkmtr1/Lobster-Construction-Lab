@@ -2555,3 +2555,7 @@ After separate D413 acceptance, execute the single admitted D414 comparison. Pre
 ## D414 acceptance and D415 conditional authority
 
 The Director accepts D414 at exact scope and retains A7 on fixed original R₀. D415 alone investigates independent weighted chamber coverage and integrates the master proof. [Acceptance](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/D414_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/DECISION.md)
+
+## D415 terminal theorem synthesis and STOP
+
+The sole admitted retained-positive comparison completed after separate D414 acceptance and exact live release. Preserve the reviewed master proof, exact chamber and exterior scope and strictly provisional observations. I and unused R1–R3 close. Fixed original D358 R₀, A7, open A4 and separate MT-15 retain scope. STOP for independent Director C01/S04. [Worksheet](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/DECISION.md) · [Closeout](../evidence/validation/D415_GENERAL_JOINT_COMPATIBILITY/CLOSEOUT.md)

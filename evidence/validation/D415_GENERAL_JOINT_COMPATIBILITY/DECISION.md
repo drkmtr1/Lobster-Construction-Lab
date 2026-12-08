@@ -47,3 +47,7 @@ Integrate the delivered working master proof at `research/MASTER_PROOF_WORKING.m
 ## 6. Executor reconciliation
 
 D414 was separately recorded from verified live main and locally matched to the immutable manifest and custody. D415 is the sole conditional scope. [Acceptance](D414_ACCEPTANCE.md) and [verified intake](INTAKE.json) bind the original Director anchor.
+
+## 7. Actual reviewed effect and exit
+
+The master proof keeps the exact original D358 R₀ and independent A7-J, W-J/C-J and A4 routes explicit. C1–C4 now have independently reviewed proofs at their stated scopes. The new finite changing-matching reduction at fixed skeleton and support advances exact domain representation. The scoped exterior lift supplies a concrete ordinary reconstruction implication under its actual port bound, while compatibility outside that premise remains open. No closure-critical universal premise or complete milestone was discharged. The comparison completed 397 jobs, with 115 fixed-assignment actual-chamber covers and 14 covering scoped actual role unions. One actual and two refined scopes have exact retained-menu separators. These are PROVISIONAL observations. Close I and unused R1–R3. STOP for independent Director C01/S04. [Reviewed proofs](PROOFS.md) · [Synthesis](SYNTHESIS.md) · [Audit](AUDIT.md)

@@ -1,0 +1,30 @@
+# D415 synthesis — chamber coverage and physical port supply
+
+## Reviewed theorem progress
+
+The affine projection gives a necessary and sufficient integer chamber certificate for a fixed physical frame. Structural reduction can retain any connected quotient subtree and preserves genuine matching maximality and saturation. At a fixed physical skeleton and positive support, all maximum saturated matching changes reduce, up to within-host sibling renaming, to finitely many topology-only choices on the graph with one distinguished extra leaf per declared host. Its domains may be joined exactly after physical transport. Compatibility across arbitrary skeletons remains the missing selection theorem. [Primary proofs](PROOFS.md) · [Master proof](../../../research/MASTER_PROOF_WORKING.md)
+
+The exterior lift gives a concrete ordinary route: attach the prescribed actual star at its genuine mate when the smaller graceful labeling places the old port within the available quota of an extremum. A quota at least half the smaller edge count rounded down supplies that bound for every smaller graceful source. This excludes a corresponding structural possibility for a smallest hypothetical nongraceful original. In contrast, fixed interior insertion cannot simultaneously preserve all old positions and inherited separator ownership. These results leave the actual small-quota port and adaptable-chamber duties open. [Exterior and interior results](PROOFS.md)
+
+## Completed finite comparison
+
+| Retained type | Frames | Fixed separator assignments | Whole actual chamber | Covered ordered refinements |
+|---|---:|---:|---:|---:|
+| Strong, full support | 35 | 35 | 35 | 86 of 86 |
+| Strong, correlated | 13 | 13 | 13 | 71 of 198 |
+| Defective zero compression | 349 | 350 | 67 | 376 of 2,856 |
+| Total | 397 | 398 | 115 | 533 of 3,140 |
+
+All 397 jobs completed. They recovered all 872 previously paid mate vectors and 398 distinct frame-and-assignment occurrences in this retained scope. Of 283 failed fixed assignments at their actual chamber, 277 pass the chamber baseline and fail a direction. The other six fail both. This means that obtaining the smallest quota pattern does not suffice to extend it throughout the chamber. Homogeneity and feasible actual quotas explain why a strong natural frame on an equal-positive chamber covers every level there. A correlated strong frame can meet a chamber using its prefix directions while failing individual unit rays or a specified tie split. All outcomes remain PROVISIONAL. [Results](RESULTS.json)
+
+The exact within-role unions covered 14 of 15 actual chambers for which D414 supplied positive frames. Eleven coverage results use exact one-dimensional interval union and three have a whole-frame certificate at dimension two. Of 80 ordered refined role/chamber scopes, 78 have a whole-frame certificate and two are separated for the retained menu. Each covered scope already has an individually covering frame, so this run did not establish a strict gain from combining complementary proper domains. All three retained-menu separations concern the private CPS462-Q role and leave other matchings, frame families and ordinary labelings unrestricted. F02-Q, F04-Q and F18-Q supplied no retained D415 operands. Their historical scopes remain undisturbed. Cross-role counts compare rather than pool physical coordinates. [Union and role index](RESULTS.json) · [Independent audit](AUDIT.md)
+
+## Literal contrasts and what they constrain
+
+- **F12-L p016, old 06-B0 ordinal 47132.** On the equal-positive chamber, two actual rows pin the same moving mate from the connectors s:0–s:1 and b:0:1–s:0, with the recorded D409-P1 prefix. Their agreement requires the quota at group 0 to be one. In chamber coordinates the decisive pair is (z≤0) and (-z≤0). Thus this exact defective-compression assignment supplies the retained singleton quotas and fails every higher equal scaling. In the same role, correlated strong frame 06-B0 ordinal 32796 supplies the entire equal-positive chamber through (r_3=r_5, r_6≥r_1). The failure comes from affine pin agreement rather than a two-moving-endpoint connector.
+- **F12-Q p073, old 07-B0 ordinal 52248.** Its actual chamber has the top block at group 1 and the lower equal block at groups 4, 5 and 6. The fixed assignment covers exactly the chamber slice with lower level one: the constant owner b:3:0–s:3 requires the quota at group 5 to equal one. Setting the resulting second chamber coordinate to zero satisfies every effective row for any nonnegative first coordinate. This leaves the higher level arbitrary subject to strict order. The mechanism is an exact affine offset, even though both the baseline and actual target fit.
+- **C1-L p213, old 14-B0 ordinal 68.** A defective compressed source covers the whole equal-positive chamber under its exact recorded assignment. Every effective coefficient in the one-dimensional chamber coordinate is nonpositive and the baseline passes. This rules out treating defective compression as a predictor of magnitude restriction.
+
+[Public literal rows and original certificates](PUBLIC_REPRESENTATIVES.json) · [Public named operands](FROZEN_PUBLIC.json)
+
+At a fixed support, the observed distinction is between directions whose physical connector constraints absorb all additional quota and directions forced lateral by constant owners or inconsistent pins. A broader useful selector would preserve a smaller ordinary source at a controlled actual port and prove that the residual affine restrictions are covered by independently selectable orders, orientations and assignments on the surviving structure, including the finite changed-matching alternatives. The scoped path ratio-and-offset example in the proofs shows why order alone cannot certify every frame. These are reusable proved lemmas and restricted observations. Complete independent compatibility across original fixed D358 R₀ remains open. A7-J, W-J/C-J, and A4 are distinct routes, and MT-15 remains separate. [Open theorem and master assembly](../../../research/MASTER_PROOF_WORKING.md)
