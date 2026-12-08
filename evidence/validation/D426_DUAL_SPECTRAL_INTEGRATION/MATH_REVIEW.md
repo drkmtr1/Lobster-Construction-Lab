@@ -1,0 +1,5 @@
+# Independent mathematical challenge
+
+`/root/d422_math` passed the exact primary proof at SHA-256 `f141a2a9347212ef6e3a672bea531bc8a547dc464415e7a93b11b3a7ee821562`. They independently checked the unrestricted alpha full-core obstruction and positive-center extension, diameter-four ordinary overlap, spectral cut ownership, all-vertex signed integration, complement and W0 polarity, anchored parity and actual adjacency restrictions, heavy components, leaf-slot matching and antichain clauses. The named loop case in leaf matching was clarified before final binding.
+
+The reviewer independently derived both exact T3 all-cut negatives, verified the two required nested old flips at spectral cut 3, and proved exact shared-zero tail transport. They checked the D344 nested-interval argument giving identical literal R and W0 solution sets on full D290 sweeps, and the one-hole unchanged-component displacement obstruction. All conclusions have their actual scope. Independent source selection through arbitrary physical geometries remains open. [Proofs](PROOFS.md) · [Prior overlap reconciliation](OVERLAP.md)
