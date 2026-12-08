@@ -1,0 +1,180 @@
+{
+  "R226": [
+    "QUOTA_PROJECTION",
+    "POSITIVE",
+    "POSITIVE",
+    "POSITIVE",
+    "POSITIVE",
+    "POSITIVE",
+    "NO_SLOT_OR_DIFFERENCE"
+  ],
+  "bindings": {
+    "lcl/verify.py": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909",
+    "tools/d427_controls.py": "48b2cd8dfcba4b3f8fa22c239752a7ffd945fa2e114ce7bc6a656e21a37be935",
+    "tools/d427_engine.py": "8b561055ce6ed5b71e2185bd22250c8aba6b1c8f373581bb2ffc6316e16bcb85",
+    "tools/d427_fixed.py": "1f73c50179da6b9d1cbef4c5f97f96811960f053bf93bd0248f891487a62053d",
+    "tools/d427_inputs.py": "66e164be76f038ea7dccc347ec1ce99992ed4870e6f065e042cac7d032deb437"
+  },
+  "executable": "C:\\Users\\Will\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "fixed": {
+    "counts": {
+      "T1_OLD_COLLISION": 732,
+      "T1_RESIDUAL_DISTANCE": 105,
+      "T1_backbone_assignments": 867,
+      "T1_positive": 30,
+      "direct_permutation_assignments": 6774,
+      "fixed_frames": 188,
+      "literal_graceful_target_relations": 404,
+      "strict_FJ": 2
+    },
+    "examples": {
+      "nonextreme_root": {
+        "A": 1,
+        "c": 2,
+        "g": {
+          "b": 0,
+          "w:disposable": 1,
+          "x": 3
+        },
+        "role": "disposable:terminal"
+      },
+      "strict_FJ": {
+        "A": 0,
+        "c": 2,
+        "g": {
+          "w:disposable": 0
+        },
+        "role": "disposable:double-star",
+        "source": {
+          "a": 2,
+          "b": 1,
+          "w:disposable": 0
+        },
+        "target": {
+          "a": 3,
+          "b": 1,
+          "u": 0,
+          "v": 2
+        }
+      }
+    }
+  },
+  "integration": {
+    "A": {
+      "A": 0,
+      "allocation": [
+        {
+          "host": "u",
+          "leaf": "a",
+          "source_label": 3,
+          "source_weight": 3,
+          "target_label": 4,
+          "target_weight": 4
+        }
+      ],
+      "c": 3,
+      "g": {
+        "b": 1,
+        "w:disposable": 0,
+        "x": 2
+      },
+      "orientation": {
+        "x": -1
+      },
+      "orientations": [
+        [
+          "x",
+          "v",
+          -1
+        ]
+      ],
+      "prior_scope": {
+        "geometry": "70b919a6837341d888f82f5f186c7e85eb2e9b60e1c5b158d0a2952868c06874",
+        "history": null,
+        "log": "disposable-log:terminal",
+        "menu": "e6ac93040a162e70a13406a0d930789fd53bfb9edbc83dbf83f0a13efe0acaf1",
+        "original": "disposable-original:terminal"
+      },
+      "projection": {
+        "A0": 1,
+        "midpoint": 0,
+        "pairs": 0,
+        "quota_u": 1
+      },
+      "residual": {
+        "source_labels": [
+          3
+        ],
+        "source_weights": [
+          3
+        ],
+        "target_labels": [
+          4
+        ],
+        "target_weights": [
+          4
+        ]
+      },
+      "source": {
+        "a": 3,
+        "b": 1,
+        "w:disposable": 0,
+        "x": 2
+      },
+      "target": {
+        "a": 4,
+        "b": 2,
+        "u": 0,
+        "v": 3,
+        "x": 1
+      }
+    },
+    "A_denied": {
+      "A": 0,
+      "a": 0,
+      "c": 1,
+      "depth": 0,
+      "g": {
+        "w:disposable": 0
+      },
+      "target": {
+        "u": 0,
+        "v": 1
+      }
+    },
+    "S": 2,
+    "decided_A_scope_excluded": true,
+    "duplicate_residual_distance_rejected": true,
+    "fixed_denied": {
+      "action": "orientation_state",
+      "choices": [],
+      "entered": false
+    },
+    "fixed_interrupted": {
+      "action": "pendant_completion",
+      "choices": [],
+      "entered": true,
+      "lane": "J"
+    },
+    "historical_postselection_rejected": true,
+    "native_pause_simulated": true,
+    "separated_top_two_rejected": true,
+    "undecided_fixed_A_entries": [
+      [
+        "89f28ba02e46e494190af940f9db8bb39d1ab76d51310515a1472d64684a0961",
+        2,
+        0
+      ]
+    ],
+    "wrong_original_pool_rejected": true
+  },
+  "runtime": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "scope": "Disposable literal graphs only; no scientific roles or predecessor traversal",
+  "status": "PASS",
+  "support": {
+    "cpu_seconds": 0.046875,
+    "ops": 3133669,
+    "states": 268,
+    "wall_seconds": 0.03735869999945862
+  }
+}

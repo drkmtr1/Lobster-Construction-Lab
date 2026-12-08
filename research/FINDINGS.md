@@ -10826,7 +10826,7 @@ D425 establishes a universal structural caterpillar shell family with actual opt
 
 ## D426 independently supplied spectral cuts and signed reconstruction
 
-Increasing old weight assignment and actual named signed edge integration give an exact reconstruction interface permitting old vertex order changes. Full nested sweeps have identical literal R and W0 solution sets. Distinct unbounded families give strict W0-over-R and W1-over-both separations. Anchored heavy forests, disjoint signed components and exact vacancy runs supply reusable scoped selectors. The one finite comparison and its localized R replay correction remain PROVISIONAL pending Director disposition. [Primary proofs](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS_REVIEW.md)
+Increasing old weight assignment and actual named signed edge integration give an exact reconstruction interface permitting old vertex order changes. Full nested sweeps have identical literal R and W0 solution sets. Distinct unbounded families give strict W0-over-R and W1-over-both separations. Anchored heavy forests, disjoint signed components and exact vacancy runs supply reusable scoped selectors. The Director accepts the exact reviewed symbolic and corrected audited scopes. All numerical Discovery remains PROVISIONAL. The 3,543 repeated rank-check outcomes retain their charges and are excluded as new evidence. [Primary proofs](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10836,7 +10836,7 @@ Increasing old weight assignment and actual named signed edge integration give a
     "D426"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent spectral cuts and actual signed edge integration",
   "aliases": [
     "spectral gap restoration",
@@ -10852,7 +10852,7 @@ Increasing old weight assignment and actual named signed edge integration give a
   "ports": "Actual restored incidences, pendant and terminal arm owners, and actual rooted boundary edges for direction release.",
   "resources": "Complete old/new weight spectrum, maximum anchor, integer potentials, parity classes and exact named holes.",
   "output": "Original graceful map if exactly supplied; fixed-frame nonfindings and symbolic architecture obstructions at explicit scopes.",
-  "exclusion": "Universal compatibility on fixed D358 R₀ is open. Discovery stays PROVISIONAL and separately pending Director disposition; repeated prior rank cells excluded as new evidence.",
+  "exclusion": "Universal compatibility on fixed D358 R₀ is open. Discovery stays PROVISIONAL. Repeated prior rank cells are excluded as new evidence.",
   "dependencies": [
     "K-D425-ADAPTIVE-FULL-CORE-SHELL-SELECTION",
     "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION"
@@ -10866,7 +10866,8 @@ Increasing old weight assignment and actual named signed edge integration give a
     "research/FINDINGS.md::## D426 independently supplied spectral cuts and signed reconstruction",
     "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/MATH_REVIEW.md",
     "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/CLOSEOUT.md"
+    "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/CLOSEOUT.md",
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/D426_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D426_DUAL_SPECTRAL_INTEGRATION/DECISION.md",
