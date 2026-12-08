@@ -1,0 +1,7 @@
+# D423 local terminal closeout
+
+The separate [D422 Director acceptance](D422_ACCEPTANCE.md) was recorded locally before D423. The new packet completed reviewed exact independent shell/quotient and joint physical binary Development, a single admitted comparison and retained-only audit. Every registered compatible D290 frame supplies a unique named source, making completed I/J outcomes agree at this scope. There are seven exact matched lift frames beyond D422's retained geometry and two direct positive frames. Source supply and original restoration differ in the two checked fixed-frame lift negatives. The shifted port, continuation and singleton assignment theorems have exact proved input conditions. [Proofs](PROOFS.md) · [Synthesis](SYNTHESIS.md) · [Independent challenge](SYNTHESIS_REVIEW.md)
+
+All Discovery remains PROVISIONAL. I and unused R1–R3 are closed with verified accounting. D422 and earlier evidence retain their exact dispositions. A7 remains coupled MT-03/04/07 on fixed D358 R₀. A4 OPEN and MT-15 separate. C02 KEEP r14/v48, D398 deferred and D400 STOP. D423 acceptance remains with the Director. The private compact handoff references immutable prior and local scientific archives and excludes literal CPS evidence. [Worksheet](DECISION.md) · [Audit](AUDIT.md) · [Manifest](MANIFEST.json) · [Director handoff](../../../handoffs/CODEX-20261208-d423-shell-quotient-selection.md)
+
+STOP for independent Director C01/S04.

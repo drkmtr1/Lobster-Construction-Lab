@@ -10613,7 +10613,7 @@ D421 integrates assigned old difference shifts on actual tree paths and recovers
 
 ## D422 corrected extreme-component orientation
 
-The middle membership is fixed by the incident side of each type-1 component when type 2 is nonempty. Every actual component of the extreme type-2 forest independently orients its two sides and contributes its two-term weighted population factor. Exact name pins and top-two old-owner constraints narrow selectable geometry before graceful realization. A mixed type-1 component blocks independent distinct-host scaling in any realized two-slot leaf ray and gives literal simultaneous-only restoration at its proved scope. D422 checked 12 mixed positives among three bounded matched cells, all PROVISIONAL. There is no complete independent numerical selector. [Proofs](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS_REVIEW.md) · [Scope](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/DECISION.md)
+The middle membership is fixed by the incident side of each type-1 component when type 2 is nonempty. Every actual component of the extreme type-2 forest independently orients its two sides and contributes its two-term weighted population factor. Exact name pins and top-two old-owner constraints narrow selectable geometry before graceful realization. A mixed type-1 component blocks independent distinct-host scaling in any realized two-slot leaf ray and gives literal simultaneous-only restoration at its proved scope. D422 checked 12 mixed positives among three bounded matched cells, all PROVISIONAL. The Director accepts the reviewed symbolic scope. Universal independent numerical selection remains open. [Separate acceptance](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/D422_ACCEPTANCE.md). [Proofs](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS_REVIEW.md) · [Scope](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/DECISION.md)
 
 ```lcl-capability
 {
@@ -10623,7 +10623,7 @@ The middle membership is fixed by the incident side of each type-1 component whe
     "D422"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent extreme components for typed source geometry",
   "aliases": [
     "pinned level population polynomial",
@@ -10638,7 +10638,7 @@ The middle membership is fixed by the incident side of each type-1 component whe
   "ports": "Actual marked hosts, simultaneous pair holes and joined physical owners of largest two old weights.",
   "resources": "Exact level-mass coefficients, rank-band domains, old maximum-owner wedge and both target palettes.",
   "output": "Complete structural component orientations and exact feasibility of the stated population/anchor projection before graceful realization.",
-  "exclusion": "Separate Director disposition pending. Finite Discovery is PROVISIONAL. No universal independent numerical realization or ordinary-domain expansion.",
+  "exclusion": "Director accepted the exact reviewed symbolic scope. Finite Discovery is PROVISIONAL. No universal independent numerical realization or ordinary-domain expansion.",
   "dependencies": [
     "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION",
     "K-D420-JOINT-QUOTA-SPECTRAL-GROWTH"
@@ -10652,12 +10652,64 @@ The middle membership is fixed by the incident side of each type-1 component whe
     "research/FINDINGS.md::## D422 corrected extreme-component orientation",
     "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/MATH_REVIEW.md",
     "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/CLOSEOUT.md"
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/D422_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/DECISION.md",
     "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/RESULTS.json",
     "evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/AUDIT.md"
+  ],
+  "supersedes": []
+}
+```
+
+## D423 independent shell quotient and joint binary reconstruction
+
+An independently labeled alpha shell and rigid actual quotient components give exact source and stretched original 2-SAT under fixed cuts. A successful quotient root in the compact exterior alphabet must be extreme, while actual maximum-owner sites can be shifted. General caterpillar quotients admit at most two named source maps per compatible frame, and the registered canonical D290 sweep supplies at most one. Exact shifted-port continuation and singleton permutation rules independently supply scoped inputs. The seven matched lift frames and two direct frame positives remain PROVISIONAL. [Proofs](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D423-SHELL-QUOTIENT-BINARY-RECONSTRUCTION",
+  "investigations": [
+    "D423"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independently supplied shell quotient and simultaneous binary reconstruction",
+  "aliases": [
+    "alpha shell expansion",
+    "shifted physical port",
+    "component isometry",
+    "joint incidence two-SAT"
+  ],
+  "mechanism": "Expand a graceful alpha shell, translate or reflect each independently graceful quotient component at its physical attachment, and enforce source and stretched target palettes by unary/binary clauses.",
+  "input": "Actual connected retained tree and optional legal original deletion, alpha shell, independent graceful quotient and prescribed physical cuts/name order.",
+  "topology": "Named trees with connected shell and singly attached exterior components.",
+  "domain": "Exact fixed-frame 2-SAT, shifted/facing port selectors, and one-map theorem for the registered independent D290 quotient sweep family.",
+  "ports": "The unique actual shell attachment edge of each component plus actual D355 restored incidences.",
+  "resources": "Complete source and target palettes, exact original edge owners and cut choices.",
+  "output": "Named graceful source and prescribed original restoration if satisfiable, plus exact fixed-frame rejection.",
+  "exclusion": "No universal adaptive frame supply or ordinary-domain expansion. All finite results PROVISIONAL. Separate Director disposition pending.",
+  "dependencies": [
+    "K-D422-EXTREME-COMPONENT-ORIENTATION",
+    "K-D421-INVERSE-SPECTRAL-LEVEL-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/PROOFS.md",
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D423 independent shell quotient and joint binary reconstruction",
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/MATH_REVIEW.md",
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/DECISION.md",
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/RESULTS.json",
+    "evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/WITNESS_INDEX.json"
   ],
   "supersedes": []
 }

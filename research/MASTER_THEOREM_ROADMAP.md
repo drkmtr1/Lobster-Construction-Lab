@@ -2,12 +2,14 @@
 
 ## Current navigation
 
-- **Latest completed:** D422. [Local closeout](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/CLOSEOUT.md)
+- **Latest completed:** D423. [Local closeout](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/CLOSEOUT.md)
 - **Latest Director acceptance:** D422 at `0f72f720a5ef0b65b0e2802395d7dd19c1601927`. [Separate D422 acceptance](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/D422_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D423 gives an exact joint shell-quotient palette formula and scoped independently selectable shifted sites. Compatible registered D290 frames each have one named source, so the paired I/J comparison gives the same complete outcomes. Independent adaptive frame supply on fixed D358 residual remains open. D423 Discovery stays PROVISIONAL. [Exact proofs](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/SYNTHESIS_REVIEW.md).
 
 D422 corrects the rejected extreme orientation inference and gives exact pinned population conditions. A finite matched comparison distinguishes changes in level populations and actual host memberships. Compatible independent graceful realization throughout fixed D358 R₀ remains open. All Discovery stays PROVISIONAL. The Director accepts D422 at exact symbolic scope. [Separate acceptance](../evidence/validation/D423_SHELL_QUOTIENT_BINARY_RECONSTRUCTION/D422_ACCEPTANCE.md). [Proofs](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/PROOFS.md) · [Scope](../evidence/validation/D422_EXTREME_COMPONENT_SOURCE_SELECTION/SYNTHESIS.md).
 
