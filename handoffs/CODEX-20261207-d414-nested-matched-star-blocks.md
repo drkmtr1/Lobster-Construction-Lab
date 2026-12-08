@@ -1,0 +1,9 @@
+# D414 Director terminal handoff
+
+December 7, 2026, Pacific/Honolulu.
+
+**STOP for independent Director C01/S04.** Separate D413 acceptance `d90cf61f563fa8f26fb587f2c04f3c9aa4393b7b` precedes the verified D414 release `0c0ca6bcd4e1f0536f63ea7c9e2b31189b996187`. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md) · [Manifest](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/MANIFEST.json)
+
+D414 proves independent internal-star spectra and exact weighted connector feasibility for a supplied physical frame. It includes independently constructible scoped quota supply and exact quota coupling. The bounded comparison completed all 81 jobs: 397 compatible frames, 349 with a defective compressed base, 35 full-support strong frames and 13 correlated strong positives. C2-L and CPS462-L supply strict new full-support contrasts against their fixed registered A menus. All data remain PROVISIONAL. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Synthesis](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS.md) · [Independent synthesis review](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS_REVIEW.md)
+
+The independent retained-only audit and exact native/ledger accounting are linked below. Full tapes and private literal data remain local. I and R1–R3 are closed. Universal independent weighted quotient selection or a distinct ordinary bypass throughout fixed D358 R₀ remains open. A4 is OPEN and MT-15 separate. [Decision](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md) · [Audit](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/AUDIT.md) · [Account](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/ACCOUNT.md) · [Custody](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CUSTODY_I.json) · [Navigation](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/TERMINAL_NAVIGATION.json)

@@ -2547,3 +2547,7 @@ Executed the one admitted D413 finite comparison after separate D412 acceptance.
 ## D413 acceptance and D414 conditional authority
 
 The Director accepts D413 at exact scope and retains A7 on fixed original R₀. D414 alone investigates independent internal matched-star supply and weighted quotient compatibility, with one gated comparison. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md)
+
+## D414 terminal comparison and STOP
+
+After separate D413 acceptance, execute the single admitted D414 comparison. Preserve all reviewed symbolic results, weighted and correlated mechanisms and complete finite menu scopes. I and unused R1–R3 close. All computational outcomes remain PROVISIONAL. A7 remains open on the exact original R₀, with A4 open and MT-15 separate. [Worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md) · [Closeout](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md)

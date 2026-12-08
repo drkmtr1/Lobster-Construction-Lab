@@ -2281,3 +2281,7 @@ Independently select actual donor matching, source order and compatible host-spe
 ## D414 independent compatible weighted quotient supply
 
 The Director-accepted D413 structure supplies maximum saturated donor configurations with exact demand. Determine whether an independent nested internal-star supply leaves a generally selectable weighted quotient, or an exact alternate ordinary route, throughout fixed original D358 R₀. [Worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md)
+
+## D414 independent weighted quotient selection
+
+Select actual matched-star order, orientation and separator ownership so the exact quota domain contains the original's physical quota vector across fixed D358 R₀, or supply an exact alternate ordinary route. Internal palettes are independently available in the selected structural entry, and Hall, leaf-order and disjoint mate-bank constraints are exact where proved. Complete joint compatibility through MT-03/04 and MT-07 remains open. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Synthesis](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS.md)

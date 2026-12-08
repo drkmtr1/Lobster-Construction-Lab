@@ -2,10 +2,12 @@
 
 ## Current navigation
 
-- **Latest completed:** D413. [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
+- **Latest completed:** D414. [Closeout](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md)
 - **Latest Director acceptance:** D413 at `f53568b490ff67ea79b29d782e28e82bf12f9b68`. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md)
 - **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D414 supplies independent internal matched-star spectra, exact weighted quotient equations and scoped quota-independent and correlated constructions. All 81 jobs completed and Discovery remains PROVISIONAL. Arbitrary compatible weighted frame selection or an ordinary bypass on fixed D358 R₀ remains open. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Synthesis](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS.md) · [Closeout](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md)
 
 The Director accepts D413 at exact symbolic and audited finite scope, including the central subtotal correction. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md). D413 supplies independent maximum nonleaf-saturating donor selection, exact active-host and slot-cost optimization, a single-central-gap obstruction and scoped distributed clean-cut supply. Its one bounded comparison completed 47 new jobs and reused two independently verified D412 fibers. Discovery remains PROVISIONAL and compatible numerical supply on fixed R₀ remains open. [Proofs](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/PROOFS.md) · [Synthesis](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/SYNTHESIS.md) · [Closeout](../evidence/validation/D413_MAXIMUM_MATCHING_DONOR_SELECTION/CLOSEOUT.md)
 

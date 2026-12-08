@@ -2284,3 +2284,7 @@ A fully crossing strong base from a maximum saturated matching cannot supply thr
 ## D413 Director disposition of restricted obstructions
 
 Preserve the central and all-clean scope restrictions, finite selection countercontrasts and the summary-only admission subtotal correction. All D413 Discovery remains PROVISIONAL with closed allocations. [Acceptance](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/D413_ACCEPTANCE.md)
+
+## D414 fixed strong and unit-ray restrictions
+
+The issued 514 strong frames give no nonnatural compatible separator assignment. An exact proof forces natural in the stated h≤3 strong architecture. Defective compression can supply a weighted target on the scoped examples, and exact correlated quotas can work with some or all unit rays failing. These architectural and finite contrasts do not establish unrestricted impossibility or a necessary proof architecture. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Results](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/RESULTS.json)

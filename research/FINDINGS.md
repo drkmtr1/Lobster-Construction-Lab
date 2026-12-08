@@ -10136,3 +10136,55 @@ Reviewed symbolic Development supplies exact maximum saturated donor matchings, 
   "supersedes": []
 }
 ```
+
+## D414 independent nested matched-star spectra and weighted quotient supply
+
+Reviewed symbolic Development allocates internal matched-star spectra independently and derives exact weighted connector, quota-cone, path and correlated-quota results. One bounded comparison completed all 81 jobs with 397 compatible frames, 349 defective-compression positive frames and 35 full-support strong frames. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md) · [Synthesis](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS.md) · [Closeout](../evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D414-NESTED-MATCHED-STAR-BLOCKS",
+  "investigations": [
+    "D414"
+  ],
+  "kind": "conditional-consumer",
+  "status": "pending",
+  "title": "Independent nested matched-star spectra and exact weighted connector allocation",
+  "aliases": [
+    "matched-star block",
+    "weighted quotient",
+    "quota cone",
+    "defective zero compression",
+    "mate-position interval"
+  ],
+  "mechanism": "Partition the original into actual matched stars, tile the complete internal palette by nested intervals and assign actual connector owners to the remaining weighted separators.",
+  "input": "Actual named lobster and nonleaf-saturating matching with at most one active host per genuine pair; a supplied physical group frame and optionally a separator bijection.",
+  "topology": "Genuine matched stars and actual connector endpoints on the quotient caterpillar.",
+  "domain": "Universal independent internal spectra in the maximum saturated architecture, exact weighted completion at a supplied frame, and scoped constructive path and quota families.",
+  "ports": "Actual genuine mates, unique active host per pair and literal connector owners.",
+  "resources": "Four endpoint block bounds per group, mate positions bounded by physical quota and the exact remaining separator weights.",
+  "output": "Exact fixed assignment quota domain, integer reconstruction and mate-position count, with unit-to-quota supply on strong natural frames.",
+  "exclusion": "Arbitrary compatible weighted frame selection and fixed original residual coverage remain open. Computational Discovery remains PROVISIONAL. Symbolic Director acceptance is pending.",
+  "dependencies": [
+    "K-D413-MAXIMUM-MATCHING-DONOR-SELECTION",
+    "K-D412-GENUINE-BASE-INTERIOR-GAPS",
+    "K-D407-MATCHING-SPECTRAL-RIGIDITY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/PROOFS.md",
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D414 independent nested matched-star spectra and weighted quotient supply",
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/MATH_REVIEW.md",
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/DECISION.md",
+    "evidence/validation/D414_NESTED_MATCHED_STAR_BLOCKS/ADMISSION.md"
+  ],
+  "supersedes": []
+}
+```
