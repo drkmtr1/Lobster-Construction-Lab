@@ -1,0 +1,9 @@
+# D420 local terminal closeout
+
+D419's separate exact Director acceptance was published and verified first at `cc78bbfedc29ebf145f075632b9e89a3d72f01e8`. Its Discovery, initial invalidation and replacement, retained scope and all closed allowances remain unchanged. D420 was developed, independently reviewed and admitted in the sole local checkout. D420 science and evidence stay local under the issued publication restriction. [D419 acceptance](../D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md) · [Exact D420 authority](ISSUED_PACKET.txt) · [Admission](ADMISSION.md)
+
+D420 I completed 430 source maps, 3,425 named targets and 3,771,790 ordered assignments. The exact categories are 6,907 F-only, 2,691 R-not-P and 12 P. Correlation supplied named restores on the same retained D419 operands and known obstructed physical pairs. The separate audit verified all 7,819 retained witnesses, 12,877 materializations and 45,514 proper subsets. All 12 P assignments occur in doubled-quota targets at the four odd-facing maps. All Discovery remains PROVISIONAL. I is closed and R1–R3 are unused and closed. [Results](RESULTS.json) · [Audit](AUDIT.md) · [Science and support account](ACCOUNT.md)
+
+The symbolic work proves single-point affine certification and its scoped endpoint refinement, aggregate gap matching, exact host compensation conditions, one-gap palindrome and two-gap doubled templates, and exact small-frame correlated scaling groups. It distinguishes old and new row mechanisms, unit-only palette exchanges, and exact named factorization. The reviewed symbolic claims await separate Director acceptance. Fixed D358 \(R_0\) and all earlier ordinary domains remain unchanged. A7 remains open through MT-03/04/07, with A4 open and MT-15 separate. D398 remains deferred, D400 STOP and C02 KEEP r14/v47. [Proofs](PROOFS.md) · [Synthesis](SYNTHESIS.md) · [Closure worksheet](DECISION.md) · [Manifest](MANIFEST.json)
+
+STOP for independent Director C01/S04.

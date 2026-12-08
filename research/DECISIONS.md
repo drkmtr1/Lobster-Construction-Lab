@@ -2603,3 +2603,7 @@ S04 RETAIN A7 on original fixed D358 \(R_0\). The 69-role D419 comparison comple
 ## Separate D419 Director acceptance
 
 Accept exact D419 symbolic and audited retained scope, with an actual lower bound for residual baselines above one in addition to congruences. Preserve all D419 Discovery as PROVISIONAL, initial invalidation, R1, the four source caps, one unentered growth role and the closed allocations. Retain A7 on fixed D358 R₀ and tactically pivot to quota-directed correlated growth under the authorized D420 packet only. [D419 acceptance](../evidence/validation/D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md).
+
+## D420 local joint quota comparison closeout
+
+Retain A7 on original fixed D358 \(R_0\), with the tactical shift to correlated quota-directed geometry. D419's separate acceptance is live at its exact symbolic and audited retained scope. D420 completed the one admitted local comparison and independent retained audit, with I closed and R1–R3 unused and closed. Discovery stays PROVISIONAL and symbolic review awaits separate Director acceptance. The D420 terminal custody remains local under its packet's publication boundary. A4 open, MT-15 separate, C02 KEEP r14/v47, D398 deferred and D400 STOP. [One decision worksheet](../evidence/validation/D420_JOINT_QUOTA_GROWTH/DECISION.md) · [Terminal record](../evidence/validation/D420_JOINT_QUOTA_GROWTH/CLOSEOUT.md)

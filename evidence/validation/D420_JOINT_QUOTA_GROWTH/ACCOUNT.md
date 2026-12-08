@@ -1,0 +1,10 @@
+# D420 science and support account
+
+| Allocation | Disposition |
+|---|---|
+| I | One admitted local comparison completed. All 430 map roles and 3,425 targets sealed. Closed. |
+| R1, R2, R3 | Unused and closed. No scientific invalidation. |
+
+I charged 743,049 gap visits, 3,771,790 physical assignments, 58,821 named checks and 45,398,249,600 conservative operations. Exact CPU was 72.609375 combined seconds, elapsed wall 8.830100 seconds and measured combined peak commitment 303,566,848 bytes. The native supervisor measured 614,703,131 bytes read, 4,294,422 bytes written and 4,290,122 retained bytes before its final seal. It leased 32 workers at peak and sampled 26 simultaneously active. There were no lost workers, incomplete maps, unentered targets or undrained processes. No accelerator or VRAM allocation applied. [Native science account](NATIVE_I.json) · [Independent reconciliation](INDEPENDENT_AUDIT_I.json)
+
+D419 suggested that retained-custody and native requalification were small support tasks, separate from science. D420 original-source retrieval and freeze used 0.203125 CPU and about 0.211 wall seconds. The first fixed native modes measured 0.484375 CPU seconds and the post-formatting rerun 0.453125, each about 0.79 seconds combined fixture elapsed. The independent retained-only audit used 4.375 CPU seconds and 4.417 wall seconds on its saved source, in addition to 4.390625 CPU seconds on the first read-only challenge. Local archive creation and verification used 1.125 CPU seconds and about 1.121 wall seconds. The two Python EOF issues caught before admission were preserved in the support path, and the byte-only change and requalification were independently verified. Review, proof and synthesis work had no separate measured human or agent process allocation. Navigation receipts record measured administrative controls. No scientific budget was used for these support activities. [Source custody](SOURCE_CUSTODY.json) · [Readiness](READINESS.md) · [Evidence custody](CUSTODY_I.json) · [Navigation](TERMINAL_NAVIGATION.json)

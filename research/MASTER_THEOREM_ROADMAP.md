@@ -2,12 +2,14 @@
 
 ## Current navigation
 
-- **Latest completed:** D419. [Closeout](../evidence/validation/D419_GROWTH_CIRCULATION/CLOSEOUT.md)
+- **Latest completed:** D420. [Local closeout](../evidence/validation/D420_JOINT_QUOTA_GROWTH/CLOSEOUT.md)
 - **Latest Director acceptance:** D419 at `cb5f03cacc6b78c895d6aa8b772e015f119ae63a`. [D419 acceptance](../evidence/validation/D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
-- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D419_GROWTH_CIRCULATION/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Primary objective:** A7 adaptive structural induction coupled MT-07 and necessary MT-03/04 on original D358 R₀. [Current closure worksheet](../evidence/validation/D420_JOINT_QUOTA_GROWTH/DECISION.md) · [Original residual and alternate A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Current action:** [STATE](../STATE.md#one-next-action)
+
+D420 provides exact aggregate ray and per-host coefficient interfaces and a reviewed comparison of correlated growth on retained named D419 sources. Independent compatible common-source and quota geometry throughout fixed D358 \(R_0\) remain open. D420 symbolic results await Director disposition and Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D420_JOINT_QUOTA_GROWTH/PROOFS.md) · [Synthesis](../evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS.md)
 
 D419 supplies reviewed active-support growth and exact two-bank selection criteria. The bounded comparison found a specific pair obstruction for all 680 locally complete retained map/lane lists, with no joint witness. A general common-source supplier with compatible exact growth or ordinary bypass on original \(R_0\) remains unsupplied. The Director accepts D419's exact reviewed symbolic and audited scope. [D419 acceptance](../evidence/validation/D419_GROWTH_CIRCULATION/D419_ACCEPTANCE.md). [Proofs](../evidence/validation/D419_GROWTH_CIRCULATION/PROOFS.md) · [Synthesis](../evidence/validation/D419_GROWTH_CIRCULATION/SYNTHESIS.md) · [Closeout](../evidence/validation/D419_GROWTH_CIRCULATION/CLOSEOUT.md)
 

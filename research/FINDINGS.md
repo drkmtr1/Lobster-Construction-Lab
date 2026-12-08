@@ -10505,3 +10505,58 @@ D419 establishes the exact R05 Job 12 activation cost \(|A-B|\), clean functiona
   "supersedes": []
 }
 ```
+
+## D420 joint quota growth and aggregate spectral selection
+
+D420 derives exact single-point affine certification, quota-colored aggregate span/threshold selection, physical host coefficient tests, correlation components for at most three slots and scoped one/two-gap constructions. The retained comparison distinguishes unit-only reconstruction, a correlated ray and exact independent host scaling within one frame. It completed 430 source maps and 3,425 targets, with 6,907 F-only, 2,691 R-not-P and 12 P assignments, all PROVISIONAL. The independently reviewed symbolic scope awaits Director disposition. [Proofs](../evidence/validation/D420_JOINT_QUOTA_GROWTH/PROOFS.md) · [Synthesis](../evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS.md) · [Exact scope](../evidence/validation/D420_JOINT_QUOTA_GROWTH/RESULTS.json)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D420-JOINT-QUOTA-SPECTRAL-GROWTH",
+  "investigations": [
+    "D420"
+  ],
+  "kind": "extension-supplier",
+  "status": "pending",
+  "title": "Joint quota-directed growth and aggregate spectral selection",
+  "aliases": [
+    "single-point affine ray",
+    "aggregate gap matching",
+    "span indices",
+    "correlated growth",
+    "host parameter equality",
+    "one-gap palindrome"
+  ],
+  "mechanism": "Derive aggregate spectral thresholds from old cuts, match literal slots and span indices with exact physical quotas, then separate correlated ray rows from independent host coefficients.",
+  "input": "Independently supplied named graceful source, actual hosts and quota vector, and an admissible rank gap tuple or fixed physical slot order.",
+  "topology": "Leaf-only growth of an actual named tree, with scoped independently supplied star operands and supported one/two-gap physical templates.",
+  "domain": "Exact affine rays, per-host scaling on the supplied frame, one-gap palindromes, specified two-gap doubled-host ports and named rank-compression tests.",
+  "ports": "Actual old parent and ordered numerical gap, including coincident slots and either exterior.",
+  "resources": "Original vertex and difference palettes, old crossings, unique span indices, physical quotas and host coefficient balance.",
+  "output": "Exact scoped named unit or affine restore, or a conditional exclusion at the supplied frame.",
+  "exclusion": "Reviewed D420 symbolic results await Director disposition. All Discovery remains PROVISIONAL. Fixed D358 coverage and universal supplier duty are unchanged.",
+  "dependencies": [
+    "K-D419-ACTIVE-SUPPORT-GROWTH-CIRCULATION",
+    "K-A7-CPS-R05-WEIGHTED-LAYOUT-SUPPLY"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/PROOFS.md",
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D420 joint quota growth and aggregate spectral selection",
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/MATH_REVIEW.md",
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/DECISION.md",
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/RESULTS.json",
+    "evidence/validation/D420_JOINT_QUOTA_GROWTH/AUDIT.md",
+    "handoffs/CODEX-20261207-d420-joint-quota-growth.md"
+  ],
+  "supersedes": []
+}
+```
