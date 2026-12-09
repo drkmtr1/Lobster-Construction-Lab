@@ -2710,3 +2710,7 @@ The adaptive D333 modular mechanism cannot realize any compatible complement fli
 ## D438 separate Director acceptance
 
 The Director accepts D438 at the original symbolic scope. Its roster and allocations remain closed unused. D439 alone is issued and depends on live readback of this acceptance. [Acceptance](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/D438_ACCEPTANCE.md)
+
+## D439 bounded hierarchical owner comparison and terminal scope
+
+Symbolic work supplied guarded hierarchical degree groups and proved both a polynomial additive lift interface and a separable owner map with inherently exponential height. The one authorized provisional comparison distinguished coarse geometry, owner compatibility and attained capacity. Retain MT-03/NQLS with MT-04 on fixed original R₀. I closed after its comparison and unused R1–R3 closed. Carry the universal independent small-integer selector to Director C01/S04. [Worksheet](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md) · [Closeout](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/CLOSEOUT.md)

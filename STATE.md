@@ -4,13 +4,13 @@
 
 ## Checkpoints and authority
 
-- **Latest completed:** D438. [Closeout](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/CLOSEOUT.md)
+- **Latest completed:** D439. [Closeout](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/CLOSEOUT.md)
 - **Latest Director acceptance:** D438 at `7d9c68c8e0cd9ae7c226a28b30f2a5e2127c1f26`, exact reviewed symbolic scope. [Separate acceptance](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/D438_ACCEPTANCE.md)
 - **Prior accepted evidence:** D436 retains its exact reviewed scope, provisional numerical Discovery and closed allocations. [D436 acceptance](evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D436_ACCEPTANCE.md) · [Continuity disposition](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/R1_CONTINUITY_REVIEW.md)
 - **Retained evidence:** R05 stays Director-accepted at its exact scope. A7-CPS ingestion stays accepted at its finite mathematical and engineering scope. [R05](evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md) · [A7-CPS](evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md)
-- **Current disposition:** D438 is Director-accepted at exact reviewed symbolic scope. Its roster was unentered and all allocations are closed. D439 is the sole issued task, following live readback of this separate acceptance. [Proofs](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md) · [Independent review](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/REVIEW.md)
-- **Primary milestone closure objective:** S04 RETAIN MT-03/NQLS with MT-04 coupling on fixed original D358 R₀. [Decision worksheet](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md) · [Fixed residual](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
-- **Publication:** D439 intake verified GitHub main and local main at `7d9c68c8e0cd9ae7c226a28b30f2a5e2127c1f26`. Eligible closeouts use verified GitHub readback. Large raw datasets stay in local custody. [Continuity](docs/REPOSITORY_CONTINUITY.md)
+- **Current disposition:** D439 reviewed symbolic candidates and one audited PROVISIONAL comparison await Director C01/S04. Initial I completed its single comparison and unused R1–R3 are closed. [Proofs](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md) · [Retained audit](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/RETAINED_AUDIT.md)
+- **Primary milestone closure objective:** S04 RETAIN MT-03/NQLS with MT-04 coupling on fixed original D358 R₀. [Decision worksheet](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md) · [Fixed residual](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Publication:** D439 began after verified GitHub readback of separate D438 acceptance at `a19e462baa782cbd95421c50ea43729d08cd54dd`. Raw per-attempt receipts remain in local custody. [Continuity](docs/REPOSITORY_CONTINUITY.md)
 - **Operative policy:** Baseline r14 preserves all 27 protected IDs and §§D.1–D.4. The Owner selected mathematics-first research and routine direct Python, with v51 supplied as role guidance. External application remains with the Owner. [Baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Workflow](docs/RESEARCH_EXECUTION.md#mathematics-first-h01-cycle) · [Owner direction](research/DECISIONS.md#owner-mathematics-first-execution-after-d437)
 
 ## Exact mathematical state
@@ -20,6 +20,8 @@ D435 accepts stock redistribution, exact aggregate and compatible colored alloca
 D436 accepts exact cut and star-port mechanisms at their stated scopes. D437 proves the forced interval split, exact upper cycles, independent modular supply and a common-magnification criterion conditional on scaled inner availability. Unscaled universal supply and structural closure remain open. [D436 proofs](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md) · [D437 proofs](evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md)
 
 D438 proves that the D333 signed packet grammar admits no compatible complement exchanges and that even with adaptive roots it cannot supply compact labels for long paths. Half-chain reservation gives quadratic integer seed height, and guarded cross-arm owners give independent exchanges with heterogeneous quotas. Ordinary coverage on the fixed residual and universal original-scale selection remain open. [D438 proofs and scope](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md)
+
+D439 supplies logarithmic-ratio seed constructions for guarded paths and branching groups, an ascent forest, exact kernel separation, and a fixed-owner exponential-height obstruction. Arbitrary compatible levels and owners at small height remain unsupplied. D335's O(n⁵) scope is unchanged. [D439 synthesis](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/SYNTHESIS.md)
 
 ## Protected references and custody
 
@@ -31,4 +33,4 @@ Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d` peels to `3
 
 ## One next action
 
-**Verify the published D438 acceptance checkpoint, then begin issued D439 symbolic Development.**
+**STOP for Director C01/S04 review of D439.** [Handoff](handoffs/CODEX-20261209-D439.md)

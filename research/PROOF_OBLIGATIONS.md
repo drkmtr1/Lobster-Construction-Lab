@@ -2397,3 +2397,7 @@ General lower allocation before magnification and independently compatible pins,
 ## D438 original-scale compatible selection
 
 Independently supply compact root-consistent or other adequate numerical operands with joint feasibility, covered quota domains and exact reconstruction throughout fixed D358 R₀. Any use of modular exchange requires an actual ownership grammar outside the descending complement obstruction, and any use of renewal requires an independently supplied structural invariant and termination. The quadratic integer start and common-root guarded exchange leave small reserves and arbitrary splice sites open. Preserve the independent ordinary bypass, accepted magnitude reductions, and earlier alternate proof paths. [Current worksheet](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md)
+
+## D439 select low-level owners with a small integer realization
+
+Supply independent compatible ownership across arbitrary named lobster structures, with polynomial/original-scale height and either logarithmic individual ratios or a uniform quota-sensitive reciprocal bound at the actual D335 maximum-quota host. Coarse balance and separability each leave this duty open. The additive expansion and exact signed owner conditions give a guarded interface. Preserve actual quota reconstruction, arbitrary odd stock, structural coverage and the separate ordinary bypass on original fixed R₀. [Worksheet](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md) · [Synthesis](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/SYNTHESIS.md)

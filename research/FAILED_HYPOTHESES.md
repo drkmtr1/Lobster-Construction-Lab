@@ -2425,3 +2425,7 @@ Any low or midpoint formal flip forces a coflipped high owner whose required fli
   "navigation": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md"]
 }
 ```
+
+## D439 coarse feasibility and separability do not ensure small height
+
+On a common-root height-two lobster, literal four-leaf owner cycles force successive doubling of distinct center increments. Every same-level pair separates at cap two, yet any integral injective realization in that geometry requires exponential height. Within-host reflected owners give linear height on the same tree. The restricted even endpoint path level mode also requires a power-of-two half-length. [Exact arguments](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md)

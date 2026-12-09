@@ -1,0 +1,622 @@
+{
+  "A-maximum-c4-restricted": {
+    "base_digest": "ae6bb3584b55d2efae5a24ce9af0d0b4341587251f28ccb5c473c0e03d866ad0",
+    "coarse": {
+      "b:0:0": 1,
+      "b:2:0": 0,
+      "l:0:0:0": 3,
+      "s:0": 2,
+      "s:1": 1,
+      "s:2": 4
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.125,
+    "elapsed_seconds": 0.19958919999999125,
+    "events": 34,
+    "id": "A-maximum-c4-restricted",
+    "kernels": 1,
+    "lift": {
+      "d300_sufficient_height": 6,
+      "dimension": 2,
+      "height": 6,
+      "labels": {
+        "b:0:0": 1,
+        "b:2:0": 0,
+        "l:0:0:0": 4,
+        "s:0": 3,
+        "s:1": 2,
+        "s:2": 6
+      },
+      "levels": {
+        "b:0:0": 1,
+        "b:2:0": 0,
+        "l:0:0:0": 3,
+        "s:0": 2,
+        "s:1": 1,
+        "s:2": 4
+      },
+      "minimum": 1,
+      "original_labels": {
+        "b:0:0": 1,
+        "b:2:0": 0,
+        "l:0:0:0": 4,
+        "l:2:0:0": 5,
+        "l:2:0:1": 7,
+        "s:0": 3,
+        "s:1": 2,
+        "s:2": 6
+      },
+      "owner": {
+        "b:0:0": "s:1",
+        "l:0:0:0": "s:0",
+        "s:0": "b:0:0",
+        "s:1": "l:0:0:0",
+        "s:2": "s:2"
+      },
+      "ratio": "6",
+      "sum_reciprocal_height": "27/2",
+      "weighted_reciprocal_height": "0"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": null,
+    "original_digest": "2d37ff0683b21267729bcdcf71855caf37e3a7bb2c18f606e3641b9132c379c3",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.0009220000000595974
+  },
+  "B-maximum-c4-restricted": {
+    "base_digest": "fe38e72f75f7a0b817ecd6b52baee328c93c73cf997a75723b80a101157c2e2e",
+    "coarse": null,
+    "coarse_seen": 0,
+    "cpu_seconds": 0.15625,
+    "elapsed_seconds": 0.18813829999999143,
+    "events": 100,
+    "id": "B-maximum-c4-restricted",
+    "kernels": 0,
+    "lift": null,
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": null,
+    "original_digest": "1481bb9c56d48cb53d02042c5884faf3e8196ae772c1d3425247c2ce4e6a1543",
+    "status": "EXHAUSTED",
+    "worker_elapsed_seconds": 0.00026419999994686805
+  },
+  "B-maximum-c4-unrestricted": {
+    "base_digest": "fe38e72f75f7a0b817ecd6b52baee328c93c73cf997a75723b80a101157c2e2e",
+    "coarse": {
+      "b:0:0": 1,
+      "b:0:1": 2,
+      "b:1:0": 2,
+      "b:2:0": 0,
+      "l:0:1:0": 1,
+      "s:0": 3,
+      "s:1": 1,
+      "s:2": 4
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.140625,
+    "elapsed_seconds": 0.19359929999995984,
+    "events": 1620,
+    "id": "B-maximum-c4-unrestricted",
+    "kernels": 2,
+    "lift": {
+      "d300_sufficient_height": 42,
+      "dimension": 3,
+      "height": 7,
+      "labels": {
+        "b:0:0": 2,
+        "b:0:1": 5,
+        "b:1:0": 4,
+        "b:2:0": 0,
+        "l:0:1:0": 3,
+        "s:0": 6,
+        "s:1": 1,
+        "s:2": 7
+      },
+      "levels": {
+        "b:0:0": 1,
+        "b:0:1": 2,
+        "b:1:0": 2,
+        "b:2:0": 0,
+        "l:0:1:0": 1,
+        "s:0": 3,
+        "s:1": 1,
+        "s:2": 4
+      },
+      "minimum": 1,
+      "original_labels": null,
+      "owner": {
+        "b:0:0": "b:1:0",
+        "b:0:1": "s:1",
+        "b:1:0": "l:0:1:0",
+        "l:0:1:0": "b:0:0",
+        "s:0": "b:0:1",
+        "s:1": "s:0",
+        "s:2": "s:2"
+      },
+      "ratio": "7",
+      "sum_reciprocal_height": "363/20",
+      "weighted_reciprocal_height": "7/2"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": {
+      "dimension": 2,
+      "equal_names": [
+        "b:0:0",
+        "l:0:1:0"
+      ],
+      "levels": {
+        "b:0:0": 1,
+        "b:0:1": 2,
+        "b:1:0": 2,
+        "b:2:0": 0,
+        "l:0:1:0": 1,
+        "s:0": 3,
+        "s:1": 1,
+        "s:2": 4
+      },
+      "owner": {
+        "b:0:0": "b:1:0",
+        "b:0:1": "s:1",
+        "b:1:0": "b:0:0",
+        "l:0:1:0": "l:0:1:0",
+        "s:0": "b:0:1",
+        "s:1": "s:0",
+        "s:2": "s:2"
+      }
+    },
+    "original_digest": "1481bb9c56d48cb53d02042c5884faf3e8196ae772c1d3425247c2ce4e6a1543",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.003003499999977066
+  },
+  "F-contrast-c3-unrestricted": {
+    "base_digest": "f253261a0815a0b14d9639ae9074fa22f1c69a01df74924f1b26c3fcf04447e9",
+    "coarse": {
+      "b:1:0": 1,
+      "b:3:0": 0,
+      "b:3:1": 1,
+      "b:4:0": 1,
+      "s:0": 1,
+      "s:1": 2,
+      "s:2": 1,
+      "s:3": 3,
+      "s:4": 2
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.109375,
+    "elapsed_seconds": 0.1900646000000279,
+    "events": 431,
+    "id": "F-contrast-c3-unrestricted",
+    "kernels": 12,
+    "lift": {
+      "d300_sufficient_height": 102,
+      "dimension": 3,
+      "height": 17,
+      "labels": {
+        "b:1:0": 7,
+        "b:3:0": 0,
+        "b:3:1": 1,
+        "b:4:0": 8,
+        "s:0": 6,
+        "s:1": 12,
+        "s:2": 5,
+        "s:3": 17,
+        "s:4": 16
+      },
+      "levels": {
+        "b:1:0": 1,
+        "b:3:0": 0,
+        "b:3:1": 1,
+        "b:4:0": 1,
+        "s:0": 1,
+        "s:1": 2,
+        "s:2": 1,
+        "s:3": 3,
+        "s:4": 2
+      },
+      "minimum": 1,
+      "original_labels": null,
+      "owner": {
+        "b:1:0": "s:2",
+        "b:3:1": "s:4",
+        "b:4:0": "b:4:0",
+        "s:0": "s:0",
+        "s:1": "b:1:0",
+        "s:2": "s:1",
+        "s:3": "s:3",
+        "s:4": "b:3:1"
+      },
+      "ratio": "17",
+      "sum_reciprocal_height": "17509/560",
+      "weighted_reciprocal_height": "221/42"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": {
+      "dimension": 2,
+      "equal_names": [
+        "s:2",
+        "b:3:1"
+      ],
+      "levels": {
+        "b:1:0": 1,
+        "b:3:0": 0,
+        "b:3:1": 1,
+        "b:4:0": 1,
+        "s:0": 1,
+        "s:1": 2,
+        "s:2": 1,
+        "s:3": 3,
+        "s:4": 2
+      },
+      "owner": {
+        "b:1:0": "s:2",
+        "b:3:1": "s:4",
+        "b:4:0": "b:3:1",
+        "s:0": "b:4:0",
+        "s:1": "b:1:0",
+        "s:2": "s:1",
+        "s:3": "s:3",
+        "s:4": "s:0"
+      }
+    },
+    "original_digest": "d4b09e76749f5f501eb31827628ca736d819a9191c62663066f8e6afa46773b4",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.004430800000022828
+  },
+  "H-maximum-c4-unrestricted": {
+    "base_digest": "40ff33d910ed126dea66451c14e89f5724a0d24e819f923cca657ea13fead8c5",
+    "coarse": {
+      "b:0:0": 0,
+      "b:0:1": 1,
+      "b:3:0": 2,
+      "b:3:1": 3,
+      "l:3:0:0": 3,
+      "l:3:1:0": 1,
+      "s:0": 4,
+      "s:1": 1,
+      "s:2": 2,
+      "s:3": 1
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.125,
+    "elapsed_seconds": 0.2091793999999254,
+    "events": 7171,
+    "id": "H-maximum-c4-unrestricted",
+    "kernels": 13,
+    "lift": {
+      "d300_sufficient_height": 28,
+      "dimension": 2,
+      "height": 28,
+      "labels": {
+        "b:0:0": 0,
+        "b:0:1": 7,
+        "b:3:0": 20,
+        "b:3:1": 21,
+        "l:3:0:0": 24,
+        "l:3:1:0": 1,
+        "s:0": 28,
+        "s:1": 4,
+        "s:2": 11,
+        "s:3": 10
+      },
+      "levels": {
+        "b:0:0": 0,
+        "b:0:1": 1,
+        "b:3:0": 2,
+        "b:3:1": 3,
+        "l:3:0:0": 3,
+        "l:3:1:0": 1,
+        "s:0": 4,
+        "s:1": 1,
+        "s:2": 2,
+        "s:3": 1
+      },
+      "minimum": 1,
+      "original_labels": null,
+      "owner": {
+        "b:0:1": "b:3:1",
+        "b:3:0": "s:3",
+        "b:3:1": "s:2",
+        "l:3:0:0": "s:1",
+        "l:3:1:0": "b:3:0",
+        "s:0": "s:0",
+        "s:1": "l:3:0:0",
+        "s:2": "b:0:1",
+        "s:3": "l:3:1:0"
+      },
+      "ratio": "28",
+      "sum_reciprocal_height": "5417/110",
+      "weighted_reciprocal_height": "0"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": {
+      "dimension": 2,
+      "equal_names": [
+        "s:1",
+        "s:3"
+      ],
+      "levels": {
+        "b:0:0": 0,
+        "b:0:1": 1,
+        "b:3:0": 2,
+        "b:3:1": 3,
+        "l:3:0:0": 3,
+        "l:3:1:0": 1,
+        "s:0": 4,
+        "s:1": 1,
+        "s:2": 2,
+        "s:3": 1
+      },
+      "owner": {
+        "b:0:1": "b:3:1",
+        "b:3:0": "s:1",
+        "b:3:1": "s:2",
+        "l:3:0:0": "b:0:1",
+        "l:3:1:0": "b:3:0",
+        "s:0": "s:0",
+        "s:1": "l:3:0:0",
+        "s:2": "s:3",
+        "s:3": "l:3:1:0"
+      }
+    },
+    "original_digest": "a80ff08592ed84598108a45ea4626710d80035fdd82bc7ad87370107dd67c4cf",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.01590539999995144
+  },
+  "P05-central-c4-unrestricted": {
+    "base_digest": "1e8fba4eb462a3ccd3e362aef22fb0364dd22b07b65c92706640e911e76bf08b",
+    "coarse": {
+      "v00": 2,
+      "v01": 1,
+      "v02": 0,
+      "v03": 4,
+      "v04": 1,
+      "v05": 3
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.125,
+    "elapsed_seconds": 0.1964596000000256,
+    "events": 109,
+    "id": "P05-central-c4-unrestricted",
+    "kernels": 1,
+    "lift": {
+      "d300_sufficient_height": 5,
+      "dimension": 2,
+      "height": 5,
+      "labels": {
+        "v00": 3,
+        "v01": 2,
+        "v02": 0,
+        "v03": 5,
+        "v04": 1,
+        "v05": 4
+      },
+      "levels": {
+        "v00": 2,
+        "v01": 1,
+        "v02": 0,
+        "v03": 4,
+        "v04": 1,
+        "v05": 3
+      },
+      "minimum": 1,
+      "original_labels": {
+        "v00": 3,
+        "v01": 2,
+        "v02": 0,
+        "v03": 5,
+        "v04": 1,
+        "v05": 4
+      },
+      "owner": {
+        "v00": "v04",
+        "v01": "v01",
+        "v03": "v03",
+        "v04": "v05",
+        "v05": "v00"
+      },
+      "ratio": "5",
+      "sum_reciprocal_height": "137/12",
+      "weighted_reciprocal_height": "0"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": null,
+    "original_digest": "1e8fba4eb462a3ccd3e362aef22fb0364dd22b07b65c92706640e911e76bf08b",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.0008222000000159824
+  },
+  "P06-central-c4-restricted": {
+    "base_digest": "7a65d77369594de6ec8e751f8878ec88310f3ccc76cbdb0cf9e05ba866e3d8c5",
+    "coarse": {
+      "v00": 2,
+      "v01": 1,
+      "v02": 2,
+      "v03": 0,
+      "v04": 4,
+      "v05": 1,
+      "v06": 3
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.125,
+    "elapsed_seconds": 0.1935627000000295,
+    "events": 39,
+    "id": "P06-central-c4-restricted",
+    "kernels": 1,
+    "lift": {
+      "d300_sufficient_height": 6,
+      "dimension": 2,
+      "height": 6,
+      "labels": {
+        "v00": 4,
+        "v01": 2,
+        "v02": 3,
+        "v03": 0,
+        "v04": 6,
+        "v05": 1,
+        "v06": 5
+      },
+      "levels": {
+        "v00": 2,
+        "v01": 1,
+        "v02": 2,
+        "v03": 0,
+        "v04": 4,
+        "v05": 1,
+        "v06": 3
+      },
+      "minimum": 1,
+      "original_labels": {
+        "v00": 4,
+        "v01": 2,
+        "v02": 3,
+        "v03": 0,
+        "v04": 6,
+        "v05": 1,
+        "v06": 5
+      },
+      "owner": {
+        "v00": "v01",
+        "v01": "v05",
+        "v02": "v02",
+        "v04": "v04",
+        "v05": "v06",
+        "v06": "v00"
+      },
+      "ratio": "6",
+      "sum_reciprocal_height": "147/10",
+      "weighted_reciprocal_height": "0"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": null,
+    "original_digest": "7a65d77369594de6ec8e751f8878ec88310f3ccc76cbdb0cf9e05ba866e3d8c5",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.0008696999999528998
+  },
+  "P06-endpoint-c5-restricted": {
+    "base_digest": "7a65d77369594de6ec8e751f8878ec88310f3ccc76cbdb0cf9e05ba866e3d8c5",
+    "coarse": null,
+    "coarse_seen": 0,
+    "cpu_seconds": 0.109375,
+    "elapsed_seconds": 0.19118860000003224,
+    "events": 86,
+    "id": "P06-endpoint-c5-restricted",
+    "kernels": 0,
+    "lift": null,
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": null,
+    "original_digest": "7a65d77369594de6ec8e751f8878ec88310f3ccc76cbdb0cf9e05ba866e3d8c5",
+    "status": "EXHAUSTED",
+    "worker_elapsed_seconds": 0.00023400000009132782
+  },
+  "P06-endpoint-c5-unrestricted": {
+    "base_digest": "7a65d77369594de6ec8e751f8878ec88310f3ccc76cbdb0cf9e05ba866e3d8c5",
+    "coarse": {
+      "v00": 0,
+      "v01": 5,
+      "v02": 1,
+      "v03": 2,
+      "v04": 3,
+      "v05": 1,
+      "v06": 4
+    },
+    "coarse_seen": 1,
+    "cpu_seconds": 0.140625,
+    "elapsed_seconds": 0.2107128999999759,
+    "events": 2133,
+    "id": "P06-endpoint-c5-unrestricted",
+    "kernels": 1,
+    "lift": {
+      "d300_sufficient_height": 8,
+      "dimension": 2,
+      "height": 8,
+      "labels": {
+        "v00": 0,
+        "v01": 8,
+        "v02": 2,
+        "v03": 4,
+        "v04": 5,
+        "v05": 1,
+        "v06": 6
+      },
+      "levels": {
+        "v00": 0,
+        "v01": 5,
+        "v02": 1,
+        "v03": 2,
+        "v04": 3,
+        "v05": 1,
+        "v06": 4
+      },
+      "minimum": 1,
+      "original_labels": null,
+      "owner": {
+        "v01": "v01",
+        "v02": "v06",
+        "v03": "v02",
+        "v04": "v05",
+        "v05": "v03",
+        "v06": "v04"
+      },
+      "ratio": "8",
+      "sum_reciprocal_height": "269/15",
+      "weighted_reciprocal_height": "0"
+    },
+    "limit": null,
+    "native": {
+      "active_process_limit": 1,
+      "flags": 8458,
+      "memory": 536870912,
+      "user_cpu_100ns": 1200000000
+    },
+    "nonseparable": null,
+    "original_digest": "7a65d77369594de6ec8e751f8878ec88310f3ccc76cbdb0cf9e05ba866e3d8c5",
+    "status": "FIRST_LIFT",
+    "worker_elapsed_seconds": 0.0035393000000567554
+  }
+}
