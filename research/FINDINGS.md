@@ -11041,7 +11041,7 @@ A nonnegative affine unit-token layout projects to an independently graceful nam
 
 ## D430 exact affine face renewal and named host promotion
 
-Full retained coefficient prefixes determine legal placements. Exact signed row balance and the new-span permutation reconstruct the entire affine extension on its fixed face. Literal singleton isolation preserves every actual edge and enables structural promotion. A persistent facing alpha leaf supplies scoped legal spine renewal. Clean compensated chains admit exact row-endpoint transport subject to preserved vector eligibility and span order. The finite comparison separates independent, coordinated and complementary growth. Reviewed new mathematics awaits Director acceptance and all Discovery remains PROVISIONAL. [Primary proofs](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PROOFS.md) · [Synthesis review](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS_REVIEW.md)
+Full retained coefficient prefixes determine legal placements. Exact signed row balance and the new-span permutation reconstruct the entire affine extension on its fixed face. Literal singleton isolation preserves every actual edge and enables structural promotion. A persistent facing alpha leaf supplies scoped legal spine renewal. Clean compensated chains admit exact row-endpoint transport subject to preserved vector eligibility and span order. The finite comparison separates independent, coordinated and complementary growth. The Director accepts the exact independently reviewed symbolic and audited retained-evidence scopes. Discovery remains PROVISIONAL. [Separate acceptance](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/D430_ACCEPTANCE.md) [Primary proofs](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PROOFS.md) · [Synthesis review](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11051,7 +11051,7 @@ Full retained coefficient prefixes determine legal placements. Exact signed row 
     "D430"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact affine face extension and named structural host promotion",
   "aliases": [
     "affine face renewal",
@@ -11080,7 +11080,8 @@ Full retained coefficient prefixes determine legal placements. Exact signed row 
     "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/MATH_REVIEW.md",
     "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS_REVIEW.md",
     "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/AUDIT.md",
-    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/CLOSEOUT.md"
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/CLOSEOUT.md",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/D430_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/DECISION.md",
