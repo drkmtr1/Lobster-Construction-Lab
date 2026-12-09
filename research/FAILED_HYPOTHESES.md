@@ -2400,3 +2400,28 @@ An independently graceful outer requires every actual edge to cross the cut and 
 ## D437 moment and frozen facing limits
 
 At the fixed earlier-gap pins, the scalar quota moment can hold with no actual upper split. The old facing cut fails for every terminal-owner assignment at those same pins. Neither excludes other geometries or ordinary gracefulness. [Exact counterexample and scope](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md#exact-unscaled-boundaries-and-obstructions)
+
+## D438 closed packet grammar cannot realize complement exchanges
+
+Any low or midpoint formal flip forces a coflipped high owner whose required flipped complement is smaller. This refutes the proposed D333 exchange mechanism for every admissible actual root and packet order. No-wrap feasibility is itself insufficient for universal compact supply: the distinct pivot drops exclude all nonleaf roots on ordinary graceful paths with at least 33 edges under the half/triple grammar. Cross-arm ownership escapes that particular descent. The issued numerical roster remained unentered. [Exact symbolic restriction](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md#3-all-d333-schedules-exclude-complement-exchanges)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D438-PACKET-OBSTRUCTION", "investigations": ["D438"],
+  "kind": "obstruction", "status": "refuted",
+  "title": "Nontrivial modular exchange in the D333 packet grammar is refuted",
+  "aliases": ["least flipped residue", "adaptive root path exclusion"],
+  "mechanism": "Descending pair complement and distinct actual pivots",
+  "input": "D333 signed packet rows and canonical injective residues",
+  "topology": "Arbitrary D333 schedules, with a quantitative path subcase",
+  "domain": "All formal flips excluded and paths with at least 33 edges cannot fit the packet grammar",
+  "ports": "Actual root and positive packet boundaries",
+  "resources": "Signed owner rows and complementary residue classes",
+  "output": "Exact scoped refutation and a necessary sign-preserving capacity test",
+  "exclusion": "No claim of an ordinary negative or an exclusion of other owner templates",
+  "dependencies": ["K-D438-MODULAR-COMPATIBILITY"], "compatibility": [], "supersedes": [],
+  "primary": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md"],
+  "disposition": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/REVIEW.md"],
+  "navigation": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md"]
+}
+```

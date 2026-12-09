@@ -2393,3 +2393,7 @@ To close MT-03/NQLS with MT-04, independently supply actual structural cuts, com
 ## D437 unscaled compatible supply
 
 General lower allocation before magnification and independently compatible pins, bridge, port and inner order across arbitrary actual structures remain open. D437's fixed-quota-ray result also requires independent inner supply at the magnified order. A complete ordinary bypass remains an alternative on its exact domain. [Worksheet](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/DECISION.md)
+
+## D438 original-scale compatible selection
+
+Independently supply compact root-consistent or other adequate numerical operands with joint feasibility, covered quota domains and exact reconstruction throughout fixed D358 R₀. Any use of modular exchange requires an actual ownership grammar outside the descending complement obstruction, and any use of renewal requires an independently supplied structural invariant and termination. The quadratic integer start and common-root guarded exchange leave small reserves and arbitrary splice sites open. Preserve the independent ordinary bypass, accepted magnitude reductions, and earlier alternate proof paths. [Current worksheet](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md)

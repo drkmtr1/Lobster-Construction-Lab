@@ -11453,3 +11453,72 @@ At the earlier-gap pins, actual terminal and payment intervals are forced to sep
   ]
 }
 ```
+
+## D438 modular criterion and independent suppliers
+
+Reviewed symbolic candidates pending Director disposition. An injective reduction of an exact signed owner map is compact-consistent exactly when a sole occupied complementary class member retains its payment and two occupied members reverse together or neither reverses. The signed D333 schedule has an exact lifting congruence modulo 64N (or its actual common denominator times N). Odd moduli always lift local candidates; at even moduli a local candidate can fail the integral lift. Within D333 a passing candidate has no formal reversals and is itself an integral realization.
+
+Prospective reservation of each free head's actual half chain gives an independent O(S²) integer seed for arbitrary rooted lobsters. This is a compact ordinary supplier when the original size accommodates its maximum and the deleted root leaves fill the unused palette. Distinct actual cross-arm owners independently realize nontrivial exchanges at both modulus parities, including arbitrary quotas on 4k common-root centers under the stated reserve. The latter construction covers an already supplied ordinary domain. [Proofs](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md) · [Independent challenge](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D438-MODULAR-COMPATIBILITY", "investigations": ["D438"],
+  "kind": "conditional-consumer", "status": "pending",
+  "title": "Complementary residue accounting and signed integer lifting",
+  "aliases": ["modular compression", "even modulus torsion"],
+  "mechanism": "Complement-class occupancy and integer numerator congruences",
+  "input": "Independent exact signed owner rows and injective residues at an actual zero root",
+  "topology": "Named rooted tree after deleting only actual root leaves",
+  "domain": "Exact compatibility and lifting within their signed owner scopes",
+  "ports": "Actual nonleaf zero root and its removed leaves",
+  "resources": "Occupied complementary pairs and both unused positive palettes",
+  "output": "Exact compact reconstruction when the complementary criterion holds",
+  "exclusion": "No independent universal compatible residue selection",
+  "dependencies": [], "compatibility": [], "supersedes": [],
+  "primary": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md"],
+  "disposition": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/CLOSEOUT.md"],
+  "navigation": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/OVERLAP.md"]
+}
+```
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D438-QUADRATIC-SEED", "investigations": ["D438"],
+  "kind": "standalone-supplier", "status": "pending",
+  "title": "Quadratic rooted integer seed by half-chain reservation",
+  "aliases": ["quadratic height", "prospective half reserve"],
+  "mechanism": "Avoid literal collisions of reserved affine coordinates in D333 schedules",
+  "input": "Arbitrary named rooted lobster and a physical D333 schedule",
+  "topology": "Any named lobster and specified actual root",
+  "domain": "Independent consistent integer palettes, with ordinary completion conditional on capacity",
+  "ports": "Zero root and actual half chains",
+  "resources": "Two equal positive palettes and at most 21 newly reserved values per free choice",
+  "output": "Quadratic maximum with the existing linear ratio bound",
+  "exclusion": "No general original-scale bound or strict accepted ordinary expansion",
+  "dependencies": [], "compatibility": [], "supersedes": [],
+  "primary": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md"],
+  "disposition": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/CLOSEOUT.md"],
+  "navigation": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md"]
+}
+```
+
+```lcl-capability
+{
+  "schema": 1, "id": "K-D438-CROSS-ARM-EXCHANGE", "investigations": ["D438"],
+  "kind": "standalone-supplier", "status": "pending",
+  "title": "Independent cross-arm complementary exchanges",
+  "aliases": ["signed owner cycle", "heterogeneous quota exchange"],
+  "mechanism": "Four-arm signed owner cycles with disjoint rank bands, exact halves and reflected pairs",
+  "input": "Common zero root with four-center groups and actual direct-leaf reserve",
+  "topology": "4k actual branches at one root with arbitrary positive terminal quotas",
+  "domain": "Unit arms at N at least 50k and heterogeneous arms at the specified reserve",
+  "ports": "One named root, actual centers and their literal terminal slots",
+  "resources": "Integer owner cycle, compact complementary pair and unused root ranks",
+  "output": "Independent oversized and compact palettes with a genuine exchange per group",
+  "exclusion": "Requires cross-packet owners and the reserve, already supplied ordinary domain",
+  "dependencies": [], "compatibility": [], "supersedes": [],
+  "primary": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md"],
+  "disposition": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/CLOSEOUT.md"],
+  "navigation": ["evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/OVERLAP.md"]
+}
+```
