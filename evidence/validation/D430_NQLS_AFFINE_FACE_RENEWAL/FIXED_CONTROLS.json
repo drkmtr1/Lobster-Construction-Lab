@@ -1,0 +1,260 @@
+{
+  "alternative_prefixes": [
+    2,
+    0,
+    1
+  ],
+  "failed_new_order": {
+    "host_gaps": {
+      "v0": [
+        1,
+        4
+      ],
+      "v2": [
+        3,
+        4
+      ]
+    },
+    "left_slot": 0,
+    "right_slot": 16,
+    "span": 1,
+    "tokens": [
+      2,
+      1
+    ],
+    "vertex_prefix": [
+      0,
+      2
+    ]
+  },
+  "foreign_old_row_negative": {
+    "formal_start": [
+      2,
+      1
+    ],
+    "host": "b",
+    "vertex_gap": 3
+  },
+  "identities": [
+    {
+      "bytes": 17482,
+      "path": "tools/d430_faces.py",
+      "sha256": "79f4d7e6cad0a149eb93fe676bad3d8c79ab9d05a6540a1273a25a38675598b2"
+    },
+    {
+      "bytes": 14075,
+      "path": "lcl/verify.py",
+      "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+    },
+    {
+      "bytes": 9028,
+      "path": "runs/d430-face-a930/face-support/CONTROLS.py",
+      "sha256": "f9ddfd6c2e6b560d2e0b9ac2342d85433e223be4ae3e0bf986854cd164fb6336"
+    }
+  ],
+  "invalid_promotion": "REJECTED",
+  "oracles": {
+    "bad_own_span": {
+      "actual": 6,
+      "counts": {
+        "DUPLICATE_SPAN": 2,
+        "EDGE_GAP_ORDER": 1,
+        "NO_OPPOSITE_SIGNATURE": 14,
+        "distinct_left_signatures": 21,
+        "host_multiset": 42,
+        "initialization": 1,
+        "left_signature": 21,
+        "order_choice": 48,
+        "order_state": 35,
+        "program": 6,
+        "right_signature": 21,
+        "split": 1,
+        "vector_prefix": 12,
+        "zero_signature": 7
+      },
+      "visits": 756
+    },
+    "mixed": {
+      "actual": 4,
+      "counts": {
+        "DUPLICATE_SPAN": 6,
+        "NO_EQUAL_PREFIX": 1,
+        "NO_OPPOSITE_SIGNATURE": 4,
+        "distinct_left_signatures": 3,
+        "host_multiset": 13,
+        "initialization": 1,
+        "left_signature": 3,
+        "order_choice": 43,
+        "order_state": 25,
+        "program": 4,
+        "right_signature": 10,
+        "split": 1,
+        "vector_prefix": 8,
+        "zero_signature": 6
+      },
+      "visits": 60
+    },
+    "no_signature": {
+      "actual": 0,
+      "counts": {
+        "NO_OPPOSITE_SIGNATURE": 21,
+        "distinct_left_signatures": 1,
+        "host_multiset": 21,
+        "initialization": 1,
+        "left_signature": 1,
+        "right_signature": 21,
+        "split": 1,
+        "vector_prefix": 6
+      },
+      "visits": 21
+    },
+    "promotion": {
+      "actual": 2,
+      "counts": {
+        "NO_OPPOSITE_SIGNATURE": 8,
+        "distinct_left_signatures": 1,
+        "host_multiset": 10,
+        "initialization": 1,
+        "left_signature": 1,
+        "order_choice": 6,
+        "order_state": 6,
+        "program": 2,
+        "right_signature": 10,
+        "split": 1,
+        "vector_prefix": 4,
+        "zero_signature": 2
+      },
+      "visits": 10
+    },
+    "repeated": {
+      "actual": 10,
+      "counts": {
+        "NO_OPPOSITE_SIGNATURE": 10,
+        "distinct_left_signatures": 1,
+        "host_multiset": 20,
+        "initialization": 1,
+        "left_signature": 1,
+        "order_choice": 60,
+        "order_state": 40,
+        "program": 10,
+        "right_signature": 20,
+        "split": 1,
+        "vector_prefix": 4,
+        "zero_signature": 10
+      },
+      "visits": 20
+    }
+  },
+  "recovery": "The first disposable fixture expected the exact vector-prefix rejection at the wrong named host. Its original source and traceback are preserved. The corrected literal assertion checks host b, gap three and the missing full vector (2,1). There was no instrument change or scientific traversal.",
+  "runtime": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "scope": "Disposable literal fixed-face controls only",
+  "separate_support": {
+    "cpu_s": 0.03125,
+    "operations": 405210,
+    "states": 437,
+    "wall_s": 0.027564100004383363
+  },
+  "status": "PASS",
+  "stops": {
+    "interrupted": {
+      "counts": {
+        "NO_OPPOSITE_SIGNATURE": 3,
+        "distinct_left_signatures": 1,
+        "host_multiset": 6,
+        "initialization": 1,
+        "left_signature": 1,
+        "order_state": 1,
+        "right_signature": 4,
+        "split": 1,
+        "vector_prefix": 3,
+        "zero_signature": 1
+      },
+      "cursor": {
+        "action": "order_choice",
+        "candidate": 0,
+        "host_gaps": {
+          "v0": [
+            1,
+            1
+          ]
+        },
+        "left_slot": 0,
+        "right_slot": 3,
+        "vertex_prefix": []
+      },
+      "reason": "disposable denied candidate",
+      "status": "INCOMPLETE"
+    },
+    "memory": {
+      "counts": {
+        "initialization": 1
+      },
+      "cursor": {
+        "action": "initialization"
+      },
+      "reason": "IMPLEMENTATION_MEMO_LIMIT",
+      "status": "INCOMPLETE"
+    },
+    "program_limit": {
+      "counts": {
+        "NO_OPPOSITE_SIGNATURE": 3,
+        "distinct_left_signatures": 1,
+        "host_multiset": 6,
+        "initialization": 1,
+        "left_signature": 1,
+        "order_choice": 3,
+        "order_state": 3,
+        "program": 1,
+        "right_signature": 4,
+        "split": 1,
+        "vector_prefix": 3,
+        "zero_signature": 1
+      },
+      "cursor": {
+        "action": "program",
+        "host_gaps": {
+          "v0": [
+            1,
+            1
+          ]
+        },
+        "left_slot": 0,
+        "right_slot": 3,
+        "vertex_prefix": [
+          0,
+          1
+        ]
+      },
+      "reason": "IMPLEMENTATION_PROGRAM_LIMIT",
+      "status": "INCOMPLETE"
+    }
+  },
+  "support": [
+    {
+      "bytes": 7066,
+      "path": "runs/d430-face-a930/face-support/CONTROLS.json",
+      "sha256": "3bb7da473ed60d3cc7bb9b60e0e3cde2ac4cb5fce7c096409fb7f4dcbe9f21dd"
+    },
+    {
+      "bytes": 9028,
+      "path": "runs/d430-face-a930/face-support/CONTROLS.py",
+      "sha256": "f9ddfd6c2e6b560d2e0b9ac2342d85433e223be4ae3e0bf986854cd164fb6336"
+    },
+    {
+      "bytes": 8993,
+      "path": "runs/d430-face-a930/face-support/FAILED_ASSUMED_PREFIX_HOST.py",
+      "sha256": "c6223ebadbe0528a1eb375e6799be5ccf0602def53436034e709b65b00ddce3a"
+    },
+    {
+      "bytes": 308,
+      "path": "runs/d430-face-a930/face-support/FAILED_ASSUMED_PREFIX_HOST.stderr.txt",
+      "sha256": "ee91c53a2d34725ff5b304dd3fd3a121f4188176248a227591b1584729d1db74"
+    },
+    {
+      "bytes": 7056,
+      "path": "runs/d430-face-a930/face-support/SCRATCH_RECEIPT.json",
+      "sha256": "5cf5b814eb9cfb633fde8e2c33fecbe8350c1da18ad95e54b324c6e6786155aa"
+    }
+  ],
+  "wrong_physical_owner": "REJECTED"
+}

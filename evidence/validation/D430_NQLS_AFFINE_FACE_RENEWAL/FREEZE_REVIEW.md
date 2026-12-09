@@ -1,0 +1,28 @@
+# D430 independent freeze and retained-overlap review
+
+**Disposition PASS** for the exact frozen operands, with the separate historical carry required before scientific entry. The reviewer did not author the roster generator. This review used literal roster reconstruction, sealed operands and fixed coefficient arithmetic, with no source search, gap programs or historical traversal.
+
+| Bound item | Bytes | SHA-256 |
+|---|---:|---|
+| Private `runs/d430-face-a930/FROZEN.json` | 1,412,861 | `d1ca0ff76376d0637473e4cc0bfc3fb8cb459ecd80cb6e99e0a18e243e44f66e` |
+| [Compact freeze](FROZEN.json) | 124,511 | `247a66252c50d4b79e8063e9aaf63f353992a981afdbbd696d6154e18ee5cb2c` |
+| `runs/d430-face-a930/PRIOR_CARRY.json` | 40,791 | `737d9cc41c92eb8e48225a153f2551737bdf29b686e27fdac6ca21398ed7469b` |
+| `runs/d430-face-a930/review-controls/d429_rank_crosswalk.py` | | `f867f1e729670206189b01a345482b0c0e93973d9ebcf8279f145c7755b337cb` |
+
+## Source parents, sites and actual projections
+
+I verified all 12 frozen source bindings by byte length and SHA-256 and every one of the 197 D429 archive members against its local copy, inventory and ZIP CRC. All 28 archived witness locators resolve to their recorded source, literal joint positive, affine certificate and matched P status. Exactly 21 unshifted parents enter A. Seven shifted positives remain outside A. The 19 B parents comprise the 12 prior formula sheets, one first strict retained positive for each of A3, A4, B and D, and the independent P₄, P₆ and P₈ controls. The four strict choices are A3 alternating lexical baseline 2, A4 even reverse baseline 0, B even reverse baseline 0 and D even lexical baseline 1. They retain PROVISIONAL provenance. There are 36 distinct parents across both lists. [Prior custody](../D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/CUSTODY_I.json) · [Prior witness locators](../D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/WITNESS_INDEX.json)
+
+I rederived the path-control ranks, opposite-rank placement, fixed actual support, two-token color payroll and both inventories. For every B parent I independently generated its physical leaf-to-leaf witnessing paths. I checked literal constant-width leaf ownership, attached the new marked leaf at its actual old parent, and compared the first eligible host/name in both declared categories. The 27 selected sites comprise eight internal registered-spine cases and 19 endpoint or alternate-spine cases. Each promoted name is an actual width-one constant leaf and remains the same marked width-one object with the same retained edge. The old host quota falls exactly by one. The new mark carries zero fixed quota on the projected face and a positive-target guard of one. The witnesses confirm the enlarged marked core and preserve boundary demotions.
+
+For every cell I rebuilt the target order, retained color map, full width projection, target payroll and literal name assignments. I checked all 4,927 projected affine edge rows. The 237 distinct identities comprise 53 exchanges, 27 single-token promotions, 27 double-token promotions and 130 mixed-step promotions. The freeze has no duplicate exact aliases. The actual maxima are core order nine, constant baseline order 14 and target unit order 43. Depths one through five have 134, 27, 27, 27 and 22 cells respectively. The compact projection agrees throughout. [Frozen scope](FROZEN.json)
+
+## Exact historical comparisons
+
+No adjacent exchange target has an identical named D429 full-order operand. I also matched every A cell against the sealed D429 baseline maps by the unique rank-preserving or rank-reflecting transport. A link required actual baseline incidence, marked core, equal constant physical quotas and either the requested full ordered payroll or the exact missing-color payroll. These are direct comparisons with sealed sources.
+
+Four positives preserve the complete requested fixed face after transport. For all-even reverse A3, exchange 0 at baseline ordinals 0 and 3 carries from D429 ordinals 3 and 0 respectively. For all-even reverse A4, exchange 0 at ordinals 1 and 3 carries from D429 ordinals 3 and 1. These interchange the actual `x1` and `x2` arms and preserve every retained width coordinate and both retained orders. I reconstructed the four certificates in D430 names and checked their 12 literal zero, unit and mixed materializations. For all-even reverse A4 at ordinals 0 and 2, the same order exchange has historical positives on the transported baseline with different fixed faces. Those two observations remain eligible for a fresh fixed-face comparison.
+
+Three complete empty local menus transport to exact missing-color exclusions. All-even reverse B ordinal 2 at exchange 0 carries from prior reverse B ordinal 3, changed color 1, through the `x2` and `x3` arm exchange. All-even reverse A3 ordinals 0 and 3 at exchange 1 carry from prior all-even lexical A3 ordinals 3 and 0, local color 2. The latter complete local menus match the actual baseline and missing-color payroll despite different full chamber orders. Any compatible D430 extension would project all other colors to zero and yield a valid local program in that exact excluded scope.
+
+These seven exact comparisons remain support-only at their historical evidence level. Their entry is excluded from the native scientific roster. The raw frozen denominator is 237, and the fresh denominator is 230. The separate carry binds the unchanged private freeze and every inherited cell identity, actual incidence transport and exact D429 local or joint locator. Superseded pre-admission support versions are retained. [Overlap record](OVERLAP.md)

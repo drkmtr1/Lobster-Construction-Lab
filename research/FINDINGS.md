@@ -10987,7 +10987,7 @@ The exact unit-point normal form unifies arbitrary allowed affine leaf slots wit
 
 ## D429 independent smaller baselines and multi-host layers
 
-A nonnegative affine unit-token layout projects to an independently graceful named baseline. Exact old-row gap signatures, each new token’s span and formal start, and acyclic vertex and edge precedence select compatible programs in this architecture. Shared-gap mixed-pair stars and direct-sum alpha grafts give scoped independent supply and renewal. The three-host span restriction and all reviewed new theorems are pending Director review. Finite matched results remain PROVISIONAL. [Primary proofs](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/PROOFS.md) · [Structural supply](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS.md) · [Synthesis review](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS_REVIEW.md)
+A nonnegative affine unit-token layout projects to an independently graceful named baseline. Exact old-row gap signatures, each new token’s span and formal start, and acyclic vertex and edge precedence select compatible programs in this architecture. Shared-gap mixed-pair stars and direct-sum alpha grafts give scoped independent supply and renewal. The Director accepts the exact reviewed symbolic and audited retained-evidence scopes. [Separate acceptance](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/D429_ACCEPTANCE.md) Finite matched results remain PROVISIONAL. [Primary proofs](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/PROOFS.md) · [Structural supply](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS.md) · [Synthesis review](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10997,7 +10997,7 @@ A nonnegative affine unit-token layout projects to an independently graceful nam
     "D429"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact base-first colored layer compatibility and scoped renewal",
   "aliases": [
     "base-first NQLS",
@@ -11026,7 +11026,8 @@ A nonnegative affine unit-token layout projects to an independently graceful nam
     "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/MATH_REVIEW.md",
     "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS_REVIEW.md",
     "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/CLOSEOUT.md"
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/CLOSEOUT.md",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/D429_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/DECISION.md",
