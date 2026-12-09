@@ -1,11 +1,13 @@
 """Tests of research retrieval with isolated Markdown sources and CLI output."""
 
 from contextlib import redirect_stdout
+from hashlib import sha1, sha256
 from io import BytesIO, StringIO, TextIOWrapper
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from subprocess import CompletedProcess
 from unittest.mock import patch
 
 from lcl import __main__ as cli
@@ -227,6 +229,78 @@ class ResearchContextTests(unittest.TestCase):
         result = lookup(self.root, "late custody note")
         self.assertIn(f"source identity or entry count changed: {REV4_STATE_ARCHIVE}", result)
         self.assertIn(f"{REV4_STATE_ARCHIVE}:1-3", result)
+
+    def test_registered_archive_verifies_raw_bytes_and_original_relative_links(self):
+        path = "evidence/validation/WORKFLOW/prior/docs/RESEARCH_SELECTION.md"
+        origin = "docs/RESEARCH_SELECTION.md"
+        raw = b"# Historical quota selector\r\n\r\nAccepted fixture [Proof](../research/D250_SAMPLE.md).\r\n"
+        self.put(path, "").write_bytes(raw)
+        self.put(origin, "# Current quota selector\n\nChanged current context for quota selector.\n")
+        record = dict(path=path,source=origin,checkpoint="a"*40,
+                      git_blob=sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest(),
+                      bytes=len(raw),sha256=sha256(raw).hexdigest())
+        self.put(research_context.ARCHIVE_REGISTRY,json.dumps(dict(schema=1,archives=[record])))
+
+        def git(args, **kwargs):
+            if "show" in args:
+                self.assertIn("--no-replace-objects",args)
+                self.assertEqual(args[-1], f"{record['checkpoint']}:{origin}")
+                return CompletedProcess(args,0,raw,b"")
+            self.assertIn("ls-tree",args)
+            return CompletedProcess(args,0,b"research/D250_SAMPLE.md\0",b"")
+
+        with patch.object(research_context.subprocess,"run",side_effect=git):
+            self.make_index()
+            research_context.check_archive_continuity(self.root)
+            historical = self.call("lookup","quota selector","--scope","historical")[1]
+            self.assertIn("Historical quota selector",historical)
+            self.assertNotIn("Current quota selector",historical)
+            self.assertIn("historical + current: research/D250_SAMPLE.md",historical)
+            self.assertIn(f"{origin} at {record['checkpoint']}",historical)
+            current = self.call("lookup","quota selector","--scope","current")[1]
+            self.assertIn("Current quota selector",current)
+            self.assertNotIn("Historical quota selector",current)
+            self.assertIn("relocated file and pinned Git source both verified",self.call("context","--archives")[1])
+            (self.root/path).write_bytes(raw.replace(b"\r\n",b"\n"))
+            with self.assertRaisesRegex(ValueError,"relocated file identity mismatch"):
+                research_context.check_archive_continuity(self.root)
+            fallback = self.call("lookup","quota selector","--scope","historical")[1]
+            self.assertIn("using verified pinned Git source bytes",fallback)
+            self.assertIn("Historical quota selector",fallback)
+
+    def test_invalid_and_unavailable_registered_archive_is_explicit(self):
+        path = "evidence/validation/WORKFLOW/prior/docs/RESEARCH_SELECTION.md"
+        origin = "docs/RESEARCH_SELECTION.md"
+        record = dict(path=path,source=origin,checkpoint="a"*40,git_blob="b"*40,bytes=7,sha256="c"*64)
+        self.put(research_context.ARCHIVE_REGISTRY,json.dumps(dict(schema=1,archives=[record])))
+        with patch.object(research_context.subprocess,"run",side_effect=OSError("unavailable")):
+            available = self.call("context","--archives")[1]
+            self.assertIn("relocated file unavailable, pinned Git source unavailable",available)
+            with self.assertRaisesRegex(ValueError,"pinned Git source unavailable"):
+                research_context.check_archive_continuity(self.root)
+            self.assertIn(f"Missing expected sources: {path}",self.call("lookup","old","--scope","historical")[1])
+        self.put(research_context.ARCHIVE_REGISTRY,json.dumps(dict(schema=1,archives=[record,record])))
+        self.assertIn("duplicate context archive path",self.call("context","--archives")[1])
+        self.put(research_context.ARCHIVE_REGISTRY,json.dumps(dict(schema=1,archives=[record|dict(source="../bad.md")])))
+        self.assertIn("invalid context archive provenance row",self.call("context","--archives")[1])
+
+    def test_current_archive_registry_cannot_disappear_or_case_alias(self):
+        base = research_context.OPTIMIZATION_ARCHIVE
+        self.put("AGENTS.md",f"Current sources. [Historical context]({base}/ARCHIVE_LOCATORS.md)\n")
+        self.assertIn("require the optimization archive origin map",self.call("context","--archives")[1])
+        self.put(research_context.OPTIMIZATION_LOCATORS,"# Exact archive origins\n")
+        self.assertIn("require the context archive registry",self.call("context","--archives")[1])
+        self.put(research_context.ARCHIVE_REGISTRY,json.dumps(dict(schema=1,archives=[])))
+        with self.assertRaisesRegex(ValueError,"omits required preserved sources"):
+            research_context.check_archive_continuity(self.root)
+        self.put("AGENTS.md","# Legacy without new archive links\n")
+        (self.root / research_context.OPTIMIZATION_LOCATORS).unlink()
+        root = "evidence/validation/ARCHIVE/prior"
+        record = dict(path=f"{root}/Café.md",source="docs/FIRST.md",checkpoint="a"*40,
+                      git_blob="b"*40,bytes=7,sha256="c"*64)
+        alias = record | dict(path=f"{root}/CAFE\u0301.md",source="docs/SECOND.md")
+        self.put(research_context.ARCHIVE_REGISTRY,json.dumps(dict(schema=1,archives=[record,alias])))
+        self.assertIn("duplicate context archive path",self.call("context","--archives")[1])
 
     def test_index_portable_across_line_endings(self):
         original = (self.root / INDEX).read_bytes()

@@ -1,0 +1,303 @@
+{
+  "scope": "Fixed administrative and engineering fixtures only. No scientific allocation.",
+  "observed": {
+    "context": {
+      "local_path": "runs/lcl-workflow-opt-20261208/fixture-05/RESULT.json",
+      "sha256": "1a5424c0964ebc7214f3473a46aec7f3159cdca0e3112f3714ca5de6500c40ae",
+      "bytes": 1158,
+      "receipt": {
+        "files": {
+          "lcl/__main__.py": "56f51013d395f00215baa05735e80c1db139ff0764c083bd25e4f0f9f5fdda5a",
+          "lcl/knowledge.py": "9ddb88b1802f083f63e82b43d8106a387ef212ad945cec24c877d5ff3ae160a5",
+          "lcl/research_context.py": "6eaaa111a5aab5577d6a5cbe77ccdb64f32027209590f7212950c69942ef60db",
+          "runs/lcl-workflow-opt-20261208/wp1_fixture.py": "c06121c87a0d9273fa29dafc42f5bba5d3279b59e2f62382df73156c1fa150fe",
+          "tests/test_knowledge.py": "2219a4d08c72a01f49be2cd9e64807c189b65609de691e0fe8a9f8ceb163e982",
+          "tests/test_research_context.py": "d1227aa976ea3649a5cd4ff078796f10f5d735ce016ce0a9220e297d05a9dd91"
+        },
+        "limits": {
+          "memory": 268435456,
+          "output": 131072,
+          "processes": 2,
+          "storage": 8388608,
+          "total_cpu_seconds": 15,
+          "user_cpu_ms": 15000,
+          "wall_seconds": 30
+        },
+        "native": {
+          "elapsed": 2.393719300001976,
+          "evidence_before_seal": 4785,
+          "exit_code": 0,
+          "killed": false,
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 15000000,
+            "peak_process_commit": 24670208,
+            "peak_tree_commit": 27586560,
+            "read_bytes": 4988948,
+            "total_processes": 5,
+            "user_100ns": 5625000,
+            "write_bytes": 537583
+          },
+          "reason": null,
+          "supervisor_initial_commit": 0,
+          "within_job": true
+        },
+        "status": "PASS"
+      }
+    },
+    "catalog_measurement": {
+      "local_path": "runs/lcl-workflow-opt-20261208/measure-03/RESULT.json",
+      "bytes": 1356,
+      "sha256": "702797ce2273f5ce18a58c6d7570b30b52bc07016374aa2e0b83f0b9789da9e0",
+      "receipt": {
+        "limits": {
+          "memory": 268435456,
+          "output": 131072,
+          "processes": 4,
+          "storage": 8388608,
+          "total_cpu_seconds": 75,
+          "user_cpu_ms": 75000,
+          "wall_seconds": 90
+        },
+        "native": {
+          "elapsed": 27.420400499999232,
+          "evidence_before_seal": 639,
+          "exit_code": 0,
+          "killed": false,
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 30156250,
+            "peak_process_commit": 53563392,
+            "peak_tree_commit": 53563392,
+            "read_bytes": 50138980,
+            "total_processes": 43,
+            "user_100ns": 243125000,
+            "write_bytes": 2569747
+          },
+          "reason": null,
+          "supervisor_initial_commit": 0,
+          "within_job": true
+        },
+        "result": "{\"archived_copies\": 6, \"compatibility_control\": true, \"historical_control\": true, \"results\": {\"optimized\": {\"bytes\": 1040728, \"claims\": 301, \"sha256\": \"58d78411c7ed0b47c9da61f399020c301dddffe4b6a86fb800a40d50393a8349\", \"sources\": 1186}, \"prior\": {\"bytes\": 1040728, \"claims\": 301, \"sha256\": \"58d78411c7ed0b47c9da61f399020c301dddffe4b6a86fb800a40d50393a8349\", \"sources\": 1186}}, \"source_bytes\": \"a3759f2c46be421b427da8a424d1e05edcdfda7d921e69ad353915d60fa0f887\", \"status\": \"PASS\", \"times\": {\"optimized\": {\"cpu_seconds\": 0.90625, \"wall_seconds\": 0.9469909000035841}, \"prior\": {\"cpu_seconds\": 24.109375, \"wall_seconds\": 24.269096800002444}}}\n",
+        "script_sha256": "8c446d61f053d7ea94348d694f968d2a4699fcc8652b8a2a50cb48f29f038f64",
+        "stderr": ""
+      }
+    },
+    "administrative": {
+      "local_path": "runs/lcl-workflow-opt-20261208/admin-fixture-05/RESULT.json",
+      "sha256": "aba3330efd5ef715c81bed446b491332402dcfb49af0aa4f7b64efc908a3e297",
+      "bytes": 1575,
+      "receipt": {
+        "free_floor_bytes": 134217728,
+        "limits": {
+          "cpu_ms": 45000,
+          "log_stop_bytes": 262144,
+          "memory_bytes": 536870912,
+          "processes": 6,
+          "read_stop_bytes": 536870912,
+          "wall_ms": 90000,
+          "write_stop_bytes": 67108864
+        },
+        "receipt": {
+          "exit_code": 0,
+          "measured": {
+            "active_processes": 0,
+            "kernel_100ns": 76406250,
+            "peak_process_commit": 24109056,
+            "peak_tree_commit": 40755200,
+            "read_bytes": 20179207,
+            "total_processes": 830,
+            "user_100ns": 53906250,
+            "write_bytes": 603284
+          },
+          "stop": null,
+          "wall_ms": 14844
+        },
+        "scratch_bytes": 2103,
+        "scratch_limit_bytes": 67108864,
+        "source_sha256": {
+          "tests/test_lcl_workflow.py": "38aa163032073503a753f3ab001b11afe338060810f976f1fb1455b8e47fd9c2",
+          "tests/test_recovery_accounting.py": "7956a2af6b0aac3afb2ef8ca78d7c863357a662980a324b1cf7eefcbdb9bf45c",
+          "tests/test_workflow_optimization.py": "84a51eb14cde6a5e0dadf3a84836db0fefe9641d4ca97eff4f3a53fca89f5630",
+          "tools/director_package.py": "f269d233d9f488d2fc4673f2e2b70d6246579a677c7d693bcfbc904d3b3d8706",
+          "tools/governance_metadata.py": "19cd8f90368b821f551a0408bbd1f87f3569395f03ab7c1c11d8decf8589b94c",
+          "tools/lcl_workflow.py": "30b5403ba31e096c3e88094e686122785ef23771e1095bfdad7c6551868711bd",
+          "tools/qualification_applicability.py": "b8e9c189dd7329d844c636cbc9a15cdf09b65a7322d90c6500cd8b442273c4b7",
+          "tools/recovery_accounting.py": "4c84d44ed62170535059bc7ae74115e76cb0aace76fa999bb943dc6bd697a41a"
+        },
+        "support_wall_seconds": 14.847081699997943
+      }
+    },
+    "package": {
+      "local_path": "runs/lcl-workflow-opt-20261208/wp4-qualification-03/RECEIPT.json",
+      "bytes": 611,
+      "sha256": "1e1bd0004179ddd3988dc740412fdaf0d72594fb3f8bff1c253c83e0802189a0",
+      "receipt": {
+        "exit_code": 0,
+        "limits": {
+          "cpu_ms": 35000,
+          "log_stop_bytes": 1048576,
+          "memory_bytes": 402653184,
+          "processes": 6,
+          "read_stop_bytes": 201326592,
+          "wall_ms": 60000,
+          "write_stop_bytes": 20971520
+        },
+        "measured": {
+          "active_processes": 0,
+          "kernel_100ns": 70781250,
+          "peak_process_commit": 16859136,
+          "peak_tree_commit": 25329664,
+          "read_bytes": 3876699,
+          "total_processes": 797,
+          "user_100ns": 58125000,
+          "write_bytes": 431564
+        },
+        "remaining_scratch_bytes": 0,
+        "stop": null,
+        "storage_cap": 25165824,
+        "wall_ms": 14479
+      }
+    }
+  },
+  "failed_or_stopped_local_custody": {
+    "fixture-01": [
+      {
+        "path": "runs/lcl-workflow-opt-20261208/fixture-01/stderr.txt",
+        "bytes": 1443,
+        "sha256": "f3a57333a181b4700ae4038c756e91b4657ef2d0e3965bc1cce10b1d90594ba0"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/fixture-01/stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/fixture-01/wp1_fixture_FAILED.py",
+        "bytes": 3260,
+        "sha256": "4cb792fee409a5b28c996b634487fbf94348c130f0671544de6eaaa1c0655a76"
+      }
+    ],
+    "measure-01": [
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-01/NATIVE.json",
+        "bytes": 344,
+        "sha256": "8e293d04e90ccdcf9b8c525f01baf966608d77338bec258364484d7d04c97cd9"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-01/RESULT.json",
+        "bytes": 1676,
+        "sha256": "2e91f7c51b3c1b31e84ab811f1e4d2811f10e3e8a4087a377eec8c8d084dffb1"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-01/stderr.txt",
+        "bytes": 988,
+        "sha256": "1f9a0582545e83ca3e3e5df8f2c97869ef8ae5549bf1b9c3ce401a17734d7f17"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-01/stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-01/wp1_measure_FAILED.py",
+        "bytes": 3785,
+        "sha256": "b42e81878e54ffd4e307610cbcd4274618856feeec1ae7e41058025bf2d3eaa2"
+      }
+    ],
+    "measure-02": [
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-02/NATIVE.json",
+        "bytes": 353,
+        "sha256": "49f22add10b2810d4508a13e100efbd7c008e7e637d84975e5d90199d3705acf"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-02/RESULT.json",
+        "bytes": 1156,
+        "sha256": "65837c0018890c8bbb6962e35a6d2c08449585e3be513e5b1461f2c2a7b76bf8"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-02/stderr.txt",
+        "bytes": 474,
+        "sha256": "1f12f9e30a7b3bdb9d6eba91968531d88a03e8c996342959949bde8ef079370b"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-02/stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/measure-02/wp1_measure_FAILED.py",
+        "bytes": 3785,
+        "sha256": "1cffb9ca3f00ae5b6b2ac9ca3803f986c10a6b31d4b4ae2485038e71d0619e8a"
+      }
+    ],
+    "admin-fixture-01": [
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-01/RESULT.json",
+        "bytes": 1681,
+        "sha256": "afc0d71a75e366c1d221d471fe2b2dacb488fe274bebcd8ed4dcfe1501f449a3"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-01/stderr.txt",
+        "bytes": 33327,
+        "sha256": "3b1a9d315ff0306615d47d660d96fb4d9992af5cbc8278da4669a6b71485fc30"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-01/stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-01/supervisor.py",
+        "bytes": 3530,
+        "sha256": "80aa688deda0dd8e84bfb1c54b4c0d62deb6a77f51796c8754c803586336fd6b"
+      }
+    ],
+    "admin-fixture-02": [
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-02/RESULT.json",
+        "bytes": 1718,
+        "sha256": "f54db10498b485453fc5f248347a7ecdfcc1471453a00fd726d335334ccda433"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-02/stderr.txt",
+        "bytes": 5826,
+        "sha256": "54ba0bb0680669da9883514c479468d5c48873a6e20f240e2a93649a4df92441"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-02/stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/admin-fixture-02/supervisor.py",
+        "bytes": 3530,
+        "sha256": "844d39782d04a831212f5dd99d6d8ddbf26bedb29ca9c1fa878c648f87595907"
+      }
+    ],
+    "wp4-qualification-01": [
+      {
+        "path": "runs/lcl-workflow-opt-20261208/wp4-qualification-01/director_package.failed.py",
+        "bytes": 33629,
+        "sha256": "eef9a49f783a536c750496e230c32e063247fb582599cacefcc299d9b8454c11"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/wp4-qualification-01/RECEIPT.json",
+        "bytes": 611,
+        "sha256": "d72a6af935f1151fef04ee7ee731ab9e82058af536f48e4a1403be7b16540e83"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/wp4-qualification-01/stderr.txt",
+        "bytes": 6795,
+        "sha256": "adc8b8429d540ca6803fc765575c8db110aa554b77d301b968b38adad6da312a"
+      },
+      {
+        "path": "runs/lcl-workflow-opt-20261208/wp4-qualification-01/stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "unmeasured": "No comprehensive human preparation/review effort measurement, future task throughput, or general speedup is asserted."
+}

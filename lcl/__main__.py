@@ -77,11 +77,14 @@ def parser():
     h = sub.add_parser("context", help="Print a compact handoff assembled from authoritative state")
     view = h.add_mutually_exclusive_group()
     view.add_argument("--task", metavar="ID", help="Add exact indexed references for a task")
-    view.add_argument("--full", action="store_true", help="Read the historical state and all four ledgers")
+    view.add_argument("--full", action="store_true", help="Read the retained historical context and all four ledgers")
+    view.add_argument("--archives", action="store_true", help="List historical context origins and verified identities")
     h.add_argument("--out")
     q = sub.add_parser("lookup", help="Find research source passages by identifier or keyword")
     q.add_argument("query")
     q.add_argument("--source", action="store_true", help="Bypass the generated index and scan live sources")
+    q.add_argument("--scope", choices=("all", "current", "historical"), default="all",
+                   help="Select the live corpus, archived context, or both")
     q.add_argument("--out")
     i = sub.add_parser("research-index", help="Generate the deterministic research navigation index")
     index_mode = i.add_mutually_exclusive_group(required=True)
@@ -93,8 +96,9 @@ def parser():
     catalog_mode.add_argument("--check", action="store_true")
     capability = sub.add_parser("capabilities", help="Show capability overview or search mathematical properties")
     capability.add_argument("terms", nargs="*")
-    for field in ("input", "output", "mechanism", "domain", "topology", "exclusion", "kind"):
-        capability.add_argument(f"--{field}", action="append", default=[])
+    from .knowledge import EXACT_SEARCH_FIELDS, SEARCH_FIELDS
+    for field in (*SEARCH_FIELDS, *EXACT_SEARCH_FIELDS):
+        capability.add_argument(f"--{field.replace('_', '-')}", action="append", default=[])
     capability.add_argument("--page", type=int, default=1)
     capability.add_argument("--source", action="store_true")
     capability.add_argument("--out")
@@ -183,21 +187,23 @@ def main(argv=None):
             return 0
         if args.command == "context":
             from .research_context import context
-            emit_context(context(PROJECT, task=args.task, full=args.full), args.out)
+            emit_context(context(PROJECT, task=args.task, full=args.full, archives=args.archives), args.out)
             return 0
         if args.command == "lookup":
             from .research_context import lookup
-            emit_context(lookup(PROJECT, args.query, direct=args.source), args.out)
+            emit_context(lookup(PROJECT, args.query, direct=args.source, scope=args.scope), args.out)
             return 0
         if args.command == "research-index":
-            from .research_context import INDEX, check_roadmap_checkpoint, index_document, read_text
+            from .research_context import (INDEX, check_archive_continuity, check_roadmap_checkpoint,
+                                           index_document, read_text)
             if args.check:
+                check_archive_continuity(PROJECT)
                 check_roadmap_checkpoint(PROJECT)
             document = index_document(PROJECT)
             if args.check:
                 if read_text(PROJECT / INDEX) != document:
                     raise ValueError("research index stale or inconsistent; regenerate from sources")
-                emit_context("Research index matches its sources and the roadmap checkpoint agrees with STATE.\n")
+                emit_context("Research index, registered archives and roadmap/STATE checkpoint agree.\n")
             else:
                 emit_context(document, args.out)
             return 0
@@ -212,14 +218,19 @@ def main(argv=None):
                 emit_context(encode(build_catalog(PROJECT)), args.out)
             return 0
         if args.command in ("capabilities", "claim"):
-            from .knowledge import KINDS, SEARCH_FIELDS, claim, load_catalog, overview, search
+            from .knowledge import (COMPATIBILITY_MODES, EXACT_SEARCH_FIELDS, KINDS, SEARCH_FIELDS, STATES,
+                                    claim, load_catalog, overview, search)
             catalog, note = load_catalog(PROJECT, direct=args.source)
             if args.command == "claim":
                 result = claim(catalog, note, args.id)
             else:
-                facets = {key: getattr(args, key) for key in (*SEARCH_FIELDS, "kind")}
+                facets = {key: getattr(args, key) for key in (*SEARCH_FIELDS, *EXACT_SEARCH_FIELDS)}
                 if any(kind not in KINDS for kind in args.kind):
                     raise ValueError("unknown capability kind; use capabilities for allowed values")
+                if any(status not in STATES for status in args.status):
+                    raise ValueError("unknown capability status")
+                if any(mode not in COMPATIBILITY_MODES for mode in args.compatibility_mode):
+                    raise ValueError("compatibility mode must be verified or analogy")
                 result = (search(catalog, note, args.terms, facets, args.page)
                           if args.terms or any(facets.values()) or args.page != 1
                           else overview(catalog, note))

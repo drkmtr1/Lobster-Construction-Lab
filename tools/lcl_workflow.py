@@ -19,11 +19,19 @@ import re
 import subprocess
 import sys
 
+# Direct invocation under Python -I still imports the checked-in sibling helpers.
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 try:
+    from . import director_package as transfer
     from . import governance_metadata as metadata
+    from . import qualification_applicability as applicability
     from . import recovery_accounting as recovery
 except ImportError:
+    import director_package as transfer
     import governance_metadata as metadata
+    import qualification_applicability as applicability
     import recovery_accounting as recovery
 
 
@@ -443,6 +451,130 @@ def manifest(root, paths):
     return {"schema": 1, "notice": NOTICE, "entries": entries}
 
 
+GROWTH_DOCUMENTS = {
+    "STATE.md": 8_192,
+    "research/MASTER_THEOREM_ROADMAP.md": 49_152,
+    "docs/RESEARCH_SELECTION.md": 16_384,
+    "AGENTS.md": 6_144,
+    "docs/LCL_DIRECTOR_POLICY_BASELINE.md": None,
+    "docs/RESEARCH_EXECUTION.md": None,
+    "docs/CONTEXT_PROTOCOL.md": None,
+    "handoffs/RESEARCH_PACKET_TEMPLATE.md": None,
+    "docs/OPERATIONS.md": None,
+    "docs/QUALIFICATION_REGISTER.md": None,
+}
+
+
+def document_growth(root, baseline, ref="HEAD", *, worktree=False):
+    """Measure exact source bytes. Advisory targets have no effect on execution."""
+    before = checkpoint(root, baseline)
+    after = "working tree" if worktree else checkpoint(root, ref)
+    rows = {}
+    for path, advisory in GROWTH_DOCUMENTS.items():
+        previous = blob(root, before, path)
+        data = metadata.safe_file(root, path).read_bytes() if worktree else blob(root, after, path)
+        rows[path] = {
+            "before_bytes": len(previous),
+            "before_characters": len(previous.decode("utf-8")),
+            "before_sha256": digest(previous),
+            "after_bytes": len(data),
+            "after_characters": len(data.decode("utf-8")),
+            "after_sha256": digest(data),
+            "byte_change": len(data) - len(previous),
+            "advisory_bytes": advisory,
+            "above_advisory": None if advisory is None else len(data) > advisory,
+        }
+    return {"notice": NOTICE, "baseline": before, "measured": after, "documents": rows}
+
+
+def checkpoint_receipt(root, ref, compare):
+    resolved = checkpoint(root, ref)
+    parent = checkpoint(root, compare)
+    state = blob(root, resolved, "STATE.md").decode("utf-8")
+    annotation = "refs/tags/lcl-v0.1.0-baseline"
+    changes = git(root, "diff", "--no-renames", "--name-status", "-z", parent, resolved)
+    fields = changes.decode("utf-8").split("\0")[:-1]
+    return {
+        "notice": NOTICE,
+        "checkpoint": resolved,
+        "comparison": parent,
+        "checkpoint_parents": git(root, "show", "-s", "--format=%P", resolved).decode().split(),
+        "changes_from_comparison": [dict(status=status, path=path)
+                                    for status, path in zip(fields[::2], fields[1::2], strict=True)],
+        "protected_ref": annotation,
+        "local_tag_object": git(root, "rev-parse", "--verify", annotation).decode().strip(),
+        "local_tag_peel": checkpoint(root, annotation),
+        "working_tree_status": git(root, "status", "--short").decode("utf-8"),
+        "state_next_action_verbatim": section(state, "One next action"),
+    }
+
+
+def overhead_comparison(root, samples, basis):
+    """Summarize already recorded work at the ordinary reassessment."""
+    if not 1 <= len(samples) <= 3 or not basis.strip():
+        raise InvalidRecord("supply one to three existing packet/account pairs and a comparison basis")
+    records = []
+    identities = set()
+    for packet_name, ledger_name in samples:
+        # The existing validator owns interpretation and failure conditions.
+        summary = accounting(root, packet_name, ledger_name, historical=True)
+        packet = metadata.load(root, packet_name, schemas=(1, 2))
+        key = (summary["task_id"], packet["source_checkpoint"])
+        if key in identities:
+            raise InvalidRecord("an investigation was counted twice")
+        identities.add(key)
+        phases = {}
+        if packet["schema"] == 2:
+            ledger = metadata.load(root, ledger_name, schemas=(2,), max_bytes=None)
+            for operation in sorted(recovery.SUPPORT_OPERATIONS):
+                rows = [event for event in ledger["events"] if event["kind"] == "support"
+                        and event["operation"] == operation]
+                if rows:
+                    phases[operation] = {
+                        "recorded_jobs": len(rows),
+                        "union_wall_ms": recovery.wall_union((row["start_ms"], row["end_ms"]) for row in rows),
+                    }
+        governing = source_bindings(root, packet["source_checkpoint"], packet["schema"])
+        records.append({
+            "task_id": key[0], "source_checkpoint": key[1],
+            "packet": manifest(root, [packet_name])["entries"][0],
+            "account": manifest(root, [ledger_name])["entries"][0],
+            "governing_text_bytes": sum(governing[path]["bytes"] for path in GROWTH_DOCUMENTS if path in governing),
+            "support_actuals": summary.get("support_actuals"),
+            "recorded_support_phases": phases,
+            "recorded_repairs": summary.get("recorded_repairs"),
+            "owner_interventions": None, "version_drift_or_duplicate_incidents": None,
+        })
+    return {"notice": NOTICE, "comparison_basis_reported_by_caller": basis, "samples": records,
+            "limitations": "Unrecorded observations are unknown. Scope and comparability require review; these totals do not establish a performance improvement."}
+
+
+def prior_archives(entries):
+    paths = {}
+    for entry in entries:
+        ident, sep, path = entry.partition("=")
+        if not sep or not ident or not path or ident in paths:
+            raise InvalidRecord("use a unique --prior ID=archive-path for each accessible archive")
+        paths[ident] = Path(path)
+    return paths
+
+
+def capture_identity(root, spec_name):
+    spec = metadata.load(root, spec_name, max_bytes=None)
+    if set(spec) != {"schema", "files", "import_roots", "environment"}:
+        raise InvalidRecord("identity capture needs explicit files, import roots and environment")
+
+    def resolve_paths(paths):
+        if not isinstance(paths, dict):
+            raise InvalidRecord("identity paths must be a mapping of stable names to paths")
+        return {name: root / Path(path) for name, path in paths.items()}
+
+    captured = applicability.capture_execution_identity(
+        files=resolve_paths(spec["files"]), import_roots=resolve_paths(spec["import_roots"]),
+        environment=spec["environment"])
+    return {"schema": 1, "capture": captured}
+
+
 def emit(value, out=None):
     data = (value if isinstance(value, str) else json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     if out:
@@ -479,6 +611,30 @@ def main(argv=None):
     handoff.add_argument("--record", required=True)
     qualification = commands.add_parser("qualification", help="Existing qualification metadata renderer; never qualification itself")
     qualification.add_argument("--record", required=True)
+    growth = commands.add_parser("document-growth", help="Exact bytes and character counts with advisory maintenance targets")
+    growth.add_argument("--baseline", required=True)
+    growth.add_argument("--ref", default="HEAD")
+    growth.add_argument("--worktree", action="store_true")
+    receipt = commands.add_parser("checkpoint-receipt", help="Render current local Git and committed STATE facts")
+    receipt.add_argument("--compare", required=True)
+    receipt.add_argument("--ref", default="HEAD")
+    compare = commands.add_parser("overhead-compare", help="Summarize up to three already recorded investigations")
+    compare.add_argument("--basis", required=True)
+    compare.add_argument("--sample", nargs=2, action="append", metavar=("PACKET", "ACCOUNT"), required=True)
+    reuse = commands.add_parser("qualification-applicability", help="Compare exact prior and current exercised scope identities")
+    reuse.add_argument("--prior-record", required=True)
+    reuse.add_argument("--current-record", required=True)
+    reuse.add_argument("--scope", action="append", required=True)
+    identity = commands.add_parser("execution-identity", help="Measure an explicit runtime and dependency manifest without launching workers")
+    identity.add_argument("--spec", required=True)
+    build_package = commands.add_parser("director-package", help="Create an exact private local Director transfer from a reviewed plan")
+    build_package.add_argument("--plan", required=True)
+    build_package.add_argument("--archive", required=True)
+    build_package.add_argument("--prior", action="append", default=[], metavar="ID=PATH")
+    verify_package = commands.add_parser("verify-director-package", help="Read back a private Director transfer without extracting")
+    verify_package.add_argument("--archive", required=True)
+    verify_package.add_argument("--prior", action="append", default=[], metavar="ID=PATH")
+    verify_package.add_argument("--expected", help="Previously recorded archive length and SHA-256 receipt")
     args = parser.parse_args(argv)
     try:
         root = Path(args.root).resolve(strict=True)
@@ -498,8 +654,28 @@ def main(argv=None):
             result = manifest(root, args.paths)
         elif args.command == "handoff":
             result = metadata.render("closeout", root, args.record)
-        else:
+        elif args.command == "qualification":
             result = metadata.render("qualification", root, args.record)
+        elif args.command == "document-growth":
+            result = document_growth(root, args.baseline, args.ref, worktree=args.worktree)
+        elif args.command == "checkpoint-receipt":
+            result = checkpoint_receipt(root, args.ref, args.compare)
+        elif args.command == "overhead-compare":
+            result = overhead_comparison(root, args.sample, args.basis)
+        elif args.command == "qualification-applicability":
+            current_record = metadata.load(root, args.current_record, max_bytes=None)
+            if set(current_record) != {"schema", "capture"}:
+                raise InvalidRecord("current identity must be an execution-identity record")
+            result = applicability.compare_applicability(
+                metadata.load(root, args.prior_record, max_bytes=None), current_record["capture"], args.scope)
+        elif args.command == "execution-identity":
+            result = capture_identity(root, args.spec)
+        elif args.command == "director-package":
+            result = transfer.build(root, transfer.read_plan(metadata.safe_file(root, args.plan)),
+                                    args.archive, accessible=prior_archives(args.prior))
+        else:
+            expected = transfer.read_plan(args.expected) if args.expected else None
+            result = transfer.verify(args.archive, accessible=prior_archives(args.prior), expected=expected)
         emit(result, args.out)
         return 0
     except (OSError, ValueError, TypeError, KeyError, subprocess.TimeoutExpired) as error:

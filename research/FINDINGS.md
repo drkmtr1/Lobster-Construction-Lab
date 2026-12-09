@@ -11316,7 +11316,7 @@ Compact above-terminal bouquets are exact displacement-multiplicity permutations
 
 ## D435 independent source stock and structural transport
 
-Exact auxiliary ownership release preserves actual final incidence. Signed triple, adjacent and shared-center modules give independently selected clean constructions within their reserve and quota guards. A zero-direct construction uses an actual center-bearing middle. Reviewed symbolic scope awaits Director acceptance. Discovery stays PROVISIONAL. [Proofs](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/PROOFS.md) · [Independent mathematical review](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)
+Exact auxiliary ownership release preserves actual final incidence. Signed triple, adjacent and shared-center modules give independently selected clean constructions within their reserve and quota guards. A zero-direct construction uses an actual center-bearing middle. The Director accepts D435 at exact reviewed symbolic and audited retained-evidence scope. Discovery stays PROVISIONAL. [Separate acceptance](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/D435_ACCEPTANCE.md). [Proofs](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/PROOFS.md) · [Independent mathematical review](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11326,7 +11326,7 @@ Exact auxiliary ownership release preserves actual final incidence. Signed tripl
     "D435"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent auxiliary terminal stocks and structural transport",
   "aliases": [
     "auxiliary source stock",
@@ -11355,7 +11355,8 @@ Exact auxiliary ownership release preserves actual final incidence. Signed tripl
     "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md",
     "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md",
     "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/AUDIT.md",
-    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/CLOSEOUT.md"
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/CLOSEOUT.md",
+    "evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/D435_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md",

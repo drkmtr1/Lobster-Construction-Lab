@@ -1,5 +1,6 @@
 """Source-bound capability navigation. Scientific dispositions live in their cited sources."""
 
+from bisect import bisect_left
 from collections import Counter
 import json
 from pathlib import PurePosixPath
@@ -26,9 +27,13 @@ CLAIM_ID = re.compile(r"K-[A-Z0-9]+(?:-[A-Z0-9]+)*")
 BLOCK = re.compile(r"^```lcl-capability[ \t]*\n(.*?)^```[ \t]*$", re.MULTILINE | re.DOTALL)
 WORDS = re.compile(r"[^\W_]+")
 COMMON = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
-SEARCH_FIELDS = ("input", "output", "mechanism", "domain", "topology", "exclusion")
+SEARCH_FIELDS = ("input", "output", "mechanism", "domain", "topology", "exclusion",
+                 "ports", "resources", "quota", "dependency", "compatibility")
+EXACT_SEARCH_FIELDS = ("kind", "status", "source_path", "compatible_with", "compatibility_mode")
+COMPATIBILITY_MODES = ("verified", "analogy")
 WEIGHTS = {"title": 4, "aliases": 4, "investigations": 4, "mechanism": 3, "input": 2, "output": 2,
-           "topology": 2, "domain": 2, "exclusion": 2, "ports": 1, "resources": 1, "dependencies": 1}
+           "topology": 2, "domain": 2, "exclusion": 2, "ports": 1, "resources": 1, "dependency": 1,
+           "compatibility": 1, "id": 4}
 
 
 def unique_object(pairs):
@@ -77,7 +82,7 @@ def validate(record, origin):
         raise ValueError(f"{origin}: invalid compatibility list")
     for link in links:
         if (not isinstance(link, dict) or link.keys() != {"mode", "target", "basis"}
-                or link["mode"] not in ("verified", "analogy")
+                or link["mode"] not in COMPATIBILITY_MODES
                 or not all(text_field(link[key]) for key in ("target", "basis"))):
             raise ValueError(f"{origin}: invalid compatibility entry")
 
@@ -85,33 +90,42 @@ def validate(record, origin):
 def build_catalog(project):
     sources = {}
     texts = {}
+    selectable = {}
+    locators = {}
 
     def source(path):
+        if path in texts:
+            return texts[path]
         candidate = PurePosixPath(path)
         if (not path or candidate.is_absolute() or ".." in candidate.parts or candidate.as_posix() != path
                 or "\\" in path or ":" in path or not (project / path).resolve().is_relative_to(project.resolve())):
             raise ValueError(f"invalid repository-relative capability source: {path}")
-        if path not in texts:
-            texts[path] = read_text(project / path)
-            sources[path] = identity(texts[path])
+        texts[path] = read_text(project / path)
+        sources[path] = identity(texts[path])
         return texts[path]
 
     def locate(value):
+        if value in locators:
+            return locators[value]
         path, sep, selector = value.partition("::")
         text = source(path)
         if not sep:
             return value
-        # A ledger block can cite its own adjacent heading. Its JSON is not a source passage.
-        lines = text.splitlines()
-        if path in REGISTERS:
-            for block in BLOCK.finditer(text):
-                start = text.count("\n", 0, block.start())
-                end = text.count("\n", 0, block.end()) + 1
-                lines[start:end] = [""] * (end - start)
-        lines = [i for i, line in enumerate(lines, 1) if selector and selector in line]
-        if len(lines) != 1:
+        if path not in selectable:
+            lines = text.splitlines()
+            # A ledger can cite its own heading. The fenced JSON is not a source passage.
+            if path in REGISTERS:
+                newlines = [match.start() for match in re.finditer("\n", text)]
+                for block in BLOCK.finditer(text):
+                    start = bisect_left(newlines, block.start())
+                    end = bisect_left(newlines, block.end()) + 1
+                    lines[start:end] = [""] * (end - start)
+            selectable[path] = lines
+        matches = [i for i, line in enumerate(selectable[path], 1) if selector and selector in line]
+        if len(matches) != 1:
             raise ValueError(f"missing or ambiguous source selector: {value}")
-        return f"{path}:{lines[0]}"
+        locators[value] = f"{path}:{matches[0]}"
+        return locators[value]
 
     old = decode(source(LEGACY))
     if (not isinstance(old, dict) or old.keys() != {"schema", "groups"}
@@ -163,20 +177,58 @@ def tokens(text):
     return set(WORDS.findall(text.casefold())) - COMMON
 
 
+def search_text(record, field):
+    if field == "quota":
+        return " ".join(record[key] for key in ("input", "topology", "domain", "ports", "resources", "mechanism"))
+    if field == "dependency":
+        return " ".join(record["dependencies"])
+    if field == "compatibility":
+        return " ".join(f"{link['mode']} {link['target']} {link['basis']}" for link in record["compatibility"])
+    value = record[field]
+    return " ".join(value) if isinstance(value, list) else value
+
+
+def matches_exact_facets(record, facets):
+    for field in ("kind", "status"):
+        if facets.get(field) and record[field] not in facets[field]:
+            return False
+    path_filters = facets.get("source_path", ())
+    if path_filters:
+        paths = [reference.partition("::")[0].casefold()
+                 for field in ("primary", "disposition", "navigation") for reference in record[field]]
+        paths.append(record["origin"].partition(":")[0].casefold())
+        if any(not term.strip() or not any(term.strip().casefold() in path for path in paths)
+               for term in path_filters):
+            return False
+    if any(facets.get(key) for key in ("compatible_with", "compatibility_mode", "compatibility")):
+        return any(matching_interfaces(record, facets))
+    return True
+
+
+def matching_interfaces(record, facets):
+    targets = {value.strip().casefold() for value in facets.get("compatible_with", ())}
+    modes = facets.get("compatibility_mode", ())
+    required = tokens(" ".join(facets.get("compatibility", ())))
+    for link in record["compatibility"]:
+        if ((not targets or link["target"].casefold() in targets) and (not modes or link["mode"] in modes)
+                and required <= tokens(f"{link['mode']} {link['target']} {link['basis']}")):
+            yield link
+
+
 def ranked(catalog, terms, facets):
     query = tokens(" ".join(terms))
-    filters = {key: tokens(" ".join(values)) for key, values in facets.items() if key != "kind" and values}
+    filters = {key: tokens(" ".join(facets[key])) for key in SEARCH_FIELDS
+               if key != "compatibility" and facets.get(key)}
     hits = []
     for record in catalog["claims"].values():
-        if facets.get("kind") and record["kind"] not in facets["kind"]:
+        if not matches_exact_facets(record, facets):
             continue
-        if any(not required <= tokens(record[key]) for key, required in filters.items()):
+        if any(not required <= tokens(search_text(record, key)) for key, required in filters.items()):
             continue
         found = set()
         score = 0
         for field, weight in WEIGHTS.items():
-            value = record[field]
-            overlap = query & tokens(" ".join(value) if isinstance(value, list) else value)
+            overlap = query & tokens(search_text(record, field))
             found.update(overlap)
             score += weight * len(overlap)
         if query and not found:
@@ -189,7 +241,8 @@ def coverage(catalog):
     total = len(catalog["claims"])
     return (f"Partial coverage: {catalog['legacy_groups']} curated legacy groups and "
             f"{total - catalog['legacy_groups']} registered ledger claims. "
-            "Uncurated claims remain in the source portfolio. A miss never establishes absence.\n"
+            "Treat facets as lexical navigation and check full premises and later dispositions. "
+            "A miss never establishes absence.\n"
             'Direct search: git grep -ni -F -e "keyword" -- research references/upstream docs handoffs\n')
 
 
@@ -197,8 +250,9 @@ def overview(catalog, note):
     counts = Counter(record["kind"] for record in catalog["claims"].values())
     result = ("# Mathematical capability overview\n\n" + coverage(catalog) +
               ("\n" + note + "\n" if note else "") +
-              "\nSearch with capabilities TERM ... or --input/--output/--mechanism/--domain/--topology/--exclusion. "
-              "Select a kind with --kind. Use claim ID for the complete navigation record.\n\n")
+              "\nSearch by required input, output, topology, quota terms, ports, resources or exclusions. "
+              "Use --source-path for provenance and --compatible-with with --compatibility-mode "
+              "to locate recorded interface links. Use claim ID for exact premises and sources.\n\n")
     result += "\n".join(f"- {kind}: {counts[kind]}" for kind in KINDS) + "\n"
     if len(result.encode()) > 8000:
         raise ValueError("capability overview exceeds its 8,000-byte budget")
@@ -222,14 +276,23 @@ def search(catalog, note, terms, facets, page):
     for distinct, score, record in group:
         result += (f"\n- {record['id']} — {record['title']} [{record['kind']}; {record['status']}] "
                    f"(matches {distinct}; score {score})\n"
+                   f"  Requires: {brief(record['input'])}\n"
+                   f"  Supplies: {brief(record['output'])}\n"
                    f"  Primary: {', '.join(record['primary_locators'])}\n"
                    f"  Disposition: {', '.join(record['disposition_locators'])}\n"
-                   f"  Scope limit: {record['exclusion']}\n")
+                   f"  Scope limit: {brief(record['exclusion'])}\n")
+        if any(facets.get(key) for key in ("compatible_with", "compatibility_mode", "compatibility")):
+            result += "".join(f"  Interface [{link['mode']}]: {brief(link['target'])}\n"
+                              for link in matching_interfaces(record, facets))
     if len(result.encode()) > ROUTINE_BYTES:
         result = (f"Page {page}/{pages} exceeds the routine display budget. Use claim ID for each record.\n"
                   + "\n".join(record["id"] for _, _, record in group) + "\n" + coverage(catalog)
                   + (note + "\n" if note else ""))
     return result
+
+
+def brief(text, width=180):
+    return text if len(text) <= width else text[:width - 1].rstrip() + "…"
 
 
 def claim(catalog, note, identifier):

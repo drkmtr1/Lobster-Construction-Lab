@@ -1,12 +1,13 @@
 """Read-only research navigation from repository sources."""
 
 from collections import Counter
-from hashlib import sha256
+from hashlib import sha1, sha256
 import json
 from pathlib import PurePosixPath
 import posixpath
 import re
 import subprocess
+import unicodedata
 from urllib.parse import unquote, urlsplit
 
 
@@ -33,10 +34,15 @@ STATE_ARCHIVES = {
     ),
 }
 INDEX = "research/INDEX.json"
+ARCHIVE_REGISTRY = "research/CONTEXT_ARCHIVES.json"
+OPTIMIZATION_ARCHIVE = "evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208"
+OPTIMIZATION_LOCATORS = f"{OPTIMIZATION_ARCHIVE}/ARCHIVE_LOCATORS.md"
 LEDGERS = tuple(f"research/{name}.md" for name in
                 ("FINDINGS", "FAILED_HYPOTHESES", "PROOF_OBLIGATIONS", "DECISIONS"))
 GUIDES = ("docs/MATHEMATICS.md", "docs/CONSTRUCTION_IMPLEMENTATION.md",
           "docs/RESEARCH_PLAN.md", "docs/METHOD_SELECTION.md")
+LIVE_DOCUMENTS = ("STATE.md", "AGENTS.md", "docs/RESEARCH_SELECTION.md", "docs/OPERATIONS.md",
+                  "docs/QUALIFICATION_REGISTER.md")
 SCHEMA = 1
 ROUTINE_BYTES = 48_000
 HEADING = re.compile(r"^#{1,6}\s+(.*?)\s*#*\s*$")
@@ -51,6 +57,8 @@ DISPOSITION = re.compile(
     r"exclu\w*|fail\w*|incomplete|pending|proved|refut\w*|reject\w*|"
     r"revis\w*|status|supersed\w*|unresolved)\b", re.IGNORECASE
 )
+GIT_ID = re.compile(r"(?:[0-9a-f]{40}|[0-9a-f]{64})")
+SHA256_ID = re.compile(r"[0-9a-f]{64}")
 
 
 def read_text(path):
@@ -133,15 +141,162 @@ def check_roadmap_checkpoint(project):
         target(ROADMAP, literal)
 
 
-def corpus(project):
+def unique_archive_metadata(pairs):
+    values = {}
+    for name, value in pairs:
+        if name in values:
+            raise ValueError(f"duplicate context archive metadata key: {name}")
+        values[name] = value
+    return values
+
+
+def valid_archive_path(path):
+    if not isinstance(path, str) or not path or any(c in path for c in ("\\", ":", "\n", "\r", "\0")):
+        return False
+    normalized = PurePosixPath(path)
+    return (not normalized.is_absolute() and normalized.as_posix() == path
+            and not {".", ".."}.intersection(normalized.parts) and normalized.suffix == ".md")
+
+
+def archive_path_key(path):
+    return unicodedata.normalize("NFC", path).casefold()
+
+
+def required_optimization_archives(project):
+    sources = (*LIVE_DOCUMENTS, ROADMAP)
+    origin_map = project / OPTIMIZATION_LOCATORS
+    root = project.resolve()
+    live_paths = (project / source for source in sources)
+    linked = any(path.resolve().is_relative_to(root) and path.is_file() and OPTIMIZATION_ARCHIVE in read_text(path)
+                 for path in live_paths)
+    if not linked and not origin_map.is_file():
+        return set()
+    if not origin_map.resolve().is_relative_to(root) or not origin_map.is_file():
+        raise ValueError("current context links require the optimization archive origin map")
+    return {f"{OPTIMIZATION_ARCHIVE}/prior/{source}" for source in sources}
+
+
+def registered_archives(project):
+    path = project / ARCHIVE_REGISTRY
+    required = required_optimization_archives(project)
+    if not path.resolve().is_relative_to(project.resolve()):
+        raise ValueError("context archive registry is outside the repository")
+    try:
+        registry = json.loads(read_text(path), object_pairs_hook=unique_archive_metadata)
+    except FileNotFoundError:
+        if required:
+            raise ValueError("current context links require the context archive registry") from None
+        return {}
+    if (not isinstance(registry, dict) or registry.keys() != {"schema", "archives"}
+            or type(registry["schema"]) is not int or registry["schema"] != 1
+            or not isinstance(registry["archives"], list)):
+        raise ValueError("invalid context archive registry")
+    locations = {}
+    seen = {archive_path_key(path) for path in STATE_ARCHIVES}
+    origins = {(value[1], archive_path_key(value[0])) for value in STATE_ARCHIVES.values()}
+    for row in registry["archives"]:
+        if (not isinstance(row, dict)
+                or row.keys() != {"path", "source", "checkpoint", "git_blob", "bytes", "sha256"}
+                or not valid_archive_path(row["path"]) or not row["path"].startswith("evidence/validation/")
+                or not valid_archive_path(row["source"]) or row["path"] == row["source"]
+                or not all(isinstance(row[key], str) and GIT_ID.fullmatch(row[key])
+                           for key in ("checkpoint", "git_blob"))
+                or len(row["checkpoint"]) != len(row["git_blob"])
+                or type(row["bytes"]) is not int or row["bytes"] < 0
+                or not isinstance(row["sha256"], str) or not SHA256_ID.fullmatch(row["sha256"])):
+            raise ValueError("invalid context archive provenance row")
+        key = archive_path_key(row["path"])
+        origin = row["checkpoint"], archive_path_key(row["source"])
+        if key in seen:
+            raise ValueError(f"duplicate context archive path: {row['path']}")
+        if origin in origins:
+            raise ValueError(f"duplicate context archive source at checkpoint: {row['source']}")
+        seen.add(key)
+        origins.add(origin)
+        locations[row["path"]] = row
+    if required - locations.keys():
+        missing = ", ".join(sorted(required - locations.keys()))
+        raise ValueError(f"context archive registry omits required preserved sources: {missing}")
+    return locations
+
+
+def archive_matches(data, record):
+    if len(data) != record["bytes"] or sha256(data).hexdigest() != record["sha256"]:
+        return False
+    header = f"blob {len(data)}\0".encode("ascii")
+    git_hash = sha1 if len(record["git_blob"]) == 40 else sha256
+    return git_hash(header + data).hexdigest() == record["git_blob"]
+
+
+def archive_bytes(project, record):
+    copy = project / record["path"]
+    local = None
+    copy_status = "relocated file unavailable"
+    if not copy.resolve().is_relative_to(project.resolve()):
+        copy_status = "relocated file outside repository"
+    else:
+        try:
+            raw = copy.read_bytes()
+            if archive_matches(raw, record):
+                local = raw
+                copy_status = "relocated file identity verified"
+            else:
+                copy_status = "relocated file identity mismatch"
+        except OSError:
+            pass
+    try:
+        ref = f"{record['checkpoint']}:{record['source']}"
+        pinned = subprocess.run(["git", "--no-optional-locks", "--no-replace-objects", "show", ref],
+                                cwd=project, check=True, capture_output=True,
+                                timeout=10).stdout
+    except (OSError, subprocess.SubprocessError):
+        return local, copy_status + ", pinned Git source unavailable", False
+    if not archive_matches(pinned, record):
+        return local, copy_status + ", pinned Git source identity mismatch", False
+    if local is None:
+        return pinned, copy_status + ", using verified pinned Git source bytes", False
+    return local, "relocated file and pinned Git source both verified", True
+
+
+def registered_archive_contents(project):
+    archives = {}
+    for path, record in registered_archives(project).items():
+        raw, status, verified = archive_bytes(project, record)
+        body = None
+        if raw is not None:
+            try:
+                body = raw.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
+            except UnicodeDecodeError:
+                status += ", archived Markdown is not UTF-8"
+                verified = False
+        archives[path] = (record, body, status, verified)
+    return archives
+
+
+def check_archive_continuity(project):
+    for path, (_, _, status, verified) in registered_archive_contents(project).items():
+        if not verified:
+            raise ValueError(f"context archive continuity: {path}: {status}")
+
+
+def corpus(project, registered=None):
+    if registered is None:
+        registered = registered_archive_contents(project)
     files = [*LEDGERS, *GUIDES, *STATE_ARCHIVES]
+    files.extend(path for path in LIVE_DOCUMENTS if (project / path).is_file())
     for directory in ("research", "handoffs"):
         files.extend(path.relative_to(project).as_posix()
                      for path in (project / directory).rglob("*.md")
                      if path.is_file() and path.resolve().is_relative_to(project))
     missing = sorted({path for path in files if not (project / path).is_file()
                       or not (project / path).resolve().is_relative_to(project)})
-    return {path: read_text(project / path) for path in sorted(set(files) - set(missing))}, missing
+    sources = {path: read_text(project / path) for path in sorted(set(files) - set(missing))}
+    for path, (_, body, _, _) in registered.items():
+        if body is None:
+            missing.append(path)
+        else:
+            sources[path] = body
+    return sources, sorted(missing)
 
 
 def identifiers(value):
@@ -219,8 +374,8 @@ def checked_index(project, sources, missing, direct):
         ]
 
 
-def archive_origin(path):
-    source, checkpoint, blob = STATE_ARCHIVES[path]
+def archive_origin(path, location=None):
+    source, checkpoint, blob = location if location is not None else STATE_ARCHIVES[path]
     return (f"Archived navigation: {path}. Original source: {source} at {checkpoint} (Git blob {blob}). "
             "Relative archive links use the original source directory. Historical destinations refer to "
             "that checkpoint's tree, and current destinations refer to the checkout. "
@@ -230,7 +385,8 @@ def archive_origin(path):
 def historical_tree(project, checkpoint):
     try:
         result = subprocess.run(
-            ["git", "ls-tree", "--full-tree", "-r", "-t", "-z", "--name-only", checkpoint],
+            ["git", "--no-optional-locks", "--no-replace-objects", "ls-tree",
+             "--full-tree", "-r", "-t", "-z", "--name-only", checkpoint],
             cwd=project, check=True, capture_output=True, timeout=10,
         )
     except (OSError, subprocess.SubprocessError):
@@ -238,10 +394,12 @@ def historical_tree(project, checkpoint):
     return set(result.stdout.decode("utf-8", errors="surrogateescape").rstrip("\0").split("\0"))
 
 
-def local_references(project, path, body, *, checkpoint_paths=None):
+def local_references(project, path, body, *, checkpoint_paths=None, original_source=None):
     references = {}
-    archived = path in STATE_ARCHIVES
-    origin = STATE_ARCHIVES[path][0] if archived else path
+    if original_source is None and path in STATE_ARCHIVES:
+        original_source = STATE_ARCHIVES[path][0]
+    archived = original_source is not None
+    origin = original_source if archived else path
     for literal, inline in [*((value, False) for value in LINK.findall(body)),
                             *((value, True) for value in INLINE_PATH.findall(body))]:
         try:
@@ -250,9 +408,9 @@ def local_references(project, path, body, *, checkpoint_paths=None):
             references[literal] = "malformed reference: " + literal
             continue
         value = unquote(url.path)
-        if url.scheme or url.netloc or not value or value.startswith(("/", "\\")):
+        if url.scheme or url.netloc or (not value and not url.fragment) or value.startswith(("/", "\\")):
             continue
-        relative = posixpath.normpath(posixpath.join(posixpath.dirname(origin), value))
+        relative = posixpath.normpath(posixpath.join(posixpath.dirname(origin), value)) if value else origin
         candidates = list(dict.fromkeys((posixpath.normpath(value), relative) if inline else (relative,)))
         current = [candidate for candidate in candidates
                    if (project / candidate).resolve().is_relative_to(project)
@@ -304,7 +462,7 @@ def match_entries(index, sources, query, task):
     return sorted(matches, key=lambda row: (row[0], row[1] not in LEDGERS, row[1], row[2]["start"]))
 
 
-def render_match(project, path, entry, body, checkpoint_paths):
+def render_match(project, path, entry, body, checkpoint_paths, original_source=None):
     range_ = f'{path}:{entry["start"]}-{entry["end"]}'
     block = f'- {range_} — {entry["heading"]}\n'
     lines = body.splitlines()
@@ -313,7 +471,8 @@ def render_match(project, path, entry, body, checkpoint_paths):
     found = next((line.strip() for line in lines if DISPOSITION.search(line)), "")
     if found:
         block += f"  Source excerpt: {found}\n"
-    refs = local_references(project, path, body, checkpoint_paths=checkpoint_paths)
+    refs = local_references(project, path, body, checkpoint_paths=checkpoint_paths,
+                            original_source=original_source)
     if refs:
         block += "  References: " + "; ".join(refs[:6]) + "\n"
         if len(refs) > 6:
@@ -321,27 +480,44 @@ def render_match(project, path, entry, body, checkpoint_paths):
     return block, f"- {range_} — full passage and links in source.\n"
 
 
-def lookup(project, query, *, task=False, direct=False, prefix=""):
+def lookup(project, query, *, task=False, direct=False, prefix="", scope="all"):
     query = query.strip()
     if not query or len(query) > 240 or "\n" in query or "\r" in query:
         raise ValueError("lookup requires a nonempty single-line identifier or keyword of at most 240 characters")
-    sources, missing = corpus(project)
-    index, notes = checked_index(project, sources, missing, direct)
+    if scope not in {"all", "current", "historical"}:
+        raise ValueError("invalid research navigation scope")
+    registered = registered_archive_contents(project) if scope != "current" else {}
+    locations = STATE_ARCHIVES | {
+        path: (record["source"], record["checkpoint"], record["git_blob"])
+        for path, (record, _, _, _) in registered.items()
+    }
+    sources, missing = corpus(project, registered)
+    if scope != "all":
+        historic = scope == "historical"
+        sources = {path: text for path, text in sources.items() if (path in locations) == historic}
+        missing = [path for path in missing if (path in locations) == historic]
+    index, notes = checked_index(project, sources, missing, direct or scope != "all")
     matches = match_entries(index, sources, query, task)
     if not matches and not direct and not notes:
         notes.append("No stored index match. Checked the live source corpus directly.")
     matched_paths = {path for _, path, _, _ in matches}
-    archives = {path: historical_tree(project, location[1])
-                for path, location in STATE_ARCHIVES.items() if path in matched_paths}
+    checkpoints = {locations[path][1] for path in locations.keys() & matched_paths}
+    checkpoint_paths = {checkpoint: historical_tree(project, checkpoint) for checkpoint in checkpoints}
+    archives = {path: checkpoint_paths[locations[path][1]] for path in sorted(locations.keys() & matched_paths)}
     if missing:
         notes.append("Missing expected sources: " + ", ".join(missing))
     size = Counter("declaration" if rank == 0 else "mention or keyword" for rank, *_ in matches)
     heading = f"\n## Research navigation for {query}\n\n"
+    if scope != "all":
+        heading += f"Source scope: {scope}.\n"
     heading += ("Locators are repository-relative, including when this output is exported. "
                 "Excerpts require checking the complete cited passage and any later correction.\n")
     heading += "".join(f"- {note}\n" for note in notes)
+    for path, (_, _, status, verified) in registered.items():
+        if not verified:
+            heading += f"- Archived source availability for {path}: {status}.\n"
     for path in archives:
-        heading += archive_origin(path) + "\n"
+        heading += archive_origin(path, locations[path]) + "\n"
     if len(matches) > 1:
         heading += (f"{len(matches)} matches ({size['declaration']} identifier headings/files and "
                     f"{size['mention or keyword']} other references). Multiple records may be historical "
@@ -359,7 +535,8 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     shown = omitted_details = 0
     blocks = []
     for _, path, entry, body in matches:
-        block, locator = render_match(project, path, entry, body, archives.get(path))
+        block, locator = render_match(project, path, entry, body, archives.get(path),
+                                      locations[path][0] if path in locations else None)
         if len(block.encode("utf-8")) > budget:
             block = locator
             if len(block.encode("utf-8")) > budget:
@@ -376,7 +553,16 @@ def lookup(project, query, *, task=False, direct=False, prefix=""):
     return result + fallback
 
 
-def context(project, *, task=None, full=False):
+def context(project, *, task=None, full=False, archives=False):
+    if archives:
+        result = ["# Historical context archive locators\n\n"]
+        for path, location in STATE_ARCHIVES.items():
+            result.append(archive_origin(path, location) + "\n\n")
+        for path, (record, _, status, _) in registered_archive_contents(project).items():
+            location = record["source"], record["checkpoint"], record["git_blob"]
+            result.append(f"{archive_origin(path, location)} {status}.\n\n")
+        result.append('Use python -m lcl lookup "keyword" --scope historical for source passages.\n')
+        return "".join(result)
     current = read_text(project / "STATE.md")
     if full:
         sections = ["# Live and historical research context\n\n", current]
@@ -386,12 +572,16 @@ def context(project, *, task=None, full=False):
                 sections.append(read_text(project / path))
             except (OSError, UnicodeError):
                 sections.append(f"INCOMPLETE archived retrieval. Retrieve {path} or the pinned original above.\n")
+        for path, (record, body, status, _) in registered_archive_contents(project).items():
+            location = record["source"], record["checkpoint"], record["git_blob"]
+            sections.append(f"\n\n# Source: {path}\n\n{archive_origin(path, location)}\n\n{status}.\n\n")
+            sections.append(body if body is not None else "INCOMPLETE archived retrieval.\n")
         for path in LEDGERS:
             sections.append(f"\n\n# Source: {path}\n\n{read_text(project / path)}")
         return "".join(sections)
     current = ("# Current handoff\n\n" + current.rstrip() +
                "\n\nUse docs/CONTEXT_PROTOCOL.md for intake and primary-source retrieval. "
-               "Use context --full for both historical state archives and four ledgers.\n")
+               "Use context --archives for historical source locators and context --full for complete archives and ledgers.\n")
     if task is not None:
         return lookup(project, task, task=True, prefix=current)
     if len(current.encode("utf-8")) > ROUTINE_BYTES:

@@ -29,6 +29,33 @@ Run these standard-library helpers from a verified checkout with its Python. The
 
 **Measurement.** At the next substantive handoffs, use existing account/closeout fields to report source-text size, observed preparation/review/publication effort, number of Owner interventions and version-drift/duplicate-entry incidents where those observations exist. Record unmeasured values as unknown. Compare the next three completed bounded investigations at the ordinary S04 reassessment; do not schedule extra science, impose overhead quotas or rank mathematical value by counts. The transition's [measured baseline](../evidence/validation/LCL_WORKFLOW_TRANSITION/VALIDATION.md) measures text volume and executed controls only; it makes no time-saving claim.
 
+## Reusable native execution
+
+For a newly issued packet, start with existing qualified components and a small mathematical adapter. `tools/research_execution.py` provides an opt-in Windows path through the existing native Jobs. Historical instruments retain their committed runners. The issued adapter owns the algorithm, pruning, actual original, logical counters and its result meaning.
+
+- A `JobSpec` binds the literal role, absolute command, expected payloads and exact logical counter ceilings. `prepare_attempt` checks the whole planned physical namespace and creates an exclusive attempt under an exact identity. Keep the literal graph alongside the unchanged verifier's original-graph binding. Use the separately reviewed actual runtime and adapter bindings.
+- `run_attempt` uses the predeclared finite `SafetyWindow` and caller's expected admission binding. The worker waits for the native containment handshake before release. Use finite process, commitment, CPU, wall, I/O and evidence bounds with explicit stop and drain reserve and checked free storage. Inspect the final native receipt, exact stopped prefix, any unresolved jobs and conservative charges. A worker seal cannot clear a native overrun.
+- `seal_archive` takes a drained attempt and fresh ZIP and inventory paths with bounded staging. Retain failed and interrupted artifacts. An archive is identity and custody evidence. Keep mathematical and scientific release records at their authority sources.
+
+Reuse only the exercised portion of an existing qualification under [the register](QUALIFICATION_REGISTER.md). Compare exact runtime and dependency closure, including declared import roots. Review and test affected paths. Preserve a fresh task-specific original freeze, executed admission, independent reviews and retained audit. The common mechanics create no scientific authority.
+
+## Private Director review package
+
+```text
+python tools/lcl_workflow.py director-package --plan <repository-relative-plan.json> --archive <new-private-archive.zip>
+python tools/lcl_workflow.py verify-director-package --archive <private-archive.zip>
+```
+
+The plan pins exact commit and tag identities, tracked paths, actual material roles, custody and direct, reported or unavailable checks. Give explicit reasons for inapplicable evidence classes. Verify package bytes and Git tree-to-blob paths before Owner-mediated delivery. Use `--prior ID=PATH` for a pinned earlier archive with actual local access. Full raw archives can stay in custody with exact identity, retrieval locator and access scope. Preserve original names and material dependencies. [Transfer plan format](../evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/TRANSFER_PLAN.md)
+
+## Comparable-work measurement
+
+`python tools/lcl_workflow.py document-growth --baseline <checkpoint> --worktree` measures exact UTF-8 bytes and characters with advisory targets. Use `--ref <checkpoint>` for committed readback. Targets guide maintenance without changing evidence or closeout limits.
+
+`checkpoint-receipt --compare <checkpoint>` derives committed STATE action, local Git parents and changes, protected tag and worktree status. Use `accounting`, `manifest` and `handoff` on existing authoritative records. Regenerate and check `research-index` and `research-catalog` after their sources change. The E02 live-source gate stays separate.
+
+At ordinary reassessment compare the next three comparable authorized investigations with `overhead-compare --basis <comparison-conditions> --sample <packet> <account>`, repeating the sample option for completed records. Use actually observed source size, support phases and resource use. Unrecorded review labor, Owner interventions and drift remain unknown. Compare scope and changed components before attributing savings. Do not launch extra science to populate measurements.
+
 ## V5 evidence collector
 
 Use the [V5 integration guide](V5_INTEGRATION.md) for packet-to-config preparation, frozen named rosters, native Windows supervision and source-linked evidence retrieval. It supplements the existing LCL workflow. Qualification is scoped to the exercised paths. Every scientific release still requires the issued packet, exact original freeze, applicable admission and separate review. Preview, qualification and an installed dashboard carry no science authority.

@@ -2675,3 +2675,8 @@ The Director accepts D433 at exact reviewed symbolic and audited scope. D434 ret
 ## D434 exact acceptance and D435 selected closure work
 
 The Director accepts D434 at exact symbolic and audited retained scope. MT-03/NQLS remains primary on fixed D358 R₀. D435 executed only the 27 eligible grafts after ten symbolic dispositions and the disclosed order gate. I and unused R1–R3 closed. All Discovery remains PROVISIONAL. No successor. [Separate D434 acceptance](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/D434_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md) · [Closeout](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/CLOSEOUT.md)
+
+
+## D435 acceptance and workflow engineering
+
+D435 is Director-accepted at exact reviewed symbolic and audited retained-evidence scope. All numerical Discovery remains PROVISIONAL. I and R1–R3 stay closed. S04 retains MT-03/NQLS on fixed D358 R₀. The Director released only the Owner's five engineering work packages under zero scientific allocation. No D436 execution, historical traversal or scientific successor. [Separate D435 acceptance](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/D435_ACCEPTANCE.md) · [Engineering reconciliation](../evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/RECONCILIATION.md)

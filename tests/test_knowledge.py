@@ -82,6 +82,32 @@ class KnowledgeTests(unittest.TestCase):
         self.register(self.record(), successor)
         self.assertEqual(self.call("claim", "K-CORRECTED")[0], 2)
 
+    def test_quota_resource_source_and_compatible_interface_facets(self):
+        self.register(
+            self.record(topology="Caterpillar with two actual hosts", domain="positive quotas on all ranked hosts",
+                        resources="five residual weights", status="conditional", dependencies=["D357 colored matching"],
+                        compatibility=[dict(mode="verified",target="K-PORT",basis="exact terminal cut"),
+                                       dict(mode="analogy",target="K-ALTERNATE",basis="related parity")]),
+            self.record("K-OTHER", topology="Caterpillar with two actual hosts",
+                        domain="positive quotas on all ranked hosts", resources="five residual weights",
+                        status="conditional", dependencies=["D357 colored matching"],
+                        compatibility=[dict(mode="analogy",target="K-PORT",basis="similar terminal cut"),
+                                       dict(mode="verified",target="K-ALTERNATE",basis="related parity")]))
+        code, text = self.call("capabilities","--quota","positive quotas","--resources","residual weights",
+                               "--ports","existing hosts","--dependency","D357","--source-path","research/proof.md",
+                               "--status","conditional","--compatible-with","k-port","--compatibility-mode","verified",
+                               "--compatibility","terminal cut")
+        self.assertEqual(code,0)
+        self.assertIn("K-FIXTURE",text)
+        self.assertNotIn("K-OTHER",text)
+        self.assertIn("Requires: independent core with balanced palettes",text)
+        self.assertIn("Supplies: complete attached leaves",text)
+        self.assertIn("Interface [verified]: K-PORT",text)
+        self.assertNotIn("K-ALTERNATE",text)
+        text = self.call("capabilities","--compatible-with","K-PORT","--compatibility-mode","verified",
+                         "--compatibility","related parity")[1]
+        self.assertIn("0 matching records",text)
+
     def test_duplicate_claim_and_malformed_record(self):
         self.register(self.record(), self.record())
         self.assertIn("duplicate claim ID", self.call("capabilities")[1])
