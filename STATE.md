@@ -8,8 +8,8 @@
 - **Latest Director acceptance:** D435 at `4d94f4a8f8b9aca3019bb805c7fcf43e3bb4715f`. [Separate acceptance](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/D435_ACCEPTANCE.md)
 - **Acceptance readback:** `d6eab2900e55a25a50261f5e98c4552702396df1`. Reviewed symbolic and audited retained-evidence scope. All numerical Discovery remains PROVISIONAL. I and R1–R3 are closed. [D435 exact results](evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/RESULTS.json)
 - **Retained evidence:** R05 stays Director-accepted at its exact scope. A7-CPS ingestion stays accepted at its finite mathematical and engineering scope. [R05](evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md) · [A7-CPS](evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md)
-- **Authorized scope:** The Director released only the Owner's five work packages for workflow optimization. Scientific allocation is zero. No D436 execution, historical replay, scientific succession or push. The engineering candidate requires independent review and the Director's disposition. [Exact Owner packet](evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/OWNER_REQUEST.txt) · [Director release](evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/DIRECTOR_RELEASE.txt) · [Checkpoint reconciliation](evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/RECONCILIATION.md)
-- **Primary milestone closure objective:** S04 RETAIN MT-03/NQLS and its MT-04 compatibility dependency on original fixed D358 R₀. [Current research closure worksheet](evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md) · [Fixed residual](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
+- **Authorized scope:** D436 alone. Reviewed Development and one conditionally admitted comparison. The Director accepted the workflow candidate at its exact engineering scope. [Engineering acceptance](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/ENGINEERING_ACCEPTANCE.md) · [Issued packet](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/ISSUED_PACKET.txt)
+- **Primary milestone closure objective:** S04 RETAIN MT-03/NQLS and necessary MT-04 on fixed original D358 R₀. [Current decision worksheet](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/DECISION.md) · [Fixed residual](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
 - **Operative policy:** Director baseline r14, §§D.1–D.4 and all 27 protected IDs. C02 KEEP v49. External Project instructions remain Owner-controlled. [Baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Revision 14 release](evidence/validation/LCL_AUTOMATIC_V5_QUALIFICATION_REV14/RELEASE.json)
 
 ## Exact mathematical state
@@ -26,4 +26,4 @@ Verified public main `b06615f97ccc68e27c51bf8fe4c2d99d93f14776` is a private anc
 
 ## One next action
 
-**STOP for independent Director review of the workflow optimization candidate.** [Engineering handoff](handoffs/CODEX-20261208-workflow-optimization.md)
+Complete the sole D436 Discovery comparison under the executed admission and return for Director C01/S04. [Admission](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/ADMISSION.md)
