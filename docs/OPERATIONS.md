@@ -47,12 +47,7 @@ Reuse only the exercised portion of an existing qualification under [the registe
 
 ## Private Director review package
 
-```text
-python tools/lcl_workflow.py director-package --plan <repository-relative-plan.json> --archive <new-private-archive.zip>
-python tools/lcl_workflow.py verify-director-package --archive <private-archive.zip>
-```
-
-The plan pins exact commit and tag identities, tracked paths, actual material roles, custody and direct, reported or unavailable checks. Give explicit reasons for inapplicable evidence classes. Verify package bytes and Git tree-to-blob paths before Owner-mediated delivery. Use `--prior ID=PATH` for a pinned earlier archive with actual local access. Full raw archives can stay in custody with exact identity, retrieval locator and access scope. Preserve original names and material dependencies. [Transfer plan format](../evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/TRANSFER_PLAN.md)
+The earlier package workflow is retained as a historical procedure. Routine Director review now uses the verified GitHub `main` checkpoint and its repository handoff. Large raw datasets and sensitive artifacts stay in local custody. [Review and synchronization](REPOSITORY_CONTINUITY.md#after-every-completed-run-and-bounded-task) · [Historical transfer procedure](../evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/TRANSFER_PLAN.md)
 
 ## Comparable-work measurement
 
@@ -147,4 +142,4 @@ Run the smallest checks addressing the changed risk. Constructor changes need ex
 
 ## Handoff and Git synchronization
 
-Follow [repository continuity](REPOSITORY_CONTINUITY.md) for the standardized checkpoint, evidence custody and publication scope.
+Commit each completed investigation's eligible closeout to the local repository, check the outgoing history, fast-forward GitHub `main` and read back the live SHA before STOP. Use the reviewed commit and handoff links for Director review. Report an exact blocker if the publication check fails. These steps use ordinary Git alongside the established direct Python research paths. [Repository continuity](REPOSITORY_CONTINUITY.md)
