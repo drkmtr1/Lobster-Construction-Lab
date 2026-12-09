@@ -1,0 +1,7 @@
+# D432 independent admission-gate correction review
+
+**Disposition.** PASS for the corrected gate at SHA-256 `45f0bdf2bed8cd5126e83088eb72b77e619d2d56ce874a7658d3083780b2cc22`. The superseded private gate remains at `runs/d432-plateau-a932/RELEASE_GATE_PRE_READINESS_FINAL.json`, SHA-256 `ad6a7afeace43b71db0b26e53d7c14d88cf4f624cbec376bb832c151351e7070`.
+
+I independently invoked the existing read-only binding mode with the isolated qualified interpreter and fresh private output. It reproduces the corrected gate byte for byte. The set of 328 bound paths, including 94 runtime bindings, is identical across both gates. Its only changed SHA-256 is `READINESS.md`, from `9e26b8c0824ca8a4e7f047d66afef9006df71965167c8cba0feed82f0ee2b0da` to the independently reviewed final PASS `ddc33ea43ae121adc81d7522830d01a0c09000bf8916b660b45d9ebe38ed26d3`. All science code, checker, governing documents, purpose, guards, attempt I and scientific limits remain byte-bound. The exact private freeze SHA-256 remains `5966c2e72a423181aa36b3c0dc5c6793c5e577f760dab568a31b5b25c77737d0`.
+
+The initial output path `runs/d432-plateau-a932/I` is absent. The current attempt still requires committed gate readback and all ordinary release predicates. The independent check invoked no release path, issued no worker command and consumed no scientific allocation. [Final readiness](READINESS.md) · [Recovery record](RECOVERY.md)
