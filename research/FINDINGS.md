@@ -11093,3 +11093,59 @@ Full retained coefficient prefixes determine legal placements. Exact signed row 
   "supersedes": []
 }
 ```
+
+
+## D431 named simultaneous scaffold activation
+
+Deleting only actual off-spine core leaves’ terminal names gives an independently graceful caterpillar scaffold with every reserved physical mark retained. Simultaneous reclassification preserves the original face inventories. In the expanded mixed-step order the common zero-promotion face has a precise suffix projection. Each fixed occupation has exact colored position/span matching and a physical permanent coefficient. The common-gap restriction, compensating stock and scoped renewable modules give specific structural interfaces. Independently reviewed new mathematics awaits Director acceptance. All Discovery remains PROVISIONAL. [Primary proof](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D431-NQLS-SIMULTANEOUS-SCAFFOLD",
+  "investigations": [
+    "D431"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Named scaffold reduction and simultaneous colored branch activation",
+  "aliases": [
+    "simultaneous branch activation",
+    "scaffold compensation",
+    "colored position span matching",
+    "zero-promotion face",
+    "guarded chamber unions"
+  ],
+  "mechanism": "Independently supply an actual path scaffold, simultaneously retain its selected branch marks and consume each new color by exact signed stock and physical position/span matching.",
+  "input": "An actual marked caterpillar scaffold, independent affine parent, all reserved actual names, and a physical mixed-step quota order or separately guarded sheet.",
+  "topology": "Actual witnessing spine containing all nonleaf core vertices. Off-spine core leaves are retained as literal named scaffold pendants at their original donor.",
+  "domain": "Exact supplied-affine-face activation, scoped common-gap restrictions, and independently available branched modules under stated quota and port hypotheses.",
+  "ports": "Reserved actual core-leaf names and their physical spine hosts, plus compatible facing or structural extreme ports for renewal.",
+  "resources": "Both affine block orders, full vector prefixes, literal host counts, colored position/span matching, exact mixed-step projection and own-span coefficients.",
+  "output": "Original-named compatible affine certificates, exact scoped obstructions and independent structural modules at their hypotheses.",
+  "exclusion": "Universal compatible scaffold and layer selection and complete complementary coverage remain open. New Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D430-NQLS-AFFINE-FACE-RENEWAL"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/MATH_REVIEW.md",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/AUDIT.md",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/DECISION.md",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/FROZEN.json",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/RESULTS.json",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/MATCHED_BATCH.json",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/ANCHOR_COVERAGE.json",
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```

@@ -2368,3 +2368,8 @@ Old signed row balance still requires each new token to occupy its actual span p
 ## D430 exact fixed-face restrictions
 
 A scalar equality at one parameter point and zero old signed row sum can miss incompatible retained coefficients. A shifted sheet may omit the actual tie face. A constant leaf cannot be isolated from a sibling block that vanishes at an allowed parameter vector. Local prefix feasibility alone leaves later directions unsettled. At provisional retained scope, complete one- and two-token exclusions at selected parent faces coexist with valid mixed-token extensions and different-face ordinary alternatives. These restrictions preserve D362 and all prior scopes. [Primary scope](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PROOFS.md) · [Provisional contrasts](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS.md)
+
+
+## D431 exact restrictions of separate and uncolored activation
+
+A fixed scaffold may supply jointly activated actual siblings despite failing independent unit growth at one reserved host. One common vertex gap cannot activate multiple same-side hosts. For compatible opposite hosts in the restricted common-gap architecture, at least one host needs even stock in every color. Ordinary position/span matching can have no exact physical color allocation, and parity zero can hide an even positive coefficient. A host budget can also destroy integral clean circulation. These are exact scoped restrictions. Finite negative prefixes and tested layouts retain provisional evidence and give no ordinary exclusion. [Exact proofs](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md) · [Retained synthesis](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS.md)

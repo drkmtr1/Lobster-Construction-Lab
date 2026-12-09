@@ -1,0 +1,522 @@
+{
+  "canonical": [
+    "P5:A:O:Near:A:1",
+    "P5:A:O:Near:A:4",
+    "P5:A:O:Near:A:5",
+    "P5:A:O:Near:A:7",
+    "P5:A:O:Near:A:10",
+    "P5:A:O:Near:A:11",
+    "P5:A:O:Near:A:18",
+    "P5:A:O:Near:A:19",
+    "P5:A:O:Near:A:20",
+    "P5:A:O:Near:A:21",
+    "P5:A:O:Near:A:22",
+    "P5:A:O:Near:A:23"
+  ],
+  "config": "P5:A:O",
+  "fixed_zero": [
+    "s1",
+    "s2",
+    "s3"
+  ],
+  "old_variable": {
+    "s0": [
+      1,
+      2
+    ],
+    "s4": [
+      1,
+      2
+    ]
+  },
+  "positive_promoted": {
+    "w1": 1,
+    "w2": 1
+  },
+  "promoted_edges": [
+    [
+      "s2",
+      "w1"
+    ],
+    [
+      "s2",
+      "w2"
+    ]
+  ],
+  "promoted_variable": {
+    "w1": [
+      0,
+      1
+    ],
+    "w2": [
+      0,
+      1
+    ]
+  },
+  "scope": "PROVISIONAL retained positive chambers and exact integer order union.",
+  "selected": [
+    {
+      "cell": "P5:A:O:Near:A:1",
+      "larger_at_near_port": "w1",
+      "order": [
+        "s0",
+        "s4",
+        "w2",
+        "w1"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2257,
+          "sha256": "b5530fd22965b11a7cbe87d99629c49c6df1bb7d74f4c6bfb04e85f027c91c81"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A1/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:4",
+      "larger_at_near_port": "w1",
+      "order": [
+        "s0",
+        "w2",
+        "s4",
+        "w1"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2366,
+          "sha256": "49410671d6e0848fefaf3ced86fc9f50199b097d340fbdc99c5deb41ddc38402"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A4/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:5",
+      "larger_at_near_port": "w1",
+      "order": [
+        "s0",
+        "w2",
+        "w1",
+        "s4"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "b5ef6d3c1182f36e099bf9b6e7565f3edd9f447faeb24f021e2dd86e52e75bcd"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A5/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:7",
+      "larger_at_near_port": "w1",
+      "order": [
+        "s4",
+        "s0",
+        "w2",
+        "w1"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2257,
+          "sha256": "5cd0f383ec7b65d40a035d0378357a156b1077d06d36440ff92cb7cbc1a11cc0"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A7/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:10",
+      "larger_at_near_port": "w1",
+      "order": [
+        "s4",
+        "w2",
+        "s0",
+        "w1"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2366,
+          "sha256": "6b066cb26732f60957fef49a534c577988e6d1d35ab72edf9b4de4e8fd7ffdbd"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A10/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:11",
+      "larger_at_near_port": "w1",
+      "order": [
+        "s4",
+        "w2",
+        "w1",
+        "s0"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "4ffa7b20d7443593ac921f1ea4e485f60d2fdbd46f02ef2ef8983bd57de43a2b"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A11/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:18",
+      "larger_at_near_port": "w1",
+      "order": [
+        "w2",
+        "s0",
+        "s4",
+        "w1"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "faece5d318641fccf99bf9e69419089024c124aba70635f8c75a198f97b130db"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A18/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:19",
+      "larger_at_near_port": "w1",
+      "order": [
+        "w2",
+        "s0",
+        "w1",
+        "s4"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2584,
+          "sha256": "bb84bd1aa82b15ed24e1c1596714fc33a9fb40c3018a71fa93b7747d20e39981"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A19/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:20",
+      "larger_at_near_port": "w1",
+      "order": [
+        "w2",
+        "s4",
+        "s0",
+        "w1"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "5136ea19692eafa851ddbfe4b57d29b7fbc3337d22f9074c5faac01b5ddbbd62"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A20/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:21",
+      "larger_at_near_port": "w1",
+      "order": [
+        "w2",
+        "s4",
+        "w1",
+        "s0"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2584,
+          "sha256": "6fa6f1bfa90c817575801ad657e78ea5b71ef9e5879358fc6ba97db8c5656f74"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A21/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:22",
+      "larger_at_near_port": "w1",
+      "order": [
+        "w2",
+        "w1",
+        "s0",
+        "s4"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2693,
+          "sha256": "54698833a15a04882fbde44bec0c5b34d1549be4ae2f07e5250ae499e1ea72ab"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A22/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Near:A:23",
+      "larger_at_near_port": "w1",
+      "order": [
+        "w2",
+        "w1",
+        "s4",
+        "s0"
+      ],
+      "source": {
+        "alias_of": null,
+        "certificate": {
+          "bytes": 2693,
+          "sha256": "39b9305ad04d6aeb378390993b9292be63f3acdc52402b252a62b9b04a578776"
+        },
+        "path": "runs/d431-scaffold-a931/I/P5%3AA%3AO%3ANear%3AA%3A23/RESULT.json",
+        "pointer": "/witness/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:0",
+      "larger_at_near_port": "w2",
+      "order": [
+        "s0",
+        "s4",
+        "w1",
+        "w2"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:1",
+        "certificate": {
+          "bytes": 2257,
+          "sha256": "b91eba5102ebc536beed5a9b6c6fb8be0dd2e5fa2c97a2747179177aed5c4123"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:0/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:2",
+      "larger_at_near_port": "w2",
+      "order": [
+        "s0",
+        "w1",
+        "s4",
+        "w2"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:4",
+        "certificate": {
+          "bytes": 2366,
+          "sha256": "89693e3b6cc113eb443d98a07afb8eabe21693fb98a9ed37e6f28c70ccda0a92"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:2/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:3",
+      "larger_at_near_port": "w2",
+      "order": [
+        "s0",
+        "w1",
+        "w2",
+        "s4"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:5",
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "446394c50e54f297f15a9e2720689e227e3afaa4f4ceaf83eb32531b3035a030"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:3/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:6",
+      "larger_at_near_port": "w2",
+      "order": [
+        "s4",
+        "s0",
+        "w1",
+        "w2"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:7",
+        "certificate": {
+          "bytes": 2257,
+          "sha256": "8a11ab142221b569c202749df9e1b74def860414af3b3f8a4928072a622e899e"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:6/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:8",
+      "larger_at_near_port": "w2",
+      "order": [
+        "s4",
+        "w1",
+        "s0",
+        "w2"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:10",
+        "certificate": {
+          "bytes": 2366,
+          "sha256": "86fa01b3dbea21591cef664b14fab57cc2e6b0ef574e814655fd519dce464f58"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:8/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:9",
+      "larger_at_near_port": "w2",
+      "order": [
+        "s4",
+        "w1",
+        "w2",
+        "s0"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:11",
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "09400d5ad6ce3e981061366c73aa6a077e86b3c31d0cde9e702004ca74b06f2f"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:9/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:12",
+      "larger_at_near_port": "w2",
+      "order": [
+        "w1",
+        "s0",
+        "s4",
+        "w2"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:18",
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "ef2dc8180fd6be050b3eb335fdb7c5d2ed2b442109043ed2326a265b56172ddc"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:12/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:13",
+      "larger_at_near_port": "w2",
+      "order": [
+        "w1",
+        "s0",
+        "w2",
+        "s4"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:19",
+        "certificate": {
+          "bytes": 2584,
+          "sha256": "abec1078440805a05cec5d9649516cff9a4bdf44d0835845418ffd0fc476c0f8"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:13/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:14",
+      "larger_at_near_port": "w2",
+      "order": [
+        "w1",
+        "s4",
+        "s0",
+        "w2"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:20",
+        "certificate": {
+          "bytes": 2475,
+          "sha256": "0b7aa9757b3fe4dd1f3e35e488d2cc4903de6b3ef64bd2a8fe765c3e8fbb8c60"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:14/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:15",
+      "larger_at_near_port": "w2",
+      "order": [
+        "w1",
+        "s4",
+        "w2",
+        "s0"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:21",
+        "certificate": {
+          "bytes": 2584,
+          "sha256": "82842336e27f8ea558a8e603191da1c69eb330efc8e8c40f4843c2f564ab4450"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:15/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:16",
+      "larger_at_near_port": "w2",
+      "order": [
+        "w1",
+        "w2",
+        "s0",
+        "s4"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:22",
+        "certificate": {
+          "bytes": 2693,
+          "sha256": "d61f862da4b5c72726d4e2044055c1898a095357890789577cf92c738083ff46"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:16/certificate"
+      }
+    },
+    {
+      "cell": "P5:A:O:Far:A:17",
+      "larger_at_near_port": "w2",
+      "order": [
+        "w1",
+        "w2",
+        "s4",
+        "s0"
+      ],
+      "source": {
+        "alias_of": "P5:A:O:Near:A:23",
+        "certificate": {
+          "bytes": 2693,
+          "sha256": "345b9b982955c8fe890ad535a2d0225f0a5a2a16cce479b159c1c605de70a445"
+        },
+        "path": "runs/d431-scaffold-a931/ALIAS_WITNESSES.json",
+        "pointer": "/P5:A:O:Far:A:17/certificate"
+      }
+    }
+  ],
+  "spine": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ]
+}

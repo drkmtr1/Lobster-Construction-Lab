@@ -1,0 +1,29 @@
+# D431 independent retained-only audit
+
+**PASS at the retained scope.** I authored the symbolic proofs and independently reviewed the freeze. I did not author the scientific selector, worker, native controller, projection or archive. The verifier used sealed affirmative and adverse artifacts and reconstructed the literal named palettes and coefficient identities. It did no selector replay or new scientific traversal. All outcomes remain **PROVISIONAL**.
+
+## Bytes, original binding and traversal scope
+
+I matched all 1,168 ZIP members to the exact byte lengths, SHA-256 digests and unchanged loose bytes, and verified the ZIP directory and CRCs. The ZIP is 1,004,633 bytes, SHA-256 `048aefb0dba8b79017351ea85f37609adc7cab2684b4305c38883fdd5ac860a3`. The 156,396-byte native final receipt has SHA-256 `c4480583edba3777f2920cac7f86e9d2f96eb76ac2d8d93b1bb5bcd4025eeb9c`. Each of 194 frozen representatives has an authenticated input, role path, exact result and terminal digest. All were entered and sealed. The native Job drained with zero active processes and no run-level stop. All 28 registered aliases inherit their exact representatives by the previously checked transport. [Custody](CUSTODY_I.json) · [Independent freeze review](FREEZE_REVIEW.md)
+
+| Exact issued scope | Positive | Exhausted | INCOMPLETE |
+|---|---:|---:|---:|
+| Fresh A chambers | 40 | 103 | 17 |
+| Fresh B batch controls | 11 | 23 | 0 |
+| Transported alias scopes | 19 | 7 | 2 |
+
+All 17 direct INCOMPLETE cells record a primitive transition limit. I reconciled the depth accounting, 1,245 retained cursor receipts, 86,057 opened prefixes and 85,857 completed prefix traversals with the cell totals. A cell's `EXHAUSTED` scope is the fixed entered menu indexed by its actual face and physical payroll. I authenticated the cap and exhaustion receipts and checked all retained evidence at its available scope. This audit did not regenerate missing prefixes or independently re-enumerate an exhausted menu. [Compact outcomes](RESULTS.json)
+
+## Actual coefficient, colored order and named evidence
+
+I independently reconstructed all 51 fresh positives from their exact fixed face and retained colors. I checked the 1,201 complete affine rows and their 5,947 coefficient coordinates, and 153 named materializations on the zero, unit and mixed parameter points. For the 19 positive aliases I independently applied exact name and incidence transport and checked 429 rows, 2,113 coefficient coordinates and 57 named materializations. This included every physical host, both whole palettes and the named scope of each actual target. The witness index digests match the verified certificate bytes. [Witness locators](WITNESS_INDEX.json)
+
+I reconstructed 491 retained prefix programs whose literal ancestor was available. Their 3,057 named token placements gave 42,983 independently checked signed-row coordinates. Each program's full vector starts, old row cancellation, actual order insertion, geometric span, forced spectral interval, label position band and exact colored quotas matched. Another 122 sampled programs did not have their full literal ancestor chain retained, so their scope remains under the authenticated accounting. All 1,186 adverse records have bound receipt scope. I recomputed the literal rejection condition for 295 no-equal-prefix, 204 duplicate-span and 137 spectral-gap-order examples. For no-opposite-signature receipts I checked the available packed integer shape and bound scope without regenerating the missing search complement. Of the adverse records, 178 had no literal predecessor snapshot. [Results](RESULTS.json) · [Exact coloring proof](PROOFS.md#3-exact-colored-matching-for-an-occupied-layer)
+
+## Matched first layers and resource reconciliation
+
+I resolved both direct and alias references for all 38 registered B batch controls. Thirteen batch positives have a positive matched mixed first layer, 11 complete batch failures have a positive mixed first layer, and 14 have both failures at completed first-layer scope. In the 11 strict comparisons the mixed first color supplies the same promoted sites plus the old endpoint width stock on the exact same parent. Nine matching A chambers finish positively and two remain INCOMPLETE. These are matched first-layer effects. They leave the universal and larger-domain supply obligations open. [Matched physical comparisons](MATCHED_BATCH.json)
+
+The authenticated final accounting is 21,324,018,408 charged primitives and 32,945,122 states including one billion primitives and ten million states of controller reservation. Actual native accounting reports 616.015625 combined CPU seconds, 37.8228924 active scientific wall seconds, peak 32 workers, 604,491,776 bytes combined commitment, 411,681,720 native read bytes, 3,766,576 native write bytes and 3,764,636 retained bytes at the pre-final-seal measurement. These are executor-native measurements checked against the archived receipts and issued ceilings. No worker was unentered or received full unsealed debit. [Issued limits](ISSUED_PACKET.txt) · [Admission record](ADMISSION.md)
+
+The independent source is `runs/d431-scaffold-a931/support-independent/audit_d431.py`, SHA-256 `9aa671a5a3d3fb189df10630108f56b75ada786a55da2f83db54e594cc07593d`. It reuses independent D430 verifier SHA-256 `07e096b11ce7341bc25890154360e40de6dc25ce956ba784b7c8172079f481d0` and independent D428 verifier SHA-256 `6610dc529cc2f70fe26abeb9d2d7f0b62452b63b88c7187feccd7638e6c5f480f`. The local machine receipt `runs/d431-scaffold-a931/support-independent/RETAINED_AUDIT.json` has SHA-256 `c4cdcf856a29775f890ed8b15102b11ade870f5cf381485b911c914a0fc1d893`. An initial support verifier revision assumed a `parameters` field in the alias envelope. I preserved its bytes separately and corrected the verifier to check the actual `slot_names` receipt and reconstruct its three frozen parameter points independently. Scientific receipts and archive bytes were untouched.
