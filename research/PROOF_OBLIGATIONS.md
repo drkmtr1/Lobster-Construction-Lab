@@ -2371,3 +2371,8 @@ Select affine scaffold geometries and joint colored directions that cover the ad
 ## D432 selectable and renewable affine chambers
 
 Supply independent eligible layouts and physical transport ports across arbitrary core edits, compatible new-host directions and a complete complementary quota cover, or prove an exact ordinary bypass on fixed D358 R₀. The paired-cut and extreme-port recurrences and the interior exchange discharge their hypotheses only. [Closure worksheet](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/DECISION.md) · [Reviewed synthesis](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md)
+
+
+## D433 independently compatible shells throughout the exact residual
+
+Select a sufficient family of independently available outer geometries with compatible actual donors and inner extremes at every required insertion order, or prove an exact ordinary bypass. Sufficient reserve and modular arguments leave arbitrary sparse stock, general interior donor selection and complementary quota renewal open. Keep fixed D358 R₀, A7/A7-J and A4 OPEN, D336/D384 alternatives and MT-15 separate. [Closure worksheet](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/DECISION.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)

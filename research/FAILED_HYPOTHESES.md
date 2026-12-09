@@ -2378,3 +2378,8 @@ A fixed scaffold may supply jointly activated actual siblings despite failing in
 ## D432 exact restrictions of plateau surgery
 
 Deleting the maximum owner on an actual spine edge with two nonleaf endpoints excludes F's one- and two-singleton subdivisions at every lawful point with that owner. The matched base-one pure direction may fail while its mixed direction succeeds. These are exact restrictions of the supplied representations. [Exact proofs](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/PROOFS.md) · [Provisional comparison](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS.md)
+
+
+## D433 exact clean-port and strict-shell restrictions
+
+A root facing-alpha port at multiple actual positive branch centers would require every center's rank to be maximal. Three or more unit arms exclude unpinned alpha even with real direct leaves. The bare unit compensated architecture also has the proved upper insertion limit at its central donor. Exact moment and residue chains alone do not enforce physical ownership. These restrictions do not give ordinary nongracefulness. [Primary restrictions](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)

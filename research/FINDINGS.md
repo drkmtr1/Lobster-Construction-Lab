@@ -11154,7 +11154,7 @@ Deleting only actual off-spine core leaves’ terminal names gives an independen
 
 ## D432 affine plateau transport and named renewal
 
-Exact constant surgery and slope-plateau tiling preserve actual affine inventories on a supplied parent. A matched two-cut suffix renews empty sections. Interior constant reordering can exchange two adjacent payments and supply a new branch. Base-one activation separates pure and mixed growth on an exact face. Reviewed mathematics awaits Director acceptance. Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/PROOFS.md) · [Synthesis review](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md)
+Exact constant surgery and slope-plateau tiling preserve actual affine inventories on a supplied parent. A matched two-cut suffix renews empty sections. Interior constant reordering can exchange two adjacent payments and supply a new branch. Base-one activation separates pure and mixed growth on an exact face. The Director accepts D432 at exact reviewed symbolic and audited scope. [Separate acceptance](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/D432_ACCEPTANCE.md) Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/PROOFS.md) · [Synthesis review](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11164,7 +11164,7 @@ Exact constant surgery and slope-plateau tiling preserve actual affine inventori
     "D432"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact affine plateau transport and structural renewal",
   "aliases": [
     "constant structural surgery",
@@ -11193,13 +11193,68 @@ Exact constant surgery and slope-plateau tiling preserve actual affine inventori
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/MATH_REVIEW.md",
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md",
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/AUDIT.md",
-    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CLOSEOUT.md"
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CLOSEOUT.md",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/D432_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/DECISION.md",
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/RESULTS.json",
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CONTRASTS.json",
     "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/WITNESS_INDEX.json"
+  ]
+}
+```
+
+
+## D433 compensated shell supply and actual structural grafting
+
+Clean after-both crossing factors an actual tree into facing-alpha outer and extreme inner palettes. Strict compensation allows defective raw outer spectra under exact cut ownership, moment, residue chain and full vector conditions. Heterogeneous reflected stock, a modular compact reserve and offset same-bank composition give independent guarded supply. Reviewed new mathematics awaits Director acceptance. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D433-NQLS-COMPENSATED-SHELL-SUPPLY",
+  "investigations": [
+    "D433"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independent compensated interval shells and structural grafts",
+  "aliases": [
+    "clean-port factorization",
+    "compensated shell",
+    "residue defect chains",
+    "modular bouquet",
+    "corrected bank order"
+  ],
+  "mechanism": "Insert an independent inner maximum port at the actual donor cut and require complete corrected outer differences.",
+  "input": "A literal independently selected outer rank bijection, actual donor and independently supplied extreme inner attachment.",
+  "topology": "Actual tree edges and named cut sides, with guarded bouquet and arbitrary-length caterpillar spine suppliers.",
+  "domain": "Exact clean factorization and compensated row identities, independent heterogeneous and modular reserve terms and guarded spine composition.",
+  "ports": "Facing-alpha clean host or actual compensated donor, and literal maximum inner port.",
+  "resources": "Complete named label and difference palettes, full corrected row arithmetic and actual reserves or modular constraints.",
+  "output": "Original faithful graft and exact scoped supplier or architecture restriction.",
+  "exclusion": "Universal compatible shell supply and residual closure remain open. Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D432-NQLS-AFFINE-PLATEAU-TRANSPORT"
+  ],
+  "compatibility": [],
+  "supersedes": [],
+  "primary": [
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/PROOFS.md",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/MATH_REVIEW.md",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/AUDIT.md",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/DECISION.md",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/RESULTS.json",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/CONTRASTS.json",
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/WITNESS_INDEX.json"
   ]
 }
 ```

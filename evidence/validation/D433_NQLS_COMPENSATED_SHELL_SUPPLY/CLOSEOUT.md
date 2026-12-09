@@ -1,0 +1,9 @@
+# D433 terminal closeout
+
+S04 **RETAIN MT-03/NQLS**. The Director separately accepts D432 at its exact symbolic and audited scope. D433 completed independently reviewed Development, the sole admitted comparison and a retained-only audit and synthesis challenge. The exact compensated graft theorem, sharp bare-unit insertion cutoff, independently selectable heterogeneous reserve and modular domains, and guarded shifted-bank and fixed-size renewal establish scoped supplier interfaces. They leave universal compatible shell and donor selection or an exact ordinary bypass open on fixed D358 R₀. [D432 acceptance](D432_ACCEPTANCE.md) · [Primary proofs](PROOFS.md) · [Reviewed synthesis](SYNTHESIS_REVIEW.md) · [Closure worksheet](DECISION.md)
+
+The 30 sealed native cells supply 31 strict positive rooted size representatives among the 82 unsettled C requests. Ten of those 31 have no facing-alpha port at the same donor, with the exact origin of each exclusion retained. Three other rooted size positives came from independent formulas. All 160 named predicates and their exact transports remain recorded. The independent audit authenticated 153 named certificates, all 183 retained members and all 30 worker seals. No INCOMPLETE or scientific invalidation occurred. All Discovery remains PROVISIONAL. [Results](RESULTS.json) · [Contrasts](CONTRASTS.json) · [Independent audit](AUDIT.md)
+
+I and unused R1–R3 are closed. Preserve the accepted ordinary union, fixed D358 residual, A7/A7-J and A4 OPEN, D336/D384, separate MT-15, D398 deferred, D400 STOP and C02 KEEP v49. Records are local and the transfer is private Owner-mediated. [Science account](ACCOUNT.md) · [Support](SUPPORT_ACCOUNT.md) · [Private custody](CUSTODY_I.json) · [Manifest](MANIFEST.json)
+
+**STOP for independent Director C01/S04 on the completed D433 packet.**

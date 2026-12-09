@@ -2661,3 +2661,8 @@ The Director accepts D430 at exact reviewed symbolic and audited retained scope.
 ## D431 separate acceptance and D432 closeout
 
 The Director accepts D431 at exact reviewed symbolic and audited scope. D432 retains MT-03/NQLS and completes the admitted local comparison and independent reviews. All Discovery remains PROVISIONAL. I and unused R1–R3 close. Preserve fixed original D358 R₀, A7/A7-J and A4 OPEN, D336, separate MT-15, D398 deferred, D400 STOP and C02 KEEP v49. [Acceptance](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/D431_ACCEPTANCE.md) · [Decision](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/DECISION.md) · [Terminal closeout](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CLOSEOUT.md)
+
+
+## D432 separate acceptance and D433 terminal closeout
+
+The Director accepts D432 at exact symbolic and audited scopes. D433 retains MT-03/NQLS, completes reviewed Development and the sole admitted comparison of unsettled named scopes, and preserves every symbolic carry and provisional disposition. All allocations are closed. Preserve fixed D358 R₀, exact accepted union, A7/A7-J and A4 OPEN, D336/D384, separate MT-15, D398 deferral, D400 STOP and C02 KEEP v49. [D432 acceptance](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/D432_ACCEPTANCE.md) · [Closure worksheet](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/DECISION.md) · [Closeout](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/CLOSEOUT.md)
