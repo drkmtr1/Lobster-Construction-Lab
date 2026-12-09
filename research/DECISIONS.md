@@ -2714,3 +2714,7 @@ The Director accepts D438 at the original symbolic scope. Its roster and allocat
 ## D439 bounded hierarchical owner comparison and terminal scope
 
 Symbolic work supplied guarded hierarchical degree groups and proved both a polynomial additive lift interface and a separable owner map with inherently exponential height. The one authorized provisional comparison distinguished coarse geometry, owner compatibility and attained capacity. Retain MT-03/NQLS with MT-04 on fixed original R₀. I closed after its comparison and unused R1–R3 closed. Carry the universal independent small-integer selector to Director C01/S04. [Worksheet](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md) · [Closeout](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/CLOSEOUT.md)
+
+## D439 separate Director acceptance
+
+D439 is accepted at exact symbolic scope. Its comparison remains PROVISIONAL and all science accounts are closed. D440 alone is issued following live readback of this acceptance. [Acceptance](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/D439_ACCEPTANCE.md)

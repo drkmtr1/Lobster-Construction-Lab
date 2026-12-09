@@ -11525,14 +11525,14 @@ Prospective reservation of each free head's actual half chain gives an independe
 
 ## D439 low-ratio hierarchical supply and fixed-kernel separation
 
-Reviewed symbolic candidates pending Director disposition. The literal dyadic path and ordered heterogeneous branching groups have exact hierarchical inventory, attaining O(S log S) height with logarithmic ratio and exact original scale at the different parameter A=1. The ascent forest proves capacity and sharp dyadic endpoint ratio infimum. Exact kernel separation, last-variable avoidance and termwise additive expansion give scoped lifting conditions. Compatible fixed kernels can force exponential height. Root-union and even off-spine stock independently extend the guarded topology classes. Universal operands and strict ordinary coverage expansion remain open.
+Director-accepted at exact reviewed symbolic scope. The literal dyadic path and ordered heterogeneous branching groups have exact hierarchical inventory, attaining O(S log S) height with logarithmic ratio and exact original scale at the different parameter A=1. The ascent forest proves capacity and sharp dyadic endpoint ratio infimum. Exact kernel separation, last-variable avoidance and termwise additive expansion give scoped lifting conditions. Compatible fixed kernels can force exponential height. Root-union and even off-spine stock independently extend the guarded topology classes. Universal operands and strict ordinary coverage expansion remain open.
 
 One audited PROVISIONAL comparison recorded 145 first lifts, 117 completed local menus without coarse assignment and 18 event limits. On B the literal reallocation of two same-level owners removes a forced equality and yields an additive compact parity-base seed at the same levels. The 15 full certificates cover three named originals in the roster. [Proofs](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md) · [Review](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/MATH_REVIEW.md) · [Synthesis](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/SYNTHESIS.md)
 
 ```lcl-capability
 {
   "schema":1, "id":"K-D439-HIERARCHICAL-SUPPLY", "investigations":["D439"],
-  "kind":"standalone-supplier", "status":"pending",
+  "kind":"standalone-supplier", "status":"accepted",
   "title":"Low-ratio hierarchical seed supply",
   "aliases":["degree blocks","ascent forest","logarithmic ratio"],
   "mechanism":"Consecutive cross-level payments, guarded union and literal even enrichment",
@@ -11545,7 +11545,7 @@ One audited PROVISIONAL comparison recorded 145 first lifts, 117 completed local
   "exclusion":"No universal compatible levels or ordinary residual expansion",
   "dependencies":[], "compatibility":[], "supersedes":[],
   "primary":["evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md"],
-  "disposition":["evidence/validation/D439_HIERARCHICAL_OWNERSHIP/CLOSEOUT.md"],
+  "disposition":["evidence/validation/D439_HIERARCHICAL_OWNERSHIP/D439_ACCEPTANCE.md"],
   "navigation":["evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md"]
 }
 ```

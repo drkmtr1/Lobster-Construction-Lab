@@ -5,12 +5,12 @@
 ## Checkpoints and authority
 
 - **Latest completed:** D439. [Closeout](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/CLOSEOUT.md)
-- **Latest Director acceptance:** D438 at `7d9c68c8e0cd9ae7c226a28b30f2a5e2127c1f26`, exact reviewed symbolic scope. [Separate acceptance](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/D438_ACCEPTANCE.md)
+- **Latest Director acceptance:** D439 at `fdeb1c87e9cf908556320f1d1814f2f9379103c7`, exact reviewed symbolic scope. [Separate acceptance](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/D439_ACCEPTANCE.md)
 - **Prior accepted evidence:** D436 retains its exact reviewed scope, provisional numerical Discovery and closed allocations. [D436 acceptance](evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D436_ACCEPTANCE.md) · [Continuity disposition](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/R1_CONTINUITY_REVIEW.md)
 - **Retained evidence:** R05 stays Director-accepted at its exact scope. A7-CPS ingestion stays accepted at its finite mathematical and engineering scope. [R05](evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md) · [A7-CPS](evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md)
-- **Current disposition:** D439 reviewed symbolic candidates and one audited PROVISIONAL comparison await Director C01/S04. Initial I completed its single comparison and unused R1–R3 are closed. [Proofs](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md) · [Retained audit](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/RETAINED_AUDIT.md)
+- **Current disposition:** D439 is accepted at its exact symbolic scope. Its comparison remains PROVISIONAL and all allocations are closed. D440 is the sole issued task after live readback of this acceptance. [Proofs](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md)
 - **Primary milestone closure objective:** S04 RETAIN MT-03/NQLS with MT-04 coupling on fixed original D358 R₀. [Decision worksheet](evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md) · [Fixed residual](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
-- **Publication:** D439 began after verified GitHub readback of separate D438 acceptance at `a19e462baa782cbd95421c50ea43729d08cd54dd`. Raw per-attempt receipts remain in local custody. [Continuity](docs/REPOSITORY_CONTINUITY.md)
+- **Publication:** D440 intake verified GitHub and local main at `fdeb1c87e9cf908556320f1d1814f2f9379103c7`. Raw D439 per-attempt receipts remain in local custody. [Continuity](docs/REPOSITORY_CONTINUITY.md)
 - **Operative policy:** Baseline r14 preserves all 27 protected IDs and §§D.1–D.4. The Owner selected mathematics-first research and routine direct Python, with v51 supplied as role guidance. External application remains with the Owner. [Baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Workflow](docs/RESEARCH_EXECUTION.md#mathematics-first-h01-cycle) · [Owner direction](research/DECISIONS.md#owner-mathematics-first-execution-after-d437)
 
 ## Exact mathematical state
@@ -33,4 +33,4 @@ Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d` peels to `3
 
 ## One next action
 
-**STOP for Director C01/S04 review of D439.** [Handoff](handoffs/CODEX-20261209-D439.md)
+**Verify the separately published D439 acceptance, then begin the issued D440 symbolic Development.**
