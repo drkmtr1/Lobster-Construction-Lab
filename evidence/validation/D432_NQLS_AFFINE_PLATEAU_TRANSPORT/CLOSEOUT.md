@@ -1,0 +1,9 @@
+# D432 terminal closeout
+
+S04 **RETAIN MT-03/NQLS**. D431 is separately Director-accepted at its exact symbolic and audited scope. D432 completed reviewed Development and the sole admitted bounded comparison. Constant surgery, repeatable two-cut section renewal, scoped interior payment exchange and exact guarded host growth give conditional construction interfaces. Universal compatible selection and complementary coverage or an exact ordinary bypass remain open on fixed D358 R₀. [Acceptance](D431_ACCEPTANCE.md) · [Primary proofs](PROOFS.md) · [Reviewed synthesis](SYNTHESIS_REVIEW.md) · [Closure worksheet](DECISION.md)
+
+The run sealed 518 records. F returned 31 positives and P seven. Four strict literal P cases reduce to two physical contrasts. Thirty of 34 returned attachment parents supplied a pure direction and a corresponding derived mixed direction. The other four complete both restricted growth menus without a positive. All 24 old anchor orders at s0 have guarded endpoint extension with independent new quota, conditional on the exact provisional source bank and sibling transport. Four s4 orders have the base-one layout, with no new direction on their tested parents. The independent audit verified all 98 positive and derived certificates and 294 named materializations. All Discovery remains PROVISIONAL. [Results](RESULTS.json) · [Contrasts](CONTRASTS.json) · [Audit](AUDIT.md)
+
+I and unused R1–R3 are closed. The original accepted union and residual, A7/A7-J and A4 OPEN, D336 alternative, MT-15 separate, D398 deferred, D400 STOP and C02 KEEP v49 are preserved. Evidence stays private local for Owner-mediated review. [Account](ACCOUNT.md) · [Support](SUPPORT_ACCOUNT.md) · [Private custody](CUSTODY_I.json) · [Manifest](MANIFEST.json)
+
+**STOP for independent Director C01/S04 on the completed D432 packet.**

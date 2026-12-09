@@ -11097,7 +11097,7 @@ Full retained coefficient prefixes determine legal placements. Exact signed row 
 
 ## D431 named simultaneous scaffold activation
 
-Deleting only actual off-spine core leaves’ terminal names gives an independently graceful caterpillar scaffold with every reserved physical mark retained. Simultaneous reclassification preserves the original face inventories. In the expanded mixed-step order the common zero-promotion face has a precise suffix projection. Each fixed occupation has exact colored position/span matching and a physical permanent coefficient. The common-gap restriction, compensating stock and scoped renewable modules give specific structural interfaces. Independently reviewed new mathematics awaits Director acceptance. All Discovery remains PROVISIONAL. [Primary proof](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS_REVIEW.md)
+Deleting only actual off-spine core leaves’ terminal names gives an independently graceful caterpillar scaffold with every reserved physical mark retained. Simultaneous reclassification preserves the original face inventories. In the expanded mixed-step order the common zero-promotion face has a precise suffix projection. Each fixed occupation has exact colored position/span matching and a physical permanent coefficient. The common-gap restriction, compensating stock and scoped renewable modules give specific structural interfaces. The Director accepts D431 at its exact reviewed symbolic and audited retained scope. [Separate acceptance](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/D431_ACCEPTANCE.md) All Discovery remains PROVISIONAL. [Primary proof](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11107,7 +11107,7 @@ Deleting only actual off-spine core leaves’ terminal names gives an independen
     "D431"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Named scaffold reduction and simultaneous colored branch activation",
   "aliases": [
     "simultaneous branch activation",
@@ -11136,7 +11136,8 @@ Deleting only actual off-spine core leaves’ terminal names gives an independen
     "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/MATH_REVIEW.md",
     "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS_REVIEW.md",
     "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/AUDIT.md",
-    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/CLOSEOUT.md"
+    "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/CLOSEOUT.md",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/D431_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/DECISION.md",
@@ -11147,5 +11148,58 @@ Deleting only actual off-spine core leaves’ terminal names gives an independen
     "evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/WITNESS_INDEX.json"
   ],
   "supersedes": []
+}
+```
+
+
+## D432 affine plateau transport and named renewal
+
+Exact constant surgery and slope-plateau tiling preserve actual affine inventories on a supplied parent. A matched two-cut suffix renews empty sections. Interior constant reordering can exchange two adjacent payments and supply a new branch. Base-one activation separates pure and mixed growth on an exact face. Reviewed mathematics awaits Director acceptance. Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/PROOFS.md) · [Synthesis review](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D432-NQLS-AFFINE-PLATEAU-TRANSPORT",
+  "investigations": [
+    "D432"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Exact affine plateau transport and structural renewal",
+  "aliases": [
+    "constant structural surgery",
+    "affine slope plateau",
+    "two-cut subdivision",
+    "adjacent payment exchange"
+  ],
+  "mechanism": "Keep variable slope prefixes, assign actual new edges to eligible spectral plateaus and exactly tile constant intervals.",
+  "input": "A supplied named affine layout and a literal structural edit with retained variable owners.",
+  "topology": "Marked caterpillar cores with empty subdivisions, branch attachments or endpoint extensions.",
+  "domain": "Fixed-layout transport, paired-cut and extreme-port recurrence, and guarded physical activation.",
+  "ports": "Actual paired cuts, persistent physical extreme or adjacent ranks with a common payment owner.",
+  "resources": "Both affine palettes, exact coefficient vectors, physical ownership and quota guards.",
+  "output": "Original-named structural transport, renewable scoped suppliers and exact architecture restrictions.",
+  "exclusion": "Universal independent selection, complete complementary cover and fixed residual closure remain open. Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D431-NQLS-SIMULTANEOUS-SCAFFOLD"
+  ],
+  "compatibility": [],
+  "supersedes": [],
+  "primary": [
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/PROOFS.md",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/MATH_REVIEW.md",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/AUDIT.md",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/DECISION.md",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/RESULTS.json",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CONTRASTS.json",
+    "evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/WITNESS_INDEX.json"
+  ]
 }
 ```

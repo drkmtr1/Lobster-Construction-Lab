@@ -2366,3 +2366,8 @@ Choose actual compatible affine parents, renewable promotion sites and sufficien
 ## D431 independent compatible scaffold selection and structural closure
 
 Select affine scaffold geometries and joint colored directions that cover the admissible heterogeneous quota orders throughout arbitrary actual caterpillar cores, or prove an exact independent ordinary bypass. Structural scaffold existence, compatible fixed-occupation ordering, and each scoped simultaneous module discharge different parts of this goal. Supply renewable physical cuts or an adaptive replacement when branch multiplicities or sites change, with complete covering guards and actual named reconstruction. D309/D335 magnitudes, fixed D358 R₀, A7/A7-J and A4 OPEN and MT-15 separate retain their scopes. [Single closure worksheet](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/DECISION.md) · [Proofs and limits](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS_REVIEW.md)
+
+
+## D432 selectable and renewable affine chambers
+
+Supply independent eligible layouts and physical transport ports across arbitrary core edits, compatible new-host directions and a complete complementary quota cover, or prove an exact ordinary bypass on fixed D358 R₀. The paired-cut and extreme-port recurrences and the interior exchange discharge their hypotheses only. [Closure worksheet](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/DECISION.md) · [Reviewed synthesis](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS_REVIEW.md)

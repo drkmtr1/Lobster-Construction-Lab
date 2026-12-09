@@ -2373,3 +2373,8 @@ A scalar equality at one parameter point and zero old signed row sum can miss in
 ## D431 exact restrictions of separate and uncolored activation
 
 A fixed scaffold may supply jointly activated actual siblings despite failing independent unit growth at one reserved host. One common vertex gap cannot activate multiple same-side hosts. For compatible opposite hosts in the restricted common-gap architecture, at least one host needs even stock in every color. Ordinary position/span matching can have no exact physical color allocation, and parity zero can hide an even positive coefficient. A host budget can also destroy integral clean circulation. These are exact scoped restrictions. Finite negative prefixes and tested layouts retain provisional evidence and give no ordinary exclusion. [Exact proofs](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/PROOFS.md) · [Retained synthesis](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/SYNTHESIS.md)
+
+
+## D432 exact restrictions of plateau surgery
+
+Deleting the maximum owner on an actual spine edge with two nonleaf endpoints excludes F's one- and two-singleton subdivisions at every lawful point with that owner. The matched base-one pure direction may fail while its mixed direction succeeds. These are exact restrictions of the supplied representations. [Exact proofs](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/PROOFS.md) · [Provisional comparison](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/SYNTHESIS.md)

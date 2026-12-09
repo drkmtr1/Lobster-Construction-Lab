@@ -2656,3 +2656,8 @@ The Director accepts D429 at exact independently reviewed symbolic and audited s
 ## D430 exact separate acceptance and D431 simultaneous scaffold closeout
 
 The Director accepts D430 at exact reviewed symbolic and audited retained scope. D431 retains MT-03/NQLS and completes the approved comparison and separate independent reviews at local terminal STOP. Exact named aliases retain their representative receipts without new worker entry. All new Discovery remains PROVISIONAL. No complete milestone or strict ordinary-domain enlargement follows. I and unused R1–R3 closed. Preserve fixed original D358 R₀, A7/A7-J and A4 OPEN, separate MT-15, D398 deferral, D400 STOP and C02 KEEP v49. [D430 acceptance](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/D430_ACCEPTANCE.md) · [Single D431 worksheet](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/DECISION.md) · [D431 closeout](../evidence/validation/D431_NQLS_SIMULTANEOUS_BRANCH_ACTIVATION/CLOSEOUT.md)
+
+
+## D431 separate acceptance and D432 closeout
+
+The Director accepts D431 at exact reviewed symbolic and audited scope. D432 retains MT-03/NQLS and completes the admitted local comparison and independent reviews. All Discovery remains PROVISIONAL. I and unused R1–R3 close. Preserve fixed original D358 R₀, A7/A7-J and A4 OPEN, D336, separate MT-15, D398 deferred, D400 STOP and C02 KEEP v49. [Acceptance](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/D431_ACCEPTANCE.md) · [Decision](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/DECISION.md) · [Terminal closeout](../evidence/validation/D432_NQLS_AFFINE_PLATEAU_TRANSPORT/CLOSEOUT.md)
