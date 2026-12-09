@@ -26,3 +26,10 @@ H01 first develops and independently challenges the exact interfaces. If joint g
 
 S07 bridge is an independently available renewable chamber-supplier class across arbitrary actual core branch attachment and spine extension. Gap is independent compatible chamber unions and structural closure throughout fixed original R₀ or an exact ordinary bypass. Exit after reviewed resolution or the one conditional comparison and reviewed synthesis, preserving every incomplete and unseen scope.
 
+
+## Actual effects and terminal exit
+
+The exact unit-point theorem, independent two-host compensated block, conditional signed-stock circulation and structural renewal rules discharge scoped compatibility interfaces. Full ordinary source selection across arbitrary cores remains open. The retained comparison sealed all 87 roles, checked 314 maps and yielded 17 strict P/N occurrences across nine exact operand–seed identities. The full and shifted three-arm banks supplied no maps, leaving numerical discrimination there unentered. The single interior G case strengthens the exact contiguous-gap mechanism. The independent archive and synthesis readback passed. There is no established strict accepted ordinary-domain expansion. All Discovery is PROVISIONAL, I closed and R1–R3 closed unused. MT-03/NQLS remains primary. A7-J, A4 and independent ordinary supply remain alternatives. [Synthesis review](SYNTHESIS_REVIEW.md) · [Audit](AUDIT.md) · [Closeout](CLOSEOUT.md)
+
+**STOP for independent Director C01/S04.**
+

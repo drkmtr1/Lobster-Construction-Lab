@@ -10930,3 +10930,55 @@ Physical contraction gives an exact smaller quotient and conditional spectral sp
   "supersedes": []
 }
 ```
+
+
+## D428 NQLS colored quota layers and scoped structural renewal
+
+The exact unit-point normal form unifies arbitrary allowed affine leaf slots with actual nonnegative colored directions. The joint selector, physical pullback and exact parent/child checks distinguish mathematical supply and conditional realization. The branch deficit rule certifies structural renewal in a precise unbounded chamber class. D428 remains pending Director review. [Primary proofs](../evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D428-NQLS-COLORED-KERNEL",
+  "investigations": [
+    "D428"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Named nested quota-layer unit-point kernel and structural renewal",
+  "aliases": [
+    "nested quota layer synthesis",
+    "NQLS",
+    "colored kernel",
+    "complementary anchored sheets",
+    "composite branch deficit"
+  ],
+  "mechanism": "Refine fixed affine leaf blocks to unit tokens, certify disjoint actual quota directions, and compose exact structural orders at supplied interfaces.",
+  "input": "An actual marked caterpillar skeleton, physical parity/support/payroll and independently supplied graceful auxiliary unit geometry.",
+  "topology": "Actual marked structural names, including demoted hosts and literal leaf ownership. Scoped path and composite branch-section renewal.",
+  "domain": "Exact fixed-order normalized affine leaf-block architecture, with anchored sheet and reflected deficit conditions where applicable.",
+  "ports": "Actual physical pendant token owners and actual new structural host/boundary incidence.",
+  "resources": "Both palette orders, complete signed kernel columns, disjoint color subsets and multivariate insertion widths.",
+  "output": "Exact named symbolic chamber or sheet certificates, and supplied parent/child structural interface witnesses.",
+  "exclusion": "Arbitrary-core independent compatible coverage remains open. A7/J and direct ordinary bypass remain alternatives. Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D362-LATENT-LAYERED-QUOTA-SELECTION"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/PROOFS.md",
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/SYMBOLIC_SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/MATH_REVIEW.md",
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/DECISION.md",
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/RESULTS.json",
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```
