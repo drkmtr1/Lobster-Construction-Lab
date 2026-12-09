@@ -2363,3 +2363,8 @@ A strict colored gain requires a nonclean token in the full auxiliary unit spect
 ## D429 exact restrictions on old-row and pure-pair reasoning
 
 Old signed row balance still requires each new token to occupy its actual span position in nondecreasing formal-start order. Pure-pair assembly is strictly weaker on the proved shared-gap mixed-pair geometry. Exact global gluing needs consistent acyclic orders, so individually valid two-layer selections need not extend together. The restricted matched finite outcomes stay PROVISIONAL. D362's exact old persistent-minimum-base G3 obstruction retains its own hypotheses. [Exact coefficient and precedence criteria](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/PROOFS.md) · [Mixed-pair proof](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS.md) · [Retained restrictions](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS.md)
+
+
+## D430 exact fixed-face restrictions
+
+A scalar equality at one parameter point and zero old signed row sum can miss incompatible retained coefficients. A shifted sheet may omit the actual tie face. A constant leaf cannot be isolated from a sibling block that vanishes at an allowed parameter vector. Local prefix feasibility alone leaves later directions unsettled. At provisional retained scope, complete one- and two-token exclusions at selected parent faces coexist with valid mixed-token extensions and different-face ordinary alternatives. These restrictions preserve D362 and all prior scopes. [Primary scope](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PROOFS.md) · [Provisional contrasts](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS.md)

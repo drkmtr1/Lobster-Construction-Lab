@@ -11037,3 +11037,58 @@ A nonnegative affine unit-token layout projects to an independently graceful nam
   "supersedes": []
 }
 ```
+
+
+## D430 exact affine face renewal and named host promotion
+
+Full retained coefficient prefixes determine legal placements. Exact signed row balance and the new-span permutation reconstruct the entire affine extension on its fixed face. Literal singleton isolation preserves every actual edge and enables structural promotion. A persistent facing alpha leaf supplies scoped legal spine renewal. Clean compensated chains admit exact row-endpoint transport subject to preserved vector eligibility and span order. The finite comparison separates independent, coordinated and complementary growth. Reviewed new mathematics awaits Director acceptance and all Discovery remains PROVISIONAL. [Primary proofs](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PROOFS.md) · [Synthesis review](../evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D430-NQLS-AFFINE-FACE-RENEWAL",
+  "investigations": [
+    "D430"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Exact affine face extension and named structural host promotion",
+  "aliases": [
+    "affine face renewal",
+    "structural host promotion",
+    "coefficient-vector prefixes",
+    "mixed-step chambers",
+    "facing-leaf renewal"
+  ],
+  "mechanism": "Select vector-eligible actual dormant slots, balance every retained row and extract the exact new-span order. Isolate and promote one literal constant leaf at a legal host.",
+  "input": "An independently supplied affine parent with exact retained orders, actual named quota sheets and a legal marked promotion or adjacent excess exchange.",
+  "topology": "Actual marked caterpillar skeleton and named singleton or guarded sibling isolation. Persistent facing alpha ports allow legal spine renewals.",
+  "domain": "Fixed-face extension with integral actual multiplicities, mixed-step and anchored common-face domains, and scoped independent facing-leaf iteration.",
+  "ports": "Actual constant pendant promoted at its original edge, and actual persistent facing or extreme structural attachment.",
+  "resources": "Full coefficient vectors, label gaps, spectral gaps, signed physical row sums, exact new span permutation and both palettes.",
+  "output": "Exact named affine layer certificates and scoped structural renewal or qualified fixed-face failure.",
+  "exclusion": "Arbitrary independent parent and compatible renewal selection, covering quota unions and universal structural closure remain open. All new Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D429-NQLS-BASE-FIRST-LAYERS"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PROOFS.md",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/MATH_REVIEW.md",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/AUDIT.md",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/DECISION.md",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/FROZEN.json",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/RESULTS.json",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/PRIOR_CARRY_INDEX.json",
+    "evidence/validation/D430_NQLS_AFFINE_FACE_RENEWAL/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```
