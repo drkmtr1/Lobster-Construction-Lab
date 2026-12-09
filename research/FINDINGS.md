@@ -11369,7 +11369,7 @@ Exact auxiliary ownership release preserves actual final incidence. Signed tripl
 
 ## D436 movable-gap candidates
 
-Exact reviewed movable-gap reconstruction, fixed-shell crossing selection, independent star ports, guarded endpoint renewal and a strict early-gap supplier at pinned geometry await Director disposition. All 18 retained finite positives stay PROVISIONAL. [Primary proofs](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md) · [Synthesis](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS.md) · [Independent review](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS_REVIEW.md)
+Exact reviewed movable-gap reconstruction, fixed-shell crossing selection, independent star ports, guarded endpoint renewal and a strict early-gap supplier at pinned geometry are Director-accepted at exact reviewed symbolic and retained-audit scopes. All 18 retained finite positives stay PROVISIONAL. [Separate acceptance](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D436_ACCEPTANCE.md) [Primary proofs](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md) · [Synthesis](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS.md) · [Independent review](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11379,7 +11379,7 @@ Exact reviewed movable-gap reconstruction, fixed-shell crossing selection, indep
     "D436"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Named movable-gap reconstruction and star port return",
   "aliases": [
     "corrected spectrum cut selector",
@@ -11405,7 +11405,51 @@ Exact reviewed movable-gap reconstruction, fixed-shell crossing selection, indep
     "evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/DECISION.md"
   ],
   "disposition": [
-    "research/FINDINGS.md::## D436 movable-gap candidates"
+    "evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D436_ACCEPTANCE.md"
+  ]
+}
+```
+
+## D437 symbolic interval-permutation supplier
+
+At the earlier-gap pins, actual terminal and payment intervals are forced to separate. The upper interval has exact cycle and quota criteria. Independent lower modules give heterogeneous unscaled sufficient domains and, on fixed-final-quota rays satisfying the moment and upper test, a constructive common magnification with the independently supplied larger inner. Candidate Development pending Director review. [Proof](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md) · [Independent challenge](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D437-EARLY-INTERVAL-SUPPLY",
+  "investigations": [
+    "D437"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Forced displacement intervals and guarded early-gap permutation supply",
+  "aliases": [
+    "upper interval cycles",
+    "balanced displacement blocks",
+    "common magnification"
+  ],
+  "mechanism": "Named separated palettes, one-sided cycles, interval permutations and signed moment transport",
+  "input": "Independently supplied inner rank-zero port and earlier-gap two-section quota geometry",
+  "topology": "Two actual spine hosts with k first centers, one final center and no direct leaves",
+  "domain": "Exact pinned consumption, unscaled boundary domains and conditional common-magnification supply",
+  "ports": "Actual second spine host and actual rank-zero inner port",
+  "resources": "Two forced literal terminal/payment intervals and exact physical color quotas",
+  "output": "Complete original reconstruction with both numerical inventories",
+  "exclusion": "No universal unscaled selection, arbitrary branched spine closure or residual membership",
+  "dependencies": [
+    "K-D436-MOVABLE-GAP"
+  ],
+  "compatibility": [],
+  "supersedes": [],
+  "primary": [
+    "evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D437 symbolic interval-permutation supplier"
+  ],
+  "navigation": [
+    "evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/DECISION.md"
   ]
 }
 ```

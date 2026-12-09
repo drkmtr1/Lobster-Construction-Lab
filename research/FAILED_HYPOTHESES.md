@@ -2396,3 +2396,7 @@ Fixed-stock isolated imbalanced adjacent pairs require the stated suffix-depende
 ## D436 restrictions in a fixed outer geometry
 
 An independently graceful outer requires every actual edge to cross the cut and its weight-one owner forces a unique possible gap. For a general defective outer, exact residue totals and the descending count recurrence do not by themselves give a cut, as shown by the named five-edge adverse tree. The frozen H2:N2 restricted nonfinding holds only within the audited provisional menu. [Proofs](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md) · [Evidence](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/AUDIT.md)
+
+## D437 moment and frozen facing limits
+
+At the fixed earlier-gap pins, the scalar quota moment can hold with no actual upper split. The old facing cut fails for every terminal-owner assignment at those same pins. Neither excludes other geometries or ordinary gracefulness. [Exact counterexample and scope](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md#exact-unscaled-boundaries-and-obstructions)

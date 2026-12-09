@@ -3,7 +3,7 @@
     "AGENTS.md": [
       {
         "end": 4,
-        "heading": "Lobster Construction Lab — execution-agent entry point — revision 13 engineering candidate",
+        "heading": "Lobster Construction Lab — execution-agent entry point — revision 13 with Owner execution direction",
         "identifiers": [],
         "mentions": [
           "R14"
@@ -59,13 +59,11 @@
         "mentions": [
           "C02",
           "D358",
-          "D435",
           "D436",
+          "D437",
           "R05",
           "R1",
-          "R14",
-          "R2",
-          "R3"
+          "R14"
         ],
         "start": 5
       },
@@ -82,7 +80,7 @@
           "D400",
           "D435",
           "D436",
-          "R1"
+          "D437"
         ],
         "start": 15
       },
@@ -107,8 +105,7 @@
         "heading": "One next action",
         "identifiers": [],
         "mentions": [
-          "C01",
-          "D436"
+          "D437"
         ],
         "start": 29
       }
@@ -444,52 +441,62 @@
     ],
     "docs/OPERATIONS.md": [
       {
-        "end": 6,
+        "end": 4,
         "heading": "Experiments, verification, and recovery",
         "identifiers": [],
         "mentions": [],
         "start": 1
       },
       {
-        "end": 31,
+        "end": 12,
+        "heading": "Direct Python research",
+        "identifiers": [],
+        "mentions": [
+          "D437",
+          "R14"
+        ],
+        "start": 5
+      },
+      {
+        "end": 37,
         "heading": "Administrative workflow",
         "identifiers": [],
         "mentions": [
           "H01",
           "P04"
         ],
-        "start": 7
+        "start": 13
       },
       {
-        "end": 41,
+        "end": 47,
         "heading": "Reusable native execution",
         "identifiers": [],
         "mentions": [],
-        "start": 32
+        "start": 38
       },
       {
-        "end": 50,
+        "end": 56,
         "heading": "Private Director review package",
         "identifiers": [],
         "mentions": [],
-        "start": 42
+        "start": 48
       },
       {
-        "end": 58,
+        "end": 64,
         "heading": "Comparable-work measurement",
         "identifiers": [],
         "mentions": [],
-        "start": 51
+        "start": 57
       },
       {
-        "end": 62,
+        "end": 68,
         "heading": "V5 evidence collector",
         "identifiers": [],
         "mentions": [],
-        "start": 59
+        "start": 65
       },
       {
-        "end": 92,
+        "end": 98,
         "heading": "Commands",
         "identifiers": [],
         "mentions": [
@@ -498,44 +505,44 @@
           "P4",
           "R226"
         ],
-        "start": 63
+        "start": 69
       },
       {
-        "end": 111,
+        "end": 117,
         "heading": "Declared limits",
         "identifiers": [],
         "mentions": [],
-        "start": 93
+        "start": 99
       },
       {
-        "end": 119,
+        "end": 125,
         "heading": "Reproducible records",
         "identifiers": [],
         "mentions": [],
-        "start": 112
+        "start": 118
       },
       {
-        "end": 135,
+        "end": 141,
         "heading": "Cancellation and resume",
         "identifiers": [],
         "mentions": [
           "B2-EXACT-DIRECTORY"
         ],
-        "start": 120
+        "start": 126
       },
       {
-        "end": 141,
+        "end": 147,
         "heading": "Acceptance and review",
         "identifiers": [],
         "mentions": [],
-        "start": 136
+        "start": 142
       },
       {
-        "end": 144,
+        "end": 150,
         "heading": "Handoff and Git synchronization",
         "identifiers": [],
         "mentions": [],
-        "start": 142
+        "start": 148
       }
     ],
     "docs/QUALIFICATION_REGISTER.md": [
@@ -18748,6 +18755,20 @@
           "R1",
           "R2",
           "R3"
+        ],
+        "start": 1
+      }
+    ],
+    "handoffs/CODEX-20261208-D437.md": [
+      {
+        "end": 7,
+        "heading": "D437 private Director handoff",
+        "identifiers": [
+          "D437"
+        ],
+        "mentions": [
+          "D358",
+          "D436"
         ],
         "start": 1
       }
@@ -39163,7 +39184,7 @@
         "start": 2680
       },
       {
-        "end": 2686,
+        "end": 2687,
         "heading": "D436 local disposition and STOP",
         "identifiers": [
           "D436"
@@ -39174,6 +39195,18 @@
           "R3"
         ],
         "start": 2684
+      },
+      {
+        "end": 2690,
+        "heading": "D437 direct Python and symbolic closeout",
+        "identifiers": [
+          "D437"
+        ],
+        "mentions": [
+          "D358",
+          "D436"
+        ],
+        "start": 2688
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -43442,7 +43475,7 @@
         "start": 2392
       },
       {
-        "end": 2398,
+        "end": 2399,
         "heading": "D436 restrictions in a fixed outer geometry",
         "identifiers": [
           "D436"
@@ -43452,6 +43485,15 @@
           "N2"
         ],
         "start": 2396
+      },
+      {
+        "end": 2402,
+        "heading": "D437 moment and frozen facing limits",
+        "identifiers": [
+          "D437"
+        ],
+        "mentions": [],
+        "start": 2400
       }
     ],
     "research/FINDINGS.md": [
@@ -50011,13 +50053,26 @@
         "start": 11317
       },
       {
-        "end": 11411,
+        "end": 11412,
         "heading": "D436 movable-gap candidates",
         "identifiers": [
           "D436"
         ],
-        "mentions": [],
+        "mentions": [
+          "D437"
+        ],
         "start": 11370
+      },
+      {
+        "end": 11455,
+        "heading": "D437 symbolic interval-permutation supplier",
+        "identifiers": [
+          "D437"
+        ],
+        "mentions": [
+          "D436"
+        ],
+        "start": 11413
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -51875,6 +51930,7 @@
           "D434",
           "D435",
           "D436",
+          "D437",
           "R05"
         ],
         "start": 3
@@ -64980,7 +65036,7 @@
         "start": 2385
       },
       {
-        "end": 2391,
+        "end": 2392,
         "heading": "D436 general compatible structural selection remains open",
         "identifiers": [
           "D436"
@@ -64989,6 +65045,15 @@
           "D358"
         ],
         "start": 2389
+      },
+      {
+        "end": 2395,
+        "heading": "D437 unscaled compatible supply",
+        "identifiers": [
+          "D437"
+        ],
+        "mentions": [],
+        "start": 2393
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -68385,13 +68450,13 @@
   "sources": {
     "AGENTS.md": {
       "entries": 5,
-      "sha256_lf": "c3489f045fdb8fc342d78b0edef92dcbb8f352f38dedc06137997a39abbeb3c0",
-      "utf8_lf_bytes": 5687
+      "sha256_lf": "a9c8c65081af2b82eded36a2f5b3641c95ff65f8619b1108ef686c3f79c4a110",
+      "utf8_lf_bytes": 5584
     },
     "STATE.md": {
       "entries": 6,
-      "sha256_lf": "d2ee3e6d444b2ed3fb5623180c2994ab1eef66097a8180f4a7567f39d4f7b002",
-      "utf8_lf_bytes": 4746
+      "sha256_lf": "4b95fb42ebc10d7e3722b39b5d395ab0fdc93de70c85a2ed97959cb283524158",
+      "utf8_lf_bytes": 4599
     },
     "docs/CONSTRUCTION_IMPLEMENTATION.md": {
       "entries": 13,
@@ -68409,9 +68474,9 @@
       "utf8_lf_bytes": 19324
     },
     "docs/OPERATIONS.md": {
-      "entries": 12,
-      "sha256_lf": "a3e145e53c1d5dcf9daca4dcedc9bf4de726b40641beff051ac90f7f4a21b459",
-      "utf8_lf_bytes": 20634
+      "entries": 13,
+      "sha256_lf": "17cf100b2d872dee7bfa85a88fb897030ec8322c4116da013b2c56e65b7089d4",
+      "utf8_lf_bytes": 21687
     },
     "docs/QUALIFICATION_REGISTER.md": {
       "entries": 3,
@@ -70793,6 +70858,11 @@
       "sha256_lf": "11e2f691221db957973d1fff12b634b5bdb1dff7a1167eedbcddb7ab7e9eb4d3",
       "utf8_lf_bytes": 1296
     },
+    "handoffs/CODEX-20261208-D437.md": {
+      "entries": 1,
+      "sha256_lf": "e966992b7b224cb1b2d44664b61b12faf4371144fbc46a4b58c057c259c2bcd5",
+      "utf8_lf_bytes": 1142
+    },
     "handoffs/CODEX-20261208-d423-shell-quotient-selection.md": {
       "entries": 1,
       "sha256_lf": "72d85cc696166fbf937f68e1e24aa1fbeb2787301de8603c04dd53976475919a",
@@ -71609,9 +71679,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 700,
-      "sha256_lf": "69d752251387c412eb3be65d36af1fd964a2c107a4ea633c6a79600f8f1bc4e9",
-      "utf8_lf_bytes": 521943
+      "entries": 701,
+      "sha256_lf": "da8e4df0dea96588cd522dedc118f108f9ba1a4aba814863d3e55d2ac0f2346a",
+      "utf8_lf_bytes": 522511
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -71619,14 +71689,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 386,
-      "sha256_lf": "96c6005f9e06bc947ceaee51a96e89c5fc3f0d37c9d33828597ae597800c71b5",
-      "utf8_lf_bytes": 308466
+      "entries": 387,
+      "sha256_lf": "21760e73ba323d2a7d386322cf1557ce673f91403c52a2fcaf2f190dc6b0b22a",
+      "utf8_lf_bytes": 308887
     },
     "research/FINDINGS.md": {
-      "entries": 508,
-      "sha256_lf": "2b75968481b427c6f4020101d07a216795667560e376bcd93fe52e7786620847",
-      "utf8_lf_bytes": 961493
+      "entries": 509,
+      "sha256_lf": "5ecad8856a204aeb7d5656440b57c42a4e6974dde64a0d578da95b53c63f6e40",
+      "utf8_lf_bytes": 963829
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -71705,8 +71775,8 @@
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
       "entries": 13,
-      "sha256_lf": "ad95e30c88f6e0de7d184ab4293c7fb65acd79557d1ad69932f052721cbf51e9",
-      "utf8_lf_bytes": 66905
+      "sha256_lf": "be02f43fdaeb8d7c6cb4f48154004b836cf5902030f712c96ae1835fa51a544e",
+      "utf8_lf_bytes": 66893
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -72244,9 +72314,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 377,
-      "sha256_lf": "c5b320c118d4d341937a0879ee7f6d3e672700db0aa71d37b581fc4f1c174295",
-      "utf8_lf_bytes": 340595
+      "entries": 378,
+      "sha256_lf": "489b3a01151d081d156bd56449e4414a968c4cb69c8e01236868287e0fa51952",
+      "utf8_lf_bytes": 341038
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,

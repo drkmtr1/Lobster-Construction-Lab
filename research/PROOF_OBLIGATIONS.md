@@ -2389,3 +2389,7 @@ Independently select physical source stocks, shell placements and available inne
 ## D436 general compatible structural selection remains open
 
 To close MT-03/NQLS with MT-04, independently supply actual structural cuts, compatible shell geometry and literal inner ports across arbitrary branched spine words and quotas, with exact original reconstruction and closure wherever iterating. Guarded endpoint return and the exact changed-gap families do not supply arbitrary branch return. An exact independent ordinary bypass retains its separate route. The accepted union and original fixed D358 residual remain unchanged. [D436 decision](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/DECISION.md) · [Reviewed remaining scope](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS_REVIEW.md)
+
+## D437 unscaled compatible supply
+
+General lower allocation before magnification and independently compatible pins, bridge, port and inner order across arbitrary actual structures remain open. D437's fixed-quota-ray result also requires independent inner supply at the magnified order. A complete ordinary bypass remains an alternative on its exact domain. [Worksheet](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/DECISION.md)

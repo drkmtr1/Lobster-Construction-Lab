@@ -2,6 +2,12 @@
 
 For installed V5 engines, exact inputs and qualified scope, see the [V5 capability reference](V5_CAPABILITIES.md).
 
+## Direct Python research
+
+The [Owner's D437 execution direction](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/ISSUED_PACKET.txt) selects the existing direct Python research programs, exact mathematical modules and unchanged original-target checker. Use the direct commands and task-specific controls below when authorized by the packet. Bind actual sources, originals, runtime, finite resources, evidence and applicable qualification under baseline r14 and the existing D.1–D.4 procedures. D437 itself is symbolic Development with zero scientific allocation.
+
+V5 Powerhouse, V5-native supervision, generalized execution, automated workflow measurement and generalized private-package tooling are outside the selected procedure. Their documentation and files below remain available as historical and technical references. V5-specific qualification and utilization duties remain operative for future explicitly Owner-authorized use. Preserve all historical contracts, evidence and dispositions. The Owner alone applies Project settings.
+
 **Policy scope.** This document describes existing CLI capabilities, limits and resume behavior. A method-specific environment may be qualified under the [Director baseline](LCL_DIRECTOR_POLICY_BASELINE.md) and [execution protocol](RESEARCH_EXECUTION.md), subject to its actual authority. Apply the registered mode, target identities, stage gates, shared aggregate limits and recovery controls. A mode or campaign does not enlarge a CLI limit or authorize a retry. This transition adds administrative helpers; it does not change the existing scientific CLI capabilities or confer scientific qualification.
 
 ## Administrative workflow
