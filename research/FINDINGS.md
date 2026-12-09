@@ -10934,7 +10934,7 @@ Physical contraction gives an exact smaller quotient and conditional spectral sp
 
 ## D428 NQLS colored quota layers and scoped structural renewal
 
-The exact unit-point normal form unifies arbitrary allowed affine leaf slots with actual nonnegative colored directions. The joint selector, physical pullback and exact parent/child checks distinguish mathematical supply and conditional realization. The branch deficit rule certifies structural renewal in a precise unbounded chamber class. D428 remains pending Director review. [Primary proofs](../evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/SYNTHESIS_REVIEW.md)
+The exact unit-point normal form unifies arbitrary allowed affine leaf slots with actual nonnegative colored directions. The joint selector, physical pullback and exact parent/child checks distinguish mathematical supply and conditional realization. The branch deficit rule certifies structural renewal in a precise unbounded chamber class. The Director accepted the exact reviewed symbolic and audited scopes. Discovery remains PROVISIONAL. [Director acceptance](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/D428_ACCEPTANCE.md) [Primary proofs](../evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -10944,7 +10944,7 @@ The exact unit-point normal form unifies arbitrary allowed affine leaf slots wit
     "D428"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Named nested quota-layer unit-point kernel and structural renewal",
   "aliases": [
     "nested quota layer synthesis",
@@ -10972,7 +10972,8 @@ The exact unit-point normal form unifies arbitrary allowed affine leaf slots wit
   "disposition": [
     "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/MATH_REVIEW.md",
     "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/CLOSEOUT.md"
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/CLOSEOUT.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/D428_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/DECISION.md",

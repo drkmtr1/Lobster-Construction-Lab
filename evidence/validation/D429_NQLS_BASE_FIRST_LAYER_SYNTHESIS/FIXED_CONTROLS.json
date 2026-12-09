@@ -1,0 +1,270 @@
+{
+  "direct_oracle": {
+    "checks": 7791,
+    "completed_empty": {
+      "direct_orders": 21,
+      "hosts": [
+        "v3"
+      ],
+      "local_counts": {
+        "NO_OPPOSITE_SIGNATURE": 21,
+        "distinct_left_signatures": 1,
+        "host_pair": 21,
+        "initialization": 1,
+        "left_signature": 1,
+        "right_signature": 21
+      },
+      "programs": 0
+    },
+    "exact_mixed_program_counts": [
+      {
+        "hosts": [
+          "v0",
+          "v1"
+        ],
+        "programs": 4
+      },
+      {
+        "hosts": [
+          "v0",
+          "v2"
+        ],
+        "programs": 6
+      },
+      {
+        "hosts": [
+          "v0",
+          "v3"
+        ],
+        "programs": 0
+      },
+      {
+        "hosts": [
+          "v0",
+          "v4"
+        ],
+        "programs": 1
+      },
+      {
+        "hosts": [
+          "v1",
+          "v2"
+        ],
+        "programs": 7
+      },
+      {
+        "hosts": [
+          "v1",
+          "v3"
+        ],
+        "programs": 9
+      },
+      {
+        "hosts": [
+          "v1",
+          "v4"
+        ],
+        "programs": 6
+      },
+      {
+        "hosts": [
+          "v2",
+          "v3"
+        ],
+        "programs": 3
+      },
+      {
+        "hosts": [
+          "v2",
+          "v4"
+        ],
+        "programs": 6
+      },
+      {
+        "hosts": [
+          "v3",
+          "v4"
+        ],
+        "programs": 0
+      }
+    ],
+    "mixed_host_supports": 10,
+    "repeated_gap": {
+      "direct_orders": 210,
+      "hosts": [
+        "v0",
+        "v1"
+      ],
+      "local_counts": {
+        "DUPLICATE_SPAN": 11,
+        "NO_OPPOSITE_SIGNATURE": 4,
+        "distinct_left_signatures": 9,
+        "host_pair": 20,
+        "initialization": 1,
+        "left_signature": 10,
+        "order_choice": 105,
+        "order_state": 65,
+        "program_extraction": 10,
+        "right_signature": 10,
+        "zero_signature": 12
+      },
+      "programs": 10
+    }
+  },
+  "identities": [
+    {
+      "bytes": 10315,
+      "path": "tools/d429_layers.py",
+      "sha256": "12e3eeb36630b63d58ec612d0928cb29033ed32f2694222d1223a5f0bd5292ec"
+    },
+    {
+      "bytes": 14075,
+      "path": "lcl/verify.py",
+      "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+    },
+    {
+      "bytes": 7903,
+      "path": "runs/d429-base-first-a929/layer-support/CONTROLS.py",
+      "sha256": "9e4f56275dae8c463b76642d260fcf49ad70760b551347194d809ccae626575b"
+    }
+  ],
+  "interruption": {
+    "completed_counts": {
+      "distinct_left_signatures": 9,
+      "host_pair": 20,
+      "initialization": 1,
+      "left_signature": 10,
+      "order_state": 1,
+      "right_signature": 1,
+      "zero_signature": 1
+    },
+    "cursor": {
+      "action": "order_choice",
+      "candidate": 2,
+      "gaps": {
+        "v0": [
+          1,
+          2
+        ],
+        "v1": [
+          0,
+          0
+        ]
+      },
+      "layer": 3,
+      "left_bucket_ordinal": 0,
+      "prefix": [],
+      "right_ordinal": 0
+    },
+    "status": "INCOMPLETE"
+  },
+  "local_program_cap": {
+    "cursor": {
+      "action": "program_extraction",
+      "gaps": {
+        "v0": [
+          1,
+          2
+        ],
+        "v1": [
+          0,
+          0
+        ]
+      },
+      "layer": 0,
+      "left_bucket_ordinal": 0,
+      "prefix": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "right_ordinal": 0
+    },
+    "retained": 1,
+    "status": "PROGRAM_CAP"
+  },
+  "opposite_side_rejection": {
+    "host_gaps": {
+      "v0": [
+        1,
+        4
+      ],
+      "v2": [
+        3,
+        4
+      ]
+    },
+    "literal_span_orders": [
+      [
+        0,
+        1,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        2
+      ]
+    ],
+    "local": "EXHAUSTED",
+    "old_signatures": [
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "owner": "REJECTED",
+  "recovery": "The initial disposable fixture assumed a successful opposite-side assignment existed on its two-host control. Its failure is preserved. The corrected fixed control proves that a literal opposite-side assignment enters the exact old signature match then fails both within-gap orders by repeated span indices.",
+  "scope": "Disposable literal P3 and P5 graphs and named supports only. No frozen scientific traversal.",
+  "status": "PASS",
+  "support": [
+    {
+      "bytes": 9630,
+      "path": "runs/d429-base-first-a929/layer-support/CONTROLS.json",
+      "sha256": "ba054b135b1a6552010d89fb5f67deecb6a607caf87109cfbdc4464c8bed3dd3"
+    },
+    {
+      "bytes": 7903,
+      "path": "runs/d429-base-first-a929/layer-support/CONTROLS.py",
+      "sha256": "9e4f56275dae8c463b76642d260fcf49ad70760b551347194d809ccae626575b"
+    },
+    {
+      "bytes": 7458,
+      "path": "runs/d429-base-first-a929/layer-support/FAILED_ASSUMED_STRADDLER.py",
+      "sha256": "b54bc4613c01ae8a4aa130f4d0d10b1bd1e5fb57824163faed8e059eb05a2f2d"
+    },
+    {
+      "bytes": 391,
+      "path": "runs/d429-base-first-a929/layer-support/FAILED_ASSUMED_STRADDLER.stderr.txt",
+      "sha256": "bdd4430c0dea1461a5182dd639c77d15f57efbf99d597dc7480049728578ada4"
+    }
+  ],
+  "support_charges": {
+    "operations": 315784,
+    "states": 856
+  }
+}
