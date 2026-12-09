@@ -1,0 +1,322 @@
+{
+  "artifacts": [
+    {
+      "bytes": 5556,
+      "path": "runs/d432-plateau-a932/plateau-support/CONTROLS.json",
+      "sha256": "6d8959cf546400c9a3e11e607d138d8f78effbc96827d49d0583917b7ca84b09"
+    },
+    {
+      "bytes": 9387,
+      "path": "runs/d432-plateau-a932/plateau-support/CONTROLS.py",
+      "sha256": "633827fa70cd0be9ebdf69304d23c90f830d2ee4e064b3cfeac9a0a5c1aef38b"
+    },
+    {
+      "bytes": 9355,
+      "path": "runs/d432-plateau-a932/plateau-support/FAILED_ORACLE_IMPORT.py",
+      "sha256": "bd78c5c74993e537122128612e2965ee5f2fd1eb61b5880eff65b053a5864bd7"
+    },
+    {
+      "bytes": 698,
+      "path": "runs/d432-plateau-a932/plateau-support/FAILED_ORACLE_IMPORT.stderr.txt",
+      "sha256": "5f94e4eed194661ac0528dae398b02cc2ab7f39a26e8a175f4dbd5f6c15d1c3f"
+    },
+    {
+      "bytes": 2252,
+      "path": "runs/d432-plateau-a932/plateau-support/FAILED_T1_ORDER_GUARD.stderr.txt",
+      "sha256": "c4809f1cf9e0b0f4f2c81fb321cd84a5df5a6f0e968337a2ee3a251e20a25854"
+    },
+    {
+      "bytes": 9387,
+      "path": "runs/d432-plateau-a932/plateau-support/FAILED_T1_ORDER_GUARD_FIXTURE.py",
+      "sha256": "633827fa70cd0be9ebdf69304d23c90f830d2ee4e064b3cfeac9a0a5c1aef38b"
+    },
+    {
+      "bytes": 19173,
+      "path": "runs/d432-plateau-a932/plateau-support/FAILED_T1_ORDER_GUARD_MODULE.py",
+      "sha256": "72b9629b475e59e48e933ccc62905e402f29498a1689c95c7115d1bae80ca6c8"
+    }
+  ],
+  "controls": {
+    "coincidences": [
+      [
+        [
+          "a",
+          "b"
+        ],
+        2,
+        0,
+        2
+      ]
+    ],
+    "coincident": {
+      "F": {
+        "counters": {
+          "CONSTANT_COLLISION": 5,
+          "constant_completion": 6,
+          "fixed_placement": 6,
+          "initialization": 1,
+          "slope_assignment": 6,
+          "witness_extraction": 1
+        },
+        "literal_orders": 12,
+        "positives": 2,
+        "status": "POSITIVE"
+      },
+      "P": {
+        "counters": {
+          "CONSTANT_COLLISION": 4,
+          "F_ORDER_SKIPPED": 1,
+          "constant_completion": 5,
+          "initialization": 1,
+          "old_permutation": 2,
+          "released_placement": 5,
+          "slope_assignment": 1,
+          "witness_extraction": 1
+        },
+        "literal_orders": 12,
+        "positives": 2,
+        "status": "POSITIVE"
+      }
+    },
+    "collision": {
+      "facts": {
+        "edges": [
+          [
+            "a",
+            "x"
+          ],
+          [
+            "x",
+            "y"
+          ]
+        ],
+        "plateau": 0,
+        "start": 0
+      },
+      "reason": "CONSTANT_COLLISION",
+      "status": "REJECTED"
+    },
+    "dormant": {
+      "F": {
+        "counters": {
+          "CONSTANT_COLLISION": 1,
+          "VARIABLE_BLOCK_START": 1,
+          "constant_completion": 3,
+          "fixed_placement": 3,
+          "initialization": 1,
+          "slope_assignment": 3,
+          "witness_extraction": 1
+        },
+        "literal_orders": 4,
+        "positives": 1,
+        "status": "POSITIVE"
+      },
+      "P": {
+        "counters": {
+          "CONSTANT_COLLISION": 1,
+          "F_ORDER_SKIPPED": 2,
+          "VARIABLE_BLOCK_START": 2,
+          "constant_completion": 4,
+          "initialization": 1,
+          "old_permutation": 8,
+          "released_placement": 8,
+          "slope_assignment": 2,
+          "witness_extraction": 1
+        },
+        "literal_orders": 4,
+        "positives": 1,
+        "status": "POSITIVE"
+      }
+    },
+    "double_subdivision": {
+      "F": {
+        "counters": {
+          "CONSTANT_COLLISION": 3,
+          "constant_completion": 4,
+          "fixed_placement": 4,
+          "initialization": 1,
+          "slope_assignment": 4,
+          "witness_extraction": 1
+        },
+        "literal_orders": 12,
+        "positives": 2,
+        "status": "POSITIVE"
+      },
+      "P": {
+        "counters": {
+          "CONSTANT_COLLISION": 2,
+          "F_ORDER_SKIPPED": 1,
+          "constant_completion": 3,
+          "initialization": 1,
+          "old_permutation": 2,
+          "released_placement": 3,
+          "slope_assignment": 1,
+          "witness_extraction": 1
+        },
+        "literal_orders": 12,
+        "positives": 2,
+        "status": "POSITIVE"
+      }
+    },
+    "exterior": [
+      "x",
+      "a",
+      "b"
+    ],
+    "interruption": {
+      "adverse": {},
+      "counts": {
+        "F_ORDER_SKIPPED": 1,
+        "initialization": 1,
+        "old_permutation": 4,
+        "released_placement": 2,
+        "slope_assignment": 1
+      },
+      "cursor": {
+        "action": "constant_completion",
+        "assignment": {
+          "x": 0
+        },
+        "old_plateau_orders": [
+          [
+            "b",
+            "a"
+          ],
+          []
+        ],
+        "order": [
+          "x",
+          "b",
+          "a",
+          "t"
+        ]
+      },
+      "lane": "P",
+      "reason": "disposable denied constant completion",
+      "status": "INCOMPLETE"
+    },
+    "interval_gap": {
+      "facts": {
+        "first_remaining": 0,
+        "missing_start": 1,
+        "plateau": 1,
+        "remaining_count": 1
+      },
+      "reason": "CONSTANT_INTERVAL",
+      "status": "REJECTED"
+    },
+    "missing_slope": {
+      "facts": {
+        "edge": [
+          "x",
+          "y"
+        ],
+        "slope": [
+          0,
+          1
+        ],
+        "vertex_plateaus": [
+          1,
+          2
+        ]
+      },
+      "reason": "NO_SPECTRAL_PLATEAU",
+      "status": "REJECTED"
+    },
+    "reordered_spectrum": [
+      [
+        "x",
+        "y"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "c",
+        "y"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "single_subdivision": {
+      "F": {
+        "counters": {
+          "constant_completion": 1,
+          "fixed_placement": 1,
+          "initialization": 1,
+          "slope_assignment": 1,
+          "witness_extraction": 1
+        },
+        "literal_orders": 3,
+        "positives": 2,
+        "status": "POSITIVE"
+      },
+      "P": {
+        "counters": {
+          "F_ORDER_SKIPPED": 1,
+          "constant_completion": 1,
+          "initialization": 1,
+          "old_permutation": 2,
+          "released_placement": 1,
+          "slope_assignment": 1,
+          "witness_extraction": 1
+        },
+        "literal_orders": 3,
+        "positives": 2,
+        "status": "POSITIVE"
+      }
+    },
+    "variable_cross": {
+      "owner": "b",
+      "reason": "VARIABLE_BLOCK_CROSSING",
+      "status": "REJECTED"
+    },
+    "wrong_owner": "REJECTED"
+  },
+  "identities": [
+    {
+      "bytes": 19882,
+      "path": "tools/d432_plateau.py",
+      "sha256": "2cf34f36cbbe213f2ae5638eddf0d28aa244563d6ab5b04634144a140aca6afa"
+    },
+    {
+      "bytes": 17482,
+      "path": "tools/d430_faces.py",
+      "sha256": "79f4d7e6cad0a149eb93fe676bad3d8c79ab9d05a6540a1273a25a38675598b2"
+    },
+    {
+      "bytes": 14075,
+      "path": "lcl/verify.py",
+      "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+    },
+    {
+      "bytes": 9387,
+      "path": "runs/d432-plateau-a932/plateau-support/CONTROLS.py",
+      "sha256": "633827fa70cd0be9ebdf69304d23c90f830d2ee4e064b3cfeac9a0a5c1aef38b"
+    }
+  ],
+  "recovery": [
+    "The direct disposable oracle initially lacked its Counter import. The failed source and traceback are preserved.",
+    "A second disposable oracle reached a valid reordered P witness preserving the old spectral order. The original module incorrectly applied the raw T1 count identity even though the retained vertex order had changed. The rejected module, reproducing fixture and traceback are preserved. The identity now requires both old orders, and every witness instead also carries the generalized constant correction for shifts of retained vertices and edge blocks. The fixed oracle passes without changing the underlying layout predicates."
+  ],
+  "runtime": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "scope": "Disposable named structural controls only",
+  "status": "PASS",
+  "support": {
+    "cpu_s": 0.015625,
+    "operations": 163812,
+    "states": 130,
+    "wall_s": 0.004686199994466733
+  }
+}
