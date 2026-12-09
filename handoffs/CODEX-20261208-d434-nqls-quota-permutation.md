@@ -1,0 +1,9 @@
+# D434 private Director handoff
+
+D434 has reached terminal STOP. Its local-only ancestry preserves D433 terminal `294bc4708d971c4603d3ce659bc8e4a514d2f12b`, the separate D433 acceptance `4092e7004b8da6f5b2f558086d0ee1c252c8ecbd` and D434 executed admission `65e71f8394da01ade78406b7e1c5e2e910d1f2ec`. Public main remains `b06615f97ccc68e27c51bf8fe4c2d99d93f14776`. [Separate acceptance](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/D433_ACCEPTANCE.md) · [Issued packet](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/ISSUED_PACKET.txt)
+
+The comparison found 11 new adaptive-only and six strict cross-bank-only constructions, all PROVISIONAL. The independently challenged synthesis proves the guarded one-hole two-center construction and strict unequal-quota adjacent-bank modules. Independent compatible coverage on fixed R₀ remains open. All entered cells sealed without caps. I and unused R1–R3 are closed. [Closeout](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CLOSEOUT.md) · [Proofs](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md) · [Synthesis review](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md) · [Audit](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/AUDIT.md)
+
+The Owner-mediated transfer contains exact terminal files and selected literal tapes. The full 117-member science archive, private freeze and unselected tapes are available in local custody. The Git receipt identifies terminal HEAD, private ancestry, unchanged public main and protected tag. [Custody](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CUSTODY_I.json) · [Terminal manifest](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/MANIFEST.json)
+
+**STOP for independent Director C01/S04 on the completed D434 packet.**

@@ -2376,3 +2376,8 @@ Supply independent eligible layouts and physical transport ports across arbitrar
 ## D433 independently compatible shells throughout the exact residual
 
 Select a sufficient family of independently available outer geometries with compatible actual donors and inner extremes at every required insertion order, or prove an exact ordinary bypass. Sufficient reserve and modular arguments leave arbitrary sparse stock, general interior donor selection and complementary quota renewal open. Keep fixed D358 R₀, A7/A7-J and A4 OPEN, D336/D384 alternatives and MT-15 separate. [Closure worksheet](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/DECISION.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)
+
+
+## D434 independent quota geometry and structural closure
+
+Select an independent family of compact, adaptive or coupled numerical geometries covering all admissible actual core words and physical quotas on fixed D358 R₀, or supply an exact ordinary bypass. Literal reserve and pairing rules have precise domain guards. A complete colored consumer on a supplied geometry leaves selection, joint structural renewal and complementary coverage open. [Closure worksheet](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/DECISION.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)

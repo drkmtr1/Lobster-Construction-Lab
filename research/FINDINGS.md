@@ -11208,7 +11208,7 @@ Exact constant surgery and slope-plateau tiling preserve actual affine inventori
 
 ## D433 compensated shell supply and actual structural grafting
 
-Clean after-both crossing factors an actual tree into facing-alpha outer and extreme inner palettes. Strict compensation allows defective raw outer spectra under exact cut ownership, moment, residue chain and full vector conditions. Heterogeneous reflected stock, a modular compact reserve and offset same-bank composition give independent guarded supply. Reviewed new mathematics awaits Director acceptance. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)
+Clean after-both crossing factors an actual tree into facing-alpha outer and extreme inner palettes. Strict compensation allows defective raw outer spectra under exact cut ownership, moment, residue chain and full vector conditions. Heterogeneous reflected stock, a modular compact reserve and offset same-bank composition give independent guarded supply. The Director accepts D433 at exact reviewed symbolic and audited scope. [Separate acceptance](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/D433_ACCEPTANCE.md) All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11218,7 +11218,7 @@ Clean after-both crossing factors an actual tree into facing-alpha outer and ext
     "D433"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent compensated interval shells and structural grafts",
   "aliases": [
     "clean-port factorization",
@@ -11248,13 +11248,67 @@ Clean after-both crossing factors an actual tree into facing-alpha outer and ext
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/MATH_REVIEW.md",
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md",
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/AUDIT.md",
-    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/CLOSEOUT.md"
+    "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/CLOSEOUT.md",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/D433_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/DECISION.md",
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/RESULTS.json",
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/CONTRASTS.json",
     "evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/WITNESS_INDEX.json"
+  ]
+}
+```
+
+
+## D434 adaptive quota permutations and cross-section supply
+
+Compact above-terminal bouquets are exact displacement-multiplicity permutations. The two-quota scale lattice, signed modules, mixed-sign adaptive family and literal cross-bank consumer give guarded independent or joint constructions. Local width and global migration bounds distinguish the architectures. Reviewed new mathematics awaits Director acceptance. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D434-NQLS-ADAPTIVE-QUOTA-PERMUTATION",
+  "investigations": [
+    "D434"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Exact displacement quota supply and cross-section allocation",
+  "aliases": [
+    "compact displacement permutation",
+    "primitive quota rotation",
+    "adaptive bank palette",
+    "cross-section physical quota"
+  ],
+  "mechanism": "Choose actual center and terminal palettes, exact displacement stocks and a colored joint label/weight allocation on independent sweep banks.",
+  "input": "An independently specified actual graft and literal same-order collapsed caterpillar sweep.",
+  "topology": "Actual bouquet root or final named spine donor, with retained centers, directs, empty sections and terminal ownership.",
+  "domain": "Exact compact two-quota and signed stock conditions, guarded adaptive suppliers, and exact independent or coordinated bank completion.",
+  "ports": "Physical donor cut, actual extreme inner root and explicit receiving centers for all terminal migrations.",
+  "resources": "Both exact palettes, signed displacements, effective bank orders, and literal direct and terminal quotas.",
+  "output": "Original-named graceful graft or exact scoped restrictions and checked allocation masks.",
+  "exclusion": "Universal compatible geometry, arbitrary quota coverage and structural closure remain open. Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D433-NQLS-COMPENSATED-SHELL-SUPPLY"
+  ],
+  "compatibility": [],
+  "supersedes": [],
+  "primary": [
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/MATH_REVIEW.md",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/AUDIT.md",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/DECISION.md",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/RESULTS.json",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CONTRASTS.json",
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/WITNESS_INDEX.json"
   ]
 }
 ```

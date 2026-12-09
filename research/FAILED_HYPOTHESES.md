@@ -2383,3 +2383,8 @@ Deleting the maximum owner on an actual spine edge with two nonleaf endpoints ex
 ## D433 exact clean-port and strict-shell restrictions
 
 A root facing-alpha port at multiple actual positive branch centers would require every center's rank to be maximal. Three or more unit arms exclude unpinned alpha even with real direct leaves. The bare unit compensated architecture also has the proved upper insertion limit at its central donor. Exact moment and residue chains alone do not enforce physical ownership. These restrictions do not give ordinary nongracefulness. [Primary restrictions](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D433_NQLS_COMPENSATED_SHELL_SUPPLY/SYNTHESIS_REVIEW.md)
+
+
+## D434 exact compact and local stock restrictions
+
+A fixed compact displacement vector cannot supply an independently varied full nested quota chamber with two distinct varied centers. Radix choices exclude the whole bounded displacement menu on the precise fixed-stock ray. The exact local width inequality and paired migration constraints restrict held independent banks. These proofs neither exclude other affine representations nor ordinary gracefulness. [Exact proofs](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)
