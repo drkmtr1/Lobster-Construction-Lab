@@ -2381,3 +2381,7 @@ Select a sufficient family of independently available outer geometries with comp
 ## D434 independent quota geometry and structural closure
 
 Select an independent family of compact, adaptive or coupled numerical geometries covering all admissible actual core words and physical quotas on fixed D358 R₀, or supply an exact ordinary bypass. Literal reserve and pairing rules have precise domain guards. A complete colored consumer on a supplied geometry leaves selection, joint structural renewal and complementary coverage open. [Closure worksheet](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/DECISION.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)
+
+## D435 arbitrary compatible source stock
+
+Independently select physical source stocks, shell placements and available inner ports across arbitrary actual spine words and quota profiles, then prove exact joint reconstruction and closure on the selected domain. Conditional consumers and guarded modules require a covering theorem. Preserve the original fixed complement and independent ordinary bypass, with the accepted D309/D335 reduction and open alternatives. [Closure worksheet](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)

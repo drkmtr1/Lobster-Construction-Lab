@@ -2671,3 +2671,7 @@ The Director accepts D432 at exact symbolic and audited scopes. D433 retains MT-
 ## D433 exact acceptance and D434 terminal closeout
 
 The Director accepts D433 at exact reviewed symbolic and audited scope. D434 retains MT-03/NQLS, completes the sole admitted comparison and independent reviews, and closes I and unused R1–R3. All Discovery remains PROVISIONAL. Preserve fixed D358 R₀, exact supplier union, D309/D335, A7/A7-J and A4 OPEN, D336/D384, separate MT-15, D398 deferred, D400 STOP and C02 KEEP v49. [Acceptance](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/D433_ACCEPTANCE.md) · [Decision](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/DECISION.md) · [Closeout](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CLOSEOUT.md)
+
+## D434 exact acceptance and D435 selected closure work
+
+The Director accepts D434 at exact symbolic and audited retained scope. MT-03/NQLS remains primary on fixed D358 R₀. D435 executed only the 27 eligible grafts after ten symbolic dispositions and the disclosed order gate. I and unused R1–R3 closed. All Discovery remains PROVISIONAL. No successor. [Separate D434 acceptance](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/D434_ACCEPTANCE.md) · [Worksheet](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md) · [Closeout](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/CLOSEOUT.md)

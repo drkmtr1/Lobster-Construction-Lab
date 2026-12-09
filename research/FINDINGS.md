@@ -11263,7 +11263,7 @@ Clean after-both crossing factors an actual tree into facing-alpha outer and ext
 
 ## D434 adaptive quota permutations and cross-section supply
 
-Compact above-terminal bouquets are exact displacement-multiplicity permutations. The two-quota scale lattice, signed modules, mixed-sign adaptive family and literal cross-bank consumer give guarded independent or joint constructions. Local width and global migration bounds distinguish the architectures. Reviewed new mathematics awaits Director acceptance. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)
+Compact above-terminal bouquets are exact displacement-multiplicity permutations. The two-quota scale lattice, signed modules, mixed-sign adaptive family and literal cross-bank consumer give guarded independent or joint constructions. Local width and global migration bounds distinguish the architectures. The Director accepts D434 at exact reviewed symbolic and audited scope. All Discovery remains PROVISIONAL. [Proofs](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)
 
 ```lcl-capability
 {
@@ -11273,7 +11273,7 @@ Compact above-terminal bouquets are exact displacement-multiplicity permutations
     "D434"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Exact displacement quota supply and cross-section allocation",
   "aliases": [
     "compact displacement permutation",
@@ -11302,13 +11302,66 @@ Compact above-terminal bouquets are exact displacement-multiplicity permutations
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/MATH_REVIEW.md",
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md",
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/AUDIT.md",
-    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CLOSEOUT.md"
+    "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CLOSEOUT.md",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/D434_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/DECISION.md",
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/RESULTS.json",
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/CONTRASTS.json",
     "evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/WITNESS_INDEX.json"
+  ]
+}
+```
+
+## D435 independent source stock and structural transport
+
+Exact auxiliary ownership release preserves actual final incidence. Signed triple, adjacent and shared-center modules give independently selected clean constructions within their reserve and quota guards. A zero-direct construction uses an actual center-bearing middle. Reviewed symbolic scope awaits Director acceptance. Discovery stays PROVISIONAL. [Proofs](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/PROOFS.md) · [Independent mathematical review](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D435-NQLS-INDEPENDENT-SOURCE-STOCK",
+  "investigations": [
+    "D435"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Independent auxiliary terminal stocks and structural transport",
+  "aliases": [
+    "auxiliary source stock",
+    "redistributed stock",
+    "signed displacement triple",
+    "shared center transport"
+  ],
+  "mechanism": "Recompute an independent sweep on redistributed actual terminals, then use exact physical color allocation or independent signed permutation modules.",
+  "input": "Named actual shell and marked spine, actual donor and independently graceful maximum-port inner component.",
+  "topology": "Actual spine, centers, directs and physical terminal quotas, with selected auxiliary source stocks on actual sites.",
+  "domain": "Exact relaxed-stock consumer, guarded clean isolated and overlapping module domains, sharp adjacent reserve, and scoped center-bearing middle routes.",
+  "ports": "Final actual donor, literal facing cut and fixed source banks with actual destination centers.",
+  "resources": "Auxiliary label and corrected-payment stocks, physical quota tranches, signed displacements and prefix capacity.",
+  "output": "Complete named graft or exact architectural scope restriction on a supplied stock.",
+  "exclusion": "Universal compatible source selection and covering structural decomposition are open. Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D434-NQLS-ADAPTIVE-QUOTA-PERMUTATION"
+  ],
+  "compatibility": [],
+  "supersedes": [],
+  "primary": [
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/PROOFS.md",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/AUDIT.md",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/RESULTS.json",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/CONTRASTS.json",
+    "evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/WITNESS_INDEX.json"
   ]
 }
 ```

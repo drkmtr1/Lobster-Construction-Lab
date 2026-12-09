@@ -2388,3 +2388,7 @@ A root facing-alpha port at multiple actual positive branch centers would requir
 ## D434 exact compact and local stock restrictions
 
 A fixed compact displacement vector cannot supply an independently varied full nested quota chamber with two distinct varied centers. Radix choices exclude the whole bounded displacement menu on the precise fixed-stock ray. The exact local width inequality and paired migration constraints restrict held independent banks. These proofs neither exclude other affine representations nor ordinary gracefulness. [Exact proofs](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/PROOFS.md) · [Reviewed synthesis](../evidence/validation/D434_NQLS_ADAPTIVE_QUOTA_PERMUTATION_SUPPLY/SYNTHESIS_REVIEW.md)
+
+## D435 scoped isolated-stock and aggregate restrictions
+
+Fixed-stock isolated imbalanced adjacent pairs require the stated suffix-dependent reserve and compound it along consecutive pairs. Exact aggregate side feasibility does not guarantee joint stock and incidence allocation. The held H4 top-two obstruction applies to its original fixed geometry, and the reviewed changed geometry supplies its exact grafts. These restrictions have no ordinary negative implication. [Proofs](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/PROOFS.md) · [Independent mathematical review](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)
