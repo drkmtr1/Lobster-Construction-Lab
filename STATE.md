@@ -1,16 +1,16 @@
 # Lobster Construction Lab — live state
 
-**Updated:** December 8, 2026, Pacific/Honolulu.
+**Updated:** December 9, 2026, Pacific/Honolulu.
 
 ## Checkpoints and authority
 
 - **Latest completed:** D438. [Closeout](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/CLOSEOUT.md)
-- **Latest Director acceptance:** D437 at `9222cfc5557be909fbc04668cfcdfbe025459f94`, exact reviewed symbolic scope. [Separate acceptance](evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D437_ACCEPTANCE.md)
+- **Latest Director acceptance:** D438 at `7d9c68c8e0cd9ae7c226a28b30f2a5e2127c1f26`, exact reviewed symbolic scope. [Separate acceptance](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/D438_ACCEPTANCE.md)
 - **Prior accepted evidence:** D436 retains its exact reviewed scope, provisional numerical Discovery and closed allocations. [D436 acceptance](evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D436_ACCEPTANCE.md) · [Continuity disposition](evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/R1_CONTINUITY_REVIEW.md)
 - **Retained evidence:** R05 stays Director-accepted at its exact scope. A7-CPS ingestion stays accepted at its finite mathematical and engineering scope. [R05](evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md) · [A7-CPS](evidence/validation/A7_CPS_RETAINED_EVIDENCE/DIRECTOR_ACCEPTANCE.md)
-- **Current disposition:** D438 is independently reviewed symbolic Development pending Director C01/S04. The proposed modular comparison was not released, all roster cells were unentered and I/R1–R3 close unused. [Proofs](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md) · [Independent review](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/REVIEW.md) · [Handoff](handoffs/CODEX-20261208-D438.md)
+- **Current disposition:** D438 is Director-accepted at exact reviewed symbolic scope. Its roster was unentered and all allocations are closed. D439 is the sole issued task, following live readback of this separate acceptance. [Proofs](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/PROOFS.md) · [Independent review](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/REVIEW.md)
 - **Primary milestone closure objective:** S04 RETAIN MT-03/NQLS with MT-04 coupling on fixed original D358 R₀. [Decision worksheet](evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md) · [Fixed residual](evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md)
-- **Publication:** D438 intake verified GitHub main and local main at `816d596359a2569510ff2727c5074c7e564109a0`. Eligible closeouts use verified GitHub readback. Large raw datasets stay in local custody. [Continuity](docs/REPOSITORY_CONTINUITY.md)
+- **Publication:** D439 intake verified GitHub main and local main at `7d9c68c8e0cd9ae7c226a28b30f2a5e2127c1f26`. Eligible closeouts use verified GitHub readback. Large raw datasets stay in local custody. [Continuity](docs/REPOSITORY_CONTINUITY.md)
 - **Operative policy:** Baseline r14 preserves all 27 protected IDs and §§D.1–D.4. The Owner selected mathematics-first research and routine direct Python, with v51 supplied as role guidance. External application remains with the Owner. [Baseline](docs/LCL_DIRECTOR_POLICY_BASELINE.md) · [Workflow](docs/RESEARCH_EXECUTION.md#mathematics-first-h01-cycle) · [Owner direction](research/DECISIONS.md#owner-mathematics-first-execution-after-d437)
 
 ## Exact mathematical state
@@ -31,4 +31,4 @@ Baseline annotated object `fddfc1dd9541324b2ed2de2505bc750b3e3f0b9d` peels to `3
 
 ## One next action
 
-**STOP for Director C01/S04 review of D438.** [Handoff](handoffs/CODEX-20261208-D438.md)
+**Verify the published D438 acceptance checkpoint, then begin issued D439 symbolic Development.**

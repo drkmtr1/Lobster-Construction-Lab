@@ -2706,3 +2706,7 @@ A separate focused scope check confirmed that the seven changed guidance files p
 ## D438 symbolic nonrelease of the modular packet comparison
 
 The adaptive D333 modular mechanism cannot realize any compatible complement flip for any actual root or schedule. The proposed Discovery comparison is inapplicable to that discriminator. Exact illustrative contrasts and independent constructive alternatives were developed symbolically. All roster attempts were unentered, and I and the three unused invalidation allocations are closed. Carry the universal compact-selection and structural-coverage bottleneck to the Director, with S04 RETAIN MT-03/NQLS and MT-04 on fixed D358 R₀. [Single decision worksheet](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/DECISION.md) · [Closeout](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/CLOSEOUT.md)
+
+## D438 separate Director acceptance
+
+The Director accepts D438 at the original symbolic scope. Its roster and allocations remain closed unused. D439 alone is issued and depends on live readback of this acceptance. [Acceptance](../evidence/validation/D438_ADAPTIVE_MODULAR_COMPRESSION/D438_ACCEPTANCE.md)
