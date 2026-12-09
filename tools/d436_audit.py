@@ -19,7 +19,7 @@ FRAME = {"primitives": 200_000_000, "states": 5_000_000}
 PHYSICAL = {
     "worker": dict(processes=1, memory_bytes=512*MIB, cpu_ms=1_200_000, wall_ms=2_400_000,
                    read_bytes=512*MIB, write_bytes=256*MIB, output_bytes=64*MIB),
-    "shared": dict(processes=14, memory_bytes=20*1024*MIB, cpu_ms=18_000_000, wall_ms=10_800_000,
+    "shared": dict(processes=14, memory_bytes=20*1024*MIB, cpu_ms=18_000_000, wall_ms=5_400_000,
                    read_bytes=8*1024*MIB, write_bytes=4*1024*MIB, output_bytes=1024*MIB),
 }
 
@@ -304,7 +304,7 @@ def audit_controls(rows):
     return checked
 
 
-def audit_run(freeze_path, run):
+def audit_run(freeze_path, run, allocation):
     freeze = freeze_path.read_bytes()
     public = parse((DOC / "FROZEN.json").read_bytes())
     expect(identity(freeze) == {k: public["private"][k] for k in ("bytes", "sha256")}, "Private freeze changed")
@@ -316,12 +316,12 @@ def audit_run(freeze_path, run):
     prepared = parse(prepared_raw)
     expect(prepared["frozen"] == identity(freeze) and set(prepared["rows"]) == set(per_role), "Prepared freeze/role changed")
     custody = parse((run / "CUSTODY.json").read_bytes())
-    expect(custody["allocation"] == "I" and custody["prepared"] == identity(prepared_raw) and
+    expect(custody["allocation"] == prepared["allocation"] == allocation and custody["prepared"] == identity(prepared_raw) and
            custody["source_continuity"] is True and prepared["run"] == str(run.resolve()) and
            custody["controller_reservation_charged"] == {"primitives": 500_000_000, "states": 5_000_000},
            "Prepared evidence or independent controller reservation changed")
-    inventory = parse((run / "I-inventory.json").read_bytes())
-    archive_path = run / "I-retained.zip"
+    inventory = parse((run / f"{allocation}-inventory.json").read_bytes())
+    archive_path = run / f"{allocation}-retained.zip"
     expect(file_identity(archive_path) == inventory["archive"] == custody["archive"], "Retained archive identity differs")
     recorded = inventory["members"]
     with ZipFile(archive_path) as archive:
@@ -342,8 +342,8 @@ def audit_run(freeze_path, run):
         plan, dispatch, native = (load(k) for k in ("ATTEMPT.json", "DISPATCHED.json", "NATIVE_FINAL.json"))
         attempt = actual["ATTEMPT.json"]["sha256"]
         expect(inventory["attempt_identity"] == dispatch["identity"] == native["attempt_identity"] == attempt and
-               plan["attempt"] == "I" and plan["binding"] == custody["admission"]["sha256"] and
-               Path(plan["path"]).parent == run.resolve() and
+               plan["attempt"] == allocation and plan["binding"] == custody["admission"]["sha256"] and
+               Path(plan["path"]) == run.resolve() / f"attempt-{allocation}" and
                native["status"] == custody["status"] and native["active_processes"] == 0 and native["custody_error"] is None,
                "Release, admission, archive or zero-process receipt changed")
         limit = dispatch["window"]
@@ -352,12 +352,15 @@ def audit_run(freeze_path, run):
         expect(limit == prepared["window"] and 1 <= native["workers"] <= 13 and 0 <= native["peak"] <= native["workers"],
                "Physical envelope or actual concurrency disagrees")
         if native["status"] != "CAP_EXCEEDED":
-            checked_counters(native["actual"], PHYSICAL["shared"])
+            checked_counters(native["actual"], limit["shared"])
         foot = actual["NATIVE_FINAL.json"]["bytes"]
         expect(native["terminal_bytes"] == foot and
                native["actual"]["output_bytes"]+foot == sum(v["bytes"] for v in actual.values()) and
                native["final_charged"] == {k: native["actual"][k]+foot for k in ("write_bytes", "output_bytes")},
                "Native terminal finalization charge or sealed physical evidence bytes disagree")
+        if native["status"] != "CAP_EXCEEDED":
+            expect(all(n <= limit["shared"][k] for k, n in native["final_charged"].items()),
+                   "Actual footprint and terminal output cross the configured ceiling")
         outcomes, unentered = native["outcomes"], native["unentered"]
         expect(set(outcomes).isdisjoint(unentered) and len(set(unentered)) == len(unentered) and
                set(outcomes) | set(unentered) == set(per_role), "Native entered and unentered role partition differs")
@@ -397,7 +400,7 @@ def audit_run(freeze_path, run):
                    receipt["files"] == {"RESULT.json": actual[folder+"RESULT.json"]} and
                    worker["exit_code"] == 0 and not worker["reason"] and worker["drained"] is True,
                    "Worker result, exact original request, or native custody changed")
-            checked_counters(worker["actual"], PHYSICAL["worker"])
+            checked_counters(worker["actual"], limit["worker"])
             parsed = audit_role(archive.read(folder+"RESULT.json"), row, request, expected)
             expect(parsed["spent"] == item["charged"], "Final recorded charges differ from the raw role receipts")
             expect((disposition == "INCOMPLETE") == any(l["status"] == "INCOMPLETE" for l in parsed["lanes"].values()),
@@ -405,7 +408,7 @@ def audit_run(freeze_path, run):
             witnesses.extend(parsed.pop("witnesses"))
             role_status[role] = dict(native=disposition, **parsed)
         checked_counters(dict(roll), dict(primitives=78_500_000_000, states=1_565_000_000, frames=44172))
-        return dict(status="PASS", scope="Retained-only identity, resource, scope and witness checks. No traversal replay.",
+        return dict(status="PASS", allocation=allocation, scope="Retained-only identity, resource, scope and witness checks. No traversal replay.",
                     candidate_traversal=False, custody=custody["archive"], freeze=identity(freeze),
                     archive_members=len(members), native=native["status"], peak=native["peak"],
                     active_processes_at_seal=native["active_processes"], observed=native["actual"],
@@ -417,6 +420,7 @@ def main():
     parser.add_argument("--freeze", type=Path, required=True)
     parser.add_argument("--controls-only", action="store_true")
     parser.add_argument("--run", type=Path)
+    parser.add_argument("--allocation", choices=("I", "R1", "R2", "R3"))
     parser.add_argument("--out", required=True, type=Path)
     args = parser.parse_args()
     if args.controls_only:
@@ -426,8 +430,8 @@ def main():
         result = dict(status="PASS", scope="Four exact retained D435 controls. No candidate traversal.",
                       candidate_traversal=False, checks=audit_controls(parse(freeze)["rows"]))
     else:
-        expect(args.run is not None, "Exact sealed attempt locator required")
-        result = audit_run(args.freeze, args.run)
+        expect(args.run is not None and args.allocation is not None, "Exact sealed attempt locator and allocation required")
+        result = audit_run(args.freeze, args.run, args.allocation)
     with args.out.open("xb") as out:
         out.write(canonical(result))
     print(result["status"], result["scope"])

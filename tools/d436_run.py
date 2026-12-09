@@ -19,6 +19,7 @@ MIB = 1 << 20
 GIB = 1 << 30
 SCIENTIFIC = {"primitives": 6_000_000_000, "states": 120_000_000, "frames": 3600}
 CONTROLLER = {"primitives": 500_000_000, "states": 5_000_000}
+RECOVERY = ROOT / "runs/d436-movable-r1-a936"
 SOURCES = (
     "tools/d436_run.py", "tools/d436_worker.py", "tools/d436_selector.py",
     "tools/research_execution.py", "tools/workflow_worker_bootstrap.py",
@@ -63,11 +64,13 @@ def worker_spec(role, path, digest, counters):
 
 
 def safety_window(workers):
+    # Native reserve must fit each worker. The shared operating fence leaves
+    # another 32 MiB outside the worker reserve, preserving 64 MiB in total.
     return native.SafetyWindow(
         native.NativeLimit(1, 512 * MIB, 1_200_000, 2_400_000, 512 * MIB, 256 * MIB, 64 * MIB),
         native.NativeLimit(workers + 1, (workers * 512 + 256) * MIB,
-                           18_000_000, 10_800_000, 8 * GIB, 4 * GIB, GIB),
-        workers, 4_000, 16 * MIB, 128 * MIB, 128 * MIB, 16 * GIB, 256 * MIB)
+                           18_000_000, 5_400_000, 8 * GIB, 4064 * MIB, 992 * MIB),
+        workers, 4_000, 16 * MIB, 32 * MIB, 32 * MIB, 16 * GIB, 256 * MIB)
 
 
 def static_rows(source):
@@ -98,13 +101,17 @@ def main():
     parser.add_argument("--freeze", type=Path, required=True)
     parser.add_argument("--run", type=Path, required=True)
     parser.add_argument("--admission", type=Path)
+    parser.add_argument("--allocation", choices=("R1",), required=True)
     args = parser.parse_args()
     native.require(sys.flags.isolated and sys.flags.no_site and sys.dont_write_bytecode,
                    "D436 controller requires isolated no-site execution")
     head = checkout()
     source = args.freeze.resolve(strict=True)
     parent = args.run.resolve(strict=True)
-    native.require(parent == source.parent, "Initial science is bound to the frozen run root")
+    native.require(parent == RECOVERY, "R1 is bound to the fresh private recovery root")
+    predecessor = source.parent / "attempt-I"
+    native.require((predecessor / "ATTEMPT.json").is_file() and
+                   not (predecessor / "DISPATCHED.json").exists(), "Initial failure identity changed")
     rows, counts = static_rows(source)
     available = host_memory()
     commit = min(available["available"], available["page_available"])
@@ -113,6 +120,7 @@ def main():
     native.require(workers >= 1 and shutil.disk_usage(parent).free >= 20 * GIB,
                    "Insufficient actual memory or storage")
     window = safety_window(workers)
+    native.validate_window(window)
     prepared = parent / "PREPARED.json"
     if args.mode == "prepare":
         row_dir = parent / "requests"
@@ -122,7 +130,7 @@ def main():
             path = row_dir / f"{index:02d}.json"
             native.write_new(path, row)
             stock_rows[row["key"]] = {"path": str(path), "identity": native.file_identity(path), "frames": count}
-        native.write_new(prepared, {"allocation": "I", "checkpoint": head, "run": str(parent),
+        native.write_new(prepared, {"allocation": args.allocation, "checkpoint": head, "run": str(parent),
                                    "frozen": native.file_identity(source),
                                    "sources": source_identities(), "window": asdict(window),
                                    "rows": stock_rows, "controller": CONTROLLER})
@@ -131,12 +139,14 @@ def main():
     native.require(args.admission is not None, "Executed task-specific admission required")
     admission = native.strict_json(args.admission.read_bytes())
     manifest = native.strict_json(prepared.read_bytes())
-    required = {str(EVIDENCE / name) for name in MANDATORY}
-    native.require(admission["release"] == "I" and admission["prepared"] == native.file_identity(prepared)
+    required = {str(EVIDENCE / name) for name in (*MANDATORY, "RECOVERY.md", "RECOVERY_REVIEW.md",
+                                                "RECOVERY_CONTROLS.json")}
+    required.add(str(predecessor / "ATTEMPT.json"))
+    native.require(admission["release"] == args.allocation and admission["prepared"] == native.file_identity(prepared)
                    and admission["checkout"] == head == manifest["checkpoint"]
                    and admission["run"] == manifest["run"] == str(parent)
                    and required.issubset(admission["bound"])
-                   and manifest["allocation"] == "I"
+                   and manifest["allocation"] == args.allocation
                    and manifest["sources"] == source_identities()
                    and manifest["frozen"] == native.file_identity(source)
                    and manifest["window"] == asdict(window), "D436 admission, checkout or resource binding changed")
@@ -155,17 +165,18 @@ def main():
 
     # Controller reservation is disjoint from workers. Actual dispatch does no candidate traversal.
     binding = native.file_identity(args.admission)["sha256"]
-    plan = native.prepare_attempt(parent, attempt="I", jobs=jobs, binding=binding)
+    plan = native.prepare_attempt(parent, attempt=args.allocation, jobs=jobs, binding=binding)
     started = time.perf_counter()
     terminal = native.run_attempt(plan, window, expected_binding=binding,
                                   observe_stop=lambda: (parent / "STOP").exists())
     elapsed = time.perf_counter() - started
-    native.seal_archive(plan, parent / "I-retained.zip", parent / "I-inventory.json",
+    archive = parent / "R1-retained.zip"
+    native.seal_archive(plan, archive, parent / "R1-inventory.json",
                         staging_bytes=2 * GIB + 8 * MIB, minimum_free_bytes=16 * GIB)
     continuous = manifest["sources"] == source_identities() and all(
         native.file_identity(Path(path)) == expected for path, expected in admission["bound"].items())
-    native.write_new(parent / "CUSTODY.json", {"allocation": "I", "status": terminal["status"],
-                     "elapsed_scientific_seconds": elapsed, "archive": native.file_identity(parent / "I-retained.zip"),
+    native.write_new(parent / "CUSTODY.json", {"allocation": args.allocation, "status": terminal["status"],
+                     "elapsed_scientific_seconds": elapsed, "archive": native.file_identity(archive),
                      "prepared": native.file_identity(prepared), "admission": native.file_identity(args.admission),
                      "controller_reservation_charged": CONTROLLER, "source_continuity": continuous})
     native.require(continuous, "Source drift across attempted release. Sealed bytes preserved.")
