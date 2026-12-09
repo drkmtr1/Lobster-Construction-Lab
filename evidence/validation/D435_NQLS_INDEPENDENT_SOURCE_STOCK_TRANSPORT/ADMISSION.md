@@ -1,0 +1,11 @@
+# D435 executed conditional Discovery admission
+
+The separate D434 acceptance preceded D435. The exact ten symbolic constructions discharge their carried predicates. The remaining comparison tests independent auxiliary ownership on fixed actual originals. [Issued packet](ISSUED_PACKET.txt) · [Worksheet](DECISION.md) · [Mathematical challenge](MATH_REVIEW.md)
+
+Freeze 26 retained G-exhausted grafts and 12 holdouts, 1,162 literal stocks with named auxiliary provenance and independent cut and banks. Carry eight M04 and two H4 grafts. Preserve the order-17 M05:z0:N4 original and its 27 vectors unentered under the order ceiling. Admit 27 eligible grafts and up to 883 requested vectors. A fixed holdout positive establishes flexible existence. First positives preserve unvisited alternatives. [Freeze](FROZEN.json) · [Independent freeze](FREEZE_REVIEW.md) · [Carry](SYMBOLIC_CARRY.json) · [Overlap](OVERLAP.md)
+
+Exact CPU Python and Windows Jobs use 2B primitives and 50M states per graft and at most 500M and 10M per vector within that account. Vector CPU and wall ceilings are 180 and 600 seconds. Graft ceilings are 600 and 1,200 seconds. Verification and sealing have reserved headroom. Including the controller reservation, the admitted logical envelope is 54.5B primitives and 1.355B states. Retain the 64 MiB final reserve and issued memory, I/O, storage and native time limits. Use maximum safe useful concurrency up to 32. Unsealed grafts take full conservative debit. V5 was considered. The specialized CPU path has zero GPU/VRAM. [Gate](RELEASE_GATE.json)
+
+Independent readiness checked the native fixtures, exact small permutation oracles, historical retained clean/strict witnesses, D435 carry and suffix conditions, incorrect graph and stock, first-positive and cap semantics, resources, identity replacement, interruption, drain and archive. Runtime, sources, reviewed freeze, custody and exclusive I are bound. The original-target checker is unchanged. [Readiness](READINESS.md) · [Fixed controls](FIXED_CONTROLS.json) · [Native controls](NATIVE_CONTROLS.json)
+
+All Discovery remains PROVISIONAL. Retained-only audit follows the sole I release. R1–R3 are separately reserved qualifying-invalidation allocations. No extra predicate, prior replay or expanded scope.
