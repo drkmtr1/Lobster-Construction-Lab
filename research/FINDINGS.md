@@ -11549,3 +11549,30 @@ One audited PROVISIONAL comparison recorded 145 first lifts, 117 completed local
   "navigation":["evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md"]
 }
 ```
+
+## D440 exact owner exchange and guarded small-integer supply
+
+Reviewed symbolic candidates pending Director disposition. Exact row-span exchange decides which collisions survive a same-class transposition. Repairing the owners' own forced tie grows the kernel monotonically when that swap removes its remaining row. Reduced pivots and componentwise exceptional bounds give bounded integer bases, with exact cycle witnesses under the incidence hypothesis. Height-two self-owner starts have an exact quota-sensitive transposition distance to separation even when linear-height fine labels exist. The B and K guarded quota constructions supply actual originals by selecting different integer coordinates at the same owner geometry.
+
+The sole PROVISIONAL comparison found 18 full certificates across ten actual named originals. The K sibling rank exchange preserves both positive inventories and releases the physical pair by changing which sibling receives which rank. Universal small-integer selection and strict ordinary expansion remain unproved. [Proofs](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/PROOFS.md) · [Synthesis](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/SYNTHESIS.md) · [Review](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/MATH_REVIEW.md)
+
+```lcl-capability
+{
+  "schema":1, "id":"K-D440-OWNER-LATTICE", "investigations":["D440"],
+  "kind":"conditional-consumer", "status":"pending",
+  "title":"Exact owner exchanges and small integer lattice lift",
+  "aliases":["monotone tie repair","signed incidence","sibling quota release"],
+  "mechanism":"Row spans, local minor bounds, directed cycles and physical rank symmetry",
+  "input":"Actual coarse levels and literal compatible signed owner rows",
+  "topology":"Named rooted trees with guarded structural suppliers on specific lobster families",
+  "domain":"Exact conditional separation and independent guarded small-height or quota results",
+  "ports":"Actual zero root, owner slots and physical retained quota hosts",
+  "resources":"Signed owner basis, matching reflected pairs and both positive palettes",
+  "output":"Exact integer lift or named reconstruction under stated capacity",
+  "exclusion":"No universal topology/ownership selector or strict new ordinary coverage",
+  "dependencies":["K-D439-HIERARCHICAL-SUPPLY"], "compatibility":[], "supersedes":[],
+  "primary":["evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/PROOFS.md"],
+  "disposition":["evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/CLOSEOUT.md"],
+  "navigation":["evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/DECISION.md"]
+}
+```

@@ -1,0 +1,68 @@
+{
+  "attempts": 176,
+  "compact_original_cases": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "G",
+    "H",
+    "K",
+    "P04",
+    "P08",
+    "P09"
+  ],
+  "freeze_sha256": "839589e615a5e998ea91b73f7eb9e43116e930a10f71a64ac8ac88c8b434fa55",
+  "incomplete_limits": {
+    "compact_source_slice": 11,
+    "events": 58
+  },
+  "matched_coarse_vectors": 113,
+  "matched_pairs_with_unequal_coarse_exposure": 0,
+  "rows_by_lane": {
+    "holdout/adaptive": {
+      "INCOMPLETE": 32,
+      "MENU_COMPLETE": 28,
+      "attempts": 60,
+      "coarse_vectors": 85,
+      "compact_positive": 1,
+      "matrix": 2720,
+      "separable": 6
+    },
+    "holdout/lex": {
+      "INCOMPLETE": 33,
+      "MENU_COMPLETE": 27,
+      "attempts": 60,
+      "coarse_vectors": 85,
+      "matrix": 2720,
+      "separable": 6
+    },
+    "retained/adaptive": {
+      "INCOMPLETE": 1,
+      "MENU_COMPLETE": 27,
+      "attempts": 28,
+      "coarse_vectors": 28,
+      "compact_positive": 6,
+      "matrix": 674,
+      "separable": 25
+    },
+    "retained/lex": {
+      "INCOMPLETE": 3,
+      "MENU_COMPLETE": 25,
+      "attempts": 28,
+      "coarse_vectors": 28,
+      "compact_positive": 11,
+      "matrix": 2222,
+      "separable": 27
+    }
+  },
+  "totals": {
+    "bytes": 645962,
+    "cpu_seconds": 46.921875,
+    "elapsed_seconds": 57.49026740000045,
+    "events": 13439705,
+    "matrix": 8336,
+    "pairs": 966,
+    "sources": 46098
+  }
+}

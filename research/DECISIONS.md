@@ -2718,3 +2718,7 @@ Symbolic work supplied guarded hierarchical degree groups and proved both a poly
 ## D439 separate Director acceptance
 
 D439 is accepted at exact symbolic scope. Its comparison remains PROVISIONAL and all science accounts are closed. D440 alone is issued following live readback of this acceptance. [Acceptance](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/D439_ACCEPTANCE.md)
+
+## D440 bounded owner comparison and terminal scope
+
+After the verified D439 acceptance, the actual uncertainty remained joint owner separation, small basis and named quota capacity. The one executed PROVISIONAL tranche compared matched coarse exposure with two bounded owner menus. Retain the numerical and restricted findings at their exact scope. I closed and R1–R3 closed unused. Director review awaits, with fixed D358 residual and all alternative routes retained. [Worksheet](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/DECISION.md) · [Closeout](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/CLOSEOUT.md)

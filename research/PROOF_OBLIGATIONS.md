@@ -2401,3 +2401,7 @@ Independently supply compact root-consistent or other adequate numerical operand
 ## D439 select low-level owners with a small integer realization
 
 Supply independent compatible ownership across arbitrary named lobster structures, with polynomial/original-scale height and either logarithmic individual ratios or a uniform quota-sensitive reciprocal bound at the actual D335 maximum-quota host. Coarse balance and separability each leave this duty open. The additive expansion and exact signed owner conditions give a guarded interface. Preserve actual quota reconstruction, arbitrary odd stock, structural coverage and the separate ordinary bypass on original fixed R₀. [Worksheet](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/DECISION.md) · [Synthesis](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/SYNTHESIS.md)
+
+## D440 compatible owner and physical rank selection
+
+Jointly supply levels, signed owners and short integer coordinates across arbitrary named parity bases at the actual selected roots. Reserve equivalent numerical placements where actual quotas differ, and supply compatible unscaled pairs, a proved larger-capacity reconstruction, or another ordinary bypass. Componentwise basis bounds and the D335/D300 consequences remain conditional. [Worksheet](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/DECISION.md)

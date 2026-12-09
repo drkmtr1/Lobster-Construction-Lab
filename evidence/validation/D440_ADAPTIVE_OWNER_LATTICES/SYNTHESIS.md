@@ -1,0 +1,17 @@
+# D440 retained synthesis
+
+The single PROVISIONAL comparison audited 176 receipts and 88 exactly matched coarse prefixes, covering 113 common vectors. There were 107 completed method menus and 69 incomplete attempts, including 58 event stops and 11 source-slice stops. The retained lexical lane supplied 11 compact positives, six shared by adaptive. The adaptive holdout lane supplied one compact positive on K while the lexical lane was incomplete. In total, 18 certificates cover 12 rooted comparisons and ten named originals. Eight positive receipts restored nonroot even remainders. [Results](RESULTS.json) · [Independent retained audit](RETAINED_AUDIT.md)
+
+D439 B's one-swap repair removes an equation. The old seed at rank 2 still fails to restore the physical pair. Another seed in that same kernel places 7 there and uses 2,5. On retained D at the maximum-quota root, adaptive evaluated six separating maps while the lexical menu evaluated none. The selected adaptive compact tests supplied no original there. Retained E, G, H, P08 and P09 gave lexical-only positives in their observed matched menus. [Proofs](PROOFS.md) · [Selected receipts](SELECTED_RECEIPTS.json)
+
+## Holdout K
+
+Both maximum-root cap-four modes reached 17 coarse vectors and evaluated 544 matrices. At the third vector adaptive used two actual swaps. The winning map had minor bound 30, attained height 46 and a compact lift of height 17. A different adaptive map with bound 9 found no completion in its finished source menu. Lexical testing stopped at source slices with best retained separating bound 288. The determinant estimate and original capacity therefore measure different things.
+
+The actual parity-base leaf siblings b:2:0 and b:2:1 mutually own their two edges at s:2. No other row uses either as an owner. Exchanging their ranks preserves their parent sum, all signed rows and both occupied palettes. The first compact seed assigns 9 to b:2:0 and 3 to b:2:1, where the latter needs two terminal names. The unused stock {2,7,14,15,16} contains no distinct pair summing to 3. Exchanging these ranks gives b:2:1 rank 9 and the fresh pair {2,7}. The actual root leaves take {14,15,16}. This is a general symmetry of mutually owned actual leaf sibling pairs, so rank choices can be deferred to joint physical quota allocation without changing their owner geometry.
+
+Use actual source coordinates (a,b,c,d,u,v)=(b:0:1,b:2:0,b:2:1,b:3:0,s:1,s:4). The independent surplus rows are 3a−d−u−v=0, b+c=2u and 2a−b−c+d−v=0. Eliminating gives u=a+2t, d=a+t, v=a−3t, c=2a+4t−b for free integral a,t,b. For a=4,t=1,b=3 this recovers the retained certificate.
+
+More generally choose t=1,b=3,a=k+7 to restore 2k terminals at b:2:1 on that literal base. The positive base ranks are 3,a−3,a,a+1,a+2,2a,2a+1,2a+2,2a+4,3a−1,3a+1,4a+1. The k reflected pairs {i,2a+1−i} for 4≤i≤k+3 avoid every occupied rank. Their two bands are [4,a−4] and [a+5,2a−3]. With q_r≥2k+17 actual root leaves, m=12+2k+q_r accommodates H=4a+1 and the unused ranks give root fill. This supplies a guarded independent quota family with no residual-membership claim.
+
+The remaining duty is joint selection. Structural operator criteria can select owners and short bases, while equivalent placements are reserved for actual quotas. Pure incidence, a bounded exchange radius and a scalar determinant estimate are each insufficient as universal design rules. Arbitrary-depth and arbitrary-quota selection at original size remain open.

@@ -2429,3 +2429,7 @@ Any low or midpoint formal flip forces a coflipped high owner whose required fli
 ## D439 coarse feasibility and separability do not ensure small height
 
 On a common-root height-two lobster, literal four-leaf owner cycles force successive doubling of distinct center increments. Every same-level pair separates at cap two, yet any integral injective realization in that geometry requires exponential height. Within-host reflected owners give linear height on the same tree. The restricted even endpoint path level mode also requires a power-of-two half-length. [Exact arguments](../evidence/validation/D439_HIERARCHICAL_OWNERSHIP/PROOFS.md)
+
+## D440 bounded exchange and determinant proxies
+
+At a height-two self-owner start, the exact transposition distance to separation is the sum of floor(q_i/2) minus floor(e/3), where e counts even terminal quotas. Depth two cannot cover arbitrary such starts, although independent linear-height assignments exist. In the K holdout, the lowest reported minor bound on the adaptive scope did not give compact quota recovery within its tested source geometry. Another owner map with a larger bound supplied the actual original. Preserve both statements at their exact scopes. [Proofs](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/PROOFS.md) · [Synthesis](../evidence/validation/D440_ADAPTIVE_OWNER_LATTICES/SYNTHESIS.md)

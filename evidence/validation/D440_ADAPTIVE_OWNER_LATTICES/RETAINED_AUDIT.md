@@ -1,0 +1,27 @@
+# D440 independent retained audit
+
+**PASS at PROVISIONAL Discovery scope.** The auditor read the single [bound freeze](FROZEN.json) and every completed attempt receipt after dispatch had closed. It imported neither the explorer nor its graph builder, reconstructed exact frozen graph identities and removed-name plans, and performed no candidate traversal. The unchanged [original-target checker](../../../lcl/verify.py) independently verified each full original. [Admission](ADMISSION.md) · [Auditor](audit.py) · [Compact audit receipt](RETAINED_AUDIT.json)
+
+| Scope | Attempts | Separating attempts | Compact positives | Menu complete | INCOMPLETE |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Retained lexicographic | 28 | 27 | 11 | 25 | 3 |
+| Retained adaptive | 28 | 25 | 6 | 27 | 1 |
+| Holdout lexicographic | 60 | 6 | 0 | 27 | 33 |
+| Holdout adaptive | 60 | 6 | 1 | 28 | 32 |
+| Total | 176 | 64 | 18 | 107 | 69 |
+
+The 88 paired root/cap comparisons have exactly equal coarse exposure, with 113 common vectors (28 retained and 85 topology-derived holdouts). Modes differ in their admitted owner menus and subsequent compact checks. The 107 completed menus include algorithm-specific subcaps; they are neither owner census nor original negatives. The 69 incomplete receipts are 58 shared event limit stops and 11 local compact source-slice stops. The audit verified every retained signed owner map, defining equation, literal reduced integer row, selected independent rows and pivot minor, row signs and exceptional-column norms, and basis rank, spanning dimension and kernel equations. It independently detected named forced equalities by testing the full actual signed row span. Where a lift was retained, both the theorem certificate and shorter attained seed passed signed physical inventories and exact ratio, height and quota-metric calculations.
+
+The 18 compact certificates occupy 12 distinct rooted comparisons and ten actual named originals (A, B, C, E, G, H, K, P04, P08 and P09). Four certificates use the attained seed directly; 14 use an enumerated complete source assignment, including all eight receipts with positive nonroot even remainder. Each compact success passed the original size, literal pair-placement and unchanged original checks. The adaptive comparison contributes the sole holdout certificate, K at the maximum-quota root and cap four. Five retained compact-positive roots are lexicographic-only in the matched observed menus (E, G, H, P08 and P09); six retained positives are shared. No capacity failure here implies impossibility under new ownership, other roots or larger menus.
+
+Charged totals are 13,439,705 combined events, 8,336 matrix evaluations, 46,098 complete-source trials, 966 tested pair placements, 46.921875 worker CPU seconds, 57.4902674 summed attempt elapsed seconds and 645,962 raw receipt bytes. Observed single-attempt maxima were 200,000 events, 1,024 matrices, 4,096 source charges, 144 pair trials, 0.609375 CPU seconds and 0.610139 elapsed seconds. Returned resource bindings and the separate disposable native denial support the limits; the audit did not continuously observe each process's memory. Bound data are in the matched frozen release and local raw receipt directory. The admission and dispatch result file SHA-256 values are 7a1991ac5eaaf609ff3cb115d60780a54758d48ec9e9996449f52db5c1712ac6 and 5350d946bb662ef5a3ad2a2b52ae9812fe11c3636a9c81adf5e241630cb7838e. Auditor SHA-256 is c5c958e726dfd4c7e51bbae0731340a77b26ff3bf214eb8e57136ba44f1c29df.
+
+The audit does not promote scientific evidence, certify reported exhaustion, or establish residual membership or ordinary coverage.
+
+The published [result index](RESULTS.json) binds all 176 raw receipt byte counts and SHA-256 values. I independently matched those hashes, reported statuses, counters, coarse and separating counts and compact indicators to the local raw records. All six published [selected receipts](SELECTED_RECEIPTS.json) agree with the corresponding decoded local records. The dispatch ledger contains the same 176 distinct IDs, each returning zero.
+
+## Independent synthesis checks
+
+The K maximum-root cap-four lanes both traversed 17 coarse vectors and 544 matrix evaluations. The adaptive compact witness follows two literal same-class swaps, a determinant bound 30 with pivot determinant 5, and source assignments within height 17. Its shorter attained lift had height 46. The other retained adaptive map with bound 9 finished its compact source menu without a certificate. The lexical compact menu stopped at source slices. This contrast depends on the witnessed candidate and actual source/owner menus.
+
+I checked the K reciprocal-sibling argument on the actual frozen base. Both leaves occur at s:2 with parent rank 12 and own each other's physical edge. No external row can use either owner's coordinate and neither is an endpoint of an outside edge. Thus swapping their literal ranks 3 and 9 preserves every signed equation and the whole occupied palette. The old rank-three actual quota host has no allowed pair in the unchanged unused stock {2,7,14,15,16}; the rank-nine quota host uses 2 and 7, and the actual root leaves use 14,15,16. This is an exact transferable two-leaf interface under the stated sibling/owner condition. The named original is checked and remains provisional evidence about this comparison. The B alternative and D root contrast also match the retained source. [Synthesis](SYNTHESIS.md)
