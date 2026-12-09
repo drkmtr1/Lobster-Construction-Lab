@@ -231,3 +231,7 @@ An administrative reviewer helper inadvertently resolved as a PowerShell remove 
 ## D397 relative CLI path under changed native child working directory
 
 Initial qualification used absolute fixture paths and missed the actual relative CLI invocation. The first scientific native launch could not open its roster before any candidate. Resolve the controlled subtree before deriving child paths, qualify the actual relative input path and bind split recovery to preserved failed bytes. [Recovery](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/RECOVERY_ADMISSION.md) · [Independent regression](../evidence/validation/D397_SPARSE_DEFECT_RECONSTRUCTION/RECOVERY_READINESS.md)
+
+## D436 native reserve and lazy import identity
+
+Before creating an attempt validate common drain reserves against both per-worker and aggregate hard caps and compare them to the exact currently issued contract. During R1 the legacy controller import deterministically prepended a duplicate first directory after the first capture. Initialize that exact module before capture and retain strict identity comparison. The fixed controls detect a genuine new lookup root. [Recovery](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/RECOVERY.md) · [Retained continuity](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/R1_CONTINUITY_REVIEW.md) · [Prevention review](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PREVENTION_REVIEW.md)

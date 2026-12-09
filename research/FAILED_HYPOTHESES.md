@@ -2392,3 +2392,7 @@ A fixed compact displacement vector cannot supply an independently varied full n
 ## D435 scoped isolated-stock and aggregate restrictions
 
 Fixed-stock isolated imbalanced adjacent pairs require the stated suffix-dependent reserve and compound it along consecutive pairs. Exact aggregate side feasibility does not guarantee joint stock and incidence allocation. The held H4 top-two obstruction applies to its original fixed geometry, and the reviewed changed geometry supplies its exact grafts. These restrictions have no ordinary negative implication. [Proofs](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/PROOFS.md) · [Independent mathematical review](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/MATH_REVIEW.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)
+
+## D436 restrictions in a fixed outer geometry
+
+An independently graceful outer requires every actual edge to cross the cut and its weight-one owner forces a unique possible gap. For a general defective outer, exact residue totals and the descending count recurrence do not by themselves give a cut, as shown by the named five-edge adverse tree. The frozen H2:N2 restricted nonfinding holds only within the audited provisional menu. [Proofs](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md) · [Evidence](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/AUDIT.md)

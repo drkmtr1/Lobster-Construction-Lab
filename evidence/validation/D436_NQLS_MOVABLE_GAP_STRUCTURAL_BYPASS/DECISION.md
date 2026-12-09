@@ -35,3 +35,9 @@ Gap and bridge release changes supplied operands while keeping actual quotas. D3
 Develop symbolic suppliers and carry exact prior scopes before the only conditional comparison of changed cuts and actual decompositions. Endpoint return does not settle the held branched cases. M05:z0:N4 remains historically unentered. Measure matched new positives and completed restrictions, and preserve unvisited or incomplete scopes. [Frozen originals](FROZEN.json) · [Mathematical challenge](MATH_REVIEW.md)
 
 S07 bridge is independently selectable actual structural cuts and reusable star ports. Gap is complete independent compatible supply and structural closure on fixed R₀ or a proved ordinary bypass. Exit on reviewed resolution or the sole admitted comparison with reviewed synthesis. No successor.
+
+## Actual effects and terminal boundary
+
+The finite comparison establishes provisional matched compatibility changes and the reviewed synthesis supplies exact bounded and unbounded mechanism statements. The accepted ordinary union and original fixed residual are unchanged. I was invalidated before dispatch, R1 sealed and retained audit passed, and R2/R3 closed unused. [Results](RESULTS.json) · [Audit](AUDIT.md) · [Reviewed synthesis](SYNTHESIS_REVIEW.md) · [Closeout](CLOSEOUT.md)
+
+**STOP for independent Director C01/S04 on D436.**

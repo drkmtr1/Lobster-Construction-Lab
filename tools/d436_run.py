@@ -1,6 +1,7 @@
 """Run a single admitted D436 roster through the accepted native supervisor."""
 import argparse
 from dataclasses import asdict
+from importlib import import_module
 import os
 from pathlib import Path
 import shutil
@@ -41,6 +42,9 @@ def checkout():
 
 
 def source_identities():
+    # Initialize the exact legacy native import before capturing the controller's
+    # import order. The worker still starts independently with -I -B -S.
+    import_module("tools.d403_run")
     exe = Path(sys.executable).resolve()
     paths = [*(ROOT / p for p in SOURCES), exe]
     paths.extend(path for path in sorted(exe.parent.iterdir()) if path.is_file() and

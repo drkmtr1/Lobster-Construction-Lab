@@ -304,7 +304,38 @@ def audit_controls(rows):
     return checked
 
 
-def audit_run(freeze_path, run, allocation):
+def audited_continuity(custody_raw, preparation_raw, admission_raw, allocation, reproduction):
+    custody, prep = parse(custody_raw), parse(preparation_raw)
+    if custody["source_continuity"] is True:
+        expect(reproduction is None, "A separate continuity disposition was not needed")
+        return dict(original_flag=True, retained_scope="UNQUALIFIED_FOR_SCIENTIFIC_PROMOTION")
+    expect(allocation == "R1" and reproduction is not None and custody["source_continuity"] is False,
+           "Original continuity flag remains failed")
+    evidence_raw = reproduction.read_bytes()
+    expect(identity(evidence_raw) == {"bytes": 1899,
+           "sha256": "6214434f7a48f9122b48d871501d27e6cf0b113643ed4b46129052dea08424b7"},
+           "Only the exact independently reproduced R1 import effect may be scoped to retained review")
+    r = parse(evidence_raw)
+    captured = prep["sources"]
+    original_order = captured["environment"]["ordered_runtime_sys_path"]
+    after_order = r["reproduced_order"]
+    expect(r["allocation"] == allocation and r["candidate_traversal"] is False and
+           r["original_source_continuity"] is False and r["custody"] == identity(custody_raw) and
+           r["prepared"] == identity(preparation_raw) and r["admission"] == identity(admission_raw) and
+           r["archive"] == custody["archive"] and r["admitted_pre_exact"] is True and
+           r["runner"] == captured["identity"][str(ROOT / "tools/d436_run.py")] and
+           r["source_file_count"] == len(captured["identity"]) and not r["file_changes"] and
+           not r["admission_file_changes"] and r["environment_changes"] == ["ordered_runtime_sys_path"] and
+           r["original_order"] == original_order and after_order == original_order[:1]+original_order and
+           after_order[0] == str(ROOT / "tools") and
+           list(dict.fromkeys(original_order)) == list(dict.fromkeys(after_order)) and
+           r["effective_search_order_unchanged"] is True,
+           "Forensic continuity input is not the exact reproduced parent import effect")
+    return dict(original_flag=False, reproduction=identity(evidence_raw),
+                retained_scope="Localized duplicate-first-path reconciliation. Exact retained checks only.")
+
+
+def audit_run(freeze_path, run, allocation, reproduction):
     freeze = freeze_path.read_bytes()
     public = parse((DOC / "FROZEN.json").read_bytes())
     expect(identity(freeze) == {k: public["private"][k] for k in ("bytes", "sha256")}, "Private freeze changed")
@@ -315,11 +346,14 @@ def audit_run(freeze_path, run, allocation):
     prepared_raw = (run / "PREPARED.json").read_bytes()
     prepared = parse(prepared_raw)
     expect(prepared["frozen"] == identity(freeze) and set(prepared["rows"]) == set(per_role), "Prepared freeze/role changed")
-    custody = parse((run / "CUSTODY.json").read_bytes())
+    custody_raw = (run / "CUSTODY.json").read_bytes()
+    admission_raw = (run / "RELEASE_GATE.json").read_bytes()
+    custody = parse(custody_raw)
     expect(custody["allocation"] == prepared["allocation"] == allocation and custody["prepared"] == identity(prepared_raw) and
-           custody["source_continuity"] is True and prepared["run"] == str(run.resolve()) and
+           custody["admission"] == identity(admission_raw) and prepared["run"] == str(run.resolve()) and
            custody["controller_reservation_charged"] == {"primitives": 500_000_000, "states": 5_000_000},
            "Prepared evidence or independent controller reservation changed")
+    continuity = audited_continuity(custody_raw, prepared_raw, admission_raw, allocation, reproduction)
     inventory = parse((run / f"{allocation}-inventory.json").read_bytes())
     archive_path = run / f"{allocation}-retained.zip"
     expect(file_identity(archive_path) == inventory["archive"] == custody["archive"], "Retained archive identity differs")
@@ -409,7 +443,7 @@ def audit_run(freeze_path, run, allocation):
             role_status[role] = dict(native=disposition, **parsed)
         checked_counters(dict(roll), dict(primitives=78_500_000_000, states=1_565_000_000, frames=44172))
         return dict(status="PASS", allocation=allocation, scope="Retained-only identity, resource, scope and witness checks. No traversal replay.",
-                    candidate_traversal=False, custody=custody["archive"], freeze=identity(freeze),
+                    candidate_traversal=False, custody=custody["archive"], freeze=identity(freeze), continuity=continuity,
                     archive_members=len(members), native=native["status"], peak=native["peak"],
                     active_processes_at_seal=native["active_processes"], observed=native["actual"],
                     charged=dict(roll), roles=role_status, witnesses=witnesses, historical_controls=audit_controls(rows))
@@ -421,6 +455,7 @@ def main():
     parser.add_argument("--controls-only", action="store_true")
     parser.add_argument("--run", type=Path)
     parser.add_argument("--allocation", choices=("I", "R1", "R2", "R3"))
+    parser.add_argument("--continuity-reproduction", type=Path)
     parser.add_argument("--out", required=True, type=Path)
     args = parser.parse_args()
     if args.controls_only:
@@ -431,7 +466,7 @@ def main():
                       candidate_traversal=False, checks=audit_controls(parse(freeze)["rows"]))
     else:
         expect(args.run is not None and args.allocation is not None, "Exact sealed attempt locator and allocation required")
-        result = audit_run(args.freeze, args.run, args.allocation)
+        result = audit_run(args.freeze, args.run, args.allocation, args.continuity_reproduction)
     with args.out.open("xb") as out:
         out.write(canonical(result))
     print(result["status"], result["scope"])

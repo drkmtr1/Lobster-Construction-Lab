@@ -2385,3 +2385,7 @@ Select an independent family of compact, adaptive or coupled numerical geometrie
 ## D435 arbitrary compatible source stock
 
 Independently select physical source stocks, shell placements and available inner ports across arbitrary actual spine words and quota profiles, then prove exact joint reconstruction and closure on the selected domain. Conditional consumers and guarded modules require a covering theorem. Preserve the original fixed complement and independent ordinary bypass, with the accepted D309/D335 reduction and open alternatives. [Closure worksheet](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/DECISION.md) · [Reviewed synthesis](../evidence/validation/D435_NQLS_INDEPENDENT_SOURCE_STOCK_TRANSPORT/SYNTHESIS_REVIEW.md)
+
+## D436 general compatible structural selection remains open
+
+To close MT-03/NQLS with MT-04, independently supply actual structural cuts, compatible shell geometry and literal inner ports across arbitrary branched spine words and quotas, with exact original reconstruction and closure wherever iterating. Guarded endpoint return and the exact changed-gap families do not supply arbitrary branch return. An exact independent ordinary bypass retains its separate route. The accepted union and original fixed D358 residual remain unchanged. [D436 decision](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/DECISION.md) · [Reviewed remaining scope](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS_REVIEW.md)

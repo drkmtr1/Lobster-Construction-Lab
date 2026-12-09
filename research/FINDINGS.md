@@ -11366,3 +11366,46 @@ Exact auxiliary ownership release preserves actual final incidence. Signed tripl
   ]
 }
 ```
+
+## D436 movable-gap candidates
+
+Exact reviewed movable-gap reconstruction, fixed-shell crossing selection, independent star ports, guarded endpoint renewal and a strict early-gap supplier at pinned geometry await Director disposition. All 18 retained finite positives stay PROVISIONAL. [Primary proofs](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md) · [Synthesis](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS.md) · [Independent review](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D436-MOVABLE-GAP",
+  "investigations": [
+    "D436"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Named movable-gap reconstruction and star port return",
+  "aliases": [
+    "corrected spectrum cut selector",
+    "independent leaf port",
+    "early gap"
+  ],
+  "mechanism": "Raw residue recurrence, actual crossing counts and named colored residual allocation",
+  "input": "Named bridge, independent outer rank map and star or other graceful inner, port rank",
+  "topology": "Actual lobster bridge components and guarded endpoint modules",
+  "domain": "Conditional ordinary reconstruction and independent early-cut pinned family",
+  "ports": "Actual bridge ends, every leaf-star rank, returned facing endpoint under alpha guards",
+  "resources": "Full corrected outer and inner palettes, physical center quotas and residual labels",
+  "output": "Complete original bijection and guarded repeatable endpoint return",
+  "exclusion": "No universal independent frame selection, arbitrary branch return or coverage expansion",
+  "dependencies": [],
+  "compatibility": [],
+  "supersedes": [],
+  "primary": [
+    "evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/PROOFS.md",
+    "evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/SYNTHESIS.md"
+  ],
+  "navigation": [
+    "evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/DECISION.md"
+  ],
+  "disposition": [
+    "research/FINDINGS.md::## D436 movable-gap candidates"
+  ]
+}
+```

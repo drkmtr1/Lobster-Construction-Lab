@@ -64,12 +64,13 @@
           "R05",
           "R1",
           "R14",
+          "R2",
           "R3"
         ],
         "start": 5
       },
       {
-        "end": 18,
+        "end": 20,
         "heading": "Exact mathematical state",
         "identifiers": [],
         "mentions": [
@@ -79,32 +80,37 @@
           "D384",
           "D398",
           "D400",
-          "D435"
+          "D435",
+          "D436",
+          "R1"
         ],
         "start": 15
       },
       {
-        "end": 22,
+        "end": 24,
         "heading": "Protected references and custody",
         "identifiers": [],
         "mentions": [
           "D435"
         ],
-        "start": 19
+        "start": 21
       },
       {
-        "end": 26,
+        "end": 28,
         "heading": "Retrieval and historical custody",
         "identifiers": [],
         "mentions": [],
-        "start": 23
+        "start": 25
       },
       {
-        "end": 29,
+        "end": 31,
         "heading": "One next action",
         "identifiers": [],
-        "mentions": [],
-        "start": 27
+        "mentions": [
+          "C01",
+          "D436"
+        ],
+        "start": 29
       }
     ],
     "docs/CONSTRUCTION_IMPLEMENTATION.md": [
@@ -18723,6 +18729,25 @@
         ],
         "mentions": [
           "D358"
+        ],
+        "start": 1
+      }
+    ],
+    "handoffs/CODEX-20261208-D436.md": [
+      {
+        "end": 7,
+        "heading": "D436 private Director handoff",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [
+          "C01",
+          "D435",
+          "H2",
+          "N2",
+          "R1",
+          "R2",
+          "R3"
         ],
         "start": 1
       }
@@ -39124,7 +39149,7 @@
         "start": 2675
       },
       {
-        "end": 2682,
+        "end": 2683,
         "heading": "D435 acceptance and workflow engineering",
         "identifiers": [
           "D435"
@@ -39136,6 +39161,19 @@
           "R3"
         ],
         "start": 2680
+      },
+      {
+        "end": 2686,
+        "heading": "D436 local disposition and STOP",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "start": 2684
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -43393,7 +43431,7 @@
         "start": 2388
       },
       {
-        "end": 2394,
+        "end": 2395,
         "heading": "D435 scoped isolated-stock and aggregate restrictions",
         "identifiers": [
           "D435"
@@ -43402,6 +43440,18 @@
           "H4"
         ],
         "start": 2392
+      },
+      {
+        "end": 2398,
+        "heading": "D436 restrictions in a fixed outer geometry",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [
+          "H2",
+          "N2"
+        ],
+        "start": 2396
       }
     ],
     "research/FINDINGS.md": [
@@ -49949,7 +49999,7 @@
         "start": 11264
       },
       {
-        "end": 11368,
+        "end": 11369,
         "heading": "D435 independent source stock and structural transport",
         "identifiers": [
           "D435"
@@ -49959,6 +50009,15 @@
           "D436"
         ],
         "start": 11317
+      },
+      {
+        "end": 11411,
+        "heading": "D436 movable-gap candidates",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [],
+        "start": 11370
       }
     ],
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": [
@@ -51773,7 +51832,7 @@
         "start": 263
       },
       {
-        "end": 273,
+        "end": 274,
         "heading": "30. D435 independently redistributed source stock",
         "identifiers": [
           "D435"
@@ -51783,6 +51842,17 @@
           "D436"
         ],
         "start": 269
+      },
+      {
+        "end": 279,
+        "heading": "31. D436 independent movable gaps and guarded structural return",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [
+          "C01"
+        ],
+        "start": 275
       }
     ],
     "research/MASTER_THEOREM_ROADMAP.md": [
@@ -51794,7 +51864,7 @@
         "start": 1
       },
       {
-        "end": 18,
+        "end": 20,
         "heading": "Current navigation",
         "identifiers": [],
         "mentions": [
@@ -51810,14 +51880,14 @@
         "start": 3
       },
       {
-        "end": 33,
+        "end": 35,
         "heading": "A. Universal objective",
         "identifiers": [],
         "mentions": [],
-        "start": 19
+        "start": 21
       },
       {
-        "end": 55,
+        "end": 57,
         "heading": "B. Current mathematical position",
         "identifiers": [],
         "mentions": [
@@ -51874,10 +51944,10 @@
           "R226",
           "R232"
         ],
-        "start": 34
+        "start": 36
       },
       {
-        "end": 68,
+        "end": 70,
         "heading": "Recent theorem interfaces, organized by mathematical use",
         "identifiers": [],
         "mentions": [
@@ -51890,10 +51960,10 @@
           "D323",
           "P3"
         ],
-        "start": 56
+        "start": 58
       },
       {
-        "end": 94,
+        "end": 96,
         "heading": "C. Accepted coverage and remaining complement",
         "identifiers": [],
         "mentions": [
@@ -51929,10 +51999,10 @@
           "D302",
           "D303"
         ],
-        "start": 69
+        "start": 71
       },
       {
-        "end": 109,
+        "end": 111,
         "heading": "D. Dependencies and bottlenecks",
         "identifiers": [],
         "mentions": [
@@ -51943,10 +52013,10 @@
           "D297",
           "D302"
         ],
-        "start": 95
+        "start": 97
       },
       {
-        "end": 120,
+        "end": 122,
         "heading": "E. Competing proof architectures",
         "identifiers": [],
         "mentions": [
@@ -51972,20 +52042,20 @@
           "D303",
           "N240"
         ],
-        "start": 110
+        "start": 112
       },
       {
-        "end": 127,
+        "end": 129,
         "heading": "F. Strategic priorities and research opportunities",
         "identifiers": [],
         "mentions": [
           "D322",
           "H01"
         ],
-        "start": 121
+        "start": 123
       },
       {
-        "end": 143,
+        "end": 145,
         "heading": "Algebraic theorem-closure route",
         "identifiers": [],
         "mentions": [
@@ -52001,10 +52071,10 @@
           "D392",
           "D428"
         ],
-        "start": 128
+        "start": 130
       },
       {
-        "end": 149,
+        "end": 151,
         "heading": "G. Research decision and outcome crosswalk",
         "identifiers": [],
         "mentions": [
@@ -52014,20 +52084,20 @@
           "D323",
           "D324"
         ],
-        "start": 144
+        "start": 146
       },
       {
-        "end": 157,
+        "end": 159,
         "heading": "H. Strategic reassessment",
         "identifiers": [],
         "mentions": [
           "D323",
           "D324"
         ],
-        "start": 150
+        "start": 152
       },
       {
-        "end": 275,
+        "end": 277,
         "heading": "I. Historical progression and source ownership",
         "identifiers": [],
         "mentions": [
@@ -52132,7 +52202,7 @@
           "D397",
           "D398"
         ],
-        "start": 158
+        "start": 160
       }
     ],
     "research/NEXT_TASK.md": [
@@ -64898,7 +64968,7 @@
         "start": 2381
       },
       {
-        "end": 2387,
+        "end": 2388,
         "heading": "D435 arbitrary compatible source stock",
         "identifiers": [
           "D435"
@@ -64908,6 +64978,17 @@
           "D335"
         ],
         "start": 2385
+      },
+      {
+        "end": 2391,
+        "heading": "D436 general compatible structural selection remains open",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [
+          "D358"
+        ],
+        "start": 2389
       }
     ],
     "research/R241_222_OFFSET_MENU.md": [
@@ -66972,13 +67053,24 @@
         "start": 227
       },
       {
-        "end": 233,
+        "end": 234,
         "heading": "D397 relative CLI path under changed native child working directory",
         "identifiers": [
           "D397"
         ],
         "mentions": [],
         "start": 231
+      },
+      {
+        "end": 237,
+        "heading": "D436 native reserve and lazy import identity",
+        "identifiers": [
+          "D436"
+        ],
+        "mentions": [
+          "R1"
+        ],
+        "start": 235
       }
     ],
     "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md": [
@@ -68298,8 +68390,8 @@
     },
     "STATE.md": {
       "entries": 6,
-      "sha256_lf": "7d209cb2c0dfa4fa990f067f64c352481ac7aa4b11e24a98564104a078ca2b8b",
-      "utf8_lf_bytes": 4397
+      "sha256_lf": "d2ee3e6d444b2ed3fb5623180c2994ab1eef66097a8180f4a7567f39d4f7b002",
+      "utf8_lf_bytes": 4746
     },
     "docs/CONSTRUCTION_IMPLEMENTATION.md": {
       "entries": 13,
@@ -70696,6 +70788,11 @@
       "sha256_lf": "ec71d560156d6fea3f4819a56d682416a14e2d5f629e7b8087fc216254c015de",
       "utf8_lf_bytes": 1795
     },
+    "handoffs/CODEX-20261208-D436.md": {
+      "entries": 1,
+      "sha256_lf": "11e2f691221db957973d1fff12b634b5bdb1dff7a1167eedbcddb7ab7e9eb4d3",
+      "utf8_lf_bytes": 1296
+    },
     "handoffs/CODEX-20261208-d423-shell-quotient-selection.md": {
       "entries": 1,
       "sha256_lf": "72d85cc696166fbf937f68e1e24aa1fbeb2787301de8603c04dd53976475919a",
@@ -71512,9 +71609,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 699,
-      "sha256_lf": "0bce84c91603403ffb42084515a140304564531522e0a9d50a40c0846d10a13b",
-      "utf8_lf_bytes": 521217
+      "entries": 700,
+      "sha256_lf": "69d752251387c412eb3be65d36af1fd964a2c107a4ea633c6a79600f8f1bc4e9",
+      "utf8_lf_bytes": 521943
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -71522,14 +71619,14 @@
       "utf8_lf_bytes": 13253
     },
     "research/FAILED_HYPOTHESES.md": {
-      "entries": 385,
-      "sha256_lf": "5f9ffbc3bf0b7c29284473def2e30a56a831e97c79799eb8c21fce0fd37fa307",
-      "utf8_lf_bytes": 307862
+      "entries": 386,
+      "sha256_lf": "96c6005f9e06bc947ceaee51a96e89c5fc3f0d37c9d33828597ae597800c71b5",
+      "utf8_lf_bytes": 308466
     },
     "research/FINDINGS.md": {
-      "entries": 507,
-      "sha256_lf": "674a3d0d7f8787002d7a1123acb606dbc55914433af215dfe88e0a8ef4230805",
-      "utf8_lf_bytes": 959395
+      "entries": 508,
+      "sha256_lf": "2b75968481b427c6f4020101d07a216795667560e376bcd93fe52e7786620847",
+      "utf8_lf_bytes": 961493
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -71602,14 +71699,14 @@
       "utf8_lf_bytes": 15240
     },
     "research/MASTER_PROOF_WORKING.md": {
-      "entries": 38,
-      "sha256_lf": "676a3e03346251d98bd61554c22364d8bf0c43d91dab211f5f544ed860a634de",
-      "utf8_lf_bytes": 68451
+      "entries": 39,
+      "sha256_lf": "1d4ef0d0b82732fd838ddcb3085b7a6314ef921f8e8299f468babc2c7186b57d",
+      "utf8_lf_bytes": 69761
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
       "entries": 13,
-      "sha256_lf": "1d81fe09f4f553821aed121d2fcb31368e3d049391244c38024c41d3deb72cff",
-      "utf8_lf_bytes": 66415
+      "sha256_lf": "ad95e30c88f6e0de7d184ab4293c7fb65acd79557d1ad69932f052721cbf51e9",
+      "utf8_lf_bytes": 66905
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
@@ -72147,9 +72244,9 @@
       "utf8_lf_bytes": 21911
     },
     "research/PROOF_OBLIGATIONS.md": {
-      "entries": 376,
-      "sha256_lf": "f39e335a848606eb365e51b6f99b56981c58e7695fe12d9bfe44983e8f4b3e57",
-      "utf8_lf_bytes": 339849
+      "entries": 377,
+      "sha256_lf": "c5b320c118d4d341937a0879ee7f6d3e672700db0aa71d37b581fc4f1c174295",
+      "utf8_lf_bytes": 340595
     },
     "research/R241_222_OFFSET_MENU.md": {
       "entries": 6,
@@ -72287,9 +72384,9 @@
       "utf8_lf_bytes": 8636
     },
     "research/RECURRING_DEFECTS.md": {
-      "entries": 52,
-      "sha256_lf": "90d73a9d838d2036a21349e66db3b4c906297636eb70c3f63706cdd02cbd86d4",
-      "utf8_lf_bytes": 52411
+      "entries": 53,
+      "sha256_lf": "406a1b22de0dcde595325a41f0d1cfea222227cab22d3b40e20bf667389043bd",
+      "utf8_lf_bytes": 53188
     },
     "research/ROOTED_CLUSTER_EXTERIOR_SHELL_COMPOSITION.md": {
       "entries": 6,

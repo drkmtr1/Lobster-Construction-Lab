@@ -2680,3 +2680,7 @@ The Director accepts D434 at exact symbolic and audited retained scope. MT-03/NQ
 ## D435 acceptance and workflow engineering
 
 D435 is Director-accepted at exact reviewed symbolic and audited retained-evidence scope. All numerical Discovery remains PROVISIONAL. I and R1–R3 stay closed. S04 retains MT-03/NQLS on fixed D358 R₀. The Director released only the Owner's five engineering work packages under zero scientific allocation. No D436 execution, historical traversal or scientific successor. [Separate D435 acceptance](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/D435_ACCEPTANCE.md) · [Engineering reconciliation](../evidence/validation/LCL_WORKFLOW_OPTIMIZATION_20261208/RECONCILIATION.md)
+
+## D436 local disposition and STOP
+
+The Director separately accepted the earlier engineering candidate before D436. D436 retained MT-03/NQLS and MT-04 coupling. I failed before dispatch, R1 completed the sole bounded comparison, and R2–R3 closed unused. The localized provenance correction preserved the original flag and retained bytes. Numerical Discovery is PROVISIONAL; symbolic results await Director disposition. [Separate engineering acceptance](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/ENGINEERING_ACCEPTANCE.md) · [Decision](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/DECISION.md) · [Closeout](../evidence/validation/D436_NQLS_MOVABLE_GAP_STRUCTURAL_BYPASS/CLOSEOUT.md)
