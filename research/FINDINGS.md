@@ -10983,3 +10983,56 @@ The exact unit-point normal form unifies arbitrary allowed affine leaf slots wit
   "supersedes": []
 }
 ```
+
+
+## D429 independent smaller baselines and multi-host layers
+
+A nonnegative affine unit-token layout projects to an independently graceful named baseline. Exact old-row gap signatures, each new token’s span and formal start, and acyclic vertex and edge precedence select compatible programs in this architecture. Shared-gap mixed-pair stars and direct-sum alpha grafts give scoped independent supply and renewal. The three-host span restriction and all reviewed new theorems are pending Director review. Finite matched results remain PROVISIONAL. [Primary proofs](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/PROOFS.md) · [Structural supply](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS.md) · [Synthesis review](../evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS_REVIEW.md)
+
+```lcl-capability
+{
+  "schema": 1,
+  "id": "K-D429-NQLS-BASE-FIRST-LAYERS",
+  "investigations": [
+    "D429"
+  ],
+  "kind": "exact-extractor",
+  "status": "pending",
+  "title": "Exact base-first colored layer compatibility and scoped renewal",
+  "aliases": [
+    "base-first NQLS",
+    "dormant-gap signatures",
+    "multi-host layers",
+    "alpha graft"
+  ],
+  "mechanism": "Project an affine unit-token layout to its exact named zero baseline, then certify independent local directions and both global orders.",
+  "input": "An actual marked caterpillar skeleton, support, parity and quota order, sheet bounds, and an independently graceful literal baseline.",
+  "topology": "Actual physical hosts and marked names, including demoted vertices. Exact mixed-pair stars and compatible alpha grafts under their stated branch and port conditions.",
+  "domain": "Fixed affine unit-token architecture with exact physical layer payroll and supplied baseline. Scoped independent multi-pair stars and alpha-graft renewal.",
+  "ports": "Actual token owners and fixed structural extreme and facing graft ports.",
+  "resources": "Old signed kernels, local span and spectral starts, global vertex and difference orders, both complete literal inventories.",
+  "output": "Exact named whole-sheet certificates for selected orders, and scoped structural composition.",
+  "exclusion": "Universal independent baseline selection, complementary coverage and structural closure remain open. All new Discovery PROVISIONAL.",
+  "dependencies": [
+    "K-D428-NQLS-COLORED-KERNEL"
+  ],
+  "compatibility": [],
+  "primary": [
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/PROOFS.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS.md"
+  ],
+  "disposition": [
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/MATH_REVIEW.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYMBOLIC_SYNTHESIS_REVIEW.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/SYNTHESIS_REVIEW.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/CLOSEOUT.md"
+  ],
+  "navigation": [
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/DECISION.md",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/RESULTS.json",
+    "evidence/validation/D429_NQLS_BASE_FIRST_LAYER_SYNTHESIS/WITNESS_INDEX.json"
+  ],
+  "supersedes": []
+}
+```
