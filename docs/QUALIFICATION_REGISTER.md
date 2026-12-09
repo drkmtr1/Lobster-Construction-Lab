@@ -8,9 +8,11 @@ List applicable records with `rg --files evidence -g qualification_record.json -
 
 ## Reuse during the normal packet cycle
 
-Use the packet's existing applicability field to answer: which executed evidence applies, what changed, which paths are unchanged, what is excluded, and which affected controls are required. Link that decision at admission and closeout instead of writing another narrative. `python tools/lcl_workflow.py qualification --record <record.json>` is the common read-only entry point. Do not backfill a legacy record to imply qualification or reviewer independence that was not observed. Reuse reduces repeated work only where provenance, environment and behavior actually match.
+Use the packet's existing applicability field to answer: which executed evidence applies, what changed, which paths are unchanged, what is excluded, and which affected controls are required. Link that decision at admission and closeout instead of writing another narrative. Read the applicable qualification record and its executed evidence directly. Do not backfill a legacy record to imply qualification or reviewer independence that was not observed. Reuse reduces repeated work only where provenance, environment and behavior actually match.
 
 ## Exact component applicability
+
+Bind the actual direct path and compare it to prior executed evidence directly. The following utility interfaces are historical references for retained qualification records.
 
 `execution-identity --spec <identity-spec.json>` through the workflow utility binds the explicitly named files, declared import roots and environment. The spec has schema 1 and contains `files`, `import_roots` and `environment` mappings. Include actual native libraries, runtime, checker and scientific adapter dependencies where they affect behavior. The scan detects changes in the declared roots. It still requires a reviewed declaration of the roots and dependencies used by the actual instrument.
 

@@ -9,7 +9,7 @@ This is a template, not authority. Fill every applicable field with actual value
 
 ## Source binding and single-record ownership
 
-For a new draft, use `python tools/lcl_workflow.py --out <vacant-file> packet-new --task-id <ID> --ref <verified-SHA>` (add `--hybrid` when applicable) to capture actual source headings/identities. Fill this complete prose packet and link its single decision and resource account. JSON lint is optional administrative support, never a replacement for the full S06 prompt or admission. Preserve every issued contract at its original identity. No automatic policy-version substitution.
+Bind actual governing document versions and source identities directly to the verified checkpoint. Fill this complete prose packet and link its single decision and resource account. Preserve every issued contract at its original identity. No automatic policy-version substitution.
 
 ## Exact scientific question and mathematics
 - Mode(s), exact named original domain or bounded Discovery uncertainty/envelope, restrictions and changed assumptions; all actual available premises, derivations, formulas, interfaces and counterexamples. Identify independently supplied operands, reconstruction/termination where applicable. Explicitly state what is NOT claimed.

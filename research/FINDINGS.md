@@ -11412,7 +11412,7 @@ Exact reviewed movable-gap reconstruction, fixed-shell crossing selection, indep
 
 ## D437 symbolic interval-permutation supplier
 
-At the earlier-gap pins, actual terminal and payment intervals are forced to separate. The upper interval has exact cycle and quota criteria. Independent lower modules give heterogeneous unscaled sufficient domains and, on fixed-final-quota rays satisfying the moment and upper test, a constructive common magnification with the independently supplied larger inner. Candidate Development pending Director review. [Proof](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md) · [Independent challenge](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/REVIEW.md)
+At the earlier-gap pins, actual terminal and payment intervals are forced to separate. The upper interval has exact cycle and quota criteria. Independent lower modules give heterogeneous unscaled sufficient domains and, on fixed-final-quota rays satisfying the moment and upper test, a constructive common magnification with the independently supplied larger inner. Director-accepted at exact reviewed symbolic scope. [Separate acceptance](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D437_ACCEPTANCE.md). [Proof](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md) · [Independent challenge](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/REVIEW.md)
 
 ```lcl-capability
 {
@@ -11422,7 +11422,7 @@ At the earlier-gap pins, actual terminal and payment intervals are forced to sep
     "D437"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Forced displacement intervals and guarded early-gap permutation supply",
   "aliases": [
     "upper interval cycles",
@@ -11446,7 +11446,7 @@ At the earlier-gap pins, actual terminal and payment intervals are forced to sep
     "evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/PROOFS.md"
   ],
   "disposition": [
-    "research/FINDINGS.md::## D437 symbolic interval-permutation supplier"
+    "evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D437_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/DECISION.md"

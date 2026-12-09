@@ -21,7 +21,7 @@ Use the [current baseline](../docs/LCL_DIRECTOR_POLICY_BASELINE.md) and [executi
 
 ## Shared facts and measured effort
 
-Link the existing packet/decision/account/manifest. Generate a factual fragment with `python tools/lcl_workflow.py handoff --record <closeout_facts.json>` only when that explicit record is needed; otherwise reference the existing data. Do not transcribe the same totals into several editable ledgers. Generated text grants no scientific disposition. Report observed administrative effort, context size and intervention/drift incidents in existing task accounting where available; retain unknowns and actual scope. No extra benchmark run or claim that CPU time measures total work.
+Link the existing packet, decision, account and applicable evidence directly. Keep the handoff concise and the scientific disposition explicit. Report the reviewed commit, the verified live GitHub SHA and any local custody or publication blocker. Preserve actual resource and support accounting in its existing record.
 
 ## Work and checks
 

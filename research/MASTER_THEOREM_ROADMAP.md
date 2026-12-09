@@ -3,7 +3,7 @@
 ## Current navigation
 
 - **Latest completed:** D437. [Local closeout](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/CLOSEOUT.md)
-- **Latest Director acceptance:** D436 at `66a3f7adc33e8b96c9f14114d0633c05d5bb99c8`. [Separate acceptance](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D436_ACCEPTANCE.md).
+- **Latest Director acceptance:** D437 at `9222cfc5557be909fbc04668cfcdfbe025459f94`, exact reviewed symbolic scope. [Separate acceptance](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/D437_ACCEPTANCE.md).
 
 - **Latest retained mathematical acceptance:** R05 at `830175ce4f6de779b534c818b28d236ae3daa860`. [R05 acceptance](../evidence/validation/A7_CPS_R05_RETAINED_EVIDENCE/R05_ACCEPTANCE.md)
 - **Primary objective:** MT-03/NQLS independent supply and universal structural closure. [Current closure worksheet](../evidence/validation/D437_INTERVAL_PERMUTATION_SYNTHESIS/DECISION.md) · [Original D358 residual and alternate A7 and A4](../evidence/validation/D358_ALGEBRAIC_CERTIFICATE_SELECTION/DECISION.md).

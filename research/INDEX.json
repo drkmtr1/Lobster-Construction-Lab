@@ -22,26 +22,26 @@
         "heading": "Routine workflow",
         "identifiers": [],
         "mentions": [
-          "H01",
-          "H02",
-          "H04",
-          "R11"
+          "H01"
         ],
         "start": 9
       },
       {
-        "end": 21,
+        "end": 25,
         "heading": "Execution and evidence",
         "identifiers": [],
-        "mentions": [],
+        "mentions": [
+          "H02",
+          "H04"
+        ],
         "start": 18
       },
       {
-        "end": 24,
+        "end": 28,
         "heading": "Cross-agent roles",
         "identifiers": [],
         "mentions": [],
-        "start": 22
+        "start": 26
       }
     ],
     "STATE.md": [
@@ -57,10 +57,10 @@
         "heading": "Checkpoints and authority",
         "identifiers": [],
         "mentions": [
-          "C02",
           "D358",
           "D436",
           "D437",
+          "H01",
           "R05",
           "R1",
           "R14"
@@ -441,62 +441,60 @@
     ],
     "docs/OPERATIONS.md": [
       {
-        "end": 4,
+        "end": 2,
         "heading": "Experiments, verification, and recovery",
         "identifiers": [],
         "mentions": [],
         "start": 1
       },
       {
-        "end": 12,
+        "end": 8,
         "heading": "Direct Python research",
         "identifiers": [],
         "mentions": [
-          "D437",
-          "R14"
+          "H01"
         ],
-        "start": 5
+        "start": 3
       },
       {
-        "end": 37,
+        "end": 14,
         "heading": "Administrative workflow",
         "identifiers": [],
-        "mentions": [
-          "H01",
-          "P04"
-        ],
-        "start": 13
+        "mentions": [],
+        "start": 9
       },
       {
-        "end": 47,
+        "end": 18,
         "heading": "Reusable native execution",
         "identifiers": [],
         "mentions": [],
-        "start": 38
+        "start": 15
       },
       {
-        "end": 51,
+        "end": 22,
         "heading": "Private Director review package",
         "identifiers": [],
         "mentions": [],
-        "start": 48
+        "start": 19
       },
       {
-        "end": 59,
+        "end": 26,
         "heading": "Comparable-work measurement",
         "identifiers": [],
         "mentions": [],
-        "start": 52
+        "start": 23
       },
       {
-        "end": 63,
+        "end": 30,
         "heading": "V5 evidence collector",
         "identifiers": [],
-        "mentions": [],
-        "start": 60
+        "mentions": [
+          "H02"
+        ],
+        "start": 27
       },
       {
-        "end": 93,
+        "end": 60,
         "heading": "Commands",
         "identifiers": [],
         "mentions": [
@@ -505,44 +503,44 @@
           "P4",
           "R226"
         ],
-        "start": 64
+        "start": 31
       },
       {
-        "end": 112,
+        "end": 79,
         "heading": "Declared limits",
         "identifiers": [],
         "mentions": [],
-        "start": 94
+        "start": 61
       },
       {
-        "end": 120,
+        "end": 87,
         "heading": "Reproducible records",
         "identifiers": [],
         "mentions": [],
-        "start": 113
+        "start": 80
       },
       {
-        "end": 136,
+        "end": 103,
         "heading": "Cancellation and resume",
         "identifiers": [],
         "mentions": [
           "B2-EXACT-DIRECTORY"
         ],
-        "start": 121
+        "start": 88
       },
       {
-        "end": 142,
+        "end": 109,
         "heading": "Acceptance and review",
         "identifiers": [],
         "mentions": [],
-        "start": 137
+        "start": 104
       },
       {
-        "end": 145,
+        "end": 112,
         "heading": "Handoff and Git synchronization",
         "identifiers": [],
         "mentions": [],
-        "start": 143
+        "start": 110
       }
     ],
     "docs/QUALIFICATION_REGISTER.md": [
@@ -564,7 +562,7 @@
         "start": 9
       },
       {
-        "end": 17,
+        "end": 19,
         "heading": "Exact component applicability",
         "identifiers": [],
         "mentions": [],
@@ -39209,7 +39207,7 @@
         "start": 2688
       },
       {
-        "end": 2696,
+        "end": 2697,
         "heading": "Owner restores GitHub synchronization after D437",
         "identifiers": [
           "D437"
@@ -39219,6 +39217,21 @@
           "D436"
         ],
         "start": 2692
+      },
+      {
+        "end": 2704,
+        "heading": "Owner mathematics-first execution after D437",
+        "identifiers": [
+          "D437"
+        ],
+        "mentions": [
+          "D358",
+          "H01",
+          "H02",
+          "H05",
+          "R14"
+        ],
+        "start": 2698
       }
     ],
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": [
@@ -68462,13 +68475,13 @@
   "sources": {
     "AGENTS.md": {
       "entries": 5,
-      "sha256_lf": "0e744024f61645875c16c2c876e439ca5e18a6b883918bce86e903d1d8fe8eaa",
-      "utf8_lf_bytes": 5808
+      "sha256_lf": "b4d8c932a54a3b5e9ec2f83bdd4ed951905c3a5d104cabe20f8ad1d494429cd1",
+      "utf8_lf_bytes": 5952
     },
     "STATE.md": {
       "entries": 6,
-      "sha256_lf": "95bd35929c0fbd5dcdeaf180dba72ec4c5e0d7b88cce518567c58dc0cffd888b",
-      "utf8_lf_bytes": 4949
+      "sha256_lf": "b1a2ba829cc94595e8306232d894b19283e1e25532f41292684bcb07cfd4bd99",
+      "utf8_lf_bytes": 5076
     },
     "docs/CONSTRUCTION_IMPLEMENTATION.md": {
       "entries": 13,
@@ -68487,13 +68500,13 @@
     },
     "docs/OPERATIONS.md": {
       "entries": 13,
-      "sha256_lf": "74b94e360e6415784d75ac7ac197cb35179ecdc2fe3ed3d76ca9b52469089391",
-      "utf8_lf_bytes": 21614
+      "sha256_lf": "4c555eeac7be3c47ed30383f713b4d4d3979932e1089df9055e795fec7497fcf",
+      "utf8_lf_bytes": 13227
     },
     "docs/QUALIFICATION_REGISTER.md": {
       "entries": 3,
-      "sha256_lf": "4cc575420fb86eca7655f9199929259f1f9ced791a357fa0c2a61cbc18489e09",
-      "utf8_lf_bytes": 4448
+      "sha256_lf": "aa75a79340aeba1fec7b78d8c19fb6a018ef4101e7dedaa2c9acb1f18ae17720",
+      "utf8_lf_bytes": 4596
     },
     "docs/RESEARCH_PLAN.md": {
       "entries": 10,
@@ -70952,8 +70965,8 @@
     },
     "handoffs/CONTINUITY_TEMPLATE.md": {
       "entries": 6,
-      "sha256_lf": "d2a43d7023f24159e106edc49d83b69bf923e3389e126aa1e610abfde231fc6f",
-      "utf8_lf_bytes": 2918
+      "sha256_lf": "8369afa0000bca050a7e72da33473da7576b18bdd3a5a6928232610509ff9f3b",
+      "utf8_lf_bytes": 2656
     },
     "handoffs/HANDOFF_TEMPLATE.md": {
       "entries": 7,
@@ -70972,8 +70985,8 @@
     },
     "handoffs/RESEARCH_PACKET_TEMPLATE.md": {
       "entries": 8,
-      "sha256_lf": "d7793d6f9763c9c5939a01d480bde914141a23b5376d7edb5bbd57607912f1da",
-      "utf8_lf_bytes": 7884
+      "sha256_lf": "a39c26ce27244154941a00101d8e32af4f276235dddd701dcebc711c44df7ca4",
+      "utf8_lf_bytes": 7681
     },
     "research/AFFINE_CYCLE_CROSS_INTERIOR_ODD_SUPPLY.md": {
       "entries": 12,
@@ -71691,9 +71704,9 @@
       "utf8_lf_bytes": 6770
     },
     "research/DECISIONS.md": {
-      "entries": 702,
-      "sha256_lf": "b9407e1c7b9ab8df0f5f4cf600176f9aff69aea8aec9b50c048e1b8bb2d7bccf",
-      "utf8_lf_bytes": 524126
+      "entries": 703,
+      "sha256_lf": "dffe6f7812bd6a41313d6c86378140c9b182eac2db18b7987287d0ac9bf146ce",
+      "utf8_lf_bytes": 526014
     },
     "research/DIRECT_JOINT_FIXED_MARK_ALLOCATION.md": {
       "entries": 7,
@@ -71707,8 +71720,8 @@
     },
     "research/FINDINGS.md": {
       "entries": 509,
-      "sha256_lf": "5ecad8856a204aeb7d5656440b57c42a4e6974dde64a0d578da95b53c63f6e40",
-      "utf8_lf_bytes": 963829
+      "sha256_lf": "b90917a204c81dfe669328091ef45fa902c18d9a7a2b71ced6adb527c65686c8",
+      "utf8_lf_bytes": 963943
     },
     "research/FINITE_BAND_HETEROGENEOUS_PAIR_SUPPLY.md": {
       "entries": 8,
@@ -71787,8 +71800,8 @@
     },
     "research/MASTER_THEOREM_ROADMAP.md": {
       "entries": 13,
-      "sha256_lf": "be02f43fdaeb8d7c6cb4f48154004b836cf5902030f712c96ae1835fa51a544e",
-      "utf8_lf_bytes": 66893
+      "sha256_lf": "ff064a8be6d89f0450110bec1f8aa79e32197cd81d69a91144982249ecc55d6f",
+      "utf8_lf_bytes": 66924
     },
     "research/NEXT_TASK.md": {
       "entries": 6,
