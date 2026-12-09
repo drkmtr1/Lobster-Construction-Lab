@@ -1,0 +1,356 @@
+{
+  "artifacts": [
+    {
+      "bytes": 5647,
+      "path": "runs/d428-nqls-a928/kernel-support/FAILED_PROJECTION_UNBOUND.py",
+      "sha256": "96b8aba03e0b12604d77425652a998e04341db7e39a621a980b9d170bc0d1a0e"
+    },
+    {
+      "bytes": 807,
+      "path": "runs/d428-nqls-a928/kernel-support/FAILED_PROJECTION_UNBOUND.stderr.txt",
+      "sha256": "917ff0cfdd0a64395c5cc57eb55a3887a2d16e0c181c77a00fab2438744e51d0"
+    },
+    {
+      "bytes": 5568,
+      "path": "runs/d428-nqls-a928/kernel-support/FAILED_TEST_ARITY.py",
+      "sha256": "45849dffe39b65ad7c89d6bc15ecf871a04c34642881108ad82d0dacda56def2"
+    },
+    {
+      "bytes": 7288,
+      "path": "runs/d428-nqls-a928/kernel-support/FIXED_CONTROLS_PRE_FINAL.json",
+      "sha256": "44044fe3316aae98f8083768a1c9c73a241fa45115213b96d6f0396b204e366e"
+    },
+    {
+      "bytes": 5571,
+      "path": "runs/d428-nqls-a928/kernel-support/FIXTURES.py",
+      "sha256": "cdd8235cd71af0a4d62b2674b44ae9dde842a39a87047c996888e6babe3c0cc9"
+    },
+    {
+      "bytes": 2491,
+      "path": "runs/d428-nqls-a928/kernel-support/KERNEL_RECEIPT_FINAL.json",
+      "sha256": "eb0183fc94e7694ce2f43547454c044d3d9ff37a4cf490d870c3cefba167a0bc"
+    },
+    {
+      "bytes": 5659,
+      "path": "runs/d428-nqls-a928/kernel-support/PROJECTION_FIXTURES.py",
+      "sha256": "b0a4beefb8ca3f6abee25cea31dfb7e64e88eeac7e0d570f843adc0b9647528b"
+    },
+    {
+      "bytes": 5671,
+      "path": "runs/d428-nqls-a928/kernel-support/PROJECTION_FIXTURES_FINAL.py",
+      "sha256": "99dddbc327c6bee7dc31c209bd38ad2c8ac735369d90475e00feb6f43365060a"
+    },
+    {
+      "bytes": 4555,
+      "path": "runs/d428-nqls-a928/kernel-support/PROJECTION_RECEIPT.json",
+      "sha256": "76b334e73c77ce1160dcf7bb8055e48b257ba56519f715226881a650f3807294"
+    },
+    {
+      "bytes": 4559,
+      "path": "runs/d428-nqls-a928/kernel-support/PROJECTION_RECEIPT_FINAL.json",
+      "sha256": "d9aa6437e5046b03a1b00f8f0cbbdbd1c0a8148952769e0ed58fd81a9a4dffd8"
+    },
+    {
+      "bytes": 4322,
+      "path": "runs/d428-nqls-a928/kernel-support/RECEIPT.json",
+      "sha256": "c6c68e7a58630480b3656220673c1ceb1d58ddcdcaea9010bfd2292942d7ddd3"
+    }
+  ],
+  "binding_revision": "Reran the unchanged fixed operands against final engine and input identities and the qualification-04 disposable native result.",
+  "controls": {
+    "invalid_projection": {
+      "rejected_row": {
+        "edge": [
+          "v2",
+          "v3"
+        ],
+        "inside": [
+          1
+        ],
+        "ordinal": 3,
+        "preceding": [
+          2
+        ],
+        "reason": "EDGE_EQUATION",
+        "valid": false
+      },
+      "source": "D407 fixed nonstrong P6",
+      "weights": [
+        4,
+        2,
+        1,
+        2
+      ]
+    },
+    "kernel": {
+      "D362_type_I": [
+        [
+          3,
+          [
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        [
+          6,
+          [
+            5
+          ],
+          [
+            4,
+            2,
+            1
+          ]
+        ],
+        [
+          7,
+          [
+            7
+          ],
+          [
+            5,
+            3,
+            1
+          ]
+        ]
+      ],
+      "P": "mixed parity path core with named zero/latent and mixed evaluations",
+      "both_individual_overlap": {
+        "counts": {
+          "disjoint_states": 5,
+          "half_table": 4,
+          "host_choices": 13,
+          "left_join": 6,
+          "right_join": 52
+        },
+        "independent_layer_masks": {
+          "0": 27,
+          "1": 24
+        },
+        "reason": "DISJOINT_EXHAUSTED"
+      },
+      "false_all_ones": {
+        "edge": [
+          "s1",
+          "s2"
+        ],
+        "inside": [
+          5,
+          2,
+          0
+        ],
+        "ordinal": 8,
+        "preceding": [
+          5,
+          0,
+          2
+        ],
+        "reason": "EDGE_EQUATION",
+        "valid": false
+      },
+      "interrupted": {
+        "action": "left_join",
+        "combination": 1,
+        "hit": 1,
+        "lane": "N",
+        "layer": 0,
+        "selected": []
+      },
+      "physical_owner_rejected": true,
+      "strict_N": {
+        "N": "POSITIVE",
+        "P": "EXHAUSTED",
+        "group": [
+          [
+            "t1",
+            "t2",
+            "t4",
+            "t5"
+          ]
+        ]
+      },
+      "support": {
+        "ops": 168293,
+        "states": 5
+      }
+    },
+    "valid_duplicate_restriction": {
+      "adjacent_child_layer_indices": [
+        1,
+        2
+      ],
+      "materializations": [
+        {
+          "order": 5,
+          "parent_parameters": [
+            0,
+            0
+          ],
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "quotas": {
+            "control:s": 1,
+            "control:t": 2
+          }
+        },
+        {
+          "order": 13,
+          "parent_parameters": [
+            0,
+            4
+          ],
+          "point": [
+            0,
+            4,
+            0
+          ],
+          "quotas": {
+            "control:s": 1,
+            "control:t": 10
+          }
+        },
+        {
+          "order": 13,
+          "parent_parameters": [
+            0,
+            4
+          ],
+          "point": [
+            0,
+            0,
+            4
+          ],
+          "quotas": {
+            "control:s": 1,
+            "control:t": 10
+          }
+        },
+        {
+          "order": 13,
+          "parent_parameters": [
+            0,
+            4
+          ],
+          "point": [
+            0,
+            1,
+            3
+          ],
+          "quotas": {
+            "control:s": 1,
+            "control:t": 10
+          }
+        },
+        {
+          "order": 9,
+          "parent_parameters": [
+            1,
+            0
+          ],
+          "point": [
+            1,
+            0,
+            0
+          ],
+          "quotas": {
+            "control:s": 3,
+            "control:t": 4
+          }
+        }
+      ],
+      "parent_layer_index": 1,
+      "pullback": {
+        "child_to_parent": [
+          0,
+          1,
+          1
+        ],
+        "parent_layers": [
+          {
+            "anchor": 0,
+            "coefficients": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "anchor": 0,
+            "coefficients": [
+              0,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "identities": [
+    {
+      "bytes": 18012,
+      "path": "tools/d428_kernel.py",
+      "sha256": "14c1082ecf107fcae51dddb92d930d813a0aa564e69d0e784fc51bb743ba18fa"
+    },
+    {
+      "bytes": 22727,
+      "path": "tools/d428_engine.py",
+      "sha256": "9e16743005eabf061f5e3d91fc4d9986ad99cccf02b5f771dcd7cd51279778cd"
+    },
+    {
+      "bytes": 28781,
+      "path": "tools/d428_inputs.py",
+      "sha256": "20309b5140f87244649efcc1c4603252be20955048a3fab6f8031018cf419d95"
+    },
+    {
+      "bytes": 14075,
+      "path": "lcl/verify.py",
+      "sha256": "230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909"
+    }
+  ],
+  "measured_support": {
+    "kernel": {
+      "cpu_s": 0.015625,
+      "ops": 168293,
+      "states": 5,
+      "wall_s": 0.015407799997774418
+    },
+    "projection": {
+      "cpu_s": 0.015625,
+      "ops": 51538,
+      "states": 0,
+      "wall_s": 0.00218719999975292
+    }
+  },
+  "native_duplicate_readback": {
+    "bytes": 60956,
+    "path": "runs/d428-nqls-a928/native-qualification-04/ordinary/fixture%3Acolon%3Apath/RESULT.json",
+    "sha256": "30b51240f469f493a9a604d334d0d0e5832f80af69544ea547230b731440a801"
+  },
+  "recoveries": [
+    {
+      "control": "literal all-ones oracle",
+      "defect": "Fixture used the count of test points as parameter arity.",
+      "disposition": "Retained the original failing oracle and traceback. Corrected the fixture arity."
+    },
+    {
+      "control": "P6 structural projection",
+      "defect": "Initial disposable certificate omitted explicit historical label and pullback bindings.",
+      "disposition": "Retained the original fixture and failure. Bound both required fields and reran the exact deletion."
+    },
+    {
+      "control": "final projection fixture invocation",
+      "defect": "The wrapper passed a relative __file__ value to the standalone fixture.",
+      "disposition": "Invoked the same retained final source as a standalone process and passed the controls."
+    }
+  ],
+  "scope": "Fixed prescribed and disposable controls. No scientific operand traversal.",
+  "status": "PASS"
+}

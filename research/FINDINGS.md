@@ -10891,7 +10891,7 @@ Physical contraction gives an exact smaller quotient and conditional spectral sp
     "D427"
   ],
   "kind": "exact-extractor",
-  "status": "pending",
+  "status": "accepted",
   "title": "Independent quotient geometry and actual spectral core split",
   "aliases": [
     "core contraction",
@@ -10919,7 +10919,8 @@ Physical contraction gives an exact smaller quotient and conditional spectral sp
   "disposition": [
     "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/MATH_REVIEW.md",
     "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/SYNTHESIS_REVIEW.md",
-    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/CLOSEOUT.md"
+    "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/CLOSEOUT.md",
+    "evidence/validation/D428_NQLS_COLORED_KERNEL_STRUCTURAL_CLOSURE/D427_ACCEPTANCE.md"
   ],
   "navigation": [
     "evidence/validation/D427_SPECTRAL_CORE_CONTRACTION/DECISION.md",
