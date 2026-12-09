@@ -1,0 +1,39 @@
+# D434 independent implementation-readiness review
+
+**PASS for the exact admitted instrument and reviewed scope.** I authored the named input and history binder. This review independently challenges the separately authored allocation, original checker integration, worker and controller. The mathematical scope and structural freeze have separate reviewers. I compared sealed support receipts and checked the symbolic overlay against the named originals. No registered geometry or candidate menu was traversed for this review.
+
+## Exact identities
+
+| Operand or instrument | SHA-256 |
+| --- | --- |
+| Private original and operand freeze, 249,543 bytes | `015ff8271bffaa7c2cf9b3fcc2d1ec73628ba9e8106e1f90485a58d66db30328` |
+| Tracked [frozen projection](FROZEN.json), 60,180 bytes | `558868e7afd4015790f0cc354c84a8a4601a325fdde9184ab871f6154b6c6340` |
+| [Symbolic carry](SYMBOLIC_CARRY.json) | `5294b842e4cae4b3514a1bf5ca9b20df4858bb242b2c53e73236c9d168f9b250` |
+| `tools/d434_quota.py` | `2b2f9c172511159e61353aa247aaeba07fcd399092510d0f6aaf3b9e2a7ea7d6` |
+| `tools/d434_verify.py` | `ecacd88cf97d4ef8348b064f09392a2d1162cd86656489e1c9435ead0450634d` |
+| Unchanged `tools/d433_verify.py` | `e0d567dfe572b0c82df747908feddff85f9edb82ddacb29f4950c0b97c885ed0` |
+| Unchanged `lcl/verify.py` | `230b852035a49eb2973a42730f31a5b94c733a92886dcc9158b50c3e94649909` |
+| `tools/d434_worker.py` | `0db4b5046ac1fa773c13ab5c48f292524d8090e868480c37056b79b849ba764e` |
+| `tools/d434_run.py` | `5a265f88e46952f2f2a91aa922d2a459f2bc4ad44b31b0b0ff0635bf5eec250e` |
+| [Fixed controls](FIXED_CONTROLS.json) | `4b089d4612eb75c12fe1824ef247a94c6180efcca52fcd7b1afa1eab9b984274` |
+| [Native controls](NATIVE_CONTROLS.json) | `a95fe9f9f37ad9463a37a6f0305f0f0cafef94c3484a1cfd37cc80027d691623` |
+
+The fresh initial release gate requires a sole clean checkout, the D433 acceptance ancestry, live main and the local/live protected object and peel. It compares the committed gate, exact frozen bytes, current recursive code and runtime bindings, all reviewed records, the controlling caps, and D433's prior archive hash. The actual bytes read by the launcher are hashed before being parsed. Workers bind their exact separate cell bytes and require the containment handshake. This review covers those gate semantics. A new gate identity, changed source, fixture or runtime requires the corresponding actual-checkout admission rather than this record alone.
+
+## Scope and selector
+
+I ran the installed dispatch partition on the frozen metadata. The exact overlay leaves 19 disjoint roles and 53 uncovered size/lane predicates, comprising eight L, 19 M and 26 G. Subsequent exact inclusion can reduce actual traversals further. Fully resolved carry rows never enter a worker. Every one of the 75 carried positive size/lane occurrences passed the independent named verifier on its actual frozen graft. Where the carry contains a prior exact check receipt, the recomputed canonical JSON object agrees. The separate mathematical challenge governs the exclusion premises. [Frozen projection](FROZEN.json) · [Symbolic carry](SYMBOLIC_CARRY.json)
+
+Preparation fixes actual named spine ranks and bank weights, verifies the original branch owners and exact partition of the rank alphabet, and checks that the unchanged spine and every collapsed bank incidence cross the chosen cut. Centers are assigned injectively inside their own bank. Their selected ranks consume exactly the corresponding fixed crossing weight resources. Direct leaves consume diagonal choices in their own remaining bank. Each other row consumes a distinct terminal label and a distinct corrected weight with the required physical center color. The correction uses exactly whether both ranks are on the same side of the actual cut.
+
+L limits terminal ranks and resources to the compact interval, places every center above it in local coordinates, and tests the exact local displacement moment. The prefilter is necessary because each local compact residual payment yields the same number of occurrences of its owner's displacement as the quota. M removes the compact interval, above-terminal and moment filters while keeping both palettes in their own section. G permits migration of both residual resources across the independently fixed bank boundaries. Its direct and center placements retain their own banks. An exact L assignment to one bank is reusable in that same M bank at identical inner order. Full L and M positives carry through the authorized inclusions. The worker rechecks carried and new positives on each relevant named scope.
+
+Numeric search uses a least-supported remaining label and checks complete label, weight and actual color support. A memo entry includes both residual masks and the vector of remaining physical quotas, with no sharing across distinct center placements. The label/weight counts are only rejection screens. Equal-quota branches share a canonical representative only at the same host and only by exchanging their entire named isomorphic branch and terminal pools. This preserves endpoints, rank-bank ownership and both palettes. Positives yield a literal exact original, with unchanged D433 graft reconstruction and `lcl.verify`. A complete restricted failure can stop at a failed required local bank. The remaining bank scopes stay unentered. A denied charge retains a cursor and INCOMPLETE status. The first positive retains the unexplored alternatives as such.
+
+## Resource and lifecycle checks
+
+The scientific worker has a single cumulative budget across all sizes and lanes. The selector's work cap of 992 million leaves 7.5 million for independent terminal verification and 200,000 for the final logical footer, with parent-meter precharge on every child charge. The analogous reserve stays within 50 million states. Every initializer, frame, center proposal, residual state and choice has a conservative precharge. At most 8,192 failed states are memoized for one live residual frame. With at most 12 outer edges and the bounded quota vector, that set is safely below 32 MiB. Compact, adaptive and joint proofs share no second hidden candidate traversal.
+
+The 19 eligible roles permit at most 19.5 billion charged operations and 955 million charged states after the controller reserve. The isolated launcher caps effective width by row count, supported logical cores and actual physical/page-file headroom. Science uses 512 MiB native child Jobs and the shared 18 GiB Job, tighter than the time, I/O, commitment and storage limits in the packet. Native safeguards sample aggregate controller and child use, pause cooperatively, and hard-drain after the bounded grace interval. Unauthenticated or killed jobs reserve their full logical budgets. The launcher seals only drained workers, reconciles native and logical hard maxima, and preserves a 64 MiB write/output reserve. No accelerator or V5 scientific dispatch is involved.
+
+I independently reopened the native qualification archive and compared all 89 unique members with their exact loose bytes, byte length and CRC. It is 37,869 bytes with SHA-256 `b26a60c81b0ec9ca288b57451c05a81dd391e051e8e124b84aaad639a57130fc`. All eleven native summaries match the tracked receipt and separately sealed details, with zero active processes at the end of each mode. The executed checks cover compact, adaptive and joint outcomes, both logical caps, hard memory, cooperative interruption, native I/O, forced drain, altered input and altered result. The suite rejects changed original and bridge, changed freeze bytes and occupied output. Disposable oracles cover strict and clean cross-bank rows, mixed signs, wrong ownership, and invalid permutation inventories. The controls also verify the two fixed retained D433 grafts without revisiting their search. [Native controls](NATIVE_CONTROLS.json) · [Fixed controls](FIXED_CONTROLS.json)
